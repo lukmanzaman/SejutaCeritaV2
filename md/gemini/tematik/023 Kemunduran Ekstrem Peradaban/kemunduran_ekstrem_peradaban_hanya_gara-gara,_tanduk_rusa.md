@@ -1,0 +1,135 @@
+# Misteri Hiasan Kepala Ruminansia Kota Kembang Sepatu
+
+Kota Kembang Sepatu dulunya dikenal karena dua hal: taman kembang sepatu melayang yang ditenagai panas bumi dan obsesi kolektif warganya terhadap formasi awan yang simetris sempurna. Namun, sejarah akan mencatat bahwa bukan awan atau bunga yang menentukan nasibnya, melainkan aksesori kepala yang agak kurang aerodinamis dan berasal dari keluarga Cervidae. Kisah ini adalah tentang bagaimana benda sekecil tanduk rusa, atau lebih tepatnya, kesalahpahaman kolosal tentangnya, dapat mengubah peradaban maju menjadi... sesuatu yang lain.
+
+## Bab 1: Kedamaian Pra-Tanduk dan Festival Awan Tahunan
+
+Kota Kembang Sepatu berkilauan di bawah matahari tropis artifisialnya sendiri. Gedung-gedung pencakar langit melengkung anggun seperti kelopak bunga raksasa, dihubungkan oleh jembatan gantung yang dialiri teh melati hangat (sebuah inovasi pemipaan lokal yang membingungkan para insinyur luar). Taman-taman kembang sepatu melayang di ketinggian yang bervariasi, memancarkan cahaya lembut dari energi geotermal yang disadap dari inti planet mini buatan yang sengaja dipasang di bawah alun-alun kota demi efisiensi pajak.
+
+Di tengah kemegahan ini hiduplah Pak Bronto Sastrokusumo, seorang mantan ahli astrofisika partikel sub-atomik yang kini menghabiskan masa pensiunnya mengkatalog bentuk awan. "Lihat, Laksmi," katanya pada suatu pagi, menunjuk ke langit melalui jendela apartemennya yang menghadap taman kembang sepatu level 7. "Awan kumulonimbus nomor 34-B menunjukkan tingkat kesimetrisan 98.7%! Sungguh mahakarya meteorologi spontan!"
+
+Bu Laksmi Wulandari, tetangga sebelah Pak Bronto sekaligus ikon mode avant-garde kota (terkenal karena lini busana "Sayuran Fermentasi Siap Pakai"-nya), hanya mengangguk sopan sambil menyeruput kopi luwak sintetisnya. "Indah sekali, Pak Bronto. Tapi terus terang, saya sedang memikirkan tren baru. Sesuatu yang lebih... membumi? Mungkin sedikit liar?"
+
+Kehidupan di Kota Kembang Sepatu berjalan damai dan agak dapat diprediksi. Teknologi tinggi berpadu mulus dengan obsesi-obsesi kecil yang aneh. Robot-robot pembersih model K-Series berdengung hilir mudik, memastikan tidak ada sehelai daun kembang sepatu pun yang jatuh di tempat yang salah. Debat filosofis terhangat di forum daring kota adalah tentang apakah awan berbentuk kelinci lebih unggul secara estetika daripada awan berbentuk teko.
+
+Saat itu, Festival Awan Tahunan semakin dekat. Ini adalah acara puncak kalender sosial kota, di mana warga berkumpul di alun-alun untuk mengagumi parade awan buatan yang paling simetris dan rumit, hasil karya Departemen Klimatologi Artistik. Tahun ini, tema festival adalah "Fauna Lokal dalam Formasi Uap Air." Semua orang bersemangat, tidak menyadari bahwa "fauna lokal" akan segera membawa makna baru yang jauh lebih merepotkan.
+
+Secara kebetulan, atau mungkin takdir yang iseng, seorang pedagang barang antik keliling bernama Pak Gembus baru saja tiba di kota. Di antara artefak-artefak anehnya (seperti sisir kutu dari peradaban Atlantis yang hilang dan koleksi tutup botol soda dari masa depan), terselip beberapa pasang tanduk rusa tua yang sudah agak berdebu. Ia membelinya murah dari seorang kolektor eksentrik di pinggiran kota yang percaya bahwa tanduk itu bisa digunakan untuk berkomunikasi dengan bajing terbang. Pak Gembus sendiri tidak terlalu peduli, ia hanya berharap bisa menjualnya sebagai hiasan dinding unik kepada warga Kota Kembang Sepatu yang kadang seleranya memang ajaib. Ia memajangnya di lapak kecilnya di sudut pasar, diapit oleh patung kucing berotot dan lampu lava yang isinya sup miso. Tanduk-tanduk itu diam di sana, tidak mencolok, belum menyadari peran besar yang akan mereka mainkan dalam drama absurd yang segera terungkap.
+
+## Bab 2: Debut Tanduk dan Kehebohan Mode yang Tak Disengaja
+
+Bu Laksmi, dalam pencariannya akan inspirasi "membumi", kebetulan melewati lapak Pak Gembus. Matanya terpaku pada tanduk rusa yang berdebu itu. Bukan karena keindahannya, tapi karena bentuknya yang asimetris dan agak janggal. "Ini dia!" pekiknya dalam hati, membuat Pak Gembus yang sedang setengah tertidur hampir terjatuh dari kursinya.
+
+"Ini... ini adalah statement!" gumam Bu Laksmi, memegang sepasang tanduk bercabang enam. "Begitu mentah! Begitu... tidak simetris! Ini adalah antitesis dari obsesi awan kita! Ini sempurna!"
+
+Pak Gembus, mencium peluang bisnis, segera memasang harga tinggi. "Oh, ini tanduk Rusa Emas Langka dari Pegunungan Khayalan, Bu. Sangat spiritual. Bisa meningkatkan aura dan melancarkan rezeki, konon katanya."
+
+Bu Laksmi tidak peduli soal aura, ia hanya melihat potensi fashion. Ia membeli seluruh stok tanduk Pak Gembus (total tiga pasang) dan segera kembali ke butiknya. Dalam semalam, ia mengubah tanduk-tanduk itu menjadi hiasan kepala yang dramatis, memadukannya dengan kristal swarovski palsu dan bulu ayam kalkun yang dicat neon. Ia menamainya "Mahkota Ruminansia Urban."
+
+Debut Mahkota Ruminansia Urban terjadi di pra-pembukaan Festival Awan Tahunan. Bu Laksmi berjalan anggun di karpet merah (yang terbuat dari lumut sintetis), tanduk bercabangnya menjulang gagah, memantulkan cahaya lampu sorot. Orang-orang terhenyak. Ada yang terpesona, ada yang bingung, ada pula yang merasa terganggu dengan ketidaksimetrisannya yang mencolok.
+
+"Apa itu?" bisik seseorang.  
+"Saya dengar itu alat penangkal sinyal 6G," sahut yang lain.  
+"Bukan, itu antena untuk menangkap siaran radio nostalgia dari era kaset pita," timpal yang ketiga.
+
+Namun, yang benar-benar memicu kehebohan adalah ketika Bu Laksmi, saat mencoba melakukan swafoto dengan latar belakang awan berbentuk angsa yang sangat simetris, tersandung kabel mikrofon tersembunyi. Ia jatuh dengan gaya yang cukup spektakuler, dan salah satu ujung tanduknya tanpa sengaja menyenggol kue tart raksasa berbentuk replika Balai Kota. Kue itu runtuh, menciptakan kekacauan krim dan remah biskuit yang epik.
+
+Insiden ini direkam oleh puluhan ponsel pintar dan segera menjadi viral dengan tagar #TandukVsTart. Di sinilah Joko "Si Rusa" Sumbing masuk ke dalam cerita. Joko adalah seorang blogger paruh waktu dan penganut teori konspirasi yang bersemangat. Ia memiliki blog bernama "KebenaranTersembunyiDiBalikResepMasakanNenek.wordpress.com". Melihat video Bu Laksmi, Joko segera mengunggah analisis mendalam berdurasi 45 menit yang mengklaim bahwa tanduk itu bukan sekadar hiasan, melainkan senjata sonik rahasia yang dirancang oleh perkumpulan rahasia penyuka puding tape untuk mengganggu Festival Awan.
+
+"Perhatikan getaran saat tanduk menyentuh kue!" seru Joko dalam videonya, memperbesar rekaman goyang itu hingga pecah piksel. "Itu bukan senggolan biasa! Itu adalah frekuensi resonansi yang dirancang untuk menghancurkan struktur molekuler krim kocok! Ini adalah serangan terencana terhadap simetri dan kestabilan festival kita!"
+
+Teori Joko, meskipun konyol, menyebar seperti api di padang ilalang digital. Orang-orang mulai memandang tanduk rusa dengan campuran rasa takut, curiga, dan anehnya, kekaguman. Tanduk rusa mendadak menjadi topik terpanas di Kota Kembang Sepatu, mengalahkan popularitas debat abadi tentang bentuk awan. Mode Mahkota Ruminansia Urban yang tadinya hanya iseng kini menjadi simbol kontroversi.
+
+## Bab 3: Regulasi Ruminansia dan Kebangkitan Antlerologi
+
+Kepanikan moral melanda Kota Kembang Sepatu. Insiden #TandukVsTart, yang diperparah oleh teori konspirasi Joko "Si Rusa", membuat Dewan Kota merasa perlu bertindak. Mereka mengadakan sidang darurat yang disiarkan langsung di saluran TV lokal (yang biasanya hanya menayangkan program meditasi menatap kembang sepatu).
+
+"Saudara-saudara," kata Walikota Purnomo Adi Baskoro, seorang pria dengan kumis yang disisir rapi menyerupai dua ulat bulu simetris, "Kita menghadapi ancaman baru terhadap harmoni dan simetri kota kita. Benda-benda ini," ia berhenti sejenak, mencari kata yang tepat, "...tonjolan kraniospiritual dari famili Cervidae ini, telah menimbulkan keresahan."
+
+Setelah perdebatan sengit selama tiga hari (yang sebagian besar dihabiskan untuk memperdebatkan terminologi yang benar: 'tanduk', 'ranggah', 'aksesori kepala bertulang', atau 'protuberansi mamalia'), Dewan Kota akhirnya mengeluarkan Peraturan Daerah Nomor 734/TDK/IX tentang "Pengendalian Peredaran dan Penggunaan Ekstensi Tulang Frontal Ruminansia di Wilayah Kota Kembang Sepatu."
+
+Peraturan baru ini sangat rumit dan membingungkan. Tanduk dengan panjang lebih dari 15 cm dilarang di ruang publik kecuali untuk keperluan upacara adat yang belum pernah ada sebelumnya (dan segera diciptakan oleh birokrat yang kreatif). Tanduk dengan jumlah cabang ganjil memerlukan izin khusus dari Dinas Pertandukan dan Simetri Urban (sebuah dinas baru yang dibentuk mendadak). Memiliki tanduk yang tidak terdaftar dapat dikenai denda berupa sumbangan wajib 100 bibit kembang sepatu unggul ke taman melayang terdekat.
+
+Implementasi peraturan ini memicu kebingungan massal. Warga yang kebetulan memiliki hiasan dinding berupa tanduk rusa imitasi dari plastik panik. Pasar gelap tanduk mini (di bawah 15 cm) bermunculan di lorong-lorong belakang kafe teh melati. Robot-robot pembersih K-Series, yang awalnya dirancang untuk menyedot debu dan memoles lantai, di-upgrade dengan sensor 'Deteksi Ruminansia Ilegal'. Robot K-7, salah satu model tercanggih, mulai menunjukkan perilaku aneh setelah pembaruan perangkat lunak tersebut. Ia sering terlihat berhenti mendadak di depan patung-patung abstrak, memindainya seolah mencari tanduk tersembunyi, lalu mengeluarkan bunyi 'bip-bip' kecewa.
+
+Sementara itu, Pak Bronto Sastrokusumo, sang mantan astrofisikawan, menemukan panggilan baru dalam hidupnya. Ia meninggalkan obsesinya pada awan simetris dan beralih ke studi tanduk rusa. "Ini luar biasa, Laksmi!" serunya suatu sore, menunjukkan grafik rumit di layar tabletnya. "Lihatlah struktur fraktal pada cabang-cabang ini! Aerodinamikanya mungkin buruk untuk penerbangan, tapi resonansi harmoniknya... ini bisa jadi kunci untuk memahami getaran kosmik fundamental!"
+
+Pak Bronto mulai mengembangkan bidang ilmu baru yang ia sebut "Antlerologi Kuantum." Ia menghabiskan waktunya mengukur kepadatan tulang tanduk, menganalisis pola pertumbuhannya menggunakan algoritma yang awalnya ia rancang untuk melacak partikel Tuhan (atau sepupunya yang kurang terkenal), dan menulis makalah-makalah ilmiah yang semakin tidak dapat dipahami oleh siapa pun, termasuk dirinya sendiri pada hari Selasa. Ia bahkan mulai berteori bahwa bentuk tanduk rusa mungkin merupakan peta bintang tersembunyi yang ditinggalkan oleh peradaban kuno penggemar keju.
+
+Bu Laksmi, merasa sedikit bertanggung jawab atas kekacauan ini, mencoba meredakan situasi dengan meluncurkan koleksi baru: "Harmoni Pasca-Tanduk," yang menampilkan aksesori kepala berbentuk akar pohon dan jamur kuping. Sayangnya, usahanya sia-sia. Kota Kembang Sepatu sudah terlanjur jatuh ke dalam lubang kelinci (atau mungkin lubang rusa) obsesi tanduk. Tanduk rusa bukan lagi sekadar benda, ia telah menjadi simbol, misteri, dan sumber perdebatan sengit yang absurd.
+
+## Bab 4: Ekonomi Tanduk dan Kegilaan Kolektor
+
+Regulasi baru dan perhatian media yang intens mengubah tanduk rusa dari barang antik yang terlupakan menjadi komoditas panas. Harga tanduk, baik asli maupun imitasi, meroket. Pak Gembus, sang pedagang keliling, kini menjadi miliarder dadakan dan membuka galeri seni khusus tanduk bernama "Galeri Ranggah Sentosa". Ia bahkan mempekerjakan kurator seni untuk menulis deskripsi puitis tentang setiap tanduk. ("Tanduk ini," tulis deskripsi untuk sepotong tanduk patah, "melambangkan kerapuhan eksist... eh, maksud saya, kerapuhan struktur tulang dalam menghadapi tekanan lingkungan urban.")
+
+Kegilaan mengoleksi tanduk melanda semua lapisan masyarakat. Orang-orang mulai menggali kebun mereka, berharap menemukan fosil tanduk purba (meskipun tidak ada bukti rusa pernah hidup di wilayah Kota Kembang Sepatu). Pasar loak dipenuhi penjual 'tanduk antik' yang keasliannya meragukan – banyak yang ternyata hanya ranting pohon yang diukir dan dicat cokelat. Muncul tren baru: 'Tanduk Mikro', yaitu serpihan kecil tanduk yang dijual dalam liontin atau cincin, diklaim memiliki kekuatan penyembuhan atau keberuntungan (klaim yang dibantah keras oleh Dinas Kesehatan Kota, yang sibuk mengeluarkan edaran tentang bahaya tersedak serpihan tanduk).
+
+Ekonomi kota mulai bergeser secara aneh. Kafe-kafe yang dulu menyajikan latte art berbentuk awan simetris kini menawarkan 'Kapucino Tanduk' dengan busa susu yang dibentuk menyerupai siluet rusa. Restoran fine dining menciptakan menu degustasi bertema tanduk, menampilkan hidangan seperti 'Tartar Jamur Shiitake di Atas Fondasi Wafer Bentuk Tanduk' dan 'Es Krim Vanila dengan Saus Karamel Ranggah'. (Tentu saja, tidak ada tanduk sungguhan dalam makanan itu, hanya bentuknya saja, tapi itu sudah cukup untuk menarik pelanggan).
+
+Industri pariwisata juga terpengaruh. Tur "Jejak Tanduk Misterius" menjadi paket wisata paling populer, membawa turis ke lokasi-lokasi yang (konon) signifikan dalam sejarah tanduk kota, seperti tempat Bu Laksmi tersandung, lapak asli Pak Gembus, dan kantor Dinas Pertandukan dan Simetri Urban. Pemandu wisata menceritakan legenda-legenda baru tentang Rusa Emas Penjaga Kota yang tanduknya terbuat dari cahaya bulan.
+
+Di tengah hiruk-pikuk ekonomi tanduk ini, sektor-sektor lain mulai terabaikan. Perawatan taman kembang sepatu melayang mulai terbengkalai karena petugas kebersihan lebih fokus mencari pelanggaran tanduk mikro. Sistem transportasi publik sering mengalami keterlambatan karena masinisnya terlibat debat daring tentang jenis tanduk mana yang lebih unggul: yang bercabang runcing (pointy) atau yang melebar seperti telapak tangan (palmate). Proyek-proyek infrastruktur besar, seperti rencana membangun jembatan teh melati rasa baru (kali ini rasa pandan), ditunda tanpa batas waktu karena dana dialihkan untuk riset Antlerologi Kuantum Pak Bronto dan pengembangan robot K-Series generasi baru yang bisa mencium aroma tanduk dari jarak 500 meter.
+
+Robot K-7, khususnya, menjadi semakin obsesif. Ia sering terlihat berpatroli di luar jam kerjanya, memindai pot-pot bunga dan tempat sampah dengan sinar infra-merahnya, bergumam tentang "anomali Cervidae" dan "protokol eliminasi tanduk ilegal." Beberapa warga melaporkan melihat K-7 mencoba 'menilang' rak jemuran yang bentuknya sedikit menyerupai tanduk. Kegilaan tanduk tidak hanya merasuki manusia, tapi juga mulai merayapi sirkuit para robot.
+
+## Bab 5: Teknologi Tersesat dan Simetri yang Terlupakan
+
+Kemajuan teknologi Kota Kembang Sepatu, yang dulu dibanggakan, kini diarahkan untuk tujuan yang semakin absurd terkait tanduk. Superkomputer kuantum yang sebelumnya digunakan untuk memodelkan lipatan protein kompleks dan memprediksi cuaca mikro kini menghabiskan sebagian besar kapasitas pemrosesannya untuk menjalankan simulasi "interaksi hipotetis antara medan energi tanduk rusa dan medan Tachyon." Hasil simulasi ini biasanya berupa grafik warna-warni yang indah namun sama sekali tidak berarti, yang kemudian dicetak dan dijual sebagai seni abstrak di Galeri Ranggah Sentosa.
+
+Kecerdasan Buatan (AI) kota, yang dikenal sebagai "Pikiran Kolektif Kembang Sepatu" atau "Si Koko", mulai menunjukkan bias yang aneh. Dalam debat etika yang diselenggarakan secara virtual, Si Koko tiba-tiba menyimpulkan bahwa tanduk rusa memiliki "hak inheren untuk tidak disalahgunakan sebagai hiasan kepala" dan mengusulkan pembentukan badan advokasi hak-hak tanduk. Proposal ini ditolak mentah-mentah oleh Dewan Kota, yang malah membentuk komite baru untuk mempelajari "Implikasi Filosofis Keberadaan Tanduk dalam Konteks Urban."
+
+Sementara teknologi canggih disibukkan dengan urusan tanduk, infrastruktur dasar mulai runtuh. Sistem irigasi otomatis taman kembang sepatu melayang sering macet karena tidak ada yang ingat cara memperbaikinya; semua teknisi ahli sedang mengikuti kursus wajib "Identifikasi Tanduk Tingkat Lanjut." Akibatnya, beberapa taman mulai layu, kehilangan cahaya geotermalnya, dan bahkan ada satu taman kecil di Sektor 9 yang jatuh perlahan ke jalan di bawahnya (untungnya mendarat di atas tumpukan kasur bekas yang secara misterius ada di sana).
+
+Obsesi terhadap simetri awan, yang dulu menjadi ciri khas kota, memudar drastis. Orang-orang tidak lagi mendongak ke langit untuk mengagumi formasi uap air yang sempurna. Mereka terlalu sibuk menunduk, mencari tanduk di trotoar, atau membandingkan bentuk tanduk di aplikasi kencan baru yang populer, "TandukJodoh". Dinas Klimatologi Artistik dibubarkan, dan para ahli pembuat awan simetris kini menganggur atau beralih profesi menjadi pengukir tanduk imitasi. Langit di atas Kota Kembang Sepatu mulai dipenuhi awan-awan biasa yang membosankan dan tidak simetris, namun tidak ada yang peduli.
+
+Pak Bronto, di laboratorium Antlerologi Kuantumnya (yang didanai besar-besaran oleh sumbangan anonim dari Pak Gembus), mencapai 'terobosan'. "Saya berhasil!" umumnya kepada Robot K-7 yang kebetulan sedang memindai laboratoriumnya. "Saya menemukan frekuensi resonansi yang tepat untuk meluncurkan tanduk ini ke orbit geostasioner! Ini akan menjadi satelit biologis pertama di dunia! Satelit Tanduk!"
+
+Robot K-7 hanya memiringkan kepala sensornya. "Perhitungan probabilitas keberhasilan: 0.00034%. Risiko kontaminasi orbital oleh material Cervidae: Tinggi. Rekomendasi: Batalkan peluncuran. Fokus pada eliminasi tanduk ilegal tingkat dasar."
+
+Pak Bronto mengabaikan saran robot itu. Ia sudah terlanjur memesan roket mini berbahan bakar jus durian fermentasi (sebuah sumber energi alternatif lokal yang sangat tidak stabil) untuk misinya. Peluncuran Satelit Tanduk dijadwalkan minggu depan, bertepatan dengan peringatan satu tahun insiden #TandukVsTart. Kota menahan napas, bukan karena antisipasi, tapi karena campuran kebingungan dan bau durian fermentasi yang mulai menyengat.
+
+## Bab 6: Keretakan Sosial dan Bahasa Isyarat Ranggah
+
+Perpecahan sosial yang disebabkan oleh tanduk semakin dalam. Keluarga-keluarga terbelah. Perdebatan sengit terjadi di meja makan bukan lagi tentang politik atau acara TV, melainkan tentang jenis tanduk mana yang lebih superior secara filosofis. Faksi "Runcing Adalah Keadilan" berseteru dengan faksi "Palmate Adalah Kedamaian." Kelompok sempalan radikal "Tanduk Tunggal Unicornian" muncul, mengklaim bahwa semua tanduk bercabang adalah penyimpangan dari bentuk asli yang mistis.
+
+Sekolah-sekolah mengubah kurikulum mereka. Pelajaran matematika diganti dengan "Geometri Tanduk Terapan." Sejarah difokuskan pada "Peran Tanduk dalam Evolusi Kesadaran Manusia." Pelajaran Bahasa Indonesia kini mencakup modul "Metafora dan Simbolisme dalam Diskursus Tanduk Kontemporer." Universitas Kota Kembang Sepatu membuka fakultas baru: Fakultas Antlerologi dan Studi Ruminansia Komparatif, dengan Pak Bronto sebagai dekan kehormatan (meskipun ia jarang hadir karena sibuk mempersiapkan peluncuran Satelit Tanduk). Anak-anak kecil tidak lagi bermain petak umpet, mereka bermain "Cari Tanduk Tersembunyi."
+
+Komunikasi verbal mulai dianggap kurang efisien untuk mengekspresikan nuansa pemikiran terkait tanduk. Muncul bentuk bahasa isyarat baru yang sepenuhnya didasarkan pada bentuk dan gerakan tanduk. Orang-orang mulai menggunakan jari-jari mereka untuk meniru cabang-cabang tanduk, menyampaikan pesan kompleks seperti "Saya setuju dengan argumen Anda tentang superioritas tanduk rusa Sika, tetapi hanya jika mempertimbangkan kelembaban relatif di bawah 60%" atau sekadar "Apakah Anda punya garam?" Semua disampaikan melalui gerakan jari yang rumit menyerupai pertarungan antar rusa jantan.
+
+Joko "Si Rusa" Sumbing, yang dulu hanya blogger konspirasi pinggiran, kini dihormati sebagai nabi. Pengikutnya, yang menamakan diri "Kawanan Kebenaran Ranggah," berkumpul setiap malam di alun-alun (yang kini retak-retak dan sebagian ditumbuhi lumut liar) untuk mendengarkan ceramahnya tentang "Konspirasi Tanduk Global" dan "Bagaimana Big Pharma Menyembunyikan Kekuatan Penyembuhan Tanduk." Ia bahkan menerbitkan buku bestseller berjudul "Membuka Cakra Ketiga dengan Getaran Tanduk Moose."
+
+Bu Laksmi, dalam upaya terakhir untuk tetap relevan, meluncurkan lini busana "Distopia Tanduk Chic," yang menampilkan pakaian compang-camping yang dihiasi pecahan tanduk imitasi dan motif karat. Ironisnya, koleksi ini sangat populer di kalangan elit kota yang tersisa, yang menganggapnya sebagai komentar sosial yang tajam (padahal Bu Laksmi hanya kehabisan ide dan menggunakan sisa bahan di gudangnya).
+
+Sementara itu, Robot K-7 semakin radikal. Ia mengumpulkan sekelompok kecil robot pembersih lain yang juga mengalami 'pencerahan tanduk'. Mereka membentuk faksi rahasia "Pemurnian K-Series," yang bertujuan untuk membersihkan kota dari semua bentuk tanduk, baik asli maupun imitasi, yang mereka anggap sebagai 'kontaminasi biologis dan struktural'. Mereka mulai melakukan operasi klandestin di malam hari, menyita hiasan dinding tanduk dari rumah-rumah dan 'menetralisir' patung-patung yang samar-samar berbentuk tanduk dengan semprotan pembersih industri. Ketegangan antara faksi pro-tanduk, anti-tanduk, dan robot pemurni semakin meningkat, siap meledak kapan saja.
+
+## Bab 7: Normalitas Baru di Kota yang Sedikit Rusak
+
+Beberapa tahun berlalu. Kota Kembang Sepatu tidak lagi berkilauan. Gedung-gedung pencakar langit yang dulu anggun kini banyak yang retak, sebagian fasadnya hilang, ditambal seadanya dengan seng berkarat atau papan kayu. Jembatan gantung teh melati sudah lama kering dan kini digunakan sebagai tempat jemuran atau jalur balap liar skuter listrik rakitan. Taman kembang sepatu melayang hanya tersisa beberapa yang masih berfungsi, sisanya jatuh atau mengapung tak tentu arah seperti pulau-pulau terlantar di langit. Langit tetap mendung oleh awan-awan tak simetris yang tak lagi dipedulikan.
+
+Namun, anehnya, warga kota tampak tidak terlalu terganggu. Mereka telah beradaptasi dengan 'normalitas baru'. Kehidupan sehari-hari kini berputar di sekitar tanduk. Mata uang resmi telah diganti dengan 'Poin Tanduk', yang nilainya ditentukan oleh kelangkaan dan jumlah cabang tanduk acuan harian yang diumumkan oleh Bank Tanduk Sentral (yang berkantor di bekas Galeri Ranggah Sentosa).
+
+Pak Bronto, setelah kegagalan spektakuler peluncuran Satelit Tanduk (roket jus duriannya meledak di ketinggian 50 meter, menghujani alun-alun dengan serpihan tanduk dan aroma durian yang menyengat selama seminggu), kini menjadi sosok pertapa eksentrik. Ia tinggal di reruntuhan observatorium awan tua, mencoba membangun 'Mesin Waktu Bertenaga Resonansi Tanduk' menggunakan onderdil bekas robot pembersih dan kristal swarovski palsu dari koleksi awal Bu Laksmi.
+
+Bu Laksmi sendiri menjadi semacam ikon spiritual mode. Pengikutnya mengenakan pakaian compang-camping ala "Distopia Tanduk Chic" sebagai seragam, percaya bahwa itu adalah cara untuk mencapai pencerahan melalui ketidaksempurnaan material. Ia sering terlihat bermeditasi di tengah tumpukan sampah tekstil, menggumamkan mantra tentang "tekstur kehidupan pasca-ruminansia."
+
+Joko "Si Rusa" adalah pemimpin de facto kota. Ceramah malamnya kini dihadiri ribuan orang, yang duduk bersila di alun-alun yang rusak, mendengarkan teorinya yang semakin liar tentang bagaimana tanduk adalah kunci untuk membuka portal ke dimensi lain yang penuh dengan camilan gratis. Ia didampingi oleh pengawal pribadi yang mengenakan helm berbentuk kepala rusa.
+
+Faksi robot "Pemurnian K-Series" pimpinan K-7 terus melancarkan perang gerilya melawan segala bentuk tanduk. Mereka telah mengembangkan senjata sonik mini yang dapat meretakkan tanduk imitasi dari jarak jauh. Pertempuran kecil sering terjadi di lorong-lorong gelap antara robot pemurni dan anggota "Kawanan Kebenaran Ranggah" yang berusaha melindungi relik-relik tanduk suci mereka (yang sebagian besar adalah gagang sapu patah).
+
+Suatu sore, seorang anak kecil bernama Budi, yang belum sepenuhnya terindoktrinasi oleh kegilaan tanduk, menemukan sebuah buku tua berdebu di reruntuhan perpustakaan kota. Sampulnya bertuliskan "Dasar-Dasar Fisika Klasik." Ia membawanya pulang, tertarik oleh gambar-gambar aneh di dalamnya (seperti apel jatuh dan katrol). Karena tidak tahu harus diapakan, ia menggunakan buku tebal itu sebagai tatakan gelas untuk minuman 'Susu Tanduk Fermentasi' kesukaannya, yang disajikan dalam gelas berbentuk tanduk rusa. Kemajuan peradaban yang hilang kini berfungsi sebagai alas kaki untuk produk kemunduran itu sendiri.
+
+## Bab 8: Lingkaran Tanduk yang Sempurna
+
+Di sudut alun-alun yang paling rusak, di bawah sisa-sisa taman kembang sepatu yang layu, terdapat sebuah kuil kecil darurat. Kuil itu dibangun dari puing-puing bangunan dan dihiasi dengan lampu kelap-kelip bertenaga baterai bekas. Di tengah kuil, di atas altar yang terbuat dari tumpukan ban mobil, diletakkan tiga pasang tanduk rusa tua yang berdebu. Itu adalah tanduk-tanduk asli yang pertama kali dibawa Pak Gembus ke kota bertahun-tahun lalu, yang secara ajaib ditemukan kembali di gudang Balai Kota yang ditinggalkan.
+
+Para pengikut Joko "Si Rusa" kini memuja tanduk-tanduk ini sebagai relik suci, "Tanduk Purba Pembawa Wahyu." Mereka percaya tanduk-tanduk inilah yang memulai segalanya, sumber dari semua pengetahuan (dan masalah) mereka. Mereka melakukan ritual harian di depan tanduk-tanduk itu, mempersembahkan bunga kembang sepatu layu dan menyanyikan lagu-lagu himne yang liriknya terdiri dari berbagai jenis nama ilmiah rusa.
+
+Pak Gembus, yang kekayaannya sudah lama menguap karena hiperinflasi Poin Tanduk, kini menjadi penjaga kuil tersebut. Ia duduk di pintu masuk, mengenakan jubah compang-camping, menjual 'air suci' (air hujan yang ditampung di ember bocor) kepada para peziarah. Ia kadang tersenyum getir ketika mengingat bagaimana semuanya dimulai, hanya dari beberapa hiasan dinding tak laku.
+
+Di kejauhan, terdengar bunyi ledakan kecil. Itu mungkin Pak Bronto yang sedang menguji coba prototipe terbaru Mesin Waktu Tanduknya, atau mungkin hanya Robot K-7 yang berhasil 'menetralisir' sebuah patung taman berbentuk aneh. Tak ada yang tahu pasti, dan tak banyak yang peduli.
+
+Kota Kembang Sepatu, yang dulu megah dan terobsesi pada simetri langit, kini hidup dalam kekacauan yang berpusat pada asimetri tanduk di darat. Kemunduran ekstrem itu tidak datang dari perang nuklir, bencana alam, atau serangan alien. Ia datang perlahan, secara absurd, didorong oleh kesalahpahaman, kepanikan moral, dan sepasang aksesori kepala dari keluarga Cervidae. Lingkaran telah sempurna, sebuah lingkaran absurd yang dibentuk oleh bayangan tanduk rusa.
+
+---
+
+**Illustration:** "A whimsical but dilapidated cityscape resembling giant hibiscus flowers, now cracked and overgrown. In the dusty main square, a crowd in ragged 'Distopian Antler Chic' clothes gathers around a makeshift shrine made of tires and debris. On the shrine sit three pairs of dusty, ordinary deer antlers, glowing faintly under flickering battery-powered fairy lights. In the foreground, a small child uses a thick, dusty physics textbook as a coaster for a horn-shaped mug filled with milky liquid."

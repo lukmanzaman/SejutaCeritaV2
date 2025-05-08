@@ -1,0 +1,47 @@
+# Kegagalan Fatal Akibat Roti Gandum yang Salah
+
+## Tentang Reginald dan Kepentingannya yang Terpilih
+
+Reginald Piffle adalah pria yang hidup berdasarkan prinsip prioritas yang sangat spesifik. Baginya, melipat formulir aplikasi izin mendirikan bangunan persis tiga kali secara vertikal sebelum dua kali secara horizontal adalah pilar peradaban modern. Sebaliknya, hal-hal seperti warna kaus kaki yang serasi atau, katakanlah, catatan kaki di halaman 247 manual penyelenggaraan Festival Tahunan Kota Greendale dianggap sebagai gangguan trivial yang dirancang alam semesta untuk menguji kesabarannya. Sayangnya bagi Reginald, dan segera bagi seluruh Kota Greendale, alam semesta baru saja memutuskan untuk memberikan ujian dadakan dengan nilai kelulusan yang sangat rendah.
+
+Tahun ini, Komite Festival, dalam kebijaksanaannya yang tak terbatas (dan mungkin sedikit didorong oleh diskon besar-besaran pada helm plastik bertanduk dari pemasok partai lokal), memutuskan tema festival adalah "Sentuhan Warisan Viking Lokal Greendale". Keputusan ini cukup membingungkan, mengingat bukti sejarah paling dekat Greendale dengan Viking adalah ketika seorang turis Norwegia secara tidak sengaja meninggalkan syal rajutnya di kedai kopi kota pada tahun 1998. Namun, tema ditetapkan, dan Reginald, sebagai Asisten Junior Deputi Koordinator Logistik Acara (gelar yang dia yakini memberinya wewenang atas penempatan tempat sampah), ditugaskan untuk memastikan kelancaran bagian "Penyambutan Tamu Kehormatan".
+
+Manual setebal buku telepon itu, yang sebagian besar berisi peraturan tentang ukuran spanduk dan larangan membawa llama ke area publik, memiliki satu bagian kecil tentang "Prosedur Penyambutan Tamu Kehormatan Gaya Norse Otentik". Reginald membacanya sekilas, matanya tertuju pada bagian penting seperti jadwal kedatangan dan jenis karpet merah yang disetujui (warna burgundy, bukan merah menyala, sangat penting). Dia benar-benar mengabaikan catatan kaki nomor 7b di halaman 247, yang ditulis dengan huruf kecil yang hampir mikroskopis, merinci bahwa roti penyambutan wajib berupa flatbrød oat keras yang dipanggang di atas batu panas, bukan roti gandum utuh modern yang empuk dan kaya gluten dari Toko Roti Bu Wobbly di ujung jalan. "Roti ya roti," gumam Reginald, menganggapnya sebagai detail kuliner remeh yang hanya relevan bagi sejarawan makanan pengangguran. Ini adalah kesalahan yang akan segera ia sesali dengan intensitas yang biasanya hanya ia rasakan ketika menemukan formulir dilipat dengan cara yang salah.
+
+## Kedatangan Duta Besar dan Awal Mula Keganjilan
+
+Hari festival tiba dengan langit biru cerah yang menipu dan antusiasme warga yang dipicu oleh janji sosis gratis. Tamu kehormatan, Duta Besar Einar Bjornssen dari negara Skandinavia yang namanya sulit diucapkan dan terkenal karena ekspor ikan herring serta sikapnya yang dingin, tiba tepat waktu dengan mobil hitam mengkilap yang tampak tidak nyaman berada di jalanan berbatu Greendale.
+
+Walikota Bumble, seorang pria yang senyumnya tampak direkatkan secara permanen, menyambut Duta Besar dengan pidato yang terlalu panjang tentang persahabatan antar bangsa dan kualitas unggul selai prem lokal. Kemudian, tibalah momen penting: penyajian roti penyambutan. Reginald, dengan rasa bangga yang tidak pada tempatnya, mempersembahkan nampan perak berisi irisan roti gandum utuh Bu Wobbly yang hangat dan mengundang.
+
+Duta Besar Bjornssen mengambil sepotong dengan ekspresi wajah yang sulit dibaca, mirip dengan ekspresi seseorang yang baru saja diberitahu bahwa kaus kakinya tidak serasi (sebuah tragedi yang sangat dipahami Reginald, meskipun dalam konteks yang berbeda). Dia menggigitnya. Lalu dia berhenti. Matanya sedikit melebar. Dia melihat ke arah Walikota Bumble, lalu ke Reginald, lalu kembali ke roti di tangannya seolah-olah roti itu baru saja membisikkan rahasia negara yang memalukan.
+
+"Ini... gandum?" tanya Duta Besar Bjornssen, suaranya datar tapi mengandung nada getaran seismik yang samar.
+
+"Tentu saja, Yang Mulia! Gandum utuh terbaik dari Bu Wobbly!" sahut Walikota Bumble riang, tidak menyadari awan badai diplomatik yang mulai berkumpul.
+
+Duta Besar Bjornssen tidak berkata apa-apa lagi. Dia hanya meletakkan kembali potongan roti itu ke nampan dengan hati-hati, seolah-olah itu adalah artefak radioaktif. Dan kemudian, hal-hal aneh mulai terjadi. Awalnya halus. Sekretaris Duta Besar mulai mengetuk-ngetukkan kakinya dengan ritme yang aneh, mirip genderang perang yang dimainkan oleh tupai hiperaktif. Sopir Duta Besar tiba-tiba merasa perlu untuk mengasah kapak kecil yang entah dari mana muncul di tangannya (dia bersikeras itu untuk "pemeliharaan darurat").
+
+## Kekacauan Roti dan Amukan Pseudo-Norse
+
+Dalam beberapa menit, suasana di sekitar balai kota berubah. Beberapa anggota dewan kota yang sebelumnya tampak mengantuk, setelah mencicipi roti "penyambutan" yang dibagikan, mulai saling menantang adu panco di meja prasmanan. Kepala pemadam kebakaran terlihat mencoba mengenakan helm plastik Viking di atas helm pemadamnya yang asli. Bu Wobbly sendiri, sang pembuat roti, terlihat memimpin sekelompok ibu-ibu PKK dalam nyanyian yang terdengar seperti campuran lagu daerah dan ancaman untuk menjarah toko sebelah.
+
+Reginald Piffle menyaksikan kekacauan itu dengan kengerian yang membeku. Ini tidak ada dalam manual! Manual tidak menyebutkan apa pun tentang potensi perkelahian massal yang dipicu oleh karbohidrat! Dia mencoba menyalahkan musik festival yang terlalu keras, atau mungkin sosis gratis yang kualitasnya meragukan. Itu pasti bukan karena roti. Roti hanyalah roti.
+
+Namun, ketika dia melihat Duta Besar Bjornssen dengan tenang menginstruksikan ajudannya untuk "mempersiapkan longship cadangan" (meskipun Greendale berjarak ratusan mil dari laut terdekat), sebuah firasat buruk mulai merayapi tulang punggung Reginald. Dia berlari kembali ke kantornya, mengobrak-abrik tumpukan kertas dengan panik hingga akhirnya menemukan manual festival yang terkutuk itu. Jarinya yang gemetar menelusuri halaman demi halaman sampai berhenti di halaman 247, catatan kaki nomor 7b.
+
+"Roti penyambutan wajib berupa flatbrød oat keras... Kegagalan menyajikan roti yang benar dapat dianggap sebagai penghinaan ritualistik tingkat tinggi menurut interpretasi Codex Runicus Greendalensis abad ke-12 (yang keberadaannya masih diperdebatkan, tetapi untuk amannya, ikuti saja instruksi ini)... dan juga, gandum modern tertentu dari wilayah ini diketahui mengandung spora jamur Mycelium Berserkium yang sangat langka, yang pada individu dengan predisposisi genetik Norse tertentu (sekitar 0.003% populasi, tapi hei, jangan ambil risiko), dapat memicu keadaan euforia agresif sementara yang mirip dengan amukan berserker legendaris. Selamat menikmati festival!"
+
+Reginald menatap catatan kaki itu. Mycelium Berserkium? Codex Runicus Greendalensis yang diperdebatkan? Ini pasti lelucon! Tapi kemudian dia melihat ke luar jendela. Walikota Bumble sedang mencoba bernegosiasi dengan kepala perpustakaan yang kini mengacungkan penggaris kayu seperti pedang. Lelucon atau bukan, kekacauan itu nyata.
+
+Ternyata, catatan kaki itu ditambahkan bertahun-tahun yang lalu oleh pensiunan kurator museum lokal yang eksentrik, Dr. Alistair Quibble, sebagai protes diam-diam terhadap komersialisasi sejarah. Dia mengarang Codex dan jamur itu, tidak pernah membayangkan seseorang akan benar-benar menyajikan roti gandum dan kebetulan mengundang tamu kehormatan dengan alergi aneh atau kepekaan psikologis terhadap penghinaan roti gandum (atau mungkin Duta Besar hanya sangat, sangat mudah tersinggung soal roti). Kombinasi antara penghinaan yang dirasakan (berkat Codex fiktif yang entah bagaimana bocor ke kedutaan) dan mungkin efek plasebo massal (atau memang ada sesuatu yang aneh di roti Bu Wobbly), telah menciptakan badai sempurna kekacauan bertema Viking.
+
+## Pelajaran yang (Mungkin) Tidak Dipetik
+
+Kekacauan akhirnya mereda setelah beberapa jam, sebagian besar karena efek roti (atau penghinaan) mulai memudar, dan sebagian lagi karena hujan deras tiba-tiba turun, memadamkan semangat berserker semua orang. Duta Besar Bjornssen pergi dengan gerutuan samar tentang standar perhotelan yang menurun, meninggalkan Reginald untuk merenungkan reruntuhan reputasinya di antara tumpukan formulir yang kini basah kuyup.
+
+Kota Greendale tidak pernah lagi mengadakan festival bertema Viking. Manual festival direvisi secara drastis, dengan semua catatan kaki dihapus dan diganti dengan peringatan tebal berwarna merah: "JANGAN PERNAH MENGABAIKAN ROTI." Reginald Piffle, meskipun terguncang, kembali ke pekerjaannya melipat formulir. Dia sekarang melipatnya empat kali secara vertikal, hanya untuk memastikan. Karena jika ada satu hal yang dia pelajari, itu adalah bahwa dalam skema besar alam semesta yang absurd, hal-hal sepele seperti jenis roti bisa sama berbahayanya dengan invasi alien atau lubang hitam yang muncul tiba-tiba di ruang rapat. Terutama jika roti itu berasal dari Toko Roti Bu Wobbly.
+
+---
+
+**Illustration:** "A panicked, bespectacled office clerk (Reginald Piffle) stands amidst comical chaos in a town square decorated with cheap Viking banners. Around him, ordinary townspeople wearing plastic horned helmets are acting absurdly aggressive: the mayor tries to reason with a librarian wielding a ruler like a sword, ladies chant war cries while holding teacups, and a diplomat looks sternly at a half-eaten slice of modern wheat bread with utter disgust. The style should be cartoonish and reminiscent of quirky British humor."

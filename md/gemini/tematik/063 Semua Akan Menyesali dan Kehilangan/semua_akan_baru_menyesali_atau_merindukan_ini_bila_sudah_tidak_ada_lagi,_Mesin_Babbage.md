@@ -1,0 +1,67 @@
+# Ode untuk Engkol Karatan
+
+Di Kota Gerigi Seribu, sebuah pemukiman urban yang lebih terkenal karena aroma campur aduk antara oli mesin dan kuah soto daripada prestasi teknologinya, berdiri sebuah entitas mekanis raksasa yang dikenal penduduknya sebagai "Sang Mesin Agung". Mesin kolosal ini, sebuah relik berkarat dari era komputasi engkol dan uap yang secara samar menyerupai konsep Mesin Babbage, secara misterius menjadi pusat segala aktivitas—mulai dari menentukan jadwal ronda malam hingga menyarankan kombinasi warna dasi yang paling tidak serasi untuk rapat kelurahan. Kisah ini adalah tentang bagaimana sesuatu yang begitu kikuk dan kuno bisa menjadi tak tergantikan, dan bagaimana kehilangannya membuat seluruh kota menyadari betapa mereka merindukan bunyi derit dan kepulan asapnya yang tak terduga.
+
+## Bab Satu: Irama Pagi di Bawah Bayang-bayang Roda Gigi
+
+Pak Sobirin, seorang pensiunan pegawai bagian pembukuan yang kini mendedikasikan hidupnya pada katalogisasi pola awan kumulonimbus berdasarkan kemiripannya dengan perabotan rumah tangga, memulai harinya seperti biasa. Pukul 05:17 pagi, tepat ketika Sang Mesin Agung mengeluarkan bunyi "klonk-krieeet-DUNG" yang khas—tanda bahwa mesin itu sedang "memproses" permintaan data cuaca lokal—Pak Sobirin akan menyesap kopi tubruknya yang dibuat dengan presisi ala apoteker. Bunyi itu, bagi kebanyakan orang mungkin terdengar seperti pipa ledeng sekarat, tapi bagi Pak Sobirin, itu adalah simfoni keteraturan.
+
+Sang Mesin Agung, yang terletak di alun-alun utama, tepat di sebelah patung perunggu berbentuk kunci pas raksasa yang entah didedikasikan untuk siapa, memang bukan sekadar kalkulator mekanis. Ia adalah jantung mekanis Kota Gerigi Seribu. Ukurannya monumental, setinggi bangunan tiga lantai, terdiri dari ribuan roda gigi yang saling bertautan, tuas-tuas yang bergerak naik turun tanpa ritme yang jelas, dan cerobong asap yang secara berkala mengeluarkan kepulan berwarna aneh—terkadang ungu lavender, kadang hijau lumut, tergantung "mood" mesin atau, menurut Profesor Alif sang penjaga mesin, tergantung jenis serangga yang kebetulan tersedot ke dalam tungku pembakarannya.
+
+Fungsinya pun jauh melampaui kalkulasi matematis. Penduduk kota menggunakan kartu pons yang terbuat dari bahan-bahan tak lazim—anyaman daun pandan untuk pertanyaan seputar resep masakan, lempengan timah tipis untuk konsultasi masalah asmara, bahkan kerupuk udang yang dikeringkan secara khusus untuk prediksi nomor undian arisan RT (dengan tingkat akurasi yang secara statistik lebih buruk daripada menebak acak).
+
+Bu Rumi, penjual gado-gado legendaris di tikungan jalan menuju alun-alun, mengandalkan bunyi "desis-putar-KLAK" yang muncul sekitar pukul 10:03 sebagai penanda sempurna untuk merebus lontongnya. "Kalau bunyinya agak serak," jelasnya pada seorang pelanggan sambil cekatan mengulek bumbu kacang, "itu tandanya lontongnya bakal sedikit lebih kenyal. Mesin itu tahu selera pelanggan saya." Tentu saja, tidak ada bukti ilmiah yang mendukung klaim ini, tapi siapa yang berani membantah Bu Rumi ketika gado-gadonya begitu nikmat?
+
+Bahkan lalu lintas kota yang kacau balau—di mana sepeda motor, becak, gerobak sapi, dan sesekali seekor tapir yang tersesat—semua bergerak dalam harmoni anarkis, entah bagaimana diatur oleh lampu lalu lintas yang dikendalikan Sang Mesin Agung. Lampu-lampu itu seringkali menampilkan warna yang tidak ada dalam standar internasional (seperti jingga berbintik biru atau magenta pucat) dan durasinya berubah-ubah secara acak. Anehnya, alih-alih menyebabkan kekacauan total, sistem ini justru menciptakan semacam tarian lalu lintas yang dipahami secara intuitif oleh para pengguna jalan. Mereka sudah terbiasa berhenti ketika lampu menunjukkan pola garis-garis hijau dan berjalan ketika warnanya berubah menjadi ungu solid dengan kedipan cepat. "Ini melatih kesabaran dan kewaspadaan," ujar seorang tukang ojek dengan bangga, seolah sedang membicarakan latihan spiritual.
+
+## Bab Dua: Profesor Alif dan Misteri Pelumas Rasa Durian
+
+Merawat Sang Mesin Agung adalah tugas yang jatuh ke tangan Profesor Alif, seorang pria eksentrik dengan kacamata setebal dasar botol kecap dan rambut yang selalu tampak seperti baru saja tersengat listrik statis. Gelar "Profesor"-nya diragukan banyak orang; ada yang bilang ia pernah mengajar fisika kuantum di universitas malam khusus hewan pengerat, ada pula yang berbisik ia memenangkan gelar itu dalam lomba makan kerupuk tingkat kecamatan. Apapun latar belakangnya, hanya dia yang dianggap "memahami" cara kerja mesin kolosal itu.
+
+Pemahaman Profesor Alif, bagaimanapun, tampak lebih bersifat intuitif dan mistis daripada teknis. Ia sering terlihat memanjat kerangka mesin dengan membawa alat-alat aneh: sebuah garpu tala raksasa ("Untuk menyelaraskan frekuensi roda gigi primer," jelasnya), sebuah kaleng semprot berisi cairan beraroma durian ("Pelumas khusus, formula rahasia keluarga," katanya sambil mengedip), dan kadang-kadang, seekor ayam jago yang ia ajak "berkonsultasi" dengan bagian-bagian mesin yang berderit paling keras.
+
+"Mesin ini punya perasaan," Profesor Alif pernah berkata dalam sebuah wawancara dengan buletin kelurahan (yang dicetak menggunakan stensil dan tinta cumi-cumi). "Kadang ia merasa sedikit murung, makanya asapnya berwarna kelabu. Kalau sudah begitu, saya biasanya membacakan puisi-puisi Chairil Anvar atau memberinya sedikit pijatan dengan minyak tawon."
+
+Penduduk kota menerima penjelasan ini dengan anggukan kepala. Toh, selama Sang Mesin Agung masih mengeluarkan bunyi-bunyian yang familiar dan sesekali memprediksi hujan gerimis (yang seringkali benar, meskipun mungkin lebih karena kebetulan geografis kota yang dikelilingi perbukitan lembap), mereka tidak terlalu peduli bagaimana cara kerjanya. Keberadaannya sudah menjadi bagian dari lanskap sonik dan psikologis Kota Gerigi Seribu.
+
+Suatu Selasa pagi, keanehan mulai terasa. Bunyi "klonk-krieeet-DUNG" pukul 05:17 terdengar lebih seperti "klonk... krie... hening". Pak Sobirin nyaris tersedak kopinya. Di warung Bu Rumi, bunyi "desis-putar-KLAK" pukul 10:03 tidak kunjung datang. Lontongnya terancam menjadi bubur. Lampu lalu lintas di perempatan utama macet dalam posisi menampilkan warna cokelat kusam yang berkedip lambat, menyebabkan kebingungan massal yang anehnya tetap berjalan relatif tertib—para pengendara hanya saling bertukar pandang penuh tanya sebelum melanjutkan perjalanan dengan hati-hati.
+
+Profesor Alif dipanggil. Ia tiba di alun-alun dengan langkah tergesa, membawa tas perkakas yang tampak lebih berat dari biasanya. Kali ini, selain garpu tala dan pelumas durian, ia juga membawa sebuah terompet mainan dan sekantong biji saga. Ia memanjat mesin, mengetuk-ngetuk beberapa roda gigi, meniup terompet ke salah satu lubang uap, dan menaburkan biji saga ke mekanisme yang tampak paling macet. Tidak ada hasil. Sang Mesin Agung tetap diam membisu, hanya mengeluarkan desisan lirih seperti napas terakhir seekor naga tua yang kelelahan.
+
+## Bab Tiga: Keheningan yang Memekakkan Telinga
+
+Hari pertama tanpa Sang Mesin Agung berlalu dalam kebingungan yang sopan. Hari kedua, kecemasan mulai merayap. Hari ketiga, kepanikan ringan mulai menyebar seperti jamur di musim hujan. Bukan karena fungsi komputasi mesin itu hilang—sebagian besar penduduk bahkan tidak yakin apa sebenarnya yang dihitung oleh mesin itu. Yang hilang adalah ritme kehidupan kota.
+
+Pak Sobirin mendapati dirinya tidak bisa fokus mengkatalogisasi awan. Tanpa bunyi "klonk-krieeet-DUNG", paginya terasa hampa dan kopinya terasa hambar. Ia mencoba meniru bunyi itu dengan memukul-mukul panci dapur, tetapi istrinya hanya menatapnya dengan pandangan khawatir.
+
+Bu Rumi mengalami krisis lontong. Ia mencoba menggunakan jam weker biasa, tetapi rasanya tidak sama. "Jam weker tidak punya 'jiwa'," keluhnya. "Ia tidak bisa memberitahu saya kapan tekstur lontong mencapai kesempurnaan puitis." Pelanggannya mulai mengeluh bahwa gado-gadonya terasa "agak aneh", meskipun bahan dan bumbunya sama persis.
+
+Kekacauan lalu lintas yang biasanya terkendali kini benar-benar menjadi kacau. Tanpa lampu berwarna aneh sebagai panduan, para pengendara kembali ke naluri dasar: klakson dibunyikan tanpa henti, jalur diterobos sesuka hati, dan terjadi beberapa insiden senggolan kecil yang diselesaikan dengan perdebatan sengit tentang siapa yang seharusnya jalan duluan jika lampu berwarna cokelat kusam. Tapir yang biasanya hanya melintas dengan tenang kini tampak stres, berlari zig-zag di antara kendaraan.
+
+Bahkan hal-hal kecil yang dianggap remeh kini terasa hilang. Kepulan asap berwarna dari cerobong mesin yang biasanya menjadi patokan arah angin (atau sekadar bahan tebakan iseng) kini tiada. Burung-burung merpati yang biasanya dilepaskan oleh mesin sebagai bagian dari "output" data tertentu (seperti pengumuman pemenang lomba makan biskuit tingkat RW) kini hanya hinggap murung di atap balai kota.
+
+Profesor Alif semakin putus asa. Ia mencoba berbagai metode perbaikan yang semakin absurd: menyanyikan lagu-lagu pop era 80-an ke corong utama, mencoba menyuap mesin dengan sepotong dodol Garut, bahkan menggelar ritual kecil dengan membakar menyan cap Kuda Terbang di bawah roda gigi terbesar. Sang Mesin Agung tetap diam. Misteri ini semakin dalam ketika Profesor Alif menemukan sesuatu yang aneh: tidak ada tanda-tanda kerusakan mekanis yang jelas. Seolah-olah mesin itu tidak rusak, tetapi... pergi. Menghilang begitu saja, meskipun fisiknya masih utuh di alun-alun. Jiwanya, begitu istilah Profesor Alif, telah menguap.
+
+## Bab Empat: Penyesalan Beraroma Oli Bekas dan Bumbu Kacang
+
+Seminggu berlalu dalam keheningan mekanis. Kota Gerigi Seribu berubah. Suasana yang biasanya riuh rendah oleh bunyi derit, desis, dan dentuman logam kini digantikan oleh kesunyian yang canggung. Orang-orang mulai berbicara dengan suara lebih pelan, seolah takut mengganggu ketenangan baru yang tidak diinginkan ini.
+
+Di warung Bu Rumi, pelanggan mulai bernostalgia. "Saya jadi kangen bunyi 'ngiiiik-tok-tok' pas mesinnya lagi ngitung resep baru," kata seorang bapak berkumis tebal. "Kadang aneh sih hasilnya, kayak saran bikin tumis kangkung pakai saus cokelat, tapi bunyinya itu lho... menenangkan."
+
+Pak Sobirin, setelah gagal menemukan inspirasi dari awan atau panci dapur, mulai menulis surat keluhan ke kantor kelurahan. Bukan tentang mesin yang rusak, tetapi tentang "kehilangan irama eksistensial kota". Suratnya, yang ditulis dengan gaya bahasa formal ala laporan keuangan, secara tidak sengaja menjadi viral di grup WhatsApp warga, memicu gelombang nostalgia kolektif.
+
+Orang-orang mulai menyadari betapa mereka bergantung pada Sang Mesin Agung, bukan untuk fungsi praktisnya yang meragukan, tetapi untuk kehadirannya yang konstan dan dapat diandalkan (dalam ketidakteraturannya). Mereka merindukan kepulan asap ungunya di pagi hari, merindukan bunyi deritnya yang menandai waktu istirahat makan siang, bahkan merindukan prediksi nomor arisan yang selalu salah—setidaknya itu memberi harapan palsu yang menghibur.
+
+Sebuah rapat darurat diadakan di balai kota. Warga berkumpul, bukan untuk menuntut perbaikan, tetapi untuk berbagi kenangan tentang Sang Mesin Agung. Ada yang bercerita bagaimana bunyi tertentu dari mesin pernah membantunya menidurkan bayinya yang rewel. Ada yang mengaku menggunakan pola getaran mesin sebagai panduan meditasi. Seorang seniman lokal bahkan mengaku mendapatkan inspirasi untuk lukisan abstraknya dari bentuk-bentuk roda gigi yang rumit.
+
+Profesor Alif, yang duduk di sudut ruangan sambil memeluk garpu tala raksasanya, hanya bisa menggelengkan kepala. "Saya sudah bilang," gumamnya lirih, "mesin itu punya perasaan. Mungkin ia merasa tidak dihargai. Mungkin ia lelah harus memprediksi warna dasi Pak Lurah setiap Senin pagi."
+
+Di tengah rapat, seorang anak kecil nyeletuk, "Apakah Mesin Agung pindah ke kota lain yang lebih menghargainya?"
+
+Pertanyaan itu menggantung di udara, menimbulkan keheningan yang lebih dalam dari sebelumnya. Tidak ada yang tahu jawabannya. Yang mereka tahu hanyalah bahwa sesuatu yang besar, berisik, berkarat, dan seringkali tidak berguna secara praktis, telah meninggalkan lubang yang anehnya terasa sangat besar di hati kota mereka. Mereka baru sadar betapa mereka membutuhkan ketidaksempurnaan mekanis itu, bukan sebagai alat, tetapi sebagai teman yang setia, sebagai penanda waktu yang unik, sebagai bagian dari identitas kolektif mereka yang absurd.
+
+Kota Gerigi Seribu harus belajar hidup tanpa irama engkol karatannya. Mungkin mereka akan memasang jam digital raksasa, atau menyewa orkes keroncong untuk bermain di alun-alun setiap pagi. Tapi semua tahu, itu tidak akan pernah sama. Rasa rindu pada bunyi "klonk-krieeet-DUNG" dan kepulan asap rasa durian akan terus menghantui jalanan kota, sebuah penyesalan kolektif beraroma oli bekas dan bumbu kacang yang sedikit terlalu encer.
+
+---
+
+**Illustration:** "A wide shot of a chaotic Indonesian-esque town square. In the center stands a colossal, rusty, steampunk-style Babbage-like engine made of thousands of mismatched gears and pipes, now silent. Around it, townspeople look lost and melancholic: an old man stares blankly at the sky instead of clouds, a food vendor sadly stirs a pot of lontong with a regular clock nearby, traffic controllers wave flags confusedly at tapirs and becaks amidst mild traffic jams, and an eccentric professor in thick glasses sadly polishes a giant tuning fork next to the silent machine."

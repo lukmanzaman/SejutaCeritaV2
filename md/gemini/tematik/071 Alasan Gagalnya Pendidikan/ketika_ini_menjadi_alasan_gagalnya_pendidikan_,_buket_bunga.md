@@ -1,0 +1,47 @@
+# Kegagalan Sistemik Beraroma Krisan
+
+## Prolog dan Aroma Pertanda Buruk
+
+Akademi Pencerahan Budi Pekerti Unggul (APBPU), sebuah institusi yang namanya terdengar jauh lebih megah daripada koridornya yang berbau campuran kapur barus dan keputusasaan siswa tingkat akhir, sedang berada di ambang sebuah peristiwa penting. Bukan, bukan penemuan metode pengajaran revolusioner atau terobosan ilmiah yang akan mengubah wajah peradaban. Peristiwa penting itu adalah pensiunnya Bapak Kepala Sekolah, Drs. Raden Mas Adipati Kertonegoro Wibisono yang ke-Tujuh Belas (orang tuanya rupanya sangat menyukai gelar dan angka), atau yang lebih sering disapa Pak Bejo demi efisiensi pita suara.
+
+Selama tiga dekade, Pak Bejo telah memimpin APBPU dengan kebijakan yang bisa diringkas sebagai "Jangan Goyang Perahunya, Mungkin Ada yang Sedang Tidur Nyenyak di Dalamnya". Pendekatan ini menghasilkan tingkat kelulusan yang stabil, dalam artian stabil di angka yang membuat komite akreditasi mengernyitkan dahi setiap lima tahun sekali, tetapi tidak cukup rendah untuk benar-benar melakukan sesuatu.
+
+Sebagai puncak acara pelepasan Pak Bejo, panitia—yang terdiri dari guru-guru yang lebih sibuk memikirkan cicilan panci terbaru daripada nasib pendidikan—memutuskan sebuah gestur monumental: sebuah buket bunga raksasa. Bukan sembarang buket, tapi sebuah mahakarya florikultura yang dirancang untuk menyampaikan pesan "Terima kasih atas pengabdian Anda, dan tolong jangan kembali lagi kecuali membawa oleh-oleh". Buket ini terdiri dari lili casablanca (melambangkan kemewahan yang tak terjangkau anggaran sekolah), mawar merah marun (mewakili semangat yang hampir padam), anyelir putih (simbol duka cita… eh, maksudnya kepolosan), dan sebagai pusat perhatian, krisan kuning cerah dalam jumlah yang mencurigakan. Harganya? Cukup untuk mendanai departemen sains selama tiga bulan, atau membeli satu mesin fotokopi baru yang tidak akan rusak setelah dua minggu. Keputusan diambil, tentu saja, untuk bunga. Prioritas.
+
+## Intervensi Tak Terduga dari Divisi Logistik Pangan
+
+Namun, seperti halnya semua rencana besar yang melibatkan birokrasi dan bunga mahal di APBPU, ada faktor X yang tidak diperhitungkan. Faktor X ini bernama Ibu Surtini, kepala bagian dapur merangkap petugas kebersihan paruh waktu dan pemegang rekor dunia tidak resmi untuk tatapan paling menghakimi terhadap sisa makanan siswa. Ibu Surtini memiliki dua keyakinan kuat: pertama, pemborosan adalah dosa setingkat mencoba merebus kembali air teh celup bekas; kedua, bunga adalah pemborosan paling puncak karena tidak bisa dimakan (setidaknya, sebagian besar tidak bisa, dan beliau pernah mencoba).
+
+Ketika buket raksasa itu tiba, dengan kemegahan yang nyaris menutupi sinar matahari di lobi utama, Ibu Surtini sedang dalam misi rutinnya untuk mengosongkan tempat sampah yang secara misterius selalu penuh dengan bungkus permen impor padahal kantin hanya menjual keripik singkong. Melihat komposisi floral yang harganya bisa membeli berton-ton beras itu, sekring logika Ibu Surtini putus. Dengan kecepatan dan kelincahan yang mengejutkan untuk seseorang yang sebagian besar dietnya terdiri dari nasi sisa kemarin, beliau mencegat kurir bunga itu.
+
+"Ini mau ditaruh mana, Mas?" tanya Ibu Surtini, suaranya setajam sutil gosong andalannya.  
+"Di panggung aula, Bu. Buat acara Pak Bejo," jawab kurir muda itu, sedikit gentar oleh aura Ibu Surtini yang terasa seperti campuran pemutih dan dendam kesumat.  
+"Oh, panggung. Biar saya saja yang antar. Berat itu, kasihan sampeyan," kata Ibu Surtini dengan senyum yang tidak mencapai matanya. Beliau kemudian mengambil alih troli berisi buket itu, mendorongnya bukan ke arah aula, melainkan ke gudang penyimpanan bahan kimia pembersih lantai di belakang dapur.
+
+Di sanalah, di bawah temaram lampu neon yang berkedip-kedip, Ibu Surtini melakukan apa yang dianggapnya sebagai "optimalisasi sumber daya". Vas kristal imitasi bawaan buket itu ditepikan. Sebagai gantinya, beliau menggunakan ember plastik bekas wadah pel-an super kuat, yang dindingnya masih menyisakan residu cairan pembersih beraroma lemon menusuk hidung. Air? Tentu tidak. Ibu Surtini mengisi ember itu dengan campuran air keran, sisa larutan desinfektan karbol wangi pinus dari pembersihan toilet kemarin, dan sedikit cairan pemoles furnitur untuk efek kilau ekstra. "Biar awet," gumamnya puas, "dan tidak ada serangga berani dekat-dekat." Dengan hati-hati, beliau menata kembali bunga-bunga itu ke dalam ember kimiawinya, lalu dengan sigap mendorongnya ke tengah panggung aula, tepat di sebelah podium kehormatan.
+
+## Hari H: Kejatuhan yang Disebabkan Krisan
+
+Hari perpisahan Pak Bejo tiba. Aula dipenuhi oleh siswa yang pura-pura sedih, guru yang pura-pura khidmat, dan beberapa pejabat dinas pendidikan yang jelas-jelas hanya menunggu sesi makan siang gratis. Udara terasa pengap, sedikit beraroma lemon industri dan pinus, tapi semua orang menganggap itu hanya bau khas gedung tua APBPU. Buket bunga dalam ember plastik itu berdiri gagah di samping podium, memancarkan aura toksik yang samar namun gigih.
+
+Pak Bejo memulai pidato perpisahannya. Sebuah pidato panjang, bertele-tele, penuh klise, dan sesekali diselingi batuk kering yang mungkin disebabkan oleh tiga dekade menghirup debu kapur atau mungkin karena uap kimia dari ember di sebelahnya. Beliau berbicara tentang kenangan, tentang masa depan, tentang pentingnya integritas, dan di suatu titik mulai melantur tentang resep gulai kambing favoritnya.
+
+Tepat ketika Pak Bejo mencapai puncak narasinya tentang bagaimana pendidikan adalah kunci (meskipun beliau lupa kunci ke mana), sesuatu yang aneh terjadi. Lantai panggung di sekitar ember bunga mulai mengeluarkan bunyi berderit yang tidak wajar. Bukan derit kayu tua biasa, tapi derit kayu yang sedang mengalami krisis identitas struktural yang serius. Beberapa kelopak krisan, yang tampaknya paling tidak tahan terhadap koktail kimia Ibu Surtini, mulai meluruh dengan cara yang dramatis, seolah menyerah pada kehidupan.
+
+Kemudian, dengan suara 'KRAK!' yang diikuti oleh desahan kolektif seisi aula, papan kayu tempat podium Pak Bejo berpijak ambles sekitar lima sentimeter. Pak Bejo, yang keseimbangannya sudah tidak sebaik tiga dekade lalu, terhuyung. Pidatonya berhenti mendadak. Ember berisi bunga kimia itu bergoyang, menumpahkan sebagian isinya ke lantai panggung yang kini tampak melepuh.
+
+Kepala teknisi sekolah, Pak Udin, yang biasanya hanya terlihat saat memperbaiki proyektor yang mogok, bergegas naik ke panggung. Setelah inspeksi singkat yang melibatkan ketukan jari dan gumaman khawatir, beliau mengumumkan diagnosisnya dengan suara lantang melalui mikrofon yang masih menyala: "Struktur penyangga utama panggung korosi parah, Pak! Kayaknya kena cairan kimia kuat. Ini nggak aman!"
+
+Panik menyebar lebih cepat daripada gosip terbaru di ruang guru. Acara dibubarkan seketika. Ujian akhir semester yang seharusnya dimulai minggu depan ditunda tanpa batas waktu karena aula—satu-satunya ruangan cukup besar untuk menampung semua siswa—dinyatakan tidak layak pakai. Investigasi darurat diluncurkan. Awalnya, kecurigaan jatuh pada rayap super atau sabotase dari sekolah saingan.
+
+Namun, jejak kimia yang tertinggal mengarah pada satu sumber: ember plastik berisi bunga layu yang kini tampak sangat bersalah di tengah panggung yang reyot. Dan dari sana, hanya butuh satu kesaksian dari kurir bunga yang trauma dan pengakuan datar dari Ibu Surtini ("Saya hanya ingin bunganya awet dan berguna, salah? Lagipula, pembersih itu diskon besar kemarin."), untuk menyimpulkan penyebab tunggal dari bencana pendidikan ini.
+
+## Epilog: Pelajaran yang (Tidak) Diambil
+
+Pensiun Pak Bejo menjadi legenda, bukan karena pidatonya, tetapi karena insiden "Panggung Ambles Beraroma Lemon". Aula membutuhkan renovasi besar-besaran yang memakan seluruh anggaran tak terduga sekolah untuk dua tahun ke depan. Ujian akhir ditunda begitu lama sehingga beberapa siswa lupa materi pelajaran dan memutuskan untuk mengejar karir di bidang lain, seperti menjadi influencer mukbang atau peternak jangkrik profesional. APBPU terpaksa menggunakan ruang kelas sempit dan laboratorium biologi (yang masih berbau formalin) sebagai ruang ujian darurat, menyebabkan tingkat stres dan kegagalan meroket.
+
+Secara teknis, pendidikan di APBPU memang gagal total tahun itu. Dan semua karena sebuah buket bunga, atau lebih tepatnya, interpretasi radikal Ibu Surtini tentang pengawetan floral dan manajemen anggaran. Pak Bejo akhirnya pensiun dengan tenang di rumah, merawat kebun kecilnya, dan bersumpah tidak akan pernah lagi menerima bunga dalam wadah apapun selain pot tanah liat tradisional. Ibu Surtini? Beliau dipindahkan ke bagian pemeliharaan gedung, di mana pengetahuannya tentang bahan kimia kuat secara mengejutkan sangat dihargai. Sebuah plakat peringatan kecil dipasang di aula baru, bertuliskan: "Kenanglah Hari Krisan Maut. Utamakan Ventilasi." Pelajaran yang diambil? Mungkin lain kali, cukup berikan voucher belanja saja. Jauh lebih aman dan bisa dimakan.
+
+---
+
+**Illustration:** "A slightly dilapidated school hall stage collapsing dramatically under the weight of an overly large bouquet of chrysanthemums placed in a bright blue plastic cleaning bucket. The elderly headmaster is mid-speech at the podium, looking startled as the floor gives way beneath him. In the background, a stern-looking lunch lady in an apron watches with unnerving calmness, holding a bottle of industrial floor cleaner. The style should be comical and exaggerated, reminiscent of chaotic cartoons."

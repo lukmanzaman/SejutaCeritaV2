@@ -1,0 +1,47 @@
+# Mengapa Angsa Tak Pernah Memakai Kaus Kaki
+
+## Prolog yang Sebaiknya Dilewatkan Saja
+
+Di kota metropolis yang hiruk pikuk bernama Megapolitan Jaya Sentosa Abadi (nama yang dipilih oleh komite yang anggotanya dibayar per jam dan punya banyak waktu luang), ada beberapa masalah yang, menurut standar kosmik, mungkin tidak terlalu signifikan. Namun, bagi penduduknya, masalah-masalah ini terasa seperti gajah yang mencoba menari balet di atas roti panggang mentega Anda saat sarapan. Pertama, ada masalah kemacetan lalu lintas yang begitu parah, sehingga beberapa pengemudi dilaporkan telah menyelesaikan gelar sarjana online mereka sepenuhnya saat terjebak di persimpangan jalan utama. Kedua, polusi udara telah mencapai tingkat di mana burung-burung mulai mempertimbangkan untuk memakai masker N95 mini, jika saja mereka bisa menemukan ukuran yang pas. Ketiga, dan mungkin yang paling menjengkelkan bagi para pecinta hewan eksotis, adalah larangan ketat memelihara wombat di apartemen studio, sebuah peraturan yang dianggap sebagai puncak tirani birokrasi oleh komunitas pecinta wombat lokal (yang anggotanya berjumlah tujuh orang dan seekor wombat bernama Wombat).
+
+Pemerintah kota, dalam kebijaksanaannya yang seringkali membingungkan, memutuskan bahwa solusi untuk semua ini (kecuali mungkin masalah wombat, yang mereka anggap sebagai "isu minoritas berbulu") adalah dengan menggali. Bukan hanya menggali lubang biasa, tetapi menggali ke bawah. Sangat, sangat ke bawah.
+
+## Solusi Vertikal untuk Masalah Horizontal
+
+Maka lahirlah Proyek Bumi Berbisik, sebuah inisiatif ambisius untuk membangun kota kembaran persis di bawah Megapolitan Jaya Sentosa Abadi. Namanya adalah Subterrania Harmoni Sejahtera, atau disingkat SHS (yang secara kebetulan juga merupakan singkatan dari "Sindrom Hidung Sumbat," sebuah kondisi yang umum dialami penduduk baru karena sistem ventilasi awal yang agak eksperimental).
+
+Pengumuman ini disambut dengan reaksi beragam. Ada yang antusias, membayangkan kehidupan bebas macet dengan akses 24 jam ke mesin penjual otomatis yang menyediakan semua jenis keripik kentang. Ada pula yang skeptis, seperti Barnaby Botol, seorang akuntan paruh baya yang kekhawatiran utamanya adalah apakah sinyal Wi-Fi bisa menembus lapisan tanah setebal itu. "Bagaimana saya bisa streaming pertandingan kriket capung internasional?" keluhnya pada siapa saja yang mau (atau terpaksa) mendengarkan.
+
+Namun, pemerintah dengan cerdiknya menawarkan insentif yang sulit ditolak: setiap warga yang pindah ke SHS akan menerima pasokan keju cheddar gratis seumur hidup. Strategi ini, yang dikenal sebagai "Operasi Keju Menggoda," terbukti sangat efektif. Dalam beberapa bulan, sebagian besar populasi Megapolitan Jaya Sentosa Abadi telah bermigrasi ke bawah tanah, meninggalkan permukaan kota menjadi tempat yang anehnya tenang, hanya dihuni oleh beberapa pensiunan keras kepala, tujuh anggota komunitas pecinta wombat, dan Wombat itu sendiri.
+
+## Kehidupan di Bawah Cahaya Neon
+
+Kehidupan di SHS, harus diakui, cukup unik. Langit-langit gua raksasa tempat kota itu dibangun dilapisi dengan panel LED yang meniru siklus siang-malam. Namun, kadang-kadang sistemnya mengalami gangguan kecil, menyebabkan matahari terbenam berwarna hijau neon atau menampilkan iklan obat sakit kepala selama lima menit tepat di tengah "siang bolong". Transportasi publik mengandalkan jaringan tabung pneumatik super cepat yang, pada prinsipnya, brilian. Dalam praktiknya, kadang-kadang terjadi kesalahan routing kecil, sehingga seorang eksekutif yang bertujuan ke rapat dewan direksi malah berakhir di pusat daur ulang kaus kaki bekas.
+
+Udara di SHS disaring dan didaur ulang melalui sistem kompleks yang melibatkan lumut bioluminesen dan filter karbon raksasa. Hasilnya adalah udara yang secara teknis bersih, tetapi memiliki aroma samar seperti perpustakaan tua yang baru saja disemprot pengharum ruangan rasa pinus. Anehnya, masalah polusi memang teratasi. Kemacetan juga lenyap, digantikan oleh antrean panjang di depan tabung pneumatik pada jam sibuk. Dan harga properti? Yah, karena semuanya dimiliki pemerintah dan disewakan dengan sistem lotere yang rumit melibatkan tebak jumlah kacang jeli dalam toples raksasa, pasar properti menjadi sangat stabil, meskipun agak membingungkan.
+
+Barnaby Botol, yang akhirnya tergoda oleh janji keju cheddar, menemukan bahwa sinyal Wi-Fi di SHS ternyata luar biasa cepat, mungkin karena lebih dekat dengan inti bumi atau sesuatu yang sama tidak masuk akalnya. Dia bahkan bisa menonton siaran ulang final kriket capung tahun 1987 dalam definisi ultra-tinggi. Masalahnya terpecahkan.
+
+## Bisikan di Pipa Pembuangan
+
+Namun, Barnaby, yang sifat alaminya curiga seperti kucing yang melihat mentimun, mulai memperhatikan hal-hal kecil yang ganjil. Misalnya, mengapa ada begitu banyak pipa berdiameter besar yang tampaknya tidak terhubung ke mana pun, tersembunyi di sudut-sudut gelap stasiun tabung? Dan mengapa petugas pemeliharaan rutin selalu membawa perangkat aneh yang berbunyi 'ping' setiap kali mereka melewati area tertentu, terutama di dekat ventilasi udara utama? Lalu ada peraturan nomor 347B ayat 12: "Dilarang keras memelihara hewan pengerat dengan panjang total (termasuk ekor) melebihi 15 sentimeter." Kenapa begitu spesifik?
+
+Didorong oleh rasa ingin tahu (dan kebosanan karena sudah menonton semua pertandingan kriket capung yang pernah direkam), Barnaby memutuskan untuk melakukan investigasi kecil-kecilan. Dia mulai mengikuti seorang petugas pemeliharaan bernama Guntur (nama yang ironis mengingat dia bekerja di bawah tanah) selama jam istirahat makan siangnya. Guntur selalu makan bekal roti lapis yang sama persis setiap hari (roti gandum, selai stroberi, tanpa pinggiran) dan membaca novel roman picisan dengan sampul bergambar pria berotot memeluk wanita di padang bunga matahari. Tidak ada yang mencurigakan di sana.
+
+Kecurigaan Barnaby memuncak ketika dia tanpa sengaja menemukan sebuah memo internal yang terjatuh di dekat tempat sampah daur ulang keju (ya, mereka mendaur ulang keju di SHS). Memo itu ditujukan kepada "Departemen Pengendalian Fauna Subterrania Tak Diundang" dan isinya sangat membingungkan: "PERHATIAN: Aktivitas seismik ringan terdeteksi di Sektor Gamma-7. Tingkatkan frekuensi sonik modulator Pipa Gema menjadi 7.8 Hz. Pastikan pasokan garam industri mencukupi. Hindari kontak visual."
+
+## Kebenaran yang Licin dan Berlendir
+
+Barnaby, dengan memo kusut di tangannya, merasa seperti baru saja menemukan potongan puzzle yang tidak sesuai dengan gambar di kotaknya. Fauna Subterrania Tak Diundang? Pipa Gema? Garam industri? Dia memutuskan untuk menyelidiki Pipa Gema di Sektor Gamma-7, sebuah area yang dikenal sebagai tempat paling membosankan di seluruh SHS, hanya berisi gudang penyimpanan formulir pajak tahun lalu.
+
+Di sanalah, di balik tumpukan formulir PPh 21 yang menjulang, dia menemukan sebuah pintu baja tersembunyi. Dengan sedikit keberanian (dan banyak bantuan dari kartu akses Guntur yang tertinggal di kantin), dia berhasil membukanya. Di dalamnya bukan ruang kontrol canggih, melainkan sebuah ruangan observasi kecil yang menghadap ke sebuah gua alami yang sangat besar, diterangi cahaya redup. Dan di lantai gua itu... bergerak. Sesuatu yang besar, abu-abu, dan berkilauan karena lendir.
+
+Ternyata, alasan sebenarnya pemerintah membangun SHS bukanlah untuk mengatasi macet, polusi, atau bahkan larangan wombat yang kejam itu. Alasan sebenarnya adalah **Gastropoda Gigantus Terranovus** , atau yang lebih dikenal oleh segelintir ahli biologi bawah tanah sebagai Siput Raksasa Penggila Beton. Makhluk-makhluk ini, yang muncul dari rekahan tektonik setiap beberapa dekade sekali, memiliki ketertarikan yang tak bisa dijelaskan pada beton bertulang yang digunakan di bangunan permukaan. Invasi terakhir hampir meruntuhkan Balai Kota Megapolitan Jaya Sentosa Abadi.
+
+Kota bawah tanah adalah solusi brilian (atau gila): pindahkan semua orang ke bawah, jauh dari jalur migrasi siput. Pipa-pipa raksasa itu? Bukan saluran pembuangan atau kabel serat optik. Itu adalah bagian dari jaringan sonik frekuensi rendah yang dirancang untuk mengusir siput-siput itu, semacam pagar anjing tak terlihat versi moluska raksasa. Garam industri? Untuk membuat perimeter pertahanan terakhir, karena rupanya siput raksasa sama tidak sukanya pada garam seperti sepupu kecil mereka di kebun. Dan peraturan hewan pengerat? Ternyata, Gastropoda Gigantus Terranovus sangat alergi terhadap feromon tikus got berukuran sedang.
+
+Barnaby berdiri terpaku di jendela observasi, menyaksikan makhluk-makhluk itu bergerak lamban di bawah. Semua masalah permukaan – kemacetan, polusi, harga properti – memang terselesaikan dengan adanya SHS. Tapi itu semua hanyalah efek samping yang menyenangkan dari upaya putus asa untuk menghindari kota mereka dimakan oleh siput raksasa. Dia tiba-tiba teringat pertandingan kriket capung yang belum selesai dia tonton. Entah kenapa, itu terasa jauh lebih penting sekarang. Mungkin dia akan memesan keju cheddar ekstra malam ini.
+
+---
+
+**Illustration:** "An absurdly normal underground city scene with people commuting via pneumatic tubes and relaxing under artificial sunlight panels, but in the background, visible through a large observation window labeled 'Sector Gamma-7 Observation Deck', giant, slimy, snail-like creatures are slowly moving across a cavern floor. One resident, resembling a middle-aged accountant (Barnaby), stares in disbelief at the creatures while holding a half-eaten cheese sandwich."

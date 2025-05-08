@@ -1,0 +1,49 @@
+# Dekrit Kaus Kaki Menuju Ketertiban Nasional
+
+## Hari Ketika Sepasang Menjadi Ilegal
+
+Semua bermula pada hari Selasa yang biasa-biasa saja, jenis Selasa yang biasanya hanya diisi dengan keluhan tentang Senin yang baru saja berlalu dan antisipasi samar terhadap akhir pekan yang masih jauh. Namun, Selasa ini berbeda. Selasa ini adalah hari ketika Pemerintah Republik Antah Berantah, melalui Kementerian Ketertiban Umum dan Harmoni Busana (disingkat Kemenkuharbus, karena akronim panjang lebih terdengar resmi), mengeluarkan Dekrit 743-Gamma. Dekrit ini, yang dicetak pada kertas berwarna krem pucat yang anehnya menenangkan, melarang keras satu hal: pemakaian kaus kaki dengan warna berbeda secara bersamaan pada sepasang kaki yang sama milik satu individu.
+
+Alasan resmi yang diberikan, seperti yang dijelaskan dalam lampiran setebal dua belas halaman (lengkap dengan diagram kaki dan spektrum warna yang membingungkan), adalah untuk "Mempromosikan Persatuan Nasional Melalui Keseragaman Podiatrik" dan, yang lebih mengkhawatirkan, untuk "Mencegah Kecenderungan Anarkis Subliminal yang Ditimbulkan oleh Disparitas Warna Ekstremitas Bawah." Tak seorang pun yang benar-benar mengerti apa artinya itu, tetapi kedengarannya cukup penting dan sedikit menakutkan, seperti istilah yang mungkin Anda dengar sebelum diminta mengisi formulir rangkap tiga.
+
+## Kebingungan Massal dan Munculnya Direktorat Baru
+
+Reaksi awal publik berkisar dari ketidakpercayaan yang geli hingga kejengkelan ringan. Orang-orang memeriksa kaki mereka sendiri di bawah meja kantor, di halte bus, dan di tengah antrean pasar swalayan. "Tunggu, jadi kalau yang satu biru dongker dan yang satu lagi hitam pekat... itu ilegal sekarang?" tanya seorang pria paruh baya kepada istrinya, yang hanya bisa mengangkat bahu sambil sibuk memilah kaus kaki anaknya yang baru dicuci.
+
+Media, tentu saja, berpesta pora. Tajuk berita utama bersaing dalam absurditas: "PERANG KAUS KAKI: BANGSA TERBELAH OLEH WARNA!" atau "KEMENKUHARBUS: KAKI KANAN TAK BOLEH TAHU APA YANG DIPAKAI KAKI KIRI (JIKA WARNANYA BEDA)!" Para pakar politik diundang ke acara bincang-bincang televisi untuk membahas implikasi geopolitik dari kaus kaki belang. Seorang analis bahkan dengan serius menyatakan bahwa ini adalah langkah pertama menuju pelarangan sandal jepit di acara kenegaraan.
+
+Untuk menegakkan dekrit baru yang monumental ini, pemerintah dengan sigap membentuk badan baru: Direktorat Kepatuhan Kaus Kaki (DKK). DKK dengan cepat merekrut ribuan birokrat tingkat menengah yang antusias, banyak di antaranya sebelumnya bekerja di departemen yang menangani hal-hal sama pentingnya seperti standarisasi ukuran lubang kancing atau regulasi sudut kemiringan sandaran kursi kantor. Petugas DKK, yang dapat dikenali dari seragam abu-abu mereka yang membosankan dan tatapan mata penuh perhitungan, dibekali dengan alat-alat canggih seperti kartu sampel warna Pantone® edisi kaki, penggaris fleksibel untuk mengukur panjang serat kaus kaki, dan formulir denda multi-salinan.
+
+Agnes Periwinkle adalah salah satu rekrutan awal DKK. Sebelumnya bertugas di Sub-Direktorat Penyelarasan Pola Taplak Meja, Agnes melihat peran barunya sebagai panggilan suci. "Ini bukan sekadar kaus kaki," katanya dengan sungguh-sungguh kepada siapa saja yang mau (atau terpaksa) mendengarkan, "Ini tentang tatanan. Ini tentang memastikan bahwa setiap langkah yang diambil warga negara ini adalah langkah menuju harmoni visual." Dia sering terlihat berpatroli di taman kota, mengintip ke bawah celana panjang orang-orang yang tidak menaruh curiga dengan kartu warnanya teracung.
+
+## Eskalasi Kekacauan Podiatrik
+
+Apa yang dimulai sebagai peraturan aneh dengan cepat berubah menjadi krisis nasional. Hari mencuci baju, yang sebelumnya hanya merupakan tugas domestik yang membosankan, kini menjadi sumber kecemasan eksistensial. Fenomena "Kaus Kaki Yatim Piatu" – kaus kaki tunggal yang pasangannya hilang secara misterius di antara mesin cuci dan jemuran – mencapai proporsi epidemi. Orang-orang menimbun kaus kaki berwarna netral (hitam, putih, abu-abu) karena takut kehabisan pasangan yang cocok.
+
+Pasar gelap untuk kaus kaki tunggal berkembang pesat di gang-gang belakang dan forum internet tersembunyi. Sandi rahasia seperti "Butuh teman untuk si biru sebelah kiri" atau "Jual cepat: kaus kaki polkadot merah ukuran 42, kondisi 90%, tanpa pasangan" menjadi umum. Harga satu kaus kaki bermotif langka bisa melampaui harga makan malam untuk dua orang.
+
+Dalam upaya putus asa untuk mematuhi hukum, beberapa warga mulai memakai dua kaus kaki kiri atau dua kaus kaki kanan dengan warna yang sama. Hal ini, tentu saja, menyebabkan masalah baru: gelombang keluhan tentang nyeri punggung, ketidakseimbangan postur, dan peningkatan tajam kunjungan ke ahli kiropraktik. Industri sepatu ortopedi mengalami lonjakan permintaan yang tak terduga.
+
+Protes mulai meletus. Kelompok-kelompok warga yang marah berbaris di depan gedung Kemenkuharbus, membawa spanduk-spanduk buatan sendiri yang menampilkan slogan-slogan seperti: "KAKIKU, PILIHAN WARNA KAUS KAKIKU!", "BERI AKU KEBEBASAN ATAU BERI AKU ARGYLE YANG SERASI!", dan yang lebih puitis, "JANGAN BIARKAN KESERAGAMAN MEMBUNGKAM JIWA KAKI KAMI!" Beberapa demonstran melemparkan kaus kaki tunggal ke arah gedung sebagai simbol perlawanan.
+
+Politik nasional menjadi semakin kacau. Partai-partai oposisi, yang mencium adanya peluang, mengutuk dekrit tersebut sebagai "tirani tekstil" dan "serangan terhadap kebebasan berekspresi ekstremitas bawah". Menteri Prawoto, pejabat malang yang menandatangani Dekrit 743-Gamma, menjadi bulan-bulanan publik. Konferensi persnya menjadi tontonan yang menyedihkan, di mana ia mencoba menjelaskan logika di balik larangan tersebut ("Keseragaman warna kaus kaki terbukti secara ilmiah meningkatkan moral nasional sebesar 0,03%!") sambil sesekali mengelak dari lemparan sepatu atau, ironisnya, kaus kaki belang.
+
+## Tirai Tersingkap (Sedikit)
+
+Di tengah hiruk-pikuk kaus kaki, beberapa pengamat yang lebih jeli mulai bertanya-tanya. Mengapa pemerintah begitu peduli dengan kaus kaki? Apakah benar ini semua hanya tentang harmoni visual dan pencegahan anarki subliminal? Teori konspirasi bermunculan seperti jamur di musim hujan. Ada yang bilang ini adalah pengalihan isu dari skandal korupsi besar yang melibatkan impor keju ilegal. Ada yang berbisik bahwa Menteri Prawoto kalah taruhan dalam permainan kartu tingkat tinggi.
+
+Bambang Sutjipto, seorang akuntan biasa yang secara kebetulan memiliki koleksi kaus kaki tunggal terbanyak per kapita di negaranya, secara tidak sengaja menjadi ikon perlawanan. Dia hanya mencoba mencari pasangan untuk kaus kaki hijaunya yang bermotif flamingo ketika dia diwawancarai oleh stasiun TV lokal. Keluhannya yang tulus tentang kesulitan logistik mencocokkan kaus kaki ("Saya punya tiga puluh tujuh kaus kaki biru tua yang berbeda corak!") menyentuh hati bangsa. Tanpa disadarinya, Bambang menjadi wajah gerakan "Bebaskan Kaus Kaki Belang".
+
+Namun, kebenaran, seperti yang sering terjadi dalam urusan pemerintahan yang absurd, jauh lebih aneh dan lebih membosankan daripada teori konspirasi mana pun. Bocoran memo internal dari Kemenkuharbus (yang kemudian buru-buru diklasifikasikan sebagai berita bohong oleh departemen yang sama) mengungkapkan bahwa seluruh Dekrit 743-Gamma adalah hasil dari kesalahan interpretasi algoritma superkomputer baru yang dirancang untuk memprediksi tren sosial. Superkomputer tersebut, yang diberi nama "Oracle 9000", salah mengidentifikasi peningkatan penjualan kaus kaki berwarna cerah sebagai indikator keresahan sosial yang akan datang. Dalam kepanikannya, dan karena tidak ada yang benar-benar mengerti cara kerja Oracle 9000, Kemenkuharbus memutuskan untuk mengambil tindakan "pencegahan" yang paling logis menurut logika birokratik: melarang sumber masalah yang teridentifikasi. Yaitu, kaus kaki berwarna-warni yang tidak serasi.
+
+## Kembali ke Kenormalan yang Sedikit Berbeda
+
+Menyadari bahwa kekacauan yang ditimbulkan oleh Dekrit 743-Gamma jauh lebih besar daripada potensi "keresahan sosial" akibat kaus kaki belang, pemerintah diam-diam mencabut dekrit tersebut pada suatu Jumat sore, berharap tidak ada yang memperhatikan. Sebagai gantinya, mereka mengeluarkan peraturan baru yang sama-sama membingungkan tentang standar sudut optimal untuk melipat serbet makan.
+
+Bangsa ini menghela napas lega kolektif. Orang-orang kembali memakai kaus kaki belang mereka dengan kebanggaan baru, meskipun beberapa masih secara refleks memeriksa warna kaus kaki orang asing di jalan. Pasar gelap kaus kaki tunggal runtuh. Agnes Periwinkle dipindahkan ke departemen baru yang bertugas mengawasi keseragaman tinggi rumput di taman-taman nasional. Bambang Sutjipto kembali ke kehidupan akuntansinya yang tenang, meskipun sekarang ia sesekali diundang sebagai pembicara motivasi tentang "Menemukan Pasangan dalam Kekacauan".
+
+Republik Antah Berantah kembali normal, atau setidaknya, kembali ke tingkat absurditas normal yang biasa mereka jalani. Dan semua orang belajar pelajaran berharga: jangan pernah meremehkan potensi kekacauan yang bisa ditimbulkan oleh sepasang kaus kaki dan birokrasi yang terlalu bersemangat.
+
+---
+
+**Illustration:** "A chaotic scene inside a government office labelled 'Sock Compliance Directorate'. An overwhelmed bureaucrat in a drab grey uniform (Agnes Periwinkle) is buried under a mountain of mismatched single socks, desperately trying to sort them using a giant Pantone colour wheel while citizens outside the window protest with signs like 'My Feet, My Freedom!' and 'Down With Podiatric Tyranny!'. A slightly bewildered man (Bambang Sutjipto) holds up a single bright green sock with a flamingo pattern, looking confused. In the background, a complex supercomputer ('Oracle 9000') flashes random sock images on its screen."

@@ -1,0 +1,43 @@
+# Rekatan Agung Kota Greendale
+
+## Epidemi Kursi Goyang Patah
+
+Kota Greendale tidak tenggelam dalam sampah biasa. Tidak, masalah mereka jauh lebih spesifik dan, terus terang, lebih menyedihkan secara estetika. Kota itu berjuang melawan epidemi barang-barang rusak yang sebenarnya bisa diperbaiki. Jalanan dipenuhi bukan dengan botol plastik atau sisa makanan, melainkan dengan tumpukan melankolis dari kursi goyang berkaki pincang, radio transistor yang hanya bisa mendesis seperti ular kesal, jam kukuk yang burungnya mogok kerja permanen, dan pasukan kecil mainan kuda-kudaan kayu yang kehilangan anggota tubuh vital dalam pertempuran imajiner yang terlupakan. Gunung-gunung artefak kesedihan domestik ini tumbuh begitu tinggi hingga bayangannya mulai merayap mengancam jendela-jendela Balai Kota, seolah-olah limbah itu sendiri sedang mempertimbangkan kudeta.
+
+Walikota Greendale, seorang pria bernama Arthur Pumble, yang lebih sering terlihat sedang memijat pelipisnya daripada memerintah, akhirnya menyerah pada solusi konvensional. Program daur ulang hanya menghasilkan lebih banyak brosur daur ulang yang berakhir di tumpukan limbah kertas. Insinerator menolak membakar kursi goyang dengan alasan "nilai sentimental yang tersisa". Dalam keputusasaan yang hampir puitis, Pumble melakukan satu-satunya hal yang bisa dilakukan politisi bingung: membentuk komite dan menunjuk seorang konsultan.
+
+## Kedatangan Sang Juru Selamat (Dengan Grafik Pai)
+
+Masukkan Barnaby Button, seorang pria dengan gelar mengesankan "Konsultan Solusi Limbah Alternatif dan Sinergi Paradigma Perkotaan". Tidak ada yang tahu persis apa artinya itu, termasuk Barnaby sendiri, tapi dia memiliki setelan jas yang agak mengkilap dan kemampuan luar biasa untuk menghasilkan grafik pai berwarna cerah yang entah bagaimana selalu tampak meyakinkan, meskipun sumbu X dan Y-nya sering kali diberi label seperti "Potensi Kinetik Harapan" dan "Faktor Ketidakpedulian Kumulatif".
+
+Dalam presentasi pertamanya di depan dewan kota yang tampak bosan, Barnaby memaparkan visinya. "Saudara-saudara," katanya, sambil menunjuk slide PowerPoint yang menampilkan gambar awan tersenyum melayang di atas tumpukan sampah yang rapi, "kita tidak menghadapi masalah limbah. Kita menghadapi surplus peluang rekondisi yang belum dimanfaatkan!" Dia kemudian meluncurkan serangkaian ide yang semakin membingungkan, melibatkan "optimalisasi alur kerja perbaikan berbasis komunitas" dan "gamifikasi pemilahan komponen rusak".
+
+Di tengah rentetan jargonnya, sebagai selingan yang hampir tidak disadari, Barnaby menyebutkan sebuah konsep liar. "Dan tentu saja," gumamnya sambil menggaruk dagu, "selalu ada opsi perekat universal. Sesuatu yang bisa menyatukan kembali fragmen-fragmen peradaban kita yang retak." Untuk mengilustrasikan poin samar ini, dia mengeluarkan sebuah tabung kecil berwarna perak dari sakunya. "Seperti ini, misalnya. RhinoStick 9000. Menemukannya di laci meja kantor lama saya. Mungkin bisa merekatkan kembali gagang cangkir teh Nyonya Pumble yang terkenal itu." Dia meletakkan tabung kecil itu di sudut podium, sebuah detail kecil yang terlupakan di tengah badai kata-kata besarnya. Tidak ada yang menyadari bahwa bom waktu kecil baru saja diletakkan.
+
+## Solusi yang Semakin Aneh
+
+Upaya awal Barnaby untuk mengatasi masalah limbah Greendale adalah bencana komedi yang spektakuler. Rencananya untuk melatih merpati pos membawa sekrup dan mur yang hilang ke "Pusat Reparasi Komunitas" berakhir dengan merpati-merpati itu membentuk sindikat kriminal kecil, mencuri perhiasan berkilau alih-alih komponen rusak. Festival "Seni dari Puing" yang dia selenggarakan hanya menghasilkan patung-patung raksasa yang bahkan lebih jelek dan memakan tempat daripada tumpukan limbah aslinya. Salah satu karya, berjudul "Ratapan Kaki Meja", secara tidak sengaja memblokir pintu masuk utama perpustakaan selama seminggu.
+
+Sementara itu, Reginald Piffle, Kepala Departemen Kebersihan yang kaku dan berkumis rapi, terus-menerus menggerutu. "Sudah saya bilang, Button!" serunya dalam setiap rapat. "Yang kita butuhkan adalah lebih banyak truk sampah! Jadwal pengangkutan yang lebih efisien! Kampanye kesadaran dengan slogan yang menarik! Bukan merpati kriminal atau patung logam mengerikan!" Reginald, dengan proposalnya yang membosankan dan masuk akal, tampak seperti suara nalar di tengah kegilaan, musuh utama Barnaby yang menghalangi solusi inovatif. Padahal, dia hanyalah pengalih perhatian yang sempurna dari kekacauan yang sesungguhnya akan datang.
+
+## Momen Perekat yang Menentukan
+
+Setelah semua idenya gagal dan gunung limbah kini benar-benar menjilat jendela kantor Walikota Pumble, Barnaby duduk sendirian di kantor sementaranya yang berantakan. Pandangannya jatuh pada tabung kecil RhinoStick 9000 yang masih tergeletak di sudut mejanya, tertutup debu dan catatan rapat yang tidak relevan. Sebuah ide gila, yang lahir dari keputusasaan murni dan mungkin sedikit terlalu banyak minum kopi instan kantor, mulai terbentuk di benaknya. "Perekat universal..." gumamnya. "Menyatukan kembali fragmen-fragmen..."
+
+Keesokan harinya, sebuah truk tangki besar bertuliskan "RhinoStick 9000: Merekatkan Semesta, Satu Tetes Sekaligus" tiba di Greendale. Rencana Barnaby sederhana sekaligus mengerikan: menyemprot seluruh gunung limbah dengan lem super itu, mengubahnya menjadi satu monolit padat yang tidak akan lagi mengancam Balai Kota. Apa yang bisa salah?
+
+## Kekacauan Lengket dan Seni Tak Terduga
+
+Jawabannya: banyak sekali. Hari penyemprotan bertepatan dengan hari yang paling berangin dalam sejarah Greendale. Angin kencang membawa kabut halus RhinoStick 9000 ke seluruh penjuru kota. Dalam beberapa jam, Greendale berubah menjadi panggung komedi slapstick berskala besar. Sepatu pejalan kaki menempel permanen di trotoar, memaksa mereka berjalan dengan gaya aneh seperti kepiting mabuk. Seekor kucing malang terjebak di atap, membeku dalam posisi dramatis seolah-olah sedang merenungkan makna hidup (atau hanya mencoba menjilat lem dari cakarnya). Beberapa anggota dewan kota yang tertidur selama rapat darurat mendapati diri mereka menjadi satu kesatuan permanen dengan kursi mahoni mereka.
+
+Gunung limbah itu sendiri memang berhasil direkatkan. Namun, alih-alih menjadi monolit yang rapi, angin dan sifat lengket yang tak pandang bulu dari RhinoStick 9000 telah membentuknya menjadi struktur yang luar biasa aneh: sebuah gurita raksasa yang terbuat dari kursi goyang, radio rusak, dan kuda-kudaan kayu, dengan tentakel-tentakel limbungnya tampak memeluk Balai Kota dengan penuh kasih sayang yang mengerikan.
+
+Saat Walikota Pumble bersiap untuk memecat Barnaby (jika dia bisa melepaskan tangannya dari gagang pintu kantornya yang kini lengket), terjadi sesuatu yang lebih aneh lagi. Seorang arsitek terkenal dunia, Pierre Dubois, yang kebetulan sedang tersesat di Greendale saat mencari pom bensin, melihat struktur gurita limbah itu. Matanya terbelalak. "Magnifique!" serunya. "Sebuah metafora yang berani tentang konsumerisme yang mencekik birokrasi! Ini adalah karya seni instalasi pasca-industri terbesar abad ini!"
+
+Dalam semalam, Greendale menjadi pusat perhatian dunia seni. Turis berbondong-bondong datang untuk mengagumi "Le Poulpe de Désespoir" (Gurita Keputusasaan), begitu Pierre menamainya. Toko-toko suvenir mulai menjual miniatur gurita limbah dan kaos bertuliskan "Saya Terjebak (Secara Harfiah) di Greendale". Masalah limbah, secara teknis, telah teratasi – ia telah diubah menjadi atraksi wisata yang menguntungkan.
+
+Reginald Piffle hanya bisa berdiri terpaku, kumisnya bergetar karena campuran rasa tidak percaya dan kekaguman yang enggan. Barnaby Button dipuji sebagai visioner, pahlawan lokal. Dia menerima kunci kota (yang langsung menempel di tangannya) dan memberikan pidato penerimaan yang sekali lagi penuh dengan jargon membingungkan, meskipun kali ini semua orang bertepuk tangan meriah. Jauh di lubuk hatinya, Barnaby hanya bersyukur celananya tidak ikut menjadi bagian permanen dari lanskap kota Greendale yang baru dan sangat lengket itu. Tabung kecil RhinoStick 9000, sang pahlawan tak terduga, kini dipajang di museum kota, di dalam kotak kaca anti-lem, tentu saja.
+
+---
+
+**Illustration:** "A chaotic cityscape scene in Greendale, where people are stuck mid-stride to the pavement, a cat is glued hilariously to a rooftop, and city officials are permanently attached to their chairs during a meeting, all while a gigantic octopus sculpture made of broken furniture and junk looms over the town hall, crafted entirely and visibly held together by streams of superglue. The style should be whimsical and absurd, capturing the comedic disaster."

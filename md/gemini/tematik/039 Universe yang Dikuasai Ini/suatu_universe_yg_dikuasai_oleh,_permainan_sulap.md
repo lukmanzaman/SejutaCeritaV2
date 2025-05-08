@@ -1,0 +1,49 @@
+# Konspirasi Kartu Remi Tertinggi
+
+## Selamat Datang di Realitas yang Agak Miring
+
+Bartholomew "Barty" Bumble adalah pria yang menyukai keteraturan. Hidupnya adalah simfoni indah dari neraca lajur yang seimbang, kuitansi yang diarsipkan secara alfabetis, dan kepastian matematis bahwa dua ditambah dua selalu, tanpa kecuali, menghasilkan empat (kecuali pada hari Selasa ketiga setiap bulan ganjil, karena anomali pajak setempat yang terlalu rumit untuk dijelaskan di sini, dan sejujurnya, Barty lebih suka tidak memikirkannya). Jadi, bisa dibayangkan betapa kacaunya sistem saraf simpatik Barty ketika ia mendapati dirinya terdampar di kota metropolis Claptrap Magna, sebuah tempat di mana hukum fisika tampaknya ditulis oleh komite pesulap panggung yang sedang mabuk.
+
+Claptrap Magna, dan sejauh yang Barty bisa kumpulkan dari pamflet selamat datang yang muncul entah dari mana di sakunya (lengkap dengan kelinci miniatur yang mengedip padanya sebelum menghilang lagi), adalah pusat dari apa yang disebut penduduk setempat sebagai "Tata Kelola Ilusionis Agung". Ini bukan berarti mereka diperintah oleh ilusi, oh tidak, itu terlalu sederhana. Mereka diperintah oleh sulap panggung. Prinsip-prinsip dasar eksistensi, mulai dari pengumpulan sampah hingga kebijakan moneter, semuanya didasarkan pada seni mengeluarkan merpati dari lengan baju dan menggergaji asisten menjadi dua (asisten tersebut, untungnya, biasanya muncul kembali utuh saat jam makan siang).
+
+Barty awalnya mengira ini semacam lelucon rumit. Mungkin kamera tersembunyi? Atau festival seni pertunjukan yang sangat, sangat berdedikasi? Namun, setelah seminggu mencoba mengajukan formulir perubahan alamat sederhana—proses yang melibatkan melempar tiga bola berwarna berbeda ke udara sambil menyanyikan lagu kebangsaan secara terbalik, hanya untuk melihat formulir itu berubah menjadi kepulan asap ungu—Barty mulai curiga bahwa ini mungkin lebih permanen dari yang ia harapkan. Dan lebih absurd. Jauh lebih absurd.
+
+## Birokrasi Asap dan Cermin
+
+Kantor Walikota Claptrap Magna adalah sebuah bangunan megah yang fasadnya terus berubah warna tergantung pada kartu remi yang ditarik secara acak oleh penjaga pintu setiap jam. Walikotanya sendiri, seorang wanita bernama Madam Esmeralda Shufflebottom, hanya berkomunikasi melalui trik kartu yang rumit. Pertanyaan tentang anggaran kota dijawab dengan rangkaian flourish yang rumit yang entah bagaimana seharusnya menyampaikan alokasi dana untuk infrastruktur selokan. Barty pernah mencoba bertanya tentang peraturan zonasi dan menerima jawaban berupa tiga kartu Queen of Spades yang muncul dari balik telinganya. Tafsir resmi dari staf walikota adalah bahwa ini berarti "mungkin, tapi periksa lagi setelah bulan purnama berikutnya, dan bawa syal sutra."
+
+Transportasi umum adalah mimpi buruk logistik lainnya. Bus kota adalah serangkaian saputangan raksasa berwarna-warni yang saling terikat. Penumpang hanya perlu memegang ujung saputangan yang benar dan berharap diangkut ke tujuan yang benar melalui serangkaian poof dan whoosh yang membingungkan. Barty pernah mencoba naik "Jalur Merah Delima" untuk pergi ke toko kelontong dan malah berakhir di atas menara jam balai kota, tergantung terbalik di sebelah seekor burung hantu yang tampak sama bingungnya.
+
+Bahkan ekonomi pun berjalan dengan logika sulap. Mata uang resmi adalah koin emas yang tampaknya bisa ditarik dari udara tipis atau dari belakang telinga siapa saja oleh pejabat bank berlisensi. Ini membuat konsep anggaran pribadi menjadi sangat sulit bagi Barty. Bagaimana cara menghitung pengeluaran jika pendapatan Anda secara harfiah bergantung pada seberapa terampil petugas pajak setempat dalam trik coin palming pagi itu?
+
+## Misteri Kelinci yang Hilang dan Petunjuk Palsu
+
+Masalah utama Barty saat ini adalah mendapatkan kembali kalkulator kesayangannya, sebuah artefak kuno merek Casio yang memiliki tombol akar kuadrat yang sangat memuaskan untuk ditekan. Kalkulator itu lenyap dari meja kamarnya di penginapan "Topi Kelinci Nyaman" dalam kepulan asap hijau limau, bersama dengan kaus kaki kirinya. Pihak berwenang, dalam hal ini Departemen Keamanan Ilusionis (DKI), lebih tertarik pada hilangnya kelinci putih bernama Fluffernutter III, yang merupakan "aset penting negara" menurut poster buronan yang ditempel di seluruh kota (digambar dengan tinta tak terlihat, tentu saja).
+
+Barty diseret ke dalam penyelidikan ini karena petugas DKI, seorang pria muram bernama Inspektur Presto, bersikeras bahwa hilangnya kalkulator Barty dan kelinci Fluffernutter III pasti terhubung. "Semuanya terhubung dalam Sulap Agung, Tuan Bumble," kata Presto sambil secara dramatis mengeluarkan saputangan sutra dari hidungnya. "Mungkin kalkulator Anda digunakan untuk menghitung lintasan lompatan kelinci itu! Atau mungkin kelinci itu menelan kalkulator Anda! Kemungkinannya tak terbatas, seperti dasar topi pesulap!"
+
+Ini adalah contoh klasik dari apa yang kemudian Barty pelajari sebagai "Logika Trik Tiga Cangkir". Fokus dialihkan ke elemen yang paling mencolok (kelinci yang hilang) sementara solusi sebenarnya (atau dalam kasus Barty, kalkulatornya) disembunyikan di tempat yang paling tidak terduga. Barty menghabiskan dua hari penuh mengikuti jejak wortel yang ditinggalkan secara misterius dan mewawancarai saksi mata yang bersumpah melihat seekor kelinci mengendarai sepeda roda satu sambil memainkan terompet—semuanya adalah pengalih perhatian yang dirancang dengan sempurna oleh DKI, mungkin hanya untuk mengisi waktu mereka di antara pertunjukan sulap sore.
+
+## Pencerahan di Ruang Ganti Panggung
+
+Frustrasi dan tanpa kalkulator, Barty memutuskan untuk mengambil pendekatan yang berbeda. Jika dunia ini dijalankan oleh sulap, mungkin ia harus mencari sumbernya. Desas-desus membawanya ke belakang panggung teater kota tua, tempat para "Master Ilusi Tertinggi" konon berlatih. Di sana, di antara tumpukan kotak gergaji, kartu remi raksasa, dan manekin berkepala merpati, Barty menemukan sesuatu yang tak terduga.
+
+Dia menemukan ruang kontrol. Bukan ruang kontrol panggung biasa dengan tuas lampu dan tombol efek suara. Ini adalah ruang kontrol yang tampak seperti jembatan kapal luar angkasa yang dirancang oleh insinyur yang terlalu banyak menonton kartun Sabtu pagi. Ada layar-layar besar yang menampilkan diagram rumit dari "Aliran Saputangan Transportasi Publik", tombol berlabel "Aktivasi Koin Telinga Darurat", dan sebuah tuas besar bertuliskan "Pengaturan Realitas: Sulap Panggung (Default)".
+
+Seorang teknisi tua dengan kacamata tebal dan jas lab ternoda saus tomat sedang mengutak-atik panel. Namanya Horace. Horace menjelaskan semuanya dengan nada bosan seseorang yang telah menjelaskan hal yang sama ribuan kali kepada orang-orang yang tersesat seperti Barty.
+
+"Oh, ini?" kata Horace sambil menunjuk ke seluruh ruangan. "Ini hanya Sistem Operasi Realitas Lokal versi 7.3. Nenek moyang kita membangunnya berabad-abad yang lalu. Mereka adalah sekelompok insinyur praktis dan filsuf iseng. Mereka berdebat apakah persepsi membentuk realitas. Jadi, mereka membangun sistem ini untuk membuktikannya. Mereka mendesain antarmuka pengguna paling tidak efisien dan paling teatrikal yang bisa mereka bayangkan—sulap panggung—hanya untuk melihat apakah orang akan menerimanya sebagai kenyataan jika itu satu-satunya hal yang mereka tahu."
+
+"Jadi... tidak ada sihir?" tanya Barty, otaknya mencoba memproses informasi ini sambil secara naluriah memeriksa sakunya kalau-kalau ada kelinci lagi.
+
+"Sihir? Omong kosong," dengus Horace. "Ini semua teknologi canggih yang disamarkan. Bus saputangan itu? Teleporter jarak pendek yang diaktifkan oleh sensor kain spesifik. Koin dari telinga? Sistem distribusi pendapatan universal berbasis biometrik dengan antarmuka yang konyol. Dokumen yang lenyap? Protokol penghapusan data terenkripsi yang dipicu oleh gerakan tangan konyol. Kami hanya mempertahankan estetika sulap karena... yah, mengubahnya sekarang akan membutuhkan terlalu banyak rapat komite."
+
+Horace kemudian menunjuk ke sebuah konsol kecil di sudut. "Ah, ini dia log penghapusan item pribadi. Kalkulator Casio, model FX-82. Dihapus karena dianggap 'tidak sesuai dengan estetika naratif'. Sistem kami secara otomatis menghapus objek yang terlalu... normal." Dia menekan beberapa tombol. "Saya akan membatalkan perintah itu. Seharusnya muncul kembali di kamar Anda. Mungkin di dalam teko teh. Sistem ini suka sedikit dramatis."
+
+Barty berdiri terpaku. Seluruh fondasi absurditas dunia ini runtuh, digantikan oleh absurditas yang berbeda, yang lebih teknis, tetapi sama membingungkannya. Dia tidak tahu apakah harus merasa lega atau lebih bingung. Dia memutuskan untuk memilih yang terakhir, karena itu terasa lebih konsisten dengan pengalamannya sejauh ini.
+
+Saat dia berjalan keluar dari teater, melewati penjaga pintu yang sedang menarik kartu King of Diamonds (menyebabkan fasad gedung berubah menjadi pola kotak-kotak norak), Barty merogoh sakunya. Bukan kalkulatornya yang ada di sana. Melainkan seekor kelinci miniatur yang mengedip padanya. Kelinci itu kemudian mengeluarkan kartu nama kecil bertuliskan: "Fluffernutter III - Konsultan Realitas Alternatif. Tersedia untuk pesta dan anomali birokrasi." Barty hanya bisa menghela napas. Setidaknya, dia sekarang tahu siapa yang harus dihubungi jika formulir pajaknya berubah menjadi kepulan asap lagi.
+
+---
+
+**Illustration:** "A frantic, nerdy accountant wearing mismatched socks, standing bewildered in a bizarre city office. The mayor, a woman in a sequined tuxedo, is performing an elaborate card trick over a mountain of paperwork that is slowly turning into doves. Outside the window, giant colorful handkerchiefs float by like buses, one tangled around a clock tower. In the corner, a tiny white rabbit wearing a monocle peeks out from a top hat filled with tax forms."

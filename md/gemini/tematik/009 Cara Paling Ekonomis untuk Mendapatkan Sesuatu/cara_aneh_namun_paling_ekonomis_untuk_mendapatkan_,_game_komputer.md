@@ -1,0 +1,55 @@
+# Optimalisasi Anggaran Hiburan Digital
+
+## Krisis Moneter Pribadi dan Godaan Piksel Berkilau
+
+Barnaby Kliwir adalah seorang pria yang hidup di tepi jurang finansial, atau lebih tepatnya, ia telah mendirikan tenda kecil yang nyaman di dasar jurang tersebut dan mendekorasinya dengan kupon diskon kedaluwarsa. Setiap sen dihitung dengan presisi seorang akuntan forensik yang mengaudit pengeluaran seekor hamster. Membeli teh celup merek premium dianggap sebagai pemborosan setara membeli pulau pribadi kecil di Karibia. Maka, ketika "Chrononauts: Perang Sendok Teh Antarwaktu"—game yang digadang-gadang sebagai puncak peradaban digital manusia, atau setidaknya puncak kemampuan grafis untuk mensimulasikan sendok teh mengkilap—dirilis dengan harga yang bisa memberi makan satu keluarga kecil selama seminggu (jika keluarga itu terdiri dari plankton yang sangat hemat), Barnaby merasakan dilema yang menusuk hingga ke sumsum tulang hematnya.
+
+Iklan game itu ada di mana-mana: di halte bus yang reyot, di layar retak ponsel pintarnya yang didapat dari program tukar tambah dengan tiga kalkulator bekas, bahkan samar-samar terproyeksi di awan mendung (yang mungkin hanya imajinasinya yang dipicu kekurangan kafein). Keinginannya untuk memiliki game itu tumbuh seiring dengan rasa frustrasinya pada ketidakmampuan finansialnya yang kronis. Ia sempat mencoba peruntungan dengan mengikuti skema promosi soda rasa baru, "Lele Lapis Legit," yang menjanjikan hadiah game bagi pengumpul 5000 tutup botol edisi khusus bergambar lele berkumis. Usahanya berakhir tragis ketika pabrik menarik produk tersebut dari peredaran menyusul laporan "efek samping pencernaan yang tak terduga dan cenderung musikal". Barnaby hanya berhasil mengumpulkan 17 tutup botol dan perut yang bergolak selama tiga hari.
+
+## Secercah Harapan di Tumpukan Kertas Usang
+
+Dalam keadaan putus asa yang nyaris membuatnya mempertimbangkan menjual koleksi langka karet penghapus berbentuk sayurannya, Barnaby secara tak sengaja menemukan sebuah brosur kumal terselip di antara tagihan listrik dan pamflet kursus merajut untuk iguana. Brosur itu berasal dari institusi paling tidak glamor di kota: Perpustakaan Multimedia dan Barang Temuan Tak Bertuan Kota Praja—sebuah tempat yang rumornya lebih sering dikunjungi oleh debu daripada manusia.
+
+Di halaman belakang brosur, dengan huruf sekecil semut yang sedang diet, tertera program aneh bernama "Apresiasi Partisipasi Publik". Program ini menawarkan sesuatu yang disebut "poin kredit kultural" bagi warga yang bersedia menyumbangkan waktu dan tenaga untuk... yah, tugas-tugas yang tampaknya terlalu absurd untuk dituliskan secara gamblang. Poin ini, menurut brosur, bisa ditukar dengan "item terpilih dari inventaris non-tradisional perpustakaan". Harapan Barnaby menyala redup, seperti lampu neon yang akan segera padam.
+
+Ia pun memberanikan diri mengunjungi perpustakaan tersebut. Bangunannya tampak seperti dirancang oleh arsitek yang sedang bertengkar hebat dengan penggarisnya. Di balik meja informasi yang terbuat dari kayu lapis yang melengkung sedih, duduklah Ibu Retno Kacamata-Tebal. Tatapannya kosong, seolah jiwanya telah lama menguap bersama aroma buku-buku tua. Ketika Barnaby bertanya tentang program "Apresiasi Partisipasi Publik", Ibu Retno hanya menghela napas panjang yang terdengar seperti ban kempes, lalu menyodorkan setumpuk formulir. "Isi rangkap lima," gumamnya. "Satu untuk arsip, satu untuk kepala perpustakaan, satu untuk arsip kepala perpustakaan, satu lagi entah untuk apa, dan yang terakhir biasanya saya pakai buat kipas-kipas kalau AC mati."
+
+Sambil lalu, saat Barnaby sedang berjuang memahami kolom isian "Afiliasi Spiritual dengan Sistem Klasifikasi Dewey Decimal", Ibu Retno nyeletuk, "Oh ya, jangan lupa baca Peraturan nomor 47B tentang Barang Hibah Non-Buku dengan Status Kepemilikan Ambigu. Itu bagian favorit saya, selalu penuh kejutan." Barnaby hanya mengangguk tanpa mengerti, terlalu fokus pada pertanyaan nomor 12: "Sebutkan tiga alasan mengapa sampul plastik buku lebih unggul dari laminasi cair, dalam konteks kelembaban tropis imajiner."
+
+## Jalan Terjal Menuju Kredit Kultural
+
+Barnaby diterima dalam program tersebut (kemungkinan karena dia satu-satunya pendaftar dalam dekade terakhir). Tugas pertamanya terdengar sederhana namun membingungkan: Mengkatalogisasi sumbangan kancing baju bekas berdasarkan "potensi desibel dan timbre saat dijatuhkan secara acak dari ketinggian satu meter ke permukaan lantai keramik perpustakaan". Selama seminggu, Barnaby duduk di sudut berdebu, menjatuhkan kancing demi kancing sambil mencatat hasilnya di buku log besar dengan kolom-kolom seperti "Bunyi 'Klik' yang Memuaskan", "Terdengar Agak Sedih", dan "Mirip Suara Tupai Kecepit".
+
+Tugas-tugas berikutnya tidak kalah aneh. Ia diminta menguji daya tahan berbagai jenis pembatas buku berbahan kulit imitasi sebagai alat bantu darurat untuk menggaruk punggung di area yang sulit dijangkau. Lalu, ia harus menyusun ulang koleksi mikrofilm film bisu Finlandia berdasarkan "tingkat ketidakjelasan ekspresi wajah para aktor". Puncak absurditasnya adalah ketika ia diminta menjadi "model studi anatomi ekspresif" untuk kelas melukis cat air para lansia dengan tema mingguan: "Wajah Seseorang yang Baru Menyadari Telah Meninggalkan Dompet di Rumah Setelah Mengantre Panjang di Kasir".
+
+Setiap interaksi dengan Ibu Retno adalah pelajaran kesabaran. Ketika Barnaby bertanya mengapa ia harus melakukan semua ini, Ibu Retno hanya mengangkat bahu. "Ini menumbuhkan apresiasi," jawabnya datar, sambil sibuk mencoba memasukkan disket floppy ke dalam pemutar CD. "Apresiasi terhadap apa?" tanya Barnaby. "Entahlah," jawab Ibu Retno. "Mungkin apresiasi terhadap betapa normalnya kehidupan Anda di luar tembok ini."
+
+Barnaby nyaris menyerah berkali-kali. Kewarasannya terasa menipis secepat saldo di rekening banknya. Namun, setiap kali ia ingin kabur, bayangan sendok teh antarwaktu yang berkilauan dalam grafis ultra HD muncul di benaknya, memberinya kekuatan untuk menghadapi tugas absurd berikutnya.
+
+## Misteri Peraturan 47B dan Hadiah Tak Terduga
+
+Akhirnya, setelah melalui penderitaan yang setara dengan mendengarkan pidato politisi selama 72 jam non-stop, Barnaby berhasil mengumpulkan poin kredit kultural yang dibutuhkan. Dengan langkah gontai namun penuh harap, ia menghadap Ibu Retno. "Saya ingin menukar poin saya," ujarnya dengan suara serak.
+
+Ibu Retno, tanpa mengubah ekspresinya, mengeluarkan sebuah katalog jilid spiral yang sampulnya bergambar seekor capung aneh memakai topi bowler. "Silakan pilih dari inventaris non-tradisional kami," katanya. Barnaby membolak-balik halaman dengan antusias, namun yang ia temukan hanyalah daftar barang-barang seperti: "Payung dengan tiga jari-jari patah (potensi artistik)", "Koleksi perangko definitif seri 'Jamur-Jamur yang Meragukan'", "Satu sepatu bot karet ukuran 48 (sebelah kiri saja)", dan "Mesin tik antik yang hanya bisa mengetik huruf 'Q'". Game "Chrononauts" tidak ada di daftar itu.
+
+Dunia Barnaby runtuh. Semua usahanya sia-sia. Ia hanya bisa menatap kosong ke arah Ibu Retno, yang sedang asyik mengunyah permen karet rasa lavender dengan ritme yang menyebalkan. Tiba-tiba, mata Ibu Retno sedikit melebar (sepersekian milimeter, tapi bagi Ibu Retno itu setara dengan ledakan kembang api). "Ah! Peraturan 47B!" serunya pelan. "Barang Hibah Non-Buku dengan Status Kepemilikan Ambigu!"
+
+Ia berjalan ke sebuah lemari arsip berkarat di sudut ruangan, membukanya dengan bunyi derit yang memilukan, dan setelah mengobrak-abrik tumpukan dokumen dan satu mumi tikus kecil, ia mengeluarkan sebuah kotak game. "Ini dia!" katanya. "'Chrononauts: Perang Sendok Teh Antarwaktu'. Disumbangkan oleh Profesor Alistair Bumble, sebelum beliau pindah ke stasiun penelitian iklim di Antartika untuk mempelajari dampak pemanasan global pada pola tidur penguin. Menurut Peraturan 47B, sub-bagian C, paragraf 12a, barang ini hanya bisa diklaim oleh partisipan program Apresiasi Publik yang telah menyelesaikan minimal lima tugas berbeda dan mampu menjawab teka-teki tentang sejarah maskot perpustakaan kita, si Dengung si Capung."
+
+Jantung Barnaby berdebar kencang. Kebetulan sekali, saat sedang bosan menunggu giliran menguji pembatas buku, ia pernah iseng membaca pamflet sejarah perpustakaan yang terselip di rak. "Dengung," kata Barnaby dengan yakin, "dinamai berdasarkan suara dengungan aneh yang selalu keluar dari mesin fotokopi lama di lantai dua, yang ternyata disebabkan oleh seekor capung asli yang terjebak di dalamnya selama tiga tahun."
+
+Ibu Retno mengangguk pelan. "Benar sekali. Selamat, Tuan Kliwir. Game ini milik Anda."
+
+## Konsekuensi Ekonomis dan Klausul Tersembunyi
+
+Barnaby pulang dengan perasaan campur aduk antara kemenangan, kelelahan mental, dan sedikit rasa mual mengingat tugas katalogisasi kancing. Ia berhasil mendapatkan game impiannya dengan cara paling ekonomis yang bisa dibayangkan—nol rupiah, hanya modal waktu, kesabaran, dan serpihan kewarasan.
+
+Dengan tangan gemetar, ia memasukkan disk instalasi ke komputernya (yang ia rakit sendiri dari suku cadang bekas pemanggang roti dan radio transistor). Proses instalasi berjalan lancar, hingga muncul jendela End User License Agreement (EULA). Teksnya sangat panjang, membentang seperti gurun digital yang tak berujung, ditulis dalam bahasa hukum yang tampaknya sengaja dirancang untuk mematikan sel otak. Barnaby, seperti 99.9% populasi manusia lainnya, langsung menggulir ke bawah dan mengklik tombol "Saya Setuju".
+
+Baru setelah game berjalan dan ia terpukau oleh kilauan sendok teh digital pertama, sebuah notifikasi kecil muncul di sudut layar: "Terima kasih telah menyetujui Klausul Tambahan Peraturan 47B! Sebagai penerima hibah barang digital dengan status kepemilikan ambigu, Anda secara otomatis terdaftar dalam program 'Umpan Balik Wajib Mingguan'. Harap laporkan minimal 5 bug atau glitch setiap hari Jumat pukul 17:00 Waktu Standar Perpustakaan. Selain itu, data biometrik Anda yang terekam selama partisipasi dalam program Apresiasi Publik (khususnya sesi model lukis) akan digunakan untuk menciptakan avatar Non-Playable Character (NPC) unik dalam patch game mendatang. NPC ini akan diberi nama 'Warga Bingung 047B' dan memiliki misi sampingan mencari dompetnya yang hilang. Selamat bermain!"
+
+Barnaby menatap layar, lalu ke dompetnya yang tipis, lalu kembali ke layar. Ia akhirnya bisa memainkan game impiannya. Sangat, sangat ekonomis. Hanya saja, harga sebenarnya mungkin baru akan ia sadari nanti, setiap Jumat sore, atau ketika ia bertemu dengan versi digital dirinya yang tampak sangat cemas di sudut jalan virtual Kota Chronopolis.
+
+---
+
+**Illustration:** "A slightly disheveled man, Barnaby Kliwir, sitting in a dusty, absurdly cluttered library corner, meticulously dropping buttons onto a ceramic tile floor while wearing serious-looking headphones connected to a bizarre listening device. Beside him is a large, official-looking logbook titled 'Katalog Potensi Melodi Kancing Jatuh'. In the background, a bored-looking librarian, Ibu Retno, watches him while trying to insert a floppy disk into a CD drive."

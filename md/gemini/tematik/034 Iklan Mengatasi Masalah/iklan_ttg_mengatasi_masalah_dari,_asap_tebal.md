@@ -1,0 +1,43 @@
+# Perusahaan Pembersih Udara Paling Jujur Sedunia
+
+## Di Mana Asap Bertemu Kebingungan Kolosal
+
+Kota Grimsburg adalah tempat yang, secara umum, dikenal karena dua hal: koleksi penutup lubang got bergambar tupai pemakan kacang yang secara statistik tidak proporsional jumlahnya, dan tingkat kebosanan penduduknya yang begitu akut hingga menonton cat mengering dianggap sebagai olahraga ekstrem yang cukup populer. Namun, belakangan ini, Grimsburg menambahkan satu lagi ciri khas pada repertoarnya yang sudah agak suram: asap. Bukan sembarang asap tipis yang keluar dari cerobong pabrik biskuit lokal (yang, omong-omong, menghasilkan biskuit dengan rasa yang secara konsisten digambarkan sebagai "agak mirip kardus basah"), melainkan Asap Dengan Huruf Kapital. Asap yang begitu tebal, pekat, dan gigih sehingga peta kota menjadi tidak lebih dari sekadar saran teoretis, dan burung-burung mulai mengembangkan sistem navigasi berbasis sonar darurat.
+
+Asap ini bukan hanya mengganggu visibilitas. Oh, tidak, alam semesta jarang sekali sesederhana itu. Asap Grimsburg memiliki kualitas yang... unik. Ia cenderung membuat kaus kaki kiri menghilang secara misterius dari laci (kaus kaki kanan selalu aman, menimbulkan perdebatan filosofis sengit tentang preferensi lateral partikel asap). Ia juga dilaporkan menyebabkan orang-orang tiba-tiba memiliki keinginan kuat untuk menyanyikan lagu-lagu iklan dari tahun 1980-an dengan nada sumbang. Kehidupan di Grimsburg berubah dari sekadar membosankan menjadi membosankan dan berkabut secara eksistensial (walaupun kata itu mungkin terlalu berlebihan untuk menggambarkan perasaan ingin makan biskuit kardus sambil mencari kaus kaki sebelah).
+
+## Seorang Pahlawan (Atau Sesuatu yang Mendekati Itu) Muncul
+
+Di tengah keputusasaan yang beraroma belerang samar ini, muncullah secercah harapan. Atau lebih tepatnya, serangkaian poster berwarna norak yang ditempel secara serampangan di setiap permukaan vertikal yang tersedia (dan beberapa yang horizontal, termasuk seekor anjing bulldog tua yang sedang tidur siang). Poster-poster itu mengumumkan kedatangan "Solusi Asap Zenith™ - Mengembalikan Kejernihan Hari Anda, Satu Molekul Sekaligus!"
+
+Di balik kampanye pemasaran yang agresif ini (agresif dalam artian bahwa poster-poster itu sepertinya berkembang biak di malam hari) adalah seorang pria bernama Reginald Fumbleworth. Reginald adalah tipe pria yang senyumnya terlalu lebar beberapa milimeter dan antusiasmenya terasa sedikit... diproduksi secara massal. Dia memperkenalkan dirinya sebagai pendiri, CEO, kepala ilmuwan, petugas kebersihan, dan satu-satunya pelanggan Solusi Asap Zenith™. Perusahaannya, katanya dengan penuh semangat kepada siapa saja yang tidak cukup cepat menghindar, menawarkan teknologi revolusioner yang tidak hanya menghilangkan asap, tetapi juga "menyelaraskan kembali matriks partikulat atmosferik" untuk "kesejahteraan udara yang optimal." Apa artinya itu? Tidak ada yang benar-benar tahu, paling tidak Reginald sendiri, tetapi kedengarannya sangat mengesankan jika diucapkan dengan cepat sambil mengibaskan tangan.
+
+Perangkat andalan Solusi Asap Zenith™ adalah sebuah kotak logam mengkilap seukuran microwave kecil, dihiasi dengan antena yang tampak mencurigakan seperti gantungan baju yang dibengkokkan dan serangkaian lampu berkedip yang tampaknya tidak memiliki pola yang koheren. Reginald menyebutnya "Harmonizer Udara Partikulat Zenith 5000". Menurut brosur (yang dicetak pada kertas yang terasa sedikit lengket), Harmonizer bekerja dengan memancarkan "gelombang resonansi sub-sonik" yang seharusnya membuat partikel asap "secara sukarela membubarkan diri karena malu." Sains di baliknya, Reginald meyakinkan, "sangat kompleks dan mungkin akan membuat otak Anda sedikit meleleh jika saya coba jelaskan." Sebagian besar penduduk Grimsburg memutuskan untuk tidak mengambil risiko.
+
+## Demonstrasi yang Kurang Meyakinkan
+
+Dewan kota Grimsburg, yang terdiri dari individu-individu yang tingkat keputusasaannya kini menyaingi kedalaman samudra, memutuskan untuk memberikan Reginald kesempatan. Mungkin karena mereka benar-benar percaya pada Harmonizer, atau mungkin karena rapat dewan menjadi sangat sulit ketika Anda tidak bisa melihat anggota dewan lain di seberang meja.
+
+Demonstrasi publik diadakan di alun-alun kota (atau setidaknya, di area yang diperkirakan sebagai alun-alun kota di bawah lapisan asap). Reginald, mengenakan jas lab putih bersih yang entah bagaimana tetap bersih di tengah kabut, dengan bangga memasang Harmonizer 5000 ke stopkontak portabel (yang ditenagai oleh generator yang, ironisnya, mengeluarkan kepulan asap hitamnya sendiri).
+
+Dengan penuh gaya, Reginald menekan tombol besar berwarna merah bertuliskan "HARMONISASI!" (tanda seru itu bagian dari desain). Harmonizer berdengung, lampu-lampunya berkedip lebih kacau dari sebelumnya, dan antena gantungan bajunya bergetar hebat.
+
+Untuk sesaat, tidak terjadi apa-apa. Kemudian, sesuatu memang terjadi, tetapi bukan seperti yang diharapkan. Asap tidak menghilang. Sebaliknya, ia mulai berputar-putar dengan cara yang agak mengancam, dan warnanya berubah dari abu-abu monoton menjadi... ungu cerah. Seperti warna terong yang sangat antusias. Dan kemudian, hal yang paling aneh terjadi: orang-orang mulai merasakan sensasi ringan yang aneh, seolah-olah gravitasi memutuskan untuk mengambil cuti lima menit. Topi-topi terangkat beberapa inci dari kepala, anjing-anjing kecil melayang sedikit di atas trotoar, dan seorang wanita tua bersumpah tas belanjaannya mencoba melayang pergi.
+
+"Ah!" seru Reginald, senyumnya sedikit menegang di tepinya. "Fase kalibrasi awal! Sepenuhnya normal! Gelombang resonansi sedang... eh... menemukan frekuensi optimalnya!" Dia mulai memutar-mutar beberapa kenop di Harmonizer dengan ekspresi seseorang yang mencoba memperbaiki reaktor nuklir dengan obeng dan harapan baik. Asap ungu itu sekarang mulai berkilauan.
+
+## Kebenaran yang Agak Mengecewakan (dan Lengket)
+
+Adalah Barnaby Quill, seorang pensiunan pustakawan dengan rasa ingin tahu yang tak terpuaskan dan alergi terhadap omong kosong (baik secara harfiah maupun kiasan), yang akhirnya mengungkap kebenaran. Didorong oleh kecurigaan dan fakta bahwa kucingnya sekarang melayang setinggi lutut di ruang tamunya, Barnaby melakukan sedikit penyelidikan.
+
+Dia mengikuti jejak poster lengket itu kembali ke "Kantor Pusat Global" Solusi Asap Zenith™, yang ternyata adalah garasi Reginald yang berantakan di pinggir kota. Di sana, di antara tumpukan majalah memancing tua dan koleksi gnome taman yang tampak menyeramkan, Barnaby menemukan sumber sebenarnya dari masalah asap Grimsburg: selusin mesin asap kelas industri yang disamarkan dengan buruk, semuanya disetel ke output maksimum. Di sebelahnya, tergeletak cetak biru untuk Harmonizer 5000, lengkap dengan catatan tulisan tangan di margin: "Efek Samping yang Mungkin: Perubahan warna asap (ungu?), levitasi ringan sementara, keinginan tak terkendali untuk membeli lebih banyak Harmonizer."
+
+Rencana Reginald sederhana namun brilian dalam kebodohannya: ciptakan masalah (asap tebal dan aneh), lalu jual solusinya (perangkat yang tidak melakukan apa pun selain membuat masalah menjadi lebih aneh dan berwarna-warni). Iklan itu bukan hanya tentang mengatasi masalah; iklan itu, pada dasarnya, adalah masalahnya, atau setidaknya perpanjangan tangan dari pencipta masalah.
+
+Ketika dihadapkan dengan bukti ini (dan seekor kucing yang masih sedikit melayang), Reginald hanya mengangkat bahu. "Yah," katanya, "setidaknya saya menawarkan solusi, kan? Inovasi membutuhkan sedikit... asap dan cermin." Atau dalam kasus ini, banyak asap dan perangkat yang membuat benda melayang.
+
+Asap di Grimsburg akhirnya menghilang setelah mesin-mesin Reginald dimatikan (meskipun butuh beberapa minggu, dan warna ungu itu bertahan paling lama). Keinginan untuk menyanyikan lagu iklan lama memudar, dan kaus kaki kiri mulai muncul kembali secara sporadis. Namun, kota itu tidak pernah sama lagi. Kadang-kadang, pada hari yang sangat tenang, Anda masih bisa melihat tupai di penutup lubang got tampak sedikit melayang. Dan semua orang setuju, menonton cat mengering tidak pernah terasa begitu... membumi.
+
+---
+
+**Illustration:** "A chaotic town square shrouded in thick, swirling, vibrant purple smoke. People and small objects (hats, dogs, shopping bags) are floating a few inches off the ground in mild confusion. In the center, a man in a slightly-too-tight white lab coat frantically adjusts knobs on a bizarre, microwave-sized machine with a bent coat hanger antenna and wildly flashing lights, a look of strained optimism on his face. The overall style should be cartoonish, absurd, and reminiscent of quirky British humor."

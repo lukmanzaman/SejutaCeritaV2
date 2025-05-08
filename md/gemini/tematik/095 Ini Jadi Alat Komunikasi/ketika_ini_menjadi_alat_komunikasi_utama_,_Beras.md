@@ -1,0 +1,45 @@
+# Petuah dalam Setiap Bulir
+
+## Awal Mula Transmisi Karbohidrat
+
+Semuanya dimulai pada suatu Selasa pagi yang, sejujurnya, tidak ada bedanya dengan Selasa pagi lainnya, kecuali fakta bahwa tukang pos, alih-alih membawakan tagihan listrik atau kartu pos bergambar pantai dari keponakan yang sedang liburan (yang selalu lupa menulis alamat lengkap), malah menyerahkan sebuah kantong kain belacu kecil berisi… beras. Bukan sekarung beras untuk dimasak, melainkan segenggam kecil beras jenis Rojolele, yang menurut standar perberasan nasional, termasuk kategori 'premium' untuk konsumsi, bukan untuk, yah, komunikasi.
+
+Saya, Mursidin, pensiunan guru SD yang merasa sudah melihat cukup banyak keanehan dunia untuk mengisi tiga ensiklopedia, hanya bisa menatap kantong itu dengan pandangan yang biasa saya gunakan saat murid kelas tiga mencoba meyakinkan saya bahwa pekerjaan rumahnya dimakan oleh trenggiling peliharaan neneknya. Tukang pos, seorang pemuda bernama Didit yang biasanya ceria, hanya mengangkat bahu dengan ekspresi pasrah. "Instruksi baru, Pak," katanya lirih, seolah takut butiran beras di kantong itu bisa mendengar dan melaporkannya ke 'Otoritas Komunikasi Perberasan Nasional' atau entitas birokrasi absurd lainnya yang muncul entah dari mana belakangan ini.
+
+Masalahnya, ini bukan kali pertama. Sejak "Insiden Kegagalan Serat Optik Global Akibat Serangan Rayap Siber Tak Dikenal" (begitu tajuk berita yang membingungkan itu), dunia, atau setidaknya Desa Sukagalih tempat saya menghabiskan masa pensiun dengan tenang, memutuskan bahwa kabel dan sinyal nirkabel adalah konsep usang. Masa depan komunikasi, menurut dekrit terbaru dari Kepala Desa Raden Mas Pringgodani (yang lebih suka dipanggil Den Pring dan memiliki antusiasme berlebihan terhadap segala sesuatu yang melibatkan kata 'inovasi'), terletak pada sesuatu yang lebih… agraris. Beras.
+
+Membuka kantong itu, saya menumpahkan isinya ke telapak tangan. Sekitar lima puluh butir beras Rojolele, putih bersih, sedikit gemuk. Apa artinya ini? Apakah ini kode? Spam? Ancaman terselubung dari koperasi simpan pinjam? Saya mencoba menghitungnya – empat puluh delapan butir utuh, dua pecah. Apakah yang pecah ini typo? Saya mencoba menyusunnya membentuk huruf. Hasilnya hanya gundukan beras acak yang lebih mirip tumpahan garam daripada pesan koheren. Saya bahkan mencoba menciumnya, kalau-kalau ada aroma tersembunyi yang membawa pesan rahasia, tapi yang tercium hanya aroma khas beras berkualitas baik. Sangat tidak membantu.
+
+## Interpretasi Tetangga dan Rapat Desa yang Absurd
+
+"Oh, itu undangan rapat desa besok jam sembilan pagi, Pak Mursidin," suara Bu Ipah, tetangga sebelah yang memiliki kemampuan 'membaca beras' setara dukun tingkat lanjut, tiba-tiba terdengar dari balik pagar bambu. Dia melongok, matanya yang tajam langsung memindai butiran di tangan saya. "Jenis Rojolele, jumlah genap kurang dua, ditabur agak renggang di kantong. Jelas sekali itu undangan standar format KDB-02. Bapak ini bagaimana, sih? Sudah sebulan sistem ini berjalan, masa belum bisa membedakan undangan rapat dengan peringatan iuran sampah?"
+
+Saya hanya bisa mendengus. Mudah bagi Bu Ipah. Konon, keluarganya turun-temurun adalah 'penafsir gabah' handal sejak zaman kerajaan Mataram Kuno, sebuah klaim yang saya curigai sama benarnya dengan mitos bahwa makan kangkung bikin ngantuk. Saya, di sisi lain, lebih terbiasa dengan bahasa Indonesia yang baik dan benar, bukan bahasa semiotik berbasis karbohidrat.
+
+Rapat desa keesokan harinya adalah sebuah parade keabsurdan. Den Pring berdiri di depan, di samping sebuah diagram alir yang dibuat dari berbagai jenis beras yang ditempel di papan tulis. Ada IR64 untuk pengumuman umum, Pandanwangi untuk pesan personal bersifat positif, Ketan Hitam untuk berita duka, dan seterusnya. "Bapak-bapak, Ibu-ibu sekalian," Den Pring memulai dengan suara bersemangat, "kita harus mengoptimalkan throughput komunikasi perberasan kita! Sinergi butir demi kohesi sosial harus kita tingkatkan! Saya mengusulkan pembentukan 'Satgas Interpretasi Beras Darurat'!"
+
+Terjadilah perdebatan sengit. Pak Somad dari RT 03 berargumen bahwa Beras Merah lebih cocok untuk pesan darurat karena warnanya mencolok, sementara Bu Ningsih dari kelompok PKK bersikeras bahwa Beras Jepang (yang ironisnya harus diimpor) memiliki tekstur paling konsisten untuk 'penyandian data' yang akurat. Saya mencoba menyela, bertanya bagaimana sistem ini menangani pesan yang lebih kompleks dari sekadar undangan atau peringatan, misalnya, puisi atau keluhan panjang tentang layanan publik. Pertanyaan saya dijawab dengan tatapan kosong dan gumaman tentang "itu masih dalam tahap riset dan pengembangan oleh tim ahli di pusat". Sangat membantu.
+
+Di tengah rapat, Den Pring menyinggung sepintas tentang legenda 'Beras Hitam Kuno' dari lumbung tua di belakang balai desa. "Konon," katanya sambil tertawa kecil, "beras itu bisa mengirim pesan melintasi waktu! Tentu saja itu hanya mitos, ya, Bapak-Ibu." Kata-katanya melayang begitu saja, detail kecil yang tampak tak penting di tengah hiruk-pikuk perdebatan jenis beras mana yang paling aerodinamis jika dilempar sebagai sinyal bahaya.
+
+Frustrasi, sepulang rapat saya mencoba mengirim 'pesan' protes tentang kenaikan iuran sampah menggunakan beras ketan putih – karena lengket, saya pikir itu melambangkan keluhan yang 'melekat'. Saya menaruhnya di kantong kecil dan memberikannya pada Didit si tukang pos untuk dikirim ke kantor desa. Keesokan harinya, alih-alih mendapat tanggapan tentang iuran, saya malah didatangi Bu Ipah yang wajahnya memerah. Rupanya, menurut interpretasinya (dan seluruh gosip desa), beras ketan putih yang lengket dalam jumlah ganjil adalah lamaran pernikahan informal. Dunia benar-benar sudah kehilangan akal sehatnya.
+
+## Krisis Komunikasi dan Sambal Terasi Leluhur
+
+Kekacauan mencapai puncaknya seminggu kemudian. Terjadi 'krisis'. Lumbung desa kehabisan stok beras 'Cianjur Super Pulen', jenis yang ditetapkan sebagai standar untuk pengumuman hasil pemilihan kepala dusun yang akan datang. Kepanikan melanda. Bagaimana nasib demokrasi lokal tanpa medium komunikasi yang tepat? Rapat darurat diadakan, lebih kacau dari sebelumnya.
+
+Di tengah keputusasaan, seorang anak kecil yang bermain di dekat lumbung tua berteriak, "Ada karung beras hitam di sini!" Semua mata tertuju pada karung goni usang yang diseret anak itu. Itu dia, 'Beras Hitam Kuno' yang legendaris. Tapi tak seorang pun tahu cara 'mengirim' atau 'membaca' pesannya.
+
+Saat itulah, seolah muncul dari dimensi lain (tapi mungkin hanya dari warung kopi sebelah), seorang pria kurus berkacamata tebal memperkenalkan diri sebagai 'Penerjemah Beras Tersertifikasi Tingkat Ahli'. Dengan wibawa yang aneh, dia mengambil segenggam beras hitam itu. "Ini bukan untuk mengirim pesan ke masa lalu," katanya datar. "Ini untuk pesan ultra-rahasia. Hanya bisa dibaca oleh penerima yang dituju setelah dimasak menjadi bubur. Pola retakan saat bubur mendingin akan membentuk pesannya."
+
+Semua menahan napas. Siapa penerima pesan rahasia ini? Apa isinya? Ternyata, karung itu dialamatkan kepada Den Pring sendiri. Dengan ritual yang khidmat (dan sedikit berlebihan), sang Penerjemah memasak beras hitam itu menjadi bubur di dapur balai desa. Setelah dingin, semua mengerumuni mangkuk bubur. Pola retakan yang rumit terlihat. Sang Penerjemah menyipitkan mata, menelusuri pola itu dengan jarinya.
+
+"Isinya adalah..." jeda dramatis, "...resep sambal terasi rahasia warisan buyut Raden Mas Pringgodani yang hilang seratus tahun lalu."
+
+Keheningan melanda balai desa, segera diikuti oleh gumaman kebingungan. Krisis komunikasi tentang pemilihan kepala dusun terlupakan seketika. Semua kini fokus pada resep sambal legendaris itu. Den Pring, dengan air mata haru (atau mungkin karena aroma terasi yang mulai menguar), segera memerintahkan pembuatan sambal berdasarkan resep bubur tersebut.
+
+Saya, Mursidin, hanya bisa menggelengkan kepala. Dunia komunikasi beras ini terlalu rumit untuk otak pensiunan saya. Sistem yang seharusnya menyederhanakan hidup malah berakhir pada penemuan resep sambal. Mungkin memang lebih baik begini. Setidaknya, dengan sambal terasi baru ini, makan nasi putih biasa pun terasa jauh lebih komunikatif. Saya memutuskan, mulai besok, saya akan belajar bahasa isyarat saja. Meskipun saya curiga, itu pun akan berakhir dengan kesalahpahaman yang sama absurdnya. Tapi setidaknya, tangan saya tidak akan berbau beras mentah sepanjang hari.
+
+---
+
+**Illustration:** "A humorous, slightly chaotic scene in an Indonesian village hall. In the foreground, an elderly man (Mursidin) looks utterly confused, holding a small bag of rice. Next to him, a middle-aged woman (Bu Ipah) points accusingly at the rice bag with a knowing smirk. In the background, a village meeting is in progress: the village head (Den Pring), overly enthusiastic, points at a ridiculously complex flowchart made of different types of rice glued to a board. Other villagers look either bewildered or are passionately arguing, holding handfuls of rice. The overall style is whimsical and absurd, capturing the inefficiency and humor of the situation."

@@ -1,0 +1,65 @@
+# Riwayat Hening Sebuah Alat Penyisir Rambut
+
+Kisah ini menuturkan fragmen-fragmen kehidupan sebuah sisir plastik berwarna biru pudar, yang bernama (menurut standar penamaan sisir yang entah ditetapkan oleh siapa) Sisirius Plastikanto. Sisirius menghabiskan sebagian besar waktunya tergeletak di atas meja rias kayu lapis di kamar tidur utama sebuah rumah di Perumahan Griya Kencana Asri Blok Z Nomor 13. Tidak banyak yang terjadi. Sungguh.
+
+## Bab Satu: Observasi Pagi Hari dan Debu yang Familiar
+
+Pagi dimulai seperti pagi-pagi lainnya bagi Sisirius Plastikanto. Sinar matahari, yang telah melakukan perjalanan heroik sejauh 150 juta kilometer, menerobos celah gorden bermotif bunga lili yang warnanya sudah agak menguning di beberapa bagian. Partikel-partikel debu menari-nari dalam sorotan cahaya itu, sebuah balet kosmik skala mikro yang hanya diapresiasi oleh Sisirius dan mungkin beberapa tungau yang kebetulan lewat. Sisirius sendiri merasakan lapisan tipis debu yang sama menempel di permukaannya. Bukan debu baru yang menarik, melainkan debu kemarin, atau mungkin debu minggu lalu yang telah bermigrasi dari satu sisi giginya ke sisi lain. Komposisinya? Mayoritas sel kulit mati pemiliknya, Bapak Sudarmin, sedikit serat kain dari sprei, dan mungkin jejak mikroskopis serbuk sari bunga sepatu dari taman depan yang terbawa angin malam. Menganalisis komposisi debu adalah salah satu dari sedikit hiburan intelektual yang dimiliki Sisirius.
+
+Bapak Sudarmin sendiri masih mendengkur pelan di ranjang. Pola dengkurannya, menurut pengamatan Sisirius selama bertahun-tahun, cenderung mengikuti irama 4/4 dengan aksentuasi pada tarikan napas ketiga. Terkadang, jika Bapak Sudarmin bermimpi dikejar tenggat waktu laporan kantor (mimpi yang sering muncul), iramanya bisa berubah menjadi 5/4 yang agak jazzy, tapi pagi ini standar saja. Membosankan, tapi bisa diandalkan.
+
+Di samping Sisirius, tergeletak sebuah botol Gel Rambut Kuat Sekali Merk Cap Kuda Terbang yang isinya tinggal seperempat. Tutupnya sedikit miring, memperlihatkan residu gel yang mengering dan membentuk stalaktit mini transparan. Sisirius sering bertanya-tanya tentang dinamika fluida gel tersebut saat diaplikasikan, tentang tegangan permukaan dan viskositasnya, tapi ia tidak pernah benar-benar mengalaminya secara langsung. Ia hanya perantara, alat untuk meratakan mahakarya lengket itu di kepala Bapak Sudarmin.
+
+Seekor cicak merayap di dinding seberang. Gerakannya patah-patah, berhenti sejenak untuk mengamati seekor nyamuk yang terbang terlalu percaya diri. Sisirius menyaksikan drama kecil ini tanpa minat berlebih. Ia sudah melihat variasi adegan ini ribuan kali. Cicak menang, nyamuk lolos, kadang-kadang keduanya sama-sama jatuh karena pijakan cicak kurang mantap. Hari ini, cicak itu tampak kurang termotivasi. Ia hanya melihat nyamuk itu terbang menjauh, lalu kembali merayap entah ke mana. Tidak ada klimaks. Seperti biasa.
+
+## Bab Dua: Ritual Penyisiran dan Filosofi Gigi Tumpul
+
+Sekitar pukul 06:17 pagi, Bapak Sudarmin akhirnya menggeliat bangun. Prosesnya tidak dramatis. Tidak ada teriakan Archimedes karena menemukan ide brilian di kamar mandi. Hanya serangkaian geraman pelan, peregangan otot yang menghasilkan bunyi 'krek' samar, dan langkah gontai menuju kamar mandi. Sisirius menunggu. Menunggu adalah keahlian utama sebuah sisir.
+
+Kembalinya Bapak Sudarmin dari kamar mandi ditandai dengan aroma sabun batang merek "Segar Bugar Wangi Melati Sepanjang Hari" (yang wanginya, menurut Sisirius, lebih mirip campuran sitronela dan kapur barus) dan handuk yang dililitkan di pinggang. Bapak Sudarmin berdiri di depan cermin, menatap pantulan dirinya dengan ekspresi datar. Rambutnya basah dan sedikit acak-acakan, medan perang potensial bagi Sisirius.
+
+Inilah momen puncak dalam eksistensi harian Sisirius. Tangan Bapak Sudarmin meraihnya. Sentuhan kulit jari yang sedikit kapalan itu terasa familiar. Sisirius diangkat, diposisikan di atas kepala Bapak Sudarmin yang mulai menipis di bagian depan. Lalu, ritual dimulai.
+
+Gerakan pertama selalu dari depan ke belakang, di sisi kiri. Sisirius merasakan tarikan lembut saat giginya meluncur melalui helai-helai rambut basah. Ada sedikit hambatan di dekat pelipis, simpul kecil yang menyerah setelah dua atau tiga kali usapan. Sisirius mencatat dalam benak plastiknya: tingkat kekusutan rambut hari ini 2.7 skala Richter (skala kekusutan rambut internal yang ia ciptakan sendiri, tidak pernah dipublikasikan). Cukup standar.
+
+Kemudian sisi kanan. Lalu bagian atas, mencoba menciptakan ilusi volume yang semakin sulit dicapai seiring bertambahnya usia Bapak Sudarmin. Bapak Sudarmin lalu mengambil Gel Rambut Kuat Sekali Merk Cap Kuda Terbang, mengoleskannya sedikit di telapak tangan, menggosok-gosokkannya, lalu mengaplikasikannya ke rambut. Kini tugas Sisirius berubah: bukan lagi mengurai, tapi meratakan dan membentuk. Ia meluncur melalui rambut yang kini lengket dan berkilau, meninggalkan jejak garis-garis paralel yang rapi. Setiap gigi Sisirius memainkan perannya. Gigi nomor tiga dari kiri, misalnya, sedikit lebih tumpul ujungnya karena pernah terjatuh ke lantai keramik tiga tahun lalu. Insiden itu sempat dianggap sebagai peristiwa paling menegangkan dalam hidup Sisirius, namun setelah debu (secara harfiah) mereda, ternyata dampaknya minimal. Gigi tumpul itu kini kadang-kadang meninggalkan jejak yang sedikit lebih lebar di lapisan gel, sebuah detail kecil yang hanya Sisirius perhatikan. Mungkin Bapak Sudarmin juga, tapi ia tidak pernah berkomentar.
+
+Proses penyisiran berlangsung sekitar 94 detik. Tidak lebih, tidak kurang. Presisi yang membosankan. Setelah selesai, Bapak Sudarmin menatap cermin sekali lagi, mengangguk puas (atau mungkin hanya menggerakkan kepala karena kebiasaan), lalu meletakkan Sisirius kembali ke tempatnya, di sebelah botol gel Cap Kuda Terbang. Misi selesai. Sisirius kembali ke mode observasi pasif, menunggu siklus berikutnya.
+
+## Bab Tiga: Interaksi dengan Entitas Lain dan Misteri Serat Benang Merah
+
+Siang hari biasanya diisi dengan keheningan. Bapak Sudarmin bekerja di kantor (sebuah tempat misterius yang hanya Sisirius bayangkan sebagai ruangan penuh kertas dan suara ketukan keyboard yang monoton). Ibu Ratmi, istri Bapak Sudarmin, sibuk di bagian lain rumah, kadang terdengar suara penggorengan atau siaran televisi yang menayangkan sinetron dengan dialog yang mudah ditebak.
+
+Satu-satunya potensi gangguan di kamar tidur adalah Kucing Oren, seekor makhluk berbulu oranye dengan tatapan superioritas yang tidak pada tempatnya. Kadang-kadang, Kucing Oren melompat ke atas meja rias, mengendus-endus barang di sana dengan hidung basahnya yang mungil. Sisirius selalu waspada saat Kucing Oren mendekat. Bukan karena takut, tapi karena potensi ketidaknyamanan. Kucing itu pernah sekali mencoba menjilat Sisirius (mungkin mengiranya sebagai ikan asin kering berwarna biru?), meninggalkan lapisan air liur yang butuh waktu berjam-jam untuk menguap sepenuhnya. Pengalaman yang tidak menyenangkan.
+
+Hari ini, Kucing Oren hanya melintas, melirik Sisirius sekilas seolah ia adalah bagian dari perabotan yang tidak menarik, lalu melompat turun dan tidur di bawah ranjang. Lagi-lagi, antiklimaks. Sisirius kembali fokus pada observasi lingkungan terdekatnya.
+
+Ada sebuah serat benang merah tersangkut di antara gigi nomor tujuh dan delapan. Dari mana datangnya? Sisirius mencoba menganalisis. Bapak Sudarmin tidak punya baju merah. Ibu Ratmi punya beberapa, tapi jarang dipakai di kamar. Mungkin dari handuk? Tidak, handuk mereka warnanya hijau lumut dan putih gading. Mungkin dari lap debu? Bisa jadi. Ibu Ratmi kadang membersihkan meja rias dengan lap berwarna-warni. Misteri serat benang merah ini menjadi fokus mental Sisirius selama beberapa jam ke depan. Ia memikirkan kemungkinan asal-usulnya, jalur perjalanannya hingga berakhir di sela giginya. Apakah ini pertanda? Pertanda akan sesuatu yang… merah? Tentu saja tidak. Kemungkinan besar hanya serat acak dari lap pembersih. Tapi memikirkannya lebih menarik daripada tidak memikirkan apa-apa.
+
+Debu terus menumpuk perlahan. Cahaya matahari bergeser, mengubah sudut bayangan botol gel rambut. Di luar jendela, terdengar suara tukang roti keliling membunyikan klakson khasnya. Nada yang sama, dimainkan pada jam yang kurang lebih sama setiap hari. Konsistensi yang hampir menyakitkan.
+
+## Bab Empat: Sore Hari, Pembersihan Rutin, dan Renungan Tentang Plastik
+
+Sore hari membawa kembalinya Bapak Sudarmin. Langkah kakinya terdengar di koridor. Ia masuk kamar, meletakkan tas kerjanya (yang mengeluarkan bunyi 'buk' membosankan), dan melonggarkan dasinya (motif garis-garis biru dongker dan abu-abu, sangat konservatif). Ia tidak langsung berinteraksi dengan Sisirius. Biasanya ada jeda, waktu untuk berganti pakaian atau sekadar duduk termenung di tepi ranjang.
+
+Sekitar pukul 17:30, sebelum mandi sore, Bapak Sudarmin kadang melakukan 'pembersihan ringan'. Ia mengambil Sisirius, membawanya ke wastafel kamar mandi, dan menyiramnya di bawah keran. Air dingin mengalir deras, melarutkan sisa-sisa gel Cap Kuda Terbang dan, syukurlah, menghilangkan serat benang merah misterius itu. Misteri terpecahkan tanpa jawaban definitif. Mungkin memang lebih baik begitu.
+
+Bapak Sudarmin kemudian menggosok gigi-gigi Sisirius dengan sikat gigi bekas yang sudah tidak layak pakai untuk gigi manusia. Proses ini sedikit kasar, bulu sikat yang keras menggaruk permukaan plastik Sisirius. Tapi Sisirius menerimanya sebagai bagian dari rutinitas. Setelah dibilas lagi, ia diketuk-ketukkan pelan di tepi wastafel untuk menghilangkan sisa air, lalu diletakkan kembali di meja rias, kali ini di atas selembar tisu bersih yang disiapkan Ibu Ratmi entah kapan.
+
+Berbaring di atas tisu, Sisirius merenung. Ia terbuat dari plastik, kemungkinan besar Polipropilena atau ABS (Akrilonitril Butadiena Stirena). Polimer termoplastik. Hasil dari proses polimerisasi adisi. Rantai panjang molekul hidrokarbon. Sungguh sebuah keajaiban teknik kimia. Namun, di sini ia berakhir, sebagai alat untuk merapikan rambut seorang pria paruh baya di perumahan pinggiran kota. Apakah ini takdir mulia bagi sebuah gumpalan polimer yang begitu kompleks? Mungkin. Mungkin juga tidak. Pertanyaan ini tidak terlalu mengganggu Sisirius. Ia lebih tertarik pada bagaimana tetesan air terakhir menguap dari permukaannya, mengikuti hukum termodinamika dan tekanan uap. Jauh lebih konkret.
+
+## Bab Lima: Malam, Potensi Bahaya yang Tidak Terjadi, dan Siklus Berulang
+
+Malam di Perumahan Griya Kencana Asri Blok Z Nomor 13 tidak jauh berbeda dengan siangnya, hanya lebih gelap dan lebih banyak nyamuk. Bapak Sudarmin dan Ibu Ratmi biasanya menonton televisi di ruang keluarga. Suara tawa kalengan dan musik latar dramatis kadang terdengar samar-samar sampai ke kamar tidur.
+
+Sekitar pukul 21:48, terjadi sedikit insiden. Ibu Ratmi masuk ke kamar untuk mengambil sesuatu dari laci meja rias. Sambil membuka laci yang sedikit seret itu, sikunya tanpa sengaja menyenggol Sisirius. Sisirius terdorong, bergeser beberapa sentimeter, dan berhenti tepat di tepi meja. Jantung plastiknya (jika ia punya) mungkin akan berdebar kencang. Potensi jatuh! Potensi benturan dengan lantai! Potensi patah!
+
+Tapi tidak. Sisirius hanya bergoyang sedikit lalu diam. Ibu Ratmi, setelah mengambil apa pun yang dicarinya dari laci (Sisirius tidak bisa melihatnya, mungkin plester luka atau obat sakit kepala), menutup laci itu kembali (dengan bunyi 'breg' yang sama membosankannya) dan keluar kamar tanpa menyadari momen 'nyaris' yang baru saja dialami Sisirius.
+
+Kesempatan untuk mengalami sesuatu yang berbeda, bahkan jika itu adalah kerusakan, telah berlalu begitu saja. Sisirius kembali ke posisinya yang sedikit lebih dekat ke tepi meja, tapi masih aman. Malam kembali hening, hanya dipecah oleh dengkuran Bapak Sudarmin yang kembali mengikuti irama 4/4 standar setelah ia tidur beberapa saat kemudian.
+
+Sisirius Plastikanto menunggu pagi. Menunggu sinar matahari menerobos celah gorden. Menunggu partikel debu menari. Menunggu ritual penyisiran 94 detik. Menunggu kemungkinan adanya serat benang dengan warna lain, atau mungkin tidak ada serat sama sekali. Menunggu Kucing Oren melintas tanpa minat. Menunggu pembersihan di wastafel. Menunggu potensi bahaya yang tidak pernah benar-benar terwujud. Siklus terus berlanjut. Tidak ada yang benar-benar menarik terjadi. Dan bagi Sisirius, itu mungkin sudah cukup. Atau mungkin juga tidak. Sulit untuk dikatakan, karena ia hanyalah sebuah sisir plastik berwarna biru pudar. Dan sisir tidak banyak bicara. Apalagi menulis memoar yang menarik.
+
+---
+
+**Illustration:** "An anthropomorphic blue plastic comb named Sisirius Plastikanto lying flat on a cheap wooden dressing table. Sunlight streams in, highlighting dust particles dancing in the air. Next to the comb is a half-empty bottle of hair gel parodying a strong-hold brand, with a tiny, dried gel stalactite hanging from the slightly askew cap. The comb has a single, tiny red thread stuck between two of its teeth, looking slightly perplexed (if a comb could look perplexed). The overall mood is mundane yet absurdly detailed."

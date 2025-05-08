@@ -1,0 +1,43 @@
+# Arsip Kertas Penyebab Kiamat Skala RT
+
+## Kota yang Lebih Suka Kemarin Daripada Besok
+
+Panggangan Raya pernah menjadi tempat yang menjanjikan. Setidaknya, itulah yang dikatakan brosur-brosur pariwisata edisi lawas yang sekarang, ironisnya, menjadi bagian dari tumpukan artefak yang disalahkan atas keruntuhan kota ini. Dulu, katanya, Panggangan Raya adalah mercusuar inovasi, tempat lahirnya gagasan-gagasan cemerlang seperti "mesin pembuat teh otomatis yang bisa diajak curhat" dan "sandal jepit anti-hilang sebelah". Kini? Panggangan Raya lebih mirip museum peradaban yang lupa membayar iuran kebersihan.
+
+Jalanan, yang dulu mulus laksana pipi bayi setelah pakai bedak mahal, kini menyerupai permukaan keju Swiss yang dilewati truk tronton. Gedung-gedung tinggi yang dulu berkilauan angkuh, sekarang tampak murung dan mengelupas, seolah-olah mereka menderita krisis identitas arsitektural. Teknologi? Jangan ditanya. Orang-orang di sini kembali berkomunikasi dengan alat yang disebut "pager" – bukan karena retro itu keren, tapi karena jaringan seluler terakhir kali berfungsi stabil saat dinosaurus masih mempertimbangkan investasi properti. Dan semua ini, menurut analisis mendalam saya (dan beberapa pamflet yang saya temukan terselip di antara tumpukan koran bekas), disebabkan oleh satu hal: obsesi kolektif terhadap kliping berita.
+
+Bukan berita penting, tentu saja. Bukan skandal politik, bukan penemuan ilmiah revolusioner, bukan pula berita bencana alam yang mengguncang. Oh, tidak. Itu terlalu… relevan. Yang diburu oleh warga Panggangan Raya adalah potongan-potongan berita dari masa lalu yang tingkat kepentingannya setara dengan debu di bawah sofa. Artikel berjudul "Tips Jitu Mengupas Bawang Tanpa Nangis (Edisi 1993)", "Jadwal Lomba Balap Kelereng Antar-RT Se-Kelurahan Sukamaju Jaya", atau yang paling legendaris, "Bu Ruminah Menemukan Kembali Kunci Gudangnya Setelah Tiga Hari Pencarian Intensif". Ya, jenis berita yang bahkan oleh editor korannya sendiri mungkin sudah dilupakan lima menit setelah dicetak.
+
+## Wabah Pemotongan dan Penempelan
+
+Semua dimulai dengan tenang, seperti kebanyakan bencana skala peradaban. Awalnya hanya hobi eksentrik Pak Broto, pensiunan pegawai arsip kecamatan yang memiliki terlalu banyak waktu luang dan gunting. Dia mulai mengumpulkan kliping berita-berita remeh dari koran-koran lawas, menempelkannya dengan rapi di buku-buku besar yang dia beri label seperti "Kejadian-Kejadian Signifikan yang Sama Sekali Tidak Signifikan, Vol. 1". Orang-orang menertawakannya, tentu saja. Sampai suatu hari, entah bagaimana, hobi ini menular.
+
+Seperti virus influenza yang sangat spesifik dan aneh, "Demam Kliping" menyebar. Pertama ke tetangga Pak Broto, lalu ke seluruh RT, RW, kelurahan, hingga akhirnya menginfeksi seluruh Panggangan Raya. Orang-orang mulai mengabaikan pekerjaan mereka. Para dokter bedah meninggalkan pasien di meja operasi demi mencari kliping tentang "Pameran Bonsai Tingkat Kabupaten Tahun 1988". Insinyur sipil membiarkan jembatan reyot demi memburu artikel "Cara Membuat Ketupat Anti Gagal Versi Nenek Juminten". Rapat dewan kota dibubarkan lebih awal karena seorang anggota dewan tiba-tiba teringat bahwa koran terbitan 17 Agustus 1991 mungkin memuat berita tentang lomba panjat pinang yang pernah diikutinya saat SD.
+
+Kekacauan pun terjadi, bukan dalam bentuk ledakan atau kerusuhan, melainkan dalam bentuk pengabaian massal yang sopan. Infrastruktur mulai keropos karena tidak ada yang peduli memperbaikinya. Ekonomi terjun bebas karena semua orang terlalu sibuk menukar kliping "Final Lomba Cerdas Cermat PKK" dengan kliping "Diskon Spesial Pembelian Panci di Toko Makmur Jaya". Rumah-rumah dipenuhi tumpukan koran dan album kliping yang tingginya menyaingi perabotan, bahkan kadang-kadang menggantikan fungsi dinding atau tempat tidur. Saya pernah mengunjungi rumah seseorang yang ruang tamunya hanya bisa dimasuki dengan cara merangkak melalui terowongan yang terbuat dari bundel koran "Pikiran Rakyat" edisi 1990-an.
+
+Pemerintah? Oh, mereka mencoba menghentikannya. Awalnya. Mereka mengeluarkan peraturan, mengadakan kampanye "Stop Menggunting, Mulai Membangun!", bahkan menyita gunting secara massal. Tapi semua sia-sia. Pada akhirnya, para pejabat itu sendiri yang menyerah. Walikota Panggangan Raya terakhir kali terlihat di depan publik sedang bertransaksi sengit di pasar loak, menukar kliping langka tentang "Pembukaan Toko Kelontong Baru Pak Bejo" dengan tiga kliping jadwal pemadaman listrik bergilir tahun 1987.
+
+## Teori Konspirasi Kertas Koran
+
+Sebagai seorang pengamat (baca: pengangguran dengan terlalu banyak waktu luang dan akses internet sporadis), saya mencoba memahami fenomena ini. Mengapa? Mengapa berita sepele ini begitu penting? Jawaban datang dalam bentuk pertemuan tak sengaja dengan sosok misterius yang dikenal sebagai "Sang Juru Arsip Agung", pemimpin de facto kultus kliping ini.
+
+Namanya Pak Tejo, seorang pria paruh baya dengan kacamata setebal dasar botol soda dan jaket yang tampaknya terbuat seluruhnya dari potongan kliping yang dijahit tangan. Dia menjelaskan, dengan nada penuh konspirasi dan aroma debu kertas tua, bahwa kliping-kliping ini bukanlah sekadar sampah sejarah. Oh, bukan. Menurutnya (dan ribuan pengikutnya), kliping-kliping remeh ini adalah bagian dari puzzle raksasa, sebuah kode terenkripsi yang ditinggalkan oleh… yah, dia tidak begitu yakin oleh siapa, mungkin "Peradaban Terdahulu yang Bijaksana" atau "Alien Iseng".
+
+Kode ini, jika berhasil dipecahkan dengan mengumpulkan dan menyusun kliping yang tepat dalam urutan yang benar, konon akan mengungkap rahasia terbesar alam semesta: resep asli dan paling otentik dari Puding Karamel Legendaris Bu Menuk yang hilang dari peredaran sejak tahun 1995 setelah beliau pindah ke luar kota tanpa meninggalkan catatan.
+
+Ya. Resep puding. Itulah tujuan akhir dari semua kegilaan ini. Kebahagiaan abadi, pencerahan spiritual, dan kedamaian dunia, menurut Pak Tejo, semuanya terkandung dalam tekstur lembut dan saus karamel manis dari puding legendaris itu. Kliping tentang lomba lari karung, jadwal pemadaman listrik, atau kunci gudang Bu Ruminah adalah petunjuk-petunjuk kecil menuju resep sakral tersebut.
+
+Saat itu, sebuah pikiran melintas di benak saya, sebuah pikiran yang begitu jelas namun tampaknya luput dari perhatian semua orang di Panggangan Raya. Bagaimana jika kliping ini hanyalah pengalih perhatian? Bagaimana jika kemunduran ini bukan disebabkan oleh obsesi kertas koran, melainkan sesuatu yang lain? Sesuatu yang lebih besar, lebih membosankan, seperti krisis ekonomi global yang tak terhindarkan, atau mungkin kebijakan pemerintah yang memang dari dulu sudah payah, atau bahkan wabah jamur spora aneh yang tumbuh di tumpukan koran lembap dan mengeluarkan gas yang membuat orang jadi terobsesi pada hal-hal trivial?
+
+Kliping berita itu mungkin bukan penyebabnya, melainkan gejalanya. Kambing hitam yang nyaman untuk menjelaskan mengapa semuanya berantakan. Orang-orang terlalu sibuk mencari resep puding Bu Menuk untuk menyadari bahwa atap rumah mereka bocor, jembatan mereka runtuh, dan masa depan mereka perlahan memudar menjadi arsip usang.
+
+## Epilog di Tengah Tumpukan Kertas
+
+Saya mencoba menyampaikan teori alternatif ini kepada Pak Tejo. Dia hanya tersenyum maklum, menepuk pundak saya, lalu menawarkan untuk menukar kliping "Tips Merawat Tanaman Hias Aglonema" milik saya (yang saya temukan di jalan) dengan kliping langka miliknya tentang "Seminar Pertanian Terpadu Desa Wonokromo Tahun 1992". Saya menolak dengan sopan.
+
+Panggangan Raya tetap seperti itu. Mundur, kacau, tapi anehnya… tenang. Orang-orang sibuk dalam dunianya sendiri, merangkai potongan-potongan masa lalu, berharap menemukan jawaban atas pertanyaan yang salah dalam tumpukan kertas yang menggunung. Mungkin mereka benar. Mungkin kebahagiaan memang ada di dasar mangkuk puding karamel. Atau mungkin, peradaban memang ditakdirkan untuk berakhir bukan dengan ledakan dahsyat, tapi dengan suara gunting memotong kertas koran tua, mencari berita tentang kucing yang menang lomba lari karung. Saya sendiri? Saya mulai berpikir untuk mengoleksi tutup botol. Katanya, ada kode rahasia juga di baliknya.
+
+---
+
+**Illustration:** "A cityscape resembling a dilapidated Panggangan Raya, where buildings are patched with newspaper clippings and roads are uneven. In the foreground, eccentric citizens are meticulously cutting newspapers, ignoring a crumbling bridge behind them. One figure, Pak Tejo, proudly wears a jacket made of clippings, examining a tiny piece of paper with a magnifying glass, oblivious to the surrounding decay. The overall mood is absurdly cheerful chaos."

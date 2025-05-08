@@ -1,0 +1,81 @@
+# Kronik Alas Kaki Tak Terbatas
+
+Kota metropolis Kotakartonika suatu hari terbangun dengan pengumuman yang mengguncang fondasi peradabannya—atau setidaknya, fondasi alas kakinya. Melalui siaran interkom kota yang biasanya hanya mengumumkan jadwal pembersihan selokan terjadwal atau peringatan tentang burung camar pencuri dompet, Walikota Agung Bariton Supranada mengumumkan kebijakan baru: "Sepatu Gratis Universal." Mulai detik itu, semua jenis sepatu, sandal, selop, bot, dan segala varian pelindung kaki lainnya, menjadi gratis 100% untuk seluruh warga. Kebijakan ini, didanai oleh sumber yang misterius dan sedikit mencurigakan (rumor beredar melibatkan surplus pajak permen karet atau investasi tak terduga dari koloni penguin Antartika yang melek finansial), disambut dengan campuran antara euforia massal dan kebingungan total. Bagaimana sebuah kota bisa tiba-tiba menggratiskan sesuatu yang begitu fundamental namun sering diabaikan seperti sepatu? Misteri itu, bagaimanapun, segera tenggelam oleh hiruk-pikuk warga yang menyerbu toko-toko sepatu yang sekarang lebih mirip pusat distribusi amal daripada butik.
+
+## ## Kedatangan Orang Asing Berkaki Polos
+
+Di tengah gegap gempita awal kebijakan Sepatu Gratis Universal, seorang pria bernama Joni Kakiplasenta tiba di Stasiun Sentral Kotakartonika. Joni, yang berasal dari desa terpencil di mana konsep "sepatu" lebih merupakan legenda urban daripada kebutuhan sehari-hari (mereka lebih suka berjalan di atas lumut abadi yang nyaman), merasa sedikit overwhelmed. Ia datang ke Kotakartonika dengan harapan memulai hidup baru sebagai peniup balon profesional, sebuah profesi yang sayangnya belum terlalu diminati di kota itu.
+
+Hal pertama yang membingungkannya adalah pemandangan di stasiun. Orang-orang berlarian membawa tumpukan kotak sepatu, beberapa bahkan mengenakan tiga lapis sepatu berbeda di setiap kaki – mungkin sebagai bentuk efisiensi transportasi atau pernyataan mode yang sangat avant-garde. Seorang wanita tua melewatinya sambil mendorong troli belanja yang penuh dengan sepatu hak tinggi berwarna neon, sesekali berhenti untuk memoles salah satunya dengan lengan bajunya.
+
+"Permisi," Joni memberanikan diri bertanya pada seorang pria yang sedang mencoba memakai sepatu bot koboi di atas sepatu ketsnya, "Apakah ada festival sepatu hari ini?"
+
+Pria itu, yang kemudian memperkenalkan dirinya sebagai Kliwon Tapak, mantan penjual sepatu paling sukses di Blok Mawar (sebelum profesinya tiba-tiba menjadi usang), menatap Joni dengan pandangan campur aduk antara kasihan dan geli. "Festival? Oh, anak muda. Ini bukan festival. Ini... normalitas baru." Ia menghela napas panjang, terdengar seperti balon kempes. "Sepatu gratis, kau tahu. Semuanya. Selamanya."
+
+Joni mengerjap. "Gratis? Seperti... udara?"
+
+"Kurang lebih," Kliwon mendengus. "Hanya saja udara tidak datang dalam ukuran 42 atau dengan sol karet anti-slip." Ia kemudian berjalan terseok-seok, kombinasi sepatu bot dan ketsnya menghasilkan bunyi 'klok-klak-desh' yang aneh.
+
+Joni Kakiplasenta, sang pendatang baru berkaki polos (secara harfiah, karena ia hanya memakai sandal anyaman daun lontar tipis dari desanya), merasa bahwa petualangannya di Kotakartonika akan jauh lebih aneh dari yang ia bayangkan. Ia bahkan belum mulai mencari tempat kursus meniup balon berbentuk angsa.
+
+## ## Era Akumulasi Alas Kaki dan Krisis Identitas Profesional
+
+Beberapa minggu setelah pengumuman bersejarah itu, Kotakartonika mulai menunjukkan gejala-gejala aneh dari overdosis sepatu gratis. Fenomena pertama yang paling mencolok adalah "Akumulasi Alas Kaki Akut." Apartemen-apartemen kecil mulai sesak bukan karena perabotan, tetapi karena tumpukan sepatu. Orang-orang mengambil sepatu bukan karena butuh, tapi karena... bisa. Lemari pakaian runtuh di bawah beban sepatu lari yang belum pernah dipakai, sepatu pesta yang tak pernah melihat lantai dansa, dan sandal jepit dengan motif flamingo yang jumlahnya cukup untuk seluruh populasi flamingo di dunia.
+
+Bibi Lungsin, seorang pensiunan penenun benang dari Distrik Benang Kusut, menemukan panggilan hidup baru. Dengan semangat seorang seniman avant-garde, ia mulai mengumpulkan sepatu-sepatu yang dibuang atau tidak diinginkan (yang jumlahnya meningkat secara eksponensial setiap hari) dan merakitnya menjadi instalasi seni raksasa di halaman depan rumahnya. Karyanya yang paling terkenal adalah "Monumen Sepatu Bot yang Merenung," sebuah struktur setinggi tiga meter yang terbuat dari sepatu bot hujan bekas, yang menurut Bibi Lungsin, "mewakili kesedihan kolektif para petani urban yang tak pernah melihat lumpur." Para kritikus seni lokal terbelah; ada yang memujinya sebagai visioner, ada yang menyarankan agar ia lebih banyak minum teh herbal penenang.
+
+Sementara itu, Kliwon Tapak, sang mantan penjual sepatu, mengalami krisis identitas yang mendalam. Keahliannya dalam mencocokkan bentuk kaki dengan model sepatu, pengetahuannya tentang jenis kulit dan teknologi sol, kini tak berharga. Ia mencoba berbagai profesi baru: menjadi pemandu wisata spesialis trotoar ("Lihat tekstur paving block ini! Ideal untuk sepatu bersol tipis!"), menjadi konsultan "feng shui kaki" (menyarankan arah hadap jari kaki untuk keberuntungan maksimal), bahkan mencoba menjadi "penyemir sepatu gratis" (yang tentu saja tidak ada peminatnya).
+
+Akhirnya, dalam sebuah momen pencerahan yang absurd di tengah tumpukan sepatu bot kulit imitasi di depan bekas tokonya, Kliwon menemukan jalannya. Ia menjadi "Kurator Jejak Kaki." Tugasnya: mendokumentasikan dan menginterpretasikan jejak kaki yang ditinggalkan oleh berbagai jenis sepatu gratis di seluruh kota. "Setiap jejak," ia menjelaskan dengan sungguh-sungguh kepada Profesor Agamemnon Spatula, seorang akademisi dari Universitas Baut Longgar yang sedang meneliti fenomena ini, "menceritakan sebuah kisah. Jejak sepatu lari 'Naiki Air Maksmal' yang terbata-bata ini? Mungkin milik seseorang yang baru memulai resolusi Tahun Baru... di bulan Oktober."
+
+Profesor Spatula mencatat dengan tekun, sesekali mengernyit melihat koleksi sepatu Kliwon yang kini dipakai sebagai topi, gelang, dan bahkan bantalan duduk. "Fenomena yang sungguh... podiatrik," gumam sang profesor.
+
+## ## Munculnya Subkultur Sepatu dan Flu Adidos
+
+Seiring berjalannya waktu, dampak sepatu gratis meresap lebih dalam ke struktur sosial Kotakartonika. Subkultur-subkultur aneh mulai bermunculan, semuanya berpusat pada alas kaki. Ada "Kaum Sol Keras," kelompok puritan yang menolak sepatu gratis modern dan hanya mau memakai sepatu kayu tradisional (yang ironisnya harus mereka buat sendiri karena tidak termasuk dalam program gratis). Ada pula "Kolektor Kotak Kosong," orang-orang yang terobsesi mengumpulkan kotak sepatu gratis, mengabaikan isinya sama sekali, dan membangun benteng kardus di taman-taman kota.
+
+Mode pun menjadi medan pertempuran ideologis. Beberapa warga menganut "Minimalisme Kaki," hanya mengambil sepasang sepatu paling sederhana dan memakainya sampai hancur lebur sebagai bentuk protes terhadap konsumerisme alas kaki yang merajalela. Yang lain, seperti para anggota "Liga Sepatu Bertingkat," bersaing untuk melihat siapa yang bisa memakai lapisan sepatu paling banyak secara bersamaan. Rekor tidak resmi dipegang oleh seorang remaja bernama Budi Berlapis yang berhasil memakai tujuh pasang sepatu berbeda di satu kaki (termasuk sepasang sepatu roda di lapisan paling luar).
+
+Namun, konsekuensi yang paling tak terduga adalah munculnya "Flu Adidos." Ini adalah penyakit misterius dengan gejala bersin-bersin tak terkendali, ruam berwarna biru tiga garis di telapak kaki, dan keinginan kuat untuk melakukan breakdance di tempat umum. Profesor Spatula, setelah penelitian mendalam (yang melibatkan pengumpulan sampel keringat dari lapisan sepatu ketujuh Budi Berlapis), menyimpulkan bahwa Flu Adidos kemungkinan disebabkan oleh reaksi alergi terhadap kombinasi bahan sintetis murah yang digunakan dalam produksi massal sepatu gratis merek "Adidos" (sebuah parodi jelas dari merek terkenal) dan kurangnya sirkulasi udara akibat tren sepatu berlapis. Departemen Kesehatan Kotakartonika mengeluarkan peringatan resmi, menyarankan warga untuk "membatasi pemakaian sepatu Adidos tidak lebih dari tiga lapis secara bersamaan."
+
+Joni Kakiplasenta, yang masih mencoba memahami seluk-beluk kota, tanpa sengaja tertular Flu Adidos setelah menerima sepasang sepatu kets Adidos gratis dari seorang dermawan jalanan yang terlalu antusias. Akibatnya, presentasi pertamanya untuk mendapatkan lisensi peniup balon profesional berakhir kacau balau ketika ia tiba-tiba mulai bersin tak henti-hentinya dan melakukan gerakan windmill di depan dewan juri yang terkejut. Lisensinya ditolak dengan catatan "potensi gangguan publik akibat gerakan tari spontan."
+
+## ## Departemen Distribusi dan Gunung Sepatu Gugur
+
+Logistik di balik penyediaan sepatu gratis tanpa henti untuk seluruh populasi Kotakartonika adalah mimpi buruk birokrasi yang absurd. Departemen Distribusi Alas Kaki Absolut (DDAKA), sebuah badan yang baru dibentuk dan dikelola oleh mantan pustakawan dan ahli filateli, kewalahan. Gudang-gudang mereka meluap. Truk-truk pengangkut sepatu terjebak macet di jalan-jalan yang dipenuhi orang-orang yang mencoba sepatu baru di tengah jalan.
+
+Masalah utama DDAKA bukanlah kekurangan sepatu, tetapi kelebihannya. Pabrik-pabrik misterius (yang menurut teori konspirasi terletak di dimensi lain atau dijalankan oleh tupai yang sangat terorganisir) terus memproduksi sepatu dengan kecepatan yang mengerikan. Sepatu-sepatu ini dikirim ke Kotakartonika tanpa henti, seringkali dalam model dan ukuran yang paling tidak populer. Kota itu mulai tenggelam dalam lautan sepatu ukuran 52 berwarna kuning mustard dan sandal jepit kiri dengan gambar politisi yang sudah lama dilupakan.
+
+Tempat Pembuangan Akhir (TPA) Kotakartonika, yang sebelumnya sudah berjuang menampung sampah kota, kini didominasi oleh gundukan sepatu bekas. Gundukan ini tumbuh begitu besar sehingga mulai mengembangkan ekosistemnya sendiri, dihuni oleh spesies baru tikus yang bersarang di dalam sepatu bot dan burung-burung yang menggunakan tali sepatu untuk membangun sarang. Warga mulai menyebutnya "Gunung Sepatu Gugur."
+
+Profesor Spatula melihat ini sebagai peluang penelitian unik. "Ini adalah stratigrafi sosial dalam bentuk alas kaki!" serunya antusias saat memanjat lereng sepatu kets usang. "Lapisan bawah ini, dominasi sepatu pantofel coklat, jelas menunjukkan era pra-gratisasi. Lalu lihat ini! Ledakan sepatu olahraga neon di pertengahan era, diikuti oleh lapisan tebal sandal 'Kroks' palsu berwarna lumpur – mungkin menandakan periode keputusasaan estetika massal."
+
+Bibi Lungsin juga terinspirasi. Ia mulai memproyeksikan pembuatan "Replika Gunung Sepatu Gugur Skala 1:10" di taman kota, menggunakan sepatu-sepatu yang ia kumpulkan. Proyek ini, tentu saja, membutuhkan lebih banyak sepatu bekas, menciptakan lingkaran setan pengumpulan sepatu yang semakin memperparah masalah.
+
+Joni Kakiplasenta, setelah sembuh dari Flu Adidos (berkat ramuan tradisional desanya yang melibatkan lumut dan air embun pagi), menemukan pekerjaan sementara sebagai "Pengurai Tali Sepatu Kusut" di salah satu pusat distribusi DDAKA. Itu adalah pekerjaan yang monoton, tetapi setidaknya memberinya penghasilan untuk membeli balon berkualitas tinggi. Ia sering merenung, sambil mengurai simpul mati pada tali sepatu bot militer ukuran anak-anak, apakah dunia luar Kotakartonika juga seaneh ini.
+
+## ## Klimaks di Kaki Gunung dan Resolusi yang Tidak Terduga
+
+Suatu sore yang cerah namun berangin kencang, peristiwa yang telah lama dikhawatirkan (atau setidaknya dibayangkan oleh Profesor Spatula dalam skenario terburuknya) terjadi. Struktur Gunung Sepatu Gugur yang megah namun tidak stabil itu mulai bergeser. Dipicu oleh getaran dari truk DDAKA yang membongkar muatan baru berupa ribuan sepatu balet pria ukuran 48, longsoran sepatu pun dimulai.
+
+Bukan longsoran batu atau tanah, melainkan longsoran sepatu bot, sepatu kets, sandal, dan selop. Awalnya hanya beberapa sepatu yang menggelinding, lalu menjadi aliran deras, dan akhirnya berubah menjadi tsunami alas kaki berwarna-warni yang meluncur menuruni lereng gunung sampah itu menuju pinggiran kota.
+
+Secara kebetulan, Joni Kakiplasenta sedang berlatih meniup balon berbentuk kapibara raksasa di taman terdekat. Kliwon Tapak sedang mendokumentasikan jejak kaki unik seekor kucing yang memakai sepatu bayi di trotoar tak jauh dari situ. Bibi Lungsin sedang memberikan sentuhan akhir pada replika Gunung Sepatu Gugurnya. Dan Profesor Spatula sedang berada di lereng gunung itu sendiri, mengambil sampel sol sepatu era "Sandal Jepit Patriotik."
+
+Longsoran sepatu itu, meskipun terlihat dramatis, ternyata tidak seberbahaya yang dibayangkan. Kecepatan luncurnya relatif lambat, dan sifat sepatu yang empuk (kebanyakan) berarti dampaknya lebih mirip dihujani bantal daripada batu. Namun, kekacauan tetap terjadi.
+
+Joni Kakiplasenta mendapati dirinya terdampar di atas rakit darurat yang terbuat dari balon kapibaranya yang setengah jadi, mengapung di lautan sepatu kets berwarna pastel. Kliwon Tapak secara refleks mulai mengkategorikan jenis-jenis sepatu yang meluncur melewatinya ("Ah, 'Ventura Palsu' edisi terbatas! Jarang terlihat!"). Bibi Lungsin, alih-alih panik, malah bersorak gembira karena mendapatkan "material gratis" dalam jumlah besar yang dikirim langsung ke lokasi proyeknya. Profesor Spatula berhasil menyelamatkan diri dengan berselancar menuruni longsoran menggunakan sepasang papan ski air yang entah bagaimana bisa ada di tumpukan sampah itu, sambil terus membuat catatan lapangan.
+
+Peristiwa yang kemudian dikenal sebagai "Longsoran Alas Kaki Agung" itu menjadi titik balik bagi Kotakartonika. Alih-alih menghentikan kebijakan sepatu gratis, kota itu justru menerimanya dengan cara yang lebih aneh lagi.
+
+Arsitek mulai bereksperimen menggunakan sepatu bekas sebagai bahan bangunan isolasi atau dekorasi fasad. Jalanan tertentu diaspal ulang menggunakan campuran aspal dan sol karet daur ulang, menciptakan permukaan jalan yang sedikit membal. DDAKA akhirnya menemukan solusi logistik: mereka meluncurkan program "Adopsi Sepatu Misterius," di mana warga bisa berlangganan untuk menerima sekotak sepatu acak setiap bulan, mengubah kelebihan pasokan menjadi semacam lotere alas kaki.
+
+Kliwon Tapak menjadi selebriti lokal sebagai "Peramal Jejak Kaki," mengklaim bisa membaca masa depan seseorang hanya dengan melihat pola keausan pada sol sepatu mereka. Museum Seni Sepatu Bekas Bibi Lungsin menjadi atraksi wisata populer. Profesor Spatula menerbitkan makalahnya yang monumental, "Fenomena Filantropi Podiatrik: Analisis Sosio-Ekonomi Pemberian Sepatu Gratis di Kotakartonika," yang membuatnya mendapatkan penghargaan Ig Nobel bidang Ekonomi.
+
+Dan Joni Kakiplasenta? Setelah pengalaman terapung di lautan sepatu, ia memutuskan bahwa meniup balon mungkin terlalu biasa untuk kota seaneh Kotakartonika. Ia menemukan ceruk pasarnya: menjadi instruktur "Aerobik Bersepatu Berlapis," sebuah olahraga baru yang menggabungkan kebugaran dengan tantangan keseimbangan memakai banyak sepatu sekaligus. Anehnya, kelasnya selalu penuh.
+
+Kotakartonika tidak pernah kembali normal, tetapi mereka menemukan keseimbangan absurd mereka sendiri. Sepatu tetap gratis, masalah tetap ada, tetapi warga telah belajar untuk berjalan (atau berlari, atau melompat, atau berselancar di atas longsoran sepatu) melewatinya, satu langkah (atau tujuh lapis langkah) pada satu waktu. Udara kota kini secara permanen berbau samar karet sintetis dan kulit imitasi, aroma khas peradaban yang dibangun di atas fondasi alas kaki tak terbatas.
+
+---
+
+**Illustration:** "A chaotic but colorful scene: a slow-motion avalanche of thousands of mismatched shoes (sneakers, boots, sandals, high heels) tumbling down a huge garbage heap stylized as a mountain. In the foreground, a man (Joni) is floating awkwardly on a half-inflated animal-shaped balloon amidst the sea of shoes. Another man (Kliwon) nearby ignores the chaos and intently examines a shoe footprint on the pavement with a magnifying glass. An elderly woman (Bibi Lungsin) cheers happily as shoes rain down around her artistic sculpture made of old boots. A professor (Profesor Spatula) is comically surfing down the shoe avalanche on water skis."

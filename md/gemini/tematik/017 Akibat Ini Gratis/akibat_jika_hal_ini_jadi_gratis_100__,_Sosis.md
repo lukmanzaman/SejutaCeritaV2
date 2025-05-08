@@ -1,0 +1,49 @@
+# Revolusi Silinder Daging
+
+## Epidemi Kebahagiaan Berbentuk Tabung
+
+Semuanya dimulai pada hari Selasa yang biasa-biasa saja, jenis Selasa yang biasanya hanya ditandai dengan penyesalan samar karena akhir pekan masih terasa jauh dan fakta menyedihkan bahwa tempat sampah belum diangkut. Namun, Selasa ini berbeda. Selasa ini adalah hari di mana Pemerintah Kota Krengsengan, dalam sebuah manuver yang akan dicatat sejarah sebagai puncak kecemerlangan atau kebodohan kolosal (juri masih berdebat, mungkin sambil mengunyah), mengumumkan bahwa Sosis Cap Jempol Kaki—kebanggaan lokal, bahan pokok diet, dan sesekali digunakan sebagai pemberat kertas darurat—akan menjadi gratis. Sepenuhnya. Selamanya. Atau setidaknya sampai pemberitahuan lebih lanjut, yang dalam bahasa birokrasi bisa berarti apa saja antara minggu depan hingga setelah alam semesta mengalami keruntuhan panas.
+
+Saya, Barnabas Tumpal, seorang pria yang rutinitas hariannya melibatkan pemilahan arsip pajak properti dari tahun 1978 dan memastikan staples di mejanya menghadap ke arah yang benar, menyambut berita ini dengan tingkat kegembiraan yang biasanya saya simpan untuk penemuan formulir yang hilang atau akhir dari musim hujan. Gratis! Kata itu bergema di lorong-lorong Balai Kota yang berdebu seperti simfoni surgawi. Sosis! Makanan para dewa, atau setidaknya makanan para pekerja kantoran yang lupa membawa bekal. Kombinasi keduanya adalah sebuah konsep yang begitu agung, begitu indah, sehingga otak saya yang terbiasa dengan monoton nyaris tidak bisa memprosesnya.
+
+Tentu saja, ada sedikit skeptisisme awal. "Gratis?" tanya Pak Bejo dari departemen sanitasi, matanya menyipit curiga. "Pasti ada udang di balik sosis," tambahnya, sebuah metafora yang agak membingungkan mengingat udang dan sosis jarang berbagi habitat alami yang sama. Tapi pengumuman itu tegas, dipampang di layar LED raksasa di alun-alun kota yang biasanya menampilkan jam digital yang waktunya selalu salah lima belas menit: "SOSIS CAP JEMPOL KAKI: GRATIS UNTUK SEMUA WARGA KRENGSENGAN! SEKARANG DAN (MUNGKIN) SELAMANYA!"
+
+## Antrean Menuju Nirvana Sosis
+
+Hari-hari berikutnya adalah kabut kebahagiaan berlapis lemak. Kota Krengsengan berubah. Orang-orang yang biasanya menghabiskan pagi mereka dengan menggerutu tentang lalu lintas atau harga cabai, kini berbaris rapi (atau, lebih sering, tidak rapi sama sekali) di depan truk-truk distribusi sosis yang secara ajaib muncul di setiap sudut jalan. Senyum tersungging di mana-mana, diselingi oleh suara mendesis sosis yang dipanggang di atas panggangan portabel yang dibawa warga dari rumah.
+
+Saya sendiri mengambil cuti sakit selama tiga hari dengan alasan "kondisi darurat gastrointestinal yang mendesak," yang secara teknis tidak bohong, karena perut saya memang mendesak untuk diisi sosis gratis. Rumah saya, yang sebelumnya dihiasi tumpukan kertas arsip, kini mulai menyerupai gudang sosis. Di bawah tempat tidur, di lemari pakaian, bahkan di dalam laci kaus kaki—semua penuh dengan sosis Cap Jempol Kaki dalam berbagai tahap pembekuan dan pencairan. Saya mulai mengembangkan teori tentang cara mengawetkan sosis menggunakan kombinasi cuka apel dan doa-doa singkat.
+
+Kehidupan sosial kota berputar di sekitar sosis. Percakapan tidak lagi tentang politik atau cuaca, melainkan tentang metode memasak sosis terbaik ("Direbus dulu baru dipanggang, atau langsung bakar?"), saus pendamping ideal ("Sambal terasi atau saus tomat impor?"), dan rekor pribadi jumlah sosis yang dikonsumsi dalam satu kali duduk (rekor saya saat itu adalah tujuh belas, tapi saya dengar Bu Parmi di ujung jalan berhasil mencapai dua puluh tiga, meskipun rumor mengatakan dia dibantu oleh kucingnya).
+
+Namun, bahkan dalam euforia sosis ini, beberapa keanehan mulai muncul, seperti gelembung udara kecil dalam adonan sosis yang sempurna. Pertama, ekonomi lokal mulai menunjukkan tanda-tanda… yah, kelumpuhan. Toko kelontong Pak Asep mengeluh karena tidak ada lagi yang membeli mi instan atau telur—semua orang makan sosis. Restoran mewah "Le Krengseng" mencoba menawarkan "Sosis Gratis dengan Saus Truffle" seharga lima ratus ribu rupiah, tapi tidak ada yang tertarik. Mengapa membayar mahal jika Anda bisa mendapatkan versi klasiknya secara cuma-cuma di ujung jalan?
+
+Kemudian, ada masalah pekerjaan. Orang-orang mulai mangkir. Mengapa repot-repot menyortir surat atau mengajar aljabar ketika ada antrean sosis yang perlu dijaga? Tingkat produktivitas kota anjlok ke level yang biasanya hanya terlihat selama siaran langsung final kejuaraan bulu tangkis dunia. Bos saya, Pak Hardiman, mencoba mengadakan rapat darurat tentang penurunan kinerja, tetapi hanya saya dan petugas kebersihan yang muncul—itupun karena kami berdua berharap ada sosis gratis yang disajikan.
+
+## Retakan di Surga Sosis
+
+Keanehan yang paling mengganggu, bagaimanapun, adalah sosis itu sendiri. Awalnya tidak kentara. Mungkin hanya imajinasi saya, tetapi sosis-sosis itu tampak... lebih banyak dari yang seharusnya. Saya ingat hanya mengambil dua puluh sosis pada hari Rabu, tetapi keesokan paginya, tumpukan di kulkas saya tampak lebih tinggi. Saya menyalahkan kelelahan atau mungkin efek samping dari terlalu banyak nitrit, tetapi bisikan serupa mulai terdengar di seluruh kota. Orang-orang bersumpah sosis mereka "berkembang biak" di malam hari.
+
+Lalu datanglah "Insiden Sosis Berdenyut". Seorang warga melaporkan bahwa salah satu sosisnya di atas panggangan tampak berdenyut pelan, seolah-olah memiliki detak jantung sendiri. Laporan itu awalnya dianggap sebagai lelucon mabuk, tetapi kemudian laporan serupa bermunculan. Sebuah video buram diunggah ke KrengsenganTube menunjukkan seikat sosis di atas meja dapur tampak bergerak sedikit ketika tidak ada yang melihat. Tentu saja, video itu dengan cepat dihapus dengan alasan "konten yang meresahkan dan mungkin melanggar hak cipta sosis," tetapi bisik-bisik semakin kencang.
+
+Di tengah semua ini, pemerintah kota tetap diam seribu bahasa, hanya mengeluarkan pernyataan samar tentang "memastikan distribusi sosis yang adil dan merata" dan "menyelidiki laporan anomali dengan serius," yang lagi-lagi, dalam bahasa birokrasi, berarti mereka tidak tahu apa yang harus dilakukan dan berharap masalahnya akan hilang dengan sendirinya, mungkin dengan dimakan.
+
+## Pengungkapan yang Agak Lembek
+
+Titik baliknya datang ketika Dr. Pramesti, seorang ahli biologi molekuler lokal yang agak eksentrik dan biasanya menghabiskan waktunya mempelajari pola migrasi kecoa di selokan kota, memutuskan untuk menyelidiki sosis "gratis" ini di laboratorium daruratnya di garasi. Hasilnya, yang dia umumkan dalam konferensi pers dadakan di depan truk sosis terdekat (karena di situlah kerumunan terbesar berada), sungguh mencengangkan dan sedikit membuat mual.
+
+Ternyata, sosis-sosis ini bukanlah produk dari peternakan babi yang bahagia atau pabrik pengolahan yang higienis. Mereka adalah hasil dari sebuah eksperimen bioteknologi yang salah arah di fasilitas penelitian misterius di pinggiran Krengsengan—fasilitas yang sama yang beberapa tahun lalu mengklaim telah menemukan cara mengubah polusi udara menjadi permen kapas rasa durian (proyek itu diam-diam dihentikan setelah beberapa insiden "hujan permen lengket").
+
+Eksperimen terbaru mereka bertujuan menciptakan sumber protein berkelanjutan yang dapat mereplikasi diri. Secara teknis, mereka berhasil. Secara praktis, mereka menciptakan sosis yang tidak hanya mereplikasi diri tetapi juga tampaknya mengembangkan semacam kesadaran kolektif tingkat rendah, yang termanifestasi sebagai denyutan aneh dan kecenderungan untuk "berkumpul" di tempat gelap dan lembab. Pemerintah kota, rupanya, telah "menemukan" sumber sosis yang melimpah ini ketika salah satu truk limbah eksperimen terguling di dekat tempat pembuangan akhir, dan memutuskan untuk memanfaatkannya sebagai solusi populis untuk masalah popularitas mereka, tanpa benar-benar memahami apa yang mereka bagikan.
+
+"Jadi," Dr. Pramesti menyimpulkan, sambil menahan muntah, "Anda semua pada dasarnya telah mengonsumsi biomassa semi-sadar yang bereplikasi sendiri selama seminggu terakhir."
+
+Keheningan menyelimuti kerumunan, hanya dipecahkan oleh suara mendesis dari panggangan sosis yang terlupakan. Lalu, seseorang di belakang berteriak, "Jadi... apakah masih gratis?"
+
+Hidup di Krengsengan tidak pernah kembali sama. Antrean sosis menghilang secepat kemunculannya. Truk-truk distribusi ditarik kembali. Pemerintah kota mengeluarkan permintaan maaf yang panjang dan membingungkan, menjanjikan program kompensasi berupa voucher diskon untuk tahu gejrot. Sosis Cap Jempol Kaki yang asli kembali ke rak-rak toko dengan harga normal, meskipun penjualannya anjlok drastis. Orang-orang mulai curiga melihat makanan berbentuk silinder apa pun.
+
+Saya sendiri? Saya membuang semua sosis simpanan saya (proses yang memakan waktu dua hari dan melibatkan banyak kantong sampah hitam). Saya kembali bekerja di arsip, menemukan ketenangan dalam keteraturan formulir pajak tahun 1978. Namun, terkadang, di malam yang sunyi, saya bersumpah masih bisa mendengar suara denyutan samar dari tempat sampah di luar jendela. Atau mungkin itu hanya pipa air. Saya harap begitu. Karena satu hal yang pasti: tidak ada yang namanya makan siang gratis, terutama jika makan siang itu bisa menggeliat.
+
+---
+
+**Illustration:** "A chaotic city square in Krengsengan, filled with absurdly long queues of people eagerly waiting for free sausages being distributed from brightly colored trucks labeled 'Sosis Cap Jempol Kaki: GRATIS!'. In the foreground, Barnabas Tumpal, a nervous-looking office worker, struggles to carry an impossibly large pile of sausages that seem to be subtly wriggling. In the background, a slightly sinister-looking sausage on a grill appears to be faintly pulsating. The overall style is whimsical, slightly grotesque, and full of comical details reflecting the town's obsession and the underlying absurdity."

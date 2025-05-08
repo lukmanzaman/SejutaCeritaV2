@@ -1,0 +1,43 @@
+# Konsekuensi Gravitasi Daun Jati
+
+## Kota yang Basah dan Pohon yang Terlalu Antusias
+
+Puddlewick-on-the-Marsh adalah jenis kota yang namanya sudah menjelaskan hampir segalanya. Ia basah, seringkali berlumpur, dan terletak persis di tepi rawa yang luasnya hanya sedikit lebih kecil dari rasa putus asa kolektif penduduknya saat hujan turun selama tiga minggu berturut-turut. Satu-satunya klaim ketenaran Puddlewick—selain festival tahunan Hari Apresiasi Genangan Lumpur yang terkenal meragukan—adalah Pohon Oak Abadi. Bukan sembarang pohon oak, pikiran Anda, tetapi Quercus Aeterna Giganticus, spesimen yang tercatat sebagai pohon tertinggi di seluruh belahan bumi selatan, dan mungkin juga di beberapa belahan bumi utara yang kurang beruntung.
+
+Pohon ini menjulang begitu tinggi hingga para ahli meteorologi lokal sering menggunakannya sebagai patokan tidak resmi untuk mengukur ketinggian awan rendah ("Hmm, tampaknya awan stratus hari ini setinggi cabang keempat dari bawah"). Keberadaannya mendominasi lanskap kota seperti seorang selebriti yang terlalu tinggi di pesta koktail, membuat semua bangunan lain tampak seperti kurcaci yang malu-malu. Dan bagi Barnaby Fumbleworth, seorang pensiunan pustakawan yang hidupnya diatur oleh sistem desimal Dewey dan ketakutan irasional terhadap angka ganjil, pohon itu adalah anomali yang mengerikan. Sebuah gangguan kosmik dalam keteraturan dunianya.
+
+## Obsesi Pustakawan dan Pamflet Terlarang
+
+Barnaby percaya pada keteraturan. Kaus kakinya disortir berdasarkan warna, opasitas, dan tanggal kedaluwarsa teoretis. Sarapannya selalu terdiri dari dua potong roti panggang (tidak pernah satu atau tiga), empat sendok selai (genap!), dan secangkir teh yang diseduh tepat selama 240 detik. Pohon Oak Abadi, dengan pertumbuhannya yang serampangan dan dedaunannya yang jatuh tanpa pola yang jelas, adalah pelanggaran terhadap semua yang ia yakini. "Itu tumbuh... secara asimetris," gumamnya pada kucingnya, Schrödinger (yang, ironisnya, selalu tampak berada di dua tempat sekaligus saat waktu makan malam). "Dan jumlah daunnya pasti ganjil. Aku bisa merasakannya."
+
+Kegelisahan Barnaby mencapai puncaknya ketika dia menemukan sebuah pamflet tua berjudul "Pemangkasan Pohon Swakriya untuk Pria Rumahan yang Kompeten: Edisi 1958" di sebuah kotak sumbangan di perpustakaan. Pamflet itu, dengan ilustrasi seorang pria berjas tersenyum sambil memegang gergaji yang tampak berbahaya, menjanjikan solusi mudah untuk "pohon yang terlalu bersemangat". Solusinya melibatkan kombinasi aneh dari ketapel industri, bola benang wol berukuran besar yang direndam air garam, dan "optimisme yang teguh". Bagi Barnaby, ini bukan sekadar pamflet; ini adalah panggilan takdir. Sebuah mandat untuk memulihkan keseimbangan numerik di Puddlewick. Pohon itu harus 'diatur'.
+
+## Teori Konspirasi Tupai dan Ketidakpedulian Hama
+
+Tentu saja, tidak semua orang melihat pohon itu sebagai masalah keteraturan. Agnes Periwinkle, tetangga sebelah Barnaby yang menghabiskan sebagian besar waktunya mengamati dunia melalui teropong sambil mengenakan topi berlapis aluminium foil (untuk menangkal "sinyal pengendali pikiran tupai"), memiliki teorinya sendiri. Baginya, Pohon Oak Abadi adalah markas besar operasi rahasia Aliansi Tupai Global (ATG), sebuah organisasi bayangan yang bertujuan mengganti mata uang dunia dengan biji ek.
+
+"Lihat saja, Barnaby!" seru Agnes suatu pagi, menunjuk ke arah pohon dengan sendok taman. "Mereka sedang membangun menara komunikasi di cabang ketujuh! Aku melihat kilatan antena kemarin malam!" Barnaby, yang sedang sibuk menghitung kelopak bunga aster di tamannya untuk memastikan jumlahnya genap, hanya mengangguk tanpa minat. Tujuh adalah angka ganjil. Menjijikkan.
+
+Kegiatan malam hari Barnaby yang baru – meluncurkan bola benang wol basah seberat sepuluh kilogram ke cabang-cabang atas pohon menggunakan ketapel raksasa yang ia rakit dari rangka tempat tidur tua dan tali bungee – mulai menimbulkan efek samping yang aneh. Hujan getah misterius mulai turun di area tertentu kota, terutama di atas mobil walikota yang baru dipoles. Tupai-tupai, yang jadwal tidurnya terganggu oleh dentuman bola benang, mulai bertingkah lebih aneh dari biasanya, terlihat mencoba menimbun bukan hanya biji ek, tetapi juga kenop pintu, sendok teh, dan satu set gigi palsu milik seorang pensiunan kolonel.
+
+Situasi ini akhirnya sampai ke telinga Reginald Pootle, petugas pengendali hama kota. Reginald adalah pria yang menganggap pekerjaan utamanya sebagai gangguan kecil dari hobi sejatinya: mengumpulkan perangko langka bertema kumbang penggerek kayu. Ketika dipanggil untuk menyelidiki "invasi tupai gila dan hujan getah lengket", dia datang dengan enggan, membawa penyemprot serangga yang lebih sering digunakan untuk membersihkan lem perangkonya daripada membasmi hama. "Ya, ya, tupai," katanya sambil mengamati seekor tupai yang sedang mencoba membuka kunci sepeda dengan ranting. "Mungkin hanya fase musiman. Pernah lihat perangko Kumbang Badak Biru Uganda tahun 1924? Itu baru masalah."
+
+## Operasi Benang Basah Mencapai Puncaknya
+
+Festival Hari Apresiasi Genangan Lumpur tahun itu bertepatan dengan puncak 'Operasi Pemangkasan' Barnaby. Saat walikota sedang memberikan pidato pembukaan yang membosankan tentang "keindahan intrinsik genangan air", sebuah bola benang wol basah raksasa, yang sedikit meleset dari target cabang ke-128 (angka genap yang memuaskan), meluncur turun dan tersangkut dengan megah di puncak Pohon Oak Abadi.
+
+Publik terdiam. Bola benang itu, berkilauan di bawah sinar matahari sore yang pucat, tampak seperti dekorasi Natal yang sangat aneh atau, seperti yang kemudian dilaporkan oleh satu saluran berita nasional yang terlalu bersemangat, "objek terbang tak dikenal berbentuk rajutan". Agnes Periwinkle menjerit, "Itu dia! Senjata super mereka! ATG telah mengaktifkannya!" Dia segera mencoba memanjat pohon menggunakan tangga tali yang tampaknya selalu ia bawa untuk keadaan darurat seperti itu.
+
+Reginald Pootle, yang dipaksa oleh walikota untuk "melakukan sesuatu", mendekati pohon dengan ragu. Dia mengangkat penyemprotnya, ragu-ragu antara menggunakan insektisida atau larutan pembersih perangko yang mungkin lebih efektif untuk benang wol. Di tengah kekacauan itu, Barnaby Fumbleworth berdiri di kerumunan, sedikit basah oleh air garam dari bola benang terakhirnya, merasa puas. Keseimbangan hampir pulih. Pohon itu sekarang memiliki aksesori yang jelas, sesuatu yang bisa dihitung. Satu bola benang raksasa. Sempurna.
+
+## Akibat dan Rajutan Akar
+
+Kebenaran akhirnya terungkap ketika Barnaby, dengan kejujuran yang membingungkan, menjelaskan seluruh logikanya kepada polisi yang bingung. Dia mempresentasikan pamflet tahun 1958 sebagai bukti niat baiknya. "Saya hanya mengikuti instruksi untuk pemangkasan yang bertanggung jawab," jelasnya dengan sungguh-sungguh. "Untuk memastikan pertumbuhan yang simetris dan jumlah cabang yang genap."
+
+Puddlewick-on-the-Marsh tidak pernah sama lagi. Bola benang itu terlalu tinggi untuk diturunkan dan akhirnya menjadi daya tarik wisata baru, "Monumen Benang Wol Misterius". Agnes memulai teori konspirasi baru yang melibatkan industri tekstil dan domba alien. Reginald secara tidak sengaja menemukan spesies baru tungau debu di lipatan pamflet Barnaby dan berhasil menukarnya dengan perangko Kumbang Tanduk Tiga Madagaskar yang sangat langka.
+
+Dan Barnaby? Hukumannya sama absurdnya dengan kejahatannya. Dia diperintahkan oleh dewan kota untuk "mengambil tanggung jawab atas tindakannya terhadap flora kebanggaan kita". Ini diterjemahkan menjadi tugas merajut penutup akar individual untuk setiap akar Pohon Oak Abadi yang terlihat menonjol di permukaan tanah. Sebuah tugas yang, ironisnya, memberinya kepuasan yang tak terduga. Setiap penutup akar adalah unit yang terpisah, dapat dihitung, dan yang terpenting, jumlahnya selalu genap saat dia menyelesaikan sepasang. Keteraturan, dalam bentuk yang paling aneh, akhirnya tercapai di Puddlewick-on-the-Marsh.
+
+---
+
+**Illustration:** "An absurdly tall oak tree dominating a quaint, muddy village square during a rainy festival. At the very top of the tree, a giant, dripping ball of wet wool yarn is conspicuously stuck. Below, a man in a librarian's cardigan (Barnaby) nervously adjusts his glasses near a giant homemade slingshot made from a bed frame. A woman in a tinfoil hat (Agnes) is halfway up the tree trunk using a rope ladder, pointing accusingly at the yarn ball. A pest control officer (Reginald) stands bewildered, holding a small spray bottle, looking more interested in a stamp album under his arm. Townspeople in raincoats look up in confusion, some holding banners for the 'Puddle Appreciation Day Festival'."

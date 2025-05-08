@@ -1,0 +1,43 @@
+# Indeks Cinta Tanah Air Naik Dua Poin Persen
+
+## Ketika Patriotisme Menjadi Komoditas Dagang
+
+Republik Astanapura Raya, sebuah negara yang lebih dikenal karena kemampuannya menghasilkan birokrasi yang membingungkan daripada produk ekspor unggulan, sedang menghadapi krisis yang agak... canggung. Tingkat nasionalisme warganya, menurut survei acak yang dilakukan oleh lembaga yang namanya mirip anagram dari "Lembaga Survei Kurang kerjaan", dilaporkan menurun drastis. Penyebabnya tidak jelas. Mungkin karena acara kuis televisi populer lebih sering menampilkan pertanyaan tentang selebriti luar negeri, atau mungkin karena kualitas mi instan lokal dianggap kalah bersaing dengan produk impor yang bungkusnya lebih berkilauan. Apapun alasannya, pemerintah merasa perlu bertindak.
+
+Tentu saja, solusi yang ditawarkan bukanlah parade militer yang lebih megah, lagu kebangsaan versi remix dangdut, atau pelajaran sejarah yang lebih… yah, lebih banyak. Tidak, Pemerintah Astanapura Raya, dalam kebijaksanaannya yang menyerempet batas antara inovatif dan benar-benar aneh, meluncurkan program "Nasionalisme Terindeks". Intinya? Cinta tanah air kini bisa diukur, diperdagangkan, dan bahkan (ini bagian terbaiknya) berpotensi menghasilkan keuntungan finansial. Bagaimana caranya? Lewat pasar saham, tentu saja!
+
+## Memperkenalkan INA: Indeks Nasionalisme Astanapura
+
+Dilahirkanlah Indeks Nasionalisme Astanapura, atau INA. Sebuah konsep yang begitu brilian sekaligus membingungkan sehingga para ekonom terkemuka hanya bisa menggaruk-garuk kepala sambil bergumam tentang "korelasi spurius" dan "butuh kopi lagi". INA adalah indeks gabungan dari saham-saham perusahaan yang dianggap memiliki "DNA Nasionalis Tinggi". Kriteria seleksinya dirahasiakan, tapi rumor beredar melibatkan hal-hal seperti persentase karyawan yang hafal Pancasila, penggunaan warna merah dan putih dalam logo perusahaan, dan frekuensi direksi menyanyikan lagu "Maju Tak Gentar" saat rapat pemegang saham.
+
+Kantor berita pemerintah, Astanapura News Network (ANN), yang biasanya melaporkan berita seremonial pemotongan pita atau kunjungan kerja pejabat ke pabrik tahu, kini memiliki segmen baru: "Denyut Patriotisme Pasar". Seorang presenter dengan senyum kaku akan berdiri di depan layar hijau yang menampilkan grafik INA yang naik turun secara dramatis, menjelaskan dengan nada optimis, "Hari ini, sentimen cinta tanah air kita mengalami sedikit koreksi teknikal, turun 0,75 poin. Namun, para analis dari Biro Pengembangan Indeks Nasionalisme (BPIN) memprediksi adanya rebound patriotik menjelang akhir pekan, didorong oleh potensi kenaikan saham PT Sandal Jepit Wira Perkasa setelah pengumuman diskon besar-besaran."
+
+## Kehidupan di Bawah Bayang-Bayang INA
+
+Kehidupan sehari-hari warga Astanapura pun berubah. Percakapan di warung kopi tidak lagi didominasi oleh hasil pertandingan sepak bola lokal atau keluhan tentang harga cabai. Kini, topiknya adalah: "Eh, denger-denger saham Pabrik Kerupuk Udang 'Merah Putih Jaya' mau stock split? Wah, nasionalisme kita bakal makin terjangkau, nih!" atau "Saya jual semua saham Perusahaan Pengalengan Sambal 'Garuda Menggila'. Bukan apa-apa, tapi kemarin saya makan sambalnya, kok rasanya kurang patriotik, ya?"
+
+Bapak Budi Santoso, seorang pensiunan guru sejarah yang menghabiskan masa tuanya dengan merawat bonsai dan mengeluh tentang generasi muda, merasa sangat bingung. Di satu sisi, ia merasa wajib mendukung program pemerintah. Di sisi lain, logikanya memberontak. "Bagaimana bisa rasa bangga saya pada perjuangan pahlawan kemerdekaan diukur dari naik turunnya harga saham perusahaan yang bikin kecap?" gumamnya pada tanaman bonsainya, yang tentu saja tidak menjawab. Diam-diam, ia tetap membeli saham perusahaan teh impor dari negara tetangga karena, terus terang, rasanya jauh lebih menenangkan daripada grafik INA yang fluktuatif.
+
+Lain lagi dengan Ibu Ratna Wulandari, tetangga Bapak Budi yang antusiasmenya sering kali melampaui pemahamannya. Ia mendeklarasikan diri sebagai "Investor Patriotik Utama" di kompleks perumahan mereka. Setiap pagi, ia akan memeriksa aplikasi "Investasi Patriotik" di ponsel pintarnya (yang ironisnya buatan luar negeri) dan mengumumkan dengan bangga kepada siapa saja yang mau mendengar, "Pagi ini nasionalisme saya naik 1,2%! Berkat lonjakan saham PT Tusuk Gigi Bambu Runcing Abadi!" Meskipun portofolionya secara keseluruhan sebenarnya merugi, semangatnya tak pernah padam. Baginya, ini bukan soal uang, tapi soal... yah, dia juga tidak terlalu yakin soal apa, tapi kedengarannya penting.
+
+Sementara itu, di sebuah gedung perkantoran yang pengap, tepatnya di bekas gudang arsip yang disulap menjadi kantor BPIN, duduklah Dr. Arifin Nugraha. Ia adalah otak di balik algoritma INA, atau setidaknya begitulah yang ia klaim. Dengan kacamata tebal dan setumpuk kertas penuh rumus yang tampak lebih rumit dari instruksi perakitan furnitur Swedia, ia akan menjelaskan kepada wartawan ANN, "Anda lihat, ada korelasi kuantum-psikografis antara bid-ask spread saham sektor agrobisnis berbasis singkong dengan tingkat kepuasan warga terhadap pidato kenegaraan terbaru. Algoritma kami, yang kami sebut 'PatrioQuant 5000', mampu menangkap getaran subtil ini dan menerjemahkannya menjadi angka indeks yang solid." Penjelasannya begitu meyakinkan sekaligus tidak berarti apa-apa, persis seperti ramalan cuaca jangka panjang.
+
+## Sebuah Tikungan Tak Terduga di Jalan Patriotisme
+
+Program ini berjalan selama beberapa bulan. Ada kebanggaan semu ketika INA naik, dan kecemasan kolektif saat turun. Pemerintah mengklaim program ini sukses besar, menunjuk pada peningkatan penjualan kaus bertuliskan "Saya Cinta Astanapura (dan Sahamnya!)". Namun, di balik layar, terjadi sesuatu yang sangat Astanapura.
+
+Seorang auditor internal junior bernama Dimas, yang tugasnya sehari-hari adalah memastikan jumlah staples di kantor sesuai anggaran, secara tidak sengaja menemukan kejanggalan saat memeriksa server BPIN. Ia tidak mencari kesalahan; ia hanya bosan dan iseng mencoba memahami kode algoritma PatrioQuant 5000. Apa yang ditemukannya sungguh mengejutkan, bahkan untuk standar Astanapura.
+
+Ternyata, ada kesalahan ketik fatal dalam baris kode utama. Alih-alih mengukur variabel yang dinamai NationalSentimentFrequency (Frekuensi Sentimen Nasional), algoritma itu malah terhubung ke variabel DiscountSausageAdClicks (Klik Iklan Sosis Diskon). Ya, selama ini, Indeks Nasionalisme Astanapura yang diagung-agungkan itu sebenarnya hanya melacak seberapa sering warga Astanapura mengklik iklan sosis murah di internet. Lonjakan INA bukan karena gelombang patriotisme, tapi karena ada promo beli-satu-gratis-satu dari produsen sosis ternama. Penurunan drastis beberapa minggu sebelumnya? Itu karena server iklan sosis sempat down.
+
+## Epilog: Nasionalisme Rasa Sosis
+
+Penemuan Dimas, tentu saja, tidak pernah dipublikasikan. Terlalu memalukan. Dr. Arifin Nugraha dipindahkan ke departemen lain (konon mengurusi standarisasi ukuran lubang kancing seragam pegawai negeri). Program "Nasionalisme Terindeks" diam-diam dihentikan dengan alasan "evaluasi strategis". Grafik INA menghilang dari siaran ANN, digantikan segmen baru tentang manfaat makan ubi jalar lokal.
+
+Warga Astanapura kembali ke kebingungan lama mereka. Bapak Budi Santoso bisa menikmati teh impornya tanpa rasa bersalah. Ibu Ratna Wulandari menjual semua saham "patriotik"-nya dan beralih menjadi kolektor perangko bergambar flora dan fauna lokal ("Ini lebih nyata," katanya). Pasar saham kembali normal, didominasi oleh spekulan biasa dan algoritma high-frequency trading yang tujuannya jelas: mencari untung, bukan mengukur cinta tanah air.
+
+Namun, warisan program itu tetap ada. Di sudut-sudut kota, orang kadang masih bertanya, "Bagaimana kabar 'nasionalisme' hari ini?" sebelum menyadari kekeliruannya dan tertawa canggung. Dan entah kenapa, setiap kali ada diskon sosis besar-besaran, ada perasaan hangat dan bangga yang samar-samar terasa di dada sebagian warga Astanapura. Mungkin nasionalisme memang serumit itu. Atau mungkin mereka hanya lapar.
+
+---
+
+**Illustration:** "A chaotic stock exchange floor where traders in traditional Astanapura attire frantically gesture and shout. Instead of company logos, the giant ticker screens display fluctuating prices for 'Kerupuk Udang Merah Putih Jaya' (shrimp crackers) with a cracker icon, 'Sambal Garuda Menggila' (chili paste) with a flaming eagle icon, and 'Sandal Jepit Wira Perkasa' (flip-flops) with a flip-flop icon. One trader is anxiously looking at a graph shaped like the national flag dipping sharply, while another jubilantly throws patriotic confetti in the air next to a rising chart labeled 'Sosis Diskon Nasional'."

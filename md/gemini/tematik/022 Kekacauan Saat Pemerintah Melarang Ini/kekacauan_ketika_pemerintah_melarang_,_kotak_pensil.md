@@ -1,0 +1,51 @@
+# Dekrit Wadah Grafit yang Mengguncang Dunia
+
+## Awal Mula Sebuah Malapetaka Miniatur
+
+Kota Kembang Sepatu, hingga Selasa pekan lalu, adalah tempat yang membosankan dalam arti yang paling menenangkan. Kehidupan berjalan dengan ritme metronom yang sedikit aus: orang berangkat kerja, macet sebentar di persimpangan Tulip Merah, bekerja, macet lagi saat pulang, lalu menonton sinetron tentang cinta segitiga antara manusia, duyung, dan mesin fotokopi. Budi Santoso adalah salah satu detak metronom itu. Pria paruh baya, akuntan senior di firma "Hitung Cepat Untung Lambat", pencinta keteraturan, dan pemilik koleksi pensil 2B yang dirawat lebih baik daripada tanaman hias istrinya. Pusat semesta keteraturannya adalah sebuah kotak pensil plastik berwarna biru solid, warisan dari seminar perpajakan tahun 1998, yang selalu terisi rapi: tiga pensil 2B (runcing sempurna), satu pulpen hitam (cadangan tinta di laci), satu penghapus (bersih tanpa noda hitam), dan satu rautan kecil (kosong dari serbuk).
+
+Lalu datanglah Dekrit No. 734/KUBBKS/XII/2024 dari Kementerian Urusan Barang-Barang Kecil dan Sepele (KUBBKS). Pengumuman itu, dibacakan dengan nada monoton oleh juru bicara kementerian yang wajahnya tampak seperti baru saja menelan kamus hukum acara perdata, menyatakan pelarangan total atas kepemilikan, distribusi, dan penggunaan segala jenis wadah penyimpanan alat tulis portabel, atau yang lebih dikenal sebagai "kotak pensil". Alasan resmi? "Potensi Penyimpanan Benda Asing Non-Alat Tulis yang Dapat Meresahkan Ketertiban Umum dan Estetika Visual Perkotaan."
+
+Budi Santoso sedang menyeruput kopi paginya ketika berita itu muncul di televisi. Cangkirnya berhenti di tengah jalan menuju mulut. "Benda Asing Non-Alat Tulis?" gumamnya. Ia melirik kotak pensil birunya yang setia di meja kerja. Isinya hanya alat tulis. Pernah sekali ia tak sengaja memasukkan permen mint, tapi itu tiga tahun lalu dan ia sudah bertobat. "Meresahkan estetika?" Kotak pensilnya biru solid, sebuah monumen kesederhanaan fungsional. Ini pasti kekeliruan. Kesalahan ketik. Mungkin maksudnya "kotak pandora" atau "kotak amal ilegal". Tapi tidak, layar televisi menampilkan grafis besar bergambar kotak pensil dengan tanda silang merah tebal. Dunia Budi Santoso mulai goyah di porosnya.
+
+## Spiral Kekacauan Alat Tulis
+
+Keesokan harinya, Kota Kembang Sepatu terbangun dalam kondisi panik tingkat rendah yang biasanya hanya terjadi saat diskon besar-besaran di toko elektronik atau ketika tim sepak bola lokal berhasil tidak kalah telak. Tempat sampah meluap dengan kotak pensil berbagai bentuk dan warna – sebuah pemakaman massal plastik dan logam yang menyedihkan. Di kantor Budi, suasana tegang. Pensil dan pulpen mulai menggelinding bebas di atas meja, jatuh ke lantai, atau bersembunyi di dasar tas kerja seperti hewan pengerat pemalu.
+
+Fenomena baru muncul: "Serangan Ujung Pensil Mendadak". Orang-orang melaporkan kejadian tertusuk ujung pensil tajam yang menyembul dari saku baju atau celana. Tabloid lokal "Suara Kembang Sepatu" bahkan memuat berita utama: "Pensiunan Guru SD Dilarikan ke UGD Setelah Diserang Pensil HB di Paha Kiri!". Pemerintah merespons dengan membentuk Satuan Polisi Pamong Aksesori (Satpol PA), unit khusus berseragam khaki dengan emblem rautan silang, yang bertugas menggelar "Operasi Serutan Bersih", merazia tas dan laci mencari kotak pensil ilegal.
+
+Di sudut-sudut gelap kota, pasar gelap bermunculan. Kotak pensil bekas, yang kemarin hanya bernilai beberapa ribu rupiah, kini menjadi komoditas panas. Seorang pria berjaket kulit dengan kacamata hitam (meskipun di dalam gang gelap) berbisik kepada Budi, "Mau yang kaleng motif robot? Atau plastik transparan? Barang ori, Bos. Agak lecet dikit, tapi masih fungsi. Lima ratus ribu aja." Budi, yang gaji bulanannya hanya cukup untuk cicilan rumah, tagihan listrik, dan sesekali traktir istri makan bakso, hanya bisa menggeleng ngeri.
+
+Ia mencoba berbagai solusi. Kantong plastik ziplock? Terlalu licin, pensilnya menari-nari di dalam seperti sedang disko. Mengikatnya dengan karet gelang? Ujungnya patah saat ia mencoba memasukkannya ke tas. Menyimpannya di saku kemeja? Dalam setengah hari, sakunya sudah dihiasi coretan abstrak berwarna hitam grafit. Hidup tanpa kotak pensil ternyata adalah sebuah neraka minimalis.
+
+## Teori Konspirasi dan Solusi Kreatif (atau Gila)
+
+Seperti biasa dalam situasi krisis yang tidak jelas juntrungannya, teori konspirasi merebak lebih cepat daripada jamur di musim hujan. Ada yang bilang ini ulah lobi industri pulpen sekali pakai yang ingin memonopoli pasar alat tulis. Ada yang berspekulasi bahwa kotak pensil bisa dimodifikasi menjadi senjata pemusnah massal skala kecil oleh teroris amatir. Bahkan ada teori yang melibatkan alien vegetarian dari sistem bintang Proxima Centauri yang alergi terhadap partikel grafit.
+
+Budi, putus asa, mencoba membuat kamuflase. Ia mengorbankan buku catatan lamanya, melubangi bagian tengahnya, dan melapisi lubang itu dengan kain flanel. Jadilah "kotak pensil buku". Ia merasa jenius, sampai suatu sore ia hampir terjaring razia Satpol PA di depan kantor. Seorang petugas berwajah curiga menatap buku catatan di tangannya. "Buku apa itu, Pak? Kok tebalnya aneh?" tanya petugas itu.  
+"Eh, ini... novel," jawab Budi gugup. "Tentang... akuntansi."  
+Petugas itu menyipitkan mata. "Akuntansi? Dijadikan novel? Mencurigakan." Untungnya, ponsel petugas berdering nyaring dengan nada lagu dangdut koplo, mengalihkan perhatiannya, dan Budi berhasil menyelinap pergi dengan jantung berdebar.
+
+Sementara itu, warga Kota Kembang Sepatu mulai beradaptasi dengan cara-cara yang semakin aneh. Beberapa wanita terlihat menjepit pensil dan pulpen di sanggul rambut mereka seperti tusuk konde modern. Para pelajar mengikat alat tulis di pergelangan tangan dengan tali sepatu warna-warni. Yang paling ekstrem, muncul tren membawa sepotong roti tawar utuh yang bagian tengahnya dilubangi untuk menyimpan pensil. Roti itu harus diganti setiap hari agar tidak basi, menciptakan masalah baru berupa pemborosan makanan dan serangan semut skala masif. Produktivitas nasional dilaporkan menurun 12.7%, sebagian besar karena waktu yang terbuang untuk mencari pensil yang hilang atau membersihkan noda tinta.
+
+## Kebenaran di Balik Regulasi Absurd
+
+Pencerahan, seperti sering terjadi dalam sejarah manusia, datang secara tidak sengaja dan dari sumber yang tidak terduga. Seorang jurnalis muda dari kanal berita online "KlikGosipPanas.com", yang sebenarnya ditugaskan meliput skandal perselingkuhan seorang selebgram lokal, salah masuk ruangan di gedung KUBBKS dan berakhir mewawancarai asisten pribadi Menteri, seorang pria gugup bernama Tono yang lebih mirip pustakawan daripada birokrat.
+
+Dalam usahanya mengalihkan pertanyaan jurnalis tentang gosip selebgram (yang Tono kira adalah topik utama), Tono tanpa sengaja membocorkan rahasia negara paling absurd abad ini. Ternyata, Menteri KUBBKS yang terhormat, Bapak Drs. H. Bambang Purnomo Adi Negoro, M.Si, Ph.D (Hon.Cau.), bukan menderita fobia terhadap kekacauan atau benda asing. Beliau menderita fobia spesifik yang sangat langka: Plastikosonophobia Lapsus, atau ketakutan irasional terhadap suara kotak pensil plastik yang jatuh ke lantai keramik.
+
+Menurut Tono, suara "BRAK!" nyaring itu memicu trauma masa kecil sang Menteri. Saat berusia enam tahun, hamster kesayangannya yang bernama Si Cicit (seekor hamster yang cerdas dan berpotensi menjadi filsuf hewan pengerat) sedang bermeditasi di atas meja belajar ketika kakak perempuan Pak Menteri secara tidak sengaja menjatuhkan kotak pensil plastiknya. Suara itu begitu mengejutkan Si Cicit hingga ia melompat, berlari keluar jendela, dan tidak pernah terlihat lagi. Sejak saat itu, suara kotak pensil jatuh menjadi pemicu serangan panik bagi Pak Menteri. Dekrit pelarangan itu adalah upayanya, yang agak berlebihan, untuk menciptakan zona aman akustik di seluruh negeri.
+
+## Resolusi yang Sama Absurdnya
+
+Berita tentang fobia hamster sang Menteri menyebar seperti api di media sosial. Hashtag #TraumaSiCicit dan #SolidaritasUntukMenteriBambang sempat trending, bersaing ketat dengan #KembalikanKotakPensilKami. Publik terbelah. Ada yang marah karena hidup mereka dikacaukan oleh trauma seekor hewan pengerat. Ada yang tertawa terbahak-bahak hingga sakit perut. Ada pula kelompok kecil yang membentuk "Gerakan Empati Hamster Nasional" dan mengirim karangan bunga (dan wortel) ke kantor KUBBKS.
+
+Merasa terpojok dan malu (meskipun pejabat tinggi jarang mengakui emosi semacam itu), pemerintah akhirnya mencabut Dekrit No. 734. Alasan resmi pencabutan? "Telah tercapainya tingkat kesadaran kolektif masyarakat mengenai potensi bahaya laten yang dapat ditimbulkan oleh penggunaan kotak pensil yang tidak bertanggung jawab." Sebuah kalimat birokratis yang sama sekali tidak berarti apa-apa.
+
+Kehidupan di Kota Kembang Sepatu perlahan kembali normal, atau senormal mungkin setelah mengalami absurditas kolektif. Pasar gelap kotak pensil runtuh. Satpol PA dibubarkan dan anggotanya dialihtugaskan untuk mengatur lalu lintas merpati di taman kota. Namun, beberapa kebiasaan baru tetap bertahan. Beberapa orang masih merasa lebih praktis membawa alat tulis di dalam roti tawar.
+
+Budi Santoso akhirnya bisa bersatu kembali dengan kotak pensil biru kesayangannya. Ia membersihkannya dengan khidmat, mengisinya kembali sesuai formasi standar, dan meletakkannya di meja kerja. Namun, kini kotak pensil itu tidak lagi diletakkan begitu saja di atas meja kayu. Ia beristirahat dengan nyaman di atas sebuah bantalan busa tebal berwarna merah muda, sebuah tindakan pencegahan kecil untuk memastikan tidak ada lagi hamster imajiner yang harus mengalami trauma akibat suara jatuhnya sebuah wadah grafit. Dunia mungkin tidak menjadi lebih masuk akal, tapi setidaknya pensil 2B Budi kini aman dan teratur.
+
+---
+
+**Illustration:** "A chaotic city street scene where people are frantically trying to manage loose pens and pencils; one man has pencils stuck in his hair like porcupine quills, another uses a hollowed-out loaf of bread as a pencil case, while paramilitary 'Accessory Police' in absurd uniforms chase someone holding a suspiciously book-shaped object that is clearly a camouflaged pencil box. The style is cartoonish and exaggerated, reminiscent of Douglas Adams' book covers."

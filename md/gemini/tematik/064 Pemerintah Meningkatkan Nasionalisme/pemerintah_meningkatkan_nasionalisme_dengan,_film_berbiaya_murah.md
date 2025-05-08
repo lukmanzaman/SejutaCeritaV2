@@ -1,0 +1,41 @@
+# Gelora Jiwa Empat Puluh Tujuh Ribu Rupiah
+
+### Departemen Yang Seharusnya Tidak Pernah Ada
+
+Konon, di salah satu sudut gedung pemerintahan yang begitu luas hingga memiliki kode posnya sendiri dan peta internal yang menyerupai diagram sirkuit yang terlalu rumit, terdapat sebuah departemen yang keberadaannya lebih merupakan hasil dari kesalahpahaman dalam rapat anggaran daripada kebutuhan nyata. Namanya Biro Peningkatan Citra Bangsa Melalui Sinema Hemat (BPCBMSH), sebuah entitas birokrasi yang tujuannya, secara teori, adalah membangkitkan kembali api nasionalisme yang katanya mulai redup di kalangan generasi muda yang lebih peduli pada filter foto terbaru daripada sejarah perjuangan pahlawan.
+
+Kepala Biro ini adalah seorang pria bernama Agung Perkasa, yang namanya terdengar jauh lebih heroik daripada penampilannya yang cenderung membungkuk seolah sedang mencari koin hilang. Pak Agung adalah tipe pejabat yang antusiasmenya berbanding terbalik dengan kompetensinya. Beliau yakin seyakin-yakinnya bahwa masalah utama bangsa ini adalah kurangnya film epik yang menyentuh kalbu, dan solusi pamungkasnya adalah… film epik dengan biaya produksi setara harga beberapa porsi nasi padang komplit. "Efisiensi adalah kunci patriotisme!" begitu sering ia berujar dalam rapat, yang biasanya dihadiri oleh tiga stafnya yang tampak sama bingungnya.
+
+### Proyek Maha Murah Maha Agung
+
+Gagasan terbaru Pak Agung, yang lahir setelah ia salah membaca grafik penurunan ekspor karet sebagai penurunan semangat kebangsaan, adalah memproduksi sebuah film kolosal berjudul "Sang Garuda di Dada Tetangga". Judul ini sendiri merupakan hasil kompromi komite penamaan yang terdiri dari Pak Agung, petugas kebersihan lantai tiga, dan seorang ahli feng shui yang kebetulan lewat. Tujuannya mulia: mengingatkan kembali nilai-nilai luhur melalui sinema. Anggarannya? Nah, ini bagian yang paling "inovatif". Setelah melalui perhitungan rumit yang melibatkan kalkulator rusak dan asumsi bahwa aktor bisa dibayar dengan ucapan terima kasih dan kupon makan siang, ditetapkanlah anggaran keramat: Empat Puluh Tujuh Ribu Tiga Ratus Lima Puluh Rupiah per adegan. Tepat. Tidak kurang, tidak lebih. Angka ini, menurut Pak Agung, memiliki makna filosofis mendalam yang belum ia temukan, tapi ia yakin ada.
+
+Penyutradaraan diserahkan kepada Bambang Sutjipto, seorang pria dari departemen akuntansi yang satu-satunya pengalaman dengan kamera adalah saat ia merekam video ulang tahun keponakannya menggunakan ponsel model lama. Pak Bambang menerapkan prinsip-prinsip debit dan kredit dalam setiap pengambilan gambar. "Cut! Terlalu banyak ekspresi di adegan ini! Boros emosi!" serunya pada aktor utama, Pak Tejo, Kepala Sub-Bagian Arsip yang direkrut karena memiliki "wajah rakyat" (baca: selalu terlihat sedikit cemas dan butuh kopi). Pak Tejo hanya mampu menghasilkan satu ekspresi andalan: perpaduan antara kebingungan eksistensial dan menahan keinginan buang air kecil.
+
+Pahlawan wanita dalam film ini diperankan oleh Ibu Dewi dari bagian Keuangan, yang setiap dialognya, entah bagaimana, selalu berhasil disisipi referensi tentang pemotongan anggaran atau efisiensi penggunaan kertas karbon. "Aku mencintaimu, wahai pejuang!" serunya dalam satu adegan klimaks, "Tapi bisakah kita membahas ini setelah laporan triwulanan selesai? Ada selisih 350 rupiah yang belum ketemu."
+
+### Produksi Penuh Kreativitas (dan Keputusasaan)
+
+Proses syuting adalah sebuah mahakarya improvisasi tingkat dewa. Medan perang dahsyat melawan penjajah direka ulang di halaman belakang kantor, dengan pot-pot bougenville sebagai benteng pertahanan dan sapu ijuk sebagai senapan model terbaru (yang, menurut naskah, memiliki teknologi kamuflase tak terlihat). Adegan kejar-kejaran mobil? Tentu saja tidak. Itu pemborosan bensin. Sebagai gantinya, para aktor berlari sambil memegang setir mobil mainan dan mengeluarkan suara "Ngeeeeng! Tiiin tiiin!" secara manual.
+
+Kostum adalah hasil modifikasi kreatif seragam Korpri biru yang diberi tambahan emblem dari tutup botol bekas dan selotip warna-warni. Efek khusus ledakan dihasilkan oleh staf magang yang meniup kantong kertas coklat lalu meletuskannya di dekat mikrofon—itu pun hanya jika anggaran mikrofon memungkinkan. Seringkali, efek suara hanya ditulis dalam bentuk teks di layar: [Suara Ledakan Dahsyat Mengguncang Semesta].
+
+Di tengah produksi, muncul desas-desus sabotase. Gulungan film satu-satunya hilang! Pak Agung langsung membentuk Tim Investigasi Internal Darurat (yang anggotanya hanya dia sendiri) dan mencurigai adanya campur tangan "kekuatan asing yang iri dengan proyek sinema hemat kita". Belakangan terungkap bahwa gulungan film itu tidak hilang, melainkan digunakan oleh petugas kebersihan untuk membungkus bekal pecel lelenya karena kertas koran sedang habis. Insiden lain melibatkan "ledakan misterius" di lokasi syuting, yang ternyata adalah tabung gas elpiji 3kg milik warung sebelah yang sedikit bocor dan menimbulkan bunyi cesss yang dramatis. Pak Agung tetap yakin ini adalah upaya terencana.
+
+Sebuah fakta krusial baru terungkap di pertengahan produksi: Sutradara Bambang ternyata menderita buta warna parsial deuteranopia. Ia tidak bisa membedakan warna merah dan putih. Ini menjelaskan mengapa dalam adegan pengibaran bendera, bendera yang digunakan berwarna merah jambu dan krem pucat. Ketika ditanya, Pak Bambang hanya menjawab, "Saya pikir itu sentuhan artistik post-modern untuk menunjukkan dualisme perjuangan." Pak Agung manggut-manggut setuju, mencatatnya sebagai "simbolisme mendalam" dalam buku catatannya.
+
+### Malam Penghakiman (yang Kurang Lebih Gagal)
+
+Akhirnya, setelah melalui perjuangan yang lebih epik daripada cerita filmnya sendiri, "Sang Garuda di Dada Tetangga" selesai. Sebuah acara screening internal diadakan di aula serbaguna kantor, dihadiri oleh beberapa pejabat eselon yang tampak lebih tertarik pada kue pastel di meja hidangan.
+
+Acara dimulai dengan pidato panjang Pak Agung tentang visi dan misi film, yang diselingi batuk-batuk canggung dari penonton. Ketika film akhirnya diputar, proyektor tua warisan departemen sebelah mulai mengeluarkan suara seperti kucing terjepit dan menampilkan gambar yang sedikit miring dan berkedip-kedip. Suara tidak sinkron; dialog terdengar beberapa detik setelah bibir aktor bergerak, menciptakan efek seperti film kungfu dubbing-an murahan. Puncaknya, adegan pertempuran terakhir yang seharusnya paling heroik tiba-tiba terpotong layar hitam dengan tulisan: "MAAF, ANGGARAN ADEGAN INI HABIS. SILAKAN BAYANGKAN SENDIRI AKHIRNYA. TERIMA KASIH."
+
+Para pejabat saling pandang dengan canggung. Ada yang tertidur pulas, ada yang pura-pura terharu sambil menyeka mata (padahal hanya kelilipan debu dari kipas angin tua), ada yang sibuk membalas pesan di ponsel. Namun, ketika lampu dinyalakan, semua serempak bertepuk tangan dengan antusiasme yang dipaksakan. Tidak ada yang berani mengkritik, takut dianggap kurang nasionalis atau, lebih buruk lagi, tidak mengerti "seni film hemat".
+
+Pak Agung berdiri dengan mata berkaca-kaca, menganggap keheningan canggung dan tepuk tangan lemah sebagai bukti kesuksesan filmnya. "Lihat?" bisiknya pada stafnya, "Mereka terhanyut! Pesan kebangsaan kita sampai!"
+
+Film itu akhirnya benar-benar dirilis, meskipun penayangannya terbatas pada satu layar di bioskop independen di kota kecil yang bahkan tidak tercantum di peta cuaca, dan diunggah ke kanal YouTube resmi BPCBMSH yang jumlah pelanggannya bisa dihitung dengan jari satu tangan seorang tukang kayu yang ceroboh. Apakah nasionalisme meningkat? Sulit dikatakan. Tapi Pak Agung sudah sibuk merencanakan sekuelnya: "Garuda Kembali ke Sarang (Dengan Diskon Grup)". Efisiensi, katanya, adalah patriotisme abadi.
+
+---
+
+**Illustration:** "A chaotic film set in a cramped government office backyard. Civil servants in poorly modified blue uniforms acting as soldiers hide behind potted plants. One actor holds a toy steering wheel making 'vroom' noises. The director, an accountant-looking man wearing thick glasses, shouts instructions through a megaphone made of rolled-up paper while pointing at a flip chart showing budget calculations. In the background, the Head of Bureau, beaming with pride, observes the scene, oblivious to the absurdity. The overall style is cartoonish and absurd."

@@ -1,0 +1,39 @@
+# Agenda Lembap Pengganti Layar Kaca
+
+## Munculnya Kompetitor Tidak Diundang Bagi Pertelevisian Nasional
+
+Semua bermula bukan dengan ledakan dahsyat atau invasi alien berselaput lendir, melainkan dengan sesuatu yang jauh lebih membosankan: jamur. Bukan jamur truffle yang diburu babi terlatih di hutan Eropa, bukan pula jamur ajaib yang membuatmu melihat naga bernyanyi lagu keroncong. Ini adalah Jamur Lumut Berpendar (JLB), spesies yang sebelumnya hanya diketahui oleh tiga ahli mikologi eksentrik dan seekor siput yang kebetulan tersesat di laboratorium salah satunya. Tiba-tiba saja, JLB memutuskan untuk melakukan ekspansi besar-besaran, memilih dinding lembap rumah-rumah di Kota Lumutan sebagai lahan properti barunya.
+
+Pada awalnya, warga menganggapnya sebagai gangguan estetika minor, setara dengan cat mengelupas atau tetangga yang hobi menyetel lagu dangdut koplo pukul tiga pagi. Namun, Pemerintah Daerah Kota Lumutan, dalam kebijaksanaannya yang sering kali menyerempet batas kewarasan, melihat potensi lain. Entah dewan penasihat mana yang membisikkan ide ini ke telinga Pak Bupati Setyo Utomo – yang terkenal lebih sering menggunting pita peresmian daripada membaca laporan – tapi sebuah dekrit tiba-tiba dikeluarkan: televisi dinyatakan sebagai hiburan usang dan tidak mendidik. Penggantinya? Mengamati pola pendaran JLB yang tumbuh subur di dinding masing-masing.
+
+"Ini adalah langkah revolusioner menuju masyarakat yang kontemplatif dan menghargai keindahan alam mikro," begitu bunyi siaran pers resmi yang dibacakan oleh Pak Lurah Sastro Pranoto Adiningrat (gelar ‘Adiningrat’ ditambahkan sendiri setelah menonton sinetron kolosal), seorang pria dengan kumis yang tampaknya memiliki ambisinya sendiri. "Televisi memaparkan Anda pada kekerasan, konsumerisme, dan acara kuis dengan hadiah panci. Jamur, di sisi lain, mengajarkan kesabaran, ketidakpastian, dan siklus kehidupan yang... lembap."
+
+## Kalender Baru Berbasis Spora
+
+Pak Bejo Susanto Wijonarko, seorang pensiunan guru sejarah yang koleksi perangko dan kesabarannya hampir habis, menatap plakat pengumuman di kantor kelurahan dengan pandangan nanar. Di bawah judul "ERA BARU KOTA LUMUTAN: SELAMAT DATANG KECERDASAN ORGANIK", terpampang aturan baru: setiap warga wajib meluangkan minimal dua jam sehari untuk "Observasi Mendalam Pola Pendaran JLB". Ada formulir pengamatan yang harus diisi, mencatat intensitas cahaya (skala 1-5, dari 'Redup Syahdu' hingga 'Terang Benderang Bikin Silau'), variasi warna (hijau lumut standar, hijau kekuningan mencurigakan, hijau kebiruan langka), dan "interpretasi filosofis pribadi" (kolom ini biasanya diisi dengan keluhan terselubung tentang harga cabai).
+
+Tapi kejutan tidak berhenti di situ. Dekrit kedua menyusul seminggu kemudian, mengumumkan reformasi total sistem penanggalan. Lupakan kalender Masehi atau Hijriah yang membosankan itu. Kota Lumutan kini akan beroperasi menggunakan Kalender Jamur Lumut Berpendar (KJLB), yang didasarkan sepenuhnya pada siklus pertumbuhan dan penyebaran spora JLB yang, menurut pemerintah, "jauh lebih selaras dengan ritme kosmik lokal."
+
+Kalender baru ini membingungkan. Satu minggu kini terdiri dari tujuh hari dengan nama-nama seperti: Senin Mekar, Selasa Pendar Naik, Rabu Puncak Terang, Kamis Pendar Turun, Jumat Layu Semu, Sabtu Spora Lepas, dan Minggu Regenerasi Tenang. Bulan dinamai berdasarkan fase dominan jamur di dinding Pak Lurah (yang kebetulan paling subur), seperti Bulan Lembayung Subur atau Bulan Bercak Kecokelatan. Tahun Baru Jamur dirayakan setiap kali siklus pendaran besar ketiga mencapai puncaknya, sebuah peristiwa yang tanggal pastinya hanya bisa diprediksi oleh tim "Ahli Tafsir Pendaran Jamur" bentukan kelurahan, yang anggotanya direkrut dari klub pecinta bonsai setempat.
+
+"Ini tidak masuk akal!" protes Pak Bejo pada suatu pagi di warung kopi Pak Slamet, tempat satu-satunya layar yang tersisa adalah layar ponsel Pak Slamet yang retak dan menampilkan skor pertandingan catur daring. "Bagaimana bisa kita tahu kapan harus bayar tagihan listrik jika 'tanggal jatuh tempo' adalah 'Kamis Pendar Turun di Bulan Bercak Kecokelatan'? Listrik saya bisa diputus hanya karena jamur di dinding Pak Lurah lagi malas berpendar!"
+
+Bu Wati Wigati, tetangga sebelah Pak Bejo yang kini mendedikasikan hidupnya pada observasi JLB dan mengklaim bisa "merasakan energi jamur", menimpali dengan antusias, "Justru itu indahnya, Pak Bejo! Kita diajak untuk hidup lebih intuitif, tidak terikat angka-angka kaku. Kemarin jamur di kamar mandi saya membentuk pola seperti kelinci naik sepeda. Saya yakin itu pertanda baik!"
+
+Pak Bejo hanya bisa memijat pelipisnya. Intuisi Bu Wati pernah menyuruhnya menanam pohon pisang di atap rumah. Hasilnya bisa ditebak.
+
+## Kekacauan Hari Raya Spora
+
+Kekacauan tak terhindarkan. Jadwal kereta api menjadi tebakan liar. Kantor pos menolak menerima surat tanpa tanggal KJLB yang valid. Pernikahan hampir batal karena penghulu tidak yakin apakah "Sabtu Spora Lepas" termasuk hari baik atau tidak (secara teknis, bukankah itu hari pelepasan?). Puncak absurditas terjadi pada perayaan perdana "Hari Raya Penyebaran Spora Agung", yang seharusnya menjadi hari libur umum.
+
+Masalahnya, tim Ahli Tafsir Pendaran Jamur terpecah. Setengahnya yakin hari raya jatuh pada Selasa Pendar Naik, sementara setengah lagi bersikeras itu terjadi pada Jumat Layu Semu, berdasarkan interpretasi berbeda atas tingkat kelembapan relatif dan sudut datang cahaya bulan purnama sebelumnya (yang juga tanggalnya diperdebatkan). Hasilnya? Setengah kota libur pada hari Selasa, sementara setengahnya lagi bekerja dengan dongkol, hanya untuk libur tiga hari kemudian ketika kelompok pertama sudah kembali bekerja. Produktivitas Kota Lumutan anjlok ke level yang biasanya hanya dicapai oleh sloth yang sedang depresi.
+
+Pak Bejo, yang memilih untuk tidak ambil pusing dan tetap di rumah selama seminggu penuh dengan alasan "melakukan observasi mendalam dari balik jendela", secara tidak sengaja menemukan secarik kertas yang tersembul dari bawah pintu kantor kelurahan saat sedang jalan pagi mencari tukang bubur ayam (yang jadwalnya juga kacau). Kertas itu adalah memo internal, ditulis dengan tulisan tangan cakar ayam khas Pak Lurah Sastro.
+
+Isinya bukan tentang ritme kosmik atau kecerdasan organik. Isinya adalah keluhan Pak Lurah kepada Pak Bupati bahwa proposal "dana pembinaan pertelevisian lokal" (baca: uang pelicin untuk stasiun TV kabel agar menayangkan pidato Pak Bupati setiap jam) ditolak mentah-mentah. Di paragraf terakhir, tertulis: "...oleh karena itu, sebagai bentuk efisiensi anggaran dan peningkatan citra inovatif daerah, program Observasi JLB dan implementasi KJLB akan kita ajukan sebagai proyek percontohan nasional. Potensi penghargaan Adipura kategori 'Kota Paling Tidak Biasa' sangat besar."
+
+Pak Bejo terdiam. Jadi, semua ini bukan karena jamur itu sendiri, bukan karena keinginan luhur untuk masyarakat kontemplatif. Ini semua karena kabel TV dan ambisi meraih piala. Dia melipat memo itu, memasukkannya ke saku, dan melanjutkan pencarian bubur ayamnya. Entah kenapa, pemandangan jamur hijau berpendar di dinding rumah tetangga pagi itu tampak sedikit lebih... menyedihkan. Tapi setidaknya, jamur tidak pernah menayangkan iklan obat pelangsing di tengah malam. Ada hikmahnya juga, mungkin. Sedikit.
+
+---
+
+**Illustration:** "A chaotic town square celebration in 'Kota Lumutan' for the 'Great Spore Spread Festival'. Half the townspeople are celebrating wildly under spore-like confetti, while the other half are confusedly trying to go to work. Pak Bejo, an elderly Indonesian man, stands in the middle looking bewildered, holding a nonsensical Jamur Lumut Berpendar calendar. Glowing green JLB mushrooms are visible on the surrounding buildings. The style should be whimsical and absurdly detailed, reminiscent of chaotic crowd scenes."

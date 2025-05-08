@@ -1,0 +1,47 @@
+# Mangga di Persimpangan Mi Instan
+
+### Babak Absurditas Pertama: Munculnya Sebuah Rasa yang Seharusnya Tidak Pernah Ada
+
+Di gedung perkantoran PT Seleraku Nusantara Jaya Abadi Sejahtera Sentosa (disingkat PT SNJASS, karena rapat penentuan nama berlangsung terlalu lama dan semua orang ingin segera pulang untuk menonton sinetron), Barnaby "Barn" Sitompul sedang menatap monitor komputernya dengan intensitas seseorang yang mencoba memahami instruksi perakitan furnitur Swedia tanpa gambar. Barn adalah Staf Junior Divisi Eksperimen Rasa Kurang Populer, sebuah departemen yang eksistensinya sering dipertanyakan, bahkan oleh petugas kebersihan gedung.
+
+Hari itu, sebuah memo berwarna lavender pucat mendarat di mejanya, meninggalkan jejak aroma yang samar-samar mengingatkan pada teh kamomil dan keputusasaan birokrasi. Memo itu berasal dari Ibu Direktur Pemasaran Aglaia Bintoro, sosok legendaris yang konon hanya berkomunikasi melalui kertas berwarna pastel dan belum pernah terlihat wujud fisiknya oleh staf di bawah level manajer menengah. Isinya singkat: "Barnaby, luncurkan 'Mi Mangga Mekar Semesta'. Segera. Target pasar: Mereka yang bosan dengan rasa kaldu ayam."
+
+Mi Mangga Mekar Semesta. Barn mengulang nama itu dalam hati. Kedengarannya seperti judul puisi yang ditulis oleh AI yang baru belajar tentang buah-buahan tropis. PT SNJASS memang sedang dalam kondisi panik kreatif setelah kompetitor utama mereka, PT Rasa Juara Sejati (yang logonya mirip capung mabuk), meluncurkan produk andalan "Mi Rebus Rasa Hujan Sore Hari". Inovasi harus dilakukan, bahkan jika inovasi itu melibatkan kombinasi karbohidrat dan buah yang secara naluriah ditolak oleh sebagian besar sistem pencernaan manusia.
+
+Barn membuka sampel pertama. Bungkusnya berwarna kuning cerah dengan gambar buah mangga yang tersenyum—senyuman yang tampak sedikit dipaksakan, seolah mangga itu baru saja diberitahu bahwa ia akan direbus bersama mi. Di sudut kemasan, tercetak dengan huruf super kecil yang memerlukan mikroskop elektron untuk dibaca, sebuah peringatan: "Konsumsi berlebihan dapat menyebabkan apresiasi mendadak terhadap furnitur minimalis dan keinginan kuat untuk menata ulang batu kerikil di taman." Barn mendengus. Tim legal pasti sedang bersenang-senang.
+
+Ia menyeduh mi itu. Aromanya... membingungkan. Bukan aroma mangga matang yang manis dan menggoda. Bukan pula aroma gurih mi instan yang akrab. Ini adalah perpaduan aneh antara keduanya, ditambah sedikit aroma plastik terbakar dan hint samar penyesalan. Rasanya? Lebih buruk lagi. Bayangkan Anda sedang menikmati es krim mangga, lalu seseorang menumpahkan semangkuk mi ayam panas ke atasnya, dan kemudian memaksa Anda memakannya sambil mendengarkan musik lift. Seperti itulah, tapi lebih membingungkan. "Seperti kenangan liburan yang terlupakan di dasar laci kaus kaki," gumam Barn.
+
+### Babak Kebingungan Kedua: Efek Samping yang Tak Terduga dan Asal Usul yang Meragukan
+
+Peluncuran perdana dilakukan di "Sentosa Swalayan", sebuah supermarket yang terkenal karena troli belanjanya selalu menarik ke kiri dan kasirnya memiliki kemampuan supranatural untuk mengetahui kapan Anda membawa uang pas. Mi Mangga Mekar Semesta diletakkan di rak paling bawah, di antara acar bawang bombay diskon dan biskuit rasa durian yang sudah mendekati tanggal kedaluwarsa.
+
+Awalnya, tidak terjadi apa-apa. Lalu, laporan-laporan aneh mulai bermunculan, seperti jamur di musim hujan yang tumbuh di tempat yang paling tidak diharapkan. Seorang guru SD di Depok dilaporkan tiba-tiba mengajar murid-muridnya cara merakit rak buku IKEA hanya dengan menggunakan sumpit setelah sarapan mi mangga. Sekelompok remaja di Bandung terlihat mencoba membangun replika kapal Viking dari kardus bekas di alun-alun kota. Seorang pensiunan di Surabaya menelepon layanan pelanggan PT SNJASS, mengeluh bahwa kucingnya kini hanya mau tidur di dalam kotak sepatu Swedia dan menolak makanan kaleng kecuali disajikan dalam mangkuk keramik Skandinavia.
+
+Barn, yang kini mulai curiga bahwa peringatan di kemasan itu mungkin bukan sekadar lelucon, memutuskan untuk menyelidiki sumber "ekstrak mangga" tersebut. Pemasoknya adalah entitas misterius bernama "CV Sumber Buah Tropika Prima Nusantara (dan Lain-lain)", yang alamatnya, setelah dilacak melalui serangkaian petunjuk samar dan satu panggilan telepon ke nomor yang ternyata tersambung ke mesin faks tua di sebuah perpustakaan daerah, adalah sebuah lahan kosong di belakang bengkel las di Bekasi. Di lahan itu hanya ada gerobak rujak buah tua yang ditinggalkan, dengan tulisan "Mangga Manis Semanis Janjimu" yang sudah pudar.
+
+Sementara itu, memo lavender dari Ibu Aglaia Bintoro terus berdatangan, kini dengan instruksi yang semakin absurd. "Barnaby, pastikan tingkat 'kemanggaan' mencapai setidaknya 8.7 Skala Richter Rasa," atau "Pertimbangkan menambahkan sedikit aroma pinus untuk nuansa fjord yang lebih otentik." Barn mulai bertanya-tanya apakah Ibu Bintoro sebenarnya adalah algoritma komputer yang dirancang oleh tim marketing yang terlalu banyak minum kopi.
+
+Di tengah kekacauan ini, muncul Dr. Alistair Finch, seorang konsultan keamanan pangan independen yang penampilannya mengingatkan pada burung hantu bijak yang baru saja memenangkan lotre. Dr. Finch dihubungi oleh seorang konsumen yang khawatir karena koleksi prangkonnya mulai menata diri berdasarkan sistem klasifikasi perpustakaan Swedia setelah ia mencoba Mi Mangga Mekar Semesta. Dr. Finch setuju untuk menganalisis sampel mi tersebut, dengan syarat ia dibolehkan membawa pulang beberapa bungkus untuk "eksperimen pribadi" (yang kemungkinan besar melibatkan benang wol dan jarum rajut).
+
+### Babak Penyingkapan Ketiga: Konspirasi Nordik di Balik Semangkuk Mi
+
+Setelah beberapa hari mengurung diri di laboratoriumnya (yang juga berfungsi sebagai ruang tamu dan tempat penyimpanan koleksi teko teh antiknya), Dr. Finch muncul dengan penemuan yang mengejutkan. "Ini bukan mangga, Barnaby!" serunya melalui telepon, suaranya sedikit teredam oleh suara jarum rajut yang beradu. "Ini adalah senyawa aromatik kompleks, C17H22O4-NORD, yang secara tidak sengaja disintesis oleh sepupu jauh saya di Uppsala saat ia mencoba menciptakan parfum beraroma 'Kesepian di Tengah Hutan Pinus Musim Dingin'!"
+
+Ternyata, pemilik gerobak rujak buah tua itu adalah keponakan dari ilmuwan Swedia eksentrik tersebut, dan entah bagaimana, formula senyawa itu berakhir di tangannya, disalahartikan sebagai "konsentrat mangga super". Senyawa C17H22O4-NORD ini, menurut Dr. Finch, memiliki efek samping yang sangat spesifik: ia merangsang bagian lobus temporal otak yang berhubungan dengan bahasa-bahasa Jermanik Utara dan memicu dorongan bawah sadar untuk merapikan barang sesuai prinsip lagom (konsep Swedia tentang "jumlah yang pas").
+
+Dan bagian terliarnya? Ibu Aglaia Bintoro tahu. Memo lavender terakhir yang diterima Barn berisi denah samar Kastil Kalmar dan catatan kaki: "Fase Satu hampir selesai. Siapkan armada." Terungkap bahwa Ibu Bintoro adalah keturunan langsung dari Erik si Merah, seorang Viking legendaris, dan ia melihat Mi Mangga Mekar Semesta sebagai alat untuk membangkitkan kembali warisan leluhurnya di tanah tropis ini. Tujuannya masih kabur, mungkin melibatkan penaklukan toko furnitur lokal atau sekadar memastikan semua orang mengucapkan "fika" dengan benar.
+
+### Babak Resolusi Keempat: Kembali ke Kewarasan (dan Mi Ayam Bawang)
+
+Barn, kini merasa seperti karakter dalam novel thriller konspirasi yang ditulis dengan buruk, bekerja sama dengan Dr. Finch (yang berhasil merajut sarung tangan oven berbentuk drakkar Viking dari benang akrilik berwarna cerah). Mereka berhasil menyusup ke gudang CV Sumber Buah Tropika Prima Nusantara (yang ternyata adalah garasi rumah pemilik gerobak rujak) dan mengganti drum-drum berisi C17H22O4-NORD dengan ekstrak mangga harumanis asli Indramayu.
+
+Perlahan tapi pasti, efek samping mereda. Orang-orang berhenti berbicara dengan aksen Swedia, meskipun beberapa dilaporkan masih merasa gelisah jika melihat perabotan yang tidak simetris. Kucing-kucing kembali ke kebiasaan normal mereka yang malas dan tidak peduli pada desain interior.
+
+Ibu Aglaia Bintoro dipindahkan ke divisi "Inovasi Es Krim Berani", di mana proyek pertamanya adalah "Es Krim Rasa Sambal Terasi". Mi Mangga Mekar Semesta ditarik diam-diam dari pasaran, digantikan oleh "Mi Klasik Rasa Kaldu Ayam Nenek (Dijamin Tanpa Efek Samping Viking)".
+
+Barn mendapat kenaikan gaji kecil dan kartu diskon seumur hidup di Sentosa Swalayan (yang troli belanjanya masih menarik ke kiri). Ia memutuskan bahwa dunia inovasi rasa terlalu aneh untuknya dan kembali fokus pada katalogisasi koleksi tutup botol limunnya. Namun, di sudut-sudut gelap internet, legenda tentang mi instan yang bisa mengubah Anda menjadi Viking terus hidup, dibagikan di antara para pencinta teori konspirasi dan orang-orang yang hanya ingin alasan untuk membeli lebih banyak furnitur Skandinavia.
+
+---
+
+**Illustration:** "A chaotic supermarket aisle scene where people affected by the mango-flavored instant noodles are exhibiting strange Nordic behaviors. One person is trying to assemble flat-pack furniture in the middle of the aisle using only chopsticks, another is politely offering herring snacks to confused shoppers, while a supermarket employee wearing a horned helmet tries to stack cans of the offending 'Mi Mangga Mekar Semesta' noodles, which feature a nervously smiling mango on the packaging. The overall mood is absurdly cheerful and confusing."

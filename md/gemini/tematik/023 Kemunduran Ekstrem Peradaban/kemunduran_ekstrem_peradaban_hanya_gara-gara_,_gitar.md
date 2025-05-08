@@ -1,0 +1,47 @@
+# Bunyi Sumbang Akhir Zaman
+
+## Departemen yang Lebih Penting dari Kelihatannya
+
+Departemen Standarisasi Instrumen Musik Nasional (DSIMN) bukanlah tempat yang biasanya Anda bayangkan sebagai pusat drama peradaban. Terletak di gedung abu-abu yang bisa dengan mudah disalahartikan sebagai pabrik pengolahan data pajak atau pusat arsip resep puding nasional, DSIMN lebih dikenal karena formulir-formulirnya yang rumit daripada kontribusinya pada seni. Di sinilah Budi Santoso menghabiskan hari-harinya, mengoreksi kesalahan pengetikan pada memo internal tentang standar ketebalan senar ukulele ukuran konser (yang, terus terang, tidak seorang pun peduli kecuali Kepala Sub-bagian Ukulele, Bapak Purnomo, yang memiliki hasrat membara untuk hal tersebut).
+
+Kehidupan Budi berjalan dalam ritme monoton yang nyaris sempurna, seperti metronom yang baterainya hampir habis. Sampai suatu Selasa pagi yang lembap, ketika Memo Edaran No. 78-Bis/DSIMN/IV/Tahun Ini mendarat di mejanya dengan bunyi 'pluk' yang tidak menyenangkan. Memo ini, ditandatangani dengan gaya flamboyan oleh Kepala Departemen Ibu Ratna Wulandari (seorang wanita yang gaya rambutnya menentang gravitasi dan kesabarannya terhadap ketidaksempurnaan), mengumumkan sebuah peraturan baru yang revolusioner: semua gitar di wilayah yurisdiksi Republik ini, baik akustik, elektrik, klasik, maupun jenis travel-size yang meragukan, wajib disetel (di-tuning) ke frekuensi A4 = 431.9 Hz. Bukan 440 Hz yang selama ini menjadi standar internasional yang membosankan itu.
+
+Alasannya? Menurut memo tersebut, yang mengutip penelitian visioner dari Profesor Alamsyah (seorang akademisi yang fotonya di lampiran memo tampak lebih tertarik pada pola dasinya daripada subjek penelitiannya), frekuensi 431.9 Hz adalah "Frekuensi Harmonis Universal Sejati" yang beresonansi langsung dengan "struktur molekuler udara pra-industri" dan konon dapat "meningkatkan kohesi sosial serta mengurangi kecenderungan untuk mendengarkan musik dangdut koplo secara berlebihan." Budi mengangkat alis. Kedengarannya seperti sesuatu yang Anda baca di pamflet spa holistik yang meragukan, bukan peraturan pemerintah. Tapi siapa Budi untuk mempertanyakan? Ia hanya staf golongan IIIA yang tugas utamanya memastikan stapler di mejanya tidak dicuri lagi.
+
+## Efek Domino Berkarat
+
+Awalnya, peraturan 431.9 Hz hanya menjadi bahan lelucon di kalangan musisi. Beberapa gitaris mencoba menyetel gitar mereka sesuai standar baru, menghasilkan bunyi yang sedikit 'mendem' dan, terus terang, agak menyedihkan. Mereka mengeluh di forum online, menulis surat protes yang sopan (yang mungkin berakhir sebagai alas tatakan gelas di kantor DSIMN), dan kemudian, seperti kebanyakan orang ketika dihadapkan pada birokrasi yang membingungkan, mereka mengangkat bahu dan mencoba melupakannya.
+
+Namun, DSIMN, di bawah kepemimpinan Ibu Ratna yang berprinsip "aturan adalah aturan, bahkan jika kedengarannya seperti dibuat oleh kucing yang mengetik acak", mulai menegakkan peraturan tersebut dengan semangat yang biasanya hanya diperuntukkan bagi penagihan pajak atau razia makanan kedaluwarsa. Inspektur DSIMN yang bersenjatakan tuner digital presisi tinggi (buatan Swiss, tentu saja) mulai menyidak kafe-kafe akustik, panggung musik indie, bahkan pesta pernikahan yang menampilkan organ tunggal dengan modul suara gitar. Pelanggar didenda sejumlah uang yang cukup untuk membeli gitar baru (yang kemudian harus disetel ke 431.9 Hz juga, ironisnya).
+
+Konser pertama yang secara resmi dibubarkan karena "pelanggaran standar frekuensi" adalah konser band rock lokal bernama "Suara Sumbang". Nama yang ternyata sangat profetik. Penonton kecewa, band marah, tapi yang lebih aneh mulai terjadi setelah itu. Orang-orang yang hadir di konser tersebut melaporkan perasaan lesu yang aneh keesokan harinya. Motivasi mereka untuk pergi bekerja, mencuci piring, atau bahkan berdebat tentang politik di media sosial, tampak menguap begitu saja.
+
+Pada awalnya, ini dianggap sebagai efek samping dari bir murah atau kekecewaan eksistensial pasca-konser. Namun, fenomena serupa mulai dilaporkan di seluruh negeri, berbanding lurus dengan semakin meluasnya penerapan standar 431.9 Hz. Produktivitas nasional, yang sebelumnya sudah tidak terlalu mengesankan, mulai merosot seperti souffle yang pintunya dibuka terlalu cepat. Orang-orang mulai datang terlambat ke kantor, jika datang sama sekali. Proyek-proyek infrastruktur terhenti bukan karena kekurangan dana, tapi karena para pekerjanya lebih memilih untuk duduk termenung memandangi sekop mereka. Ekonomi mulai berderit. Pasar saham bergerak lambat, bukan karena panik, tapi lebih karena para pialang saham terlalu malas untuk menekan tombol 'jual' atau 'beli'.
+
+## Penemuan di Tumpukan Kertas
+
+Budi Santoso, di tengah kelesuan umum yang mulai merayap bahkan ke dalam bilik kantor DSIMN yang ber-AC sentral, merasa ada sesuatu yang sangat tidak beres. Bukan hanya karena rekan kerjanya, Pak Purnomo, kini menghabiskan sebagian besar waktunya menatap langit-langit sambil menggumamkan spesifikasi senar ukulele, tetapi juga karena Budi sendiri mulai kesulitan menemukan motivasi untuk menyusun memo tentang standar baru untuk maracas.
+
+Suatu sore, saat mencari formulir klaim kacamata yang hilang (lagi), Budi secara tidak sengaja menjatuhkan tumpukan arsip penelitian Profesor Alamsyah dari lemari yang reyot. Di antara kertas-kertas yang berhamburan, ia menemukan draf asli penelitian "Frekuensi Harmonis Universal Sejati". Dokumen itu penuh dengan coretan tangan, perhitungan yang tampak diragukan, dan catatan pinggir yang mengkhawatirkan seperti: "Teori resonansi udara mungkin perlu ditinjau ulang?", "Efek pada jaringan saraf? Abaikan dulu, deadline mepet.", dan yang paling mencolok: "431.9 Hz? Atau 413.9? Cek lagi nanti kalau sempat."
+
+Jantung Budi berdegup sedikit lebih cepat, sebuah sensasi yang sudah lama tidak ia rasakan. Ia menyadari kengerian situasi ini. Ini bukan tentang kohesi sosial atau udara pra-industri. Frekuensi sialan 431.9 Hz itu, entah bagaimana, secara harfiah membuat orang menjadi... malas. Tumpul. Apatis. Profesor Alamsyah, dalam ketergesa-gesaannya untuk menerbitkan sesuatu yang terdengar penting (atau mungkin karena salah menekan tombol kalkulator), telah secara tidak sengaja menemukan frekuensi anti-motivasi universal. Dan DSIMN, dalam efisiensinya yang buta, telah menyebarkannya ke seluruh negeri melalui gitar.
+
+## Akor Penutup yang Lesu
+
+Dengan energi yang baru ditemukan (mungkin karena belum terpapar musik 431.9 Hz hari itu), Budi menyerbu kantor Ibu Ratna. Ia membentangkan bukti-bukti – draf penelitian yang penuh keraguan, data penurunan produktivitas nasional, bahkan kesaksian dari penjual kopi di lobi yang kini menyajikan kopi dingin karena "males manasin air".
+
+Ibu Ratna mendengarkan dengan saksama, alisnya yang biasanya terangkat skeptis kini hanya terkulai lemas. "Santoso," katanya dengan suara datar, "Ini memang... mengkhawatirkan. Tapi Anda tahu prosedur. Kita perlu membentuk komite investigasi antar-departemen. Mengajukan proposal studi dampak. Mengadakan rapat dengar pendapat..."
+
+"Tapi Bu," potong Budi, "Orang-orang di luar sana berhenti berfungsi! Peradaban bisa runtuh bukan karena perang nuklir, tapi karena semua orang terlalu malas untuk mengganti bohlam yang putus!"
+
+"Prosedur, Santoso. Prosedur," gumam Ibu Ratna, matanya mulai menerawang ke arah tumpukan formulir di mejanya, seolah-olah formulir itu adalah tempat peristirahatan terakhir yang nyaman.
+
+Budi menyadari bahwa birokrasi, bahkan dalam menghadapi kiamat versi lambat ini, akan tetap berjalan sesuai jalurnya yang lamban dan berbelit-belit. Ia keluar dari kantor Ibu Ratna, merasa kalah. Di lobi gedung DSIMN, ia melihat sebuah gitar akustik tua bersandar di sudut, mungkin sitaan dari kafe terdekat. Entah dapat dorongan dari mana, Budi mengambil gitar itu. Ia menyetelnya kembali ke standar lama yang nyaman dan familiar, A4 = 440 Hz.
+
+Ia berjalan keluar ke jalanan kota yang anehnya sepi dan tenang. Orang-orang duduk di bangku taman, bersandar di dinding, menatap kosong ke depan. Tidak ada kepanikan, tidak ada kerusuhan. Hanya keheningan apatis yang luas. Budi duduk di trotoar, menarik napas dalam-dalam, dan mulai memainkan sebuah akor G mayor yang jernih dan tegas. Suaranya terdengar anehnya keras di tengah keheningan. Beberapa kepala menoleh pelan ke arahnya, ekspresi mereka kosong, tidak terpengaruh.
+
+Budi terus bermain, memainkan melodi sederhana yang ia ingat dari masa kecilnya. Ia tidak tahu apakah ini akan berhasil. Apakah musik 'normal' bisa membangunkan mereka dari trans 431.9 Hz ini? Atau apakah kemunduran ini sudah terlalu jauh, sebuah peradaban yang runtuh bukan dengan ledakan, tapi dengan desahan kolektif yang panjang dan membosankan? Ia hanya bisa terus bermain, satu akor pada satu waktu, berharap senar gitarnya tidak putus.
+
+---
+
+**Illustration:** "A dimly lit, overly bureaucratic government office filled with filing cabinets overflowing with sheet music and guitar-related forms. In the center, a lone, tired-looking office worker (Budi) sheepishly holds up a ridiculously complex multi-page form titled 'Guitar Tuning Compliance Form 431.9 Hz - Appendix Q', while his boss (Ibu Ratna), with impossibly stiff hair, stares blankly at a wall chart showing declining national motivation levels depicted as a slowly drooping guitar string. The overall mood is absurdly mundane yet subtly apocalyptic."

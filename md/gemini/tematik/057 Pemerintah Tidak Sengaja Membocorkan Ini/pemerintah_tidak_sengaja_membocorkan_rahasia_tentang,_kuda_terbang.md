@@ -1,0 +1,51 @@
+# Protokol Tapal Kuda Langit Resmi Dibuka
+
+## Hari yang Biasa Saja Sampai Tidak Lagi
+
+Budi Pekerti memulai harinya seperti biasa: dengan secangkir kopi instan yang rasanya lebih mirip air bekas cucian kaus kaki beraroma vanila samar, dan setumpuk formulir yang mengancam akan menelannya hidup-hidup. Budi bekerja di sebuah departemen pemerintah yang namanya saja sudah cukup membuat orang mengernyitkan dahi dan perlahan mundur: Departemen Urusan Hewan Mitologis yang Seharusnya Tidak Ada, atau disingkat DUHMSTA. Sebuah lembaga yang eksistensinya dirahasiakan serapat mungkin dari publik, yang tugas utamanya adalah memastikan makhluk-makhluk seperti naga komodo mini (yang ternyata bisa menyemburkan api kecil, cukup untuk memanggang roti tawar) atau kelinci bertanduk (yang tanduknya ternyata terbuat dari kalsium berkualitas rendah dan mudah patah) tidak mengganggu ketertiban umum, atau lebih parah lagi, muncul di unggahan media sosial dengan tagar #MakhlukAnehHariIni.
+
+Hari itu, Budi berada di bawah tekanan luar biasa. Bukan karena ancaman serangan griffin territorial atau keluhan dari departemen sebelah tentang bau belerang samar dari ruang penyimpanan spesimen, melainkan karena laporan kuartalan tentang "Optimalisasi Penggunaan Isi Staples Berdasarkan Tingkat Urgensi Dokumen". Sebuah tugas yang diberikan oleh atasannya, Pak Broto Wibisono, seorang pria yang meyakini bahwa efisiensi birokrasi dapat diukur dari jumlah staples yang berhasil dihemat per seratus lembar kertas.
+
+"Pekerti!" suara Pak Broto menggelegar dari interkom, nadanya seperti perpaduan antara instruksi militer dan keluhan seseorang yang sepatunya kemasukan kerikil. "Laporan staples itu! Saya butuh sebelum makan siang! Ada inspeksi mendadak dari Inspektorat Jenderal Divisi Pengawasan Benda Tumpul Kantor!"
+
+Budi panik. Laporan itu masih berupa coretan-coretan tak berbentuk di buku catatannya, terjepit di antara daftar belanjaan (telur, sabun cuci, obat nyamuk) dan diagram alir tentang cara terbaik menangani keluhan siluman ular yang pipa airnya bocor. Dalam ketergesaannya, jemarinya menari liar di atas keyboard, berusaha merangkum data fiktif tentang penggunaan staples sambil secara bersamaan mencoba membuka folder berisi meme kucing untuk meredakan stres. Dan di situlah kesalahan fatal itu terjadi.
+
+Dengan satu klik yang salah arah, alih-alih melampirkan grafis pai penggunaan staples (yang baru saja ia buat seadanya menggunakan program Paint), Budi malah melampirkan dokumen berlabel "PROYEK PEGASUS UDARA - SANGAT RAHASIA - JANGAN DIBUKA KECUALI ANDA PUNYA KUNCI EMAS DAN IZIN DARI TIGA KEPALA DEPARTEMEN BERBEDA". Dokumen itu terkirim bukan hanya ke Pak Broto, tetapi ke seluruh daftar email internal DUHMSTA, yang entah bagaimana juga mencakup beberapa alamat email wartawan investigasi yang menyamar sebagai petugas kebersihan.
+
+## Ketika Langit Tak Lagi Membosankan
+
+Dalam waktu kurang dari satu jam, internet meledak. Tagar #KudaTerbangNyata lebih trending daripada skandal terbaru selebriti atau diskon besar-besaran toko daring. Media massa, yang biasanya sibuk memberitakan kemacetan lalu lintas atau harga cabai, kini dipenuhi spekulasi liar. Apakah ini teknologi militer terbaru? Proyek pariwisata ambisius? Atau sekadar tipuan rumit menggunakan balon udara dan proyektor hologram?
+
+Pemerintah, tentu saja, panik dengan cara yang sangat birokratis. Rapat darurat diadakan, komite dibentuk, sub-komite ditunjuk, dan notulen rapat ditulis rangkap tiga dengan tinta yang berbeda untuk alasan yang tidak pernah benar-benar dipahami siapa pun. Juru bicara resmi pemerintah, seorang wanita bernama Ibu Ratna Cemberutiana yang wajahnya seolah terpahat permanen dalam ekspresi 'sedang menahan sakit gigi', muncul di televisi dengan pernyataan yang membingungkan.
+
+"Fenomena anomali atmosferik yang dilaporkan," katanya dengan suara monoton, "saat ini sedang dalam investigasi mendalam oleh tim ahli multidisiplin. Kami menghimbau masyarakat untuk tetap tenang dan tidak menyebarkan informasi yang belum terverifikasi kebenarannya. Ada kemungkinan ini hanyalah fenomena optik yang disebabkan oleh pembiasan cahaya pada lapisan inversi termal, atau mungkin juga sekumpulan burung camar yang terbang dalam formasi yang tidak biasa setelah mengonsumsi ikan basi."
+
+Tentu saja, tidak ada yang percaya. Terutama karena beberapa jam setelah pernyataan itu, sebuah video amatir yang goyang menunjukkan seekor makhluk agung bersayap, mirip kuda putih dengan surai keemasan, sedang dengan santainya mengunyah awan kumulus di atas gedung parlemen. Upaya pemerintah berikutnya untuk mengendalikan narasi menjadi semakin absurd. Mereka merilis pernyataan susulan yang mengklaim bahwa itu adalah drone promosi untuk produk minuman energi baru, lalu mengubahnya lagi menjadi instalasi seni kinetik raksasa yang disponsori oleh konglomerat produsen ban.
+
+## Budi dan Upaya Penyelamatan Diri yang Sia-sia
+
+Sementara itu, Budi Pekerti mengalami apa yang hanya bisa digambarkan sebagai kehancuran internal skala penuh. Ponselnya berdering tanpa henti, emailnya penuh dengan pesan marah dari rekan kerja (dan beberapa tawaran wawancara eksklusif dari media), dan Pak Broto mondar-mandir di depan kubikelnya sambil menggumamkan kata-kata seperti "pemecatan", "pengadilan militer", dan "kehilangan tunjangan hari raya".
+
+Dalam keputusasaan, Budi mencoba memperbaiki kesalahannya. Dia mengirim email massal lagi, kali ini dengan subjek: "RALAT PENTING: Lampiran Sebelumnya Salah Kirim! Mohon Abaikan Dokumen Kuda Terbang!". Isi emailnya adalah permintaan maaf yang panjang dan berbelit-belit, menjelaskan tentang tekanan kerja, laporan staples, dan betapa sulitnya membedakan ikon 'lampirkan file' dengan ikon 'kirim ke semua orang termasuk musuh negara'. Sayangnya, email ini hanya memperburuk keadaan, karena secara efektif mengkonfirmasi bahwa dokumen kuda terbang itu memang asli.
+
+Sebuah tim investigasi internal DUHMSTA dibentuk, dipimpin oleh Bapak Solehudin Van Der Borgh, seorang pria keturunan Belanda-Sunda yang lebih tertarik pada kualitas biji kopi arabika yang disajikan saat rapat daripada mencari tahu siapa biang keladi kebocoran informasi. Investigasi berjalan lambat, penuh dengan formulir wawancara yang membosankan dan jeda kopi yang berkepanjangan. Mereka mencurigai semua orang, mulai dari agen mata-mata asing yang menyusup sebagai petugas fotokopi hingga kemungkinan adanya sabotase oleh serikat pekerja centaur yang tidak puas dengan fasilitas kantin. Budi, anehnya, tidak terlalu dicurigai karena dianggap terlalu polos dan tidak kompeten untuk melakukan tindakan sebesar itu – sebuah asumsi yang, dalam kasus ini, sepenuhnya salah.
+
+## Kebenaran yang Lebih Aneh dari Fiksi
+
+Di tengah hiruk-pikuk media dan investigasi internal yang berjalan di tempat, sebuah memo internal lain (kali ini benar-benar tidak sengaja bocor oleh petugas kebersihan yang sama yang ternyata adalah wartawan investigasi) mengungkapkan kebenaran yang jauh lebih aneh dan, terus terang, memalukan.
+
+"Proyek Pegasus Udara" ternyata bukanlah senjata rahasia atau kendaraan super canggih. Kuda terbang itu nyata, ya, tetapi mereka bukanlah hasil rekayasa teknologi tinggi. Mereka adalah produk sampingan yang tidak diinginkan dari eksperimen genetika Divisi Agrikultur Eksperimental DUHMSTA beberapa dekade lalu, yang mencoba menciptakan sapi perah yang bisa terbang untuk memudahkan distribusi susu ke daerah terpencil. Eksperimen itu gagal total menghasilkan sapi terbang, tetapi secara tidak sengaja menciptakan spesies kuda bersayap yang sangat kuat, agak bodoh, dan memiliki kecenderungan untuk memakan awan (yang ternyata menyebabkan gangguan pencernaan parah pada kuda tersebut dan hujan asam ringan di bawahnya).
+
+Pemerintah tidak merahasiakan mereka karena nilai strategisnya, tetapi karena mereka adalah hama. Hama terbang raksasa yang sulit dikendalikan, mahal perawatannya (nafsu makan awan mereka luar biasa), dan terus terang, memalukan. Dokumen yang bocor itu sebenarnya adalah proposal anggaran untuk program pengendalian hama skala besar yang melibatkan jaring raksasa, umpan awan buatan rasa permen kapas, dan tim penangkap kuda terbang yang dilengkapi dengan senapan bius dan kesabaran tingkat dewa.
+
+Pengungkapan ini mengubah segalanya. Kemarahan publik seketika berubah menjadi campuran antara geli dan iba. Teori konspirasi runtuh. Media kehabisan bahan berita sensasional dan kembali melaporkan kemacetan.
+
+## Epilog di Langit yang Sedikit Lebih Ramai
+
+Pemerintah akhirnya mengeluarkan pernyataan resmi ketiga, yang isinya merupakan mahakarya ambiguitas birokrasi, mengakui adanya "aset biologis udara non-konvensional" dan mengumumkan program "Harmonisasi Ekosistem Atmosfer Urban". Kuda-kuda terbang itu, yang kini secara resmi disebut "Fauna Atmosferik Bersayap", dibiarkan berkeliaran dengan beberapa peraturan baru (dilarang terbang di bawah ketinggian 500 meter selama jam sibuk dan dilarang memakan awan kumulonimbus di atas bandara). Mereka menjadi pemandangan biasa, seperti merpati atau layangan nyangkut. Orang-orang kadang-kadang mengeluh tentang kotoran kuda raksasa yang jatuh dari langit atau suara kepakan sayap yang mengganggu tidur siang, tetapi sebagian besar menerima kehadiran mereka sebagai bagian dari keanehan hidup di kota besar.
+
+Dan Budi Pekerti? Setelah investigasi internal menyimpulkan (secara keliru) bahwa kebocoran disebabkan oleh "kerentanan sistemik tak terduga dalam protokol keamanan email", dia dipindahkan. Bukan dipecat, tetapi dipindahkan ke Departemen Pengarsipan Dokumen yang Sengaja Dihilangkan, sebuah bunker bawah tanah tanpa jendela tempat dokumen-dokumen paling memalukan dalam sejarah pemerintahan dikubur selamanya. Pekerjaannya kini adalah memastikan dokumen-dokumen itu tetap hilang. Sebuah tugas yang, ironisnya, sangat cocok untuk seseorang dengan bakat luar biasa dalam membuat sesuatu menghilang secara tidak sengaja. Setidaknya, di sana tidak ada laporan staples yang harus dibuat.
+
+---
+
+**Illustration:** "A comically panicked civil servant in a drab office cubicle, looking horrified at his computer screen, while outside the window, several majestic-looking winged horses are awkwardly trying to nibble on fluffy white clouds like cotton candy, oblivious to the chaos below. One horse looks slightly constipated. The overall style should be quirky and absurd."

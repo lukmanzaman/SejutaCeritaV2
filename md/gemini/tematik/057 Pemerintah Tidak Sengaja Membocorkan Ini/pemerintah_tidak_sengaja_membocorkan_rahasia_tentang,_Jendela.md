@@ -1,0 +1,43 @@
+# Regulasi Jendela yang Tidak Pernah Anda Minta
+
+## Insiden Memo Muffin yang Mengguncang Birokrasi
+
+Semua bermula, seperti kebanyakan malapetaka birokrasi skala menengah, bukan dengan ledakan atau bisikan, melainkan dengan lampiran email yang salah alamat mengenai jadwal pembagian muffin di kantin. Barnaby Flutter Nettlefold, seorang pegawai di Departemen Resonansi Emosional Fenestratif (DREF)—sebuah badan pemerintah yang keberadaannya sama jelasnya dengan tujuan hidup seekor kecoa—sedang mencoba mengirim memo klarifikasi bahwa muffin blueberry hanya tersedia pada hari Selasa ketiga setiap bulan ganjil, bukan setiap Selasa seperti yang diyakini secara keliru oleh divisi Pengarsipan Formulir Tak Terpakai.
+
+Dalam usahanya yang teliti untuk memastikan kejelasan muffin, Barnaby secara tidak sengaja melampirkan draf terbaru dari dokumen paling rahasia dan mungkin paling tidak berguna di seluruh pemerintahan: Manual Kalkulasi Kuosien Transparansi Emosional (KTE) untuk Jendela Standar Perumahan dan Komersial. Nama filenya, yang seharusnya menjadi peringatan pertama, adalah KTE_MANUAL_FINAL_v31c_DIREVISI_SANGAT_FINAL_KALI_INI_PASTI_JANGAN_DISEBARKAN_KE_MANA_PUN.pdf. Alih-alih mengirimkannya ke milis internal "Pecinta Muffin DREF", ia malah salah memilih milis "Permintaan Perbaikan Bangku Taman Publik Area Metropolitan Sektor 7G". Dalam hitungan detik, ribuan warga yang hanya ingin melaporkan bangku reyot kini memiliki akses ke 1.248 halaman prosedur rumit untuk mengukur perasaan jendela mereka.
+
+DREF, yang kantor pusatnya menyerupai tumpukan bata yang menyerah pada gravitasi dan memutuskan untuk sedikit melorot di bagian tengah, segera memasuki mode panik level Beige Alert. Kepala DREF, Esmeralda Quibble, seorang wanita yang berkomunikasi nyaris secara eksklusif melalui akronim dan yang detak jantungnya tampaknya disinkronkan dengan siklus anggaran fiskal, segera mengeluarkan serangkaian memo darurat. Memo pertama berbunyi: "INSIDEN KTE-7. AKTIFKAN PROSEDUR KONTAMINASI INFORMASI SUB-SEKSI 9. SEGERA LAPORKAN STATUS KESIAPAN OPERASIONAL (SKO) TIM REAKSI CEPAT KEBIJAKAN FENESTRATIF (TRCKF). PRIORITAS OMEGA. TTD, EQ." Tak seorang pun, termasuk Esmeralda sendiri kemungkinan besar, yang benar-benar tahu apa artinya semua itu, tetapi kedengarannya sangat penting.
+
+## Kegemparan Publik dan Teori Jendela Konspiratif
+
+Kebocoran itu, seperti tumpahan teh di atas taplak meja putih bersih birokrasi, menyebar dengan cepat. Brenda Pustule, pembawa acara berita kabel yang programnya, "Fakta Tersembunyi atau Hanya Imajinasi Saya?", terkenal karena kemampuannya mengubah berita kehilangan kucing menjadi konspirasi antarplanet, segera mengangkat cerita ini.
+
+"Malam ini!" serunya dengan mata berbinar penuh semangat investigatif (atau mungkin hanya refleksi lampu studio), "Pemerintah akhirnya mengakui apa yang selama ini kita curigai! Jendela Anda tidak hanya mengintip kehidupan pribadi Anda, tetapi juga merasakan perasaan Anda! Bocoran Manual KTE membuktikan bahwa jendela diberi peringkat berdasarkan 'Kuosien Transparansi Emosional'. Apa artinya ini bagi privasi Anda? Apakah jendela Anda diam-diam melaporkan tingkat kebosanan Anda saat menonton iklan deterjen ke otoritas yang tidak diketahui? Tetap bersama kami setelah jeda!"
+
+Publik, seperti biasa, bereaksi dengan campuran kebingungan, kemarahan ringan, dan upaya sia-sia untuk memahami manual yang bocor. Di seluruh negeri, orang-orang mulai menatap jendela mereka dengan curiga. Perdebatan sengit meletus di forum online: Apakah pantulan sinar matahari yang menyilaukan dianggap sebagai 'Ekspresi Kegembiraan Optik Pasif' (Bab 47, Sub-bagian 12b) atau 'Penolakan Reflektif terhadap Keterlibatan Emosional' (Lampiran H, Catatan Kaki 3)? Seorang pria di pinggiran kota dilaporkan menceraikan istrinya setelah mereka tidak setuju apakah retakan kecil di jendela dapur menunjukkan 'Trauma Struktural yang Menekan' atau hanya 'Ketidaksempurnaan Manufaktur Biasa'.
+
+Sementara itu, Barnaby Flutter Nettlefold berusaha memperbaiki kesalahannya dengan cara yang hanya bisa dilakukan oleh seorang birokrat sejati: mengirim email tindak lanjut ke milis bangku taman. "Dengan Hormat," tulisnya, "Mohon abaikan lampiran sebelumnya mengenai KTE. Dokumen tersebut bersifat sangat teknis, internal, dan kemungkinan besar tidak menarik atau relevan dengan kondisi bangku taman. Terima kasih atas pengertiannya. Hormat saya, B.F. Nettlefold, Staf Pendukung Administratif Junior (Sementara), DREF." Tentu saja, ini hanya meyakinkan semua orang bahwa manual itu sangat penting dan menyembunyikan sesuatu yang lebih besar. Teori konspirasi berkembang biak lebih cepat daripada jamur di kamar mandi mahasiswa, mulai dari jendela yang mengendalikan cuaca hingga jendela yang diam-diam mencuri kaus kaki kiri dari mesin cuci.
+
+## Pengungkapan yang Bahkan Lebih Absurd
+
+Esmeralda Quibble, di tengah kekacauan, tetap fokus pada tugas terpenting: memilih warna krem baru untuk dinding koridor lantai tiga. Namun, tekanan dari media dan kemungkinan penyelidikan parlemen (yang mungkin akan membentuk komite untuk mempelajari kemungkinan membentuk sub-komite penyelidikan) memaksanya untuk bertindak. Ia memerintahkan Barnaby untuk menemukan "solusi mitigasi disinformasi proaktif", sebuah frasa yang membuat Barnaby ingin segera pensiun dan beternak alpaka.
+
+Dalam kepanikannya mencari jalan keluar, Barnaby mulai membaca ulang manual KTE itu sendiri, sesuatu yang belum pernah benar-benar dilakukan siapa pun di DREF selama bertahun-tahun. Di halaman 1.247, di bawah bagian berjudul "Catatan Tambahan dan Pemikiran Iseng", ia menemukan sebuah paragraf kecil yang ditulis dengan gaya yang sangat berbeda dari sisa dokumen yang kering dan teknis.
+
+Paragraf itu berbunyi: "Untuk siapa pun yang benar-benar membaca sejauh ini (dan jika Anda ada, saya salut pada Anda dan mungkin menyarankan hobi baru), seluruh konsep Kuosien Transparansi Emosional ini saya buat pada musim panas tahun 1978 ketika saya magang di sini dan sangat bosan. Saya butuh sesuatu untuk mengisi laporan mingguan saya. Entah bagaimana, laporan itu masuk ke sistem, menjadi peraturan, dan tidak ada yang pernah mempertanyakannya karena, jujur saja, siapa yang mau membaca ribuan halaman tentang perasaan jendela? Anggap saja ini sebagai lelucon birokrasi abadi. Salam, Kevin si Anak Magang (yang sekarang mungkin sudah pensiun dan bermain bingo)."
+
+Barnaby terdiam. Rahasia besar KTE bukanlah tentang jendela yang punya perasaan atau memata-matai warga. Rahasia besarnya adalah bahwa seluruh sistem itu, yang menopang keberadaan DREF dan menyibukkan ratusan pegawai selama beberapa dekade, hanyalah hasil dari kebosanan seorang anak magang empat puluh tahun yang lalu.
+
+## Akibat dan Perpindahan ke Kelembaban Trotoar
+
+Pengungkapan ini, ketika akhirnya (dan secara tidak sengaja, melalui memo internal lain yang salah kirim oleh Barnaby) bocor ke publik, memiliki efek yang aneh. Alih-alih kemarahan besar-besaran, reaksi utamanya adalah... kelelahan kolektif. Ternyata, gagasan bahwa pemerintah menghabiskan waktu dan uang untuk mengukur emosi jendela jauh lebih menarik daripada kebenaran bahwa mereka menghabiskan waktu dan uang untuk mempertahankan lelucon birokrasi yang tidak disengaja.
+
+Brenda Pustule dengan cepat mengalihkan perhatian pemirsanya ke teori baru tentang bagaimana tupai secara diam-diam mengendalikan pasar saham global. Publik kembali ke kehidupan normal mereka, sesekali melirik jendela mereka bukan dengan kecurigaan, tetapi dengan semacam rasa kasihan yang geli.
+
+Esmeralda Quibble, tak tergoyahkan, mengeluarkan memo terakhir tentang insiden KTE, yang menekankan pentingnya protokol keamanan email dan mengumumkan pembentukan gugus tugas baru untuk mengembangkan "Indeks Kelembaban Trotoar Standar (IKTS)".
+
+Dan Barnaby Flutter Nettlefold? Ia dipindahkan—secara teknis bukan promosi, tetapi juga bukan penurunan pangkat, lebih seperti pergeseran lateral ke dimensi ketidakjelasan yang sedikit berbeda—ke Departemen Penilaian Kelembaban Trotoar yang baru dibentuk. Pekerjaan pertamanya adalah membantu menyusun draf awal manual IKTS setebal 1.500 halaman. Setidaknya, ia berharap, tidak akan ada masalah dengan jadwal muffin di sana. Dan tehnya, meskipun masih lemah, terasa sedikit lebih jujur. Atau mungkin itu hanya perasaannya saja. Sulit untuk dikatakan tanpa manual yang tepat.
+
+---
+
+**Illustration:** "A frantic-looking civil servant in a drab office, accidentally attaching a ridiculously thick, labeled 'TOP SECRET WINDOW FEELINGS MANUAL' PDF file to an email about muffin schedules, while spectral, vaguely judgmental-looking windows peer in from outside. The office is excessively beige and cluttered with nonsensical forms."

@@ -1,0 +1,45 @@
+# Perihal Logam Pipih Berkilau Itu
+
+## Sebuah Penghargaan yang Tidak Diminta dan Agak Bau
+
+Kota Lower Crumpling bukanlah tempat yang akan Anda temukan di brosur pariwisata mana pun, kecuali mungkin brosur yang secara spesifik membahas "Tempat-Tempat Paling Mungkin untuk Kehilangan Kaus Kaki Sebelah Kiri Anda". Namun, kota ini memiliki satu kebanggaan: Festival Tahunan Mengupas Bawang Paling Rapi Sedunia (FTMBPRS). Jangan tanya mengapa, beberapa tradisi memang lebih baik dibiarkan tidak terusik oleh logika. Tahun ini, hadiah utamanya adalah sesuatu yang sangat istimewa: Medali Bawang Emas Edisi Super Duper Terbatas. Hanya satu yang pernah dibuat, konon ditempa oleh seorang pengrajin logam semi-pensiunan yang alergi bawang tapi butuh uang untuk membeli koleksi prangko bertema alpaka miliknya.
+
+Mortimer Pringle, seorang pria yang kesehariannya dihabiskan untuk menyusun ulang katalog perpustakaan berdasarkan warna sampul (sebuah sistem yang hanya dia pahami dan terus terang, tidak ada orang lain yang peduli), sama sekali tidak berniat mengikuti FTMBPRS. Dia hanya kebetulan lewat lokasi festival dalam perjalanan membeli teh jenis Earl Grey yang persis sama seperti yang diminumnya setiap hari pukul 15:07. Naas, sebuah kulit bawang licin yang entah bagaimana terlepas dari pengawasan ketat panitia, mengirim Mortimer meluncur tak terkendali sebelum mendarat dengan kurang anggun tepat di atas tumpukan bawang terkupas milik salah satu finalis. Dalam kebingungan pasca-benturan, dan karena tumpukan bawang yang ditabrak Mortimer secara kebetulan adalah yang paling rapi (jika Anda mengabaikan lekukan berbentuk Mortimer di tengahnya), dewan juri yang terdiri dari tiga pensiunan guru tata krama dan seekor kucing lokal bernama Sir Reginald Fluffington III (yang keputusannya bersifat final), menyatakan Mortimer sebagai pemenang.
+
+Dan begitulah Mortimer Pringle, pria yang puncaknya kegembiraannya adalah menemukan kesalahan ketik di koran lokal, menjadi pemilik satu-satunya Medali Bawang Emas Edisi Super Duper Terbatas. Medali itu sendiri tampak… cukup keemasan. Beratnya pas, berkilau dengan cara yang membuat orang ingin menyipitkan mata, dan memiliki ukiran bawang yang detailnya cukup mengganggu.
+
+## Masuknya Sang Kolektor dan Birokrasi yang Lebih Menyebalkan dari Kulit Bawang
+
+Kemenangan tak disengaja Mortimer segera menarik perhatian sosok yang jauh lebih berwarna (dan mungkin sedikit berbahaya) daripada katalog perpustakaan berwarna pelangi miliknya. Esmeralda Quibble, seorang wanita dengan kecenderungan memakai topi berbulu besar di dalam ruangan dan mengoleksi benda-benda langka dengan semangat seorang bajak laut yang baru menemukan peta harta karun, muncul di depan pintu Mortimer keesokan paginya.
+
+"Tuan Pringle," katanya dengan suara yang terdengar seperti beludru yang digosokkan pada parutan keju. "Saya dengar Anda memiliki… benda itu." Dia mengucapkan 'benda itu' seolah-olah medali tersebut adalah artefak alien yang bisa menyebabkan keruntuhan ruang-waktu. "Saya menawarkan Anda," lanjutnya, mengeluarkan sebuah buku cek dengan sampul kulit buaya (yang tampak hidup), "sejumlah uang yang cukup untuk membeli semua teh Earl Grey di belahan bumi utara."
+
+Mortimer, yang tidak suka gangguan dalam rutinitas tehnya, hanya mengerjap. "Tapi saya sudah punya cukup teh untuk minggu ini," jawabnya, sama sekali tidak menangkap maksud Esmeralda.
+
+Penolakan (yang tidak disengaja) ini hanya memicu obsesi Esmeralda. Hari-hari Mortimer selanjutnya dipenuhi dengan upaya-upaya aneh Esmeralda untuk mendapatkan medali: seekor merpati pos yang membawa surat penawaran yang ditulis dalam sandi rumit, penyamaran sebagai petugas sensus yang menanyakan ukuran lingkar leher medali, hingga upaya menyuap kucing Mortimer (yang gagal total karena kucing itu hanya loyal pada siapa pun yang mengisi mangkuk makannya).
+
+Di tengah kekacauan ini, muncul pula Tuan Grumblesole dari Komite Pemberian Medali Hal-Hal Sepele (KPMHHS). Tuan Grumblesole adalah tipe birokrat yang percaya bahwa formulir adalah bentuk seni tertinggi. Dia menelepon Mortimer setiap hari untuk mengingatkannya tentang "Peraturan Pemeliharaan Medali Bawang Emas Edisi Super Duper Terbatas Pasal 17 Sub-bagian C Ayat 4a", yang isinya antara lain: medali harus dibersihkan dengan kain mikrofiber khusus (hanya tersedia melalui pemesanan KPMHHS dengan waktu tunggu 6-8 bulan), tidak boleh terkena sinar matahari langsung antara pukul 11:00 dan 14:00, dan wajib diajak bicara tentang cuaca setidaknya sekali sehari.
+
+"Dan ingat, Tuan Pringle," kata Grumblesole di telepon suatu pagi, suaranya datar seperti lanskap gurun, "lapisan emas 24 karatnya memang indah, tapi inti keju keras pilihan di dalamnya sangat sensitif terhadap perubahan suhu drastis. Kami menggunakan Stilton berusia 15 tahun untuk yang satu ini, resep spesial."
+
+Mortimer hanya menggumamkan sesuatu tentang katalogisasi dan menutup telepon. Keju? Dia pikir dia salah dengar. Siapa yang membuat medali dari keju? Ini pasti salah satu lelucon KPMHHS yang tidak lucu.
+
+## Klimaks Bau dan Kebenaran yang Agak Lengket
+
+Esmeralda, yang kesabarannya setipis lapisan emas pada medali itu, akhirnya memutuskan untuk mengambil tindakan langsung. Suatu malam, saat Mortimer sedang sibuk mengurutkan koleksi penjepit kertasnya berdasarkan tingkat kilap, Esmeralda berhasil menyelinap masuk (rupanya, kursus singkat "Membobol Rumah Secara Elegan" yang diikutinya di Swiss membuahkan hasil). Dia mengambil medali dari tempatnya yang terhormat di atas tumpukan buku tentang sejarah lumut.
+
+Kembali ke kediamannya yang megah dan penuh barang antik curian (diduga), Esmeralda menatap medali itu dengan penuh kemenangan. Dia mengeluarkan satu set alat bedah mikro yang biasanya digunakan untuk memperbaiki jam tangan Swiss yang rumit. Bukan emasnya yang dia incar. Oh tidak. Rumor yang didengarnya dari sumber yang sangat tidak dapat dipercaya (seorang paranormal gadungan yang berkomunikasi dengan arwah melalui roti panggang) mengatakan bahwa kakek buyutnya, seorang pembuat keju Stilton legendaris yang menghilang secara misterius, telah mengukir resep rahasia Stilton pemenang penghargaannya di dalam inti keju medali edisi terbatas itu. Ini adalah warisan keluarganya!
+
+Dengan tangan gemetar karena antisipasi (dan mungkin karena terlalu banyak minum kopi espresso), dia mulai mencoba mencongkel lapisan emas itu. Awalnya sulit, tapi kemudian… krak. Lapisan emas tipis itu pecah. Dan dari dalam inti medali, menyeruaklah aroma yang… luar biasa. Bukan aroma Stilton tua yang nikmat bagi para pecinta keju. Bukan. Ini adalah aroma Stilton berusia 15 tahun yang telah terperangkap dalam lapisan emas kedap udara, yang telah bermutasi menjadi senjata biologis berbasis susu. Bau busuk yang menusuk, kombinasi kaus kaki basah, telur busuk, dan ambisi yang gagal, memenuhi ruangan, lalu merayap keluar jendela, menuruni jalan, dan menyebar ke seluruh Lower Crumpling.
+
+Dalam hitungan menit, setiap anjing liar dalam radius lima kilometer berkumpul di depan rumah Esmeralda, melolong seperti menyambut kedatangan raja mereka. Tak lama kemudian, truk sanitasi kota, yang biasanya hanya muncul jika ada laporan tentang keberadaan tumpukan sampah yang bisa terlihat dari luar angkasa, tiba dengan sirene meraung-raung.
+
+## Kesimpulan yang Tidak Terlalu Emas
+
+Esmeralda Quibble ditangkap, bukan karena pencurian (Mortimer terlalu lega untuk mengajukan tuntutan), tetapi atas tuduhan "Menyebabkan Gangguan Bau Publik Tingkat Ekstrem Yang Mengancam Kesehatan Mental Warga dan Populasi Anjing Liar". Medali itu disita sebagai barang bukti (dan segera dikarantina dalam wadah timah berlapis baja). Resep rahasia yang terukir di dalamnya? Setelah analisis forensik yang sangat hati-hati (dan menggunakan masker gas), tulisan itu ternyata adalah daftar belanjaan kakek buyut Esmeralda: "Telur, susu, jangan lupa bayar tagihan gas, coba Stilton merek baru?"
+
+Mortimer Pringle kembali ke kehidupannya yang tenang dan teratur, meskipun sedikit trauma dengan bau bawang dan keju. Tuan Grumblesole mengiriminya surat resmi berisi teguran karena "Kelalaian yang Menyebabkan Medali Mengalami Petualangan Tak Terjadwal yang Merusak Integritas Aromatiknya", tetapi juga memberitahukan bahwa KPMHHS sedang mempertimbangkan untuk membuat medali pengganti dari bahan yang lebih stabil, mungkin Cheddar lima tahunan. Mortimer dengan sopan menolak tawaran itu. Dia sudah cukup dengan logam pipih berkilau untuk seumur hidup. Teh Earl Grey-nya terasa jauh lebih nikmat tanpa bayang-bayang keju busuk edisi terbatas.
+
+---
+
+**Illustration:** "A frantic woman in a ridiculously oversized feathered hat trying desperately to pry open a small, shiny gold medal with a tiny screwdriver inside a lavishly decorated but now chaotic living room. A visible, disgustingly green stink cloud emanates from the medal. Outside the large window, a pack of mesmerized stray dogs are howling upwards, and a bright yellow sanitation truck with flashing lights is parked haphazardly on the lawn, its crew wearing gas masks, all depicted in a whimsical, slightly absurd cartoon style."

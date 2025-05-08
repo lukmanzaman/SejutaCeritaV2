@@ -1,0 +1,39 @@
+# Melodi Monokultur Fretlandia
+
+## Di Mana Senar Adalah Segalanya, Secara Harfiah
+
+Di suatu tempat yang sering terlewat oleh pembuat peta karena dianggap sebagai noda tinta atau sisa remah roti lapis yang terlupakan, terhamparlah sebuah negara berdaulat bernama Republik Demokratik Fretlandia. Namanya, tentu saja, bukan kebetulan. Ekonomi Fretlandia tidak hanya didominasi oleh gitar; ia adalah gitar. Produk Domestik Bruto mereka diukur dalam satuan "Plekrum Per Kapita", nilai tukar mata uang mereka (Fret Rupiah) dipatok pada harga pasar rosewood Brazil kelas A, dan lagu kebangsaan mereka, sebuah komposisi rumit dalam kunci E Minor yang berubah setiap kuartal fiskal, secara harfiah menentukan suku bunga pinjaman.
+
+Kehidupan di Fretlandia berjalan dengan ritme yang dapat diprediksi, sebagian besar diatur oleh Kementerian Tuning dan Intonasi Nasional (KTIN). Setiap pagi, warga Fretlandia memulai hari mereka dengan menyetem gitar nasional wajib mereka (model standar "Fretlandia Harmony Mark IV") sesuai dengan siaran nada A=440Hz dari Radio Fretlandia Satu. Kegagalan menyetem dengan benar dapat mengakibatkan denda atau, dalam kasus yang parah, kursus penyegaran wajib tentang teori musik dasar.
+
+## Kegelisahan di Departemen Akor Tambahan
+
+Barnabas "Barney" Picksworth adalah seorang pegawai negeri sipil tingkat menengah di Departemen Akor Tambahan dan Suspensi Harmonis, sebuah subdivisi yang sangat penting namun kurang glamor di bawah KTIN. Tugas utamanya adalah mengkategorikan dan mengarsipkan variasi akor baru yang ditemukan oleh para virtuoso nasional, sebuah pekerjaan yang sebagian besar melibatkan pendengaran berjam-jam terhadap improvisasi jazz eksperimental yang seringkali membuat telinganya berdenging selama berhari-hari.
+
+Suatu Selasa pagi yang biasa-biasa saja, ketika Barney sedang berusaha memutuskan apakah sebuah akor G#m7b5add9 lebih cocok diklasifikasikan sebagai "Melankolis Musim Gugur" atau "Kecemasan Pra-Ujian", sebuah memo mendesak mendarat di mejanya dengan bunyi thwack yang tidak harmonis. Memo itu, dicetak di atas kertas daur ulang dari senar gitar bekas, mengumumkan keadaan darurat nasional: terjadi kelangkaan global tortoiseshell sintetis yang digunakan untuk membuat plekrum berkualitas tinggi.
+
+Pasar saham Fretlandia (yang papan utamanya berbentuk fretboard raksasa) langsung anjlok. Antrian panjang terbentuk di luar toko-toko musik, orang-orang panik membeli sisa plekrum yang ada. Menteri Keuangan, seorang wanita bertubuh besar dengan suara bariton bernama Madam Resonance Strummer, muncul di televisi nasional (saluran satu-satunya, tentu saja, yang menayangkan tutorial gitar 24/7) untuk menenangkan publik. "Jangan panik," katanya, sambil tanpa sadar memetik akor G mayor yang menenangkan di gitar akustik pribadinya. "Pemerintah sedang menjajaki alternatif, termasuk kemungkinan menggunakan kuku jari yang diperkuat atau, dalam skenario terburuk, koin mata uang asing." Pernyataan terakhir ini disambut dengan desahan kolektif dari seluruh negeri. Menggunakan mata uang asing untuk memetik gitar dianggap sebagai tindakan tidak patriotik yang hampir setara dengan memainkan ukulele di depan umum.
+
+## Penemuan yang Mengguncang Fondasi Nada Dasar
+
+Di tengah kekacauan, Barney ditugaskan untuk mencari solusi di arsip departemen – sebuah gudang bawah tanah yang lembap dan berbau debu kayu serta minyak lemon pembersih fretboard. Di sanalah, di antara tumpukan diagram akor yang menguning dan rekaman konser yang sudah tidak diproduksi lagi, Barney menemukan sebuah peti kayu tua berukir aneh. Isinya bukan diagram akor atau partitur langka, melainkan serangkaian dokumen perkamen yang rapuh.
+
+Dokumen-dokumen itu bukanlah catatan ekonomi atau undang-undang seperti yang dia harapkan. Itu adalah... resep. Resep yang sangat detail untuk membuat roti lapis keju panggang. Dan di bagian bawah setiap resep, ada catatan kaki yang ditulis dengan tergesa-gesa: "PS: Jika rencana roti lapis gagal, coba bangun negara berdasarkan gitar. Seberapa sulitkah itu?" Tertanda, "Kapten Reginald Fumblefingers dan Kru Pemusik Kapal Pesiar yang Kurang Beruntung, Tahun Entah Kapan."
+
+Barney membaca dengan tak percaya. Sejarah resmi Fretlandia selalu berbicara tentang Bapa Pendiri yang bijaksana, para filsuf musik yang meletakkan dasar negara dengan harmoni dan presisi. Tidak ada yang pernah menyebut Kapten Fumblefingers atau roti lapis keju. Dia menggali lebih dalam dan menemukan buku harian kapten yang compang-camping. Ternyata, "Bapa Pendiri" Fretlandia sebenarnya adalah sekelompok musisi kapal pesiar yang sangat tidak kompeten yang kapalnya karam di pulau itu setelah mencoba memainkan "Stairway to Heaven" saat badai tropis. Karena tidak tahu cara bertahan hidup selain membuat musik (dan itupun mereka tidak terlalu bagus), mereka memutuskan untuk membangun peradaban berdasarkan satu-satunya hal yang mereka miliki: setumpuk gitar dan pemahaman yang sangat kabur tentang bagaimana dunia seharusnya bekerja. Ketergantungan ekonomi pada gitar bukanlah strategi brilian; itu adalah hasil dari keputusasaan dan kurangnya ide yang lebih baik.
+
+Kelangkaan plekrum? Itu bahkan bukan masalah sebenarnya. Buku harian itu mengungkapkan bahwa "krisis" serupa pernah terjadi beberapa dekade lalu, disebabkan oleh fakta bahwa lirik lagu kebangsaan (yang diam-diam berfungsi sebagai algoritma ekonomi utama) mengandung frase "plektrum penyu berlimpah ruah". Ketika penyu asli dilarang, mereka hanya menggantinya dengan tortoiseshell sintetis dan berharap tidak ada yang memperhatikan. Krisis saat ini hanyalah kepanikan massal yang dipicu oleh memori kolektif yang tidak disadari.
+
+## Resolusi yang Sedikit Fals, Tapi Cukup Baik
+
+Barney, dengan lutut gemetar dan hati berdebar lebih cepat dari solo shredding, mempresentasikan temuannya kepada Madam Strummer dan kabinet darurat (yang semuanya membawa gitar mereka ke rapat). Ada keheningan yang panjang dan canggung, hanya dipecah oleh suara senar E rendah yang putus dari gitar Menteri Perdagangan Dalam Negeri.
+
+Madam Strummer menatap dokumen-dokumen itu, lalu ke arah Barney, lalu ke gitarnya. Dia menghela napas panjang, menghasilkan nada bass yang dalam. "Baiklah," katanya akhirnya. "Sepertinya kita perlu sedikit... retuning narasi nasional. Dan mungkin mengubah lirik lagu kebangsaan menjadi sesuatu yang kurang spesifik tentang bahan plekrum. Bagaimana dengan 'instrumen pemetik senar generik'?"
+
+Sebuah komite segera dibentuk untuk menulis ulang sejarah resmi dan mengaransemen ulang lagu kebangsaan (kali ini dengan fokus pada akor C mayor yang secara universal dianggap 'stabil secara fiskal'). Barney, atas keberaniannya mengungkap kebenaran yang tidak nyaman (dan karena tidak ada orang lain yang mau melakukannya), dipromosikan menjadi Kepala Departemen Realitas Historis dan Manajemen Krisis Plektrum.
+
+Kepanikan mereda secepat datangnya. Harga rosewood kembali stabil. Warga Fretlandia kembali menyetem gitar mereka setiap pagi, meskipun sekarang dengan sedikit keraguan di hati mereka. Kehidupan kembali normal, atau setidaknya, senormal kehidupan di negara yang mata uangnya bisa anjlok jika seseorang memainkan akor augmented yang salah di waktu yang tidak tepat. Dan di suatu tempat di gudang arsip KTIN, resep roti lapis keju panggang Kapten Fumblefingers menunggu, mungkin, untuk krisis berikutnya.
+
+---
+
+**Illustration:** "A chaotic government cabinet meeting in a room decorated entirely with guitar motifs. Ministers in suits are all holding different types of guitars instead of briefcases. One minister looks panicked as a guitar string snaps dramatically. In the center, a nervous, low-level employee (Barney) presents ancient, crumbly documents that clearly show sandwich recipes instead of economic plans. The overall mood is one of barely contained absurdity and bureaucratic panic, rendered in a whimsical, slightly cartoonish style."

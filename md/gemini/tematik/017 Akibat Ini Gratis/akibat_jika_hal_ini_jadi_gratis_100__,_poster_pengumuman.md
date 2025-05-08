@@ -1,0 +1,45 @@
+# Dekrit Gratis yang Membekap Kota
+
+## Bab Satu: Di Mana Semuanya Dimulai dengan Niat Baik (Konon Katanya)
+
+Semua berawal dari sebuah ide yang, pada pandangan pertama, tampak begitu mulia, begitu populis, begitu… murah. Pemerintah Kota Antah Berantah, dalam sebuah rapat yang mungkin dihadiri oleh lebih banyak donat daripada pemikir kritis, memutuskan bahwa "Poster Pengumuman" akan digratiskan seratus persen. Ya, Anda tidak salah baca. Gratis. Mulai dari desain (jika Anda bersedia menggunakan salah satu dari tiga template mengerikan yang disediakan: "Biru Formalitas", "Kuning Semangat '70-an", atau "Pelangi Pudar"), hingga pencetakan di atas kertas yang kualitasnya mengingatkan pada tisu toilet bekas pakai, sampai lem perekat yang daya rekatnya bisa menyaingi hubungan asmara remaja yang baru putus – lengket tak keruan di awal, lalu lepas tanpa bekas di akhir.
+
+Tujuannya, menurut brosur resmi yang ironisnya juga dicetak gratis dan segera memenuhi setiap celah di bawah pintu warga, adalah untuk "Meningkatkan Transparansi Informasi dan Mendorong Partisipasi Warga dalam Menyampaikan Pesan Penting." Sebuah kalimat yang terdengar sangat bagus jika Anda mengabaikan fakta bahwa sebagian besar "pesan penting" yang kemudian muncul adalah tentang kucing hilang yang sebenarnya sedang tidur di bawah sofa pemiliknya, atau diskon lima persen untuk pembelian ketiga belas mangkuk bubur ayam di warung Pak Kumis (syarat dan ketentuan berlaku, tentu saja, dan tertulis dalam font ukuran 2 yang hanya bisa dibaca oleh semut dengan kacamata).
+
+## Bab Dua: Serbuan Kertas dan Kekacauan Perekat
+
+Dampak dari kebijakan brilian ini tidak butuh waktu lama untuk terlihat, atau lebih tepatnya, untuk menghalangi pandangan. Dalam hitungan hari, Kota Antah Berantah berubah dari sebuah kota metropolitan yang biasa-biasa saja menjadi sebuah kolase raksasa berwarna kusam yang terbuat dari kertas dan keputusasaan.
+
+Tiang listrik, yang dulunya hanya dihiasi oleh beberapa pamflet les gitar dan iklan sedot WC, kini menyerupai kepompong kertas raksasa. Dinding-dinding bangunan publik, dari balai kota hingga toilet umum, menghilang di balik lapisan-lapisan pengumuman yang saling tumpang tindih. Pohon-pohon di taman kota pun tak luput; beberapa bahkan terlihat seperti baru saja lulus dari kursus papier-mâché.
+
+Barnaby Guntoro, seorang pria paruh baya yang sebelumnya menjalani hidup yang tenang sebagai akuntan pajak (pekerjaan yang level keseruannya bersaing ketat dengan mengamati cat mengering), menemukan panggilan hidup barunya. Ia menjadi maniak poster. Setiap hari, ia mencetak puluhan poster dengan pengumuman seperti: "PENGUMUMAN: Saya Berhasil Membuka Toples Selai Kacang yang Macet", "INFO PENTING: Langit Hari Ini Terlihat Agak Biru Keabu-abuan", atau favorit pribadinya, "SEKADAR MENGINGATKAN: Besok Adalah Hari Setelah Hari Ini". Barnaby merasa dirinya adalah seorang penyebar informasi vital, seorang pahlawan tanpa tanda jasa di era kelebihan komunikasi. Tetangganya, di sisi lain, hanya menganggapnya sebagai alasan utama mengapa mereka tidak bisa lagi melihat jendela depan rumah mereka.
+
+Sementara itu, Pak Slamet, petugas kebersihan veteran kota yang telah melihat segalanya mulai dari invasi bekicot hingga festival durian yang berakhir ricuh, kini menghadapi tantangan terberat dalam karirnya. Setiap pagi, ia mendapati jalanan tertutup lapisan poster baru, seperti salju kotor yang terbuat dari ambisi-ambisi kecil dan informasi tak berguna. "Dulu," keluhnya sambil menyapu tumpukan poster tentang jadwal ronda yang sudah lewat seminggu, "sampah itu setidaknya punya bentuk yang jelas. Sekarang? Ini seperti mencoba menyapu ide buruk."
+
+## Bab Tiga: Birokrasi Melawan Dirinya Sendiri (dan Kalah Telak)
+
+Pemerintah kota, yang awalnya bangga dengan kebijakan "pro-rakyat" mereka, mulai panik ketika Walikota Buntoro sendiri terjebak di kantornya selama tiga jam karena pintu ruangannya tertutup rapat oleh poster-poster pengumuman rapat darurat tentang masalah poster. Rapat itu sendiri, tentu saja, tidak pernah terjadi karena tidak ada yang bisa menemukan ruang rapatnya di balik lautan kertas.
+
+Dalam upaya putus asa untuk mengendalikan situasi, dibentuklah sebuah badan baru: "Komite Pengawasan dan Penertiban Material Publikasi Gratis" atau disingkat KPPMPG (sebuah akronim yang begitu panjang sehingga posternya sendiri membutuhkan dua lembar kertas gratis). Rapat perdana KPPMPG dijadwalkan di aula serbaguna balai kota. Namun, ironisnya, pengumuman tentang rapat perdana tersebut dicetak begitu banyak dan ditempel begitu rapat di pintu masuk aula, sehingga para anggota komite tidak bisa masuk. Rapat ditunda tanpa batas waktu, yang pengumumannya segera dicetak dan ditempel di atas pengumuman rapat sebelumnya.
+
+Muncul pula fenomena baru: "Perang Poster". Ruang tempel yang strategis menjadi medan pertempuran. Poster pengumuman konser band indie lokal ditimpa oleh poster jadwal arisan ibu-ibu kompleks, yang kemudian ditimpa lagi oleh poster protes tentang terlalu banyaknya poster. Beberapa warga bahkan mulai menggunakan taktik gerilya, menempel poster di punggung orang lain saat mereka lengah di pasar.
+
+## Bab Empat: Misteri Kertas Abu-abu dan Kesalahan Kode yang Fatal
+
+Di tengah kekacauan ini, sebuah detail kecil mulai menarik perhatian beberapa pengamat yang lebih jeli (dan yang kebetulan kacamatanya belum tertutup poster). Kertas yang digunakan untuk poster gratis ini memiliki kualitas yang aneh. Warnanya bukan putih bersih, melainkan semacam abu-abu suram yang membuat setiap gambar terlihat seperti diambil saat gerhana matahari total. Selain itu, setelah beberapa hari terpapar udara kota yang terkenal lembap dan penuh polusi opini, kertas itu akan mulai meluruh menjadi debu halus berwarna kelabu.
+
+Jawabannya datang bukan dari KPPMPG yang masih sibuk mencoba menemukan pintu masuk ruang rapat mereka, melainkan dari seorang teknisi IT junior bernama Didit, yang sedang lembur memperbaiki bug sistem penggajian kota (yang secara rutin salah menghitung tunjangan makan siang menjadi setara dengan anggaran pertahanan negara kecil). Secara tidak sengaja, saat melacak aliran data yang kacau, Didit menemukan anomali di modul "Pengadaan Barang dan Jasa Cetak Publik".
+
+Ternyata, sebuah pembaruan sistem beberapa bulan lalu telah menyebabkan kesalahan fatal. Alih-alih terhubung ke modul anggaran percetakan, permintaan cetak poster gratis ini secara keliru terhubung ke sistem "Pengelolaan Limbah Kertas dan Daur Ulang". Lebih parah lagi, bug tersebut membuat sistem menginterpretasikan setiap permintaan cetak sebagai kontribusi terhadap pengurangan limbah. Akibatnya, setiap kali seseorang mencetak poster "gratis", sistem secara internal mengurangi biaya operasional kota, seolah-olah kota mendapat pemasukan dari aktivitas tersebut. Kertas abu-abu suram itu? Itu adalah tumpukan kertas daur ulang berkualitas terendah yang sebenarnya dijadwalkan untuk dibakar, namun kini malah didistribusikan secara massal ke seluruh penjuru kota. Kebijakan "gratis" ini bukanlah sebuah program sosial yang direncanakan, melainkan sebuah kecelakaan birokrasi digital skala epik.
+
+## Bab Lima: Warisan Lengket dan Pelajaran (yang Mungkin Tidak Pernah Dipelajari)
+
+Setelah bug diperbaiki (dengan Didit hanya diberi hadiah voucher makan bakso sebagai penghargaan), aliran poster gratis akhirnya berhenti. Kota Antah Berantah perlahan mulai terlihat lagi, meskipun bekas-bekas lem dan sobekan kertas masih menghiasi setiap permukaan datar seperti tato yang gagal dihapus.
+
+Kota itu tidak pernah benar-benar sama. Tumpukan poster yang memfosil di beberapa sudut jalan menjadi monumen tak resmi bagi era absurditas informasi gratis. Barnaby Guntoro, setelah masa detoksifikasi poster yang sulit, kini mengelola sebuah galeri seni avant-garde yang khusus memamerkan "artefak poster era kekacauan". Pak Slamet, terinspirasi oleh pengalaman filosofisnya menyapu sampah konseptual, menerbitkan buku berjudul "Menemukan Zen dalam Selotip Ganda". Walikota Buntoro akhirnya bisa mengadakan rapat lagi, meskipun ia kini memiliki fobia aneh terhadap segala sesuatu yang terbuat dari kertas.
+
+Dan warga Kota Antah Berantah? Mereka belajar sebuah pelajaran berharga: bahwa ketika sesuatu ditawarkan gratis seratus persen, harga yang harus dibayar seringkali jauh lebih mahal, dan biasanya melibatkan banyak sekali lem yang sulit dihilangkan. Atau mungkin mereka tidak belajar apa-apa sama sekali. Sulit untuk mengatakannya, karena pengumuman tentang pelajaran yang didapat mungkin sudah tertimbun di suatu tempat di bawah lapisan sejarah kertas yang lengket.
+
+---
+
+**Illustration:** "A surreal cityscape where buildings, streetlights, trees, and even a startled-looking cat are completely covered in layers upon layers of slightly greyish, overlapping announcement posters. In the foreground, a man in a sanitation worker uniform (Pak Slamet) looks utterly defeated, leaning on his broom which is also covered in posters. Another man (Barnaby) gleefully slaps yet another poster onto an already overloaded wall, this poster announcing 'Just Had Toast!'."

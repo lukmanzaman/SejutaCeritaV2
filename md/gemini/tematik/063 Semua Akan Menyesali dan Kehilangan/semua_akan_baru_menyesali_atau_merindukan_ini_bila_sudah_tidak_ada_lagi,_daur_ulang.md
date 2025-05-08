@@ -1,0 +1,41 @@
+# Kiamat Kecil Karena Kertas Bekas
+
+## Babak Pertama Dimana Semuanya Berjalan Seperti Biasa Saja Tapi Tidak Akan Lama
+
+Di Komplek Perumahan Griya Asri Tentram Sejahtera IV, Kelurahan Mekar Jaya Abadi Selamanya, sebuah kawasan yang namanya lebih panjang dari rata-rata kesabaran penghuninya menunggu lampu merah, konsep daur ulang diperlakukan dengan keseriusan yang biasanya hanya ditemukan pada dokumen perjanjian pra-nikah atau resep rahasia opor ayam keluarga. Bukan karena kesadaran lingkungan yang tiba-tiba merasuki jiwa kolektif warga—oh, tentu tidak—melainkan karena Pak RT Baskoro, seorang pria yang menemukan panggilan hidupnya dalam laminating peraturan dan membuat diagram alir untuk hal-hal sepele seperti urutan menyiram tanaman di taman komplek.
+
+Sistem daur ulang di GATS IV (begitu komplek ini disingkat oleh mereka yang malas menyebut nama lengkapnya, yaitu semua orang) adalah sebuah mahakarya birokrasi domestik. Ada lima jenis tempat sampah berbeda warna yang wajib dimiliki setiap rumah: Hijau untuk Organik (yang definisinya selalu jadi perdebatan sengit di grup WhatsApp warga), Biru Tua untuk Kertas & Karton (kecuali karton susu, itu masuk kategori lain), Kuning Cerah untuk Plastik Botol PET (tutupnya harus dipisah, masuk ke Merah Muda), Merah Muda Menyala untuk Plastik Lain-lain Termasuk Tutup Botol PET dan Bungkus Mi Instan (tapi bukan styrofoam, itu masuk Abu-abu), dan Abu-abu Metalik untuk Residu dan Styrofoam (yang kemudian dibuang entah ke mana oleh petugas kebersihan, tapi setidaknya sudah dipilah).
+
+Jadwal pengambilannya pun rumitnya minta ampun. Hijau setiap Senin dan Kamis pagi buta. Biru Tua hanya Rabu minggu pertama dan ketiga. Kuning Cerah setiap Selasa. Merah Muda Menyala khusus Jumat sore. Dan Abu-abu Metalik diambil kapan saja Mas Bejo, petugas kebersihan freelance yang dibayar per karung, sedang mood. Semua ini tertera dalam bagan warna-warni yang dilaminating dan dibagikan Pak RT setiap enam bulan sekali, lengkap dengan revisi minor yang biasanya hanya berupa perubahan jenis font.
+
+Warga GATS IV, pada umumnya, mematuhi sistem ini. Bukan karena cinta lingkungan, sekali lagi, tapi lebih karena takut kena tegur Pak RT di rapat mingguan atau, lebih parah lagi, namanya disebut di grup WhatsApp karena salah memasukkan kulit pisang ke tempat sampah Biru Tua. "Ini bukan soal sampah, ini soal ketertiban!" begitu selalu kata Pak RT Baskoro, sambil mengacungkan salinan peraturan yang sudah lecek namun tetap sakral.
+
+## Babak Kedua Dimana Ketertiban Menguap Seperti Embun Terkena Matahari Pagi Jakarta
+
+Lalu, pada suatu Selasa pagi yang seharusnya menjadi hari pengangkutan sampah Kuning Cerah, tidak terjadi apa-apa. Tempat sampah PET yang meluber di depan rumah-rumah tetap tak tersentuh. Mas Bejo, yang biasanya sudah berkeliling dengan gerobak modifikasinya sejak Subuh sambil bersenandung lagu dangdut lawas, tidak terlihat batang hidungnya.
+
+Awalnya, warga mengira Mas Bejo hanya kesiangan atau mungkin gerobaknya mogok. Tapi ketika Rabu datang dan sampah Biru Tua juga tak kunjung diangkut, keresahan mulai menjalar lebih cepat dari gosip terbaru soal perselingkuhan artis di televisi. Grup WhatsApp GATS IV meledak. Teori konspirasi bermunculan: Mas Bejo diculik sindikat pemulung internasional? Perusahaan daur ulang bangkrut diam-diam? Atau ini semua bagian dari rencana pemerintah untuk mengurangi subsidi BBM?
+
+Pak RT Baskoro mencoba menenangkan massa (digital) dengan menegaskan bahwa ia akan segera menginvestigasi. Namun, investigasinya menemui jalan buntu. Nomor telepon Mas Bejo tidak aktif. Kantor perusahaan daur ulang "Lestari Jaya Abadi Sentosa Mandiri"—nama yang ironisnya terdengar sangat tidak lestari—terkunci rapat tanpa tanda-tanda kehidupan. Bahkan plang namanya yang terbuat dari akrilik daur ulang tampak sudah mulai mengelupas.
+
+Hari-hari berikutnya, GATS IV berubah menjadi monumen kegagalan manajemen sampah. Tempat sampah berwarna-warni itu kini meluap, menciptakan instalasi seni avant-garde yang baunya bisa membuat hidung paling toleran pun menyerah. Warga mulai panik. Ada yang mencoba membakar sampahnya sendiri di malam hari (dan hampir membakar rumah tetangga). Ada yang nekat membuang sampah diam-diam ke komplek sebelah (dan memicu perang dingin antar-RT). Bu Wati, yang selama ini dikenal sebagai pengumpul barang-barang "siapa tahu nanti berguna", kini rumahnya dikepung tumpukan botol plastik dan kardus bekas miliknya sendiri, membuatnya tampak seperti benteng pertahanan terakhir melawan invasi sampah.
+
+Pak RT Baskoro, dalam keputusasaannya, mencoba menerapkan "Sistem Daur Ulang Darurat Mandiri Berbasis Musyawarah Mufakat" yang melibatkan rapat setiap malam untuk memutuskan sampah jenis apa yang harus diprioritaskan untuk... entah diapakan. Rapat-rapat ini biasanya berakhir dengan perdebatan sengit tentang apakah bungkus permen kopi termasuk Plastik Lain-lain atau Residu.
+
+## Babak Ketiga Dimana Kebenaran Terungkap dan Ternyata Lebih Absurd Dari Dugaan
+
+Di tengah kekacauan itulah, sebuah detail kecil yang selama ini terabaikan mulai menarik perhatian. Di antara tumpukan sampah yang menggunung, hanya satu jenis tempat sampah yang relatif kosong: Merah Muda Menyala. Tempat untuk Plastik Lain-lain dan Tutup Botol PET. Awalnya ini dianggap anomali statistik belaka. Mungkin warga GATS IV memang tidak terlalu suka mi instan atau minuman botol bertutup.
+
+Namun, Detektif Amatir Komplek (alias Pak Sodikun, pensiunan auditor yang terlalu banyak waktu luang) mulai curiga. Ia melakukan observasi mendalam—mengamati pola konsumsi tetangga dari balik tirai jendela—dan menemukan bahwa konsumsi mi instan dan minuman botol sebenarnya cukup tinggi. Lalu ke mana perginya sampah Merah Muda Menyala itu?
+
+Jawabannya datang dari sumber yang tak terduga: Warung Mpok Romlah di ujung komplek. Ternyata, selama ini Mas Bejo punya bisnis sampingan. Ia mengumpulkan secara khusus sampah dari tempat Merah Muda Menyala—terutama tutup botol PET warna-warni—dan menjualnya ke Mpok Romlah. Untuk apa? Untuk dijadikan bahan baku utama kerajinan tangan "mozaik tutup botol" yang sedang viral di kalangan ibu-ibu arisan se-Depok. Mpok Romlah adalah pemasok utama bahan baku mozaik tersebut.
+
+Ketika Mas Bejo menghilang (belakangan diketahui ia pulang kampung mendadak karena dapat warisan sepetak sawah), pasokan tutup botol Mpok Romlah macet total. Inilah yang memicu krisis sesungguhnya di GATS IV, bukan tumpukan sampah organik atau kertas. Industri mozaik tutup botol lokal terancam kolaps! Ibu-ibu arisan mulai resah. Permintaan mozaik bergambar kucing dari tutup botol Fanta dan Sprite menurun drastis.
+
+Dan mengapa perusahaan daur ulang tutup? Ternyata pemiliknya, Pak Hengky, seorang pria eksentrik yang mewarisi perusahaan dari ayahnya, memutuskan bahwa memilah sampah plastik berdasarkan tujuh jenis kode resin adalah pekerjaan yang tidak sesuai dengan panggilan jiwanya yang baru: menjadi peternak jangkrik aduan. Ia menutup perusahaan begitu saja tanpa memberitahu siapa pun, termasuk karyawannya sendiri (yang sebagian besar adalah Mas Bejo).
+
+Akhirnya, warga GATS IV menyadari satu hal. Mereka tidak benar-benar merindukan sistem daur ulang yang rumit itu. Mereka tidak tiba-tiba menjadi pejuang lingkungan. Yang mereka rindukan adalah ilusi ketertiban yang diberikan oleh tempat sampah warna-warni dan jadwal pengangkutan yang membingungkan itu. Mereka merindukan rutinitas mengomel karena salah memasukkan sampah. Dan yang paling penting, ibu-ibu arisan sangat merindukan pasokan tutup botol untuk mozaik kucing mereka. Daur ulang, ternyata, baru terasa penting ketika rantai pasokan kerajinan tangan lokal terganggu. Sebuah kesimpulan yang mungkin tidak akan pernah ditulis dalam brosur kampanye lingkungan mana pun.
+
+---
+
+**Illustration:** "An exaggeratedly overflowing set of five distinctly colored recycling bins (green, dark blue, bright yellow, hot pink, metallic grey) in front of a suburban Indonesian house. Flies are buzzing artistically around the pile. In the background, a panicked-looking homeowner (Pak RT Baskoro type, wearing a batik shirt and peci) is trying to direct confused residents holding various pieces of trash, using a ridiculously complex laminated flowchart. A single, almost empty hot pink bin stands out, with a few lonely bottle caps inside."

@@ -1,0 +1,41 @@
+# Pagi yang Berhenti Menagih
+
+## Ketika Dunia Terlalu Murah Hati
+
+Hari Selasa itu dimulai seperti hari Selasa lainnya, kecuali satu hal yang sangat, sangat tidak selasa: menu sarapan, di mana pun, dari warung tenda pinggir jalan hingga restoran hotel berbintang tujuh setengah (mereka menambahkan setengah bintang untuk kemewahan yang tak terbayangkan, seperti serbet yang bisa menyanyikan lagu mars nasional), tiba-tiba saja gratis. Seratus persen gratis. Nol rupiah, yen, dolar, atau mata uang membingungkan lainnya.
+
+Berita ini tidak datang melalui pengumuman resmi atau dekrit presiden. Tidak ada konferensi pers darurat atau notifikasi aplikasi yang mengganggu. Informasi menyebar seperti tumpahan kopi di taplak meja putih bersih: perlahan, meresap, dan meninggalkan noda kebingungan permanen. Orang-orang memesan nasi uduk, lalu menatap kosong ketika penjualnya melambaikan tangan sambil berkata, "Gratis, Mas. Hari ini traktiran alam semesta, kayaknya." Di kafe lain, seorang wanita nyaris pingsan ketika kasir menolak kartu kreditnya untuk sepiring eggs benedict, bukan karena saldo tidak cukup, tetapi karena "mesinnya nggak mau nerima uang buat sarapan lagi, Bu. Aneh."
+
+Reaksi pertama adalah kegembiraan yang hati-hati, sejenis euforia yang Anda rasakan ketika menemukan uang di saku celana lama, tetapi dengan skala global dan melibatkan sosis. Namun, kegembiraan ini segera memudar menjadi kepanikan eksistensial ringan, terutama bagi orang-orang seperti Barnaby Jiwo, seorang akuntan paruh baya yang hidupnya berputar di sekitar keseimbangan debit dan kredit. Baginya, sarapan gratis adalah sebuah anomali kosmik, sebuah kesalahan pembukuan universal yang mengancam fondasi peradaban itu sendiri. "Bagaimana bisa?! Siapa yang membayar amortisasi wajan?! Bagaimana dengan depresiasi nilai garpu?!" teriaknya pada sepotong roti bakar yang jelas-jelas tidak peduli.
+
+Di sudut kota yang lebih tenang, atau setidaknya mencoba untuk tenang, ada Puan Larasati, pemilik penginapan "Sarang Burung Kenari" yang terkenal dengan sarapan paginya yang legendaris—roti buatan sendiri, selai buah naga organik, dan telur dari ayam yang diberi makan puisi. "Gratis?" bisiknya lirih, menatap tumpukan tagihan listrik penginapannya. "Nilai jual unikku... menguap begitu saja seperti embun pagi yang terlalu antusias." Sarapan gratis telah mengubah mahakarya kulinernya menjadi sekadar... makanan. Sebuah tragedi yang hanya bisa dipahami oleh pemilik B&B dan kritikus makanan yang terlalu banyak minum anggur.
+
+## Kekacauan Beraroma Sirup Maple
+
+Dalam beberapa jam, dunia mulai menunjukkan gejala overdosis sarapan gratis. Kafe-kafe yang biasanya sepi kini diserbu oleh gerombolan orang yang memesan dengan antusiasme barbar. "Saya mau pancake sepuluh tumpuk, omelet tiga telur isi semua topping, waffle Belgia dua porsi, bubur ayam spesial tanpa ayam tapi kuahnya banyak, dan segelas jus jeruk ukuran kolam renang anak," pesan seorang pria kurus dengan mata berbinar liar. Brenda, pelayan kafe "Pagi Ceria" yang biasanya ceria, kini menatap daftar pesanan sepanjang lengan dengan ekspresi seseorang yang baru saja diberitahu bahwa kucing kesayangannya sebenarnya adalah agen pajak menyamar.
+
+Fenomena baru bermunculan. Orang-orang mulai menimbun croissant seolah-olah kiamat gandum akan segera tiba. Pasar gelap untuk "roti panggang artisanal berbayar" muncul di lorong-lorong gelap, di mana orang-orang berbisik menawarkan irisan sourdough panggang sempurna seharga ginjal kecil. Para petani telur, yang biasanya mengeluh harga terlalu rendah, kini menghadapi krisis eksistensial yang berbeda: telur mereka tidak laku karena semua orang bisa mendapatkan telur gratis di mana saja. Beberapa bahkan mulai menggunakan telur sebagai amunisi ketapel untuk mengusir burung atau tetangga yang berisik.
+
+Pemerintah, seperti biasa dalam situasi membingungkan, mengeluarkan pernyataan yang lebih membingungkan lagi. Seorang juru bicara berkacamata tebal mengumumkan bahwa ini adalah "Inisiatif Stimulus Sarapan Spontan" yang dirancang untuk "meningkatkan moral pagi hari secara nasional," meskipun tidak ada yang bisa menjelaskan siapa yang mendanainya atau mengapa hanya berlaku untuk sarapan. Teori konspirasi merebak: apakah ini ulah alien vegetarian? Sebuah eksperimen sosial oleh perusahaan sereal raksasa? Atau mungkin, hanya kesalahan ketik kolosal di anggaran belanja negara?
+
+## Profesor dan Protein Pembangkang
+
+Di tengah kekacauan ini, Profesor Ahmad Zulkifli, seorang ahli sosiologi pangan dari Universitas Lokal Kurang Terkenal, melihat peluang emas. Dengan notes dan pena di tangan (dia menolak teknologi digital karena "kurang dramatis"), Profesor Zul berkeliling kota, mendokumentasikan perilaku aneh manusia dalam menghadapi kelimpahan sarapan. Dia mencatat kasus "kecanduan sirup maple akut," perkelahian sengit memperebutkan muffin blueberry terakhir (yang secara teknis tidak akan pernah jadi yang terakhir), dan fenomena "tidur siang pasca-sarapan" yang melumpuhkan produktivitas global.
+
+Profesor Zul awalnya menduga ini adalah bentuk histeria massa atau mungkin efek samping dari pemanis buatan baru yang berbahaya. Namun, naluri akademisnya (dan kebosanan ekstrem) mendorongnya lebih jauh. Dia mulai mengumpulkan sampel—remah roti panggang yang ditinggalkan, tetesan saus hollandaise yang kesepian, sebutir cornflake yang terlihat mencurigakan. Di laboratorium daruratnya (dapurnya sendiri), menggunakan mikroskop mainan yang dia pinjam dari keponakannya, dia menemukan sesuatu yang luar biasa.
+
+Di dalam setiap sampel sarapan gratis itu, terdapat struktur protein nano-skala yang aneh. Struktur ini, setelah diteliti lebih lanjut (dengan bantuan Google dan imajinasi liar), tampak seperti... mesin replikator mini. Mesin-mesin ini, tampaknya berasal dari sebuah fasilitas penelitian agrikultur eksperimental yang terlupakan di pinggiran kota (yang pernah diberitakan sekilas karena berhasil menumbuhkan semangka berbentuk kubus), secara tidak sengaja terlepas ke rantai pasokan makanan global. Mereka diprogram untuk satu hal: mereplikasi komponen dasar sarapan—protein telur, karbohidrat roti, lemak bacon—tanpa henti.
+
+Sarapan menjadi gratis bukan karena keputusan ekonomi atau kebijakan pemerintah. Sarapan menjadi gratis karena ia tidak bisa berhenti menjadi gratis. Makanan itu secara harfiah membuat dirinya sendiri, lagi dan lagi, dalam skala molekuler.
+
+## Hidup di Era Sarapan Abadi
+
+Penemuan Profesor Zul, yang diterbitkan dalam jurnal ilmiah yang meragukan berjudul "Catatan Dapur Tentang Keabadian Sosis," mengubah segalanya, namun juga tidak mengubah apa pun. Kekacauan mereda, digantikan oleh penerimaan yang lesu. Sarapan kini menjadi seperti udara atau gravitasi—selalu ada, gratis, dan sedikit membosankan.
+
+Kegembiraan sarapan akhir pekan yang spesial lenyap. Restoran mewah berhenti menyajikan menu pagi, fokus pada makan siang dan malam yang masih berbayar. Barnaby Jiwo, sang akuntan, mendirikan kelompok "Aliansi Pengembalian Harga Pancake" (APHP), yang mengadakan protes mingguan menuntut hak untuk membayar sarapan mereka sendiri. Puan Larasati mengubah penginapannya menjadi "Museum Artefak Pra-Gratis," memamerkan barang-barang seperti daftar harga menu sarapan lama dan toples selai kosong yang pernah berharga.
+
+Brenda, mantan pelayan kafe, menemukan panggilan hidup baru sebagai juara bertahan kompetisi makan all-you-can-eat permanen yang kini diadakan di setiap sudut jalan. Sementara itu, di beberapa tempat, orang-orang mulai bereksperimen dengan kelimpahan baru ini. Ada laporan tentang seseorang yang mencoba membangun igloo dari tumpukan pancake beku dan sebuah komunitas kecil yang menggunakan roti bakar sebagai bahan bangunan utama untuk rumah mereka. Dunia tidak berakhir, tetapi pagi hari tidak akan pernah sama lagi. Rasanya sedikit hambar, seperti roti tawar yang lupa dipanggang.
+
+---
+
+**Illustration:** "A chaotic cafe scene where patrons are deliriously ordering mountains of free breakfast food (pancake towers reaching the ceiling, rivers of orange juice). A stressed-out waitress like Brenda looks overwhelmed by an impossibly long order list. In the foreground, an accountant like Barnaby is angrily waving a spreadsheet at a smiling, indifferent piece of toast. Outside the window, someone is trying to build a small shed out of giant waffles."

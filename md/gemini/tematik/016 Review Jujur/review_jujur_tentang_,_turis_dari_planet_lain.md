@@ -1,0 +1,37 @@
+# Ulasan Objektif Wisatawan Interstelarik
+
+## Sebuah Pengantar dari Meja Nomor Tiga
+
+Nama saya Bambang Prakoso, dan selama tujuh belas tahun terakhir, hidup saya didedikasikan untuk duduk di Meja Nomor Tiga, Divisi Keluhan Spesifik, Sub-Direktorat Pelayanan Pengunjung Non-Bumi, Departemen Pariwisata Lintas Dimensi (yang namanya belakangan disingkat menjadi "Deparlindim" karena terlalu panjang untuk kop surat). Tugas saya, secara sederhana, adalah mendengarkan keluhan. Bukan keluhan biasa tentang seprai hotel yang kurang bersih atau harga minuman yang keterlaluan, melainkan keluhan dari entitas yang mungkin menganggap konsep seprai sebagai bentuk penindasan serat kapas dan minuman sebagai hidrasi yang membosankan. Ya, saya menangani keluhan turis dari planet lain. Dan izinkan saya memberikan review jujur saya tentang mereka.
+
+Orang bilang pekerjaan saya pasti menarik. "Wow, Bambang, kamu bertemu alien setiap hari!" kata mereka, seolah-olah alien itu datang membawa teknologi revolusioner atau kebijaksanaan kosmik. Kenyataannya, mereka lebih sering datang membawa formulir keluhan rangkap lima (ditulis dalam lendir berpendar atau ukiran sonik) tentang hal-hal sepele yang membuat masalah antrian di bank terasa seperti drama epik yang menegangkan.
+
+## Katalog Ketidakpuasan Kosmik
+
+Mari kita mulai dengan Zorp Glorbax dari sistem bintang Betelgeuse VII (cabang yang kurang populer). Zorp, makhluk yang tampak seperti persilangan antara gurita dan mesin fotokopi yang terlalu bersemangat, mengajukan keluhan resmi karena "gravitasi Bumi terlalu konsisten". Menurutnya, ketidakmampuan planet ini untuk secara spontan membalik kutub gravitasinya setiap beberapa jam membuat pengalaman berjalan kaki menjadi "monoton yang menyiksa". Saya menyarankannya mencoba naik roller coaster, tapi dia bilang itu "terlalu terprediksi". Akhirnya, saya mencatat keluhannya di bawah kategori "Preferensi Gravitasi Subjektif" dan memberinya brosur bungee jumping. Dia menggunakannya untuk membersihkan salah satu tentakel pengisapnya.
+
+Lalu ada delegasi dari Blargon-5, sebuah planet yang penduduknya berkomunikasi melalui perubahan warna kulit yang kompleks dan pelepasan spora beraroma. Mereka mengeluh bahwa manusia "terlalu verbal". Mereka merasa dibombardir oleh "rentetan suara tak berarti" yang mengganggu proses pencernaan kolektif mereka. Keluhan spesifik mereka adalah tentang penyiar berita televisi yang "terus-menerus mengeluarkan fonem dengan volume yang tidak perlu". Solusi yang saya tawarkan? Mungkin menonton film bisu? Mereka memandang saya dengan warna ungu tua—yang menurut buku panduan berarti "kebingungan yang berujung pada kemarahan ringan"—lalu melepaskan spora beraroma seperti kaus kaki basah dan brokoli busuk sebelum pergi. Formulir keluhan mereka, tentu saja, harus diterjemahkan oleh tim khusus di Divisi Linguistik Aromatik, yang selalu kekurangan staf.
+
+Jangan lupakan para Floopians dari Nebula Spons. Mereka adalah gumpalan amorf berwarna jingga terang yang menikmati liburan dengan menyerap informasi secara osmosis melalui kontak fisik. Mereka mengeluh bahwa museum-museum di Bumi memiliki kebijakan "Dilarang Menyentuh" yang sangat tidak ramah turis. Bagaimana mereka bisa menghargai Mona Lisa jika tidak bisa menyerap senyum misteriusnya secara langsung? Salah satu dari mereka mencoba menyerap Patung Liberty dan menyebabkan korsleting kecil pada sistem pencahayaan obor. Keluhannya dicatat sebagai "Perbedaan Filosofis Mengenai Akuisisi Pengetahuan Seni".
+
+Dan tentu saja, keluhan universal: makanan. Ada yang bilang terlalu padat, ada yang bilang kurang lendir psikoaktif, ada yang mengeluh roti gandum tidak memiliki frekuensi resonansi yang tepat untuk menenangkan tiga jantung mereka. Seorang turis dari Klaxon-Nebula B mengembalikan sepiring nasi goreng karena "partikel nasinya tidak tersusun dalam pola fraktal yang harmonis secara matematis". Saya hanya bisa menatapnya, lalu menatap nasi goreng di meja saya sendiri, bertanya-tanya apakah ketidakharmonisan fraktal adalah alasan mengapa saya selalu merasa sedikit kembung setelah makan siang.
+
+## Perspektif Petugas Meja Tiga
+
+Tentu, mereka punya keluhan. Tapi mari kita bicara tentang keluhan saya. Pertama, mengisi formulir. Pernah mencoba membaca formulir yang ditulis dalam pusaran energi mini atau rangkaian kedipan mata asinkron? Saya pernah. Dan seringkali, satu-satunya cara mengetahui nama pengeluh adalah dengan mencocokkan sisa DNA aneh yang tertinggal di pena (atau tentakel penulis).
+
+Kedua, kebiasaan mereka. Beberapa spesies menganggap bertukar pikiran secara telepati di ruang tunggu yang ramai adalah hal yang sopan. Hasilnya adalah kekacauan mental di mana saya tiba-tiba tahu resep rahasia kue lumpur galaksi dari seorang nenek Blargon sambil mencoba memahami keluhan tentang kurangnya tempat parkir pesawat ruang angkasa di pusat kota. Belum lagi mereka yang menganggap meninggalkan lubang cacing mini sebagai "tip" untuk petugas kebersihan hotel. Departemen Pemulihan Realitas selalu sibuk gara-gara itu.
+
+Ketiga, ketidakpahaman mereka tentang konsep paling mendasar di Bumi: birokrasi. Mereka tidak mengerti mengapa formulir harus dicap, ditandatangani, difotokopi tiga kali, lalu diarsipkan dalam lemari baja tahan api yang kuncinya hilang dua tahun lalu. Mereka datang dari peradaban yang bisa membangun Dyson Sphere tapi bingung menghadapi formulir PPh 21 (Pajak Pengunjung Holistik).
+
+## Sebuah Catatan Kaki yang Mungkin Penting (Atau Tidak)
+
+Di antara tumpukan formulir berlendir dan berkedip, ada satu yang agak aneh minggu lalu. Ditulis dengan tinta perak yang terasa dingin saat disentuh, dari entitas yang mengidentifikasi diri hanya sebagai "Pengamat". Keluhannya singkat: "Subjek observasi 84-Gamma (Bumi) menunjukkan penyimpangan posisi kuantum minor sebesar 0.003 parsec dari koridor navigasi yang ditentukan. Mohon koreksi segera untuk menghindari tabrakan realitas temporal."
+
+Saya membacanya dua kali. Lalu saya mengangkat bahu. Kedengarannya seperti masalah Departemen Pemetaan Kosmik, bukan urusan saya. Mungkin Pengamat ini salah alamat. Saya memasukkannya ke dalam baki "Tindak Lanjut Jika Kiamat Belum Terjadi". Lagipula, prioritas saya adalah memastikan turis gurita-mesin fotokopi itu mendapatkan brosur bungee jumping yang baru. Siapa tahu kali ini dia tidak menggunakannya sebagai tisu tentakel.
+
+Jadi, itulah review jujur saya. Turis dari planet lain? Mereka sama saja seperti turis dari negara lain: sedikit aneh, banyak mengeluh, dan selalu meninggalkan sesuatu yang membingungkan di kamar hotel. Hanya saja, alih-alih handuk bekas, mereka mungkin meninggalkan artefak yang bisa merobek struktur ruang-waktu. Tapi hei, setidaknya mereka membayar pajak pariwisata. Biasanya dalam bentuk bongkahan antimateri atau kupon diskon untuk perjalanan ke lubang hitam terdekat. Pekerjaan yang aneh, tapi setidaknya tidak membosankan. Kecuali saat harus mengisi laporan bulanan. Itu benar-benar membosankan, tak peduli dari galaksi mana Anda berasal.
+
+---
+
+**Illustration:** "A weary, balding office worker in a cheap suit sits behind a cluttered desk piled high with bizarre, glowing, and slimy complaint forms. Across the desk, a multi-tentacled alien resembling a confused octopus mixed with a photocopier tries to explain its grievance using a complex, nonsensical diagram drawn in flickering light, while spilling a cup of what looks like cosmic sludge. The office is drab and bureaucratic, contrasting sharply with the alien visitor."

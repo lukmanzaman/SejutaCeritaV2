@@ -1,0 +1,47 @@
+# Megarutan Megah Yang Tenggelam
+
+## Perihal Pala dan Protokol Pelik
+
+Di gugusan Kepulauan Rempah-Rempah Sintetis, sebuah nama yang dipilih komite pariwisata setelah menolak "Kepulauan Yang Baunya Lumayan Enak", terhampar dua entitas politik yang hubungannya bisa dideskripsikan sebagai 'persaingan sengit yang dipendam dengan sopan santun berlebihan'. Di satu sisi adalah Pulau Cengkeh Wangi (PCW), sebuah monarki konstitusional yang sangat bangga dengan cadangan cengkehnya yang melimpah dan tradisi minum teh sore tepat pukul 16:07. Di sisi lain, Republik Pala Merdeka (RPM), sebuah negara demokrasi muda yang energinya sebesar produksinya akan buah pala, dan memiliki kecenderungan untuk membangun monumen dari bahan daur ulang.
+
+Hubungan keduanya, selama berabad-abad, diwarnai oleh perselisihan kecil yang dibesar-besarkan hingga proporsi diplomatik kolosal. Mulai dari sengketa mengenai hak penangkapan ikan teri jenis tertentu yang hanya muncul saat bulan purnama kedua di tahun kabisat, hingga tuduhan pencurian resep sambal rahasia nenek buyut seorang menteri. Yang terbaru, dan paling membingungkan, melibatkan sebuah parutan. Bukan sembarang parutan, tentu saja.
+
+## Kapal Yang Nasibnya Agak Kurang Mujur
+
+MV Serendipity Tak Terduga, sebuah kapal kargo yang namanya terdengar lebih optimis daripada kondisi catnya yang mengelupas, sedang dalam misi maha penting. Kapal ini dinakhodai oleh Kapten "Beruntung" Budi, seorang pria yang keyakinannya pada keberuntungan berbanding terbalik dengan frekuensi kapalnya menabrak dermaga. Muatannya kali ini adalah kebanggaan terbaru PCW: Parutan Pala Megah Raksasa, sebuah alat dapur dari baja tahan karat setinggi tiga lantai, dirancang khusus untuk Festival Pala Tahunan PCW yang akan datang. Alat ini begitu besar sehingga satu buah pala biasa akan terlihat seperti butiran debu di permukaannya, sebuah fakta yang sering diulang-ulang oleh Menteri Kebanggaan Nasional PCW dalam pidatonya.
+
+Musibah terjadi di suatu Selasa sore yang cerah, tepat ketika Kapten Budi sedang mencoba metode navigasi baru yang melibatkan pola terbang sekawanan burung camar yang tampak gelisah. Menurut transmisi radio terakhirnya yang putus-putus – diselingi suara parau yang mencurigakan mirip orang mencoba menelan kerupuk terlalu besar – kapal itu "diserang secara licik oleh entitas bawah air tak dikenal, kemungkinan besar ular laut yang dilatih oleh pihak asing" sebelum akhirnya tenggelam dengan suara gluk-gluk yang kurang dramatis. Celakanya, lokasi tenggelamnya persis di garis perbatasan maritim imajiner yang selama ini menjadi sumber perdebatan tak berkesudahan antara PCW dan RPM.
+
+## Badai dalam Cangkir Teh Diplomatik
+
+Berita tenggelamnya Parutan Pala Megah Raksasa (dan kapal yang membawanya, sebagai catatan kaki) memicu kehebohan diplomatik yang setara dengan penemuan bahwa teh sore nasional ternyata selama ini diimpor dari negara tetangga yang dibenci. Duta Besar Archibald Pumble dari PCW, seorang pria yang dasinya selalu terikat sempurna bahkan saat tidur, segera mengirimkan nota protes setebal buku telepon ke Konsul Jenderal Esmeralda Kutilang dari RPM. Nota tersebut ditulis dalam bahasa diplomatik paling berbunga-bunga, menuduh RPM melakukan "tindakan agresi maritim terselubung terhadap properti budaya tak ternilai" dan menuntut permintaan maaf serta ganti rugi berupa pasokan pala selama seratus tahun.
+
+Konsul Jenderal Kutilang, seorang wanita yang dikenal mampu membekukan air dengan tatapan matanya dan membalas surat dengan kecepatan melebihi mesin faks tercepat, merespons dengan memo singkat yang intinya: "Parutan Anda tenggelam karena kapten Anda jelas-jelas mencoba berlayar sambil jungkir balik. Berhentilah menyalahkan kami atas ketidakbecusan Anda."
+
+Pertukaran pesan pun memanas. Karena kabel internet bawah laut sedang diperbaiki (seekor monyet iseng mengira itu adalah akar manis raksasa), komunikasi beralih ke metode yang lebih tradisional: faks (yang sering macet), kurir bersepeda (yang sering nyasar), dan akhirnya, teriakan melintasi selat sempit yang memisahkan kedua ibu kota, menggunakan megafon bertenaga uap. Perdebatan bergeser dari siapa yang salah, menjadi siapa yang berhak memimpin operasi penyelamatan parutan tersebut. PCW bersikeras itu adalah artefak budaya mereka; RPM mengklaim itu adalah rongsokan di wilayah mereka (atau setidaknya, sangat dekat dengan wilayah mereka sehingga bisa dianggap milik mereka).
+
+Sementara itu, Kapten Budi, yang berhasil diselamatkan oleh sekumpulan penyu laut yang kebetulan lewat (kisah yang terus berubah setiap kali dia menceritakannya), memberikan kesaksian yang semakin membingungkan. Versi terbarunya melibatkan konspirasi lumba-lumba pembelot dan pengaruh medan magnet aneh dari tumpukan sendok bekas di dasar laut.
+
+## Operasi Penyelamatan yang... Unik
+
+Kedua negara, dalam puncak ketidakpercayaan satu sama lain, memutuskan untuk meluncurkan operasi penyelamatan simultan. PCW mengerahkan kapal selam riset tua mereka, "Penyelam Cengkeh", yang lebih sering digunakan untuk mengukur kadar garam air laut untuk pembuatan acar nasional. RPM, dengan sumber daya lebih terbatas, menyewa tongkang reyot milik seorang nelayan bernama Pak Joko, yang satu-satunya kualifikasi adalah dia pernah menemukan dompet hilang di dasar pelabuhan.
+
+Kedua tim penyelamat tiba di lokasi yang diperkirakan pada saat yang hampir bersamaan, dilengkapi dengan teknologi canggih seperti sonar yang bunyinya mirip bel sepeda rusak (milik PCW) dan seutas tali panjang dengan pemberat batu bata (milik RPM). Ketegangan memuncak. Para diplomat di darat bertukar ancaman terselubung melalui saluran radio darurat. Ferdinand, asisten Dubes Pumble yang malang, sudah menghabiskan tiga botol obat penenang.
+
+Tepat ketika kedua kapal hampir bersenggolan akibat arus laut dan argumen sengit antar nakhoda mengenai siapa yang punya hak jalan, sebuah keajaiban (atau lebih tepatnya, sebuah kegagalan kimiawi) terjadi. Parutan Pala Megah Raksasa itu, yang ternyata dilapisi pernis eksperimental super-apung namun sangat tidak stabil ciptaan Menteri Inovasi Tak Berguna PCW, tiba-tiba melepaskan diri dari bangkai kapal di bawah dan melesat ke permukaan seperti gabus raksasa. Benda itu muncul dengan anggun di antara kedua kapal penyelamat, berkilauan di bawah sinar matahari sore.
+
+## Kebenaran yang Mengapung (dan Memalukan)
+
+Keheningan canggung menyelimuti lautan. Lalu, mata semua orang tertuju pada sesuatu yang menempel di salah satu sisi parutan yang mengapung: sebuah tas dokumen kedap air yang sobek. Dari dalamnya, menyembul beberapa lembar foto glossy. Bukan foto biasa. Itu adalah foto-foto dari pesta kostum universitas dua puluh tahun silam, menampilkan sosok-sosok yang sekarang menjadi pemimpin tertinggi PCW dan RPM, dalam kostum yang... yah, katakanlah kurang bermartabat. Ada yang berpakaian seperti pisang raksasa, ada yang memakai wig afro pink menyala, dan satu foto (yang paling mengerikan) menampilkan keduanya sedang mencoba melakukan tarian limbo di bawah sebatang sapu.
+
+Tiba-tiba, semua pembicaraan tentang parutan, kedaulatan maritim, dan ular laut terlatih menguap begitu saja. Terungkaplah kebenaran yang jauh lebih memalukan: MV Serendipity Tak Terduga sebenarnya disewa secara diam-diam oleh seorang pejabat korup (yang sekarang menghilang secara misterius) untuk menyelundupkan foto-foto memalukan itu keluar dari kepulauan, setelah upaya pemerasan terhadap kedua pemimpin gagal total. Kapten Budi, si "Beruntung", ternyata dibayar untuk sengaja menenggelamkan kapal beserta bukti memalukan itu di perairan yang paling tidak jelas status kepemilikannya. Kisah ular laut dan navigasi camar hanyalah improvisasi panik seorang pria yang menyadari rencananya berantakan.
+
+Dubes Pumble dan Konsul Kutilang saling pandang. Untuk pertama kalinya dalam beberapa dekade, mereka menemukan satu hal yang mereka sepakati: foto-foto itu harus lenyap. Segera.
+
+Perdebatan sengit berganti menjadi bisik-bisik konspiratif. Sebuah kesepakatan rahasia dicapai dalam waktu lima menit. Foto-foto itu dengan hati-hati diambil dan diserahkan kepada Pak Joko, pemilik tongkang, yang dengan santai mengunyahnya karena mengira itu kerupuk udang jenis baru. Parutan Pala Megah Raksasa secara resmi dinyatakan sebagai "Benda Tak Dikenal Mengapung yang Berbahaya bagi Navigasi" dan ditenggelamkan kembali dengan upacara singkat yang melibatkan pelemparan sekuntum bunga sepatu layu.
+
+Kisah resmi yang dirilis ke publik adalah bahwa operasi penyelamatan gabungan berhasil mencegah bencana ekologis yang disebabkan oleh "anomali maritim tak terduga". Kapten Budi dianugerahi medali kehormatan anumerta (meskipun dia masih hidup dan sehat, kini ditugaskan menjaga mercusuar di pulau paling terpencil tanpa akses kamera) atas "keberanian luar biasa dalam menghadapi bahaya laut yang tak terlukiskan". Hubungan PCW dan RPM kembali ke status quo: saling curiga dengan sopan, dipersatukan oleh rahasia memalukan dan aroma samar pala basah yang sesekali terbawa angin melintasi selat.
+
+---
+
+**Illustration:** "A ridiculously oversized metal nutmeg grater, three stories high, floating absurdly upright in the middle of a tropical sea between two comical, ramshackle salvage boats (one a rusty mini-submarine, the other a leaky barge). Stuffy diplomats in suits shout at each other through megaphones from the decks, while underwater, a single sea cucumber looks on with profound confusion. The overall style is bright, cartoonish, and chaotic."

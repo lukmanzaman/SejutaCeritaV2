@@ -1,0 +1,41 @@
+# Mesin Pengaduk Teh Paling Revolusioner Abad Ini
+
+## Ketika Rutinitas Menuntut Desisan Dramatis
+
+Barnaby Buttondown menjalani hidup yang, terus terang saja, bisa digambarkan sebagai warna krem yang sedikit pudar. Bukan krem yang elegan seperti sofa mahal, tapi lebih ke arah krem dinding kantor pemerintah yang sudah tiga tahun tidak dicat ulang. Setiap pagi, rutinitasnya sama: bangun, menyeduh teh (dengan kantong teh celup, betapa memalukannya!), menatap ke luar jendela apartemennya di lantai tiga, dan bertanya-tanya apakah burung merpati di seberang jalan memiliki kehidupan yang lebih menggairahkan. Jawabannya, kemungkinan besar, adalah ya. Burung merpati setidaknya bisa terbang dan buang air besar di mobil orang tanpa konsekuensi hukum.
+
+Suatu Selasa pagi yang kadar kekremannya mencapai puncak, Barnaby memutuskan sudah cukup. Hidupnya membutuhkan... desisan. Bukan hanya desisan ketel air biasa, tapi desisan yang bermartabat, desisan yang memiliki bobot sejarah, desisan yang berbau revolusi industri tapi dalam skala pribadi yang nyaman. Saat itulah, di kedalaman internet yang paling berdebu dan terlupakan, dia menemukannya: sebuah tutorial berjudul "Revolusi Teh Anda: Panduan Lengkap Merakit Pengaduk Minuman Bertenaga Uap Pribadi" oleh seorang jenius misterius yang hanya dikenal sebagai Profesor Phileas Foggarty.
+
+Profesor Foggarty, berdasarkan gaya tulisannya yang penuh percaya diri dan sedikit mengancam, jelas bukan orang sembarangan. Tutorialnya dipenuhi diagram skematik yang tampak seperti digambar oleh Leonardo da Vinci jika dia sedang mabuk absinthe dan terobsesi dengan pipa ledeng. Instruksinya berbelit-belit, menggunakan istilah seperti "flange osilasi retrograde" dan "kondensator fluks temporal" yang Barnaby curigai hanya dibuat-buat oleh sang Profesor untuk terdengar pintar. Namun, ada satu bagian yang sangat meyakinkan Barnaby: "Peringatan Keselamatan Bab 7, Ayat 3b: Jangan sekali-kali mencoba mengoperasikan Pengaduk Teh Bertenaga Uap Foggarty Mark IV (Model Domestik) sambil mengenakan topi bowler yang ukurannya tidak pas. Getaran harmonik resonansinya diketahui dapat menyebabkan ketidakstabilan struktural pada penutup kepala berbasis felt." Barnaby tidak punya topi bowler, jadi dia merasa aman.
+
+## Petualangan Merakit di Tengah Hutan Beton
+
+Maka dimulailah proyek besar Barnaby. Mengubah apartemennya yang sudah sempit menjadi bengkel abad ke-19 adalah tantangan tersendiri. Dia mulai mengumpulkan bahan-bahan sesuai daftar Profesor Foggarty yang eksotis: pipa tembaga bekas dari halaman belakang tetangga (dengan asumsi itu barang rongsokan, padahal sebenarnya bagian dari instalasi seni modern yang belum selesai), sebuah ketel siul tua yang dibelinya seharga lima puluh ribu dari pasar loak (penjualnya bersumpah ketel itu pernah dipakai Ratu Victoria, meski Barnaby ragu Ratu Victoria menyukai ketel bergambar kartun bebek), katup-katup aneh yang tampak seperti bagian dari kapal selam era Perang Dunia I, dan komponen paling vital: "Regulator Tekanan Presisi Foggarty Mark III". Benda ini datang melalui pos dalam kotak kayu kecil dengan stempel "SANGAT RAPUH & MUNGKIN MELEDAK", dan setelah dibuka, tampak mencurigakan seperti keran taman yang dicat ulang dengan warna perunggu mengkilap.
+
+Proses perakitan adalah simfoni kekacauan. Ada insiden pemotongan pipa yang salah ukur, menghasilkan potongan tembaga pendek yang kini berfungsi sebagai penindih kertas yang sangat tidak efisien. Ada semburan uap percobaan pertama yang sukses membuat kaktus kesayangan Barnaby layu seketika dan membuat kucing Nyonya Higgins di lantai bawah menatap jendela Barnaby dengan tatapan penuh perhitungan selama tiga hari berturut-turut. Tirai dapur hampir terbakar ketika Barnaby mencoba menyolder dua bagian yang jelas-jelas tidak mau bersatu.
+
+Sementara itu, suara-suara aneh mulai menghantui gedung apartemen. Dentuman ritmis di malam hari ("Mungkin hanya pipa air tua," kata Barnaby pada dirinya sendiri, mengabaikan fakta bahwa suara itu berirama seperti genderang perang suku pedalaman). Desisan misterius yang terdengar dari saluran ventilasi ("Pasti AC gedung," pikirnya, lupa bahwa AC gedung sudah rusak sejak musim panas tahun lalu). Tetangga mulai saling berbisik di lorong, bertukar pandang curiga setiap kali mendengar suara seperti lokomotif mini sedang batuk dari arah flat Barnaby.
+
+## Klimaks Beruap dan Konsekuensi Ledeng
+
+Akhirnya, setelah berminggu-minggu penuh keringat, uap, dan hampir kehilangan satu alis, mesin itu selesai. Ia berdiri dengan canggung di atas meja dapur Barnaby, sebuah konstruksi pipa tembaga, kuningan, dan besi cor yang tampak seperti persilangan antara gurita mekanik dan alat penyiksaan abad pertengahan. Ia berdenyut pelan, mengeluarkan desisan lembut yang menjanjikan kekuatan dahsyat.
+
+Momen kebenaran telah tiba. Dengan tangan sedikit gemetar, Barnaby menyiapkan cangkir teh favoritnya (kali ini teh daun lepas, karena mesin sekelas ini pantas mendapatkan yang terbaik). Dia menuangkan air panas, memasukkan daun teh, lalu dengan hati-hati mengarahkan lengan pengaduk mekanik mesin itu ke dalam cangkir. Dia menarik tuas berlabel "AKTIVASI PUTARAN SENTRIFUGAL".
+
+Mesin itu terbatuk. Lalu bergetar. Getarannya meningkat dari dengungan lembut menjadi raungan mesin jet mini. Lengan pengaduk mulai berputar, perlahan pada awalnya, lalu semakin cepat, lebih cepat, hingga mencapai kecepatan yang tampaknya melanggar beberapa hukum fisika dasar. Teh di dalam cangkir berubah menjadi pusaran cokelat yang hipnotis, sebelum akhirnya – WHOOSH! – muncrat ke segala arah, melapisi langit-langit dapur Barnaby dengan lapisan tipis teh Earl Grey.
+
+"Sukses!" seru Barnaby, mengabaikan fakta bahwa dia sekarang perlu mengecat ulang langit-langitnya. Tapi mesin itu belum selesai. Getarannya yang dahsyat merambat melalui lantai, menuruni dinding, dan menemukan resonansi sempurna dengan sistem pipa ledeng tua gedung apartemen itu – sistem yang sama yang sering dikeluhkan para tetangga karena suara gemericiknya yang aneh.
+
+Apa yang terjadi selanjutnya adalah kekacauan hidrolik skala penuh. Di apartemen Nyonya Higgins, keran wastafel tiba-tiba menyemprotkan air panas dengan kekuatan selang pemadam kebakaran, membuat kucingnya yang malang melompat ke atas lemari dengan ketakutan. Di lantai dua, toilet Tuan Henderson mulai menyiram sendiri berulang kali, seolah-olah sedang merayakan sesuatu dengan antusias. Di seluruh gedung, radiator-radiator yang biasanya diam mulai mengeluarkan suara mendesis dan bersiul, membentuk paduan suara opera yang mengerikan dan sumbang. Pipa-pipa berdentuman seperti drum band yang sedang latihan di dalam dinding.
+
+## Epilog yang Agak Basah
+
+Ketika petugas pemadam kebakaran (yang dipanggil karena laporan "aktivitas poltergeist yang berhubungan dengan pipa") akhirnya berhasil mendobrak pintu Barnaby, mereka menemukannya berdiri di tengah genangan teh, mencoba menjelaskan kepada kerumunan tetangga yang marah bahwa ini semua adalah bagian dari "fase kalibrasi lanjutan" dari penemuan terbarunya.
+
+Tepat pada saat itu, notifikasi email masuk di ponsel Barnaby. Dari: Profesor Phileas Foggarty. Subjek: Catatan Tambahan Penting untuk Mark IV. Isinya singkat: "Ah ya, hampir lupa. Regulator Tekanan Mark III mungkin memiliki kecenderungan untuk... menggairahkan infrastruktur ledeng di sekitarnya. Sedikit efek samping yang tak terduga. Mungkin coba Mark II? (Tersedia untuk dibeli secara terpisah, diskon 10% untuk pelanggan yang bangunannya kini memiliki fitur air mancur dadakan)."
+
+Barnaby menatap mesin pengaduk tehnya yang sekarang diam dan tampak sedikit malu. Dia melirik ke arah sendok teh biasa yang tergeletak di meja. Mungkin, pikirnya sambil menghela napas panjang di tengah kekacauan beruap itu, kehidupan berwarna krem tidak seburuk itu. Setidaknya, krem tidak menyebabkan banjir lokal.
+
+---
+
+**Illustration:** "A man in a slightly tea-stained shirt looking bewildered in his chaotic kitchen. A bizarre, steampunk-style contraption made of copper pipes and gauges sits steaming on the counter, having just sprayed tea all over the ceiling. Outside the window, confused pigeons are looking in, and faint outlines of angry neighbours can be seen through the walls. The overall style is comically cluttered and absurd."

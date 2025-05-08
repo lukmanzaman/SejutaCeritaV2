@@ -1,0 +1,39 @@
+# Kronologi Keripik Kentang
+
+## Ketidaknyamanan yang Terjadwal Secara Tidak Pasti
+
+Barnaby Higgins adalah pria yang hidup berdasarkan jadwal. Bukan sekadar jadwal biasa, melainkan sebuah mahakarya presisi temporal yang akan membuat iri para insinyur jam kukuk Swiss. Hidupnya terpetakan dalam spreadsheet berkode warna, dibagi menjadi interval-interval lima belas menit yang sakral, masing-masing didedikasikan untuk tugas-tugas penting seperti "Mempertimbangkan ulang pilihan kaus kaki (07:45-08:00)" atau "Kecemasan ringan pra-makan siang (11:45-12:00)". Jadi, bisa dibayangkan tingkat kepanikan yang mendekati keruntuhan peradaban pribadi ketika suatu pagi—yang hanya bisa ia deskripsikan sebagai "Pagi Setelah Kemarin"—ia menemukan bahwa kalender telah... menguap.
+
+Bukan hanya aplikasi kalender di komputernya yang menampilkan pesan error samar ("Error 404: Konsep Waktu Tidak Ditemukan"), tetapi juga kalender dinding bergambar anak kucing lucu miliknya kini hanya menampilkan dua belas lembar kosong yang membingungkan. Di luar jendelanya, dunia tampak berjalan seperti biasa, kecuali tak seorang pun tahu hari apa itu. Surat kabar hanya mencantumkan "Hari Ini" di bagian atas. Pembawa berita cuaca dengan canggung meramalkan "cuaca cerah untuk... yah, besok, kapan pun itu." Konsep "Selasa" atau "17 April" telah lenyap dari kesadaran kolektif, seperti kaus kaki ganjil di mesin cuci alam semesta.
+
+## Zaman Keemasan Selai dan Kebingungan Birokrasi
+
+Kekacauan yang terjadi kemudian bukanlah jenis kekacauan ledakan meteor atau invasi alien yang sinematik, melainkan jenis kekacauan yang lebih lambat, lebih merayap, seperti saus tartar yang kadaluwarsa. Rapat-rapat dibatalkan karena tak ada yang bisa menyepakati "kapan". Tenggat waktu menjadi konsep filosofis yang menarik tetapi sama sekali tidak praktis. Bursa saham mencoba beroperasi berdasarkan "perasaan umum tentang kapan pasar harus dibuka," yang secara mengejutkan tidak berhasil dengan baik.
+
+Di tengah kebingungan ini, muncul dua figur aneh. Pertama adalah Profesor Quentin Quibble, seorang pria dengan janggut yang tampaknya memiliki kehidupan sendiri dan gelar dalam bidang "Kronologi Spekulatif" dari universitas yang mungkin atau mungkin tidak ada. Profesor Quibble dengan berapi-api mengumumkan di saluran berita lokal (yang kini mengudara 24/7 karena tak ada yang tahu kapan harus berhenti) bahwa hilangnya kalender disebabkan oleh "resonansi simpatik antara lempeng tektonik dan rasa bersalah kolektif umat manusia karena tidak pernah benar-benar memahami aturan permainan Kriket." Teorinya, meskipun tidak masuk akal, mendapatkan pengikut karena setidaknya itu sesuatu. (Ini adalah umpan palsu yang cukup besar, bahkan menurut standar umpan palsu).
+
+Figur kedua adalah Agnes Periwinkle, seorang wanita tua ramah yang menjalankan koperasi selai rumahan bernama "Manisan Nenek Periwinkle". Sementara dunia panik, Agnes tetap tenang. "Oh, kalender itu?" katanya kepada reporter yang kebingungan, sambil mengaduk panci besar berisi stroberi. "Saya tidak pernah terlalu memperhatikannya. Sekarang ini musim Rabarber Akhir, hampir masuk Stroberi Awal. Sangat jelas, bukan?" Anehnya, sistem penanggalan berbasis buahnya mulai diadopsi secara luas. Orang-orang mulai menjadwalkan janji temu untuk "sekitar pertengahan Ceri" atau menunda pembayaran pajak hingga "setelah musim Plum berakhir." Pasar selai mengalami lonjakan tak terduga.
+
+Barnaby, sementara itu, hampir gila. Ia mencoba menciptakan sistem kalender pribadi menggunakan siklus pertumbuhan tanaman kantornya, Phil si Philodendron. "Phil tumbuh daun baru setiap... yah, setiap," gumamnya frustrasi. Ia beralih ke metode melacak hari berdasarkan warna kaus kakinya, tetapi ini terbukti tidak dapat diandalkan karena kebiasaannya membeli kaus kaki dalam paket multi-warna yang identik.
+
+Pemerintah, dalam kepanikannya yang terorganisir, membentuk "Kementerian Urusan Sementara dan Hal-Hal Lain yang Mungkin Penting Nanti". Kementerian ini segera mengeluarkan serangkaian memo yang membingungkan, termasuk formulir baru "Permohonan Penetapan Hari Esok Sementara (rangkap tiga)" dan meluncurkan kampanye kesadaran publik bertajuk "Ingat Kemarin? Bagus!"
+
+## Memo yang Mengubah Segalanya (Sedikit)
+
+Titik baliknya datang bukan dari penemuan ilmiah besar atau dekrit ilahi, melainkan dari sebuah memo internal yang ditemukan Barnaby terselip di bawah cangkir tehnya yang terlupakan, tampaknya salah alamat. Memo itu berasal dari "Sub-Komite Peninjauan Kerangka Kerja Konseptual Lokal, Departemen Perencanaan Kota Bagian Tata Ruang (Lampiran C)".
+
+Isinya, yang ditulis dalam bahasa birokrasi yang paling kering dan membosankan, pada dasarnya menyatakan bahwa "Konsep Kalender Gregorian (Revisi 1582, dengan Amandemen Hari Kabisat Opsional)" telah secara tidak sengaja 'diarsipkan' selama pembersihan sistem rutin. Rupanya, seorang pegawai magang bernama Kevin, yang bertugas mengarsipkan dokumen "Kerangka Sementara" untuk proyek pembangunan taman bermain baru, secara keliru memilih folder "Kerangka Temporal". Kesalahan itu diperparah oleh fakta bahwa tombol 'Undo' pada sistem pengarsipan rupanya rusak sejak "Periode Ketidakpastian Peralatan Kantor Besar tahun lalu" (yang, tentu saja, tidak ada yang ingat kapan tepatnya).
+
+Memo itu melanjutkan dengan permintaan maaf standar atas "ketidaknyamanan sementara yang mungkin ditimbulkan" dan meyakinkan bahwa sistem kalender akan "dipulihkan secepat mungkin, tergantung pada siklus persetujuan antar-departemen dan ketersediaan teknisi yang memenuhi syarat." Tidak ada konspirasi kosmik, tidak ada kemarahan ilahi, tidak ada lempeng tektonik yang kesal. Hanya kesalahan administrasi biasa. Informasi baru ini tidak benar-benar mengubah kenyataan kekacauan, tetapi mengubah konteksnya secara drastis, dari tragedi kosmik menjadi lelucon birokrasi tingkat galaksi. (Efek kaleidoskop yang agak mengecewakan, sejujurnya).
+
+## Kembalinya Rutinitas yang Dirindukan (Atau Tidak?)
+
+Beberapa waktu kemudian (tak ada yang yakin berapa lama, mungkin "dua musim Apel yang layak"), kalender itu kembali. Muncul begitu saja, di ponsel, komputer, dan kalender dinding anak kucing. Selasa kembali menjadi Selasa. April kembali menjadi April. Ada kelegaan kolektif yang luar biasa. Orang-orang berpelukan di jalanan. Bursa saham dibuka pada waktu yang tepat.
+
+Namun, bagi sebagian orang, kembalinya normalitas terasa... aneh. Profesor Quibble mengklaim pemulihan itu membuktikan teorinya, menyatakan bahwa "konsep Selasa jelas membutuhkan istirahat dan sekarang merasa segar kembali." Agnes Periwinkle hanya mengangkat bahu dan terus membuat selai, meskipun sekarang ia harus bersaing dengan kalender resmi lagi.
+
+Dan Barnaby? Ia berdiri di depan spreadsheetnya yang baru dipulihkan, kalender dinding anak kucingnya yang kembali normal, dan Phil si Philodendron yang terus tumbuh tanpa peduli hari apa. Ia menatap tanggal yang terpampang jelas: Rabu, 18 Mei. Terdengar begitu... pasti. Begitu... kaku. Sebuah air mata kecil mengalir di pipinya. Ia merindukan ketidakpastian "Stroberi Pertengahan". Ia merindukan sistem kaus kakinya yang gagal total. Ia menatap Phil dan berbisik, "Tapi bagaimana dengan siklus pertumbuhanmu, sobat?" Dunia mungkin telah mendapatkan kembali kalendernya, tetapi Barnaby merasa ia telah kehilangan sesuatu yang jauh lebih... menarik secara temporal. Mungkin, pikirnya, sedikit kekacauan berbasis buah tidak terlalu buruk.
+
+---
+
+**Illustration:** "A frantic accountant in a messy office, desperately trying to chart time using the growth rings of a potted plant (a Philodendron) and a complex, nonsensical chart comparing sock colours to jam seasons, while outside the window, people look confusedly at blank calendars. The style should be whimsical, slightly chaotic, and reminiscent of British bureaucratic absurdity."

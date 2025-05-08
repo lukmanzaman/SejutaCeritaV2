@@ -1,0 +1,43 @@
+# Algoritma Sambal Pak RT
+
+## Prolog Kegelisahan Siber di Sudut Kamar Berantakan
+
+Budi Santoso, seorang pria yang sedang berjuang di palung terdalam program doktoral Ilmu Komputer, menatap layar laptopnya dengan ekspresi yang hanya bisa digambarkan sebagai perpaduan antara keputusasaan akademis dan mulas akut. Di sekelilingnya, menara-menara jurnal keamanan siber yang reyot mengancam akan runtuh, menciptakan lanskap mirip reruntuhan peradaban kuno yang hanya dihuni oleh debu dan cangkir kopi kosong.
+
+"Kenapa," gumam Budi pada cicak yang kebetulan melintas di dinding, seolah mencari validasi kosmik atas keputusannya yang paling disesali, "kenapa harus keamanan siber? Kenapa bukan, katakanlah, studi komparatif pola migrasi ubur-ubur di Selat Malaka? Setidaknya itu tidak akan membuatku curiga pada setiap notifikasi WhatsApp dan, yang lebih parah, pada kucing tetangga."
+
+Ah, ya. Kucing tetangga. Seekor makhluk oranye berbulu lebat bernama Si Meong, yang saat ini sedang duduk anggun di atas pagar pembatas, menatap Budi dengan intensitas yang biasanya hanya dimiliki oleh auditor pajak atau agen rahasia yang menyamar sebagai tukang kebun. Budi yakin, seyakin-yakinnya seorang calon doktor yang kurang tidur, bahwa kedipan mata lambat Si Meong bukanlah tanda kasih sayang kucing, melainkan transmisi data terenkripsi menggunakan protokol yang belum ditemukan manusia. Penyesalan Budi, yang awalnya murni akademis, kini telah bermutasi menjadi paranoia tingkat kompleks perumahan.
+
+## Investigasi Awal: Kriptografi Kucing dan Anomali Arisan
+
+Semuanya dimulai beberapa bulan lalu, ketika Budi, dalam upayanya memahami kerentanan sistem komunikasi nirkabel jarak pendek, secara tidak sengaja menangkap serangkaian pola ketukan ekor Si Meong yang aneh saat kucing itu menunggu jatah makan malam dari pemiliknya. Pola itu, setelah dianalisis menggunakan tiga algoritma berbeda dan secangkir kopi keempat, menunjukkan kemiripan yang mengganggu dengan struktur kunci publik RSA.
+
+"Tidak mungkin," bisik Budi saat itu, sambil buru-buru menutup jendela, takut Si Meong menyadari bahwa penyamarannya telah terbongkar. Sejak saat itu, hidup Budi dipenuhi upaya sia-sia untuk mendekripsi "pesan" Si Meong. Dia pernah meninggalkan sepotong ikan asin yang di atasnya ditaburi garam membentuk sandi Caesar sederhana ("APAKAH ANDA AGEN MOSSAD?"), tapi Si Meong hanya melahapnya tanpa memberikan balasan berarti, selain mengeong minta tambah. Upaya ini, tentu saja, hanya memperdalam penyesalan Budi karena telah memilih jalur akademis yang membuatnya mempertanyakan kewarasan seekor kucing.
+
+Di tengah obsesinya pada Si Meong, Budi juga mendeteksi anomali lain yang tak kalah membingungkan: lonjakan lalu lintas data outbound yang masif dari jaringan Wi-Fi kompleks perumahannya, terutama antara pukul 15.00 hingga 17.00 sore, waktu yang secara kebetulan bersamaan dengan jam aktif grup WhatsApp "Arisan Ceria Sejahtera Sentosa" (nama grup yang panjangnya saja sudah mencurigakan). Isinya? Pertukaran resep bolu kukus, gosip artis terbaru, dan – ini yang paling mengkhawatirkan – serangkaian tautan mencurigakan dengan judul seperti "Diskon Panci Presto 90% Hanya Hari Ini!" atau "Lihat Siapa yang Mengintip Profil FB Kamu!".
+
+Budi mencoba memperingatkan Ibu-ibu Arisan Ceria. "Ibu-ibu," katanya suatu sore di depan pos satpam, dengan nada sepenting mungkin, "ponsel Anda mungkin telah terinfeksi malware canggih yang mengubahnya menjadi bagian dari botnet global!"
+
+Responsnya sungguh di luar dugaan. Ibu Retno, ketua arisan yang terkenal galak, hanya menepuk pundak Budi. "Sudahlah, Mas Budi. Jangan kebanyakan begadang. Ini, coba kue lapis legit resep baru saya. Kalau soal HP, yang penting bisa buat lihat diskonan sama kirim stiker selamat pagi." Budi mundur teratur, membawa sepotong lapis legit dan penyesalan yang semakin tebal.
+
+## Konspirasi Tingkat RT dan Wahyu Sambal Legendaris
+
+Kecurigaan Budi mencapai puncaknya ketika perangkat lunak pemantau jaringannya mencegat serangkaian komunikasi terenkripsi antar beberapa nomor tak dikenal di dalam kompleks. Awalnya, dia mengira ini adalah sel teroris digital atau sindikat pencucian uang internasional yang menyamar di balik kedok perumahan kelas menengah. Namun, ada sesuatu yang janggal. Pola komunikasinya terlalu... lokal. Pesan-pesan seperti "Target sdh online, laksankan seranggan!" atau "Pakai umpan 'Umroh Gratis' jgn lupa lampirkan gambar ka'bah yg bagus" terasa kurang profesional untuk ukuran penjahat siber global.
+
+Dengan keahlian yang ditempa oleh ribuan jam menatap kode dan didorong oleh kafein dosis tinggi, Budi berhasil mendekripsi sebagian komunikasi tersebut. Hasilnya membuatnya ternganga, bukan karena kengerian, tapi karena absurditasnya. Otak di balik "seranggan" ini bukanlah mastermind kriminal internasional, melainkan Pak RT Suryo, yang ternyata memiliki ambisi terpendam untuk memenangkan Lomba Masak Antar-RT tingkat kecamatan. Targetnya? Resep sambal terasi legendaris milik Bu Wati, tetangga sebelah rumah Budi, yang konon kelezatannya bisa membuat malaikat mempertanyakan pilihan karirnya.
+
+Pak RT, dengan kecerdikan seorang politisi lokal, merekrut beberapa pemuda pengangguran di kompleks sebagai "pasukan siber"-nya, membekali mereka dengan tutorial phishing dari YouTube dan janji traktiran nasi goreng jika misi berhasil. Serangan siber yang Budi deteksi bukanlah upaya meruntuhkan sistem perbankan global, melainkan kampanye phishing massal yang menargetkan Bu Wati dengan berbagai email palsu, berharap salah satunya akan membuatnya secara tidak sengaja membocorkan rahasia dapur terdalamnya.
+
+Pada titik inilah efek kaleidoskop menghantam Budi. Si Meong? Hanya kucing biasa yang kebetulan suka duduk di pagar dan memiliki pola kedipan acak. Penyesalannya karena mencurigai kucing itu kini terasa konyol. Ibu-ibu Arisan Ceria? Ponsel mereka memang benar-benar menjadi bagian dari botnet global raksasa, kemungkinan besar dikendalikan oleh entitas di negara antah berantah yang memanfaatkan kerentanan aplikasi "Filter Wajah Kucing Imut" yang mereka semua gunakan. Tapi mereka sama sekali tidak sadar, terlalu sibuk membandingkan diskon minyak goreng. Ancaman siber terbesar di kompleksnya bukanlah agen rahasia berkaki empat atau ibu-ibu penyebar malware tanpa sengaja, melainkan perang dingin digital demi seonggok sambal terasi.
+
+## Epilog: Konsultan Keamanan Sambal dan Kucing yang Tetap Misterius
+
+Budi akhirnya memutuskan untuk mengambil tindakan. Bukan dengan melaporkan botnet Arisan Ceria ke pihak berwenang (dia masih ingin bisa membeli gorengan di warung depan tanpa dilempari sandal), melainkan dengan mendekati Bu Wati. Dengan dalih membantu "mengamankan data resep dari potensi serangan hacker internasional" (dia tidak tega menyebut Pak RT), Budi membantu Bu Wati membuat sistem pencadangan data berlapis tiga untuk resep sambalnya, lengkap dengan enkripsi two-factor authentication yang melibatkan cap jempol dan pertanyaan keamanan "Siapa nama kucing pertama Anda?". Pak RT dan pasukan sibernya dipastikan gagal total.
+
+Disertasi Budi akhirnya rampung. Bagian tentang analisis potensi ancaman siber dari fauna domestik dihapus, digantikan bab baru yang membahas "Studi Kasus: Etika Peretasan Resep Kuliner dalam Konteks Keamanan Siber Hiperlokal dan Implikasinya terhadap Stabilitas Sosial Tingkat Rukun Tetangga". Disertasinya dipuji habis-habisan oleh para penguji karena "pendekatan humanis dan relevansi sosial yang tak terduga". Budi lulus dengan nilai tertinggi.
+
+Penyesalannya? Masih ada, tentu saja. Bukan karena memilih keamanan siber, tapi karena sekarang dia tahu terlalu banyak. Dia tahu bahwa firewall terkuat sekalipun bisa goyah oleh janji diskon panci 90%. Dia tahu bahwa ambisi manusia bisa memicu perang siber skala mikro yang absurd. Dan dia masih sesekali melirik curiga pada Si Meong, yang kini tampak sedang mengetuk-ngetukkan ekornya dengan pola yang anehnya mirip dengan... tidak, Budi menggelengkan kepala. Itu pasti hanya imajinasinya. Atau mungkin tidak. Dunia keamanan siber memang penuh misteri. Terutama di Kompleks Permai.
+
+---
+
+**Illustration:** "A slightly frazzled PhD student (Budi) sitting amidst towering stacks of cyber security journals, nervously eyeing a fat orange cat (Si Meong) sitting regally on a fence outside his window. The cat seems to be winking slowly. In the background, visible through the window, the local neighbourhood chief (Pak RT) is sneakily trying to aim a smartphone like a weapon towards an unsuspecting neighbour's kitchen (Bu Wati's house), while a group of ladies nearby are cheerfully looking at their phones displaying cat face filters and pop-up ads for discounted pans. The scene is bright daylight suburban chaos, with a subtle hint of digital absurdity."

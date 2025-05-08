@@ -1,0 +1,47 @@
+# Simfoni Sumbang Penyebab Sengsara
+
+### Awal Mula Sebuah Bencana Musikal yang Tak Disengaja
+
+Barnaby Pringleton bukanlah orang jahat. Ia hanya seorang pria paruh baya dengan kecintaan yang agak berlebihan pada alat-alat yang mengeluarkan bunyi berderit dari masa lalu. Koleksi gramofonnya, yang ia rawat seperti anak sendiri (meskipun anak-anaknya yang sebenarnya sering mengeluh kurang perhatian dibandingkan sebuah kotak kayu berputar), adalah pusat dunianya. Primadona koleksinya adalah sebuah gramofon antik bermerek "Esmeralda", sebuah mesin rewel yang cenderung memainkan nada sedikit lebih tinggi dari yang seharusnya, terutama pada hari Selasa atau saat kelembaban udara melampaui 73.4%.
+
+Hari itu adalah hari Pesta Rakyat Tahunan Desa Suka Mundur, sebuah acara yang terkenal bukan karena kegembiraannya, melainkan karena peraturannya yang luar biasa banyak dan rumit, disusun dan ditegakkan dengan semangat baja oleh Nyonya Periwinkle Kettlethorpe, ketua Komite Penyelenggara seumur hidup. Barnaby, didorong oleh keinginan yang salah arah untuk membagikan keindahan musik klasik (versi Esmeralda yang sedikit melengking) kepada massa, mendaftarkan diri dalam Lomba Bakat. Rencananya adalah memainkan waltz Strauss yang menenangkan. Rencana, seperti sering terjadi pada Barnaby, memiliki hubungan yang sangat renggang dengan kenyataan yang akan terjadi.
+
+Di antara tumpukan piringan hitamnya, terselip sebuah rekaman tanpa label yang ia beli murah di pasar loak, tergoda oleh sampulnya yang aneh bergambar geometris abstrak dan noda saus yang mencurigakan. Dalam ketergesaannya—Nyonya Kettlethorpe baru saja mengumumkan "Peserta Nomor Tujuh, Tuan Pringleton, dimohon segera naik ke panggung sebelum panitia mempertimbangkan denda keterlambatan"—Barnaby salah mengambil piringan hitam. Waltz Strauss yang anggun tetap tertinggal di tasnya, sementara rekaman misterius itulah yang kini bertengger manis di atas piring putar Esmeralda.
+
+Oh, satu hal lagi yang perlu diketahui tentang Desa Suka Mundur: legenda lokal menyebutkan adanya spesies kumbang langka, Scarabaeus Vindicta, atau Kumbang Dendam. Kumbang ini, konon katanya, sangat agresif, memiliki pendengaran selektif yang luar biasa, dan akan menyerang apa saja yang mengeluarkan suara mirip panggilan kawinnya yang kompleks—suara yang, menurut catatan tak resmi seorang ahli entomologi amatir yang menghilang secara misterius pada tahun 1958, terdengar seperti "gabungan antara garpu tala yang dijatuhkan ke dalam kaleng biskuit dan seekor kucing yang terkejut". Legenda ini biasanya dianggap sebagai cerita pengantar tidur untuk menakut-nakuti anak-anak agar tidak bermain terlalu berisik di dekat hutan. Biasanya.
+
+### Orkestrasi Kekacauan yang Tak Terhindarkan
+
+Jarum Esmeralda turun dengan bunyi klik yang memuaskan (bagi Barnaby) dan krasak yang meragukan (bagi semua orang lain). Musik pun mengalun. Tapi itu bukan waltz. Sama sekali bukan. Melodi yang keluar adalah rangkaian nada yang anehnya menarik sekaligus mengganggu, semacam polka avant-garde yang dimainkan dengan instrumen yang terdengar seperti terbuat dari kaleng bekas dan karet gelang. Awalnya, penonton hanya bertukar pandang bingung. Beberapa mulai mengetuk-ngetukkan kaki tanpa sadar.
+
+Kemudian, hal-hal aneh mulai terjadi. Pak Sobirin, penjual es goyang yang terkenal pendiam, tiba-tiba mulai menyusun gelas-gelas dagangannya membentuk piramida yang rumit di atas kepalanya. Ibu Laksmi, guru SD yang santun, mulai bersenandung keras sambil memoles sepatunya dengan ujung taplak meja terdekat. Di seluruh lapangan, orang-orang mulai melakukan gerakan-gerakan kecil yang sinkron dan tak berarti: memeriksa arloji yang tidak ada, menggaruk siku kiri serempak, atau mencoba menyimpul tali sepatu mereka dengan jari kaki.
+
+Nyonya Kettlethorpe mengerutkan kening, sebuah pemandangan yang biasanya cukup untuk membekukan lahar panas. Ia meraih mikrofon di podium, siap membacakan Peraturan Desa Pasal 12 Ayat 3b tentang "Gangguan Akustik yang Tidak Diizinkan". Namun, mikrofon itu, sebuah relik teknologi perang yang dibeli murah dari surplus militer, hanya mengeluarkan bunyi statis yang memekakkan telinga, sesekali diselingi pekikan feedback yang membuat gigi ngilu. Ini hanya menambah lapisan kekacauan sonik yang sudah ada.
+
+Barnaby, di dunianya sendiri, tersenyum puas. "Lihat," gumamnya pada Esmeralda, "mereka menyukainya! Resonansimu sempurna hari ini, sayang."
+
+Saat itulah kumbang pertama muncul. Kecil, hitam mengkilat, berdengung marah. Ia mendarat di topi Nyonya Kettlethorpe. Nyonya Kettlethorpe, mengira itu lalat biasa, mengibaskannya dengan kesal. Lalu datang lagi dua, tiga, sepuluh. Mereka tidak tertarik pada kue-kue atau limun manis. Mereka terbang lurus ke arah sumber suara: panggung, lebih tepatnya, corong besar Esmeralda yang menggetarkan udara dengan frekuensi spesifik yang rupanya sangat, sangat menarik bagi Scarabaeus Vindicta.
+
+"Hmm, serangga musim ini tampaknya lebih agresif dari biasanya," komentar seseorang di kerumunan, sambil menepis seekor kumbang yang mencoba bersarang di telinganya. Kecurigaan awal sempat tertuju pada limun buatan desa sebelah, Suka Maju, yang memang terkenal suka iseng. Tapi jumlah kumbang terus bertambah secara eksponensial.
+
+### Crescendo Kekisruhan Kumbang
+
+Dalam hitungan menit, lapangan pesta rakyat berubah menjadi adegan dari film horor anggaran rendah yang disutradarai oleh seseorang yang sangat menyukai serangga dan musik aneh. Orang-orang kini tidak hanya bersenandung dan melakukan gerakan aneh, tetapi juga melompat-lompat, menepis-nepis udara liar, dan sesekali menjerit ketika seekor Kumbang Dendam memutuskan untuk menyelidiki lubang hidung mereka. Melodi dari Esmeralda terus mengalun, semakin cepat dan semakin hingar-bingar, seolah menikmati peran barunya sebagai pemanggil malapetaka entomologis.
+
+Nyonya Kettlethorpe, kini dihiasi selusin kumbang yang merayap di blazernya yang kaku, berusaha mencapai Esmeralda untuk mencabut stekernya (sebuah tindakan heroik mengingat ia harus melintasi kerumunan orang yang bergerak tak menentu dan menghindari serangan udara dari serangga pemarah). Namun, ia tersandung kabel mikrofonnya sendiri, jatuh terjerat, dan hanya bisa mengeluarkan perintah-perintah yang teredam oleh statis dan dengungan kumbang. "Sesuai... bzzz... protokol... krrrk... evakuasi... pasal... tujuh... ckckck... kumbang dilarang... bzzzt!"
+
+Barnaby akhirnya mulai curiga ada sesuatu yang tidak beres ketika seekor kumbang seukuran jempol orang dewasa mencoba membangun sarang di dalam corong Esmeralda yang berharga. "Hei! Pergi sana! Akustiknya bisa rusak!" serunya, lebih khawatir pada gramofonnya daripada keselamatan dirinya atau orang lain.
+
+Dalam kepanikannya untuk mengusir si kumbang penyusup, Barnaby menyenggol Esmeralda. Gramofon itu terhuyung sejenak di atas kakinya yang reyot sebelum jatuh ke samping dengan bunyi gedebuk yang menyedihkan. Jarumnya tergores melintasi piringan hitam, menghasilkan suara decitan mengerikan yang akhirnya memecah mantra musik aneh itu.
+
+### Hening Setelah Badai (Kecuali Dengungan)
+
+Keheningan yang tiba-tiba terasa memekakkan telinga, hanya dipecah oleh dengungan kolektif ribuan kumbang yang kini tampak bingung dan sedikit kecewa karena serenadenya berhenti. Gerakan-gerakan aneh berhenti seketika. Orang-orang berhenti bersenandung. Mereka melihat sekeliling, ke pakaian mereka yang acak-acakan, ke dekorasi pesta yang porak-poranda, ke Nyonya Kettlethorpe yang masih terjerat kabel, dan ke Barnaby yang sedang berlutut meratapi goresan di piringan hitam misteriusnya.
+
+Perlahan, tanpa komando, para kumbang mulai bubar, terbang kembali ke hutan dengan gerutuan berdengung yang terdengar seperti ketidakpuasan kolektif. Nyonya Kettlethorpe, setelah dibebaskan dari jeratan kabel oleh beberapa warga yang masih agak linglung, berdiri tegak (meskipun sedikit miring), merapikan blazernya, dan mengumumkan dengan suara serak bahwa Pesta Rakyat ditunda "karena gangguan entomologis yang tidak terduga dan pelanggaran serius terhadap ketertiban umum". Tidak ada yang menyebut-nyebut gramofon. Lebih mudah menyalahkan kumbang, atau mungkin cuaca, atau bahkan efek samping vaksinasi terbaru.
+
+Barnaby mengemasi Esmeralda dengan hati-hati, piringan hitam yang tergores itu ia selipkan kembali ke sampulnya. "Mungkin ada kolektor yang tertarik pada rekaman dengan 'efek khusus tak terduga'," pikirnya, gagal total memahami skala bencana yang baru saja ia picu. Ia meninggalkan lapangan, seorang pria dengan gramofon, sedikit lebih terkenal di desa, namun sama sekali tidak lebih bijaksana. Desa Suka Mundur kembali tenang, meskipun untuk beberapa minggu ke depan, orang-orang akan sedikit melompat setiap kali mendengar suara dengungan atau nada musik yang agak sumbang.
+
+---
+
+**Illustration:** "A chaotic village fete scene. In the center, a vintage gramophone with a large horn is tilted sideways on a small stage, surrounded by a swarm of large, angry-looking beetles resembling scarabs with tiny monocles. Bewildered villagers in slightly old-fashioned, now disheveled clothes are swatting the air, frozen mid-hum, or staring blankly at their own feet which have tied their shoelaces together. An officious-looking woman in a severe blazer is tangled in microphone wires near the stage, covered in beetles, pointing sternly at a rulebook that is also covered in beetles. The style should be whimsical, detailed, slightly cartoonish, capturing British eccentricity and mass, low-grade panic."

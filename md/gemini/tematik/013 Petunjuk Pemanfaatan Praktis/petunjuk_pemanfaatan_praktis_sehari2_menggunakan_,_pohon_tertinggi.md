@@ -1,0 +1,43 @@
+# Pohon Penyangga Ekspektasi Kota
+
+## Awal Mula Sebuah Komite yang Terlalu Bersemangat
+
+Di kota kecil bernama Tepian Awan, yang lebih dikenal karena koleksi tutup botol langka milik walikotanya daripada kontribusinya pada peradaban modern, berdiri sebuah pohon. Bukan sembarang pohon, tentu saja. Ini adalah Pohon Itu. Nama resminya, menurut plakat kuningan yang sedikit miring di pangkalnya (dipasang setelah perdebatan sengit selama tiga bulan mengenai jenis huruf yang paling 'berwibawa namun tetap rendah hati'), adalah Arborius Maximus Absurdium, tetapi semua orang hanya menyebutnya Pohon Itu. Karena, yah, pohon itu benar-benar itu. Sangat, sangat tinggi. Seberapa tinggi? Pertanyaan bagus. Upaya terakhir untuk mengukurnya melibatkan tim pendaki gunung profesional, balon udara panas, dan seekor burung beo yang dilatih khusus untuk meneriakkan angka ketinggian. Tim pendaki menyerah setelah seminggu karena kehabisan biskuit jahe, balon udara panas tersangkut di cabang ke-7.348 (perkiraan), dan burung beo itu kembali dengan kosakata baru yang sebagian besar terdiri dari umpatan dalam dialek tupai yang tidak dikenal. Jadi, tingginya secara resmi dikategorikan sebagai "Luar Biasa Tinggi Sekali".
+
+Masalahnya, memiliki sesuatu yang Luar Biasa Tinggi Sekali di tengah kota cenderung menimbulkan pertanyaan eksistensial di pagi hari Senin, seperti "Untuk apa sebenarnya benda ini?" Pertanyaan ini, setelah diulang cukup sering di kedai kopi lokal yang terkenal dengan kopinya yang suam-suam kuku dan tatapan kosong para pelayannya, akhirnya sampai ke telinga Dewan Kota. Dan Dewan Kota Tepian Awan, dalam kebijaksanaannya yang seringkali membingungkan, memutuskan untuk membentuk Komite Optimalisasi Manfaat Arborial Sehari-hari (KOMAS), sebuah nama yang membutuhkan dua tarikan napas untuk diucapkan dan segera memenangkan penghargaan untuk Akronym Paling Tidak Praktis Tahun Ini.
+
+Tugas KOMAS sederhana: menemukan kegunaan praktis sehari-hari untuk Pohon Itu. Karena jelas, memiliki keajaiban alam setinggi langit di halaman belakang Anda tidak cukup; itu harus berguna. Harus bisa, entah bagaimana, membantu Anda menjemur pakaian atau mengingatkan Anda untuk membeli susu.
+
+## Studi Kelayakan yang Membingungkan
+
+Ketua KOMAS adalah Reginald Plint, seorang pria yang antusiasmenya hanya bisa disaingi oleh ketidakmampuannya memahami skala. Reginald memulai rapat pertama dengan membentangkan sebuah diagram alir raksasa yang sebagian besar terdiri dari panah-panah yang menunjuk kembali ke diri mereka sendiri dan beberapa kotak bertuliskan "Sinergi?" dan "Pemanfaatan Holistik!".
+
+"Baiklah, tim!" seru Reginald, memukul-mukul diagram itu dengan tongkat penunjuk yang berbahaya panjangnya. "Mari kita mulai brainstorming! Kegunaan praktis! Sehari-hari! Untuk... Pohon Itu!"
+
+Usulan pertama datang dari Brenda Tattle, yang menyarankan menggunakan bayangan pohon sebagai jam matahari raksasa. Ide brilian, kecuali fakta bahwa Pohon Itu begitu tinggi sehingga bayangannya bergerak dengan kecepatan yang hampir tak terlihat oleh mata manusia normal. Ditambah lagi, cabang-cabangnya yang tak terhitung jumlahnya menciptakan pola bayangan yang lebih mirip tes Rorschach daripada alat penunjuk waktu. Hasilnya, selama seminggu percobaan, seluruh kota terlambat tiga jam untuk makan siang dan pulang kerja dua hari lebih awal. Produktivitas anjlok, tetapi tingkat kepuasan tidur siang melonjak.
+
+Kemudian muncul ide dari Tuan Fitzwilliam, seorang pensiunan insinyur jembatan, untuk menggunakan cabang terendah (yang tingginya masih setara gedung lima lantai) sebagai tempat jemuran komunal raksasa. Sebuah sistem katrol yang rumit dirancang, melibatkan derek industri dan tali berbahan serat nano-karbon yang dipinjam (tanpa batas waktu) dari departemen penelitian ruang angkasa universitas terdekat. Percobaan pertama melibatkan sprei milik Walikota. Sprei itu berhasil digantung, tetapi karena berada di ketinggian yang terpapar angin jet mini lokal, sprei itu mengering dalam tiga detik dan kemudian langsung tercabik-cabik menjadi confetti beraroma pelembut kain. Reginald mencatatnya sebagai "Potensi sebagai penghancur dokumen skala besar".
+
+Profesor Alistair Bumble, satu-satunya anggota komite dengan pemahaman fisika dasar, mencoba menyela beberapa kali. "Reginald," katanya dengan suara kering, "Secara teknis, pohon setinggi itu akan memiliki sistem cuaca mikro sendiri. Zona waktunya mungkin berbeda di bagian atas. Menjemur pakaian di sana bisa mengakibatkan pembekuan instan atau, sebaliknya, penguapan spontan."
+
+"Catat itu, Brenda!" seru Reginald. "Potensi untuk pengeringan super cepat dan pembekuan kilat! Brilian, Alistair!" Profesor Bumble hanya bisa memijat pelipisnya.
+
+## Efek Samping yang Tidak Terduga
+
+Salah satu "pemanfaatan" yang paling ambisius adalah mengubah beberapa cabang kokoh menjadi platform observasi. Tentu saja, mencapai platform ini membutuhkan perjalanan lift eksternal bertenaga roket (masih dalam tahap prototipe dan cenderung meledak jika terkena sinar matahari langsung) atau pendakian selama tiga hari dengan pemandu Sherpa lokal yang diimpor khusus (yang terus mengeluh tentang kurangnya yak). Beberapa turis pemberani mencoba, tetapi kebanyakan kembali dengan cerita aneh tentang awan yang bisa diajak bicara dan tupai yang menawarkan nasihat investasi. Tidak ada yang benar-benar melihat pemandangan kota, sebagian besar karena kota itu selalu tertutup lapisan kabut misterius yang tampaknya dihasilkan oleh Pohon Itu sendiri.
+
+Kegunaan lain yang diusulkan termasuk: sumber serutan kayu tak terbatas untuk hamster peliharaan (menghasilkan surplus serutan kayu yang cukup untuk mengisi tiga stadion renang); penangkal petir alami (yang bekerja dengan sangat baik, menarik setiap sambaran petir dalam radius 500 kilometer dan menyebabkan pemadaman listrik rutin setiap kali ada awan gelap); dan sebagai tiang antena radio raksasa (yang secara tidak sengaja menyiarkan pikiran bawah sadar kolektif penduduk kota ke seluruh galaksi Bima Sakti, menyebabkan kebingungan besar di kalangan peradaban alien yang mencoba menguraikan mengapa begitu banyak makhluk berpikir tentang kucing dan jadwal pengambilan sampah).
+
+Warga kota sendiri memiliki hubungan cinta-benci dengan Pohon Itu. Di satu sisi, itu adalah ikon. Di sisi lain, daun-daunnya yang rontok (masing-masing seukuran mobil kecil) bisa menghancurkan atap rumah dan menyebabkan kemacetan lalu lintas yang aneh. Belum lagi masalah burung-burung raksasa yang bersarang di cabang-cabang atas, yang kotorannya memiliki dampak setara meteorit kecil. Harold Pumble, yang rumahnya tepat di bawah salah satu cabang utama, telah mengembangkan sistem peringatan dini berbasis radar cuaca dan bunker bawah tanah hanya untuk bertahan hidup saat musim gugur daun.
+
+## Kesimpulan yang Tidak Memuaskan Namun Memuaskan Secara Birokratis
+
+Setelah berbulan-bulan rapat, percobaan yang gagal, dan beberapa ledakan kecil yang tidak dapat dijelaskan, KOMAS akhirnya menerbitkan laporan setebal 800 halaman berjudul "Memaksimalkan Potensi Arborial: Panduan Praktis Menuju Koeksistensi Produktif dengan Flora Vertikal Skala Besar". Laporan itu penuh dengan grafik yang mengesankan, jargon yang tidak berarti, dan kesimpulan yang pada dasarnya mengatakan bahwa kegunaan praktis terbaik untuk Pohon Itu adalah... menjadi Pohon Itu. Sangat tinggi. Dan mungkin sebaiknya dibiarkan saja.
+
+Reginald Plint mempresentasikan laporan itu kepada Dewan Kota dengan senyum lebar, menyatakan proyek itu sukses besar. Dewan, yang sebagian besar anggotanya tertidur selama presentasi, dengan suara bulat menyetujui laporan tersebut dan segera membentuk komite baru untuk menyelidiki kegunaan praktis dari lubang jalan terbesar di kota itu.
+
+Dan Pohon Itu terus berdiri, menjulang tinggi di atas Tepian Awan, megah, misterius, dan sama sekali tidak praktis untuk keperluan sehari-hari. Kecuali mungkin sebagai pengingat konstan bahwa tidak semua hal di alam semesta perlu memiliki tujuan yang bisa ditulis dalam diagram alir. Atau mungkin, kegunaan utamanya adalah menyediakan pekerjaan bagi komite-komite yang tidak perlu. Siapa tahu? Yang pasti, burung beo pengukur ketinggian itu tidak pernah terlihat lagi, meskipun kadang-kadang terdengar suara makian bernada tinggi dari puncak tertinggi Pohon Itu, terutama saat angin bertiup kencang.
+
+---
+
+**Illustration:** "A ridiculously tall, impossibly skinny tree piercing thick clouds, with a tiny, bewildered town huddled at its base. A single, car-sized leaf is falling precariously close to a house with a reinforced steel roof. In the foreground, a committee member in a suit is proudly presenting a complex, nonsensical flowchart about the tree's uses to utterly bored town council members."

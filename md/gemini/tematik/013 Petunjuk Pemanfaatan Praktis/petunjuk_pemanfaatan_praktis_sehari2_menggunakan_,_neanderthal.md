@@ -1,0 +1,41 @@
+# Menggali Kearifan Kuno dari Tumpukan Cucian Kotor
+
+## Bab yang Seharusnya Tidak Pernah Ditulis, Tapi Tetap Saja Ada
+
+Dunia modern, seperti yang sering dikatakan oleh orang-orang yang tidak punya hal lebih baik untuk dikatakan, penuh dengan kerumitan yang tidak perlu. Ada pajak, tenggat waktu, keputusan sulit tentang jenis susu oat mana yang paling etis untuk dibeli, dan tentu saja, dilema abadi tentang apa yang harus dilakukan ketika remote TV menyelinap di antara bantal sofa dan tampaknya memasuki dimensi saku. Dalam kekacauan inilah muncul berbagai solusi yang menjanjikan kesederhanaan, kedamaian batin, dan mungkin diskon untuk pembelian berikutnya. Salah satu yang terbaru, dan bisa dibilang paling tidak masuk akal, adalah "Metode Neanderthal untuk Kehidupan Sehari-hari".
+
+Metode ini, yang dipopulerkan oleh seorang pria bernama Barnaby Quill, yang fotonya di sampul buku panduannya tampak seperti seseorang yang baru saja mencoba menjelaskan konsep Wi-Fi kepada seekor badak, mengklaim bahwa kunci kebahagiaan modern terletak pada peniruan gaya hidup leluhur kita yang paling terkenal karena memiliki alis tebal dan kecenderungan untuk punah. Buku panduannya, berjudul "Mendengus Menuju Pencerahan: Panduan Praktis Neanderthal Anda", menjadi bestseller secara mengejutkan, terutama di kalangan orang-orang yang sebelumnya mengira "Paleo" adalah nama sebuah resor liburan di Yunani.
+
+## Prinsip Dasar yang Lebih Mirip Kesalahan Ketik
+
+Inti dari Metode Neanderthal sederhana saja: lakukan apa yang akan dilakukan Neanderthal. Tentu saja, masalah pertama adalah tidak ada yang benar-benar tahu apa yang akan dilakukan Neanderthal dalam menghadapi email mendesak dari bos atau antrian panjang di kedai kopi. Barnaby Quill, bagaimanapun, tampaknya memiliki akses ke semacam kebijaksanaan purba yang terlewatkan oleh para arkeolog dan antropolog selama ini. Kebijaksanaan ini diterjemahkan menjadi serangkaian petunjuk praktis yang membingungkan.
+
+Misalnya, untuk mengatasi stres di tempat kerja, buku itu menyarankan "Komunikasi Gua Primer". Ini melibatkan menatap tajam pada sumber stres Anda (biasanya rekan kerja bernama Kevin dari bagian akuntansi) sambil sesekali mengeluarkan geraman rendah dan memukul-mukulkan kepalan tangan ke meja (disarankan meja yang kokoh). Hasilnya bervariasi. Beberapa melaporkan penurunan tingkat stres yang signifikan, terutama karena Kevin cenderung menghindari mereka selama sisa minggu itu. Yang lain melaporkan pertemuan yang canggung dengan bagian SDM.
+
+Petunjuk lain adalah "Perburuan Urban". Alih-alih memesan makanan secara online, penganut metode ini didorong untuk 'memburu' makanan mereka di supermarket. Ini tidak berarti menombak sebungkus sosis (meskipun ada desas-desus tentang insiden di cabang Tesco tertentu), melainkan melibatkan navigasi lorong dengan 'insting purba', meraih barang-barang dengan kecepatan kilat, dan, idealnya, membayar di kasir sebelum penjaga keamanan mulai mengajukan pertanyaan canggung tentang mengapa Anda mengendus-endus bagian sayuran beku.
+
+Lalu ada "Manajemen Waktu Matahari Terbenam". Prinsipnya adalah mengakhiri semua aktivitas produktif saat matahari terbenam, persis seperti yang (mungkin) dilakukan Neanderthal. Ini terbukti sangat populer di kalangan pekerja kantoran, meskipun menyebabkan sedikit kebingungan logistik selama musim dingin di belahan bumi utara, di mana hari kerja efektif bisa menyusut menjadi sekitar empat jam, sebagian besar dihabiskan untuk mencoba membuat mesin kopi berfungsi.
+
+## Kasus Mortimer Pumble dan Kegagalan Epik Komunikasi Gua
+
+Mortimer Pumble adalah salah satu pengikut paling setia Barnaby Quill. Seorang pustakawan paruh baya yang kehidupan sebelumnya ditandai oleh ketenangan yang hampir koma, Mortimer menyambut Metode Neanderthal dengan antusiasme yang biasanya ia simpan untuk katalogisasi ulang bagian fiksi ilmiah. Dia mencoba menerapkan setiap petunjuk dengan kesetiaan yang mengkhawatirkan.
+
+Upaya pertamanya dengan "Komunikasi Gua Primer" terjadi ketika seorang pengunjung perpustakaan bersikeras bahwa novel roman sejarah adalah tempat yang tepat untuk menyimpan sandwich tuna setengah dimakan. Alih-alih menggunakan kata-kata seperti "permisi" atau "itu menjijikkan", Mortimer mengikuti instruksi Barnaby. Dia menatap tajam, mendengus pelan (yang lebih mirip suara orang tersedak remah biskuit), dan memukul meja informasi dengan telapak tangannya. Pengunjung itu, alih-alih terintimidasi, malah bertanya apakah Mortimer baik-baik saja dan menawarkan permen pelega tenggorokan. Upaya itu gagal total, meskipun sandwich tuna itu memang dipindahkan. Ke tempat sampah, setelah Mortimer menyerah dan menggunakan metode komunikasi verbal standar.
+
+"Perburuan Urban"-nya juga tidak berjalan mulus. Mortimer, yang biasanya membutuhkan waktu 20 menit untuk memilih antara dua merek teh celup yang identik, mencoba menerapkan 'insting purba' di supermarket lokal. Hasilnya adalah troli yang penuh dengan tiga puluh kaleng nanas, sekotak besar makanan kucing (Mortimer tidak punya kucing), dan satu sepatu bot Wellington kiri. Dia mencoba menjelaskan kepada kasir bahwa ini adalah hasil dari "koneksi mendalam dengan naluri pemburu-pengumpul", tetapi kasir hanya memindai barang-barangnya dengan ekspresi kebosanan yang terlatih.
+
+## Pengungkapan yang Sama Sekali Tidak Mengejutkan (Sebenarnya)
+
+Puncak absurditas Metode Neanderthal datang beberapa bulan kemudian, ketika seorang jurnalis investigatif yang gigih (yang sebenarnya hanya seorang blogger yang bosan bernama Brenda) memutuskan untuk mencari tahu lebih banyak tentang Barnaby Quill yang misterius. Setelah penyelidikan mendalam yang melibatkan pencarian Google selama lima menit, Brenda menemukan kebenaran yang mengejutkan sekaligus sangat membosankan.
+
+Barnaby Quill bukanlah seorang guru mistik yang berkomunikasi dengan roh-roh gua. Dia adalah Barry Higgins, seorang mantan salesman asuransi dari Slough yang pernah mengikuti lokakarya penulisan kreatif selama akhir pekan. Dan 'Neanderthal'? Itu ternyata bukan merujuk pada manusia purba sama sekali. Itu adalah nama band rock progresif tempat Barry bermain drum di masa mudanya. Nama bandnya adalah "Neanderthal's Lunchbox". Buku panduannya sebenarnya didasarkan pada lirik-lirik lagu mereka yang sangat metaforis dan sebagian besar tidak masuk akal, yang ditulis setelah terlalu banyak mengonsumsi minuman bersoda murah dan keripik keju bawang.
+
+"Komunikasi Gua Primer"? Itu berasal dari lagu berjudul "Grunts and Groans in Accounting". "Perburuan Urban"? Judul album kedua mereka. "Manajemen Waktu Matahari Terbenam"? Baris dari balada rock epik tentang seorang ksatria yang selalu terlambat untuk menyelamatkan sang putri karena dia tertidur saat senja.
+
+Ketika kebenaran ini terungkap, popularitas Metode Neanderthal anjlok lebih cepat daripada souffle yang baru keluar dari oven. Mortimer Pumble, setelah periode singkat kebingungan eksistensial (yang sebagian besar ia habiskan untuk mengatur ulang kaleng nanasnya berdasarkan tanggal kedaluwarsa), kembali ke kehidupannya yang tenang di perpustakaan. Dia kadang-kadang masih mendengus pelan ketika berurusan dengan sandwich tuna yang salah tempat, tetapi lebih karena kebiasaan daripada keyakinan.
+
+Dan Barry Higgins, alias Barnaby Quill? Dia menggunakan royalti bukunya untuk membeli perangkat drum baru dan mencoba menghidupkan kembali Neanderthal's Lunchbox. Mereka sekarang bermain di pub-pub kecil pada Selasa malam, membawakan lagu-lagu lama mereka kepada penonton yang sebagian besar terdiri dari tiga orang dan seekor anjing yang tampak bosan. Sebuah akhir yang, dalam skema besar hal-hal kosmik yang membingungkan, terasa sangat pas. Dunia terus berputar, remote TV terus hilang, dan tidak ada yang benar-benar yakin apa yang harus dilakukan tentang susu oat. Mungkin memang begitu seharusnya.
+
+---
+
+**Illustration:** "A slightly bewildered middle-aged man in a librarian's vest (Mortimer Pumble) attempting the 'Urban Hunt' technique in a brightly lit supermarket aisle. He's awkwardly grabbing a pineapple with one hand while holding a single Wellington boot in the other, looking intensely focused, while a bored-looking cashier observes him from the background next to a large display of cat food. The overall mood should be comically mundane yet absurd."

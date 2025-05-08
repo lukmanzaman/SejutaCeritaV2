@@ -1,0 +1,47 @@
+# Ziggurat Penyebab Angka Merah
+
+## Sebuah Krisis Pendidikan yang Agak Berdebu
+
+Di Institut Agnes Periwinkle untuk Pembelajaran Tingkat Menengah, sebuah institusi yang reputasinya lebih dibangun di atas fondasi ketidaksengajaan daripada keunggulan akademis, sedang terjadi kepanikan. Bukan kepanikan biasa seperti kehabisan biskuit jahe di ruang guru atau penemuan jamur misterius di laboratorium biologi. Ini adalah kepanikan Skala Richter 7.8, yang diukur pada seismograf birokrasi pendidikan: nilai ujian telah anjlok. Bukan sekadar turun, tapi terjun bebas seperti penguin yang didorong dari tebing es oleh seekor anjing laut yang iseng.
+
+Yang lebih membingungkan, penurunan nilai ini tidak terjadi pada mata pelajaran yang memang dirancang untuk sulit, seperti Filsafat Kuantum Lanjutan atau Sejarah Politik Sendok Garpu Abad Pertengahan. Tidak. Nilai-nilai yang hancur lebur justru berasal dari bidang-bidang yang seharusnya relatif aman: Makrame Tingkat Lanjut, Seni Membentuk Keju Teoretis, dan bahkan kelas populer "Mengidentifikasi Awan yang Menyerupai Tokoh Sejarah". Ada sesuatu yang sangat, sangat salah, dan Kepala Sekolah Dr. Quentin Quibble merasakan tekanan yang lebih besar daripada saat ia mencoba menanam anggrek bulan di iklim gurun pasir.
+
+"Ini pasti karena puding tapioka baru di kafetaria," gumam Dr. Quibble pada pot begonianya yang tampak lebih simpatik daripada dewan sekolah. "Saya sudah bilang, efek sedatifnya terlalu kuat."
+
+## Kedatangan Birokrasi Berbentuk Manusia
+
+Tentu saja, krisis seperti ini tidak luput dari perhatian Kementerian Rektifikasi Pendidikan dan Harmonisasi Prosedural (KREHAP), sebuah entitas pemerintah yang terkenal karena kemampuannya menghasilkan akronim lebih cepat daripada solusi. Mereka mengirim agen terbaik mereka, atau setidaknya agen yang sedang tidak cuti atau terjebak dalam rapat komite tentang standarisasi warna staples: Ms. Araminta Clatterbuck.
+
+Ms. Clatterbuck tiba di Institut Agnes Periwinkle dengan membawa koper penuh diagram alir, tiga laptop yang menjalankan perangkat lunak audit yang berbeda, dan keyakinan teguh bahwa masalah serumit apa pun dapat direduksi menjadi serangkaian kotak dan panah yang membingungkan.
+
+"Dr. Quibble," katanya dengan nada suara yang bisa membekukan nitrogen cair, "data awal kami menunjukkan korelasi negatif yang signifikan antara kehadiran siswa di kelas Membentuk Keju dan pemahaman mereka tentang... yah, segalanya. Hipotesis kerja kami saat ini berkisar pada Kontaminasi Konseptual Lintas Kurikulum (KK2LK) atau kemungkinan Sindrom Defisiensi Motivasi Akibat Paparan Laktosa Berlebih (SDMAPLB)."
+
+Dr. Quibble hanya bisa mengangguk pelan, bertanya-tanya apakah SDMAPLB bisa diobati dengan pupuk organik. Sementara itu, Ms. Clatterbuck mulai memasang sensor di ruang kelas, mewawancarai siswa dengan kuesioner setebal buku telepon kota kecil, dan mengambil sampel udara kafetaria (yang, secara mengecewakan, tidak menunjukkan kadar tapioka abnormal). Teori-teori liar bermunculan: sabotase oleh sekolah saingan, medan magnet aneh dari menara ponsel terdekat, kutukan yang dilemparkan oleh guru sejarah yang dipecat karena bersikeras bahwa Revolusi Prancis disebabkan oleh kekurangan croissant berkualitas. Semuanya masuk akal, dalam arti tidak masuk akal sama sekali.
+
+## Penemuan yang Mengubah Segalanya (dan Tidak Ada Hubungannya dengan Keju)
+
+Di tengah kekacauan ini, Bartholomew "Barty" Higgins, seorang siswa yang bakat utamanya adalah menemukan tempat persembunyian yang nyaman untuk menghindari pelajaran, sedang menjalankan misi pribadi. Misi tersebut: menghindari ujian praktik Membentuk Keju Teoretis yang akan datang, di mana ia diharapkan untuk menciptakan replika David karya Michelangelo menggunakan keju cheddar tua. Mencari tempat persembunyian terbaik, ia menyelinap ke dalam arsip institut, sebuah ruangan yang lebih mirip tumpukan debu raksasa daripada tempat penyimpanan informasi.
+
+Di antara tumpukan dokumen yang menguning dan artefak sekolah yang terlupakan (termasuk trofi untuk "Kejuaraan Mengeja Mundur Antar Regional 1978"), Barty menemukan setumpuk kertas yang terikat rapi. Judulnya: "Implikasi Resonansi Frekuensi Radio Terhadap Artefak Tanah Liat Mesopotamia: Sebuah Studi Kasus pada Infrastruktur Komunikasi Institut Agnes Periwinkle". Penulisnya adalah nama yang hampir mitos di institut itu: Profesor Alistair Humdinger, seorang akademisi eksentrik yang konon menghabiskan dekade terakhir mempelajari pecahan tembikar kuno di ruang bawah tanah.
+
+Penasaran (karena apa pun lebih baik daripada memikirkan keju), Barty mulai membaca. Isinya, sejujurnya, sebagian besar tidak dapat dipahami, penuh dengan istilah seperti "propagasi gelombang sub-eterik" dan "matriks interferensi piktografik". Namun, intinya cukup jelas dan sangat mengkhawatirkan. Ternyata, dua puluh tahun yang lalu, ketika institut memasang jaringan Wi-Fi pertamanya, kontraktor termurah (yang kemudian bangkrut setelah insiden pemasangan pipa air panas ke dalam sistem pendingin udara) telah menggunakan saluran kabel bekas yang terbuat dari tanah liat. Tanah liat ini, secara kebetulan yang luar biasa, adalah bagian dari muatan kargo yang salah kirim dari sebuah penggalian arkeologi di Irak. Saluran-saluran itu dipenuhi dengan ukiran paku (cuneiform) Sumeria yang nyaris tak terbaca – sebagian besar catatan administrasi tentang distribusi gandum dan pajak ternak sekitar tahun 2100 SM.
+
+Menurut Profesor Humdinger, ketika sinyal Wi-Fi modern (terutama pada frekuensi yang digunakan saat siswa sedang stres menjelang ujian) melewati saluran tanah liat berukir ini, terjadi fenomena aneh yang ia sebut "Disosiasi Kognitif Akibat Induksi Piktografik". Pada dasarnya, medan energi rendah tercipta yang secara halus namun efektif menghapus pengetahuan yang sedang coba dipelajari siswa dan menggantinya dengan fakta-fakta acak tentang teknik irigasi Mesopotamia, hukum pajak era Ur-Nammu, dan ritual yang tepat untuk menenangkan dewa sungai Eufrat saat banjir. Efeknya bersifat kumulatif dan memuncak selama periode stres tinggi, seperti, katakanlah, saat ujian.
+
+Barty menatap kertas itu, lalu ke dinding arsip yang retak. Tiba-tiba, kegagalannya dalam ujian Makrame (ia terus-menerus mencoba membuat simpul yang menyerupai segel silinder Akkadia) dan kesulitannya dalam Membentuk Keju (dorongan tak tertahankan untuk memahat ziggurat mini alih-alih patung Yunani klasik) mulai terasa masuk akal.
+
+## Resolusi Gaya Birokrasi
+
+Berbekal penemuan yang absurd ini, Barty (setelah memastikan tidak ada ujian keju dalam waktu dekat) menyerahkan makalah Profesor Humdinger kepada Ms. Clatterbuck. Reaksi awal Ms. Clatterbuck adalah skeptis, menilainya sebagai "Anomali Data Berbasis Narasi Tidak Terverifikasi (ADBNT)". Namun, ketika seorang siswa di kelas fisika tiba-tiba mulai menjelaskan hukum termodinamika kedua menggunakan perumpamaan tentang penyimpanan biji-bijian di lumbung Uruk, dan siswa lain mencoba membayar makan siangnya dengan token tanah liat buatan sendiri, Ms. Clatterbuck terpaksa mempertimbangkan kembali.
+
+Profesor Humdinger diseret keluar dari ruang bawah tanahnya, berkedip-kedip di bawah sinar matahari untuk pertama kalinya dalam beberapa tahun. Dia dengan tenang mengkonfirmasi teorinya, menambahkan bahwa dia sebenarnya telah mencoba memperingatkan administrasi dua dekade lalu, tetapi memo-nya rupanya salah diklasifikasikan sebagai resep kue lumpur.
+
+Solusi? Mengganti seluruh infrastruktur Wi-Fi akan memakan biaya yang sangat besar dan melibatkan setidaknya tujuh belas komite KREHAP yang berbeda. Jadi, diputuskanlah solusi yang jauh lebih birokratis dan, tentu saja, lebih murah. Institut Agnes Periwinkle, di bawah arahan baru Ms. Clatterbuck (yang dengan cepat menyusun Pedoman Integrasi Kurikulum Mesopotamia Komprehensif - PIKMK), memutuskan untuk merangkul masalah tersebut.
+
+Mulai semester berikutnya, prinsip-prinsip administrasi Sumeria kuno diintegrasikan ke dalam semua mata pelajaran. Simpul makrame sekarang harus menyerupai tulisan paku. Patung keju harus menggambarkan adegan dari Epos Gilgamesh. Soal matematika harus diselesaikan menggunakan sistem basis-60 Babilonia. Anehnya, nilai ujian mulai stabil. Siswa mungkin tidak tahu cara menghitung bunga majemuk dalam sistem desimal, tetapi mereka sangat mahir dalam mengalokasikan jatah bir untuk pekerja kuil.
+
+Institut Agnes Periwinkle tidak pernah benar-benar pulih, tetapi ia mencapai semacam keseimbangan baru yang aneh. Lulusannya mungkin kesulitan mendapatkan pekerjaan di bidang teknik modern, tetapi mereka sangat dicari oleh museum arkeologi dan departemen studi klasik. Dan Dr. Quibble? Dia akhirnya menemukan kedamaian, menyadari bahwa masalah pendidikan yang paling rumit pun terkadang bisa diselesaikan bukan dengan logika modern, tetapi dengan kebijaksanaan kuno yang terukir di saluran Wi-Fi berbahan dasar tanah liat. Setidaknya, itu lebih masuk akal daripada teori puding tapioka.
+
+---
+
+**Illustration:** "A flustered school headmaster (Dr. Quibble) watering a potted begonia while a stern-looking bureaucrat (Ms. Clatterbuck) points emphatically at a complex flowchart labeled 'Mesopotamian Cognitive Dissociation Protocols'. In the background, students in a classroom are bizarrely carving tiny ziggurats out of cheese blocks and tying knots resembling cuneiform symbols, completely ignoring their modern textbooks. The Wi-Fi router in the corner is visibly made of cracked ancient clay with faint cuneiform engravings glowing subtly."

@@ -1,0 +1,41 @@
+# Operasi Penyapuan Total Musim Rontok
+
+## Ketika Alam Memutuskan untuk Dekorasi Ulang Secara Massal
+
+Musim gugur. Ah, musim yang oleh para penyair digambarkan dengan palet warna keemasan, udara segar yang menggigit, dan romantisme sore hari yang syahdu. Namun, bagi Agus Purnomo, seorang pria yang ketelitiannya dalam menata taman bisa menyaingi pustakawan yang mengatur buku berdasarkan panjang gelombang warna sampulnya, musim gugur lebih mirip invasi skala besar yang tidak diundang. Daun-daun—jutaan, mungkin miliaran—memutuskan secara serempak untuk meninggalkan tugas fotosintesis mereka yang mulia dan terjun bebas ke halaman rumputnya yang terawat sempurna. Setiap pagi adalah pertempuran baru melawan musuh berwarna cokelat, kuning, dan merah yang tampaknya memiliki kemampuan regenerasi tak terbatas. Sapu, penggaruk, bahkan peniup daun bertenaga jet mini yang ia modifikasi sendiri, semuanya terasa sia-sia melawan tirani organik ini.
+
+Hari itu, setelah pertarungan epik selama tiga jam yang hanya menghasilkan tumpukan daun setinggi lutut (yang ironisnya tampak siap meledak dan menyebar kembali dengan hembusan angin pertama), Agus menemukan secarik kertas mengkilap terselip di bawah wiper mobilnya. Ini bukan selebaran pizza biasa atau ajakan bergabung dengan sekte pemuja ubi jalar. Ini adalah iklan. Tapi bukan sembarang iklan. Judulnya ditulis dengan huruf kapital berkilauan: **"BOSAN DENGAN KEJATUHAN? SOLUSI FOTOSINTESIS TERBALIK™ DARI PSMZ HADIR UNTUK ANDA!"**
+
+Di bawahnya, terdapat gambar skematik sebuah perangkat yang tampak seperti persilangan antara pemanggang roti futuristik dan landak laut metalik. Teksnya penuh dengan jargon yang mengesankan sekaligus membingungkan: "Memanfaatkan prinsip inversi kuantum klorofil," "dekomposisi biomassa tingkat sub-atomik," dan "menghasilkan Oksigen Musim Semi Sintetis™ sebagai produk sampingan yang menyegarkan." Intinya, benda ini berjanji untuk menghilangkan daun-daun yang gugur begitu saja. Bukan mengumpulkannya, bukan membakarnya, tapi melenyapkannya dari eksistensi, seolah-olah mereka hanyalah kesalahan ketik dalam naskah alam semesta. Perusahaan di baliknya? Perusahaan Solusi Musiman Zenith (PSMZ), sebuah nama yang terdengar begitu agung hingga hampir pasti dikelola dari garasi seseorang.
+
+## Kecurigaan yang Kalah oleh Keputusasaan
+
+Agus, yang biasanya akan mencibir pada klaim bombastis seperti itu, mendapati dirinya tergoda. Tingkat keputusasaannya telah mencapai titik di mana ia bahkan mempertimbangkan untuk menyewa pasukan tupai terlatih jika itu bisa menyelesaikan masalahnya. Ia mengunjungi situs web PSMZ yang tampak dirancang pada akhir 1990-an, penuh dengan animasi GIF berputar dan testimonial dari orang-orang dengan nama seperti "Budi X." dan "Siti Anonim." Meskipun setiap serat rasional dalam dirinya berteriak "PENIPUAN!", gambaran halaman rumput yang bersih tanpa sehelai daun pun terlalu memesona. Ditambah lagi, ada diskon "peluncuran perdana" 75% (dengan syarat dan ketentuan sepanjang novel perang dan damai).
+
+Seminggu kemudian, sebuah paket ringan yang mencurigakan tiba. Di dalamnya ada "Fotosintesis Terbalik 5000™" (rupanya model terbaru), buku manual setebal kartu nama dengan instruksi "Letakkan di halaman. Nyalakan. Nikmati kebersihan," dan sebuah kartu garansi yang menyatakan garansi batal jika perangkat terkena "udara, air, tanah, daun, atau ekspektasi yang tidak realistis."
+
+Agus meletakkan perangkat itu di tengah halamannya, menancapkan stekernya ke stopkontak luar ruangan (yang untungnya tidak tercakup dalam klausul pengecualian garansi), dan menekan satu-satunya tombol berlabel "Mulai/Akhiri Semesta (Daun)". Ada dengungan rendah, lalu hening. Awalnya tidak terjadi apa-apa. Agus menghela napas, merasa bodoh. Tepat saat ia akan mencabut stekernya, sehelai daun maple yang melayang turun dalam jarak satu meter dari perangkat itu tiba-tiba... lenyap. Bukan tersedot, bukan terbakar. Lenyap begitu saja, seperti ide bagus di rapat Senin pagi.
+
+## Keajaiban yang Terlalu Indah (dan Sedikit Lapar)
+
+Selama beberapa jam berikutnya, Agus menyaksikan dengan takjub. Setiap daun yang memasuki radius sekitar lima meter dari FT-5000 lenyap seketika. Halamannya, untuk pertama kalinya dalam berminggu-minggu, tampak bersih sempurna. Bahkan ada aroma samar yang aneh di udara, seperti campuran rumput baru dipotong, ozon, dan sesuatu yang tidak bisa ia identifikasi—mungkin "Oksigen Musim Semi Sintetis™" yang dijanjikan. Ia merasa menang. Ia telah menaklukkan musim gugur.
+
+Masalah dimulai keesokan paginya. Agus terbangun oleh suara dengungan yang sedikit lebih keras dari biasanya. Saat melihat ke luar jendela, ia melihat FT-5000 masih bekerja, tetapi radius operasinya tampak sedikit melebar. Dan bukan hanya daun yang lenyap. Patung flamingo plastik merah mudanya yang norak (hadiah dari bibi jauh yang selera humornya dipertanyakan) kini tinggal sebelah kaki. Beberapa surat yang dilemparkan tukang pos ke teras juga hilang. Yang paling mengkhawatirkan, kucing tetangga, Si Belang, yang suka berjemur di halaman Agus, tampak berkedip-kedip di batas zona pelenyapan, separuh kumisnya hilang secara misterius.
+
+Agus mulai panik. Buku manual tidak membantu (hanya ada gambar smiley dan nomor telepon yang selalu sibuk). Situs web PSMZ sekarang menampilkan pesan "Sedang melakukan peningkatan besar-besaran untuk melayani Anda lebih baik (mungkin)." Ia mencoba mencabut steker perangkat, tetapi medan energi tak terlihat di sekitarnya memberikan sengatan statis yang membuatnya terpental.
+
+## Ketika Solusi Menjadi Masalah yang Lebih Besar (dan Lapar)
+
+Hari berikutnya, situasinya memburuk secara eksponensial. Radius pelenyapan FT-5000 kini mencakup hampir seluruh halaman depan. Pagar kayu rendahnya mulai terkikis sedikit demi sedikit. Pot bunga favorit istrinya lenyap tanpa jejak. Aroma "Oksigen Musim Semi Sintetis™" kini begitu kuat hingga menyebabkan halusinasi ringan; Agus bersumpah ia melihat penguin bermain kartu di atap rumahnya.
+
+Tetangganya, Pak Bambang—seorang pria yang mencurigai Agus mencuri korannya bahkan ketika Agus sedang berlibur di benua lain—keluar dan menatap ngeri pada batas halaman Agus yang kini tampak seperti tepi jurang digital yang kabur. "Agus! Apa yang kau lakukan pada mawar pemenang penghargaanku?!" teriaknya, menunjuk ke tempat tidur mawar yang sekarang sebagian berada di dalam zona pelenyapan dan sebagian lagi tidak. Beberapa kelopak mawar tampak berkedip-kedip antara ada dan tiada.
+
+Dalam kepanikan murni, Agus teringat sesuatu. Bertahun-tahun yang lalu, di sebuah pameran teknologi rumah tangga yang aneh, ia membeli sekaleng "Perekat Super Semesta™" yang diklaim bisa merekatkan apa saja, "bahkan harapan yang hancur dan argumen politik." Kaleng itu teronggok di garasi, terlupakan. Dengan keberanian yang lahir dari keputusasaan absolut, Agus mengenakan helm sepeda motor lamanya, sarung tangan oven, dan berlari menuju FT-5000. Medan energi menyengat, membuat rambut di lengannya berdiri, tetapi ia berhasil mendekat cukup jauh untuk menyemprotkan seluruh isi kaleng Perekat Super Semesta™ langsung ke lubang ventilasi perangkat yang berdengung.
+
+Ada suara kzzzzrrt yang mengerikan, diikuti semburan percikan api berwarna ungu, dan kemudian... hening. FT-5000 mati. Radius pelenyapan menyusut dan menghilang. Namun, halaman Agus kini menjadi pemandangan kehancuran pasca-apokaliptik. Separuh flamingo, pagar yang terkikis, mawar Pak Bambang yang berkedip-kedip (yang akhirnya stabil dalam keadaan setengah lenyap), dan lapisan tipis zat lengket super universal menutupi semuanya.
+
+Musim gugur mungkin telah "diselesaikan," tetapi Agus Purnomo kini memiliki serangkaian masalah baru yang jauh lebih aneh dan lengket untuk dihadapi. Setidaknya, tidak ada lagi daun yang perlu disapu. Untuk saat ini.
+
+---
+
+**Illustration:** "An absurdly chaotic suburban front yard after the 'Reverse Photosynthesis 5000' device malfunctioned. Half a pink plastic flamingo stands forlornly, a wooden fence looks partially pixelated and erased, rose bushes flicker between existing and not existing, everything is coated in a suspiciously sticky sheen, and the homeowner, Agus Purnomo, wearing an old motorcycle helmet and oven mitts, stands amidst the mess looking utterly bewildered next to the now-silent, toaster-like device covered in purple sparks and glue."

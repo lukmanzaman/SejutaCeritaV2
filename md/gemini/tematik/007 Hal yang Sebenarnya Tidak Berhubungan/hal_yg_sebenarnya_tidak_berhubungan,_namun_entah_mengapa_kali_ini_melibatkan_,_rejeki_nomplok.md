@@ -1,0 +1,37 @@
+# Prosedur Standar Keberuntungan Alpukat
+
+## Ketika Kaus Kaki Bertemu Takdir Finansial
+
+Barnaby Buttercup menjalani hidup yang bisa digambarkan sebagai 'cukup'. Cukup membosankan, cukup teratur, dan cukup sering melibatkan kehilangan salah satu pasang kaus kakinya di mesin cuci komunal apartemennya, yang ia curigai memiliki portal rahasia ke dimensi di mana kaus kaki tunggal hidup bahagia selamanya. Suatu Selasa pagi yang tidak berbeda dari Selasa pagi lainnya—kecuali mungkin tingkat kelembapan udaranya 0,02% lebih tinggi dari rata-rata statistik, fakta yang dicatat Barnaby dengan cermat dalam jurnal cuacanya—sesuatu yang 'tidak cukup' biasa terjadi.
+
+Saat meraih sepasang kaus kaki dari laci yang penuh sesak dengan harapan dan serat kain, Barnaby secara tidak sengaja mengambil satu kaus kaki miliknya (abu-abu, sopan, dengan lubang kecil di jempol) dan satu lagi yang jelas bukan miliknya. Kaus kaki kedua ini adalah sebuah mahakarya surealisme tekstil: berwarna ungu elektrik yang menyilaukan, dihiasi motif alpukat yang sedang melakukan tarian tango dengan ekspresi sangat serius. Kaus kaki ini jelas milik Pak Henderson dari unit 3B, seorang pensiunan akuntan yang memiliki hobi merajut dan teori konspirasi tentang tupai yang mengendalikan pasar saham. Barnaby menduga kaus kaki itu tersesat saat sesi pencucian komunal terakhir, sebuah peristiwa yang sering kali lebih mirip pertukaran sandera antar pakaian dalam daripada proses pembersihan. Karena terlambat bekerja di pabrik pengemasan penjepit kertas (posisi: Spesialis Senior Penjajaran Logam), Barnaby, dengan desahan pasrah, mengenakan kedua kaus kaki yang tidak serasi itu. Rasanya seperti kakinya sedang mengalami krisis identitas.
+
+## Surat Tak Terduga dan Teori Kausalitas Serat Sintetis
+
+Keesokan harinya, di antara tumpukan surat berisi tagihan dan brosur diskon pizza yang meragukan, terselip sebuah amplop tebal berwarna krem dengan stempel lilin yang tampak penting. Isinya, setelah dibuka dengan hati-hati menggunakan pisau mentega (karena Barnaby percaya pembuka surat adalah alat borjuis yang tidak perlu), ternyata lebih mengejutkan daripada menemukan seekor badak di bak mandinya (sebuah skenario yang pernah ia pertimbangkan secara hipotetis). Surat itu berasal dari firma hukum "Grumbles, Grumbles, dan Mungkin Sedikit Menggerutu Lagi", memberitahukan bahwa Barnaby adalah pewaris tunggal dari harta peninggalan Bibi Mildred Buttercup yang baru saja mangkat—seorang kerabat yang keberadaannya sama sekali tidak diketahui Barnaby, seperti halnya kegunaan praktis puisi Vogon.
+
+Warisan itu bukan sekadar beberapa perabot antik berdebu atau koleksi sendok teh dari berbagai negara bagian. Tidak, Bibi Mildred, dalam kebijaksanaannya yang tak terduga, mewariskan kepada Barnaby koleksi lengkap perangko bergambar burung unta yang sedang bermain catur. Koleksi ini, menurut surat itu, bernilai "jumlah yang secara signifikan akan meningkatkan kemampuan Anda untuk membeli alpukat dalam jumlah besar, jika Anda menginginkannya." Singkatnya, Barnaby mendadak kaya raya.
+
+Setelah kejutan awal mereda (membutuhkan sekitar tiga cangkir teh chamomile dan menatap kosong ke dinding selama 47 menit), otak Barnaby mulai bekerja dengan cara yang hanya bisa dilakukan oleh otak yang terbiasa mencari pola dalam noda kopi. Satu-satunya peristiwa luar biasa yang terjadi sebelum keberuntungan ini menimpanya adalah... insiden kaus kaki ungu bermotif alpukat tango. Kesimpulannya jelas dan tak terbantahkan (setidaknya bagi Barnaby): kaus kaki ungu Pak Henderson adalah jimat keberuntungan kosmik. Serat sintetisnya pasti beresonansi dengan frekuensi keberuntungan universal, menarik rejeki nomplok seperti magnet menarik penjepit kertas.
+
+## Eksperimen Kaus Kaki dan Kecurigaan di Lantai Tiga
+
+Didorong oleh penemuan ilmiahnya yang revolusioner, Barnaby memutuskan untuk menguji hipotesisnya. Ini melibatkan serangkaian operasi senyap di malam hari menuju jemuran komunal, di mana ia secara strategis 'meminjam' lebih banyak kaus kaki milik Pak Henderson—satu dengan motif flamingo bermain ukulele, satu lagi dengan gambar brokoli yang tampak marah. Dia mengenakannya secara bergantian, menunggu gelombang keberuntungan berikutnya. Hasilnya beragam. Dia memang menemukan koin 25 sen di trotoar (jelas karena kaus kaki flamingo) tetapi juga hampir ditabrak oleh skuter listrik yang dikendarai oleh seorang pengantar pizza yang sangat terburu-buru (efek samping tak terduga dari kaus kaki brokoli, duga Barnaby).
+
+Sementara itu, Pak Henderson mulai menyadari penyusutan misterius koleksi kaus kaki uniknya. Dia memasang tanda peringatan di dekat mesin cuci ("Perhatian: Pencuri Kaus Kaki Beroperasi. Pelaku Akan Dihadapkan Pada Rajutan Kemarahan Saya!") dan mulai memandang Barnaby dengan tatapan curiga setiap kali mereka berpapasan di lorong. Atmosfer di gedung apartemen menjadi tegang, penuh dengan aroma deterjen dan paranoia serat kain.
+
+## Kebenaran yang Mengecewakan (dan Sedikit Memalukan)
+
+Puncak dari saga kaus kaki ini datang beberapa minggu kemudian ketika Barnaby menerima surat kedua dari firma hukum "Grumbles, Grumbles, dan Mungkin Sedikit Menggerutu Lagi". Kali ini, nadanya sedikit lebih... meminta maaf. Ternyata, terjadi kesalahan administratif kecil. Nama pewaris yang sebenarnya adalah Barnaby Butternut, yang tinggal di blok sebelah dan memiliki hobi mengumpulkan tutup botol langka. Pengacara junior yang menangani kasus ini, seorang pemuda bernama Kevin yang lebih tertarik pada skor pertandingan kriket terbaru daripada detail warisan, telah salah membaca alamat.
+
+Namun, karena proses klaim warisan perangko burung unta itu sudah berjalan terlalu jauh, dan Tuan Grumbles Senior (yang membenci kerumitan birokrasi lebih dari ia membenci kaus kaki polos) memutuskan bahwa membatalkan semuanya akan lebih merepotkan daripada membiarkannya, Barnaby secara hukum tetap menjadi pemilik sah koleksi perangko bernilai jutaan tersebut. Rejeki nomplok itu bukan hasil dari frekuensi kosmik kaus kaki ungu, melainkan produk dari kemalasan birokratis dan kesalahan ketik yang monumental.
+
+## Epilog: Tetap Percaya pada Alpukat
+
+Apakah pengetahuan tentang kebenaran yang membosankan ini mengubah pandangan dunia Barnaby Buttercup? Sama sekali tidak. Baginya, kesalahan administratif itu hanyalah cara alam semesta menyamarkan mekanisme kerjanya yang sebenarnya, yang jelas-jelas melibatkan kaus kaki bermotif buah-buahan eksotis.
+
+Malam itu, di bawah cahaya bulan purnama yang menyinari jemuran komunal, Barnaby terlihat menyelinap lagi. Di tangannya tergenggam sebuah jaring penangkap kupu-kupu, dan matanya tertuju pada sepasang kaus kaki baru Pak Henderson yang berkilauan: kali ini bergambar nanas mengenakan kacamata hitam. Karena, seperti yang Barnaby yakini dengan sepenuh hati, keberuntungan mungkin datang karena kesalahan, tetapi mempertahankannya membutuhkan strategi kaus kaki yang tepat. Pak Henderson, sementara itu, sedang mempertimbangkan untuk memasang pagar listrik di sekitar jemurannya.
+
+---
+
+**Illustration:** "A dimly lit apartment laundry room at night. Barnaby Buttercup, a nervous-looking man in mismatched socks (one grey, one purple with dancing avocados), is clumsily trying to snag a sock (pineapples with sunglasses) hanging on a clothesline using a butterfly net. In the background, a grumpy-looking elderly man (Mr. Henderson) peers suspiciously from behind a washing machine, holding a pair of knitting needles like weapons. The scene should be slightly absurd and comically tense."

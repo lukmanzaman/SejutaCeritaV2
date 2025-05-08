@@ -1,0 +1,47 @@
+# Manekin Penyelamat Kota Mabuk Anggaran
+
+## Departemen Masalah Sepele yang Menggunung
+
+Di sudut kota yang lebih terkenal karena koleksi lubang jalannya daripada inovasi urbanistiknya, berdirilah Gedung Pelayanan Publik Terpadu (GPPT) Lower Fumbling. Gedung ini, sebuah monolit beton berwarna krem kusam yang seolah sengaja dirancang untuk menyerap kebahagiaan, menaungi berbagai departemen yang namanya terdengar seperti hasil rapat panitia yang kehabisan kopi. Salah satunya adalah Departemen Minor Inconveniences dan Unspecified Annoyances (DMiUA), sebuah entitas birokrasi yang tujuan utamanya tampak seperti mengkatalogisasi keluhan warga tentang kucing tetangga yang terlalu sering mengeong atau pola awan yang kurang simetris.
+
+Kepala Sub-Bagian Penanganan Keluhan Tak Terduga adalah Barnaby Button, seorang pria yang posturnya secara permanen membungkuk seolah sedang meminta maaf kepada gravitasi. Barnaby menghabiskan hari-harinya menavigasi labirin formulir rangkap tujuh dan memo internal yang ditulis dalam bahasa sandi birokrasi yang hanya dipahami oleh para pensiunan departemen tersebut. Namun belakangan ini, "Minor Inconveniences" di Lower Fumbling telah bermutasi menjadi sesuatu yang lebih... spesifik dan mengganggu.
+
+Semuanya dimulai dengan Fenomena Kotoran Merpati Tersinkronisasi. Setiap Selasa pukul 14:07 tepat, armada merpati kota akan melancarkan serangan udara terkoordinasi yang secara eksklusif menargetkan mobil-mobil berwarna merah. Lalu muncul Wabah Kaus Kaki Ganjil, di mana laci-laci di seluruh kota secara misterius hanya menyisakan kaus kaki sebelah kiri. Puncaknya adalah Sindrom Stapler Hilang Berkaitan Kecemasan Umum, di mana rasa was-was kolektif warga tampaknya berbanding lurus dengan hilangnya stapler dari meja-meja kantor.
+
+Lower Fumbling panik, atau setidaknya, sedikit lebih kesal dari biasanya. Para ahli didatangkan. Profesor Quentin Quibble, seorang psikolog merpati terkemuka (sebuah bidang yang, terus terang, mengejutkan banyak orang karena memang ada), menghabiskan berminggu-minggu mengamati pola terbang burung-burung itu, hanya untuk menyimpulkan bahwa mereka "mungkin hanya kurang kerjaan". Ahli teori kaus kaki (juga bidang yang mengejutkan) berspekulasi tentang vorteks dimensi mikro di mesin cuci. Para psikiater menyarankan terapi kelompok untuk mengatasi trauma kehilangan stapler. Semuanya sia-sia. Anggaran kota menipis secepat kesabaran Barnaby Button.
+
+## Unit Peningkatan Sipil yang Meragukan
+
+Di tengah keputusasaan yang mulai terasa seperti bagian dari deskripsi pekerjaannya, Barnaby menelusuri arsip DMiUA yang berdebu. Ia menemukan sebuah sub-seksi yang hampir terlupakan: Unit Pengelola Civic Enhancement Units (CEU). Catatan awal menyebut CEU sebagai "aset peningkatan estetika dan fungsionalitas lingkungan urban". Barnaby samar-samar ingat pernah melihat benda-benda ini – sosok-sosok kaku berpakaian seragam abu-abu yang kadang terlihat menyapu trotoar yang sudah bersih atau berdiri diam di sudut taman. Banyak yang mengira mereka adalah semacam instalasi seni modern yang gagal atau petugas kebersihan yang sangat, sangat berdedikasi pada satu titik spesifik.
+
+Kenyataannya jauh lebih aneh. CEU, ternyata, bukanlah manusia. Mereka adalah automaton, atau mungkin lebih tepat disebut… bot kehidupan nyata. Program mereka sederhana, repetitif, dan tampaknya sama sekali tidak berguna. Ada CEU-7, yang tugasnya setiap hari pukul 10:00 pagi adalah menyirami tanaman hias plastik di lobi GPPT. Ada CEU-12, yang diprogram untuk berdiri di dekat tangga yang tidak ada dan berkata, "Hati-hati melangkah," kepada siapa saja yang lewat. Ada CEU-3, yang tanpa henti memunguti puntung rokok imajiner dari area bebas rokok.
+
+Mereka adalah definisi berjalan dari Non-Player Character (NPC) – karakter dalam permainan yang ada hanya untuk mengisi dunia, dengan dialog terbatas dan loop perilaku yang ketat. Keberadaan mereka adalah misteri anggaran yang tak seorang pun di DMiUA berani pertanyakan, mungkin karena takut formulir yang harus diisi untuk mempertanyakannya.
+
+## Ketika Rutinitas Absurd Menjadi Solusi
+
+Suatu sore yang muram, ketika Barnaby sedang menatap nanar tumpukan formulir keluhan mobil merah, ia secara tidak sengaja melihat CEU-8 melakukan rutinitas hariannya: memoles kenop pintu perunggu di pintu masuk samping GPPT yang jarang digunakan. CEU-8 memoles kenop itu dengan gerakan memutar yang sama persis setiap tiga puluh menit, dari pukul 08:00 hingga 17:00. Di seberang jalan, seekor merpati yang tampak siap melancarkan serangan ke sebuah sedan merah tiba-tiba berbelok tajam dan terbang menjauh, terlihat bingung. Keesokan harinya, serangan merpati ke mobil merah berkurang drastis. Barnaby mengerutkan kening. Mungkinkah kilauan kenop pintu yang dipoles secara obsesif itu... mengganggu navigasi merpati? Itu konyol. Tapi tidak lebih konyol dari psikolog merpati.
+
+Penasaran, Barnaby mulai mengamati CEU lain. CEU-15, yang rutinitasnya adalah menyortir klip kertas bekas berdasarkan spektrum warna yang hanya bisa dilihat oleh anjing (menurut manualnya yang tidak jelas), beroperasi di ruang arsip bawah tanah. Anehnya, sejak CEU-15 dipindahkan ke sana dua minggu lalu karena dianggap "kurang estetik", laporan tentang kaus kaki ganjil mulai menurun. Barnaby bertanya-tanya apakah dengungan monoton dari mesin sortir klip kertas itu secara tidak sengaja menghasilkan frekuensi subsonik yang menstabilkan medan kuantum tekstil di laci-laci kota. Tentu saja tidak. Tapi kaus kaki mulai kembali berpasangan.
+
+Lalu ada CEU-7, penyiram tanaman plastik. Barnaby memperhatikan bahwa setiap kali CEU-7 melakukan ritual penyiramannya, orang-orang di lobi GPPT yang tadinya tampak cemas karena kehilangan stapler mereka, tiba-tiba terlihat lebih tenang. Mungkin melihat tindakan sia-sia yang dilakukan dengan begitu tekun memberikan semacam katarsis eksistensial? Atau mungkin airnya (yang sebenarnya tidak pernah keluar dari kaleng penyiram CEU-7) mengandung antidepresan tak terlihat? Apapun itu, tingkat kepanikan stapler menurun.
+
+## Operasi Jam Gila
+
+Masalah terbesar datang ketika Jam Menara Balai Kota Lower Fumbling, sebuah kebanggaan kota yang terkenal karena ketidakakuratannya yang konsisten, mulai berjalan mundur. Ini bukan hanya masalah ketidaknyamanan; para fisikawan (kali ini fisikawan betulan, bukan ahli teori kaus kaki) mulai bergumam cemas tentang paradoks temporal dan potensi seluruh kota terjebak dalam pengulangan hari Rabu yang sama selamanya. Kepanikan mencapai tingkat baru yang bahkan tidak bisa ditenangkan oleh CEU-7.
+
+Para ahli menyerah. Profesor Quibble menyalahkan medan magnet bumi yang sedang bad mood. Politisi saling menyalahkan. Barnaby Button, dengan keringat dingin mengalir di punggungnya, menatap diagram lokasi dan jadwal patroli CEU yang baru saja ia buat dengan putus asa. Ia melihat sebuah pola – atau lebih tepatnya, sebuah potensi pola.
+
+Sebuah ide gila, yang lahir dari keputusasaan dan terlalu banyak kopi instan kantor, terbentuk di benaknya. Bagaimana jika...?
+
+Ia mengeluarkan serangkaian perintah darurat melalui sistem manajemen CEU yang berdebu – sebuah proses yang melibatkan pengisian formulir rangkap sembilan dan otorisasi dari tiga kepala departemen berbeda yang sedang cuti. Perintahnya sederhana namun spesifik: Pukul 15:14 tepat, CEU-7 (penyiram tanaman plastik) harus berdiri di kaki Jam Menara. Pada saat yang sama, CEU-12 (penjaga tangga imajiner) harus tiba di lokasi yang sama dan mengucapkan frasa andalannya, "Hati-hati melangkah."
+
+Tidak ada yang tahu mengapa ini harus berhasil. Logika berteriak bahwa ini adalah tindakan orang gila. Tapi pada pukul 15:14, di bawah tatapan bingung segelintir warga dan para ahli yang sudah pasrah, skenario absurd itu terjadi. CEU-7 berdiri kaku, kaleng penyiram di tangan. CEU-12 mendekat, berhenti, dan dengan nada datar berkata, "Hati-hati melangkah."
+
+Untuk sesaat, tidak terjadi apa-apa. Lalu, dengan bunyi keriut yang keras dan protes mekanis, jarum jam raksasa di menara itu tersentak, berhenti, dan kemudian mulai bergerak maju lagi, meskipun masih dengan ketidakakuratan yang biasa. Krisis temporal (atau setidaknya krisis keterlambatan massal) telah dihindari.
+
+Barnaby Button mendapati dirinya secara tak terduga dipuji sebagai pahlawan, sang penyelamat Lower Fumbling. Wawancara, plakat penghargaan (yang ironisnya, tulisannya sedikit miring), bahkan kenaikan gaji kecil. Ia menerima semuanya dengan senyum bingung, sama sekali tidak mengerti bagaimana rutinitas tanpa makna dari automaton usang bisa menyelesaikan masalah yang membingungkan para jenius. Mungkin, pikirnya, alam semesta memang memiliki selera humor yang sangat, sangat aneh. Atau mungkin, kadang-kadang, solusi paling efektif untuk masalah rumit adalah sedikit pengulangan yang benar-benar tidak masuk akal. Sementara itu, para CEU kembali ke rutinitas mereka, menyirami plastik, menjaga tangga tak terlihat, dan memoles kenop pintu menuju ketidakjelasan, tanpa menyadari peran krusial mereka dalam menjaga kewarasan Lower Fumbling yang rapuh.
+
+---
+
+**Illustration:** "A frantic, slightly disheveled man in a cheap suit (Barnaby Button) gestures wildly at a diagram showing complex intersecting paths of several identical, grey-uniformed, blank-faced automatons (CEUs) around a malfunctioning, backward-running town clock tower, while pigeons wearing tiny hard hats look on sceptically from the rooftops of quaint, slightly dilapidated buildings."

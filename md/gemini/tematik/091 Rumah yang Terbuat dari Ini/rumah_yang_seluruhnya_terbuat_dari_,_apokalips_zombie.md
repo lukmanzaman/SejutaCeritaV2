@@ -1,0 +1,45 @@
+# Perihal Kediaman Beraroma Kaldu
+
+## Bab Satu: Di Mana Arsitektur Bertemu Pencernaan dan Sedikit Kiamat
+
+Di tengah kekacauan suburban yang baru saja naik level dari "kemacetan parah saat jam pulang kerja" menjadi "gerombolan mayat hidup lapar yang tampaknya tidak peduli aturan ganjil-genap", berdiri sebuah anomali arsitektural yang bahkan akan membuat arsitek paling avant-garde sekalipun mengernyitkan dahi sambil bergumam tentang serat dan kandungan natrium. Struktur ini adalah kediaman Budi Santoso, seorang pria yang dedikasinya pada efisiensi katalogisasi arsip hanya bisa disaingi oleh kecintaannya pada mie instan rasa kaldu ayam. Dan rumahnya, oh, rumahnya adalah monumen bagi kedua obsesi tersebut. Seluruhnya, dari pondasi hingga atap genteng (yang lebih mirip lipatan kardus yang disumpal kertas koran bekas), terbuat dari kardus bekas kemasan mie instan. Ribuan kardus, direkatkan dengan campuran lem kayu, selotip coklat murahan, dan harapan.
+
+Budi sendiri, saat ini, sedang duduk bersila di lantai kardusnya yang agak lembek, menghadap jendela yang terbuat dari plastik mika bekas sampul laporan tahunan kantornya. Di luar, Bu Ratih dari nomor 12 sedang dikejar oleh sesuatu yang dulunya adalah Pak Joko penjual siomay, yang kini menunjukkan minat yang jauh lebih besar pada otak manusia daripada saus kacang. Budi menghela napas. Bukan karena horor pemandangan itu, tapi karena persediaan mie instan rasa kari spesialnya mulai menipis. "Prioritas, Budi, prioritas," gumamnya pada koleksi bungkus bumbu kosong yang tertata rapi berdasarkan tanggal kedaluwarsa di rak kardus.
+
+Pembangunan rumah kardus ini dimulai jauh sebelum kata "zombie" menjadi bagian dari kosakata sehari-hari selain dalam film kelas B. Awalnya ini adalah proyek iseng, sebuah tesis visual tentang konsumerisme dan kerapuhan eksistensi urban, atau mungkin Budi hanya kehabisan ruang penyimpanan untuk koleksi kardusnya. Apapun alasannya, rumah itu berdiri sekarang, sebuah mercusuar berwarna kuning-merah-hijau (tergantung merek mie dominan di bagian dinding tersebut) di lautan kepanikan berwarna abu-abu pucat dan merah darah.
+
+## Interludium: Tentang Sifat Dasar Kardus dan Kehampaan Perut
+
+Seorang pengamat yang logis (jenis pengamat yang mungkin tidak akan bertahan lama dalam skenario ini) akan segera menunjukkan kelemahan fatal dari rumah berbahan dasar kardus di tengah apokalips zombie. Pertama, kardus tidak tahan air. Kedua, kardus mudah terbakar. Ketiga, dan ini yang paling relevan, kardus relatif mudah disobek, terutama oleh makhluk yang motivasi utamanya adalah menerobos penghalang apa pun antara mereka dan makanan berikutnya.
+
+Namun, logika, seperti halnya sabun cuci piring dan sinyal Wi-Fi yang stabil, tampaknya telah mengambil cuti panjang tanpa batas waktu. Zombie-zombie di kompleks Perumahan Griya Asri Permai III, Bekasi, ini tampaknya memiliki... keunikan. Mereka mengabaikan rumah Budi. Benar-benar mengabaikannya.
+
+Awalnya, Budi mengira ini karena rumahnya tidak terlihat cukup "rumah". Mungkin para zombie, dalam sisa-sisa kesadaran mereka yang membusuk, memiliki standar estetika tertentu. "Mungkin mereka lebih suka gaya minimalis Skandinavia," renung Budi, sambil menambal lubang di dinding dengan kardus rasa soto lamongan. Seekor zombie dengan seragam satpam compang-camping berjalan gontai melewati halaman Budi, melirik sekilas ke rumah kardus itu, lalu mengangkat bahu (atau setidaknya melakukan gerakan yang mirip mengangkat bahu sebelum lengannya copot) dan melanjutkan perjalanannya mencari mangsa yang lebih konvensional, seperti Pak RT yang malang sedang bersembunyi di balik pot bougenville raksasa.
+
+Keanehan ini memberikan Budi tingkat keamanan yang tidak terduga, memungkinkannya untuk fokus pada masalah yang lebih mendesak: bagaimana cara membuat variasi rasa dari stok mie rasa ayam bawang yang tersisa menggunakan hanya saus sambal sachet dan imajinasi.
+
+## Bab yang Mungkin Belum Final: Strategi MSG Melawan Gerombolan
+
+Hari-hari berlalu menjadi minggu. Suara erangan zombie menjadi latar belakang yang monoton, seperti dengung AC kantor yang rusak. Budi telah mengembangkan rutinitas: bangun, menghitung sisa mie, melakukan inspeksi integritas struktural rumah kardusnya, mencoba mengingat plot sinetron terakhir yang ditontonnya sebelum listrik padam, dan sesekali melambai pada zombie yang lewat (mereka tidak pernah membalas lambaiannya).
+
+Namun, kedamaian relatif ini pecah pada suatu Selasa sore yang gerah. Gerombolan zombie yang jauh lebih besar dari biasanya terlihat bergerak menyusuri jalan utama kompleks, tampaknya tertarik oleh sesuatu – mungkin suara generator tetangga sebelah yang akhirnya kehabisan bensin dengan letupan terakhir yang menyedihkan. Gerombolan ini tidak seperti zombie-zombie sebelumnya. Mereka tampak lebih terorganisir, lebih... lapar. Dan mereka bergerak lurus ke arah blok rumah Budi.
+
+Untuk pertama kalinya, Budi merasa lebih dari sekadar khawatir tentang variasi menu makan malamnya. Dia memeriksa persediaan lem super andalannya – sebuah produk obskur dari Taiwan yang diklaim bisa merekatkan "apa saja, termasuk harapan yang pupus" – dan mendapati botolnya hampir kosong. Selotip coklatnya juga tinggal beberapa gulung. Kepanikan mulai merayap, terasa dingin dan tidak enak seperti mie instan yang dibiarkan terlalu lama di mangkuk.
+
+Gerombolan itu semakin dekat. Budi bisa melihat detail mengerikan: mata kosong, rahang menganga, potongan baju yang tersangkut di gigi. Mereka mulai menyebar, mengelilingi rumah-rumah lain. Beberapa mulai menggedor pintu dan jendela rumah tetangga dengan antusiasme mengerikan.
+
+Dalam keputusasaannya, mata Budi tertuju pada tumpukan terakhir kardus mie instan yang belum dia gunakan – sebuah edisi khusus rasa "Soto Banjar Limau Kuit Super Premium dengan Lapisan Foil Pelindung Aroma". Dia selalu menyimpannya untuk 'acara spesial', meskipun dia tidak pernah yakin acara spesial apa yang cukup layak untuk mie instan berlapis foil.
+
+"Tidak ada waktu lagi," desis Budi. Dengan energi yang lahir dari kepanikan murni, dia mulai merobek kardus-kardus premium itu dan, menggunakan sisa-sisa lem supernya, menempelkannya di bagian luar dinding rumahnya yang menghadap gerombolan. Sisi mengkilapnya menghadap keluar. Rumah kardusnya kini berkilauan aneh di bawah sinar matahari sore yang redup.
+
+Dan kemudian sesuatu yang luar biasa terjadi. Zombie-zombie yang paling dekat dengan rumah Budi berhenti. Mereka mengerang, tapi kali ini terdengar lebih seperti keluhan daripada ancaman. Beberapa dari mereka bahkan mundur selangkah, menggosok-gosok pelipis mereka yang membusuk seolah-olah pusing. Pemimpin gerombolan (seekor zombie besar yang dulunya mungkin akuntan pajak, dilihat dari sisa dasinya) tampak bingung. Ia mencoba mendorong zombie di depannya maju, tapi mereka menolak, merengek seperti anak kecil yang disuruh makan sayur.
+
+Perlahan, gerombolan itu mulai bergeser, mengalir mengelilingi rumah Budi seolah-olah itu adalah batu besar yang licin di tengah sungai. Mereka benar-benar menghindarinya.
+
+Budi terduduk lemas di lantai kardusnya, napasnya terengah-engah. Dia menatap dinding berlapis foil yang berkilauan. Bukan karena rumahnya tidak terlihat seperti rumah. Bukan karena zombie punya selera seni. Ternyata, ada penjelasan yang jauh lebih absurd dan berhubungan dengan bumbu.
+
+Narator cerita ini, yang baru saja selesai membaca brosur promosi mie instan edisi khusus tersebut (ditemukan terselip di antara tumpukan arsip Budi), dapat mengkonfirmasi: lapisan foil itu, yang dirancang untuk "mengunci kesegaran aroma limau kuit", secara tidak sengaja juga memancarkan frekuensi ultrasonik yang sangat tinggi ketika terkena sinar matahari langsung. Frekuensi ini, meskipun tidak terdengar oleh manusia, ternyata sangat mengganggu sistem saraf primitif para zombie, menyebabkan disorientasi akut dan keinginan kuat untuk berada sejauh mungkin dari sumber suara tersebut. Atau mungkin itu hanya karena konsentrasi MSG yang merembes dari ribuan kardus akhirnya mencapai tingkat toksik bahkan untuk mayat hidup. Siapa yang tahu pasti? Yang jelas, Budi Santoso selamat, terlindungi oleh benteng kardus dan keajaiban teknologi pengawetan rasa. Dia duduk di sana, dikelilingi aroma samar kaldu ayam dan lapisan foil yang berkilauan, merenungkan ironi bahwa kunci keselamatannya bukanlah bunker beton atau senjata api, melainkan edisi terbatas mie instan. Mungkin besok dia akan mencoba membangun pagar dari bungkus bumbunya.
+
+---
+
+**Illustration:** "A slightly bewildered man wearing an office shirt sits inside a house crudely constructed entirely from brightly colored instant noodle cardboard boxes, some sections shimmering with aluminum foil. Outside, a horde of comical-looking zombies in various states of decay are actively avoiding the cardboard house, looking confused and dizzy, while one zombie in a tattered security guard uniform scratches its head near a sign that reads 'Perumahan Griya Asri Permai III'. The overall tone should be absurdly cheerful despite the zombie apocalypse."

@@ -1,0 +1,47 @@
+# Pemutar Nasib Semi-Otomatis Barnaby
+
+## Departemen yang Seharusnya Tidak Ada
+
+Di sudut paling terlupakan dari gedung pemerintahan yang sudah sangat terlupakan, terjepit di antara gudang penyimpanan formulir usang dan toilet yang keran airnya memiliki kebiasaan unik menyanyikan lagu mars minor setiap jam ganjil, berdirilah Departemen Penyesuaian Statistik Minor (DPSM). Ini adalah departemen yang tugas utamanya, sejauh yang bisa dipahami oleh siapa pun (termasuk pegawainya sendiri), adalah memastikan bahwa statistik-statistik kecil dan remeh dalam kehidupan sehari-hari tidak terlalu menyimpang dari rata-rata yang dapat diterima secara sosial. Hal-hal seperti berapa kali rata-rata orang salah menaruh kunci dalam seminggu, persentase kemungkinan menemukan pasangan kaus kaki yang identik setelah dicuci, atau frekuensi optimal untuk menyiram tanaman hias agar ia mati dengan kecepatan yang tidak terlalu mencolok.
+
+Barnaby Puddlewick adalah salah satu roda penggerak—atau mungkin lebih tepatnya, sekrup kecil yang sedikit longgar—di mesin birokrasi DPSM. Pekerjaannya melibatkan grafik batang, diagram lingkaran, dan spreadsheet yang begitu rumit sehingga bisa membuat superkomputer menangis. Masalahnya, kehidupan pribadi Barnaby sendiri adalah sebuah anomali statistik yang mengerikan. Kuncinya selalu hilang tepat lima menit sebelum dia harus berangkat. Tanaman hiasnya, bernama Reginald (diambil dari nama pamannya yang eksentrik), terlihat lebih lesu daripada filsuf eksistensialis di Senin pagi. Dan perang dinginnya dengan tetangga sebelah, Nyonya Periwinkle, mengenai batas wilayah tempat sampah telah mencapai tingkat ketegangan diplomatik yang biasanya hanya terlihat di antara negara-negara adidaya yang bersenjatakan nuklir (dan tempat sampah).
+
+Singkatnya, hidup Barnaby adalah serangkaian masalah kecil yang menumpuk menjadi satu gundukan besar ketidaknyamanan yang mengancam untuk longsor kapan saja.
+
+## Kedatangan Arbitrator Probabilitas
+
+Suatu Selasa pagi yang basah dan muram, sebuah paket tiba di meja Barnaby. Bentuknya aneh, dibungkus kertas cokelat kusam, dan mengeluarkan dengungan rendah yang membuat gigi gerahamnya bergetar. Pengirimnya adalah Paman Reginald Puddlewick, seorang pria yang menghabiskan sebagian besar hidupnya mencoba membuktikan teori bahwa alam semesta sebenarnya dijalankan oleh serangkaian kebetulan yang diatur oleh panitia antar-dimensi yang sangat tidak kompeten.
+
+Di dalam paket itu terdapat sebuah perangkat yang tampak seperti persilangan aneh antara roda keberuntungan di pasar malam, panel kontrol pesawat ruang angkasa era 70-an, dan pemanggang roti. Namanya, menurut plakat logam kecil yang terpasang miring, adalah "Arbitrator Probabilitas Portabel Mk. II". Disertai pula sebuah buku manual setebal batu bata, dengan judul Prinsip Dasar Manipulasi Kausalitas Mikro dan Panduan Pemecahan Masalah Sehari-hari Menggunakan Resonansi Ketidakpedulian Kuantum. Barnaby membukanya secara acak dan menemukan bab berjudul: "Mengapa Memilih Antara Teh atau Kopi adalah Keputusan yang Secara Fundamental Merusak Struktur Realitas (dan Bagaimana Arbitrator Dapat Membantu)". Dia menutupnya kembali dengan cepat.
+
+Awalnya, Barnaby menganggapnya sebagai lelucon rumit lainnya dari pamannya. Tapi hari itu, saat dia dihadapkan pada dilema sarapan yang krusial—selai stroberi atau selai kacang?—sesuatu dalam dirinya menyerah. Dengan putus asa, dia meletakkan Arbitrator di meja dapur, menarik tuas berkarat di sampingnya, dan memutar roda.
+
+Roda berputar dengan suara decitan yang menyakitkan, lampu-lampu kecil berkedip acak, dan akhirnya berhenti di sebuah simbol yang tampak seperti mangkuk sereal dengan tanda tanya di atasnya. "Mangkuk sereal?" gumam Barnaby. Dia tidak punya sereal. Tapi instruksi di bawah simbol itu berbunyi: "Opsi Default Universal: Pertimbangkan alternatif yang tidak terpikirkan." Barnaby menghela napas, membuka kulkas, dan menemukan sisa puding nasi semalam. Anehnya, itu terasa pas. Masalah selai terpecahkan, meskipun dengan cara yang membingungkan.
+
+## Serangkaian Solusi Statistik yang Aneh
+
+Didorong oleh kesuksesan (atau kebetulan?) yang aneh ini, Barnaby mulai menggunakan Arbitrator untuk masalah-masalah lainnya.
+
+**Masalah Kunci Hilang:** Keesokan paginya, kuncinya lenyap lagi. Panik, Barnaby memutar roda. Hasilnya: simbol jas hujan dengan panah menunjuk ke saku. "Tapi sekarang musim panas," protes Barnaby pada mesin itu. Namun, dia teringat jas hujan tua yang tergantung di belakang pintu gudang. Dan benar saja, di sakunya, tergeletak kunci mobilnya. Barnaby tidak ingat pernah memasukkannya ke sana. Arbitrator hanya berdengung puas.
+
+**Masalah Tanaman Sekarat (Reginald II):** Tanaman Reginald tampak semakin menyedihkan. Barnaby memutar roda. Simbol yang muncul adalah not musik dengan tanda seru. Instruksinya: "Stimulasi Auditorial Tak Terduga: Nyanyikan lagu daerah dari provinsi yang paling tidak Anda sukai." Barnaby, dengan enggan, menyanyikan lagu mars Kabupaten Blora (dia punya pengalaman buruk di sana saat liburan). Reginald si tanaman tidak menunjukkan perubahan, tapi Barnaby merasa sedikit lebih lega. Anehnya, beberapa hari kemudian, Reginald tampak lebih segar. Barnaby kemudian membaca artikel online bahwa getaran suara frekuensi rendah tertentu bisa mengusir tungau debu mikroskopis yang memakan akar. Kebetulan? Arbitrator hanya berkedip-kedip misterius.
+
+**Masalah Perang Tempat Sampah:** Konflik dengan Nyonya Periwinkle mencapai puncaknya ketika tempat sampah Barnaby ditemukan terguling dengan tutup terbuka, isinya berserakan. Dengan gemetar karena marah dan putus asa, Barnaby memutar roda. Simbolnya: dua tempat sampah saling bertukar posisi. Instruksinya: "Redistribusi Aset Sanitasi Strategis: Lakukan pertukaran bilateral di bawah naungan kegelapan." Malam itu, dengan hati berdebar, Barnaby menukar tempat sampahnya dengan milik Nyonya Periwinkle. Keesokan harinya, Nyonya Periwinkle menyapanya dengan senyum lebar, memuji "tempat sampah baru yang lebih kokoh" (yang sebenarnya milik Barnaby). Rupanya, tempat sampah Nyonya Periwinkle yang lama (yang sekarang dimiliki Barnaby) sudah retak dan dia terlalu malu untuk mengakuinya. Masalah selesai.
+
+## Klimaks Ketidakpastian dan Mode Sinkronisitas
+
+Masalah terbesar datang dalam bentuk presentasi penting tentang "Fluktuasi Tahunan dalam Kehilangan Kaus Kaki Sebelah Kiri di Perkotaan". Barnaby benar-benar tidak siap. Datanya berantakan, grafiknya miring, dan kesimpulannya lebih membingungkan daripada instruksi manual Arbitrator. Malam sebelum presentasi, dengan keringat dingin membasahi dahinya, Barnaby memutar roda sebagai upaya terakhir.
+
+Kali ini, roda berputar lebih cepat, lebih liar, mengeluarkan percikan api kecil. Ketika berhenti, jarumnya tidak menunjuk ke simbol mana pun yang ada di manual. Sebaliknya, ia menunjuk pada sebuah tombol kecil berwarna merah yang selama ini tidak pernah Barnaby perhatikan, berlabel "Aktifkan Mode Sinkronisitas Acak". Tidak ada instruksi. Hanya tombol itu. Dengan perasaan campur aduk antara kiamat dan keingintahuan, Barnaby menekannya.
+
+Tidak ada ledakan. Tidak ada kilatan cahaya. Hanya keheningan. Arbitrator itu tampak mati. Barnaby merasa tertipu sekaligus lega. Dia tidur dengan gelisah malam itu.
+
+Pagi harinya adalah rangkaian kekacauan yang teratur. Lift kantor rusak, memaksa semua orang naik tangga (memberi Barnaby waktu ekstra 15 menit). Lalu, terjadi kemacetan lalu lintas terburuk dalam sejarah kota karena seekor angsa memutuskan untuk menetaskan telurnya di tengah persimpangan utama (menunda kedatangan bos Barnaby selama satu jam). Ketika rapat akhirnya dimulai, suasana sudah berubah total. Berita pagi itu didominasi oleh penemuan sensasional seorang fisikawan amatir tentang lubang hitam mikro yang secara selektif menyedot kaus kaki sebelah kiri dari mesin cuci di seluruh dunia. Topik presentasi Barnaby mendadak menjadi sangat relevan, tetapi juga sudah basi. Bosnya hanya melambai ke arah Barnaby, "Ah, Puddlewick, bagus datamu mengkonfirmasi teori Dr. Quibble. Kerja bagus. Berikutnya..."
+
+Barnaby tidak melakukan apa-apa. Dia hanya duduk di sana, mulutnya sedikit terbuka. Mode Sinkronisitas Acak tidak memberinya solusi; ia mengatur ulang alam semesta di sekitarnya agar masalahnya menjadi tidak relevan.
+
+Sejak hari itu, Barnaby memandang Arbitrator Probabilitas Portabel Mk. II dengan campuran rasa hormat dan ketakutan. Ia tidak lagi mencoba memahami cara kerjanya. Ia hanya menerimanya sebagai bagian dari kekacauan statistik yang indah dan absurd dalam hidupnya. Saat cerita ini berakhir, Barnaby sedang berdiri di depan Arbitrator, mencoba memutuskan antara memesan piza atau memasak mi instan. Roda berputar, dan berhenti pada simbol baru: seekor kucing yang sedang tidur di atas tumpukan buku filsafat. Instruksinya? "Delegasikan Keputusan pada Entitas yang Lebih Bijaksana. Atau Tidur Siang Saja." Barnaby memutuskan untuk tidur siang. Itu tampak seperti solusi yang paling masuk akal secara statistik.
+
+---
+
+**Illustration:** "A whimsically designed 'Portable Probability Arbitrator Mk. II' device, looking like a retro spaceship control panel mixed with a rusty Wheel of Fortune, sitting on a cluttered office desk. The wheel is stopped on a strange symbol depicting two trash cans swapping places under a crescent moon. Next to it, a nervous-looking man in a slightly-too-small suit (Barnaby Puddlewick) stares at it with wide-eyed bewilderment, while a nearby potted plant droops dramatically."

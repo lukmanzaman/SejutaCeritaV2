@@ -1,0 +1,45 @@
+# Bonusnya Agak Lain
+
+## Pembelian yang Mengubah Segalanya (Mungkin Tidak Secara Positif)
+
+Bambang Irawan adalah tipe pria yang percaya bahwa puncak kebahagiaan manusia dapat ditemukan di bagian "Diskon Kilat" sebuah toko online bernama SemuaAdaTapiAneh.com. Situs ini, sesuai namanya, menjual segalanya mulai dari kaos kaki berpola alpaka menari hingga perangkat anti-gravitasi untuk hamster (dengan catatan kaki sepanjang tiga halaman tentang kemungkinan efek samping pada kelangsungan ruang-waktu). Suatu Selasa malam yang membosankan, didorong oleh kombinasi mematikan antara gaji yang baru masuk dan iklan bertarget yang entah bagaimana tahu persis kelemahan psikologisnya, Bambang membeli sebuah "Pengupas Kentang Berteknologi Kuantum". Deskripsinya menjanjikan pengupasan kentang pada level sub-atomik, yang menurut Bambang terdengar sangat efisien, meskipun dia tidak yakin apa artinya atau mengapa kentang perlu dikupas sedemikian rupa.
+
+Namun, bukan pengupas kentang itu yang menjadi fokus cerita ini (meskipun, sebagai catatan, benda itu ternyata hanya pengupas biasa dengan lampu LED biru yang berkedip-kedip secara sporadis). Yang lebih penting adalah "Bonus Pembelian Kejutan!" yang menyertainya. Sebuah kotak kecil tambahan tiba bersama paket utama, terbungkus kertas kado bergambar kucing tersenyum yang matanya seolah mengikuti Anda ke mana-mana. Di dalamnya, tergeletak sebuah patung kecil. Patung itu menggambarkan sesosok makhluk gemuk, mirip gnome kebun yang terlalu banyak makan kue, sedang duduk di atas jamur sambil memegang tanda bertuliskan "Semoga Beruntung!". Patung itu terbuat dari bahan yang aneh, terasa dingin dan sedikit lengket, seperti keju tua yang dibiarkan di suhu ruangan terlalu lama. Sebuah kartu kecil menyertainya, dengan tulisan cetak super kecil: "Patung Taman Keberuntungan Miniatur™ - Membawa keberuntungan dengan cara yang tak terduga. Keberuntungan bersifat relatif. Efek samping mungkin berlaku. SemuaAdaTapiAneh.com tidak bertanggung jawab atas konsekuensi keberuntungan yang tidak diinginkan, termasuk namun tidak terbatas pada invasi alien skala kecil, anomali cuaca lokal, atau tetangga yang tiba-tiba memutuskan untuk belajar bermain bagpipe pada jam 3 pagi."
+
+Bambang, yang menganggap peringatan itu hanyalah humor pemasaran yang aneh (sebuah asumsi yang sangat keliru), meletakkan patung itu di meja kerjanya, di antara tumpukan kertas dan mug kopi bernoda.
+
+## Rentetan Keberuntungan yang Meresahkan
+
+Keberuntungan mulai datang, memang, dengan cara yang "tak terduga". Keesokan harinya, Bambang bangun kesiangan dan yakin akan terlambat masuk kantor. Namun, saat ia panik mencari kunci mobilnya (yang entah kenapa ada di dalam kulkas, di sebelah karton susu), ia menerima pesan bahwa kantor diliburkan karena ada kebocoran gas misterius di gedung sebelah. "Wah, beruntung!" pikir Bambang, sambil mengabaikan sedikit rasa bersalah karena membayangkan rekan-rekannya mungkin sedang menghirup uap berbahaya.
+
+Beberapa hari kemudian, saat sedang mengantri kopi, mesin kasir tiba-tiba rusak tepat sebelum giliran Bambang. Barista yang kebingungan, untuk menenangkan pelanggan yang mulai gelisah, memberikan kopi gratis kepada semua orang yang sudah mengantri. "Luar biasa beruntung!" gumam Bambang, sambil menyeruput latte gratisnya dan berusaha tidak memperhatikan tatapan kesal dari orang-orang di belakangnya.
+
+Minggu berikutnya, Bambang hampir ditabrak sepeda motor saat menyeberang jalan. Namun, pada detik terakhir, sebuah truk es krim yang melaju kencang berbelok tajam dan malah menabrak sepeda motor itu. Pengendara motor (yang untungnya hanya lecet-lecet) ternyata adalah penagih utang yang sudah seminggu ini meneror Bambang. "Ini... ini benar-benar keberuntungan!" seru Bambang, sambil buru-buru menjauh dari lokasi kejadian sebelum polisi datang dan menanyakan mengapa ia tersenyum begitu lebar di dekat kecelakaan.
+
+Namun, ada pola yang mulai muncul, pola yang agak meresahkan. Setiap "keberuntungan" Bambang tampaknya selalu dibarengi dengan kesialan orang lain. Kantor libur karena kebocoran gas. Kopi gratis karena mesin kasir rusak. Selamat dari tabrakan karena orang lain yang tertabrak. Bambang mulai melirik patung gnome gemuk di mejanya dengan curiga. Makhluk itu seolah balas menatapnya, senyum bekunya tampak sedikit lebih lebar dari sebelumnya. Dia mencoba meyakinkan dirinya sendiri bahwa ini semua hanya kebetulan. Mungkin dia hanya sedang stres karena pekerjaan, atau mungkin kurang tidur. Teman-temannya pun berkata demikian. "Kau terlalu banyak berpikir, Bam," kata Rudi, sahabatnya. "Nikmati saja keberuntunganmu selagi ada. Siapa tahu besok kau tertimpa piano jatuh." (Sebuah komentar yang membuat Bambang merasa sangat tidak nyaman).
+
+## Instruksi Kecil dengan Implikasi Besar
+
+Suatu malam, didorong oleh perasaan tidak enak yang semakin menjadi, Bambang mengambil kembali kartu kecil yang datang bersama patung itu. Tulisan cetaknya memang sangat kecil. Dia memerlukan kaca pembesar yang dia beli dari SemuaAdaTapiAneh.com (dengan bonus sisir kutu ultrasonik yang tidak pernah dia gunakan) untuk membacanya dengan jelas. Di bagian paling bawah kartu, di bawah peringatan tentang alien dan bagpipe, ada satu kalimat lagi, dicetak dengan font yang lebih kecil lagi, seolah-olah sengaja disembunyikan:
+
+"Energi keberuntungan dihasilkan dari gradien ketidakberuntungan di sekitarnya. Semakin besar ketidakberuntungan yang terjadi, semakin terkonsentrasi keberuntungan yang diterima pemilik. Untuk hasil optimal, tempatkan di area dengan potensi kesialan tinggi."
+
+Jantung Bambang serasa jatuh ke perutnya. Jadi, patung itu bukan sekadar membawa keberuntungan, tapi memanen kesialan orang lain untuk memberikannya pada pemiliknya. Itu adalah parasit keberuntungan, sebuah artefak kapitalisme mistis yang mengerikan. Senyum beku si gnome kini tampak jahat. Bambang merasa mual. Berapa banyak kesialan kecil (atau besar?) yang telah dia sebabkan secara tidak langsung hanya demi secangkir kopi gratis atau lolos dari kemacetan?
+
+## Operasi Pengembalian yang Mustahil
+
+Bambang memutuskan patung itu harus pergi. Dia mencoba membuangnya ke tempat sampah, tetapi keesokan paginya, patung itu sudah kembali duduk manis di meja kerjanya, entah bagaimana caranya. Dia mencoba menguburnya di taman belakang, tetapi seekor anjing liar menggali dan membawanya kembali ke depan pintu rumahnya, sambil mengibas-ngibaskan ekor seolah baru saja melakukan perbuatan baik.
+
+Putus asa, Bambang mencoba mengembalikan patung itu ke SemuaAdaTapiAneh.com. Dia membuka situs web mereka, mencari bagian "Pengembalian & Keluhan". Prosesnya ternyata dirancang dengan tingkat kerumitan yang hanya bisa disaingi oleh birokrasi antarplanet. Formulir pengembaliannya terdiri dari 74 halaman pertanyaan, termasuk esai tentang "Pengalaman Emosional Anda dengan Produk Kami" dan tes psikologi singkat untuk menentukan apakah keluhan Anda "valid secara kosmik". Setelah menghabiskan tiga jam mengisi formulir (dan mempertanyakan kewarasannya sendiri), dia menekan tombol "Kirim". Situs web itu menampilkan pesan: "Terima kasih atas masukan Anda. Karena volume keluhan yang tinggi terkait entitas parasit keberuntungan, waktu respons kami saat ini diperkirakan antara 6 hingga 8 siklus galaksi. Sementara itu, nikmatilah diskon 10% untuk pembelian berikutnya!"
+
+Bambang menatap layar dengan nanar. Dia terjebak dengan gnome pemakan kesialan itu.
+
+Namun, tiba-tiba sebuah ide gila muncul di benaknya. Ide yang sangat cocok dengan logika absurd dari mana patung itu berasal. Dia membuka halaman produk "Pengupas Kentang Berteknologi Kuantum" di SemuaAdaTapiAneh.com, tempat dia pertama kali mendapatkan bonus terkutuk itu. Dia membuka bagian ulasan pelanggan.
+
+Dengan jari gemetar, dia mengetik ulasan bintang lima: "Pengupas kentang yang luar biasa! Sangat efisien! Dan bonusnya? LUAR BIASA! Saya sangat menyukai Patung Taman Keberuntungan Miniatur™ ini sehingga saya ingin membagikan kebahagiaan ini. Sebagai bentuk terima kasih, saya akan mengirimkan patung bonus saya secara GRATIS kepada pemberi ulasan 'membantu' pertama di bawah ini! Semoga beruntung!"
+
+Dia menekan "Kirim Ulasan", lalu dengan hati-hati membungkus kembali patung gnome itu. Dia tidak tahu apakah rencananya akan berhasil, tetapi ini adalah satu-satunya cara yang terpikir olehnya untuk meneruskan "keberuntungan" itu. Mungkin ini tidak etis, tapi hei, seperti yang tertulis di kartu itu, keberuntungan bersifat relatif. Dan saat ini, Bambang merasa sangat, sangat beruntung jika bisa menyingkirkan benda itu.
+
+---
+
+**Illustration:** "A nervous man, Bambang, frantically trying to stuff a creepy-looking garden gnome statue (fat, holding a 'Good Luck!' sign with a sinister grin) into a ridiculously small online shopping return box from 'SemuaAdaTapiAneh.com'. The box has overly complex return instructions printed on it. In the background, subtle hints of chaos caused by the gnome's 'luck' - a cat tangled in blinds, a flickering lightbulb, a neighbor shaking a fist outside the window."

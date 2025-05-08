@@ -1,0 +1,41 @@
+# Fatwa Fauna Departemen Absurditas
+
+## Ketika Pemerintah Mulai Mendengarkan Binatang (Secara Literal)
+
+Semua bermula pada hari Selasa yang biasa-biasa saja, hari yang biasanya hanya diisi dengan keluhan tentang harga cabai dan pertanyaan mengapa kaus kaki selalu hilang sebelah di mesin cuci. Namun, Selasa ini berbeda. Selasa ini, Pemerintah Megalopolis Kacau Balau, melalui Departemen Harmonisasi Kehidupan Urban dan Fauna Liar (sebuah departemen yang keberadaannya baru disadari 98% populasi hari itu), mengeluarkan Dekrit Nomor 7G/HKUFL/XII/SKMDR. Dekrit ini, yang dicetak pada kertas berwarna kuning pucat yang mengingatkan orang pada surat tilang atau tagihan pajak yang terlupakan, berisi satu aturan sederhana namun membingungkan: setiap warga negara diwajibkan untuk memilih satu suara atau satu jejak hewan lokal untuk dipuja setiap hari selama minimal lima belas menit.
+
+Alasan di balik dekrit ini sama buramnya dengan air di selokan utama kota setelah hujan deras. Ada yang bilang ini adalah hasil lobi kuat dari Asosiasi Produsen Rekaman Suara Alam Liar (yang anggotanya hanya tiga orang dan seekor beo yang bisa menirukan suara alarm mobil). Ada juga teori konspirasi yang melibatkan alien kadal yang menyamar sebagai birokrat, yang percaya bahwa pemujaan suara kodok bisa membuka portal ke dimensi kebahagiaan (atau setidaknya diskon pajak properti). Versi resmi, yang tertulis dalam lampiran dekrit setebal 48 halaman (termasuk 12 halaman grafik pai yang tidak relevan), menyatakan bahwa ini adalah upaya meningkatkan "Resonansi Spiritual Warga dengan Ekosistem Lokal" berdasarkan studi yang sangat meragukan yang melibatkan seekor hamster dan alat pendeteksi kebohongan.
+
+## Kebingungan di Desa Suka Mundur
+
+Di Desa Suka Mundur, sebuah pemukiman di pinggiran Megalopolis yang terkenal karena warganya lebih sering berjalan mundur saat bingung (sebuah kebiasaan yang membuat sensus penduduk menjadi tantangan tersendiri), dekrit ini disambut dengan tingkat kebingungan yang memecahkan rekor sebelumnya (yang terjadi ketika pemerintah mewajibkan semua ayam memakai helm SNI).
+
+Barnabas "Barni" Sastroatmojo, seorang pria paruh baya yang hidupnya didedikasikan untuk mengarsip dokumen-dokumen yang kemungkinan besar tidak akan pernah dibaca siapa pun di Sub-Bagian Pengelolaan Kertas Bekas Kantor Kelurahan, menatap dekrit itu dengan ekspresi yang sama seperti saat dia menyadari telah memasukkan garam ke dalam kopinya. "Memuja... suara hewan?" gumamnya pada tumpukan map di mejanya, yang tampaknya tidak memberikan jawaban.
+
+Masalah utama Barni adalah pilihan. Apartemennya yang sempit, terletak di lantai lima sebuah bangunan yang arsiteknya jelas memiliki dendam pribadi terhadap garis lurus, hampir steril dari kehidupan liar. Kecuali, tentu saja, keluarga tikus got yang sesekali mengadakan konvensi tahunan di balik dinding dapurnya dan koloni kecoa yang tampaknya memiliki akses VIP ke setiap sudut ruangan. Pilihan Barni terbatas pada decit samar tikus atau derap langkah kaki kecoa yang nyaris tak terdengar. Keduanya terasa kurang... agung.
+
+Tetangganya, Agnes Puspitasari, seorang wanita dengan antusiasme yang berbanding terbalik dengan pemahamannya tentang dunia, menyikapi dekrit ini dengan semangat olimpiade. "Ini kesempatan emas, Barni!" serunya dari balkon sebelah, sambil mengarahkan ponselnya ke langit-langit. "Aku sedang mencoba merekam suara cicak kawin! Katanya membawa keberuntungan, atau mungkin hanya lebih banyak cicak."
+
+Agnes sudah mencoba memuja kicauan burung gereja dari aplikasi ponsel (burung gereja asli sudah lama pindah ke kompleks perumahan mewah di seberang jalan tol), dengungan nyamuk (yang berakhir dengan tamparan di pipinya sendiri), dan bahkan suara misterius dari kulkasnya yang dia yakini sebagai "nyanyian roh lemari es".
+
+Sementara itu, Pak Lurah Prawiro Sudarmo, seorang pria yang lebih nyaman berurusan dengan sengketa batas tanah daripada fatwa fauna, merasa tertekan untuk memberi contoh. Beliau memutuskan untuk memuja jejak kaki Mochi, kucing liar legendaris desa yang konon bisa membuka kaleng sarden dengan tatapan matanya. Pak Lurah dengan hati-hati membuat adukan semen kecil di depan kantor kelurahan, berharap Mochi akan lewat dan meninggalkan jejak kakinya yang ikonik. Sayangnya, yang lewat pertama adalah Pak Bejo, tukang pos, yang tanpa sengaja menginjak semen itu dengan sepatu botnya, meninggalkan jejak yang lebih mirip peta Pulau Sulawesi daripada tapak kaki kucing. Pak Lurah, dalam keputusasaan birokratis, memutuskan untuk memuja jejak sepatu bot Pak Bejo saja, dengan alasan bahwa tukang pos secara teknis adalah "hewan sosial" yang mengantarkan surat seperti burung merpati.
+
+## Inspeksi Kekhusyukan dan Pasar Gelap Tapak Kaki
+
+Keadaan menjadi semakin absurd dengan kedatangan Inspektur Pemujaan Fauna (IPF), petugas berseragam khaki dengan alat pengukur desibel dan kaca pembesar, yang bertugas memastikan warga menjalankan kewajiban spiritual mereka dengan tingkat kekhusyukan yang memadai. Mereka berkeliling dari rumah ke rumah, mendengarkan rekaman suara kentut semut dengan saksama atau mengukur kedalaman jejak kaki siput di pot bunga.
+
+Hal ini memicu munculnya pasar gelap. Di lorong-lorong belakang, orang bisa membeli rekaman digital berkualitas tinggi suara jangkrik menguap (Rp 50.000), cetakan plester tapak kaki musang langka (Rp 150.000, keaslian diragukan), atau bahkan sehelai bulu ayam ketawa asli (harga nego). Barni, dalam keputusasaannya, terpaksa membeli rekaman "Suara Misterius dari Lubang Tikus Vol. 3" dari seorang pria mencurigakan yang juga menawarkan garansi anti-kecoa selama seminggu.
+
+Suatu pagi, seorang IPF mendatangi apartemen Barni. Dengan wajah serius, dia memasang headphone dan mendengarkan rekaman suara tikus yang dibeli Barni. "Hmm," gumam sang inspektur, "Desibelnya cukup, tapi... saya tidak merasakan adanya 'koneksi jiwa'. Anda kurang khusyuk, Pak Sastroatmojo. Denda awal Rp 200.000 atau Anda harus mengikuti kelas meditasi bersama marmut selama akhir pekan."
+
+## Penemuan di Sarang Birokrasi
+
+Terhina oleh prospek meditasi bersama marmut, Barni memutuskan cukup sudah. Dengan keberanian yang biasanya hanya dia kerahkan saat mencari remote TV yang hilang, dia menyelinap ke gedung Departemen Harmonisasi Kehidupan Urban dan Fauna Liar. Anehnya, gedung itu sepi. Rupanya, sebagian besar staf sedang mengikuti "Lokakarya Komunikasi Antarspesies" di kebun binatang kota.
+
+Barni berhasil menemukan kantor Dr. Bambang Widjojo, Kepala Sub-Direktorat Harmonisasi Fauna Urban, yang diyakini sebagai otak di balik dekrit gila ini. Di atas meja Dr. Bambang, di antara tumpukan formulir dan sebuah mug dengan tulisan "Saya Suka Capung", Barni menemukan dokumen asli yang menjadi dasar dekrit tersebut. Itu bukan studi mendalam tentang resonansi spiritual. Itu adalah grafik sederhana yang menunjukkan peningkatan populasi capung di taman kota, yang oleh Dr. Bambang, dalam ketergesaannya untuk membuat presentasi PowerPoint yang mengesankan, telah diberi label "Indikator Kebutuhan Mendesak Warga Akan Koneksi Fauna". Rupanya, Dr. Bambang salah membaca "peningkatan populasi capung" sebagai "peningkatan kebutuhan pemujaan capung" dan, karena capung sulit ditemukan, dia memperluasnya ke semua hewan.
+
+Seminggu kemudian, Dekrit 7G dicabut diam-diam tanpa penjelasan. Sebagai gantinya, pemerintah meluncurkan program "Rabu Ceria Bersama Cacing Tanah", yang mewajibkan warga menyapa minimal lima cacing setiap Rabu pagi. Barni kembali ke rutinitas arsipnya, meskipun sekarang dia sedikit lebih waspada terhadap suara decit tikus di dinding – bukan karena pemujaan, tapi karena paranoid. Agnes Puspitasari sudah menemukan objek pemujaan baru: pola retakan di langit-langit kamarnya, yang dia yakini sebagai peta menuju kebahagiaan abadi (atau setidaknya diskon di supermarket terdekat). Desa Suka Mundur kembali ke tingkat kebingungan normalnya, setidaknya sampai dekrit aneh berikutnya dikeluarkan.
+
+---
+
+**Illustration:** "A bewildered man in a drab office shirt kneeling comically before a tiny mouse hole in his apartment wall, holding a large, old-fashioned microphone towards it with intense concentration, while a single, confused-looking dust bunny watches from a corner. The overall mood is bureaucratic absurdity meets domestic despair."

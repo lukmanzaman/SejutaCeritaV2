@@ -1,0 +1,45 @@
+# Perut Buncit Akademis Tak Berkesudahan
+
+## Episode Perkenalan dengan Perut yang Rumit
+
+Baskoro Sumantri menatap tumpukan jurnal ilmiah di mejanya dengan perasaan yang campur aduk antara mual intelektual dan mual sungguhan. Disertasi S3-nya, yang berjudul bombastis "Analisis Fenomenologis Multi-Varian terhadap Sensasi Postprandial Kenyang: Sebuah Studi Korelasional Antara Indeks Kepuasan Gastronomis dan Tingkat Penyesalan Eksistensial Ringan pada Populasi Urban Dewasa Muda," terdengar sangat mengesankan di atas kertas proposal. Di dunia nyata, itu berarti dia menghabiskan tiga tahun terakhir hidupnya untuk memikirkan sesuatu yang seharusnya sederhana: kapan orang merasa cukup makan.
+
+Masalahnya, "cukup makan" ternyata adalah konsep yang licin seperti belut yang dilumuri oli mesin bekas. Baskoro, dalam kebijaksanaannya yang terbatas namun didorong oleh tenggat waktu yang membayangi, memutuskan bahwa dunia membutuhkan skala objektif untuk mengukur kekenyangan. Bukan sekadar "kenyang" atau "tidak kenyang", tapi skala presisi tinggi, mungkin dengan desimal dan grafik yang indah. Mengapa? Karena, seperti yang sering dikatakan Profesor Laksana, pembimbingnya yang memiliki kecenderungan aneh untuk mengutip filsuf Yunani kuno saat membahas pencernaan, "Tanpa data kuantitatif, kita hanyalah primata yang bersendawa di kegelapan!"
+
+Penyesalan Baskoro tidak datang tiba-tiba. Ia merayap perlahan, seperti efek samping obat alergi yang baru muncul setelah dosis kelima. Awalnya, penelitian ini tampak menarik. Siapa yang tidak ingin tahu mengapa sepotong pizza terakhir selalu terasa seperti ide bagus pada saat itu, dan ide yang sangat buruk sepuluh menit kemudian? Namun, semakin dalam Baskoro menggali, semakin absurd jadinya. Ia menemukan dirinya terjebak dalam rapat komite etik yang membahas apakah bertanya "Seberapa penuh Anda merasa perut Anda pada skala 1 sampai 10, di mana 1 adalah 'bisa makan kuda nil utuh' dan 10 adalah 'siap meledak seperti supernova'?" dianggap terlalu invasif secara emosional.
+
+## Mesin Aneh dan Kelinci Percobaan yang Mengeluh
+
+Puncak keabsurdan dicapai dengan diperkenalkannya "Gastronomitor 5000", sebuah perangkat yang dirancang oleh seorang insinyur eksentrik di fakultas sebelah yang biasanya menghabiskan waktunya mencoba membuat pemanggang roti yang bisa mengirim pesan teks. Gastronomitor 5000 adalah kumpulan kabel, sensor akustik perut, elektroda pengukur peregangan kulit, dan, entah kenapa, sebuah antena parabola kecil yang konon menangkap "frekuensi kepuasan subliminal". Alat ini seharusnya memberikan pembacaan kekenyangan yang objektif.
+
+Dalam praktiknya, Gastronomitor 5000 lebih sering menghasilkan suara mendesis statis, grafik yang menyerupai seismograf saat gempa bumi, dan sesekali mencetak struk belanjaan dari supermarket terdekat (bug ini tidak pernah berhasil diperbaiki). Para subjek penelitian, yang direkrut dari kalangan mahasiswa sarjana yang putus asa mencari uang jajan tambahan, memberikan data yang lebih membingungkan.
+
+"Saya merasa... kenyang, tapi jenis kenyang yang sedih," kata seorang subjek setelah melahap tiga porsi nasi goreng eksperimental Baskoro (yang rasanya, sejujurnya, seperti kardus basah yang dibumbui). Gastronomitor 5000 menunjukkan angka 7.2 (Kenyang Moderat) tetapi juga mengeluarkan bunyi "bip-bip-bup" yang menurut manual berarti "potensi penyesalan tinggi".
+
+Subjek lain, setelah mengonsumsi semangkuk salad yang menyedihkan, melaporkan perasaan "lapar secara spiritual" meskipun secara fisik merasa "agak begah". Gastronomitor 5000 hanya berkedip lampu merah dan menampilkan pesan "Error 404: Kepuasan Tidak Ditemukan".
+
+Baskoro sendiri, sebagai bagian dari protokol penelitian (dan karena kehabisan dana untuk membayar subjek), sering menjadi kelinci percobaan. Dia akan duduk di laboratorium, terhubung ke mesin aneh itu, sambil mengunyah biskuit hambar dan mencoba mengkalibrasi sensasi "kenyang karena bosan" versus "kenyang karena benar-benar kenyang". Efek sampingnya adalah dia mulai mengembangkan hubungan yang sangat aneh dengan makanan. Dia tidak lagi makan untuk kesenangan atau kebutuhan, tetapi untuk "data". Sebuah apel bukan lagi buah, tapi "unit serat larut dengan indeks glikemik rendah, potensi kepuasan: 3.8 ± 0.5". Romantisme dalam hidupnya menguap lebih cepat dari nitrogen cair di laboratorium kimia.
+
+## Profesor, Konspirasi, dan Sensasi Begah Permanen
+
+Profesor Laksana, alih-alih membantu, justru semakin memperkeruh suasana. Beliau sering muncul di laboratorium pada jam-jam ganjil, membawa teori-teori baru yang lebih aneh. "Baskoro," katanya suatu malam, sambil menepuk perut Gastronomitor 5000 seolah-olah itu adalah hewan peliharaan yang setia, "Sudahkah kau mempertimbangkan pengaruh medan magnet bumi pada peristaltik usus halus saat bulan purnama?"
+
+Baskoro mulai curiga ada sesuatu yang tidak beres. Mengapa Profesor Laksana begitu terobsesi dengan kekenyangan? Mengapa beliau selalu menyeringai penuh arti setiap kali Gastronomitor 5000 mengeluarkan bunyi aneh? Sebuah penelusuran di arsip universitas yang berdebu (dan dijaga oleh seorang pustakawan yang tampak curiga bahwa semua mahasiswa S3 adalah mata-mata industri) mengungkapkan sebuah kebenaran yang mengejutkan. Dua puluh tahun lalu, Profesor Laksana, saat masih menjadi peneliti muda yang ambisius, pernah mengajukan proposal penelitian yang hampir identik, berjudul "Menuju Kuantifikasi Kebahagiaan Perut". Proposal itu ditolak mentah-mentah oleh komite ilmiah, dianggap "tidak memiliki dasar ilmiah dan berpotensi menyebabkan gangguan makan massal".
+
+Ternyata, disertasi Baskoro adalah upaya Profesor Laksana untuk membuktikan teorinya secara diam-diam, menggunakan Baskoro sebagai pion dan Gastronomitor 5000 (yang desain awalnya digambar di serbet kertas saat makan siang) sebagai alatnya. Mesin itu tidak benar-benar mengukur kekenyangan. Itu adalah... sesuatu yang lain. Sesuatu yang berhubungan dengan frekuensi kepuasan subliminal dan antena parabola kecil itu. Sesuatu yang mungkin menjelaskan mengapa Baskoro merasa perutnya selalu begah akhir-akhir ini, bahkan saat dia belum makan apa-apa. Itu bukan kekenyangan fisik, melainkan kekenyangan konseptual. Kekenyangan karena terlalu banyak memikirkan kekenyangan.
+
+Dan penyesalannya? Oh, itu bukan hanya karena memilih topik disertasi yang salah. Itu adalah efek samping langsung dari terlalu lama terpapar frekuensi aneh yang dipancarkan oleh Gastronomitor 5000, yang tampaknya secara tidak sengaja (atau mungkin sengaja, Profesor Laksana adalah orang yang sulit ditebak) mengamplifikasi gelombang otak yang berhubungan dengan "aduh, kenapa juga aku makan itu tadi".
+
+## Kesimpulan yang Mengejutkan (dan Sedikit Melaparkan)
+
+Baskoro akhirnya menyelesaikan disertasinya. Kesimpulannya, yang ditulis dengan gaya akademis yang kering namun diselingi dengan nada keputusasaan yang nyaris tak kentara, menyatakan bahwa kekenyangan adalah fenomena subjektif yang kompleks, dipengaruhi oleh faktor fisiologis, psikologis, sosial, budaya, dan mungkin juga fase bulan serta medan magnet bumi (poin terakhir ini ditambahkan di bawah tekanan halus dari Profesor Laksana). Skala objektif kekenyangan, simpulnya, adalah tujuan yang mulia namun pada dasarnya mustahil, seperti mencoba memaku jeli ke dinding menggunakan spageti matang.
+
+Pada hari sidang pembelaannya, Baskoro membawa Gastronomitor 5000. Bukan sebagai bukti, tapi sebagai pameran. Di tengah presentasinya, dia dengan sengaja menumpahkan segelas air ke panel kontrol utama mesin itu. Ada percikan api, kepulan asap berbau ozon, dan bunyi "phuttt" yang sangat memuaskan. Profesor Laksana tampak pucat pasi. Para penguji lainnya hanya bertukar pandang, mungkin menganggapnya sebagai bagian dari performa akademis yang eksentrik.
+
+Baskoro lulus, meskipun dengan revisi minor (kebanyakan terkait penghapusan referensi tentang medan magnet bumi). Dia tidak pernah lagi melihat Profesor Laksana atau Gastronomitor 5000. Dia mendapatkan pekerjaan di sebuah perusahaan riset pasar, menganalisis mengapa orang lebih suka membeli sereal A daripada sereal B – sebuah pekerjaan yang terasa sangat normal dan membumi setelah tiga tahun bergulat dengan perut alam semesta.
+
+Namun, penyesalan itu tidak sepenuhnya hilang. Kadang-kadang, setelah makan malam yang sangat memuaskan, Baskoro masih merasakan sensasi begah yang aneh, sensasi kekenyangan konseptual yang samar-samar mengingatkannya pada bunyi "bip-bip-bup" dari mesin terkutuk itu. Sebuah pengingat abadi bahwa terkadang, pertanyaan paling sederhana adalah yang paling berbahaya untuk ditanyakan terlalu dalam, terutama jika menyangkut isi perut sendiri.
+
+---
+
+**Illustration:** "A ludicrously complex machine named 'Gastronomitor 5000', full of blinking lights, unnecessary tubes, dripping wires, and a small satellite dish, attached via colorful cables to a visibly distressed PhD student (Baskoro) who is trying to eat a single plain biscuit, while a slightly unhinged Professor Laksana observes gleefully in the background, holding a diagram that looks suspiciously like a doodle of a happy stomach with antennae."

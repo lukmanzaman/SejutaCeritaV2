@@ -1,0 +1,41 @@
+# Akademi Fauna Absurd Penyebab Amnesia Akademik
+
+## Keruntuhan Kognitif di Koridor Pendidikan
+
+SMA Harapan Jaya 42, sebuah institusi yang dulunya membanggakan diri karena menghasilkan rata-rata 1,2 pemenang olimpiade matematika tingkat kecamatan per tahun, kini menghadapi krisis yang bahkan tidak bisa dijelaskan oleh rumus paling rumit sekalipun. Kegagalan pendidikan yang melanda bukan sekadar penurunan nilai atau meningkatnya jumlah siswa yang tertidur di kelas (meskipun itu juga terjadi, dengan frekuensi yang mengkhawatirkan). Ini adalah jenis kegagalan yang lebih fundamental, di mana konsep dasar seperti "dua tambah dua sama dengan empat" mulai terasa seperti opini subjektif dan tabel perkalian tampak seasing aksara hieroglif bagi seekor lemur.
+
+Para guru berjalan di koridor dengan tatapan kosong, mirip zombie yang baru saja mengikuti seminar motivasi selama 72 jam non-stop. Siswa-siswa menatap papan tulis seolah-olah itu adalah portal menuju dimensi lain yang hanya menampilkan iklan pop-up yang mengganggu. Bahkan petugas kebersihan sekolah, Pak Mamat, yang biasanya mampu menyenandungkan lagu dangdut sambil membersihkan tumpahan saus kacang paling membandel, kini sering terlihat termenung di gudang sapu, mempertanyakan makna keberadaan gagang pel.
+
+## Investigasi Setengah Hati dan Teori Konspirasi Kantin
+
+Kepala Sekolah, Bapak Budi Santoso—seorang pria yang kumisnya memiliki lebih banyak otoritas daripada kebijakannya—awalnya menyalahkan segala sesuatu mulai dari radiasi ponsel 5G (meskipun sekolahnya masih menggunakan Wi-Fi yang kecepatannya setara siput mabuk) hingga kandungan monosodium glutamat berlebih dalam cireng kantin legendaris Ibu Minah. Sebuah komite darurat dibentuk, yang rapat pertamanya menghabiskan tiga jam memperdebatkan apakah kopi atau teh yang lebih kondusif untuk berpikir jernih (hasilnya tidak konklusif, tetapi mereka sepakat untuk memesan keduanya di rapat berikutnya).
+
+Teori-teori bermunculan seperti jamur di musim hujan, atau lebih tepatnya, seperti lumut aneh berwarna ungu neon yang mulai tumbuh di sudut-sudut laboratorium biologi. Ada yang menduga ini adalah efek samping dari program "Mindfulness Melalui Menatap Tembok" yang baru diterapkan. Yang lain curiga pada buku-buku perpustakaan yang mungkin telah disihir oleh pustakawan saingan dari sekolah sebelah. Seorang guru fisika yang eksentrik, Pak Anwar, bahkan mengusulkan hipotesis bahwa sekolah tersebut secara perlahan tergelincir ke dalam anomali ruang-waktu lokal, sebuah teori yang langsung ditolak karena dianggap "kurang anggaran".
+
+## Benang Merah Berbulu dan Bersisik
+
+Di tengah kekacauan ini, seorang guru biologi junior bernama Rina Wulandari—yang antusiasmenya terhadap amuba hanya bisa disaingi oleh kecintaannya pada diskon sepatu—mulai memperhatikan keanehan yang luput dari perhatian komite kopi-dan-teh. Bukan hanya lumut ungu neon di laboratoriumnya. Ada juga laporan tentang seekor kucing yang mencoba berenang gaya kupu-kupu di akuarium ikan mas, seekor merpati yang mengeluarkan suara mirip klakson truk, dan seekor tikus got yang terlihat sedang membangun sesuatu yang mirip miniatur reaktor nuklir menggunakan sisa bungkus permen.
+
+Awalnya, Rina menganggap ini sebagai halusinasi akibat kurang tidur atau efek samping dari menghirup terlalu banyak formalin. Namun, ketika ia menemukan catatan penelitian yang setengah terbakar di tempat sampah laboratorium senior yang baru saja pensiun secara misterius (pensiun ke sebuah pulau tropis tanpa nama setelah memenangkan lotre yang tidak pernah ia ikuti, menurut rumor), sebuah gambaran yang mengerikan mulai terbentuk. Catatan itu penuh dengan diagram makhluk hibrida yang mustahil: kadal berkepala bebek, kelinci dengan tentakel gurita, dan—yang paling mengganggu—seekor hamster dengan kemampuan berdebat seperti pengacara perceraian.
+
+Ternyata, laboratorium senior yang eksentrik itu, Dr. Prabowo Hadiwijaya (bukan kerabat politisi terkenal mana pun, setidaknya secara resmi), telah menjalankan proyek sampingan rahasia selama bertahun-tahun: "Optimalisasi Potensi Fauna Lokal Melalui Rekayasa Genetika Antar-Spesies yang Berani". Tujuannya, menurut catatan yang sulit dibaca itu, adalah untuk "menciptakan makhluk yang lebih efisien dan multi-fungsi untuk masa depan umat manusia", atau mungkin hanya karena dia bosan.
+
+## Feromon Kebingungan dan Kekacauan Taksonomi
+
+Masalahnya, seperti yang sering terjadi pada ilmuwan gila yang bekerja tanpa pengawasan dan dengan anggaran tak terbatas dari sumber yang tidak jelas, eksperimen Dr. Prabowo sedikit... bocor. Makhluk-makhluk hasil persilangannya, yang memiliki kecenderungan alami untuk kabur dari kandang yang dirancang buruk, kini berkeliaran bebas di dalam dan sekitar kompleks sekolah.
+
+Dan inilah inti masalahnya: hewan-hewan hibrida ini, dalam kebingungan biologis mereka sendiri, mengeluarkan koktail feromon dan gelombang bio-elektrik yang benar-benar baru bagi ilmu pengetahuan. Feromon ini, ketika terhirup oleh Homo sapiens yang sedang mencoba memahami perbedaan antara mitosis dan meiosis, memiliki efek samping yang tidak terduga: menginduksi keadaan kebingungan kognitif akut, kelupaan jangka pendek, dan keinginan kuat yang tidak dapat dijelaskan untuk menyusun ulang perabotan berdasarkan warna. Gelombang bio-elektriknya, di sisi lain, tampaknya mengganggu sinyal Wi-Fi dan menyebabkan proyektor menampilkan diagram siklus air yang tiba-tiba berubah menjadi resep rendang.
+
+Seekor tupai bersirip ikan yang bersarang di unit AC ruang guru, misalnya, memancarkan aroma yang membuat siapapun di dekatnya lupa cara mengikat tali sepatu. Sementara itu, koloni semut berkaki laba-laba yang membangun sarang di bawah meja laboratorium kimia menghasilkan medan statis yang mengubah larutan garam sederhana menjadi sesuatu yang berbusa dan berbau seperti kaus kaki basah. Pendidikan tidak gagal karena kurikulum yang buruk; ia gagal karena seekor bunglon dengan sayap kelelawar terus-menerus mengubah warna soal ujian menjadi pola kamuflase yang menyatu sempurna dengan kertas.
+
+## Solusi Birokratis yang Lebih Absurd
+
+Penemuan Rina disambut dengan campuran antara ketidakpercayaan, kepanikan, dan pertanyaan apakah makhluk hibrida ini bisa dikenakan pajak properti. Bapak Budi Santoso, setelah pulih dari pingsan singkat (dipicu oleh penampakan seekor ayam jantan yang bisa menyanyikan lagu kebangsaan dengan nada sumbang), segera membentuk Satuan Tugas Baru: "Tim Penanggulangan Dampak Fauna Rekayasa Genetika terhadap Prestasi Akademik" (disingkat TPDFRGtPA, sebuah akronim yang butuh waktu dua hari untuk disepakati).
+
+Rapat pertama TPDFRGtPA menghasilkan keputusan monumental: memesan jaring penangkap kupu-kupu ukuran industri dan menyewa seorang pawang ular yang juga mengklaim bisa berkomunikasi secara telepatis dengan mamalia bersisik. Rencana jangka panjang melibatkan pengembangan "kurikulum tahan-feromon" dan seminar wajib bagi para guru tentang "Cara Mengajar di Tengah Invasi Makhluk Absurd".
+
+Pada akhirnya, SMA Harapan Jaya 42 tidak pernah benar-benar pulih. Pendidikan terus berjalan, tetapi dengan nuansa baru yang aneh. Para siswa belajar beradaptasi, mengembangkan kemampuan untuk mengabaikan seekor musang berkaki seratus yang berlari di langit-langit atau menggunakan suara dengkuran katak berbulu sebagai white noise untuk konsentrasi. Kegagalan pendidikan mungkin belum teratasi, tetapi setidaknya sekarang mereka punya alasan yang jauh lebih menarik daripada sekadar malas belajar. Dan Ibu Minah di kantin? Dia mulai bereksperimen dengan resep cireng rasa feromon tupai-ikan, mengklaim itu "memberi sensasi intelektual yang unik". Dunia memang tempat yang aneh, terutama di sekitar laboratorium biologi yang tidak diawasi.
+
+---
+
+**Illustration:** "A chaotic high school classroom scene where students look confusedly at a blackboard displaying nonsensical equations. In the foreground, a small, bizarre hybrid creature resembling a squirrel with fish fins is perched on a teacher's desk, emitting faint colourful pheromone clouds. Another hybrid, a cat with butterfly wings, is awkwardly trying to erase the blackboard with its tail. The overall mood is comically absurd and slightly bewildered, rendered in a quirky, cartoonish style."

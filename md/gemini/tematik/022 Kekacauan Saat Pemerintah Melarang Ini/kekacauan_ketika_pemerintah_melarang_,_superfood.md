@@ -1,0 +1,41 @@
+# Regulasi Kebahagiaan Sayuran Hijau
+
+## Awal Mula Kegemparan Klorofil
+
+Semua dimulai, seperti kebanyakan bencana skala menengah yang melibatkan sayuran, dengan niat baik yang salah kaprah. Pemerintah, dalam kebijaksanaannya yang seringkali menyerupai labirin yang dirancang oleh seekor minotaur mabuk, memutuskan bahwa rakyatnya terlalu... murung. Atau mungkin kurang bersemangat dalam mengisi formulir pajak. Apa pun alasannya, solusi brilian pun muncul: Kale Euforia.
+
+Kale Euforia bukanlah kale biasa yang Anda temukan merana di sudut supermarket, berharap seseorang akan salah mengiranya sebagai selada yang lebih berkelas. Oh, tidak. Kale Euforia adalah hasil rekayasa genetika yang ambisius, sebuah proyek gabungan antara Kementerian Pertanian Pangan Olahan Meragukan dan Departemen Kebahagiaan Sporadis. Tujuannya? Menciptakan sayuran yang tidak hanya menyehatkan tetapi juga, secara harfiah, membuat Anda melompat kegirangan saat memakannya. Dan berhasil. Terlalu berhasil.
+
+Barnaby Grumbles, seorang pria yang hidupnya diatur oleh ketepatan jadwal kereta komuter dan keseimbangan neraca akuntansi, pertama kali menyaksikan efek Kale Euforia melalui istrinya, Penelope. Suatu Selasa pagi, Penelope, setelah menyantap smoothie Kale Euforia-nya, tiba-tiba menyatakan bahwa pola retakan di langit-langit dapur adalah "mahakarya abstrak paling menyentuh yang pernah ia saksikan" dan menghabiskan dua puluh menit berikutnya mencoba berkomunikasi dengannya menggunakan serangkaian siulan gembira. Barnaby, yang menganggap langit-langit hanya berguna untuk menahan lampu agar tidak jatuh menimpa kepalanya, mulai merasa ada yang tidak beres.
+
+## Dekrit Mendadak dan Kepanikan Hijau
+
+Kegembiraan kolektif yang disebabkan oleh Kale Euforia pada awalnya disambut baik. Produktivitas di beberapa sektor—terutama yang melibatkan tepuk tangan meriah dan senyum lebar tanpa alasan—meningkat drastis. Namun, pemerintah, dalam kapasitasnya yang tak terbatas untuk menemukan masalah di dalam solusi, mulai khawatir. Tingkat keluhan nasional menurun ke level yang mengkhawatirkan. Birokrasi, yang tumbuh subur di atas keluhan dan ketidakpuasan, mulai layu seperti tanaman hias yang dilupakan. Antrean di kantor layanan publik menjadi terlalu efisien. Orang-orang bahkan mulai suka membayar pajak, yang jelas merupakan gejala paling mengganggu.
+
+Maka, datanglah Dekrit Nomor 734/SK/KEBOSANAN-NASIONAL/XI, yang secara ringkas dan tanpa basa-basi melarang "produksi, distribusi, konsumsi, dan pemikiran penuh kerinduan terhadap Kale Euforia." Alasannya? Pernyataan resmi menyebutkan "potensi gangguan terhadap keseimbangan emosional nasional yang sehat dan berkelanjutan." Rumor yang beredar di warung kopi menyebutkan alasan yang lebih aneh: Menteri Urusan Kegelisahan Rutin, Reginald Piffle, dilaporkan tidak bisa tidur karena suara tawa cekikikan konstan yang datang dari apartemen sebelahnya.
+
+Kepanikan pun melanda. Orang-orang menyerbu supermarket, bukan untuk membeli Kale Euforia (karena sudah ditarik), tapi untuk menatap rak kosong tempat sayuran itu dulu berada, seolah berharap osmosis bisa mentransfer sisa-sisa kebahagiaan. Pasar gelap bermunculan dalam semalam. Di lorong-lorong gelap, sosok-sosok mencurigakan menawarkan "daun mirip kale" atau "serbuk hijau gembira" dengan harga selangit. Barnaby sendiri nyaris terjebak ketika seorang pria berjaket tebal (di tengah musim panas) mencoba menjualnya sekantong bayam layu sambil berbisik, "Ini barang bagus, bikin kamu lupa hutang kartu kredit selama lima menit."
+
+## Efek Samping Penghentian dan Pasar Gelap yang Absurd
+
+Efek "sakaw" dari Kale Euforia ternyata lebih aneh daripada kecanduannya itu sendiri. Orang-orang tidak menjadi depresi; mereka menjadi putus asa mencari pengganti kebahagiaan instan. Felicity Glee, tetangga Barnaby yang sebelumnya dikenal karena koleksi prangko bertema jamur miliknya, kini terlihat mencoba mendapatkan sensasi serupa dengan menyusun ulang koleksi tutup botol soda berdasarkan gradasi warna dan tingkat kebulatannya. Di taman kota, sekelompok mantan konsumen Kale Euforia terlihat berkumpul, bukan untuk protes, tapi untuk saling berbagi tips "merasa sedikit lebih baik", yang berkisar dari "mencoba mengingat semua wakil presiden AS secara terbalik" hingga "menatap awan berbentuk binatang sampai Anda yakin ia balas menatap."
+
+Barnaby, dalam misinya yang dipaksakan oleh Penelope untuk mencari "sedikit keceriaan alternatif," tanpa sengaja menemukan salah satu pemasok pasar gelap paling terkenal: "Si Bisikan Hijau." Operasinya dijalankan dari sebuah gerobak es krim tua yang dimodifikasi, lengkap dengan melodi menyeramkan yang diputar terbalik. Si Bisikan Hijau, yang identitasnya selalu tersembunyi di balik kacamata hitam besar dan syal tebal (lagi-lagi, di musim panas), menawarkan berbagai produk meragukan: "Ekstrak Rumput Tetangga yang Dijamin Bikin Tersenyum Simpul," "Pil Konsentrat Embun Pagi (Efek Plasebo Opsional)," dan tentu saja, "Kale Imitasi dengan Potensi Euforia Ringan Sekali." Harganya? Setara dengan biaya sewa apartemen studio selama sebulan.
+
+## Pengungkapan yang Lebih Aneh dari Fiksi
+
+Situasi mencapai puncak keabsurdan ketika Barnaby, saat mencoba mengembalikan "Kale Imitasi" yang ternyata hanya selada diwarnai hijau (dan membuatnya bersin tak terkendali), secara tidak sengaja mendengar percakapan antara dua pejabat rendahan dari Kementerian Hal-Hal Tak Terduga. Di sinilah twist sebenarnya terungkap, sebuah kebenaran yang jauh lebih aneh daripada sekadar menjaga keseimbangan emosional nasional.
+
+Ternyata, Kale Euforia bukanlah produk sampingan dari riset kebahagiaan. Itu adalah produk sampingan yang gagal total dari proyek rahasia pemerintah untuk menciptakan sayuran yang bisa berkomunikasi dengan tupai. Ya, tupai. Tujuannya, menurut salah satu pejabat yang berbisik terlalu keras, adalah untuk memanfaatkan jaringan informasi tupai yang luas untuk intelijen domestik (dan mungkin mencari tahu di mana mereka menyembunyikan semua kacang itu). Namun, alih-alih membuat sayuran yang bisa mewawancarai tupai, para ilmuwan secara tidak sengaja menciptakan kale yang memberikan efek euforia pada manusia dan membuat tupai yang memakannya menjadi sangat cerewet dan suka bergosip tentang manusia yang mereka amati.
+
+Pelarangan itu diberlakukan bukan karena manusia terlalu bahagia, tetapi karena pemerintah panik setelah menyadari bahwa tupai-tupai di seluruh negeri mulai membocorkan informasi memalukan tentang kebiasaan para pejabat tinggi (seperti Menteri Piffle yang diam-diam suka memakai kaus kaki belang-belang saat rapat kabinet). Mereka tidak bisa mengakui alasan sebenarnya, jadi "keseimbangan emosional nasional" menjadi kambing hitam yang nyaman.
+
+## Hidup Pasca-Kale dan Kewaspadaan Terhadap Hewan Pengerat
+
+Dekrit tetap berlaku. Kekacauan Kale Euforia perlahan mereda, digantikan oleh paranoia baru yang merayap: paranoia tupai. Orang-orang mulai memandang makhluk berbulu itu dengan curiga. Percakapan di taman kini bergeser dari tips bahagia alternatif menjadi "Apakah tupai itu barusan mencatat apa yang kukatakan?" Barnaby Grumbles kembali ke rutinitasnya, namun ia tidak bisa lagi melihat pohon di depan rumahnya tanpa merasa diawasi oleh mata-mata kecil berbulu yang mungkin sedang mendiskusikan pilihan dasinya hari itu.
+
+Pemerintah, tentu saja, sudah beralih ke proyek baru: mengembangkan "Wortel Peredam Gosip Tupai." Hasilnya masih ditunggu, tetapi rumor mengatakan efek sampingnya melibatkan manusia yang tiba-tiba memiliki keinginan kuat untuk menggali lubang di halaman belakang rumah. Hidup terus berjalan, sedikit lebih aneh, sedikit lebih waspada terhadap hewan pengerat, dan dengan pemahaman baru bahwa terkadang, alasan di balik kebijakan pemerintah lebih absurd daripada efek samping sayuran super itu sendiri.
+
+---
+
+**Illustration:** "A comically stressed man in a suit (Barnaby Grumbles) sitting on a park bench, surrounded by several squirrels that are whispering conspiratorially behind their paws, pointing at him. In the background, an old, slightly sinister ice cream truck labeled 'The Green Whisper' is parked under a tree. The overall mood is one of mild paranoia and absurdity, in a bright, slightly off-kilter cartoon style."

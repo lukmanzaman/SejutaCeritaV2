@@ -1,0 +1,85 @@
+# Balada Kerikil Mengkilap di Kota Batu Licin
+
+Di sudut kota Batu Licin yang entah kenapa selalu lembap, transaksi paling aneh dalam sejarah kriminalitas lokal sedang berlangsung. Seorang pria bernama Mas Guntur, dengan mata berkedut dan jari-jari yang tak bisa diam, menyerahkan segepok uang lecek kepada Pak Bronto. Sebagai gantinya, Pak Bronto, seorang mantan ahli geologi yang kini banting setir ke profesi yang kurang terhormat namun lebih menguntungkan (secara teori), dengan hati-hati mengeluarkan sebuah batu sungai kecil berwarna abu-abu kebiruan dari kantong beludru kumal. Batu itu halus, berkilauan sedikit di bawah cahaya lampu jalan yang redup, dan tampak sangat... biasa saja. Namun, di dunia baru yang aneh ini, batu itu adalah properti panas, komoditas terlarang, sumber kecanduan massal yang membingungkan para sosiolog dan membuat polisi sakit kepala.
+
+## Bab Satu: Asal Mula Kegilaan Mineral
+
+Semuanya dimulai beberapa bulan lalu, dari sebuah artikel salah tafsir di majalah kesehatan alternatif lokal, "Harmoni Holistik Harian". Artikel itu, yang ditulis oleh seorang kontributor lepas yang kebetulan juga menjual kristal penyembuh via daring, mengklaim bahwa memegang jenis batu sungai tertentu—terutama yang berasal dari hulu Sungai Kromium—dapat "menyelaraskan frekuensi jiwa dengan getaran inti bumi yang menenangkan". Klaim tersebut didukung oleh kutipan-kutipan yang diambil di luar konteks dari disertasi doktoral Profesor Aglomerat yang kurang dikenal, seorang ahli petrologi eksentrik yang penelitiannya sebenarnya tentang ketahanan erosi batuan beku dalam kondisi simulasi aliran lahar purba.
+
+Entah bagaimana, pesan itu meledak. Awalnya hanya bisik-bisik di grup meditasi dan yoga. Orang-orang mulai berjalan-jalan di tepi sungai, bukan untuk menikmati pemandangan, tapi untuk berburu "batu getar" pribadi mereka. Tren ini menyebar seperti lumut di dinding kamar mandi yang lembap. Dalam waktu singkat, permintaan meroket. Orang-orang mulai bolos kerja untuk "berburu batu". Pasar gelap dadakan muncul di sudut-sudut jalan, menjual batu kali dengan harga selangit. Ada laporan tentang perkelahian sengit di tepi sungai karena berebut batu andesit yang bentuknya dianggap "sempurna secara spiritual".
+
+Pemerintah Kota Batu Licin, yang dipimpin oleh Walikota Basaltus Wibawa (nama yang sungguh kebetulan), awalnya menganggap ini sebagai tren aneh yang akan segera berlalu, seperti tren memelihara ikan cupang dalam toples selai atau tren memakai celana baggy tiga ukuran terlalu besar. Namun, ketika laporan tentang orang-orang yang menghabiskan seluruh tabungan mereka untuk membeli sekeranjang kerikil mulai menumpuk, dan produktivitas kota anjlok karena separuh penduduknya sibuk memoles batu di meja kerja mereka, pemerintah memutuskan untuk bertindak. Dengan panik dan sedikit pemahaman tentang masalah sebenarnya, mereka mengesahkan Undang-Undang Darurat Pelarangan Peredaran Batu Sungai Spesifik (UU DPBS), menjadikan kepemilikan, distribusi, atau bahkan sekadar menatap batu sungai tertentu dengan penuh kerinduan sebagai tindakan ilegal. Sungai Kromium dinyatakan sebagai zona terlarang, dijaga oleh satuan tugas khusus yang anggotanya lebih sering terlihat bingung daripada waspada.
+
+Maka dimulailah era Prohibisi Batu. Dan seperti halnya larangan lainnya, ia hanya mendorong perdagangan ke bawah tanah, membuatnya lebih berbahaya, lebih menguntungkan bagi segelintir orang, dan jauh lebih absurd.
+
+## Bab Dua: Pak Bronto dan Dilema Dioritnya
+
+Pak Bronto tidak pernah bermimpi menjadi bandar batu. Dulunya, ia adalah seorang ahli geologi yang dihormati, menghabiskan hari-harinya memetakan formasi batuan, menganalisis sampel inti, dan sesekali memberikan kuliah tamu tentang keindahan struktur kristal kuarsa. Namun, pemotongan anggaran di departemen geologi universitas lokal membuatnya kehilangan pekerjaan. Di tengah keputusasaan mencari nafkah, ia menyadari bahwa pengetahuannya yang mendalam tentang mineralogi lokal kini memiliki nilai pasar yang sama sekali baru dan tidak terduga.
+
+Dengan berat hati, ia mulai menjadi "konsultan" bagi mereka yang mencari batu "berkualitas tinggi". Ia tahu persis di mana menemukan jenis basal vesikular yang sedang tren atau endapan riolit berpita halus yang dikabarkan dapat meningkatkan kejernihan mental (meskipun secara ilmiah, itu hanya batuan beku vulkanik biasa). Ia mendirikan operasi kecil-kecilan di ruang bawah tanah rumahnya, yang dulunya dipenuhi dengan sampel batuan berlabel rapi, kini menjadi tempat penyimpanan rahasia untuk "barang panas".
+
+"Ini dia, Mas Guntur," kata Pak Bronto, suaranya serak. "Jenis gabro halus, langsung dari lekukan sungai terlarang. Kilapnya sempurna, teksturnya menenangkan." Ia berbicara seolah sedang mendeskripsikan anggur vintage, bukan kerikil. "Ingat, dosisnya jangan berlebihan. Cukup pegang selama sepuluh menit setiap sesi, tiga kali sehari. Jangan coba-coba merebusnya atau membuatnya jadi bubuk, itu hanya mitos pasar gelap."
+
+Mas Guntur mengangguk cepat, matanya terpaku pada batu di tangannya. "Ya, Pak. Saya tahu. Yang kemarin efeknya mulai pudar. Saya butuh... resonansi yang lebih kuat." Ia menggenggam batu itu erat-erat, seolah takut batu itu akan menguap.
+
+Pak Bronto menghela napas. Ia merindukan hari-hari ketika percakapannya tentang batu melibatkan diskusi tentang skala kekerasan Mohs atau proses metamorfosis regional, bukan tentang "resonansi jiwa" atau "frekuensi getaran". Tapi yah, tagihan harus dibayar, dan entah kenapa, pasar gelap kerikil adalah satu-satunya tempat keahliannya dihargai saat ini. Di sudut ruang bawah tanahnya, tersembunyi di bawah tumpukan karung goni berisi batu apung ilegal, ada sebuah kotak kayu kecil. Di dalamnya tersimpan sebuah batu yang sangat istimewa, sebuah spesimen unik yang ia temukan bertahun-tahun lalu saat penelitian lapangan: Batu Cincin Pelangi, sebuah agat dengan pola konsentris berwarna-warni yang langka. Dulu hanya sebuah keingintahuan geologis, kini menjadi semacam artefak mitos di kalangan pecandu batu, dikabarkan memiliki kekuatan yang paling aneh. Pak Bronto belum memutuskan apa yang harus dilakukan dengannya. Menjualnya bisa membuatnya kaya raya dalam semalam di pasar gelap ini, tetapi sebagian dirinya yang masih menjadi ilmuwan menolak gagasan itu.
+
+## Bab Tiga: Satuan Tugas Anti-Batu Ilegal (ABI) dan Operasi Granit
+
+Di sisi lain hukum, berdiri Ibu Seruni, kepala Satuan Tugas Anti-Batu Ilegal (ABI) yang baru dibentuk. Ibu Seruni adalah mantan kepala departemen kearsipan kota, seorang wanita dengan dedikasi tinggi pada keteraturan dan klasifikasi. Ketika ditugaskan untuk memimpin ABI, ia menerapkan semangat birokratisnya pada dunia baru penegakan hukum mineralogi. Kantornya dipenuhi dengan diagram alir yang rumit tentang jaringan distribusi batu ilegal, peta geologi yang ditandai dengan pin berwarna (merah untuk area sumber potensial, kuning untuk lokasi transaksi yang dicurigai), dan koleksi batu sitaan yang diberi label dengan cermat berdasarkan komposisi, berat, dan "tingkat bahaya subyektif" yang ia tentukan sendiri.
+
+Ibu Seruni sangat curiga terhadap granit. Baginya, granit, dengan butirannya yang kasar dan beragam mineral penyusunnya, adalah "batu gerbang" yang sempurna. "Lihat saja," ia sering berkata kepada bawahannya yang tampak bosan, sambil menunjuk sepotong granit di mejanya. "Ada kuarsa, feldspar, mika... ini seperti koktail mineral! Orang mulai dengan granit, lalu mereka mencari sensasi yang lebih kuat. Mungkin diorit, lalu gabro, dan sebelum Anda sadar, mereka sudah kecanduan kerikil sungai!"
+
+Logikanya mungkin sedikit bengkok, tetapi semangatnya tak terpatahkan. Saat ini, ABI sedang merencanakan operasi besar yang diberi nama sandi "Operasi Granit". Intelijen (yang sebenarnya berasal dari seorang informan yang salah dengar percakapan di warung kopi tentang proyek lansekap baru) menunjukkan adanya "pengiriman besar" batuan beku intrusif di sebuah gudang tua di pinggir kota.
+
+"Ini dia, tim!" seru Ibu Seruni dalam briefing pagi. "Kita akan menyerbu gudang itu saat fajar. Kita duga ini adalah pusat distribusi utama untuk granit ilegal dan mungkin juga andesit kualitas tinggi. Ingat protokol: amankan perimeter, identifikasi jenis batuan, dokumentasikan berat dan volume. Hati-hati, mungkin ada jebakan... atau tumpukan batu yang tidak stabil!"
+
+Para anggota tim ABI, yang sebagian besar adalah petugas lalu lintas yang baru saja dipindahtugaskan, saling pandang dengan cemas. Mereka lebih terbiasa menangani pelanggaran parkir daripada potensi longsoran batu ilegal.
+
+Penggerebekan "Operasi Granit" berlangsung sesuai rencana, setidaknya dalam hal waktu. Tim ABI mendobrak pintu gudang saat fajar menyingsing, hanya untuk menemukan tumpukan besar... batu koral putih dan beberapa palet kantong semen. Pemilik gudang, seorang kontraktor lanskap yang bingung dan sedikit kesal karena pintunya rusak, menjelaskan bahwa ia sedang mempersiapkan proyek taman untuk balai kota.
+
+Ibu Seruni, meskipun sedikit malu, tidak menyerah. "Ini pasti pengalihan!" gumamnya, sambil menatap tajam tumpukan koral. "Mereka tahu kita akan datang. Batuan ilegal yang sebenarnya pasti sudah dipindahkan. Atau... mungkin koral ini... jenis baru?" Ia mengambil sepotong koral dan memeriksanya dengan kaca pembesar yang selalu dibawanya. Bawahannya hanya bisa menghela napas pasrah.
+
+## Bab Empat: Puncak Kecanduan dan Jalan Menuju Pemulihan Kerikil
+
+Sementara itu, kondisi Mas Guntur semakin memburuk. Kebutuhannya akan "getaran" batu semakin tak terkendali. Ia mulai mengabaikan penampilannya, rambutnya acak-acakan, pakaiannya kusut. Apartemennya yang dulu rapi kini dipenuhi tumpukan batu berbagai ukuran dan jenis, disusun dalam pola-pola aneh yang hanya ia pahami. Ia kehilangan pekerjaannya sebagai akuntan setelah ketahuan mencoba menukar laporan keuangan triwulanan dengan sebongkah obsidian mengkilap dari seorang klien.
+
+Puncaknya terjadi ketika ia kehabisan uang dan batu. Dalam keputusasaan, ia menyelinap ke rumah neneknya dan mencoba mencuri kayu peliharaan kesayangannya yang telah membatu—sebuah fosil langka yang memenangkan juara pertama di pameran geologi provinsi tiga tahun berturut-turut. Neneknya memergokinya, bukan dengan kemarahan, tetapi dengan kesedihan yang mendalam di matanya. "Guntur," katanya lembut, "Ini hanya kayu yang jadi batu. Bukan jawaban atas masalahmu."
+
+Momen itu menyadarkan Mas Guntur. Ia melihat bayangan dirinya di permukaan fosil kayu yang halus itu—seorang pria yang tersesat, terobsesi dengan sesuatu yang pada dasarnya hanyalah benda mati. Rasa malu dan penyesalan membanjirinya. Ia menangis, bukan karena tidak mendapatkan batu, tetapi karena menyadari betapa jauh ia telah jatuh.
+
+Dengan dukungan neneknya, Mas Guntur memutuskan untuk mencari bantuan. Ia menemukan sebuah kelompok dukungan swadaya bernama "Pecandu Batu Anonim" (PBA), yang bertemu seminggu sekali di ruang belakang sebuah toko peralatan berkebun. Kelompok itu terdiri dari orang-orang seperti dirinya, dari berbagai latar belakang, semuanya berjuang melawan kecanduan aneh pada mineral.
+
+Pertemuan pertama terasa canggung. Orang-orang berbagi cerita mereka: seorang guru yang kehilangan pekerjaannya karena terus-menerus mengantongi kerikil di kelas, seorang koki yang tak bisa menahan diri untuk tidak menambahkan pasir kuarsa halus ke dalam supnya ("untuk tekstur," ia berkilah), seorang seniman yang menghabiskan warisannya untuk membeli sepotong batu marmer langka yang diklaim dapat "membuka cakra kreativitas".
+
+Terapis kelompok, seorang pensiunan tukang kebun bernama Pak Bambu Runcing, memiliki pendekatan yang unik. Salah satu metode pemulihannya melibatkan sesi "terapi penghancuran". Anggota kelompok diberi palu dan setumpuk batu kali biasa (yang diperoleh secara legal dari toko bahan bangunan) dan didorong untuk menghancurkannya menjadi debu. "Keluarkan semua frustrasimu pada batu-batu ini!" seru Pak Bambu Runcing. "Lihatlah mereka apa adanya: hanya materi padat, tidak lebih! Hancurkan obsesimu!"
+
+Anehnya, bagi Mas Guntur, itu berhasil. Menghancurkan batu-batu itu, melihatnya kembali menjadi serpihan tak berbentuk, terasa katartik. Perlahan, ia mulai melihat batu bukan sebagai sumber getaran mistis, tetapi sebagai bagian dari alam yang menarik namun biasa saja. Ia mulai menyalurkan energinya ke hal lain, seperti membantu Pak Bambu Runcing menata taman terapi kelompok. Ia menemukan ketenangan baru dalam menyusun batu-batu itu menjadi jalur setapak yang indah, bukan untuk mencari "resonansi", tetapi untuk menciptakan keindahan yang nyata dan fungsional. Jalan pemulihannya masih panjang, tetapi untuk pertama kalinya dalam beberapa bulan, ia merasa memiliki harapan.
+
+## Bab Lima: Transaksi Legendaris dan Akhir Sebuah Era
+
+Pak Bronto mendapat telepon dari nomor tak dikenal. Suara di ujung sana serak dan menuntut. "Saya dengar Anda punya akses ke sesuatu yang spesial," kata suara itu. "Batu Cincin Pelangi. Saya mau."
+
+Hati Pak Bronto berdebar. Batu itu. Mitos itu. Ia tahu ini adalah kesempatan besar, tetapi juga risiko besar. Menjual batu legendaris seperti itu pasti akan menarik perhatian ABI. Namun, penawarannya sangat menggiurkan, cukup untuk melunasi hutangnya dan mungkin pensiun dari bisnis ilegal ini selamanya.
+
+Setelah negosiasi alot melalui pesan teks terenkripsi yang menggunakan kode nama-nama mineral (misalnya, "Apakah 'Kuarsa Mawar' siap dikirim?" yang berarti "Apakah barangnya ada?"), mereka setuju untuk bertemu di Jembatan Andesit Tua pada tengah malam.
+
+Malam itu, kabut tebal menyelimuti Kota Batu Licin, menambah suasana misterius. Pak Bronto tiba di jembatan, membawa kotak kayu kecil berisi Batu Cincin Pelangi. Jantungnya berdebar kencang. Di seberang jembatan, sesosok bayangan muncul dari kabut. Ternyata itu adalah seorang kolektor seni eksentrik yang sangat kaya raya, Tuan Klawing namanya, yang terkenal karena obsesinya pada benda-benda aneh dan langka.
+
+"Jadi, ini dia," bisik Tuan Klawing, matanya berbinar saat Pak Bronto membuka kotak itu. Batu Cincin Pelangi berkilauan redup di bawah cahaya bulan yang menerobos kabut, pola melingkarnya tampak hidup. "Legenda itu benar... Keindahannya tak tertandingi."
+
+Tepat saat Tuan Klawing hendak menyerahkan tas berisi uang, sirene meraung di kejauhan. Lampu sorot menyapu jembatan. "ABI! Jangan bergerak! Letakkan batu itu!" Suara Ibu Seruni menggema melalui pengeras suara.
+
+Pak Bronto dan Tuan Klawing panik. Dalam kebingungan, Tuan Klawing tersandung, dan kotak kayu berisi Batu Cincin Pelangi terlepas dari tangan Pak Bronto, jatuh ke sungai yang deras di bawah jembatan. Batu legendaris itu hilang ditelan arus.
+
+Pak Bronto dan Tuan Klawing ditangkap, meskipun tanpa barang bukti utama, kasus mereka menjadi rumit. Penangkapan ini, ditambah dengan hilangnya Batu Cincin Pelangi yang mistis, entah bagaimana menandai titik balik. Kegilaan batu mulai mereda. Mungkin karena hilangnya artefak paling didambakan, atau mungkin karena orang-orang mulai menyadari absurditasnya, atau mungkin hanya karena tren baru—mengumpulkan tutup botol limun langka—mulai populer.
+
+Perlahan tapi pasti, pasar gelap batu menyusut. Sungai Kromium dibuka kembali, meskipun masih ada beberapa orang yang sesekali terlihat berkeliaran di tepiannya, lebih karena kebiasaan daripada keyakinan. Pak Bronto, setelah menjalani hukuman percobaan singkat karena "pelanggaran peraturan tata ruang mineralogi minor", kembali ke kecintaan lamanya: ia membuka toko kecil yang menjual spesimen geologi asli dan edukatif, meskipun penjualannya lambat. Mas Guntur, dengan bantuan PBA dan Pak Bambu Runcing, berhasil membangun kembali hidupnya. Ia kini menjalankan bisnis desain taman zen kecil-kecilan, menggunakan batu sebagai elemen estetika, bukan objek obsesi.
+
+Ibu Seruni dipromosikan menjadi kepala Departemen Pengendalian Tren Absurd Kota (jabatan baru yang diciptakan khusus untuknya), di mana ia sekarang sibuk menyelidiki potensi bahaya dari koleksi perangko atau demam yo-yo terbaru. Profesor Aglomerat akhirnya keluar dari persembunyiannya, menerbitkan buku klarifikasi berjudul "Ini Hanya Batu, Kawan: Panduan Rasional tentang Petrologi untuk Masyarakat Umum", yang sayangnya tidak laku keras.
+
+Kota Batu Licin perlahan kembali normal, meskipun sedikit lebih bijaksana, dan jauh lebih sadar akan betapa mudahnya sebuah kota tergelincir ke dalam jurang absurditas kolektif hanya karena beberapa kerikil yang tampak menarik. Dan di dasar Sungai Kromium, Batu Cincin Pelangi mungkin masih terbaring, berkilauan dalam kegelapan, menyimpan rahasianya sendiri, menunggu arus waktu atau tren aneh berikutnya.
+
+---
+
+**Illustration:** "A dimly lit back alley scene in a slightly damp, vaguely Indonesian town called Batu Licin. Pak Bronto, a middle-aged man looking like a worried geologist, nervously hands over a single, smooth, ordinary-looking grey river pebble from a worn velvet pouch to Mas Guntur, a twitchy young man whose eyes are fixated on the stone with intense desire. The background shows peeling posters and damp cobblestones, highlighting the mundane setting for this absurdly high-stakes transaction."

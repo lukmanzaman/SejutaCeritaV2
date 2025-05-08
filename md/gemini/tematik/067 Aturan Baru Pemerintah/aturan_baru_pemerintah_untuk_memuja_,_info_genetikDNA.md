@@ -1,0 +1,45 @@
+# Dekrit Agung Penghormatan Untaian Kehidupan
+
+## Sebuah Selasa Pagi yang Tidak Biasa Sama Sekali (Sebenarnya Cukup Biasa Saja, Sampai Tidak Lagi)
+
+Barnaby Buttercup memulai hari Selasanya dengan cara yang sama seperti 9.783 Selasa sebelumnya: dengan secangkir teh yang suhunya sedikit terlalu panas, roti panggang yang tingkat kegaringannya bisa diperdebatkan, dan perasaan samar bahwa ada sesuatu yang penting yang seharusnya ia ingat, tetapi kemungkinan besar itu hanya jadwal membuang sampah daur ulang. Barnaby adalah pria dengan eksistensi yang begitu teratur sehingga kalender dindingnya sering merasa minder. Ia bekerja sebagai Pengelola Arsip Tingkat Tiga di Departemen Reklasifikasi Hal-hal yang Mungkin Pernah Penting, sebuah pekerjaan yang melibatkan banyak debu dan sesekali staples yang macet.
+
+Namun, Selasa kali ini memiliki kejutan. Saat Barnaby sedang mengoleskan selai jeruk pada sudut roti panggangnya yang paling tidak gosong, pengumuman darurat pemerintah memotong siaran radio pagi yang biasanya memutar lagu-lagu lawas tentang cinta yang kandas dan cuaca yang tidak menentu. Suara bariton yang penuh wibawa, yang terdengar seperti perpaduan antara guru sejarah yang bosan dan mesin penjual otomatis yang rusak, mengumumkan berlakunya "Dekrit Agung Penghormatan Untaian Kehidupan".
+
+Intinya, pemerintah—dalam kebijaksanaannya yang sering kali sulit dipahami dan lebih sering lagi tidak praktis—telah memutuskan bahwa setiap warga negara kini diwajibkan secara hukum untuk "memuja" informasi genetik atau DNA mereka sendiri. Detailnya masih kabur, seperti foto liburan yang diambil dengan kamera kentang, tetapi implikasinya jelas: DNA bukan lagi sekadar urusan pribadi antara Anda dan kecenderungan genetik Anda terhadap kebotakan dini atau alergi terhadap udang. DNA kini adalah objek venerasi nasional.
+
+## Aplikasi, Ritual, dan Seekor Kucing yang Curiga
+
+Kepanikan ringan, seperti riak di kolam bebek, menyebar di masyarakat. Bukan kepanikan jenis "lari ke bukit sambil membawa kaleng biskuit", melainkan lebih ke jenis "apa lagi sekarang dan di mana saya harus mengantre?". Pemerintah, mengantisipasi kebingungan ini (atau mungkin justru menyebabkannya), segera meluncurkan aplikasi wajib bernama "PujiKode".
+
+Mengunduh "PujiKode" adalah pengalaman tersendiri. Prosesnya melibatkan pengisian formulir digital sepanjang tujuh belas halaman (termasuk pertanyaan esai tentang pendapat Anda mengenai bentuk heliks ganda yang paling estetis), verifikasi identitas melalui pemindaian retina yang dilakukan dengan mendekatkan ponsel ke mata secara berbahaya, dan persetujuan terhadap syarat dan ketentuan yang lebih panjang dari novel perang dan damai, ditulis dalam bahasa hukum yang tampaknya sengaja dirancang untuk menyebabkan sakit kepala ringan.
+
+Setelah berhasil masuk, pengguna diwajibkan mengunggah sampel DNA mereka. Bukan dengan teknologi canggih, tentu saja. Pemerintah menyediakan amplop khusus berwarna biru telur bebek pucat dengan lapisan anti-statis yang harus dikirim melalui pos terdaftar ke Pusat Pengolahan Data Genomik Nasional (PPGDN), sebuah bangunan beton tanpa jendela di pinggiran kota yang dirumorkan dijaga oleh robot pembersih lantai yang terlalu agresif. Barnaby, setelah pertimbangan matang antara sehelai rambut atau potongan kuku (yang tampaknya kurang "sakral"), memilih sehelai rambut dari sisirnya. Ia memasukkannya ke dalam amplop biru telur bebek itu dengan perasaan campur aduk antara kewajiban sipil dan kebodohan mutlak.
+
+Ritual pemujaan hariannya pun dimulai. Setiap pagi pukul 07:00 tepat, aplikasi "PujiKode" akan berbunyi nyaring (nada deringnya adalah versi chiptune dari simfoni ke-5 Beethoven yang dimainkan terlalu cepat) dan menampilkan visualisasi 3D heliks ganda DNA pengguna yang berputar-putar. Warga diwajibkan menatap layar ini selama lima menit penuh sambil "merenungkan keajaiban kode kehidupan" atau setidaknya mencoba untuk tidak tertidur. Barnaby menemukan bahwa aktivitas ini paling efektif dilakukan sambil menyikat gigi, menggabungkan penghormatan genetik dengan kebersihan mulut.
+
+Masalah muncul ketika Barnaby mulai curiga bahwa DNA yang ditampilkan di aplikasinya bukanlah miliknya. Visualisasi heliks gandanya terkadang menampilkan urutan genetik yang, menurut pengetahuannya yang terbatas dari kelas biologi SMA, lebih cocok untuk makhluk yang gemar tidur di bawah sinar matahari dan sesekali batuk bola bulu. Kecurigaannya semakin kuat ketika aplikasi mulai mengirimkan notifikasi seperti: "Analisis Genomik Hari Ini: Terdeteksi kecenderungan kuat untuk mengejar titik laser" dan "Saran Kesehatan: Pertimbangkan diet kaya ikan tuna." Rupanya, dalam kekacauan pengiriman sampel nasional, rambutnya mungkin tertukar dengan bulu Mochi, kucing tetangganya yang gemuk dan apatis.
+
+## Motivasi yang Diragukan dan Birokrat yang Bersemangat
+
+Mengapa pemerintah tiba-tiba begitu peduli dengan pemujaan DNA? Teori konspirasi bermunculan lebih cepat daripada jamur di musim hujan. Ada yang bilang ini cara untuk mendeteksi alien yang menyamar. Ada yang yakin ini skema untuk menjual data genetik ke perusahaan asuransi atau, lebih buruk lagi, ke produsen sereal sarapan. Agnez Adenina, tetangga Barnaby yang bekerja paruh waktu sebagai peramal cuaca amatir dan aktivis anti-gluten, bersikeras bahwa ini adalah cara pemerintah mengendalikan pikiran melalui "frekuensi resonansi basa nitrogen".
+
+Barnaby, dalam kapasitasnya sebagai Pengelola Arsip Tingkat Tiga, memiliki akses ke sudut-sudut berdebu birokrasi yang jarang terjamah. Suatu sore, saat mencoba menemukan dokumen tentang regulasi penggunaan klip kertas ukuran jumbo tahun 1987, ia secara tidak sengaja tersandung pada sebuah folder berlabel "Proyek Helix: Catatan Implementasi – SANGAT Rahasia (Jangan Dibaca, Serius)". Tentu saja, Barnaby membacanya.
+
+Isinya bukanlah rencana jahat untuk menguasai dunia atau bahkan skema pemasaran yang rumit. Kebenaran, seperti sering terjadi dalam urusan birokrasi, jauh lebih membosankan dan jauh lebih konyol. Ternyata, sistem komputer pusat yang menyimpan seluruh data kependudukan nasional—mulai dari nomor KTP hingga preferensi rasa es krim—mengalami crash katastrofik. Satu-satunya backup yang tersisa, yang dibuat oleh seorang pegawai magang yang terlalu antusias beberapa tahun lalu, adalah basis data genetik yang belum lengkap dan belum teruji.
+
+Dekrit Agung Penghormatan Untaian Kehidupan, dengan segala ritual dan aplikasinya, hanyalah cara yang luar biasa rumit dan teatrikal untuk memaksa semua orang mengunggah dan memverifikasi data DNA mereka secara berkala. "Pemujaan" adalah metafora yang dipilih oleh Komite Pemilihan Metafora Birokrasi (KPMB) untuk membuat proses database maintenance ini terdengar lebih agung dan tidak terlalu mirip pekerjaan rumah yang menyebalkan. Nada dering Beethoven chiptune dan visualisasi heliks ganda hanyalah pemanis.
+
+Pak Basuki Kromosomono, Kepala Sub-Direktorat Sinkronisasi Data Genomik dan Spiritualitas Terapan, yang sebelumnya dengan antusias menjelaskan filosofi mendalam di balik "kesatuan kosmik melalui kode genetik" kepada Barnaby, ternyata hanyalah seorang manajer IT tingkat menengah yang pandai berbicara omong kosong.
+
+## Resolusi yang Tidak Terlalu Resolutif
+
+Barnaby menatap memo rahasia di tangannya, lalu menatap ponselnya yang menampilkan DNA Mochi si kucing berputar anggun. Ia bisa saja membocorkan kebenaran ini. Ia bisa mengguncang fondasi negara dengan mengungkapkan bahwa pemujaan nasional ini hanyalah solusi IT yang dibungkus pita spiritual. Tapi kemudian ia membayangkan kekacauan yang akan terjadi: konferensi pers, investigasi, formulir tambahan yang harus diisi, dan kemungkinan besar, penurunan pangkat menjadi Pengelola Arsip Tingkat Dua (yang melibatkan lebih banyak debu).
+
+Selain itu, aplikasi "PujiKode" baru saja mendapat pembaruan. Sekarang ada fitur "Mode Zen Mitokondria" dengan suara latar ombak pantai. Dan jujur saja, menatap DNA kucing sambil membayangkan pantai jauh lebih menenangkan daripada memikirkan krisis data kependudukan.
+
+Barnaby dengan hati-hati meletakkan kembali folder rahasia itu di tempatnya, di antara dokumen regulasi klip kertas dan proposal usang tentang standardisasi warna tinta pulpen. Ia kembali ke mejanya, membuka aplikasi "PujiKode", dan menghabiskan lima menit berikutnya merenungkan misteri kehidupan, atau setidaknya, misteri mengapa Mochi begitu menyukai ikan tuna kalengan. Selasa kembali menjadi biasa saja, dalam ketidakbiasaannya yang baru dan sangat birokratis. Di suatu tempat, seekor kucing mendengkur puas, tidak menyadari status barunya sebagai objek pemujaan nasional secara tidak sengaja.
+
+---
+
+**Illustration:** "A man in a drab office cubicle staring intently at his smartphone, which displays a glowing, rotating cat DNA helix. Around him, colleagues are similarly engrossed with their phones showing various DNA strands. On the wall is a large, overly bureaucratic poster titled 'DEKRIT AGUNG PENGHORMATAN UNTAIAN KEHIDUPAN' with complex diagrams and confusing arrows. A fat, indifferent cat sleeps soundly on a nearby filing cabinet."

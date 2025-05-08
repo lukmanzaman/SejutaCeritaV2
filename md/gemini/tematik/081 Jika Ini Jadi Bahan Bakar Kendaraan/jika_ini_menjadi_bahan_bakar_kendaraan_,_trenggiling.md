@@ -1,0 +1,49 @@
+# Krisis Sisik Skala Nasional
+
+## Angkot Aroma Semut dan Birokrasi Berlendir
+
+Pak Warto menepuk-nepuk dasbor angkot Kijang tuanya yang kini berwarna hijau pupus, warna resmi kendaraan berbahan bakar alternatif terbaru: TrenggiFuel™. Bukan karena sayang, tapi lebih karena berusaha mengusir seekor lalat buah yang tampak sangat tertarik dengan aroma samar yang keluar dari ventilasi AC. Aroma itu, yang dengan murah hati bisa dideskripsikan sebagai perpaduan antara semut rangrang panggang dan kaus kaki basah yang terlupakan di bawah jok, adalah salah satu dari banyak keunikan berkendara dengan energi terbarukan dari sisik.
+
+"Sudah kubilang, ini bukan kemajuan, ini kemunduran beraroma aneh," gumam Pak Warto pada dirinya sendiri, sebuah kebiasaan yang berkembang sejak pemerintah kota Sukamajuterus, dalam kebijaksanaan mereka yang tak terbatas dan tampaknya sedikit mabuk kepayang oleh presentasi PowerPoint yang terlalu berwarna, memutuskan untuk menjadikan kota itu sebagai pilot project bahan bakar berbasis trenggiling.
+
+Alasan resminya adalah "diversifikasi energi" dan "mendukung fauna lokal", meskipun argumen terakhir itu agak goyah mengingat trenggiling yang dimaksud harus melalui proses yang, yah, kurang mendukung kelangsungan hidup fauna tersebut. Prosesnya dirahasiakan, melibatkan banyak tabung kaca berputar dan suara mendesis yang mencurigakan di pabrik konversi pinggir kota yang dijaga oleh satpam yang lebih mirip penjaga pintu klub malam daripada petugas keamanan pabrik energi.
+
+Masalah Pak Warto bukan hanya soal aroma. Mesin angkotnya kini mengeluarkan suara baru. Bukan lagi deru gagah mesin tua, tapi lebih mirip dengkuran kucing raksasa yang sedang bermimpi dikejar tikus. Kadang, saat berhenti di lampu merah, terdengar suara 'klik-klik' pelan dari bawah kap mesin, seolah ada yang sedang menyusun ulang puzzle internalnya. Lalu ada masalah pengisian bahan bakar. SPBT (Stasiun Pengisian Bahan Bakar Trenggiling™) hanya ada satu, di bekas lapangan voli kelurahan, dan antreannya mengular seperti ular sanca kekenyangan birokrasi.
+
+Untuk mengisi tangki, Pak Warto harus menunjukkan formulir T-RG-007B (revisi ke-empat, jangan sampai salah bawa yang revisi tiga, itu untuk kendaraan roda tiga atau lebih dengan gandar ganjil), yang harus ditandatangani kepala bengkel langganan (sebagai bukti kelayakan mesin menerima TrenggiFuel™), disahkan oleh Pak Lurah (sebagai bukti domisili di zona pilot project), dan terakhir dicap basah oleh petugas dari Dinas Peternakan dan Perikanan Air Tawar (yang entah apa hubungannya, tapi ada di peraturan). Proses ini seringkali memakan waktu lebih lama daripada perjalanan dari Sukamajuterus ke ibukota provinsi sambil mendorong angkotnya.
+
+## Aktivis Bingung dan Pasar Gelap Sisik
+
+Di tengah kekacauan administratif ini, muncullah Bu Laksmi Suryaningtyas, seorang aktivis lingkungan lokal dengan semangat membara dan fokus yang agak… cair. Beliau sering terlihat berorasi di depan SPBT darurat, memegang poster bertuliskan "Trenggiling Bukan Bensin!" dengan gambar seekor tapir yang tampak bingung (karena beliau kesulitan menemukan gambar trenggiling yang cukup dramatis dan fotogenik).
+
+"Saudara-saudara!" seru Bu Laksmi suatu pagi, suaranya nyaris tenggelam oleh dengkuran serempak dari antrean angkot. "Kita harus hentikan eksploitasi ini! Trenggiling adalah makhluk nokturnal yang pemalu! Bagaimana perasaan mereka jika tahu sisik mereka kini menggerakkan angkot yang ugal-ugalan di siang bolong? Ini tidak menghormati circadian rhythm mereka!"
+
+Pak Warto, yang terjebak di antrean nomor 37, hanya bisa menghela napas. "Bu," katanya pelan saat Bu Laksmi mendekat untuk membagikan brosur tentang pentingnya kompos dari kulit pisang. "Masalahnya bukan circadian rhythm, Bu. Masalahnya formulir saya kurang satu cap dari Dinas Kebersihan Pertamanan, katanya kemarin ada revisi lagi."
+
+Sementara Bu Laksmi sibuk memperjuangkan hak tidur siang trenggiling, masalah lain muncul: kelangkaan. Permintaan TrenggiFuel™ yang dipaksakan melebihi pasokan trenggiling legal. Tak ayal, pasar gelap sisik pun merebak. Di gang-gang sempit belakang pasar induk, transaksi bisik-bisik terjadi. Bukan lagi soal ganja atau miras oplosan, tapi kantong-kantong berisi sisik trenggiling kering dengan kualitas meragukan. Harganya? Lebih mahal dari bensin super sebelum subsidi dicabut tiga kali berturut-turut. Beberapa pengemudi nekat mencoba mengoplos TrenggiFuel™ dengan air tebu atau bahkan minyak jelantah, menghasilkan efek samping yang spektakuler seperti knalpot yang menyemburkan asap berwarna pelangi dan mesin yang tiba-tiba memainkan lagu dangdut koplo versi instrumental.
+
+## Rahasia Empedu dan Festival Kekacauan
+
+Semua ini, ironisnya, berasal dari ketidaksengajaan monumental. Dr. Pradityo Pranoto, seorang ilmuwan lokal yang lebih dikenal karena koleksi perangko bergambar jamurnya daripada penemuan ilmiahnya, sebenarnya tidak berniat menciptakan bahan bakar alternatif. Proyek aslinya adalah mengembangkan obat kuat super dari empedu trenggiling, didanai oleh seorang pengusaha jamu kaya raya yang ingin mendominasi pasar "kejantanan pria usia senja".
+
+Saat salah satu eksperimennya – yang melibatkan blender dapur dimodifikasi, ekstrak empedu, dan sengatan listrik kecil dari baterai mainan – menghasilkan cairan hijau berpendar yang secara tidak sengaja menetes ke mesin pemotong rumputnya, mesin itu meraung hidup dengan kekuatan sepuluh kuda dan langsung memotong habis seluruh kebun mawarnya dalam tujuh detik sebelum akhirnya mati mendengkur. Pengukuran energi yang dilakukan Dr. Pranoto (menggunakan voltmeter yang dipinjam dari tukang reparasi TV) menunjukkan angka yang "cukup mengesankan".
+
+Sebuah proposal yang ditulis dengan tergesa-gesa (dan sedikit melebih-lebihkan potensi energi sambil mengabaikan asal-usul obat kuatnya) sampai ke meja Pak Broto, Kepala Dinas Perhubungan, Energi, dan Wisata Kuliner Sukamajuterus. Pak Broto, yang kapasitas pemahamannya tentang sains setara dengan kemampuan seekor siput memahami aljabar linear, hanya melihat kata "energi terbarukan", "potensi ekonomi lokal", dan "peluang foto bersama gubernur". Sisanya, seperti kata pepatah, adalah sejarah birokrasi yang ditulis di atas formulir rangkap lima.
+
+Puncak dari kegilaan ini adalah "Festival TrenggiFuel™ Nasional Gemilang" yang diorganisir oleh Pemkot. Alun-alun kota dihiasi patung trenggiling raksasa dari styrofoam, stan-stan menjual makanan ringan berbentuk sisik, dan lomba "Angkot Berdengkur Paling Merdu". Kekacauan tak terhindarkan. Pasokan TrenggiFuel™ oplosan dari pasar gelap membanjiri acara. Beberapa angkot mulai menunjukkan perilaku aneh: satu angkot tiba-tiba mencoba menggulung diri saat diparkir miring, yang lain menolak berjalan di atas aspal basah, dan angkot Pak Warto mulai mengeluarkan suara decitan pelan setiap kali melihat truk pengangkut semut rangrang.
+
+Di tengah keributan, Pak Warto dan Bu Laksmi (yang datang untuk protes tapi malah terjebak membantu mengatur parkir karena disangka panitia oleh satpam) tanpa sengaja menemukan sebuah tas dokumen yang tertinggal di bawah patung trenggiling styrofoam. Isinya: catatan asli Dr. Pranoto.
+
+## Pencerahan Enzimatik dan Akhir Era Sisik
+
+Mereka membaca dengan dahi berkerut. Catatan itu penuh diagram aneh, rumus kimia yang lebih mirip coretan anak TK, dan keluhan tentang susahnya mendapatkan empedu segar. Lalu mereka menemukan paragraf kunci: "…bukan sumber energi primer. Cairan hijau ini tampaknya mengandung enzim simbiosis kompleks (sementara dinamakan Pangolinase-Alpha) yang, ketika berinteraksi dengan logam mesin pembakaran dalam, memicu respons pseudo-biologis. Mesin seolah 'tertipu', menganggap dirinya adalah sistem pencernaan trenggiling, dan mulai memproses hidrokarbon (bensin/solar biasa) dengan efisiensi metabolik yang absurd, sekitar 98.7%. Efek samping: perilaku mirip trenggiling acak dan kebutuhan akan sisik sebagai 'suplemen' katalitik agar enzim tetap stabil. Ini bukan bahan bakar, ini… pembajakan biologis pada mesin!"
+
+Semua jadi jelas. Trenggiling tidak dibakar. Mereka hanya 'meyakinkan' mesin bahwa mereka adalah trenggiling. Kebutuhan sisik hanya untuk menjaga ilusi itu tetap berjalan. Seluruh kebijakan nasional dibangun di atas kesalahpahaman fundamental seorang birokrat terhadap catatan seorang ilmuwan eksentrik yang mencoba membuat obat kuat.
+
+Festival dibubarkan lebih awal dengan alasan "cuaca buruk" (padahal langit cerah benderang). Kebijakan TrenggiFuel™ diam-diam dicabut beberapa minggu kemudian, digantikan program "Gerakan Menanam Cabai di Polybag" yang jauh lebih tidak kontroversial. Dr. Pranoto menghilang dari peredaran, meninggalkan rumor bahwa ia terlihat di pesisir selatan mencoba memodifikasi perahu nelayan agar bisa berjalan dengan tenaga ubur-ubur.
+
+Pak Warto kembali menggunakan bensin biasa. Angkotnya berhenti mendengkur dan bau semut panggang menghilang, digantikan aroma bensin dan keringat yang familiar. Tapi kadang, saat malam sepi, ia bersumpah masih mendengar suara 'klik-klik' pelan dari bawah kap mesin. Bu Laksmi menulis buku panduan aktivis, tapi bab tentang trenggiling secara misterius hanya berisi resep gulai daun singkong. Sukamajuterus kembali normal, atau setidaknya, senormal kota yang pernah mencoba menjalankan transportasinya dengan sisik hewan pemalu.
+
+---
+
+**Illustration:** "An old, beat-up Indonesian angkot (minibus taxi) colored pale green, parked crookedly at a makeshift fuel station set up on a former volleyball court. The angkot looks slightly curled up, as if trying to roll into a ball. Wisps of smoke smelling faintly like roasted ants rise from its exhaust. A confused-looking activist holds a protest sign showing a picture of a tapir instead of a pangolin. In the background, long queues of similar angkots wait, their drivers holding complex bureaucratic forms. The overall atmosphere is chaotic, slightly grimy, and absurdly funny, rendered in a quirky, cartoonish style."

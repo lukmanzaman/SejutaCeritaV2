@@ -1,0 +1,74 @@
+# Riwayat Abu dari Akasia yang Menghapus Rumus
+
+Di Kota Lengkuas Merah, sebuah pemukiman yang udaranya selalu samar-samar beraroma rimpang pedas dan di mana kalender sepertinya punya beberapa hari tambahan khusus untuk festival-festival ganjil, pendidikan memiliki ritmenya sendiri. Salah satu puncak kalender akademik di SMP Negeri 0.5—sebuah institusi yang namanya saja sudah mengundang pertanyaan tentang kelengkapan kurikulumnya—adalah malam "Api Unggun Pembakar Kebodohan". Ritual tahunan ini, di atas kertas, bertujuan mulia: membakar secara simbolis catatan-catatan pelajaran yang dianggap mewakili kemalasan dan kebodohan siswa selama setahun, dengan harapan asapnya membawa pergi partikel-partikel ketidaktahuan. Namun, seperti banyak hal di Lengkuas Merah, praktiknya jauh lebih absurd dari teorinya.
+
+## ## Kayu Keramat dan Alergi yang Merepotkan
+
+Pak Sobirin, guru IPA yang rambutnya selalu terlihat seperti baru saja disetrum oleh eksperimen statis yang gagal, adalah penanggung jawab acara tahun ini. Tugas ini diterimanya dengan campuran antara pasrah dan sedikit ketakutan. Bukan karena apinya—Pak Sobirin cukup mahir menangani Bunsen burner—tetapi karena logistik di baliknya, terutama pengadaan kayu bakar khusus. Api Unggun Pembakar Kebodohan tidak bisa menggunakan sembarang kayu. Tradisi menuntut penggunaan "Kayu Jati Pemikir," jenis kayu langka yang konon hanya tumbuh di Lereng Gunung Tapak Kaki Raksasa, di sebuah hutan kecil yang dijaga ketat oleh sekawanan bajing semi-sentien yang memiliki selera humor sarkastik dan pemahaman mendalam tentang hukum barter.
+
+Kayu Jati Pemikir dipercaya memiliki pori-pori mikroskopis yang mampu menyerap "aura kebodohan" saat dibakar. Asapnya, yang berwarna ungu muda dan berbau seperti buku tua yang sedikit lembap, dianggap sebagai pembersih intelektual. Mendapatkan kayu ini adalah sebuah opera tersendiri. Pak Sobirin harus bernegosiasi dengan para bajing penjaga, yang biasanya meminta bayaran berupa kacang kenari kualitas ekspor dan teka-teki silang yang sangat sulit. Tahun ini, negosiasi berjalan alot. Para bajing menaikkan tarif mereka, menuntut tambahan berupa langganan majalah gosip selebriti lokal edisi terbaru.
+
+Di sinilah masalah dimulai. Selain kerumitan negosiasi, Pak Sobirin memiliki satu kelemahan pribadi yang krusial: ia alergi parah terhadap antusiasme bajing. Bukan bulu bajing, bukan gigitan bajing, tetapi spesifik pada ekspresi antusiasme mereka. Jika seekor bajing terlalu bersemangat—misalnya, saat berhasil menukar setumpuk kayu dengan teka-teki silang yang jawabannya "lengkuas"—Pak Sobirin akan bersin tak terkendali, matanya berair, dan kemampuannya membedakan jenis kayu menurun drastis.
+
+Pada hari pengambilan kayu, tepat setelah transaksi berhasil (para bajing sangat gembira mendapatkan edisi terbaru majalah yang memuat skandal asmara penyanyi dangdut lokal), seekor bajing muda, dalam luapan kebahagiaan, melakukan tarian kemenangan yang melibatkan lompatan akrobatik dan kibasan ekor energetik tepat di depan wajah Pak Sobirin. Reaksi alergi Pak Sobirin pun kambuh seketika. Dalam keadaan bersin-bersin dan pandangan kabur, ia salah mengambil tumpukan kayu. Alih-alih Kayu Jati Pemikir yang berwarna cokelat keemasan dengan serat halus, ia tanpa sadar memuat "Kayu Akasia Amnesia" ke gerobaknya. Kayu ini, yang secara visual agak mirip tetapi memiliki semburat kehijauan samar dan bau seperti kapur barus yang terlupakan, biasanya digunakan oleh para bajing untuk proyek-proyek rahasia mereka yang melibatkan pelupaan lokasi penyimpanan kacang musiman agar hidup terasa lebih menantang.
+
+## ## Malam Api Unggun yang Berasap Lain
+
+Malam Api Unggun Pembakar Kebodohan tiba. Halaman sekolah SMP Negeri 0.5 dihiasi lampion dari botol bekas dan spanduk bertuliskan slogan-slogan motivasi yang sedikit salah ketik ("Raih Prestasi, Jangan Malas Sepreti Kucing Tidur"). Para siswa berbaris rapi, masing-masing memegang setumpuk kertas—catatan rumus matematika yang membingungkan, rangkuman sejarah yang terasa lebih fiktif daripada sejarah itu sendiri, esai bahasa Indonesia tentang manfaat menabung yang ditulis setengah hati. Raut wajah mereka campuran antara lega karena bisa membuang beban pikiran dan cemas kalau-kalau asapnya tidak cukup kuat menyerap kebodohan mereka.
+
+Pak Sobirin, masih sedikit sesak napas sisa alergi kemarin, memberikan pidato pembukaan yang agak terbata-bata tentang pentingnya melepaskan masa lalu dan menyambut masa depan yang lebih cerdas. Ia kemudian menyalakan tumpukan kayu Akasia Amnesia dengan obor seremonial yang gagangnya terbuat dari penggaris kayu patah. Api berkobar, lebih cepat dan lebih terang dari biasanya. Namun, keanehan pertama mulai terasa. Asap yang membubung bukanlah ungu muda lembut seperti tahun-tahun sebelumnya, melainkan hijau pucat keruh, dan baunya bukan seperti buku tua, melainkan seperti penghapus karet yang terbakar dicampur sedikit aroma kapur barus.
+
+Para siswa, satu per satu, maju dan melemparkan tumpukan kertas mereka ke dalam api. Asap hijau semakin pekat, menyelimuti halaman sekolah dalam kabut tipis yang anehnya terasa sejuk. Beberapa siswa mulai menguap. Yang lain tampak termenung, menatap api dengan pandangan kosong. Tidak ada yang menyadari apa yang sebenarnya terjadi sampai keesokan paginya.
+
+## ## Efek Samping yang Tidak Tercantum dalam Manual
+
+Senin pagi di SMP Negeri 0.5 dimulai seperti biasa, kecuali tidak sama sekali. Di kelas matematika Bu Retno, guru paling disiplin yang bahkan tabel perkalian pun diajarkan dengan nada militeristik, keanehan pertama terdeteksi. Ketika Bu Retno bertanya, "Siapa yang masih ingat rumus luas lingkaran?" seisi kelas terdiam. Bukan diam karena takut atau malas menjawab, tapi diam karena benar-benar kosong. Pandangan mereka jernih, polos, seolah konsep 'lingkaran' dan 'luas' baru pertama kali mereka dengar.
+
+"Pi kali jari-jari kuadrat?" Bu Retno mencoba memancing, suaranya mulai bergetar.  
+Seorang siswa di barisan depan, Dodo, yang biasanya paling cepat menjawab (atau paling cepat menyontek), mengerutkan kening. "Pi itu... merek minuman yogurt, Bu?"
+
+Kepanikan mulai menjalar. Di kelas Sejarah Pak Tarmuji, tidak ada satu pun siswa yang bisa mengingat siapa Pangeran Diponegoro, meskipun mereka bisa dengan lancar menyanyikan jingle iklan sirup terbaru yang tayang tadi malam. Di kelas Bahasa Inggris Ms. Winda, kata "is," "am," dan "are" lenyap dari kosakata kolektif mereka, digantikan oleh kebingungan murni. Anehnya, ingatan mereka tentang hal-hal di luar pelajaran—harga cilok di kantin, episode terbaru sinetron "Azab Tukang Gorengan Lupa Meniriskan Minyak," nama-nama semua anggota grup K-Pop populer—masih utuh, bahkan lebih tajam dari biasanya.
+
+Fenomena ini menyebar cepat. Ternyata, asap dari Kayu Akasia Amnesia tidak membakar kebodohan. Ia secara selektif menghapus ingatan tentang informasi akademis yang dipelajari selama setahun terakhir. Semakin dekat seorang siswa berdiri dengan api unggun, semakin parah efeknya. Beberapa siswa yang berdiri paling depan bahkan lupa cara memegang pensil dengan benar, meskipun masih jago bermain game di ponsel.
+
+## ## Investigasi Darurat dan Teori Konspirasi Rimpang
+
+Kepala Sekolah, Bapak Hartono—seorang pria berperut buncit yang percaya semua masalah bisa diselesaikan dengan rapat panjang dan konsumsi kue lapis legit—segera membentuk "Tim Investigasi Insiden Asap Akademik." Tim ini terdiri dari Pak Sobirin (yang kini dijuluki "Arsitek Amnesia Massal"), Bu Retno (yang membawa meteran untuk mengukur tingkat kelupaan siswa), dan Pak Bejo, guru kesenian yang percaya bahwa solusi masalah ini terletak pada terapi warna menggunakan cat air berbahan dasar ekstrak kunyit.
+
+Investigasi awal menemui jalan buntu. Pak Sobirin, setelah pulih dari alerginya dan menyadari kesalahannya, menunjuk pada tumpukan sisa kayu Akasia Amnesia sebagai biang keladi. Namun, bagaimana asap kayu bisa secerdas itu, memilih hanya menghapus rumus dan tanggal sejarah, sambil membiarkan ingatan tentang resep seblak ceker tetap aman?
+
+Teori-teori mulai bermunculan di ruang guru, mulai dari yang ilmiah (paparan senyawa kimia langka yang mempengaruhi neurotransmiter spesifik) hingga yang lebih khas Lengkuas Merah (sabotase oleh roh penunggu pohon Akasia yang tersinggung karena kayunya dipakai tanpa izin, atau konspirasi produsen lengkuas lokal yang ingin membuktikan bahwa kecerdasan hanya bisa ditingkatkan melalui konsumsi rimpang pedas mereka). Pak Bejo bersikeras bahwa frekuensi warna hijau pucat asap telah mengganggu "resonansi memori alfa" siswa, dan solusinya adalah melukis mural besar berwarna jingga cerah di dinding sekolah.
+
+Sementara itu, para bajing dari Lereng Gunung Tapak Kaki Raksasa muncul di gerbang sekolah, menuntut kompensasi atas penggunaan Kayu Akasia Amnesia mereka secara ilegal. Rupanya, kayu itu adalah bagian penting dari sistem navigasi pelupaan kacang mereka, dan hilangnya tumpukan kayu tersebut telah menyebabkan krisis internal di komunitas bajing, dengan banyak bajing kini tidak bisa menemukan simpanan makanan mereka untuk musim hujan. Negosiasi antara Bapak Hartono dan delegasi bajing (yang dipimpin oleh seekor bajing tua bermata satu yang dijuluki "Profesor Krek") berlangsung tegang, melibatkan pertukaran ancaman halus dan penawaran biji bunga matahari kualitas premium.
+
+## ## Ujian Nasional di Ambang Kehampaan Memori
+
+Masalah terbesar datang ketika jadwal Ujian Akhir Nasional (UAN) semakin dekat. Bagaimana siswa SMP Negeri 0.5 bisa mengikuti ujian jika mereka secara kolektif lupa apa itu aljabar, siapa saja penulis Angkatan Balai Pustaka, dan mengapa air mendidih pada 100 derajat Celsius (beberapa siswa bahkan berteori air mendidih karena "marah")? Reputasi sekolah, yang sebelumnya hanya "sedikit di bawah rata-rata," kini terancam menjadi "pusat amnesia terstruktur."
+
+Para guru mencoba berbagai metode pemulihan memori darurat. Bu Retno mencoba mengulang pelajaran setahun penuh dalam tiga hari menggunakan teknik hipnosis amatir dan slide presentasi super cepat. Hasilnya: siswa hanya semakin pusing dan mulai mengasosiasikan rumus Pythagoras dengan rasa mual. Pak Tarmuji mencoba metode "reka ulang sejarah hidup," di mana siswa memerankan tokoh-tokoh sejarah sambil makan makanan tradisional. Ini hanya berakhir dengan kekacauan ketika "Pangeran Diponegoro" (diperankan oleh Dodo) secara tidak sengaja menyiram "Jenderal De Kock" (diperankan oleh siswa lain) dengan kuah gudeg.
+
+Ms. Winda mencoba memutar lagu-lagu pop berbahasa Inggris dengan volume maksimal, berharap kosakata subconsciously meresap. Efeknya hanya membuat para siswa mahir menyanyikan reff lagu tentang patah hati remaja, tetapi tetap tidak bisa membedakan antara present tense dan past tense. Pak Bejo, tentu saja, memulai proyek mural jingganya, yang sayangnya lebih mirip tumpahan jus jeruk raksasa daripada terapi warna.
+
+## ## Intervensi Bajing dan Solusi Beraroma Lengkuas
+
+Di tengah keputusasaan, solusi datang dari sumber yang tak terduga: para bajing. Setelah mencapai kesepakatan kompensasi dengan Bapak Hartono (yang melibatkan pasokan kacang mete seumur hidup dan pembangunan rumah pohon mewah di halaman sekolah), Profesor Krek, si bajing tua bermata satu, mengungkapkan bahwa efek Kayu Akasia Amnesia sebenarnya bisa dilawan.
+
+"Kayu itu," jelas Profesor Krek melalui serangkaian decitan dan gerakan ekor yang diterjemahkan dengan susah payah oleh Pak Sobirin (yang kini membawa obat anti-alergi dosis tinggi setiap saat), "bekerja dengan membekukan sementara jalur sinaptik yang berhubungan dengan informasi hafalan non-esensial. Bagi kami, itu lokasi kacang. Bagi anak-anak ini, rupanya rumus matematika."
+
+Penawarnya, menurut Profesor Krek, cukup sederhana namun spesifik: menghirup asap dari lengkuas merah asli Kota Lengkuas Merah yang dibakar, sambil secara bersamaan mencoba memecahkan teka-teki logika yang cukup rumit. Kombinasi antara aroma pedas khas lengkuas dan stimulasi mental dari teka-teki akan "mencairkan" jalur sinaptik yang beku.
+
+Maka, dimulailah "Operasi Pemulihan Memori Lengkuas." Halaman sekolah sekali lagi dipenuhi asap, kali ini beraroma pedas menyengat dari tumpukan lengkuas yang dibakar di atas anglo-anglo kecil. Para guru berkeliling memberikan teka-teki kepada siswa yang menghirup asap: "Jika Budi punya 5 apel dan Siti punya 3 jeruk, berapa kecepatan rata-rata kereta api Argo Bromo Anggrek jika berangkat dari Stasiun Gambir pukul 08.00?" atau "Apa persamaan antara gajah dan kulkas?" (Jawaban: Keduanya tidak bisa memanjat pohon kelapa).
+
+Prosesnya aneh, kacau, dan baunya luar biasa. Beberapa siswa mulai mengingat kembali rumus-rumus, tetapi tercampur dengan jawaban teka-teki. Seorang siswa tiba-tiba berteriak, "E = mc², karena pintu kulkas ada di depan!" Yang lain mulai menggambar diagram sel tumbuhan yang bentuknya mirip teka-teki silang.
+
+## ## Pendidikan Gaya Baru Lengkuas Merah
+
+Ujian Akhir Nasional tetap dilaksanakan. Hasilnya... unik. Siswa SMP Negeri 0.5 tidak lulus dengan gemilang, tetapi juga tidak gagal total. Jawaban mereka penuh dengan logika absurd, campuran antara fakta yang setengah diingat dan solusi teka-teki yang aneh. Esai sejarah mereka mungkin menyebutkan bahwa Perang Diponegoro dimenangkan karena pihak Belanda kehabisan stok lengkuas. Soal fisika dijawab dengan referensi pada harga kacang mete.
+
+Anehnya, pengawas ujian dari pusat, setelah kebingungan awal, justru terkesan dengan "kreativitas pemecahan masalah" siswa Lengkuas Merah. SMP Negeri 0.5 tidak lagi dilihat sebagai pusat amnesia, melainkan sebagai "laboratorium pemikiran lateral."
+
+Api Unggun Pembakar Kebodohan tahun berikutnya tetap diadakan, tetapi dengan modifikasi. Penggunaan Kayu Jati Pemikir kembali diberlakukan, diawasi ketat oleh Pak Sobirin (yang kini memakai masker anti-alergi standar industri) dan perwakilan bajing. Namun, sebagai tindakan pencegahan, sedikit bubuk lengkuas kini ditaburkan ke dalam api, "untuk keseimbangan," kata Bapak Hartono. Pendidikan di Kota Lengkuas Merah mungkin telah gagal menurut standar konvensional gara-gara satu api unggun yang salah kayu, tetapi mereka berhasil menemukan cara belajar yang baru, yang melibatkan lebih banyak rimpang, teka-teki, dan negosiasi antarspesies. Pak Sobirin sendiri mendapatkan gelar tidak resmi baru: "Pawang Asap Akademik dan Konsultan Hubungan Manusia-Bajing." Hidup di Lengkuas Merah memang tidak pernah membosankan.
+
+---
+
+**Illustration:** "A whimsical night scene in a schoolyard. A large bonfire made of slightly greenish wood emits thick, pale green smoke smelling faintly of mothballs. Students stand around it, looking confusedly at pieces of paper before throwing them into the fire. In the foreground, a flustered teacher (Pak Sobirin) is sneezing uncontrollably while accidentally grabbing the wrong pile of wood, watched by sarcastic-looking squirrels wearing tiny negotiator badges sitting on a nearby fence."

@@ -1,0 +1,51 @@
+# Hidrasi Hambar Beraroma Kaus Kaki
+
+## Pagi yang Sedikit Aneh dari Biasanya
+
+Barnaby Klumpuk adalah pria yang hidup berdasarkan jadwal yang presisi nan membosankan. Pukul 06:17, alarm berbunyi dengan nada polifonik standar pabrikan ponsel murah. Pukul 06:23, ia sudah berada di dapur, siap melakukan ritual paling sakral dalam harinya: meneguk segelas besar air putih dingin dari keran yang telah ia percayai selama dua dekade terakhir. Air itu, bagi Barnaby, bukan sekadar H2O; itu adalah katalisator kesadaran, pembersih palet kehidupan sebelum kopi pagi yang pahit menyerbu.
+
+Namun, pagi itu, pada pukul 06:24, sesuatu terasa... salah. Sangat, sangat salah. Saat air menyentuh lidahnya, bukan kesegaran jernih yang ia rasakan, melainkan sebuah sensasi samar namun jelas, mengingatkannya pada aroma kaus kaki olahraga yang terlupakan di dasar tas gym selama akhir pekan yang lembap. Ia mengerjap. Mungkin sisa mimpi buruk tentang dikejar penagih pajak sambil mengenakan kostum brokoli? Ia mencoba lagi. Hasilnya sama. Air keran di apartemennya yang sederhana kini memiliki aftertaste tekstil bekas pakai.
+
+Awalnya, Barnaby menyalahkan pipa tua di gedungnya, atau mungkin sisa sabun cuci piring yang bandel di gelasnya (meskipun ia mencucinya tiga kali semalam, sesuai protokol kebersihan pribadinya). Tapi kepanikan mulai merayap ketika ia mendengar keluhan serupa dari tetangga sebelah, Pak Bronto, seorang pensiunan guru fisika yang kini mendedikasikan hidupnya untuk mengklasifikasikan jenis-jenis awan kumulonimbus. "Barnaby," seru Pak Bronto dari balkonnya, "Apakah airmu juga terasa seperti... seperti handuk basah yang ditinggal di ruang ganti kolam renang?"
+
+Ternyata, itu bukan masalah lokal. Dalam beberapa jam, seluruh kota Grumbelberg mendapati diri mereka terjebak dalam apa yang kemudian dikenal sebagai "Insiden Hidrasi Hambar Beraroma Kaus Kaki". Air, elemen paling mendasar dan sering diabaikan, tiba-tiba menjadi musuh sarapan pagi.
+
+## Teori, Panik, dan Jus Alpukat
+
+Kepanikan, seperti biasa, menyebar lebih cepat daripada gosip terbaru tentang skandal percintaan iguana peliharaan walikota. Orang-orang menyerbu supermarket, bukan untuk air kemasan (yang secara misterius juga terpengaruh fenomena aneh ini), tetapi untuk minuman alternatif: soda, jus buah kemasan, bahkan susu kental manis yang diencerkan (sebuah tindakan putus asa yang hanya bisa dibayangkan dalam kondisi krisis terburuk). Antrean panjang terbentuk di depan kedai jus, di mana orang-orang yang biasanya mencibir gaya hidup sehat kini rela membayar mahal untuk segelas jus alpukat atau smoothie kale, hanya untuk menghindari rasa kaus kaki di pagi hari. Efek samping pencernaan kolektif yang terjadi kemudian adalah cerita lain yang mungkin lebih baik tidak dibahas secara detail.
+
+Pihak berwenang, dalam hal ini diwakili oleh Bu Lurah Cantika Menawan, seorang wanita yang gaya rambutnya menentang gravitasi dan retorikanya menentang logika, mencoba menenangkan massa. Dalam konferensi pers yang disiarkan langsung di saluran TV lokal (yang kebetulan sedang menayangkan ulang sinetron laga tahun 90-an), Bu Cantika mengumumkan pembentukan "Satuan Tugas Penanggulangan Krisis Air Non-Konvensional" dan meluncurkan slogan: "Bersama Kita Hadapi Rasa Ini!" Solusi praktis yang ditawarkan? "Program diversifikasi hidrasi berbasis partisipasi komunitas," yang intinya menyarankan warga untuk saling berbagi resep minuman non-air. Tidak terlalu membantu.
+
+Sementara itu, dunia akademis Grumbelberg, yang diwakili oleh Profesor Agam Pinterbanget (nama yang ironisnya diberikan oleh orang tuanya yang berharap banyak), muncul dengan teori. Profesor Pinterbanget, seorang pria dengan kacamata setebal dasar botol soda dan kecenderungan untuk menjelaskan mekanika kuantum menggunakan analogi kue lapis, menyatakan bahwa penyebabnya adalah "osilasi sub-harmonik yang dipicu oleh gelombang elektromagnetik dari siaran ulang sinetron 'Naga Terbang Mencari Cinta'". Teorinya disambut skeptis, kecuali oleh sekelompok kecil warga yang segera mulai menghancurkan televisi tabung lama mereka dengan palu, berharap bisa mengembalikan rasa air yang normal. Itu, tentu saja, tidak berhasil, tapi setidaknya memberikan tontonan menarik bagi yang lain.
+
+## Penyelidikan Seorang Pecinta Rutinitas
+
+Barnaby Klumpuk, yang dunianya runtuh tanpa ritual air putih paginya, merasa tidak bisa hanya duduk diam dan menunggu Bu Lurah atau Profesor Pinterbanget menyelesaikan masalah. Didorong oleh keputusasaan murni dan kafein dari kopi yang kini terasa lebih pahit tanpa pembilasan air sebelumnya, ia memutuskan untuk melakukan investigasi sendiri.
+
+Ia mulai dari sumbernya: menara air utama kota, sebuah struktur besi tua berkarat yang tampak seperti kaki raksasa robot yang lupa bagian tubuh lainnya. Di dekat pagar perimeter yang reyot, di antara rumput liar dan bungkus permen karet bekas, ia menemukan sesuatu yang aneh: selembar kertas kusut. Itu bukan dokumen rahasia atau formula kimia, melainkan resep tulisan tangan untuk "Bolu Pandan Spesial Nyonya Rukmini", lengkap dengan instruksi "kocok telur dan gula hingga mengembang seperti awan sore". Di baliknya, ada coretan angka-angka dan simbol-simbol aneh yang tampak seperti notasi musik yang ditulis oleh seseorang yang sedang demam. Barnaby memasukkannya ke saku, merasa ini mungkin petunjuk, atau mungkin hanya sampah yang dibuang oleh pencinta kue yang ceroboh.
+
+Ia menghabiskan hari berikutnya mencoba memecahkan kode di balik resep bolu itu, sambil sesekali menyesap teh chamomile (yang kini juga terasa samar-samar seperti bagian dalam sepatu lari). Angka dan simbol itu tidak masuk akal. Apakah ini koordinat? Kode sandi? Atau instruksi rahasia untuk membuat bolu pandan yang bisa menetralisir rasa kaus kaki?
+
+## Kebenaran yang Terlalu Murni
+
+Pencerahan datang secara tidak sengaja ketika Barnaby menumpahkan sisa teh chamomile-nya ke kertas resep itu. Beberapa coretan tinta luntur, mengungkapkan huruf-huruf tersembunyi di bawahnya. Itu bukan notasi musik, melainkan anagram yang cerdik! Setelah beberapa jam menyusun ulang huruf ("BOLU PANDAN SPESIAL NYONYA RUKMINI" ternyata bisa diubah menjadi "NON-AKTIFKAN PANEL SIRKULASI PRIMER"), Barnaby menyadari bahwa resep itu adalah pesan tersembunyi.
+
+Dengan bantuan Pak Bronto (yang keahliannya dalam fisika ternyata berguna untuk memahami diagram panel listrik yang rumit) dan seorang tukang ledeng bernama Slamet (yang kebetulan lewat dan memiliki pemahaman intuitif tentang anagram aneh dan sistem perpipaan), mereka menyelinap kembali ke menara air. Di ruang kontrol bawah tanah yang lembap dan berbau lumut (bukan kaus kaki, untungnya), mereka menemukan sumber masalahnya.
+
+Bukan alien, bukan sabotase perusahaan soda, bukan pula kutukan dewa pipa. Pelakunya adalah sebuah mesin purifikasi air eksperimental super canggih bernama "Aquazero 9000", yang dipasang secara ilegal oleh Ignatius Loyola Purnomo, seorang insinyur pengolahan air pensiunan yang brilian namun eksentrik. Ignatius, yang selama bertahun-tahun frustrasi karena tagihan airnya selalu salah hitung oleh perusahaan air minum daerah (PDAM), memutuskan untuk menciptakan sistem pemurnian airnya sendiri yang sempurna. Terlalu sempurna, ternyata.
+
+Aquazero 9000 dirancang untuk menghilangkan semua partikel, mineral, dan jejak rasa dari air, menghasilkan H2O murni absolut. Namun, dalam upayanya mencapai kesempurnaan, Ignatius tanpa sengaja mengatur mesinnya ke tingkat "pemurnian ultra-maksimal". Hasilnya adalah air yang begitu murni, begitu kosong dari apa pun, sehingga indra perasa manusia, yang tidak terbiasa dengan ketiadaan rasa absolut, menginterpretasikannya sebagai sensasi yang paling mendekati kekosongan dalam memori kolektif mereka: bau kaus kaki basi. Resep bolu itu adalah kode darurat yang dibuat Ignatius jika mesinnya suatu hari menjadi liar, ditulis dengan anagram karena ia paranoid PDAM akan mencuri idenya.
+
+Dengan sedikit gemetar (dan bantuan kunci inggris Slamet untuk membuka panel yang macet), Barnaby menekan tombol merah besar bertuliskan "RESET KE PENGATURAN NORMAL (JANGAN DITEKAN KECUALI AIR TERASA SEPERTI SESUATU YANG ANEH)".
+
+## Kembalinya Rasa Hambar yang Dirindukan
+
+Perlahan tapi pasti, selama beberapa jam berikutnya, rasa kaus kaki mulai memudar dari air Grumbelberg. Kelegaan kolektif menyapu kota. Orang-orang keluar ke jalan, membuka keran taman, menyemprotkan air ke udara, dan meminumnya langsung dari selang dengan kebahagiaan yang biasanya hanya terlihat saat tim sepak bola lokal memenangkan pertandingan (sesuatu yang belum pernah terjadi dalam sejarah Grumbelberg).
+
+Barnaby Klumpuk kembali ke apartemennya. Pukul 06:23 keesokan paginya, ia berdiri di depan keran dapurnya. Dengan sedikit ketakutan, ia mengisi gelasnya. Ia meneguknya. Rasanya... normal. Hambar. Tidak ada rasa apa-apa. Dan itu adalah rasa terbaik yang pernah ia rasakan. Ia menghabiskan air itu dengan khidmat, setiap tegukan adalah pengingat betapa mudahnya kita meremehkan hal-hal paling sederhana sampai hal itu terasa seperti kaus kaki.
+
+Ignatius Purnomo ditangkap, diadili karena "menyebabkan keresahan publik melalui pemurnian air berlebihan", dan dibebaskan karena hakim memutuskan kejahatannya terlalu absurd untuk dihukum. Tagihan airnya, ironisnya, masih salah bulan berikutnya. Profesor Pinterbanget mengklaim kemenangan, menyatakan bahwa getaran dari penghancuran TV tua pasti telah mengganggu Aquazero 9000. Bu Lurah Cantika mengumumkan keberhasilan "Program Diversifikasi Hidrasi" dan segera melupakan Satuan Tugas yang ia bentuk. Hidup di Grumbelberg kembali normal, atau setidaknya, senormal mungkin di kota yang pernah mengalami krisis air beraroma kaus kaki. Dan Barnaby? Ia tetap bangun pukul 06:17, namun kini ia menghabiskan satu menit ekstra, hanya untuk menghargai air putihnya yang hambar dan membosankan.
+
+---
+
+**Illustration:** "A slightly panicked man, Barnaby Klumpuk, cautiously sips water from a glass, his face contorted in mild disgust, while beside him, the eccentric Professor Agam Pinterbanget triumphantly points a ridiculously complex scientific gadget towards an old, sparking television set broadcasting a cheesy 90s soap opera. In the background, a rusty water tower looms ominously under a sky filled with grumpy-looking clouds."

@@ -1,0 +1,45 @@
+# Sensasi Menthol Mengguncang Aspal
+
+## Awal Mula Kekacauan Beraroma Terapi
+
+Semua dimulai pada Selasa pagi yang sama sekali tidak istimewa, jenis Selasa di mana alam semesta tampaknya mengangkat bahu secara kolektif dan memutuskan bahwa tidak ada hal menarik yang perlu terjadi. Bagi Gunarto Pranadipa, seorang pria yang pekerjaannya melibatkan pemilahan formulir berdasarkan warna—pekerjaan yang membuatnya sering bertanya-tanya apakah abu-abu muda dan abu-abu gading benar-benar memerlukan kategori terpisah—Selasa ini terasa lebih 'Selasa' dari biasanya. Masalahnya ada pada motor bebek kesayangannya, "Si Merayap", sebuah mesin tahun 1998 yang suaranya lebih mirip penderita asma kronis daripada kendaraan bermotor. Pagi itu, Si Merayap menolak untuk hidup. Jarum bensinnya menunjuk ke huruf 'E' dengan kepastian yang suram, seolah mengejek Gunarto karena lupa mampir ke pom bensin semalam.
+
+Gunarto, dalam kepanikan khas pegawai rendahan yang takut terlambat barang semenit pun (karena mesin absensi di kantornya dikenal memiliki dendam pribadi terhadapnya), mengobrak-abrik bagasi motornya yang penuh dengan barang-barang yang relevansinya sudah kedaluwarsa: peta jalan tahun 2005, kuitansi parkir dari era sebelum tarif naik, dan, entah bagaimana, sebuah brosur seminar motivasi tentang "Melepaskan Elang di dalam Diri Anda" yang sudah menguning. Di tengah kekacauan itu, matanya tertuju pada sebotol kecil minyak angin cap Kupu-Kupu Malam, peninggalan ibunya yang bersikeras bahwa benda itu bisa menyembuhkan segala penyakit, mulai dari masuk angin hingga patah hati.
+
+Dalam momen keputusasaan yang hanya bisa dipahami oleh orang yang pernah berdebat dengan mesin absensi, sebuah ide—atau lebih tepatnya, bisikan kegilaan—muncul di benak Gunarto. "Yah," gumamnya pada Si Merayap, "Kau kan sedang 'masuk angin', mungkin ini bisa membantu?" Dengan logika yang hanya masuk akal jika Anda sudah menyerah pada kewarasan, Gunarto membuka tutup botol minyak angin itu dan menuangkan isinya yang berharga ke dalam tangki bensin Si Merayap. Aromanya yang tajam menusuk hidung, campuran menthol, kamper, dan sesuatu yang samar-samar mengingatkan pada harapan palsu.
+
+Ia menekan tombol starter. Si Merayap terbatuk sekali, dua kali, mengeluarkan kepulan asap beraroma balsam, lalu... hidup. Bukan sekadar hidup, tapi meraung dengan vitalitas yang belum pernah Gunarto dengar sebelumnya. Suaranya kini lebih mirip jet tempur mini daripada motor bebek tua. Dengan ragu, Gunarto menaiki motornya. Saat ia memutar gas, Si Merayap melesat maju dengan kecepatan yang membuat jalanan di depannya tampak kabur, meninggalkan jejak aroma minyak angin yang membingungkan para pejalan kaki dan membuat beberapa kucing jalanan bersin serempak.
+
+## Fenomena Semriwing dan Birokrasi Aroma
+
+Berita tentang motor Gunarto yang berjalan menggunakan minyak angin menyebar lebih cepat daripada gosip di ruang fotokopi kantor. Awalnya dianggap sebagai lelucon, tetapi ketika Gunarto dengan santai mengisi tangki Si Merayap dengan beberapa botol minyak angin di depan umum (karena pom bensin kini tampak begitu... konvensional), orang-orang mulai memperhatikan. Dalam beberapa hari, rak-rak minyak angin di apotek dan supermarket mulai kosong. Harga minyak angin meroket, melampaui harga kaviar impor dan tiket konser band rock legendaris.
+
+Fenomena ini, yang oleh media dijuluki "Revolusi Semriwing", memicu kehebohan nasional. Orang-orang mencoba menuangkan segala jenis cairan beraroma ke tangki kendaraan mereka: minyak kayu putih, balsam otot, bahkan parfum cologne murah. Hasilnya bervariasi. Beberapa motor hanya mengeluarkan bau wangi sebelum mogok total, sementara yang lain dilaporkan melaju mundur sambil memainkan lagu dangdut lawas (meskipun laporan terakhir ini kemungkinan besar adalah produk imajinasi jurnalis tabloid yang terlalu bersemangat).
+
+Pemerintah, seperti biasa, merespons dengan kecepatan glasier yang sedang malas-malasan. Setelah beberapa minggu rapat tanpa henti yang menghasilkan lebih banyak tumpukan kertas daripada solusi, dibentuklah sebuah badan baru: Direktorat Jenderal Pengawasan Aroma dan Propulsi Alternatif (DJ-PAPA). Kepala DJ-PAPA yang baru diangkat, Bapak Barnabas Sujiwo, seorang birokrat karir yang pencapaian terbesarnya adalah mendesain ulang formulir cuti sakit menjadi tiga rangkap, segera mengeluarkan peraturan pertamanya: "Setiap kendaraan yang menggunakan bahan bakar berbasis minyak esensial wajib dilengkapi dengan stiker 'Beraroma Terapi' dan dilarang melaju di zona bebas bau." Peraturan ini menimbulkan lebih banyak kebingungan daripada ketertiban, terutama karena tidak ada yang tahu di mana "zona bebas bau" itu berada.
+
+Sementara itu, para ilmuwan mencoba memahami sains di balik fenomena ini. Dr. Prudence Kusumawardhani, seorang ahli fisika partikel yang lebih sering terlihat meneliti pola remah biskuit di mejanya daripada partikel subatomik, mengajukan teori "Resonansi Menthol Kuantum". Menurutnya, molekul menthol dalam minyak angin, ketika terpapar getaran spesifik dari mesin dua tak model lama seperti Si Merayap, memasuki keadaan terstimulasi yang melepaskan energi setara dengan bahan bakar oktan tinggi. Teori ini disambut dengan skeptisisme luas, terutama setelah Dr. Prudence tidak sengaja membuat teko kopinya melayang selama presentasi.
+
+## Puncak Kebingungan dan Kebenaran yang Lebih Aneh
+
+Gunarto, sang pemicu kekacauan, kini menjadi selebriti dadakan. Ia diundang ke acara bincang-bincang pagi, menjadi bintang iklan minyak angin (dengan slogan "Nyalakan Mesinmu, Segarkan Harimu!"), dan bahkan ditawari untuk menulis buku otobiografi berjudul "Dari Formulir Abu-abu ke Jalanan Semriwing". Namun, di tengah ketenaran barunya, Gunarto merasa ada yang tidak beres. Si Merayap mulai menunjukkan perilaku aneh. Terkadang, motor itu akan berbelok sendiri ke arah toko jamu atau berhenti mendadak di depan panti pijat refleksi.
+
+Puncaknya terjadi saat perayaan Hari Transportasi Nasional. Gunarto dijadwalkan untuk memimpin parade kendaraan beraroma terapi. Saat ia menuangkan sebotol minyak angin edisi khusus (dengan tambahan glitter) ke tangki Si Merayap di depan kerumunan dan kamera TV, motor itu tidak menyala. Ia mencoba lagi. Tetap diam. Kepanikan melanda. Bapak Barnabas Sujiwo tampak pucat pasi, khawatir anggaran DJ-PAPA akan dipotong.
+
+Di tengah keheningan yang canggung, seorang petugas kebersihan tua yang sedang menyapu di dekat situ mendekati Gunarto. Namanya Pak Bejo, seorang pria yang telah bekerja di area balai kota selama empat dekade dan mengetahui lebih banyak rahasia kota daripada walikota sendiri.
+
+"Maaf, Nak," kata Pak Bejo sambil menunjuk ke bagian bawah mesin Si Merayap. "Itu kabel businya kendor. Tadi pagi saya lihat hampir copot pas sampeyan parkir."
+
+Dengan tangan gemetar, Gunarto memeriksa kabel busi. Benar saja, kabel itu longgar. Ia memasangnya kembali dengan benar. Lalu, dengan perasaan campur aduk antara harapan dan malu, ia menekan tombol starter. Si Merayap menyala dengan suara batuk khasnya yang familiar, tanpa raungan dahsyat, tanpa aroma menthol yang menusuk. Hanya suara motor tua biasa.
+
+Ternyata, selama ini minyak angin tidak ada hubungannya sama sekali. Kemampuan Si Merayap untuk hidup tempo hari adalah murni kebetulan—kombinasi antara kabel busi yang kebetulan terhubung sesaat dan mungkin sedikit efek plasebo pada Gunarto sendiri. Ledakan performa awal kemungkinan besar disebabkan oleh sisa-sisa bensin terakhir yang terbakar dengan cara yang tidak terduga, atau mungkin hanya imajinasi Gunarto yang terlalu aktif.
+
+## Dampak dan Aroma yang Tersisa
+
+Revolusi Semriwing berakhir secepat ia dimulai. Harga minyak angin kembali normal. DJ-PAPA diam-diam dibubarkan, dan Bapak Barnabas Sujiwo dipindahkan ke divisi pengarsipan dokumen keluhan masyarakat, sebuah pekerjaan yang ironisnya mirip dengan pekerjaan lama Gunarto. Stiker "Beraroma Terapi" menjadi barang koleksi yang aneh.
+
+Gunarto kembali ke kehidupannya yang biasa, memilah formulir berdasarkan warna, meskipun kini ia melakukannya dengan sedikit rasa malu dan trauma ringan terhadap aroma menthol. Si Merayap kembali menjadi motor bebek tua yang rewel. Namun, kadang-kadang, ketika angin bertiup dari arah yang tepat, Gunarto masih bisa mencium samar-samar aroma minyak angin di udara, sebuah pengingat akan masa singkat ketika dunia terasa sedikit lebih aneh, sedikit lebih semriwing, dan jauh lebih membingungkan. Dan entah kenapa, mesin absensi di kantornya kini tampak sedikit lebih ramah padanya. Mungkin ia hanya membayangkannya. Atau mungkin, mesin itu diam-diam juga menikmati aroma terapi tempo hari. Siapa tahu?
+
+---
+
+**Illustration:** "A chaotic city street scene where numerous old motorbikes are emitting fragrant, colorful menthol-scented smoke plumes. In the foreground, a confused-looking man in an office shirt (Gunarto) is trying to pour mentholated oil from a tiny bottle into his sputtering motorbike's fuel tank, while a stern-looking bureaucrat in an oversized uniform (Barnabas Sujiwo) holds up a large, complicated form titled 'Aroma Emission Permit'. Cats are sneezing comically in the background."

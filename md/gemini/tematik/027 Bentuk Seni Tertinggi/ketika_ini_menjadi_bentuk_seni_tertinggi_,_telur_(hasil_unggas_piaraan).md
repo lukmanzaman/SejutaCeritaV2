@@ -1,0 +1,69 @@
+# Ovalitas Adalah Segalanya
+
+## Prolog Mengenai Unggas dan Aspirasi Artistik
+
+Di kota yang namanya, sejujurnya, tidak terlalu penting untuk diingat—karena toh semua kota pada akhirnya hanyalah kumpulan bangunan dan orang-orang yang berusaha keras tidak saling menabrak saat jam sibuk—sedang berkembang sebuah gerakan artistik yang begitu mendalam, begitu revolusioner, hingga membuat para kritikus seni paling berpengalaman pun mengernyitkan dahi sambil bergumam, "Apa-apaan ini?" sebelum kemudian menulis esai setebal bantal tentang signifikansinya. Gerakan ini dikenal sebagai 'Neo-Ovalisme Murni', atau bagi mereka yang tidak punya waktu untuk tiga suku kata ekstra, 'Seni Telur'.
+
+Bukan, bukan telur yang dilukis indah seperti kerajinan Paskah dari negara-negara yang musim dinginnya cukup panjang untuk membuat orang bosan dan mulai menghias apa saja yang berbentuk bulat. Bukan pula telur Faberge yang berkilauan, yang harganya bisa membeli sebuah pulau kecil atau setidaknya pasokan tisu toilet seumur hidup. Ini adalah telur ayam biasa. Mentah. Langsung dari, yah, bagian belakang ayam. Telur yang sama yang mungkin Anda ceplok pagi ini tanpa sedikit pun perenungan filosofis mengenai bentuk primordialnya.
+
+Dan entah bagaimana, telur-telur ini kini dipajang di galeri-galeri paling mentereng di kota, diletakkan di atas bantalan beludru, disinari lampu sorot khusus, dan dikagumi oleh kerumunan orang berpenampilan serius yang berbisik tentang "tegangan permukaan naratif" dan "dialog antara potensi dan aktualitas dalam cangkang". Fenomena ini, yang dimulai dari obrolan iseng di kedai kopi antara seorang filsuf yang bosan dan seorang seniman yang kehabisan ide, telah meledak menjadi sensasi budaya, lengkap dengan manifesto, pameran keliling, dan bahkan lini merchandise (gantungan kunci berbentuk telur, tentu saja).
+
+## Barnabas dan Tugas yang Membingungkan
+
+Barnabas Pujianto, seorang pria yang menghabiskan sebagian besar karirnya menulis kolom gosip tentang siapa berkencan dengan siapa di dewan kota atau skandal kecil mengenai pemilihan ketua RT, merasa bahwa alam semesta sedang mempermainkannya. Editornya, seorang wanita bernama Larasati yang memiliki kebiasaan berbicara seolah-olah setiap kalimat adalah judul berita utama dan meminum kopi dengan intensitas seorang jenderal merencanakan serangan, memberinya tugas baru: meliput Pameran Agung Seni Ovum Murni perdana.
+
+"Barnabas," kata Larasati, meletakkan secangkir kopi yang tampak mencurigakan di mejanya (Barnabas curiga kopi itu bisa digunakan sebagai bahan bakar roket skala kecil), "Ini kesempatanmu untuk meliput sesuatu yang... berbudaya." Penekanan pada kata 'berbudaya' terdengar seperti campuran antara harapan tulus dan ancaman pemotongan gaji.
+
+"Berbudaya? Maksud Anda telur ayam, Bu?" tanya Barnabas, suaranya tercekat antara geli dan ngeri membayangkan harus menulis 500 kata tentang objek yang fungsi utamanya adalah menjadi sarapan. "Telur ayam biasa?"
+
+"Bukan 'biasa', Barnabas," sahut Larasati, matanya menyipit seolah sedang mencoba membaca tulisan super kecil di dinding seberang ruangan. "Ini adalah interpretasi ulang radikal terhadap objek sehari-hari. Ini menantang persepsi kita tentang nilai dan keindahan inheren dalam banalitas. Setidaknya begitu kata siaran pers setebal novel perang dan damai yang baru saja saya terima. Sekarang pergilah, wawancarai senimannya, kuratornya, mungkin ayamnya kalau perlu—saya dengar mereka punya temperamen. Dapatkan cerita yang renyah dan, kalau bisa, jangan sampai kena flu burung."
+
+Dengan perasaan campur aduk antara geli dan firasat buruk bahwa ini akan berakhir dengan dia harus menjelaskan kepada pembacanya mengapa sebutir telur layak mendapat liputan lebih dari skandal korupsi terbaru, Barnabas mengambil buku catatannya—yang halamannya lebih banyak berisi coretan doodle daripada fakta keras—dan melangkah keluar menuju dunia seni telur yang membingungkan.
+
+## Teori, Praktek, dan Kebingungan Peternak
+
+Pertemuan pertama Barnabas adalah dengan Profesor Agam Prakoso, sang 'Mahaguru Neo-Ovalisme' dan pria yang berhasil meyakinkan dewan kota untuk mendanai 'Pusat Studi Ovalitas Lanjut'. Profesor Agam, seorang pria dengan janggut yang tampaknya bercabang ke dimensi lain dan kacamata yang bertengger di hidungnya dengan keyakinan seekor burung di dahan yang rapuh, menyambut Barnabas di kantornya yang lebih mirip kuil pemujaan telur daripada ruang kerja akademis. Telur di rak buku (diurutkan berdasarkan warna cangkang), telur di meja (digunakan sebagai pemberat kertas untuk tesis tentang 'Semiotika Kuning Telur'), bahkan sebuah instalasi telur gantung yang berputar perlahan di langit-langit.
+
+"Ah, Tuan Pujianto," sapa Profesor Agam, suaranya bergetar penuh semangat seperti mesin cuci yang kelebihan muatan. "Anda datang untuk menyelami esensi Ovalitas! Telur, Tuan, adalah lingua franca kosmik! Ia adalah alfa dan omega, keheningan sebelum dentuman besar sarapan pagi, janji kehidupan yang terbungkus dalam kesederhanaan kalsium karbonat yang elegan! Tidakkah Anda merasakannya berdenyut dengan potensi naratif?"
+
+Barnabas hanya merasakan perutnya berdenyut karena belum sarapan. "Jadi, Profesor," Barnabas mencoba terdengar profesional, sambil menghindari kontak mata dengan instalasi telur gantung yang tampak tidak stabil. "Apa sebenarnya yang membuat sebutir telur, katakanlah, dari ayam jenis Leghorn, berbeda secara artistik dari telur ayam jenis Rhode Island Red?"
+
+"Ah, pertanyaan yang bagus sekali! Menukik langsung ke jantung dialektika Oval!" seru Profesor Agam, hampir menyenggol piramida telur mini di mejanya. "Bukan telurnya itu sendiri, Tuan, tetapi konteksnya! Penempatannya! Niat sang seniman untuk mengangkat objek banal ini dari ranah domestik ke panteon transendental! Kami menyebutnya 'Pengangkatan Kontekstual Radikal', atau disingkat PKR, jangan tertukar dengan partai politik manapun."
+
+Barnabas mencatat dengan ragu: "PKR = menaruh telur di galeri + niat serius (?)."
+
+Selanjutnya, ia bertemu Miranda Sutjipto, seniman telur paling avant-garde dan orang yang bertanggung jawab atas karya instalasi 'Seribu Telur Menatap Keabadian' (yang pada dasarnya adalah seribu telur yang diletakkan di lantai gudang yang remang-remang). Miranda adalah wanita tinggi kurus yang selalu berpakaian hitam legam, seolah-olah sedang berkabung permanen atas banalitas dunia, dan berbicara dengan jeda dramatis yang cukup lama untuk membuat orang memeriksa apakah koneksi internet mereka terputus. Karyanya yang paling terkenal saat ini, berjudul "Keheningan Sebelum Pecah #7", hanyalah sebutir telur ayam kampung berwarna cokelat pucat di atas tumpuan marmer putih salju.
+
+"Karya saya," bisik Miranda, matanya menatap telur itu dengan intensitas seseorang yang mencoba berkomunikasi telepati, "adalah tentang... liminalitas. Tentang ruang antara ada dan tiada. Tentang potensi yang belum terwujud yang berteriak dalam keheningan cangkang. Setiap pori-pori pada permukaannya... setiap kemungkinan retakan yang belum muncul... adalah bisikan entropi alam semesta."
+
+Barnabas, yang mulai merasa pusing karena kekurangan kafein dan kelebihan jargon seni, memberanikan diri bertanya, "Apakah Anda pernah, katakanlah, saat sedang menatanya, tidak sengaja memecahkannya?"
+
+Miranda menatapnya dengan pandangan ngeri, seolah Barnabas baru saja menyarankan agar Mona Lisa diberi kumis. "Itu akan menjadi... pelanggaran ontologis," jawabnya dingin, membuat Barnabas merasa seperti baru saja melakukan kejahatan metafisik.
+
+Kontras yang menyegarkan, seperti segelas es teh di hari yang panas setelah mendengarkan kuliah filsafat selama tiga jam, datang dari Pak Bejo, peternak ayam lokal yang kini menjadi pemasok 'kanvas' paling dicari dan figur kultus minor di kalangan kolektor telur. Pak Bejo, seorang pria bersahaja dengan kaus singlet bergambar ayam jago dan tawa yang bisa membangunkan orang mati (atau setidaknya ayam-ayamnya), menyambut Barnabas di peternakannya yang beraroma khas unggas dan optimisme pedesaan.
+
+"Seni? Telur?" Pak Bejo tertawa terbahak-bahak hingga ayam-ayam di dekatnya ikut berkotek panik. "Saya tidak tahu apa-apa soal seni, Mas. Saya cuma ternak ayam, kasih makan, ambil telurnya. Tapi sejak orang-orang kota yang pakai kacamata aneh itu datang, harga telur saya naik! Mereka bilang telur dari ayam saya punya 'aura primordial khusus' atau 'resonansi frekuensi bumi'. Mungkin karena saya kasih makan dedak campur singkong parut plus sisa nasi kemarin? Siapa tahu! Yang penting mereka bayar mahal!"
+
+Pak Bejo kemudian dengan bangga menunjukkan 'kandang premium VVIP' tempat ayam-ayam 'seniman' itu tinggal. Ayam-ayam itu terlihat sama bingungnya dengan Barnabas, hanya saja mereka tampak lebih sehat dan gemuk berkat diet 'beresonansi frekuensi bumi' mereka. Seekor ayam bahkan mematuk sepatu Barnabas, mungkin mencoba memberikan 'kritik artistik' versinya sendiri.
+
+## Skandal Telur Emas Fajar dan Epifani Felin
+
+Pameran Agung Seni Ovum Murni dibuka dengan kemeriahan yang biasanya hanya dành untuk peluncuran ponsel baru atau kedatangan bintang film internasional. Orang-orang berdesakan, saling sikut dengan sopan, untuk melihat deretan telur di atas tumpuan yang diterangi lampu sorot dramatis. Bisik-bisik tentang "tekstur naratif" dan "dialog spasial" terdengar di mana-mana. Puncak acara adalah pelelangan 'Telur Emas Fajar', karya terbaru Miranda Sutjipto yang legendaris. Menurut brosur pameran (yang dicetak di atas kertas daur ulang beraroma jerami), telur ini memiliki semburat emas alami yang unik, hanya muncul saat fajar pertama musim semi, dihasilkan oleh ayam keturunan ningrat yang hanya diberi makan biji bunga matahari organik pilihan, minum air embun murni, dan mendengarkan musik harpa live setiap sore.
+
+Barnabas, yang tingkat sinismenya kini telah mencapai level orbit geostasioner, memperhatikan bahwa 'Telur Emas Fajar' itu terlihat identik dengan telur-telur lain di pameran, hanya saja diletakkan di atas bantalan beludru berwarna emas mencolok yang mungkin dipinjam dari properti film kerajaan kelas B. Harganya dibuka di angka yang bisa membeli mobil bekas yang masih layak jalan, atau mungkin membiayai pendidikan S1 sampai lulus untuk seekor ayam yang sangat berbakat.
+
+Tiba-tiba, saat juru lelang sedang memuji "integritas struktural dan kedalaman filosofis" telur tersebut, terjadi kehebohan. Profesor Agam, wajahnya pucat seperti cangkang telur Albino, mengumumkan dengan suara gemetar bahwa Telur Emas Fajar telah hilang! Raib! Lenyap dari tumpuannya saat lampu sedikit diredupkan untuk efek dramatis beberapa menit sebelumnya. Kepanikan instan melanda ruangan. Para kolektor seni berteriak histeris. Miranda Sutjipto tampak hampir pingsan secara otentik kali ini.
+
+Barnabas, mencium adanya cerita yang lebih menarik daripada sekadar telur di atas bantal (walaupun tidak sejauh itu), mulai melakukan investigasi ala kadarnya, memanfaatkan naluri gosipnya yang terasah. Dia melihat remah-remah kecil yang mencurigakan—seperti remah biskuit?—di dekat tumpuan yang kosong. Dia mengikuti jejak remah itu, menyelinap melewati kerumunan yang panik dan saling tuduh, menuju ke sudut galeri yang agak gelap di dekat tempat sampah daur ulang seni.
+
+Di sana, meringkuk dengan anggunnya seekor kucing galeri yang gemuk, berwarna jahe, dan tampak luar biasa puas dengan dirinya sendiri. Di sampingnya, tergeletak dengan tragisnya cangkang telur pecah yang warnanya... yah, cokelat pucat biasa. Tidak ada semburat emas. Tidak ada aura harpa. Tidak ada jejak keturunan ningrat. Hanya cangkang telur biasa yang isinya kemungkinan besar sudah menjadi santapan lezat nan bergizi bagi si kucing pragmatis.
+
+Barnabas menatap cangkang itu, lalu ke arah kerumunan yang masih histeris mencari 'mahakarya' yang hilang seharga mobil bekas. Dia memandang kucing itu, yang kini sedang asyik menjilati kumisnya dengan ketidakpedulian seorang filsuf Zen. Sebuah kesadaran perlahan merayapinya, seperti seekor semut yang menemukan remah kue di lantai galeri. Mungkin Seni Ovum Murni ini memang bentuk seni tertinggi. Bukan karena telurnya, tapi karena kemampuannya yang luar biasa untuk menciptakan drama, makna, nilai, dan kepanikan massal dari sesuatu yang paling biasa, paling rapuh, dan paling mudah dimakan kucing. Atau mungkin, pikirnya sambil tersenyum tipis, ini hanyalah lelucon kosmik terbesar yang melibatkan unggas piaraan, dan dia baru saja menemukan satu-satunya makhluk di ruangan itu—selain dirinya sendiri—yang benar-benar memahaminya: si kucing pencinta telur.
+
+Dia memutuskan untuk tidak mengatakan apa-apa tentang temuannya. Biarkan mereka mencari. Biarkan mereka berteori tentang konspirasi pasar seni. Biarkan mereka menawar harga untuk udara kosong di atas bantal beludru emas. Toh, bukankah itu inti dari banyak hal di dunia ini? Mencari makna di tempat yang mungkin hanya ada cangkang kosong dan kucing yang kekenyangan.
+
+Dia kembali ke kantor, melewati Larasati yang sedang berteriak di telepon tentang "deadline editorial yang bersifat non-negosiasi". Barnabas duduk, membuka laptopnya yang layarnya sedikit retak (seperti telur?), dan mulai menulis artikelnya. Judulnya: "Ovalitas, Oportunisme, dan Seekor Kucing yang Memecahkan Masalah (dan Telur)." Dia punya firasat artikel itu akan cukup renyah untuk edisi besok.
+
+---
+
+**Illustration:** "A fat, smug-looking ginger cat sitting nonchalantly inside a ridiculously ornate, empty golden velvet display stand in a bustling, pretentious art gallery. Tiny fragments of a broken brown eggshell are scattered around its paws like confetti. In the background, well-dressed, panicked art patrons and a frantic-looking professor with a wild beard are searching frantically under abstract sculptures and behind velvet ropes, completely oblivious to the cat who looks like the king of the world. The lighting is dramatic gallery lighting, highlighting the cat and the empty stand."

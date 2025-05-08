@@ -1,0 +1,47 @@
+# Refleksi yang Menyesatkan Anggaran
+
+## Sebuah Akuisisi Optik yang Ekonomis
+
+Budi Santoso adalah seorang pria yang hidupnya diatur oleh prinsip efisiensi dan keteraturan absolut, sebuah filosofi yang mungkin lebih cocok untuk mengelola neraca keuangan perusahaan multinasional daripada untuk menjalani hiruk-pikuk kehidupan sehari-hari. Sebagai seorang akuntan junior di firma "Hitung Mundur & Rekan", Budi mendekati setiap aspek eksistensinya—mulai dari menyusun kaus kaki berdasarkan gradasi warna hingga menjadwalkan waktu kedipan mata—dengan ketelitian seorang ahli bedah saraf yang sedang menangani bom waktu. Maka, ketika ia menemukan sebuah cermin antik berbingkai ukiran rumit di sudut pasar loak yang berdebu, dengan harga yang setara dengan tiga mangkuk bakso gerobak favoritnya, naluri akuntansinya berteriak, "Transaksi Optimal!"
+
+Cermin itu sendiri adalah sebuah objek yang tampak berkonflik dengan dirinya sendiri. Bingkainya terbuat dari kayu gelap yang diukir dengan motif sulur dan makhluk-makhluk mitologis yang tampak sedang bergosip, sementara permukaannya—meskipun sedikit buram di tepinya—memantulkan cahaya dengan kejernihan yang mengejutkan untuk usianya. Penjualnya, seorang pria tua dengan kumis yang tampaknya memiliki kehidupan sendiri, hanya mengangkat bahu ketika ditanya asal-usulnya. "Ditemukan di gudang rumah tua," gumamnya, lebih tertarik pada lalat yang berdengung di dekat telinganya daripada potensi transaksi. Bagi Budi, kurangnya informasi historis ini justru menambah nilai efisiensinya; tidak perlu waktu tambahan untuk riset latar belakang. Cermin itu dibeli, diangkut dengan susah payah menggunakan ojek online (yang tarifnya hampir menyamai harga cermin itu sendiri, sebuah ironi yang membuat spreadsheet anggaran pribadi Budi sedikit berkerut), dan akhirnya dipasang dengan presisi geometris di dinding kamar tidurnya yang steril.
+
+## Ketika Pantulan Mulai Berimprovisasi
+
+Keanehan dimulai pada hari ketiga. Budi, yang sedang melakukan ritual pagi mengikat dasi (sebuah proses yang melibatkan jangka sorong dan aplikasi waterpass digital di ponselnya), melihat sesuatu yang ganjil di pantulan cermin barunya. Pantulan dirinya tampak mengenakan dasi dengan simpul yang… sedikit lebih longgar. Hanya beberapa milimeter, tapi bagi Budi, itu setara dengan gempa bumi tektonik dalam skala keteraturan pribadinya. Ia memeriksa dasinya. Sempurna. Ia melihat ke cermin lagi. Simpulnya masih sedikit longgar. "Anomali optik akibat usia kaca," gumam Budi, mencatat observasi tersebut di buku catatannya di bawah kolom "Potensi Depresiasi Aset Non-Esensial".
+
+Namun, anomali itu tidak berhenti. Keesokan harinya, pantulan rambut Budi tampak sedikit lebih berantakan, seolah-olah baru saja terkena angin sepoi-sepoi, padahal jendela kamarnya tertutup rapat dan AC-nya disetel pada mode "Keheningan Arktik". Beberapa hari kemudian, saat Budi sedang berlatih ekspresi netral untuk rapat (sebuah latihan yang melibatkan menatap titik di dinding selama lima menit tanpa berkedip), pantulannya memberinya senyuman tipis yang samar-samar terlihat puas. Ini mulai meresahkan. Kengerian yang dirasakan Budi bukanlah jenis kengerian supranatural yang melibatkan darah menetes atau bisikan gaib; ini adalah kengerian akuntan—ketidaksesuaian data antara realitas dan representasinya. Pantulan itu, entitas visual yang seharusnya menjadi duplikat pasif, tampaknya memiliki agendanya sendiri. Agenda yang, entah bagaimana, melibatkan penampilan yang sedikit lebih kasual dan ceria daripada Budi yang asli.
+
+## Investigasi Partikelir dan Kearifan Lokal Gorengan
+
+Didorong oleh kebutuhan akut akan penjelasan logis (dan sedikit kepanikan yang disembunyikan di balik fasad tenangnya), Budi memulai investigasinya. Kunjungan kembali ke pasar loak hanya menghasilkan tatapan kosong dari si penjual berkumis, yang kini tampak lebih tertarik pada pola retakan di trotoar. "Cermin ya cermin, Mas," katanya filosofis, sebelum kembali ke perenungannya tentang semen.
+
+Putus asa, Budi mencoba mendiskusikan masalah ini dengan Bu Rumi, tetangga sebelah sekaligus pemilik warung gorengan "Krispi Jaya Abadi" yang terkenal dengan bakwan udangnya yang legendaris dan nasihat hidupnya yang sama-sama renyah. Bu Rumi mendengarkan keluhan Budi tentang pantulan yang membangkang sambil dengan cekatan membalik tempe di wajan panas.
+
+"Oh, cermin antik emang gitu, Mas Budi," kata Bu Rumi, menyeka keringat di dahinya dengan punggung tangan. "Kadang mereka punya 'kepribadian'. Mungkin cerminnya cuma capek mantulin Mas Budi yang serius terus. Coba sesekali senyum ke dia, kasih lihat kalau Mas Budi juga bisa santai."
+
+Saran ini, meskipun jelas tidak berdasarkan prinsip optik maupun akuntansi, dicatat oleh Budi di bawah kolom "Hipotesis Non-Konvensional". Ia bahkan mencoba tersenyum pada cermin keesokan paginya, sebuah upaya yang terasa seperti mencoba menekuk batang besi dengan pikiran. Pantulannya, sebagai tanggapan, memberinya kedipan mata genit. Budi memutuskan hipotesis Bu Rumi tidak valid dan kemungkinan besar cermin itu memang… rusak. Atau, kemungkinan yang lebih mengganggu, dihuni oleh entitas yang memiliki selera humor buruk.
+
+## Eskalasi Perbedaan Reflektif
+
+Situasi memburuk ketika pantulan Budi mulai melakukan hal-hal yang sama sekali tidak ia lakukan. Suatu pagi, saat Budi sedang menyisir rambutnya dengan gerakan terukur, pantulannya terlihat sedang bersiul pelan. Di lain waktu, ketika Budi sedang membaca laporan keuangan yang sangat membosankan, pantulannya tampak sedang memainkan air guitar imajiner. Puncaknya adalah ketika Budi sedang mencoba dasi baru berwarna magenta (sebuah keputusan impulsif yang masih ia sesali), dan pantulannya menggelengkan kepala dengan ekspresi tidak setuju yang jelas.
+
+Budi mulai menghindari kontak mata dengan cermin itu. Ia berpakaian di kamar mandi, menyisir rambut menggunakan pantulan di layar ponselnya yang mati, dan mengembangkan kemampuan untuk berjalan melewati kamar tidurnya tanpa sekalipun melirik ke arah dinding tempat cermin itu tergantung. Kamar tidurnya, yang dulu merupakan surga keteraturan, kini terasa seperti wilayah musuh yang dijaga oleh versi dirinya yang lebih santai dan memberontak.
+
+## Penemuan di Balik Kaca: Sebuah Penjelasan Korporat
+
+Pada suatu Sabtu sore yang kelabu, didorong oleh campuran antara keputusasaan dan rasa penasaran ilmiah (ditambah fakta bahwa laporan akhir bulannya sudah selesai), Budi memutuskan untuk menghadapi masalah ini secara langsung. Dengan peralatan presisi seorang akuntan (obeng set mini, pinset, dan kaca pembesar), ia dengan hati-hati membongkar bingkai ukiran cermin itu.
+
+Di baliknya, terjepit di antara lapisan kaca dan penyangga kayu, bukanlah simbol gaib atau surat wasiat kuno, melainkan sebuah chip mikro kecil berwarna biru langit. Di atas chip itu tertera logo yang agak norak: lingkaran dengan petir di tengahnya, dan tulisan "ReflekSempurna Inc. - Mengubah Cara Anda Melihat Diri Sendiri!". Di bawahnya, dengan huruf yang sangat kecil, tertulis: "Prototipe Cermin Motivasi Cerdas - Model 'Optimis Prime' v0.1 Beta. Peringatan: Algoritma penyesuaian citra mungkin mengalami bias positif berlebihan. Jangan digunakan dekat sumber air atau individu yang rentan terhadap delusi kehebatan."
+
+Tiba-tiba, semuanya menjadi jelas. Cermin itu bukan berhantu; ia hanyalah produk teknologi gagal dari start-up yang terlalu ambisius. Cermin itu dirancang untuk secara halus "memperbaiki" pantulan penggunanya, mungkin untuk meningkatkan kepercayaan diri, dengan menggunakan algoritma yang entah bagaimana mengambil data dari… entahlah, mungkin foto-foto influencer media sosial atau standar kebahagiaan global rata-rata. Pantulan yang lebih santai, dasi yang sedikit miring, senyuman samar—itu semua adalah bug, bukan hantu. Kengerian eksistensial Budi menguap, digantikan oleh kekesalan seorang konsumen yang mendapatkan barang cacat produksi, meskipun dengan harga miring.
+
+## Koeksistensi Pragmatis dengan Entitas Digital
+
+Setelah menenangkan diri dengan secangkir teh chamomile dan meninjau ulang spreadsheet anggarannya untuk memastikan tidak ada biaya tersembunyi lain yang terkait dengan cermin itu, Budi memasang kembali bingkainya. Anehnya, mengetahui kebenaran—betapapun absurdnya—membuatnya merasa lebih baik. Ia tidak sedang dihantui; ia hanya menjadi korban dari inovasi teknologi yang salah arah.
+
+Ia memutuskan untuk tetap menyimpan cermin itu. Toh, selain sedikit mengganggu, pantulan yang sedikit lebih optimis itu kadang tidak terlalu buruk. Mungkin Bu Rumi ada benarnya; sedikit senyuman, bahkan jika itu hanya algoritma yang salah, bisa jadi tidak merugikan. Mulai hari itu, Budi menambahkan satu metrik baru dalam ritual paginya: selain memeriksa kesimetrisan dasi dan kerapian rambut, ia juga mengamati "Tingkat Optimisme Artifisial" pantulannya, mencatatnya dengan rapi di kolom baru spreadsheet kehidupannya. Bagaimanapun, seorang akuntan yang baik harus bisa beradaptasi dengan data yang tidak terduga, bahkan jika data itu datang dari cermin yang mencoba membuatnya terlihat sedikit lebih bahagia daripada yang sebenarnya.
+
+---
+
+**Illustration:** "A meticulously tidy, slightly boring bedroom. A man in a perfectly neat accountant's suit (Budi) stares in controlled panic at an ornate antique mirror. His reflection in the mirror wears the exact same suit but has a slightly crooked tie, slightly messy hair, and is giving a cheeky, wide grin with a subtle wink, while the real Budi looks horrified. Cartoonish, absurd style."

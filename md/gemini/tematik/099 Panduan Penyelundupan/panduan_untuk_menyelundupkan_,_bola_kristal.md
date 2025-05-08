@@ -1,0 +1,57 @@
+# Perkara Menggeser Benda Bulat Berkilau
+
+## Sebuah Dilema Sferis yang Mendesak
+
+Semua ini dimulai, seperti kebanyakan bencana kecil dalam hidup Reginald Pumble, dengan sebuah pamflet dan warisan yang disalahpahami. Pamflet itu, berjudul "Zenith Passage: Transporting Spherical Artifacts with Panache", ditemukan Reginald menempel secara misterius di tiang lampu dekat halte bus yang terkenal karena ketidakandalannya. Warnanya oranye mencolok, jenis oranye yang biasanya diasosiasikan dengan kerucut lalu lintas atau peringatan bahaya biologis tingkat rendah. Warisan yang disalahpahami adalah sebuah pemberat kertas kaca besar dan sangat jernih, peninggalan Bibi Mildred, yang bersikeras dalam surat wasiatnya (ditulis di bagian belakang struk belanjaan roti jahe) bahwa benda itu adalah "instrumen lokalisasi kaus kaki interdimensional". Reginald, yang lebih sering kehilangan kunci daripada kaus kaki, tidak pernah berhasil membuatnya berfungsi untuk tujuan yang dimaksud, tetapi rasa hormat samar terhadap Bibi Mildred (atau mungkin hanya rasa takut akan kutukan anumerta yang spesifik) mencegahnya membuangnya.
+
+Masalahnya sekarang adalah sepupunya, Barry, membutuhkan pemberat kertas tersebut. Mendesak. Untuk sebuah "presentasi penting". Reginald tidak bertanya detail; Barry cenderung menggunakan istilah seperti "presentasi penting" untuk hal-hal seperti menunjukkan cara kerja katrol kepada keponakannya yang berusia enam tahun menggunakan ember dan tali jemuran. Tugasnya sederhana: pindahkan bola kaca berat itu dari rumahnya ke rumah Barry, yang secara geometris menjengkelkan, berada tepat di seberang jalan. Yang membuat tugas ini berubah dari "sederhana" menjadi "misi kelas Omega dengan potensi penghinaan publik" adalah keberadaan Nyonya Esmeralda Periwinkle dan jaringan mata-matanya yang dikenal sebagai Komite Pengawas Lingkungan Sektor Tujuh (atau KPLS7, yang anggotanya kebanyakan terdiri dari Nyonya Periwinkle sendiri dan beberapa kucing tetangga yang tampak mencurigakan). Nyonya Periwinkle memiliki kemampuan luar biasa untuk mendeteksi penyimpangan sekecil apa pun dari norma pinggiran kota yang kaku, mulai dari tempat sampah yang ditarik satu inci terlalu jauh ke kiri hingga pola terbang lebah yang tidak lazim. Menyelundupkan bola kaca mengkilap seukuran melon kecil melewati pengawasannya membutuhkan perencanaan ala operasi rahasia—atau setidaknya, interpretasi Reginald yang panik terhadap pamflet oranye aneh itu.
+
+## Strategi Kamuflase yang Terlalu Literal
+
+Bab pertama "Zenith Passage" membahas "Harmonisasi dengan Medan Visual Sekitar". Teksnya penuh dengan jargon seperti "frekuensi refraktif laten" dan "penyelarasan kuantum pasif". Reginald, setelah tiga cangkir kopi instan dan sedikit keputusasaan, menafsirkannya sebagai: buat bola itu tidak terlihat. Karena cat tembus pandang asli (yang menurut legenda urban melibatkan DNA bunglon dan banyak birokrasi) sulit didapat pada Selasa pagi, Reginald memilih alternatif terbaik berikutnya: sekaleng pernis bening murah dari toko perangkat keras lokal. Merek "Kilau Ikan Sarden", terkenal karena aromanya yang... khas.
+
+Rencananya adalah melapisi bola kaca dengan pernis, membuatnya licin dan, dalam logikanya yang terdistorsi kopi, kurang menarik perhatian. Hasilnya adalah bola kaca yang sekarang lebih mengkilap, lengket saat disentuh, dan mengeluarkan bau samar seolah-olah baru saja digunakan untuk mengawetkan ikan. "Harmonisasi," gumam Reginald pada dirinya sendiri, mencoba mengabaikan fakta bahwa bola itu sekarang terlihat seperti properti dari film fiksi ilmiah anggaran rendah yang mencoba menggambarkan telur alien yang diawetkan secara buruk. Tahap pertama: Gagal secara aromatik.
+
+## Pengalihan Perhatian Melalui Invasi Gnome
+
+Pamflet itu kemudian menyarankan "Manuver Pengalih Perhatian Taktis". Reginald menganggap ini berarti menciptakan pemandangan yang cukup aneh untuk mengalihkan perhatian Nyonya Periwinkle. Matanya tertuju pada koleksi gnome taman miliknya – warisan lain yang tidak diinginkan, kali ini dari Paman Albert yang percaya gnome membawa keberuntungan dalam taruhan pacuan kuda (bukti empiris menunjukkan sebaliknya).
+
+Dengan semangat seorang ahli strategi militer yang kebingungan, Reginald mulai menempatkan gnome-gnome itu dalam formasi yang tidak biasa di halaman depannya. Satu gnome memancing di kolam burung. Dua lainnya tampak sedang bermain catur di bawah semak mawar. Yang paling ambisius adalah gnome yang diposisikan seolah-olah mencoba mendongkrak mobil Reginald dengan linggis mainan. Harapannya, pemandangan surealis ini akan membuat Nyonya Periwinkle sibuk menganalisis "ancaman gnome" sehingga bola kaca bisa melintas tanpa terdeteksi.
+
+Efeknya tidak seperti yang diharapkan. Alih-alih teralihkan, Nyonya Periwinkle justru mengorganisir rapat darurat KPLS7 di teras rumahnya untuk membahas "eskalasi aktivitas gnome yang mengkhawatirkan dan implikasinya terhadap nilai properti". Fokusnya memang teralihkan, tetapi ke arah yang salah, dan sekarang seluruh jalan (setidaknya bagian yang peduli tentang gnome) waspada terhadap aktivitas aneh. Tahap kedua: Memperburuk situasi dengan keramik kebun.
+
+## Eksperimen Gravitasi Terbalik (Anggaran Terbatas)
+
+"Zenith Passage" memiliki diagram rumit yang melibatkan "saluran gravitasi nol temporer". Reginald, yang anggaran operasinya terbatas pada uang kembalian dari pembelian pernis, menafsirkannya sebagai: balon helium. Banyak balon helium. Dia kembali dari toko perlengkapan pesta dengan seikat balon warna-warni yang cukup untuk mengangkat anak kecil atau seekor anjing terrier yang sangat kooperatif.
+
+Dia mengikat balon-balon itu ke bola kaca berlapis pernis yang bau amis. Hasilnya mengecewakan. Bola itu terlalu berat. Dia menambahkan lebih banyak balon. Dan lebih banyak lagi. Akhirnya, dengan jumlah balon yang mendekati absurditas aeronautika, bola itu terangkat—sekitar tiga inci dari tanah. Ia melayang dengan gaya yang tidak stabil, lebih mirip pelampung mabuk laut daripada artefak yang meluncur anggun. Setiap embusan angin kecil membuatnya berayun liar, mengancam pot bunga dan pergelangan kaki Reginald. Bola itu sekarang menjadi pendulum lengket, mengkilap, berbau ikan, dan terikat pada konstelasi balon yang meriah. Tahap ketiga: Menentang fisika dan kalah telak.
+
+## Jalan Pintas Dimensional Melalui Saluran Pembuangan
+
+Putus asa, Reginald beralih ke bab "Portal Spasial Sub-Eterik". Terjemahan Reginald: selokan. Ada saluran pembuangan air hujan yang membentang di bawah jalan, secara teoritis menghubungkan halaman depannya dengan sesuatu yang cukup dekat dengan halaman Barry. Rencananya sekarang adalah membungkus bola kaca (yang kini juga dihiasi beberapa helai rumput dan mungkin seekor laba-laba bingung yang tertarik pada bau pernis) dengan bubble wrap sebanyak mungkin dan menurunkannya ke dalam kegelapan bawah tanah.
+
+Saat dia membungkuk di atas lubang selokan yang menganga, membungkus bola seperti mumi miniatur, efek tak terduga dari pernis "Kilau Ikan Sarden" muncul. Seekor kucing jahe besar bernama Jenderal Fluffington, yang terkenal di lingkungan itu karena kecintaannya pada segala sesuatu yang berbau amis dan kemampuannya untuk muncul entah dari mana, tertarik oleh aroma tersebut. Sang Jenderal menganggap bola berbalut bubble wrap itu sebagai mainan baru yang menarik atau mungkin ikan kaleng raksasa yang aneh.
+
+Saat Reginald mencoba menurunkan paket kikuk itu ke dalam lubang, Jenderal Fluffington menerkam. Cakar bertemu bubble wrap. Letusan plastik kecil terdengar seperti tepuk tangan sopan untuk bencana yang akan datang. Balon-balon yang masih terikat (Reginald lupa melepaskannya dalam kepanikannya) tersangkut di semak mawar Nyonya Periwinkle yang berharga. Tali menegang, lalu putus dengan suara 'twang' yang menyedihkan.
+
+Bola kaca itu, sekarang setengah terbungkus bubble wrap, berhiaskan bulu kucing jahe, dan masih memancarkan aura amis samar, terlepas dari genggaman Reginald. Ia memantul sekali di trotoar, lalu mulai menggelinding dengan momentum yang tak terhindarkan menuruni sedikit tanjakan halaman Reginald, langsung menuju petak bunga petunia Nyonya Periwinkle yang terawat sempurna – bunga-bunga yang memenangkan penghargaan "Petunia Paling Rapi Se-Kecamatan" tiga tahun berturut-turut. Tepat pada saat itu, pintu depan Nyonya Periwinkle terbuka. Rapat gnome rupanya telah selesai.
+
+## Resolusi yang Sama Sekali Tidak Memuaskan
+
+Reginald menutup matanya, menunggu teriakan kemarahan, ancaman tindakan hukum, atau mungkin pelepasan anjing penjaga terlatih (Nyonya Periwinkle dirumorkan memilikinya). Sebaliknya, ada keheningan. Dia membuka satu mata.
+
+Nyonya Periwinkle berdiri di sana, menatap bola kaca yang kini berhenti dengan lembut di antara petunia ungunya. Dia tidak berteriak. Dia membungkuk, mengambil bola itu dengan hati-hati seolah-olah itu adalah telur Fabergé yang rapuh (meskipun sedikit lengket dan berbulu). Dia memutarnya di tangannya, kacamatanya melorot sedikit di hidungnya.
+
+"Ah," katanya, suaranya tenang dan penuh pengetahuan yang tak terduga. "Pemberat Kertas Pumbleworth, Model 7B. Cukup langka setelah kebakaran pabrik tahun '83. Kualitas kacanya lumayan, tapi bentuknya agak tidak simetris untuk refraksi optimal. Mengerikan untuk mencari kaus kaki, tentu saja, tapi sangat bagus untuk menahan denah lokasi pembangunan gazebo agar tidak tertiup angin."
+
+Dia menatap Reginald, yang masih membeku dalam posisi setengah membungkuk di atas selokan. "Anak muda," lanjutnya, nada suaranya campuran antara keheranan dan sedikit kejengkelan. "Jika kau hanya perlu memindahkan ini ke seberang jalan, kenapa tidak minta tolong saja? Aku bisa menahannya sebentar sementara kau menyeberang. Jauh lebih efisien daripada, yah... ini semua." Dia mengibaskan tangannya ke arah balon yang kusut, gnome yang ditempatkan secara aneh, dan aroma samar ikan sarden yang masih menggantung di udara.
+
+Dia menyerahkan bola kaca itu kembali kepada Reginald, yang menerimanya dengan perasaan campur aduk antara lega dan penghinaan total atas usahanya yang sia-sia.
+
+Setengah jam kemudian, bola kaca itu (setelah dibersihkan seadanya di wastafel Barry) tergeletak di meja dapur Barry. "Presentasi penting" itu ternyata adalah demonstrasi tentang bagaimana benda bulat dapat menggelinding menuruni bidang miring untuk keponakannya, Lancelot, yang tampak lebih tertarik pada sisa bubble wrap. Pamflet "Zenith Passage" ditemukan Reginald terselip di antara katalog benih dan tagihan listrik lama – ternyata itu adalah lembar instruksi humor dari sebuah permainan papan Jerman yang rumit tentang penyelundupan artefak alien antar planet, yang entah bagaimana tercampur dengan surat-surat Bibi Mildred.
+
+Reginald Pumble duduk di halte bus yang tidak dapat diandalkan itu lagi, merenungkan sifat alam semesta yang tampaknya sengaja dirancang untuk membuatnya tampak konyol. Setidaknya, dia pikir, dia tidak kehilangan kaus kaki hari ini. Itu sudah bisa dianggap sebagai kemenangan.
+
+---
+
+**Illustration:** "A flustered man (Reginald) tangled in colorful helium balloon strings, wrestling with a large, sticky, shiny glass sphere half-covered in bubble wrap and ginger cat fur, teetering dangerously over an open storm drain. In the background, a stern-looking elderly woman (Mrs. Periwinkle) watches with raised eyebrows from her porch, surrounded by garden gnomes placed in bizarre positions (one fishing in a bird bath, others playing chess). The scene is chaotic, brightly colored, and slightly absurd, with a faint fishy aroma implied."

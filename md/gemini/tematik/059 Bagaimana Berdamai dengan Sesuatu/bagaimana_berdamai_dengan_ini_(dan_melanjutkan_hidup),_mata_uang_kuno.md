@@ -1,0 +1,45 @@
+# Koin Kuno Penyebab Kegundahan Jiwa Fana
+
+## Sebuah Permasalahan Tembaga dan Harga Diri
+
+Bambang Sujarwo adalah pria yang hidupnya, hingga beberapa minggu lalu, berjalan di atas rel kepastian akuntansi yang membosankan namun nyaman. Pajak dihitung, neraca diseimbangkan, kopi diminum tepat pukul tiga sore. Lalu, datanglah warisan dari Tante Mindy yang eksentrik: sebuah karung goni berdebu yang, setelah dibuka dengan penuh harap akan perhiasan atau setidaknya sertifikat tanah strategis, ternyata berisi sekitar dua puluh kilogram koin VOC duit tembaga kehijauan. Koin-koin itu menatapnya dengan tatapan kosong gubernur jenderal yang sudah lama jadi kompos, dan seketika, rel kepastian Bambang anjlok ke jurang kebingungan eksistensial ringan.
+
+Masalahnya bukan nilai. Setelah konsultasi singkat (dan agak memalukan) dengan seorang numismatis daring yang tampak lebih tertarik pada noda kopi di kemeja Bambang, disimpulkan bahwa nilai kolektif karung itu setara dengan harga beberapa porsi nasi padang rendang dobel. Masalahnya adalah... keberadaan mereka. Koin-koin itu adalah representasi fisik dari masa lalu yang tak bisa dibelanjakan, sejarah yang tak laku dijual, beban logam yang membuat sudut lotengnya sedikit lebih miring dari sebelumnya. Bambang mendapati dirinya tidak bisa tidur, terganggu oleh pertanyaan filosofis seperti, "Apa gunanya mata uang jika tidak bisa ditukar dengan paket data?" dan "Apakah inflasi juga berlaku di alam baka?"
+
+## Terapi Kolektif Mata Uang Usang
+
+Atas saran koleganya yang prihatin (dan sedikit geli), Bambang mendaftarkan diri ke sebuah kelompok dukungan yang namanya saja sudah cukup membingungkan: Lingkaran Pemulihan Lepi (LPL), yang didedikasikan untuk individu-individu yang bergulat secara emosional dengan alat tukar yang sudah kadaluwarsa. Pertemuan diadakan di ruang belakang sebuah toko barang antik yang menjual lebih banyak debu daripada artefak, dipimpin oleh Dr. Pertiwi Lestari, seorang wanita paruh baya dengan kecenderungan memakai tujuh lapis syal berwarna kontras dan keyakinan teguh pada kekuatan penyembuhan aroma logam teroksidasi.
+
+Pertemuan pertama adalah pengalaman yang... membuka mata, jika mata Anda kebetulan tertarik pada spektrum kesedihan numismatik. Ada Ibu Siti, yang membawa segepok uang kertas zaman pendudukan Jepang dan bersikeras bahwa lipatan-lipatannya membentuk peta rahasia menuju harta karun Yamashita (Dr. Pertiwi menyarankan terapi melipat origami dengan uang mainan). Lalu ada Pak Raden, seorang pria tua dengan kumis melintang gagah yang secara rutin mencoba membayar tagihan listriknya dengan kepingan perak dari Kesultanan Banten, selalu berakhir dengan perdebatan sengit mengenai nilai tukar historis versus tarif PLN terkini. Seorang milenial bernama Gita, ironisnya seorang kolektor influencer spesialis Oeang Republik Indonesia, hadir karena serangan panik setiap kali melihat dompet digital – sebuah kondisi yang oleh Dr. Pertiwi didiagnosis sebagai "Fobia Ketiadaan Wujud Fiskal".
+
+Metode Dr. Pertiwi sama sekali tidak konvensional. Sesi dimulai dengan "Meditasi Resonansi Logam", di mana peserta diminta memegang mata uang usang pilihan mereka dan "merasakan getaran sejarahnya". Bambang, yang memegang segenggam duit VOC, hanya merasakan sensasi dingin, sedikit lengket, dan keinginan mendadak untuk mencuci tangan. Ada juga sesi "Dialog Dengan Rupiah Kontemporer", di mana peserta secara bergantian meminta maaf kepada selembar uang dua ribu rupiah baru karena telah mengabaikannya demi kenangan logam masa lalu. Puncaknya adalah "Visualisasi Pelepasan Moneter", melibatkan papan gabus, guntingan majalah, dan lem – tujuannya membuat vision board masa depan finansial yang bebas dari hantu-hantu perunggu dan perak. Papan Bambang hanya menampilkan gambar besar tanda tanya.
+
+## Pencarian Makna di Balik Patina
+
+Bambang, sebagai seorang akuntan, mencoba pendekatan logis. Mungkin jika ia memahami sejarah koin-koin itu, ia bisa berdamai. Ia menghabiskan akhir pekan di perpustakaan daerah, menelusuri buku-buku berjilid tebal tentang Hindia Belanda. Ia belajar tentang kapal-kapal dagang, monopoli pala, dan gubernur jenderal dengan nama-nama yang sulit diucapkan. Ini semua menarik, dalam artian yang sama menariknya dengan menonton cat mengering di iklim tropis, tetapi sama sekali tidak membantu meredakan kegelisahan tembaganya. Koin-koin itu tetaplah koin. Usang, hijau, dan menolak untuk berubah menjadi voucher belanja. Ini adalah umpan palsu sejarah; signifikansi historisnya tidak berbanding lurus dengan ketenangan batinnya.
+
+Ia mencoba menjelaskan masalahnya kepada kasir minimarket. "Mbak," katanya sambil menunjuk tumpukan receh kembalian, "pernahkah Mbak merenungkan kefanaan nilai intrinsik alat tukar ini?" Kasir itu hanya menatapnya, lalu dengan cekatan memberikan permen sebagai pengganti koin lima puluh rupiah yang langka. Dunia modern jelas tidak punya waktu untuk krisis mata uang kuno.
+
+## Iluminasi Obeng Darurat
+
+Terobosan datang di sesi LPL yang sangat aneh, melibatkan nyanyian nama-nama bank yang sudah bangkrut diiringi dentingan sendok pada mangkuk logam (Dr. Pertiwi menyebutnya "Ode untuk Institusi Finansial yang Gugur"). Di tengah lantunan "Bank Duta... Bank Umum Nasional..." yang sumbang, sebuah memori melintas di benak Bambang, seterang lampu neon baru di lorong gelap.
+
+Itu bukan karung koinnya. Itu satu koin spesifik dari karung itu.
+
+Ia ingat, bertahun-tahun lalu, ketika ia masih seorang bocah kurus dengan kacamata tebal, robot mainan kesayangannya – sebuah robot plastik merah bernama Kapten Kilat – tiba-tiba macet. Ayahnya sedang keluar kota, ibunya sibuk. Tante Mindy-lah, dengan senyum misteriusnya, yang datang menyelamatkan. Tante Mindy mengambil salah satu koin VOC tua dari toples di mejanya, menyelipkannya ke celah kecil di punggung Kapten Kilat, memutarnya beberapa kali seperti obeng darurat. Klik. Kapten Kilat kembali berjalan, lengannya bergerak naik turun dengan gagah. Robot itu berfungsi sempurna selama bertahun-tahun sesudahnya, sebelum akhirnya menghilang secara misterius saat pindahan rumah.
+
+Bambang tersentak. Bukan nilai historis, bukan beban kolonialisme, bukan pula pertanyaan tentang ekonomi makro. Obsesinya yang melumpuhkan selama berminggu-minggu ternyata berakar pada nostalgia sebuah robot mainan murahan dan kecerdikan improvisasi seorang tante. Rasa kehilangan yang samar-samar ia rasakan bukanlah untuk era VOC, tetapi untuk Kapten Kilat dan momen kecil keajaiban reparasi itu. Seluruh karung koin itu hanyalah wadah acak bagi satu koin spesifik yang pernah bertindak sebagai obeng.
+
+Kesadaran ini tidak membawa pencerahan surgawi. Tidak ada paduan suara malaikat atau perasaan damai yang mendalam. Bambang hanya merasa... sedikit konyol. Dan sedikit lebih ringan, seolah beban dua puluh kilogram tembaga tergantikan oleh beban beberapa ons plastik merah nostalgia.
+
+## Perpindahan Fokus yang Logis (Menurut Standar Tertentu)
+
+Bambang tidak kembali lagi ke Lingkaran Pemulihan Lepi. Dr. Pertiwi, saat mendengar kabar ini dari Gita, mendiagnosisnya dari jauh sebagai kasus klasik "Transference of Obsolescence Fixation" – fiksasi yang berpindah dari satu objek usang ke objek usang lainnya. Ia bahkan mulai merancang modul terapi baru tentang menerima kehilangan mainan masa kecil melalui interpretasi simbolis pada kelereng antik.
+
+Bambang kini memiliki misi baru. Ia tidak lagi peduli pada duit VOC itu (karungnya sekarang berfungsi sebagai ganjal pintu yang efektif). Fokusnya telah bergeser seratus delapan puluh derajat. Ia sekarang menghabiskan akhir pekannya bukan di perpustakaan, melainkan mengobrak-abrik gudang, pasar loak, dan situs jual beli daring, mencari satu hal: robot plastik merah bernama Kapten Kilat. Ia bahkan mencoba menawarkan salah satu koin VOC yang sedikit penyok kepada Pak Raden sebagai imbalan informasi tentang pedagang mainan antik, yang ditolak mentah-mentah oleh Pak Raden dengan alasan, "Era-nya tidak cocok, Bung! Tidak ada nilai tukar silang antara VOC dan robot Jepang tahun 80-an!"
+
+Bambang Sujarwo mungkin belum sepenuhnya "berdamai" dalam pengertian konvensional. Ia hanya menukar satu obsesi absurd dengan obsesi absurd lainnya. Tapi setidaknya, ia sudah "melanjutkan hidup". Ke arah mana hidup itu berlanjut, dan apakah melibatkan lebih banyak karung goni atau tidak, adalah pertanyaan yang mungkin hanya bisa dijawab oleh Tante Mindy dari alam sana, atau mungkin oleh Kapten Kilat, jika ia suatu hari nanti ditemukan. Dan itulah, dalam skema besar hal-hal yang membingungkan, mungkin sudah cukup.
+
+---
+
+**Illustration:** "An absurdly cluttered support group meeting in the back room of an antique shop. A middle-aged man clutches a handful of green VOC coins looking bewildered. A woman intensely examines Japanese occupation banknotes with a magnifying glass. An old man argues with a young therapist wearing seven colorful scarves, trying to pay her with ancient silver coins. In the center, a vision board displays only a large, messy question mark made of glued copper coins. The lighting is dim, the air thick with dust and existential dread about old money."

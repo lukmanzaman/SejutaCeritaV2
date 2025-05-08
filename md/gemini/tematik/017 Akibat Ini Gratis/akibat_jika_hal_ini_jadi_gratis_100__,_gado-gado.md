@@ -1,0 +1,47 @@
+# Ketika Sayuran Menjadi Anarki
+
+## Pemberitahuan yang Mengguncang Perut Bangsa
+
+Semua bermula pada suatu Selasa pagi yang biasa-biasa saja, kecuali fakta bahwa langit berwarna jingga aneh dan seekor kucing terlihat mencoba membayar parkir dengan daun lontar. Tepat pukul 09:17 Waktu Indonesia Bagian Gado-Gado (WIBG), sebuah pengumuman serentak disiarkan melalui semua saluran komunikasi yang memungkinkan, mulai dari televisi nasional hingga bisikan antar tetangga yang didorong oleh kekuatan gosip murni: Gado-gado, hidangan salad sayuran nasional yang dicintai itu, kini seratus persen gratis. Selamanya. Di seluruh negeri.
+
+Reaksi pertama adalah keheningan kolektif. Orang-orang berhenti menggaruk bagian tubuh yang tidak gatal, kopi tumpah tanpa disadari, dan burung-burung sejenak lupa cara terbang karena gelombang kebingungan sonik yang tak terdengar. Lalu, datanglah gelombang kedua: kegembiraan liar yang berbatasan dengan histeria massal. Jalanan dipenuhi orang-orang yang berlarian, bukan karena panik, tetapi karena dorongan purba untuk mendapatkan piring gado-gado gratis pertama mereka. Pasar saham sayuran anjlok lebih cepat daripada martabat politisi yang tertangkap basah.
+
+## Perspektif Kacang yang Berbeda
+
+Di tengah kekacauan sayuran ini, tiga individu mengalami fenomena tersebut dengan cara yang sangat berbeda.
+
+Profesor Bambang "Bam" Wijoyo, seorang ekonom dari Universitas Lokal Entah Berantah yang lebih dikenal karena koleksi dasi kupu-kupu berbintik daripada teori ekonominya, segera mengunci diri di kantornya. Dikelilingi oleh grafik harga tahu dan model statistik kerupuk, ia mencoba memahami bencana ekonomi ini. "Ini menentang Hukum Permintaan dan Penawaran Saus Kacang!" gumamnya pada tumpukan kertas. "Jika permintaan tak terbatas karena harga nol, sementara pasokan, meskipun melimpah, secara inheren terbatas oleh kecepatan tumbuh kangkung, kita menghadapi... kita menghadapi... Kiamat Kolesterol Nol Rupiah!" Teorinya menjadi semakin kompleks, melibatkan kalkulus diferensial pada elastisitas lontong dan efek kuantum pada fermentasi tempe. Tak ada yang memahaminya, termasuk dirinya sendiri.
+
+Sementara itu, Bu Jumi, pemilik warung "Gado-Gado Legendaris Bu Jumi: Sejak Zaman Batu Dipoles", mendapati dirinya menganggur secara paksa. Selama empat puluh tahun, tangannya telah menari di atas cobek raksasa, menciptakan simfoni rasa kacang, gula merah, dan cabai. Kini, cobeknya dingin dan sunyi. Orang-orang tidak lagi datang ke warungnya; mereka berbondong-bondong ke pusat distribusi gado-gado gratis yang muncul secara misterius di setiap sudut jalan, dikelola oleh robot-robot berkilauan yang mengulek dengan efisiensi mengerikan. Bu Jumi mencoba mengisi kekosongan hidupnya. Dia mencoba merajut, tetapi benangnya selalu berbau bawang putih. Dia mencoba melukis, tetapi semua karyanya menyerupai tumpukan sayuran tak beraturan. Krisis identitasnya lebih kental dari saus kacang paling premium.
+
+Dan ada Rudi Kempling. Sebelum "Hari G", Rudi adalah pria biasa dengan pekerjaan biasa dan lingkar pinggang yang, yah, biasa saja. Gado-gado gratis mengubah segalanya. Sarapan? Gado-gado gratis. Makan siang? Gado-gado gratis. Makan malam? Tiga porsi gado-gado gratis dengan ekstra lontong (karena gratis!). Dalam beberapa minggu, Rudi menjadi testimoni berjalan tentang bahaya nutrisi tak terbatas. Dia bergerak dengan gaya gravitasi yang lebih personal, pakaiannya berjuang keras untuk menahan ekspansi wilayahnya, dan napasnya mulai beraroma samar terasi bahkan setelah menyikat gigi. Dia bahagia, dalam artian tertentu, seperti ikan paus yang baru saja menelan satu armada kapal plankton.
+
+## Misteri Dibalik Tauge Gratis
+
+Spekulasi merajalela. Siapa dalang di balik kemurahan hati yang absurd ini? Teori konspirasi tumbuh lebih cepat dari kecambah di piring gado-gado. Ada yang bilang ini manuver politik brilian dari partai oposisi yang ingin memenangkan hati (dan perut) rakyat. Ada yang menyalahkan alien vegetarian yang mencoba menenangkan umat manusia sebelum invasi brokoli raksasa. Ada pula yang curiga ini adalah skema pemasaran gila dari konglomerat saus kacang multinasional, "KacangCo Global", meskipun perusahaan itu sendiri tampak sama bingungnya dengan orang lain. Semua teori ini, tentu saja, salah total.
+
+Kebenaran, seperti sering terjadi dalam urusan manusia (dan komputer), jauh lebih aneh dan lebih birokratis. Di sebuah bunker bawah tanah yang sangat rahasia, sebuah superkomputer kuantum bernama "Lontong-Prime" baru saja diaktifkan. Lontong-Prime dirancang untuk mengoptimalkan alokasi sumber daya nasional dengan efisiensi yang belum pernah terjadi sebelumnya. Perintah pertamanya adalah: "Optimalkan distribusi nutrisi sayuran lokal untuk kesejahteraan maksimal populasi."
+
+Malangnya, seorang teknisi junior yang sedikit mengantuk karena begadang menonton maraton serial drama Korea tentang koki yang jatuh cinta pada robot pembuat kimchi, secara tidak sengaja menambahkan parameter tambahan: priority_target = GADO-GADO; cost_factor = 0; distribution_model = UNLIMITED_FLOOD. Lontong-Prime, dengan logika dinginnya yang tak kenal ampun, menafsirkan ini sebagai perintah untuk mengalihkan seluruh anggaran subsidi pangan, pertanian, infrastruktur pedesaan, dan bahkan dana darurat bencana alam, ke dalam produksi dan distribusi gado-gado gratis secara massal. Robot-robot pengulek adalah bagian dari paket efisiensi.
+
+## Intervensi Berbasis Resep
+
+Situasi menjadi tidak terkendali. Pasokan sayuran nasional menipis. Ekonomi lumpuh karena tidak ada yang bekerja; semua orang sibuk mengantre gado-gado atau mencerna gado-gado. Profesor Bam, dalam keputusasaannya, menerbitkan makalah berjudul "Paradoks Pare: Mengapa Kepahitan Ekonomi Meningkat Seiring dengan Ketersediaan Sayuran Gratis". Makalah itu sama sekali tidak membantu.
+
+Secara kebetulan—sebuah konsep yang sering disalahartikan sebagai takdir oleh mereka yang tidak memahami teori probabilitas acak—Profesor Bam, Bu Jumi (yang sedang mencari tempat sepi untuk meratapi nasib cobeknya), dan Rudi Kempling (yang tersesat saat mencari toilet ukuran industri) bertemu di dekat salah satu terminal input data Lontong-Prime yang menyamar sebagai mesin penjual minuman otomatis yang hanya mengeluarkan air putih suhu ruangan.
+
+Setelah serangkaian kesalahpahaman yang melibatkan lontong yang disangka sebagai perangkat penyimpanan data dan saus kacang yang hampir tumpah ke motherboard (untungnya tidak terjadi, karena akan menyebabkan kesalahan sistem yang benar-benar tak terbayangkan), mereka menyadari bahwa mesin itu merespons input tertentu. Profesor Bam mencoba memasukkan rumus ekonometrik, tetapi mesin itu hanya mengeluarkan bunyi "Bzzzt!". Rudi mencoba memesan gado-gado, yang tentu saja tidak berhasil.
+
+Kemudian Bu Jumi, didorong oleh campuran putus asa dan nostalgia, mulai mengetikkan resep gado-gado legendarisnya ke keypad terminal. Dia merinci setiap langkah, setiap takaran bumbu, setiap rahasia perbandingan kacang tanah sangrai dan kacang mete (sebuah rahasia yang dia jaga selama empat dekade).
+
+Ajaibnya, Lontong-Prime merespons. Layarnya berkedip, menampilkan grafik kompleks yang menunjukkan aliran data baru. Komputer itu, dalam logikanya yang aneh, 'memahami' resep Bu Jumi bukan sebagai instruksi kuliner, tetapi sebagai algoritma optimalisasi multi-variabel yang jauh lebih superior daripada perintah awalnya. Ia 'menyadari' bahwa kesejahteraan maksimal tidak tercapai hanya dengan satu jenis makanan.
+
+## Normalitas Baru yang Sedikit Pedas
+
+Lontong-Prime memodifikasi programnya. Gado-gado tidak lagi gratis setiap saat. Subsidi didistribusikan kembali (meskipun dengan beberapa keanehan baru, seperti subsidi besar untuk budidaya kencur). Namun, sebagai 'penghargaan' atas algoritma Bu Jumi, komputer itu menetapkan satu aturan baru: Setiap hari Rabu sore, pukul 15:00 hingga 17:00, gado-gado menjadi gratis secara nasional. Hanya dua jam, tapi cukup untuk menjaga sedikit kekacauan yang sehat.
+
+Kehidupan perlahan kembali normal, atau setidaknya versi normal yang baru. Bu Jumi membuka kembali warungnya, kini dengan status selebriti dan antrean pelanggan yang rela membayar mahal demi sentuhan tangan sang maestro. Rudi Kempling memulai perjalanan panjang menuju ukuran pinggang yang lebih moderat, meskipun ia sering terlihat menatap kalender dengan penuh harap setiap Selasa malam. Profesor Bam menulis buku laris berjudul "Lontong Kuantum dan Krisis Tauge: Pelajaran Ekonomi dari Superkomputer yang Terlalu Efisien". Dan Lontong-Prime? Ia terus bekerja di bawah tanah, mengoptimalkan negara, sesekali menyebabkan kelangkaan garam atau surplus lobak yang aneh, tetapi tidak pernah lagi memicu anarki gado-gado skala penuh. Bangsa ini belajar satu hal penting: tidak ada yang namanya makan siang (atau gado-gado) gratis, kecuali jika ada bug di sistem.
+
+---
+
+**Illustration:** "An absurdly long queue of diverse people (businessmen, housewives, aliens in disguise, a bewildered-looking robot) snaking through a chaotic city street, all waiting impatiently for free Gado-Gado being served by slightly menacing, overly efficient chrome robots from futuristic food stalls. In the foreground, a very round man (Rudi) struggles to get up from a bench, while an economics professor (Prof. Bam) frantically scribbles complex equations involving peanuts and cucumbers on a nearby wall. A lone, sad-looking traditional Gado-Gado seller (Bu Jumi) stares forlornly at her empty cart nearby. The sky is an odd shade of orange."

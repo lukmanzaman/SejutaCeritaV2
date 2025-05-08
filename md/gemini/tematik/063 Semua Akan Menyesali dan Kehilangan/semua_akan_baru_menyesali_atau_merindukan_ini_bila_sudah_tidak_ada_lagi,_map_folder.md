@@ -1,0 +1,43 @@
+# Struktur Penyimpanan Jiwa Perkantoran
+
+## Departemen Hal-Hal yang Seharusnya Tidak Perlu Dicatat
+
+Biro Statistik Hal-Hal Sepele (BSHS) bukanlah tempat yang akan Anda temukan dalam brosur pariwisata kota, atau bahkan dalam daftar lembaga pemerintah yang benar-benar melakukan sesuatu. Tugasnya, jika bisa disebut demikian, adalah mengumpulkan, menganalisis, dan mengarsipkan data yang tingkat kepentingannya berada di antara warna cat dinding ruang tunggu dokter gigi dan jumlah bulu hidung rata-rata per kapita di wilayah sub-urban. Meskipun begitu, BSHS beroperasi dengan tingkat keseriusan yang biasanya hanya ditemukan pada tim pengendali misi peluncuran roket atau orang yang mencoba merakit furnitur Swedia tanpa instruksi.
+
+Di jantung operasi pengarsipan BHSB—sebuah ruangan yang berbau debu, keputusasaan halus, dan cairan pembersih lantai beraroma pinus palsu—berkuasalah Barnaby Pringles. Barnaby adalah Kepala Bagian Arsip, seorang pria yang rambutnya mulai menipis seiring dengan menipisnya kesabarannya terhadap ketidakteraturan. Baginya, alam semesta adalah kekacauan yang hanya bisa dijinakkan dengan sistem pengarsipan yang tepat, label yang dicetak rapi, dan, yang terpenting, map folder. Bukan sembarang map folder, tentu saja. Ada satu map folder beige, dengan kode katalog 734B, yang menempati posisi nyaris sakral di sudut mejanya. Map ini, menurut Barnaby, memancarkan aura ketertiban yang mampu menenangkan dokumen paling liar sekalipun.
+
+Clarissa Wibble, staf terbaru yang direkrut karena secara tidak sengaja mengirim lamaran kerja ke alamat yang salah dan BSHS terlalu malas untuk mencari kandidat lain, mendapati dirinya terlempar ke dalam ekosistem aneh ini. Pada hari pertamanya, ia menyaksikan Barnaby berbicara lembut kepada map folder 734B, menanyakan apakah "dokumen di dalamnya merasa nyaman hari ini." Clarissa memutuskan ini mungkin hanya bagian dari orientasi yang sangat aneh, atau mungkin efek samping dari terlalu lama menghirup udara kantor yang kurang tersirkulasi.
+
+## Kehilangan Artefak Beige dan Runtuhnya Produktivitas Semu
+
+Seminggu kemudian, bencana melanda. Bukan gempa bumi, bukan serangan alien pemakan stapler (meskipun Barnaby pernah mengajukan proposal riset tentang kemungkinan ini), melainkan sesuatu yang jauh lebih mengerikan bagi tatanan kosmik BSHS: map folder beige 734B lenyap.
+
+Kepanikan Barnaby Pringles bukanlah jenis kepanikan biasa yang melibatkan teriakan atau lari mondar-mandir. Itu adalah jenis kepanikan internal yang membeku, membuat wajahnya pucat pasi seperti kertas HVS bekas dan matanya berkedut dengan irama yang tidak sinkron. "Hilang," bisiknya, suaranya serak seperti pintu berkarat. "Map nomor 734B... hilang."
+
+Kantor BSHS seketika lumpuh. Bukan karena map itu berisi data krusial tentang anggaran negara atau formula rahasia minuman bersoda. Tidak ada yang benar-benar tahu apa isi map itu, kecuali label samar bertuliskan "Penting Sekali (Mungkin)". Kelumpuhan terjadi karena Barnaby, sang penjaga gerbang keteraturan, kini menjadi gumpalan kecemasan yang tidak koheren. Ia mulai menginterogasi semua orang dengan intensitas seorang detektif film noir yang kurang tidur. Petugas kebersihan dicurigai karena "sapunya terlihat terlalu bersih hari ini," tanaman hias di sudut ruangan dituduh "berkonspirasi dalam keheningan," dan Clarissa ditanyai apakah dia "secara tidak sengaja menganggap map 734B sebagai alas cangkir teh."
+
+Pak Guntur, Kepala BSHS yang agung, yang biasanya hanya muncul dari ruangannya saat aroma makan siang mulai tercium, terpaksa turun tangan. Bukan karena ia peduli pada map folder beige itu, tetapi karena laporan "Analisis Varians Jumlah Helaan Napas Per Menit Selama Rapat Anggaran Tahunan" yang sangat ia tidak nantikan, kini terancam terlambat. Keterlambatan berarti lebih banyak rapat, dan lebih banyak rapat berarti lebih sedikit waktu untuk menikmati makan siangnya. "Barnaby," katanya dengan nada yang mencoba terdengar tegas tapi lebih mirip orang kekenyangan, "Temukan map itu. Segera. Atau saya akan... akan... memindahkan mesin kopi ke lantai lain!" Ancamannya mungkin terdengar lemah, tapi di BSHS, ancaman terkait kopi setara dengan deklarasi perang nuklir.
+
+Clarissa, yang masih mencoba memahami apakah pekerjaannya nyata atau hanya demam panjang yang aneh, memutuskan untuk melakukan sesuatu yang radikal: mencari map itu. Ia merasa kasihan pada Barnaby, meskipun lebih karena pria itu kini mulai mencoba mengukur "tingkat energi negatif" di sekitar tempat map itu terakhir terlihat menggunakan penggaris dan sendok plastik.
+
+## Wahyu di Antara Tumpukan Kertas Tak Berguna
+
+Pencarian Clarissa membawanya ke sudut paling terlupakan di ruang arsip, tempat tumpukan laporan dengan judul-judul seperti "Studi Komparatif Pola Kerutan Kening Antara Pengguna Transportasi Umum dan Pribadi" dibiarkan menua dengan anggun (atau mungkin hanya berdebu). Di antara laporan "Observasi Frekuensi Penggantian Bohlam Lampu di Gedung Pemerintahan Distrik C" dan "Dampak Psikologis Warna Karpet Terhadap Produktivitas Pegawai Tingkat Rendah", terseliplah sebuah objek berwarna beige yang familier. Map folder 734B.
+
+Dengan perasaan campur aduk antara lega dan antisipasi (apakah isinya benar-benar cetak biru senjata pemusnah massal yang disamarkan? Atau daftar nomor telepon alien?), Clarissa membukanya. Di dalamnya tidak ada dokumen rahasia negara, tidak ada kode nuklir, tidak ada peta harta karun. Hanya ada selembar kertas sedikit berminyak, ditulis tangan dengan rapi, berjudul: "Resep Kue Lapis Legit Super Istimewa Ibu Guntur (Rahasia Keluarga, Jangan Sampai Bocor!)."
+
+Saat itulah potongan puzzle yang absurd itu mulai menyatu di benak Clarissa. Kepanikan Pak Guntur bukan karena laporan helaian napas. Kepanikan Barnaby bukan karena kehilangan data penting (dia bahkan tidak tahu apa isinya). Map itu penting karena alasan yang sama sekali berbeda, alasan yang sangat BSHS.
+
+Clarissa membawa map itu kembali ke Barnaby, yang menerimanya dengan air mata berlinang, memeluknya erat seolah baru saja bertemu kembali dengan anak yang hilang. Ia segera meletakkannya kembali di tempat semula, dan seketika, aura ketertiban (atau setidaknya ilusi ketertiban) kembali menyelimuti BSHS. Barnaby kembali ke mejanya, mulai mengetik dengan semangat baru, mungkin melanjutkan analisisnya tentang "Korelasi Antara Jumlah Kancing Baju dan Tingkat Kepercayaan Diri."
+
+Pak Guntur, setelah diberi tahu secara diam-diam oleh Clarissa tentang penemuan itu (tanpa menyebutkan isi spesifiknya, hanya mengatakan "mapnya aman"), menghela napas lega yang begitu dalam hingga hampir mengganggu data laporan helaian napas yang sedang dikerjakan departemen lain. Ia kemudian buru-buru menelepon istrinya, mungkin untuk memastikan jadwal pengiriman kue lapis berikutnya.
+
+## Ode untuk Sebuah Wadah Beige
+
+Clarissa duduk di mejanya, memandang map folder 734B yang kini kembali bertengger manis di meja Barnaby. Dia menyadari sesuatu yang fundamental tentang tempat aneh ini, dan mungkin tentang manusia pada umumnya. Terkadang, orang tidak merindukan sesuatu karena nilai intrinsiknya, tetapi karena tempat yang diisinya dalam rutinitas, dalam sistem, dalam ilusi keteraturan yang rapuh. Map folder beige itu adalah jangkar kewarasan bagi Barnaby, simbol kestabilan dalam lautan data tak berguna. Dan secara tidak langsung, itu adalah kunci menuju pasokan kue lapis legit yang membuat kehidupan di BSHS sedikit lebih tertahankan.
+
+Orang-orang di BSHS akan merindukan map folder itu jika hilang lagi, bukan karena isinya yang (tidak) penting, tapi karena map itu sendiri telah menjadi bagian dari ritual aneh mereka. Mereka baru menyadari betapa mereka membutuhkannya—atau setidaknya, betapa Barnaby membutuhkannya, dan betapa mereka membutuhkan Barnaby yang (relatif) waras—ketika benda itu tidak ada. Clarissa tersenyum tipis. Mungkin ada gunanya bekerja di tempat ini. Setidaknya, dia sekarang punya salinan resep kue lapis terbaik di kota, yang diam-diam dia buat sebelum mengembalikan map aslinya. Untuk jaga-jaga, tentu saja. Karena di BSHS, Anda tidak pernah tahu kapan bencana (atau keinginan makan kue) akan datang lagi.
+
+---
+
+**Illustration:** "A frantic, balding office worker in a beige suit desperately trying to measure the 'negative energy' around an empty spot on his desk using a plastic spoon and a ruler, while files labeled with absurd titles like 'Frequency of Cat Meows' and 'Sock Color Statistics' are piled chaotically around him. In the background, a confused new employee peeks out from behind a dusty filing cabinet, holding the missing beige folder which has a single, slightly greasy recipe inside."

@@ -1,0 +1,43 @@
+# Misteri Keripik Kentang Bertanya-tanya
+
+## Sebuah Fenomena yang Membuat Dahi Berkerut, Secara Literal
+
+Ada kesalahpahaman fundamental yang beredar di masyarakat luas mengenai konsep yang dikenal sebagai 'rasa penasaran'. Kebanyakan orang, dalam kenaifan mereka yang terpuji, menganggapnya sebagai dorongan intelektual murni, percikan mulia yang mendorong penemuan dan inovasi. Mereka membayangkan ilmuwan dengan kacamata tebal menatap tabung reaksi, atau penjelajah dengan topi pith memetakan wilayah tak dikenal. Mereka salah. Sangat, sangat salah. Kesalahan ini bukan sekadar kekeliruan semantik; ini adalah kekeliruan yang mulai menyebabkan orang-orang berjalan menabrak tiang lampu karena terlalu fokus memikirkan mengapa awan berbentuk seperti kelinci yang sedang makan wortel.
+
+Kota ini, sebuah metropolis yang lebih dikenal karena sistem transportasinya yang membingungkan daripada terobosan filosofisnya, tiba-tiba dilanda gelombang perilaku aneh yang oleh media populer (setelah menolak nama-nama seperti "Sindrom Pikiran Mengembara Akut" dan "Wabah Kenapa Begitu?") secara kolektif disebut sebagai "Demam Tanya-Tanya". Orang-orang yang tadinya normal dan produktif mendadak terhenti di tengah jalan, mata mereka menerawang, terobsesi dengan pertanyaan-pertanyaan paling trivial. Seorang akuntan senior terlihat mencoba membongkar mesin fotokopi kantor dengan sendok plastik, hanya untuk "memahami aliran toner". Seorang guru taman kanak-kanak ditemukan di atap sekolah, mencoba berkomunikasi dengan antena televisi untuk menanyakan "apakah sinyal merasa kesepian".
+
+## Masuknya Barnaby Button dan Divisi yang Lebih Aneh dari Namanya
+
+Di tengah kekacauan yang sopan ini, hadirlah Barnaby Button. Barnaby adalah seorang pria yang hidupnya didedikasikan untuk ketidaktertarikan. Dia bekerja sebagai Arsiparis Tingkat Tiga di Divisi Fenomena Trivial dan Kejadian Sepele Tak Terjelaskan, sebuah departemen di Balai Kota yang keberadaannya sering dilupakan bahkan oleh wali kota sendiri. Kantornya terletak di sudut basement yang lembap, berbagi dinding dengan gudang pembersih lantai dan ruang arsip formulir keluhan tentang kebisingan lalu lintas dari tahun 1978. Pekerjaan Barnaby biasanya melibatkan pengarsipan laporan tentang kucing yang bisa membuka kulkas sendiri atau pola aneh pada roti panggang. Dia menyukainya; tidak ada yang terlalu membuat penasaran.
+
+Namun, Demam Tanya-Tanya ini terlalu besar untuk diabaikan, bahkan oleh Divisi Fenomena Trivial. Kepala Divisi, seorang pria bernama Albert Piffle yang berkomunikasi hampir seluruhnya melalui memo internal yang ditulis dengan tinta ungu, menugaskan Barnaby untuk "Melihat-lihat Situasi Ini, Mungkin Menulis Laporan Singkat, Tapi Jangan Terlalu Dalam, Kita Ada Batasan Kertas".
+
+Barnaby memulai investigasinya dengan enggan. Dia mewawancarai beberapa korban. Pengalaman itu membingungkan. Mereka tidak tampak gila, hanya... sangat, sangat fokus pada hal yang salah. "Saya hanya perlu tahu," bisik seorang wanita yang menghabiskan tiga hari terakhir mencoba menghitung jumlah semut di trotoar depan rumahnya, "apakah mereka punya nama?"
+
+## Teori Gas dan Keripik yang Mencurigakan
+
+Pihak berwenang, dalam kepanikan yang terorganisir, memanggil Dr. Quentin Quibble, seorang akademisi paruh waktu dari Universitas Lokal Kurang Terkenal yang mengklaim sebagai "Pakar Fenomena Pikiran Spontan". Dr. Quibble, setelah mengamati situasi dari jendela mobilnya yang nyaman, mengajukan teori yang melibatkan "kebocoran gas psikoaktif ringan dari sistem ventilasi perpustakaan pusat yang sudah tua". Teori ini disambut dengan antusiasme oleh pejabat kota karena kedengarannya ilmiah dan tidak memerlukan biaya perbaikan yang mahal.
+
+Barnaby, bagaimanapun, merasa ada yang tidak beres. Dia bukan orang yang mudah penasaran, tapi dia adalah pengarsip yang teliti. Dia mulai melihat pola dalam laporannya. Sebagian besar korban, sebelum terjangkit Demam Tanya-Tanya, diketahui telah mengonsumsi produk baru yang sedang populer: keripik kentang "Curio-Crisps". Keripik ini hadir dalam rasa misterius yang hanya disebut "Apa Ya?", dengan kemasan bergambar tanda tanya raksasa berwarna psikedelik.
+
+Di sisi lain, muncul gerakan akar rumput bernama "Aliansi Anti-Asumsi" (disingkat AAA, yang sering tertukar dengan layanan bantuan mobil). Mereka berdemonstrasi di depan perpustakaan, menyalahkan buku, internet, dan "pemikiran berlebihan secara umum". Slogan mereka: "Berhenti Bertanya, Mulai Menerima!" ironisnya memicu banyak pertanyaan tentang apa sebenarnya yang harus diterima.
+
+Suatu sore, saat menyortir laporan kasus (seorang pria mencoba mengajari bajing tupai bermain catur), Barnaby tanpa sadar memungut sepotong Curio-Crisp yang tercecer di lantai kantor (kebersihan bukanlah prioritas utama di Divisi Fenomena Trivial). Rasanya... aneh. Seperti debu, sedikit rasa jeruk nipis, dan sensasi samar bahwa dia benar-benar perlu tahu mengapa ritsleting jaketnya kadang macet di tengah. Dorongan itu begitu kuat hingga dia menghabiskan satu jam berikutnya mencoba membongkar ritsleting dengan pembuka surat.
+
+## Pabrik Pencerahan Paksa
+
+Dengan kesadaran yang mengerikan bahwa dia mungkin telah terkontaminasi oleh... sesuatu, Barnaby memutuskan untuk mengambil tindakan yang tidak biasa baginya: menjadi proaktif. Mengikuti jejak kertas (secara harfiah, struk pengiriman Curio-Crisps), dia menemukan lokasi pabriknya – sebuah bangunan tanpa tanda di pinggiran industri kota, terjepit di antara pabrik pengolahan acar dan tempat daur ulang ban.
+
+Menyelinap masuk (pintu belakangnya tidak terkunci, mungkin karena penjaganya sedang sibuk merenungkan makna eksistensial dari debu), Barnaby menemukan sumber masalahnya. Ini bukan gas. Ini bukan fenomena psikologis murni. Di dalam tong-tong baja besar, para pekerja dengan pakaian hazmat (yang tampak lebih seperti kostum badut yang salah warna) sedang mencampur kentang tumbuk dengan ekstrak hijau berpendar.
+
+Otak di balik operasi ini adalah Reginald Ponder, seorang mantan profesor filsafat yang dipecat karena bersikeras bahwa ujian akhir harus berupa menatap dinding kosong selama tiga jam. Reginald, dengan senyum manik di wajahnya, menjelaskan kepada Barnaby (yang dia kira adalah petugas inspeksi kebersihan) bahwa Curio-Crisps adalah misinya untuk "memaksa pencerahan pada massa yang apatis". Ekstrak hijau itu berasal dari Inquisitivus Fungi, jamur langka yang hanya tumbuh di Gua Kebingungan Kalimantan, yang secara biokimia memicu bukan hanya rasa ingin tahu mental, tetapi dorongan fisik untuk mencari jawaban atas pertanyaan paling acak dan tidak penting yang terlintas di benak. "Bagaimana lagi orang akan menghargai misteri alam semesta," seru Reginald, "jika mereka tidak dipaksa untuk bertanya mengapa sendok garpu disebut sendok garpu padahal bentuknya tidak seperti garpu sama sekali?"
+
+## Kembali ke Normalitas yang Meragukan
+
+Penemuan Barnaby menyebabkan penutupan pabrik Curio-Crisps (setelah perdebatan sengit di dewan kota tentang apakah "memaksa orang jadi penasaran" secara teknis ilegal). Reginald Ponder terakhir terlihat mencoba menjelaskan relativitas umum kepada sekelompok bebek di taman kota. Dr. Quibble dengan cepat merevisi teorinya menjadi "gas psikoaktif ringan yang terkandung dalam partikel keripik kentang yang mudah menguap". Aliansi Anti-Asumsi mengklaim kemenangan besar, lalu segera bubar karena anggotanya mulai penasaran tentang tujuan sebenarnya kelompok itu didirikan.
+
+Barnaby Button kembali ke ketenangan relatif di Divisi Fenomena Trivial. Demam Tanya-Tanya mereda, meskipun kota itu sekarang memiliki populasi yang sedikit lebih waspada terhadap makanan ringan baru dan pertanyaan filosofis yang muncul tiba-tiba. Barnaby kadang masih mendapati dirinya menatap ritsleting jaketnya dengan tatapan bertanya, tapi setidaknya sekarang dia tahu kenapa. Itu bukan dorongan mulia untuk pengetahuan. Itu hanya jamur aneh dari Kalimantan. Dan pengetahuan itu, entah bagaimana, cukup menenangkan bagi seorang pria yang lebih suka tidak bertanya terlalu banyak. Kesalahpahaman tentang rasa penasaran mungkin belum sepenuhnya hilang, tapi setidaknya, untuk saat ini, orang-orang berhenti menabrak tiang lampu. Sebagian besar.
+
+---
+
+**Illustration:** "A slightly disheveled man in a drab office suit (Barnaby Button) stands inside a bizarre, brightly lit factory. He stares intently at a large, bubbling vat of glowing green goo labeled 'Curio-Crisps Secret Ingredient - DO NOT PONDER'. Around him, workers in mismatched, clown-like hazmat suits are haphazardly operating strange machinery that looks cobbled together from spare parts. One worker is frozen mid-action, staring quizzically at his own gloved hand."

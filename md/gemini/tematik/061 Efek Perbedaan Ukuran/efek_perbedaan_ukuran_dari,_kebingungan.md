@@ -1,0 +1,41 @@
+# Riwayat Miniaturisasi Akal Sehat
+
+## Departemen yang Mengukur Ketidakjelasan
+
+Di sudut kota yang lebih dikenal karena koleksi lubang jalannya yang mengagumkan daripada inovasi administratifnya, berdiri megah (atau setidaknya, berdiri tegak lurus, sebagian besar waktu) gedung Departemen Verifikasi Ukuran Benda-Benda Sepele (DVUBS). Misi mereka, jika Anda cukup berani untuk bertanya dan cukup sabar untuk mendengarkan penjelasannya selama tiga jam, adalah memastikan bahwa semua hal kecil yang biasanya Anda abaikan memiliki ukuran yang tepat dan terdokumentasi dengan baik. Mulai dari diameter rata-rata remah roti di kantin pemerintah hingga panjang optimal benang kusut di saku celana pegawai negeri sipil.
+
+Adalah Barnaby Button, seorang pria yang namanya terdengar seperti karakter dari buku anak-anak yang ditulis oleh seseorang yang sedikit kurang tidur, yang mendapati dirinya terjebak dalam labirin birokrasi ini. Pekerjaannya hari itu adalah sesuatu yang, bahkan menurut standar DVUBS yang sudah melar jauh dari kewarasan, terbilang ambisius: mengukur "efek perbedaan ukuran dari kebingungan" yang melanda warga kota setelah diperkenalkannya formulir Aplikasi Izin Tinggal Sementara Untuk Hewan Peliharaan Berbulu Halus Dengan Alergi Musiman (Formulir AITSHPBHAMS-042b).
+
+Narator kita—mari kita sebut saja dia... yah, narator yang sedikit bingung dengan tugasnya sendiri—mengamati Barnaby dengan campuran simpati dan rasa ingin tahu yang berbahaya. Barnaby, bersenjatakan clipboard yang mengancam, sebuah meteran kain yang tampak lelah, dan penggaris perunggu antik warisan kakek buyutnya (seorang pria yang dikabarkan bisa mengukur panjang kesabaran malaikat, meskipun tidak ada yang pernah memverifikasi klaim ini), bersiap menghadapi tugas mustahil tersebut. Penggaris itu, perlu dicatat, memiliki ukiran aneh yang menyerupai diagram sirkuit yang digambar oleh seekor cumi-cumi mabuk.
+
+## Skala Mikro-Hah dan Paus Biru Kebingungan
+
+Metode Barnaby untuk mengukur kebingungan sama ilmiahnya dengan mencoba menimbang asap menggunakan timbangan dapur. Dia mulai dengan mencatat frekuensi kedipan mata subjek ("Tiga puluh kedipan per menit, Pak? Apakah Anda sedang mencoba berkomunikasi dalam kode Morse dengan alis Anda?"), tingkat kerutan di dahi ("Skala Richter kerutan Anda mencapai 4.7, ini signifikan!"), dan volume gumaman tidak jelas ("Saya mendeteksi 12 'hah?' dan 5 'apa maksudnya ini?' dalam interval dua menit. Data yang menjanjikan!").
+
+Segera menjadi jelas bahwa kebingungan bukanlah entitas monolitik. Ada berbagai 'ukuran'. Kebingungan karena salah membaca jam di ponsel, misalnya, hanya seukuran biji wijen. Namun, kebingungan saat mencoba memahami mengapa Formulir AITSHPBHAMS-042b menanyakan warna mata nenek dari pihak ibu si hewan peliharaan, adalah kebingungan berskala epik, mungkin setara dengan mencoba memasukkan seekor paus biru ke dalam bak mandi standar.
+
+Di tengah usahanya yang sia-sia, muncullah Agnes Periwinkle, Kepala Sub-Bagian Analisis Metrik Absurditas. Agnes adalah wanita yang hidup demi grafik pai dan diagram batang. Dia tidak peduli bagaimana Barnaby mengukur kebingungan, dia hanya ingin data tersebut disajikan dalam satuan yang terdengar ilmiah: Mikro-Hah (µHah). "Button!" serunya, suaranya setajam sudut siku-siku. "Saya butuh angka! Berapa rata-rata µHah per kapita untuk pertanyaan nomor 7 bagian C sub-bagian ii?"
+
+Merasa terpojok, Barnaby memutuskan untuk berkonsultasi dengan Dr. Reginald Piffle, kepala Divisi Teori Spekulatif dan Hipotesis Mengambang. Dr. Piffle, seorang pria yang janggutnya tampaknya memiliki kehidupan sendiri dan sering terlihat berdebat dengan dasi kupu-kupunya, memiliki teori baru tentang "Massa Kritis Kebingungan"—titik di mana otak manusia menyerah dan mulai memikirkan resep kue jahe sebagai gantinya. Saran Dr. Piffle? "Gunakan penggaris antikmu itu, Nak! Benda-benda lama seringkali memiliki... resonansi. Kalibrasikan µHah-mu dengannya!"
+
+Dengan enggan, Barnaby mendekati seorang warga yang tampak paling tersiksa oleh Formulir AITSHPBHAMS-042b. Pria malang itu menatap kosong pada bagian yang menanyakan "Apakah hewan peliharaan Anda memiliki preferensi filosofis terhadap eksistensialisme Sartre atau absurdisme Camus?". Saat Barnaby mendekatkan penggaris perunggu itu ke formulir, ukiran aneh di penggaris mulai bersinar dengan cahaya hijau lembut, dan terdengar bunyi 'plinggg' yang sangat lirih, seperti garpu tala yang diketuk oleh peri yang sedang bosan.
+
+## Penggaris Resonansi Frustrasi Birokratis
+
+Momen 'plinggg' itu adalah sebuah epifani bagi Barnaby, atau setidaknya sesuatu yang mendekati epifani yang bisa diharapkan oleh pegawai DVUBS. Penggaris itu bukan sekadar alat ukur panjang. Kakek buyutnya, ternyata, bukanlah ahli proporsi biasa, melainkan anggota sebuah perkumpulan rahasia yang sangat membosankan bernama "Persaudaraan Kalibrator Getaran Emosional Objek Mati". Penggaris itu dirancang khusus untuk mendeteksi dan mengukur tingkat frustrasi yang disebabkan oleh birokrasi yang tidak perlu. Semakin tidak masuk akal, semakin rumit, semakin membuat ingin membenturkan kepala ke tembok sebuah prosedur atau formulir, semakin kuat reaksi penggaris itu. Formulir AITSHPBHAMS-042b, dengan pertanyaan filosofis untuk hamster, menghasilkan pembacaan tertinggi dalam sejarah penggaris itu.
+
+Dengan semangat baru (atau mungkin hanya keputusasaan yang menyamar), Barnaby menerjemahkan getaran 'plinggg' dan cahaya hijau menjadi ribuan Mikro-Hah. Dia menyusun laporan setebal buku telepon kota kecil, lengkap dengan grafik tiga dimensi yang berputar dan legenda berwarna pelangi.
+
+Agnes Periwinkle, alih-alih curiga pada data yang tampak seperti hasil dari generator angka acak yang sedang demam, justru sangat gembira. "Luar biasa, Button!" serunya, matanya berbinar menatap grafik µHah yang menjulang seperti pegunungan Alpen. "Angka-angka ini... presisi ini! Jelas menunjukkan tingkat kebingungan yang signifikan, persis seperti hipotesis saya di memo internal 347-Gamma! Ini membuktikan perlunya prosedur yang lebih... terstruktur!" Persepsi Agnes tentang 'presisi' jelas telah mengambil jalan memutar yang sangat jauh dari kenyataan.
+
+## Lingkaran Setan Formulir Baru
+
+Laporan Barnaby, sebuah mahakarya fiksi statistik yang didasarkan pada penggaris mistis pengukur frustrasi, diterima dengan tepuk tangan meriah di rapat dewan antar-departemen. Itu dipuji sebagai "puncak analisis kuantitatif dalam menghadapi tantangan kualitatif".
+
+Dan apa hasil dari analisis mendalam tentang kebingungan yang disebabkan oleh formulir yang rumit? Tentu saja, pembentukan komite baru untuk merancang formulir baru yang lebih komprehensif untuk mengukur efektivitas Formulir AITSHPBHAMS-042b dalam menimbulkan kebingungan. Formulir baru ini, yang diberi nama sandi "Proyek Cerberus", kabarnya memiliki lebih banyak bagian, sub-bagian, lampiran, dan memerlukan tiga jenis tinta berbeda serta sampel bulu hewan peliharaan (jika ada).
+
+Barnaby kembali ke mejanya yang reyot, menatap penggaris perunggu antik yang kini tergeletak diam. Dia merasakan gelombang kebingungan baru menyapu dirinya, sebuah kebingungan yang begitu besar, begitu monumental, sehingga dia curiga penggaris itu sendiri mungkin akan meledak jika didekatkan. Dia kembali ke titik awal, tetapi dengan pemahaman yang jauh lebih dalam—dan jauh lebih menyedihkan—tentang sifat pekerjaannya dan skala kosmik dari absurditas birokrasi. Ukuran kebingungannya sendiri kini telah melampaui skala paus biru dan mungkin sedang menuju ukuran galaksi kecil. Dan di suatu tempat, di alam semesta paralel yang sedikit lebih waras, seekor hamster mungkin sedang merenungkan absurdisme Camus.
+
+---
+
+**Illustration:** "A bewildered office worker, Barnaby Button, holding a ridiculously complex government form (Form AITSHPBHAMS-042b) in one hand and aiming an antique bronze ruler at it with the other. The ruler is glowing faintly green and emitting a tiny 'plinggg' sound effect bubble. In the background, his boss, Agnes Periwinkle, stares intently and gleefully at a wildly complicated 3D graph labeled 'Micro-Hah (µHah) Levels' that seems to defy physics. The office setting looks drab and bureaucratic but with surreal details, like a filing cabinet slightly melting."

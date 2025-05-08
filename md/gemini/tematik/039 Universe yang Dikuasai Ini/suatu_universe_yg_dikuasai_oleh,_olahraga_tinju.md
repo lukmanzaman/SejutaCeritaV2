@@ -1,0 +1,43 @@
+# Republik Ronde Berikutnya
+
+## Warisan Sarung Tinju dan Kebingungan Birokrasi
+
+Namaku Bartolomeus Kutilang, meskipun semua orang—yang jumlahnya tidak banyak dan cenderung terdiri dari petugas pajak serta kucing tetangga—memanggilku Barty. Hidupku, hingga Selasa pekan lalu, bisa dibilang setenang air di dalam teko yang terlupakan di sudut dapur. Aku bekerja sebagai auditor junior di firma akuntansi "Kalkulasi & Keraguan", sebuah tempat di mana puncak kegembiraan adalah menemukan selisih 0,02 Rupiah dalam laporan neraca sepanjang 800 halaman. Kemudian, Paman Barnaby—pria yang otot bisepnya lebih besar dari seluruh anggaran belanja departemenku—meninggal dunia. Dan ia mewariskan satu-satunya miliknya yang berharga: sasana tinju "Kanvas Ambruk".
+
+Perlu dicatat, pengetahuanku tentang tinju terbatas pada fakta bahwa itu melibatkan sarung tangan besar dan orang-orang yang tampaknya sangat tidak senang satu sama lain. Paman Barnaby, sebaliknya, hidup dan bernapas tinju. Di Republik Jabbertonia tempat kami tinggal, ini bukan sekadar hobi; ini adalah fondasi peradaban. Sengketa tanah diselesaikan dengan tiga ronde spar ringan. Debat parlemen mencapai klimaks dengan adu jab metaforis (dan kadang-kadang literal). Bahkan ramalan cuaca diumumkan dalam format ronde: "Ronde pertama pagi ini cerah, diikuti hujan gerimis di ronde kedua, dan kemungkinan badai uppercut di sore hari."
+
+Warisan itu datang bersama setumpuk surat resmi yang tampak mengancam. Salah satunya, dicetak di atas kertas perkamen tebal dengan lambang negara berupa dua sarung tinju bersilang di atas neraca keadilan yang miring, tampak sangat penting. Menurut pemahamanku yang terbatas—dan jujur saja, agak panik—surat itu adalah formulir pendaftaran ulang untuk "Turnamen Kebanggaan Sipil Tahunan". Tampaknya hanya formalitas birokrasi. Aku membayangkan mengisi beberapa kolom, mungkin melampirkan fotokopi KTP Paman Barnaby (yang menampilkan beliau sedang melakukan hook kanan ke arah kamera), dan selesai. Betapa naifnya aku. Di Jabbertonia, "formalisme birokrasi" sering kali melibatkan risiko gegar otak ringan.
+
+Di sudut sasana yang berbau keringat, kapur barus, dan keputusasaan samar, berdiri sebuah lemari trofi yang anehnya miring. Isinya bukan piala berkilauan, melainkan koleksi barang-barang aneh: sarung tinju seukuran hamster, pelindung kepala yang jelas dirancang untuk makhluk berparuh, dan beberapa medali kecil bertuliskan "Kejuaraan Antar-Spesies Kelas Bulu". Aku mengabaikannya sebagai bagian dari eksentrisitas Paman Barnaby. (Sebuah kesalahan, tentu saja. Di Jabbertonia, mengabaikan keanehan sama seperti mengabaikan tagihan pajak; cepat atau lambat ia akan meninjumu tepat di wajah).
+
+## Pencarian Petarung dan Merpati Misterius
+
+Tugas pertamaku adalah memahami aturan main. Aku mencoba membaca "Kitab Undang-Undang Hukum Pertinjuan" (KUHPt), sebuah buku setebal batu nisan yang bahasanya lebih rumit dari manuver kaki Muhammad Ali. Bab tentang "Prosedur Banding Administratif Melalui Kombinasi Pukulan" membuat kepalaku pening.
+
+Kemudian muncul Barnaby "Si Pengelak" Bilkins, pemilik sasana saingan "Dagu Besi". Dia berjalan masuk seolah-olah ring tinju adalah karpet merah pribadinya, berbicara dengan nada komentator pertandingan. "Kutilang! Kudengar kanvasmu kini di tangan yang... kurang berpengalaman! Ronde pertama untuk takdir, ya? Pamanmu, dia berutang padaku! Bukan uang, tapi sebuah... penyelesaian! Di ronde terakhir!" Aku tidak mengerti apa maksudnya, tapi nadanya menyiratkan sesuatu yang lebih buruk daripada audit pajak mendadak. Ini jelas umpan palsu untuk membuatku panik, taktik klasik Jabbertonia.
+
+Aku butuh petarung, dan cepat. Pencarianku menghasilkan serangkaian kandidat yang spektakuler dalam ketidakcocokan mereka. Ada Koki Santoso, yang gerakan memotong bawangnya secepat kilat tapi cenderung menangis jika dipukul. Ada Pustakawati Irma, yang memiliki jangkauan luar biasa saat menata buku di rak tertinggi tapi menganggap kekerasan fisik sebagai "klasifikasi yang tidak efisien".
+
+Satu-satunya penghuni tetap sasana selain aku adalah Gus "Rahang Kaca" Grogan, mantan petinju yang kariernya berakhir setelah KO oleh lawannya sendiri yang tersandung tali ring. Kini ia menghabiskan hari-harinya melatih merpati di atap. Bukan sembarang merpati, pikirku waktu itu. Merpati-merpati itu tampak sangat terkoordinasi, terbang dalam formasi aneh dan mendarat dengan ketepatan yang meresahkan. Kadang-kadang mereka menjatuhkan kerikil kecil ke target di bawah. Aku menganggapnya sebagai hobi aneh seorang pria tua yang kesepian. Lagi-lagi, sebuah kekeliruan interpretasi monumental dari seorang narator yang lebih fokus pada potensi denda daripada realitas absurd di sekitarnya.
+
+Tekanan meningkat ketika surat kedua datang, kali ini lebih blak-blakan. "Turnamen Kebanggaan Sipil" bukanlah sekadar pendaftaran. Kegagalan untuk mengajukan perwakilan yang layak tanding akan mengakibatkan "Sanksi Pembekuan Aset Gaya Bebas" dan "Audit Keuangan Metode Sparring". Aku mulai curiga bahwa ini lebih serius daripada sekadar mengisi formulir.
+
+## Ronde Terakhir: Merpati Melawan Musang
+
+Bilkins datang lagi, kali ini dengan seringai yang bisa memecahkan cermin. "Jadi, Kutilang! Mana jagoanmu? Atau kau siap menyerahkan Kanvas Ambruk padaku? Hitungan mundur dimulai!"
+
+Dalam keputusasaan, aku teringat lemari trofi miring itu dan koleksi aneh di dalamnya. Aku juga teringat Paman Barnaby pernah bergumam tentang "senjata rahasia" miliknya. Aku selalu mengira itu adalah teknik pukulan terlarang atau mungkin suplemen protein yang sangat diragukan legalitasnya. Aku membuka lemari itu lagi. Di baliknya, tertempel secarik kertas catatan: "Proyeksi Kekuatan Kinetik Avian: Manual Pelatihan Merpati Petarung v. 3.2".
+
+Saat itulah Gus Grogan turun dari atap, seekor merpati bertengger anggun di bahunya. Merpati itu mengenakan helm mini dan sarung tinju seukuran buah zaitun. "Pamanmu bukan sekadar pelatih manusia, Nak," kata Gus, matanya bersinar dengan kecerdasan yang tak kusangka. "Dia adalah pelopor pugilisme proksi antar-spesies."
+
+Semua menjadi jelas dalam ledakan absurditas yang membutakan. "Turnamen Kebanggaan Sipil" bukan untuk manusia! Aturan yang kubaca salah—atau lebih tepatnya, aku salah mengartikannya karena terpaku pada asumsi manusia-sentris. KUHPt jelas menyatakan (di catatan kaki halaman 678, paragraf 4, sub-bagian ix) bahwa perwakilan bisa berupa "setiap entitas biologis atau mekanis yang dilatih sesuai standar Komite Olahraga Proksi". Umpan palsu Bilkins tentang hutang Paman Barnaby, kecurigaanku pada stafku yang tidak kompeten—semua itu mengalihkan perhatian dari kebenaran yang jauh lebih aneh. Lemari miring itu bukan berisi trofi eksentrik, tapi peralatan tempur merpati yang canggih!
+
+Bilkins tertawa terbahak-bahak saat aku muncul di arena turnamen—sebuah miniatur ring tinju di balai kota—hanya ditemani Gus dan sekawanan merpati yang tampak gugup. "Ini jagoanmu, Kutilang? Sekawanan burung?" Lawannya adalah musang rekayasa genetika bernama "Si Pencabik", milik Bilkins, yang mengenakan celana tinju berbahan spandex berkilauan.
+
+Pertandingan dimulai. Si Pencabik melesat maju, sementara merpati-merpati Gus terbang dalam formasi membingungkan. Mereka tidak bertarung secara individu. Mereka adalah satu kesatuan—menukik, mengelak, melakukan serangan kilat dengan paruh dan cakar bersarung tinju mini. Itu adalah balet kekerasan udara yang anehnya anggun. Si Pencabik, meski kuat, dibuat bingung oleh serangan dari berbagai sudut. Akhirnya, sebuah manuver kepungan yang brilian membuat Si Pencabik tersudut dan menyerah setelah paruhnya (secara metaforis, tentu saja) dipatuk bertubi-tubi.
+
+Aku memenangkan Turnamen Kebanggaan Sipil. Bukan dengan otot atau teknik, tapi dengan sekawanan merpati terlatih. Aku menjadi pahlawan tak terduga di dunia tinju proksi Jabbertonia yang sangat niche. Sasana "Kanvas Ambruk" kini berganti nama menjadi "Kepakan Kanvas", spesialis petarung avian. Aku masih belum sepenuhnya mengerti Jabbertonia, tapi setidaknya sekarang aku tahu bahwa jika hidup memberimu warisan aneh, periksalah catatan kakinya. Mungkin jawabannya ada di sana, bertengger dengan sabar, siap untuk ronde berikutnya.
+
+---
+
+**Illustration:** "A flock of pigeons wearing tiny boxing gloves and miniature headgear swarming around a bewildered-looking genetically engineered ferret in a miniature boxing ring. The ferret is wearing shiny spandex shorts. In the corner, a mild-mannered man in an ill-fitting suit (Barty) looks on in confused triumph next to an old, grizzled man (Gus) giving tactical hand signals to the pigeons. The scene is chaotic, absurd, and brightly lit like a major sporting event."

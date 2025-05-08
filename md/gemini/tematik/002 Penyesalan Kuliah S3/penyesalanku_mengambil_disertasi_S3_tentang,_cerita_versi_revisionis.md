@@ -1,0 +1,33 @@
+# Riwayat Rahasia Mi dalam Gelas Plastik
+
+## Awal Mula Penyesalan yang Beraroma Kaldu Ayam
+
+Budi Hartono, seorang kandidat doktor yang dulunya penuh optimisme dan kafein, kini lebih sering terlihat seperti persilangan antara burung hantu yang kurang tidur dan seseorang yang baru saja diberi tahu bahwa kaus kaki favoritnya diam-diam telah digunakan untuk menyaring minyak jelantah. Penyesalannya bukan jenis penyesalan biasa seperti lupa mematikan kompor atau salah memilih jalur antrian di kasir. Penyesalan Budi memiliki dimensi akademis yang rumit, berakar pada keputusan gegabah yang diambilnya tiga tahun lalu: memilih topik disertasi S3 tentang "Sejarah Revisionis Mi Instan: Dekonstruksi Narasi Dominan Penciptaan dan Dampak Sosiokulturalnya Terhadap Pola Migrasi Burung Walet di Pesisir Utara Jawa."
+
+Ya, Anda tidak salah baca. Dan Budi berharap dia juga salah baca saat pertama kali mencetuskannya dalam proposal penelitian yang—entah bagaimana—disetujui oleh komite fakultas yang tampaknya lebih tertarik pada kualitas biskuit yang disajikan saat rapat daripada substansi proposal itu sendiri. Pembimbingnya, Profesor emeritus Dr. Gumilar Santosa, M.Hum., Ph.D., seorang pria yang janggutnya lebih menyerupai sarang burung yang ditinggalkan daripada aksesori wajah, hanya mengangguk-angguk bijak sambil berkata, "Ah, Budi, sebuah terobosan! Menggali kebenaran di balik tirai MSG! Lanjutkan!" Saat itu, Budi merasa seperti Indiana Jones versi akademis. Kini, dia merasa lebih seperti petugas kebersihan yang disuruh membersihkan tumpahan saus misterius di lorong waktu.
+
+## Penggalian Fakta yang Semakin Absurd
+
+Masalahnya, "sejarah revisionis" yang Budi gali ternyata bukan sekadar klaim bahwa mi instan ditemukan oleh alien atau merupakan produk sampingan dari alkimia abad pertengahan yang gagal (meskipun Budi sempat berharap sesederhana itu). Versi revisionis yang mulai terkuak dari wawancara-wawancara alot dengan mantan pegawai pabrik generasi pertama yang kini lebih suka berkomunikasi lewat sandi morse ketukan sendok di mangkuk, dan dari dokumen-dokumen vergeelde (menguning karena usia, bukan karena tumpahan kuah kari) yang ditemukan di arsip sebuah perusahaan impor-ekspor yang bangkrut, jauh lebih... aneh.
+
+Menurut versi ini, mi instan pertama kali diciptakan bukan sebagai solusi pangan pasca-perang, melainkan sebagai bagian dari eksperimen komunikasi yang gagal total. Resep aslinya, yang melibatkan rasio tepung, telur, dan garam alkali yang sangat presisi, serta metode pengeringan yang melibatkan frekuensi suara tertentu (konon meniru dengungan lebah madu yang sedang jatuh cinta), diduga mampu menyimpan dan mentransmisikan pesan subliminal tingkat rendah ketika direbus dan dikonsumsi. Tujuannya? Tidak jelas. Mungkin untuk menyebarkan resep kue lapis yang lebih enak, atau mengingatkan orang untuk tidak lupa membawa payung.
+
+Penemuan ini, tentu saja, membuat disertasi Budi berubah dari studi sosiokultural menjadi sesuatu yang lebih mirip naskah episode serial fiksi ilmiah anggaran rendah. Setiap kali dia mencoba menulis bab metodologi, otaknya malah membayangkan mi-mi yang berbisik rahasia kosmik ketika mengembang dalam air panas. "Subjek penelitian saya bukan lagi mi instan," keluhnya pada teman sesama mahasiswa S3, "tapi artefak komunikasi interdimensional yang kebetulan enak dimakan dengan telur setengah matang."
+
+## Konsekuensi yang Tidak Tertera dalam Buku Panduan Akademik
+
+Penyesalan Budi semakin dalam ketika dia menyadari bahwa pengetahuannya ini membawa konsekuensi. Pertama, Profesor Gumilar mulai bertingkah lebih aneh dari biasanya. Dia sering menelepon Budi tengah malam hanya untuk menanyakan apakah Budi pernah merasa mi rasa soto buatannya "berbicara dalam bahasa Proto-Austronesia". Dia juga mulai meninggalkan bungkus-bungkus mi instan kosong dengan pola-pola aneh di depan pintu apartemen Budi, yang Budi curigai sebagai semacam kode rahasia (atau Profesor Gumilar hanya lupa membuang sampahnya).
+
+Kedua, Budi mulai dihantui oleh orang-orang asing berpakaian serba abu-abu yang tampaknya selalu kebetulan berada di warung kopi yang sama dengannya, memesan mi instan tanpa bumbu, dan menatapnya dengan intensitas yang membuat bulu kuduk berdiri. Budi yakin mereka adalah anggota dari "Ordo Pelestari Resonansi Mi" atau semacam kelompok obskur lainnya yang tidak ingin rahasia mi instan terungkap.
+
+Puncaknya adalah ketika Budi menemukan catatan kaki tersembunyi dalam sebuah jurnal kimia pangan tahun 1962 yang ditulis dalam bahasa Esperanto. Catatan itu, setelah diterjemahkan dengan susah payah menggunakan aplikasi online yang meragukan, mengisyaratkan bahwa efek samping jangka panjang dari mengonsumsi "mi komunikatif" ini adalah kecenderungan untuk secara spontan mulai berbicara dalam rima atau mengembangkan fobia irasional terhadap benda-benda berbentuk spiral. Budi langsung teringat pada puisinya yang mendadak lancar beberapa bulan terakhir dan ketakutannya yang baru muncul pada obat nyamuk bakar.
+
+## Bab Penutup yang Belum Tertulis
+
+Kini, Budi terjebak. Disertasinya bukan lagi sekadar tumpukan kertas berisi analisis data dan kutipan Foucault. Itu adalah kunci Pandora versi kuliner. Menyerah berarti membuang tiga tahun hidupnya dan mengakui pada dunia bahwa dia menghabiskan waktu S3 untuk meneliti teori konspirasi mi. Melanjutkan berarti risiko lebih lanjut dikejar oleh orang abu-abu, menerima telepon aneh dari pembimbingnya, dan mungkin suatu hari bangun tidur hanya bisa berbicara dalam bentuk pantun.
+
+Penyesalannya kini terasa nyata, seperti rasa bersalah setelah makan dua bungkus mi instan sekaligus sebelum tidur. Dia memandang tumpukan draf disertasinya, tumpukan bungkus mi instan bekas untuk "analisis artefak", dan secangkir kopi dingin di mejanya. Mungkin, pikirnya getir, sejarah revisionis yang sebenarnya adalah cerita tentang bagaimana seorang calon doktor yang waras bisa berakhir mempertanyakan kewarasannya sendiri gara-gara semangkuk mi. Dan bagian terburuknya? Dia bahkan belum tahu bagaimana cara merebus air dengan benar tanpa curiga air itu sedang mencoba mengiriminya pesan.
+
+---
+
+**Illustration:** "A desperate-looking PhD student wearing glasses, sitting slumped in front of a laptop displaying complex diagrams involving instant noodles, surrounded by towering stacks of vintage instant noodle packages from various obscure brands. Outside the window, a giant, shadowy silhouette vaguely shaped like a tangled mass of noodles looms ominously under a crescent moon. The room is dimly lit, scattered with research papers and empty coffee cups, conveying a sense of academic dread mixed with culinary conspiracy."

@@ -1,0 +1,47 @@
+# Ordonansi Penyumbat Telinga Nasional
+
+## Perihal Dekrit dan Kebingungan Massal yang Mengikutinya
+
+Semua bermula pada hari Selasa yang luar biasa membosankan, jenis Selasa di mana satu-satunya peristiwa menarik adalah ketika mesin fotokopi di lantai empat mengeluarkan bunyi mirip paus terdampar sebelum akhirnya menyerah pada nasib. Pada hari Selasa itulah, Pemerintah Republik Entah Berantah, melalui corong resminya yang bernama Kementerian Urusan Keseharian yang Rumit dan Terkadang Merepotkan (KUKRTM), mengumumkan sebuah dekrit yang akan tercatat dalam sejarah sebagai "Ordonansi Penyumbat Telinga Nasional," meskipun nama resminya jauh lebih panjang dan melibatkan setidaknya empat akronim yang tidak seorang pun bisa mengingatnya.
+
+Inti dari ordonansi tersebut, yang tertuang dalam dokumen setebal bantal sofa dengan lampiran berisi diagram alir yang membingungkan, adalah pelarangan total terhadap penyebaran, pembisikan, pengodean, pengisyaratan, atau bentuk transmisi informasi lainnya mengenai kehidupan pribadi para pesohor negeri. Ya, gosip selebriti kini ilegal. Alasannya? Dokumen resmi menyebutkan sesuatu tentang "menjaga stabilitas mental kolektif" dan "mencegah fluktuasi indeks kebahagiaan nasional yang tidak perlu," yang diterjemahkan oleh orang awam sebagai "pemerintah kehabisan ide."
+
+Reaksi publik terbagi menjadi tiga kubu utama: mereka yang tidak peduli karena lebih sibuk memikirkan cicilan panci, mereka yang marah karena sumber hiburan utama mereka direnggut paksa, dan mereka yang benar-benar bingung, mencoba memahami bagaimana gosip tentang gaya rambut baru penyanyi dangdut ibukota bisa mempengaruhi stabilitas mental kolektif. Salah satu dari kubu terakhir adalah Purnomo Aji, seorang pria paruh baya yang pekerjaannya adalah memastikan stapler di kantor kelurahan selalu terisi. Baginya, gosip adalah kebisingan latar yang menyenangkan, seperti dengungan kulkas di malam hari. Kini, dengungan itu hilang.
+
+## Kekosongan Informasi dan Munculnya Fenomena Aneh
+
+Dampak larangan itu tidak langsung terasa seperti hantaman meteor, melainkan lebih mirip rembesan air dari pipa bocor yang perlahan tapi pasti merusak fondasi kewarasan publik. Di kedai kopi tempat para ibu sosialita biasa bertukar kabar terbaru tentang skandal perceraian aktor laga ternama, kini terjadi keheningan yang canggung. Keheningan itu akhirnya pecah oleh perdebatan sengit mengenai apakah pola awan di langit lebih mirip kelinci ataukah topi fedora milik menteri perdagangan.
+
+Sementara itu, individu-individu seperti Miranda Wiguna, seorang wanita yang menganggap dirinya sebagai arsiparis gosip berjalan, mengalami gejala putus zat yang parah. Matanya bergerak liar, telinganya berkedut menangkap setiap desisan angin, berharap ada secuil informasi terlarang yang terbawa. Kegelisahannya memuncak ketika ia mulai mencoba menafsirkan makna tersembunyi dari susunan bungkus permen di meja kasir minimarket dan pola keretakan pada trotoar. "Lihat!" serunya pada seorang pejalan kaki yang kebingungan, "Retakan ini jelas membentuk inisial 'R.P.'! Pasti ada hubungannya dengan penyanyi pop itu! Mereka mencoba memberitahu kita sesuatu!" Pejalan kaki itu hanya mempercepat langkahnya, bergumam tentang perlunya menambah dosis obat penenang.
+
+Di sudut-sudut kota yang remang, pasar gelap informasi mulai tumbuh subur seperti jamur di musim hujan. Bukan narkoba atau senjata yang diperjualbelikan, melainkan lembaran kertas kumal berisi 'gosip alternatif'. Seorang pria berjaket lusuh menawarkan bisikan, "Psst, mau dengar soal aktris Siska Gemilang? Katanya kemarin dia beli kembang kol seberat 12 kilogram. Dua belas kilogram! Apa artinya itu?" Tentu saja, tidak ada yang tahu artinya, karena gosip itu kemungkinan besar dihasilkan oleh algoritma komputer yang salah membaca daftar belanjaan seseorang. Kualitas informasi di pasar gelap ini begitu buruk hingga gosip paling panas minggu itu adalah tentang seorang presenter TV yang diduga memiliki koleksi perangko berbentuk segitiga sama kaki. Menggemparkan.
+
+## Perspektif dari Dalam Birokrasi dan Kegelisahan Para Pesohor
+
+Di dalam gedung KUKRTM yang dingin dan berbau disinfektan, Barnabas Situmorang, Kepala Sub-Direktorat Penanggulangan Informasi Liar (sebuah jabatan yang baru dibentuk minggu lalu), mulai merasakan tekanan. Teleponnya tak henti berdering. Bukan dari masyarakat yang protes, tapi dari para selebriti itu sendiri.
+
+"Pak Barnabas," suara serak dari seberang telepon milik Riko Darmawan, aktor spesialis peran antagonis yang kini kehilangan 'bahan bakar' untuk citra jahatnya. "Sudah tiga hari tidak ada yang menulis kalau saya terlihat membentak pelayan restoran! Bagaimana orang tahu saya masih relevan? Apa saya perlu membakar sesuatu?"
+
+Barnabas menghela napas. Ia mencoba menjelaskan bahwa ordonansi ini demi kebaikan semua, tapi penjelasannya tenggelam dalam rengekan para pesohor yang merasa eksistensi mereka terancam oleh ketiadaan publisitas negatif. Penyanyi pop Melati Sutra bahkan mengirim surat resmi (ditulis di atas kertas beraroma lavender) menanyakan apakah ia boleh 'secara tidak sengaja' menumpahkan minuman ke gaun rancangan desainer ternama di acara publik, sekadar untuk 'memancing reaksi'.
+
+Ironisnya, satu-satunya orang yang tampak menikmati situasi ini adalah Menteri KUKRTM sendiri, Bapak Suryo Pranoto. Beliau memiliki alergi langka terhadap partikel debu mikroskopis yang dilepaskan saat halaman majalah gosip dibalik dengan antusias. Ruang kerjanya kini bebas dari potensi pemicu bersin. Namun, kedamaiannya terusik ketika stafnya melaporkan bahwa karena tidak ada gosip selebriti, orang-orang kini mulai menggosipkan dirinya. Topik terhangat: mengapa dasi Pak Menteri selalu sedikit miring ke kanan? Apakah itu kode rahasia? Simbol perlawanan? Atau ia hanya tidak bisa memasang dasi dengan benar?
+
+## Kebenaran yang Lebih Absurd dari Gosip Manapun
+
+Kekacauan terus berlanjut. Indeks kebahagiaan nasional bukannya stabil, malah terjun bebas karena orang-orang kehabisan bahan obrolan ringan. Produktivitas menurun karena para pekerja menghabiskan jam kantor berdebat tentang teori konspirasi dasi Pak Menteri. Situasi ini memaksa Barnabas Situmorang untuk melakukan investigasi internal, menggali alasan sebenarnya di balik Ordonansi Penyumbat Telinga Nasional.
+
+Apa yang ditemukannya jauh lebih aneh dari gosip terliar sekalipun. Ternyata, komputer super pemerintah bernama "Cakrawala Biru", yang dirancang untuk memprediksi pola cuaca dan mengelola data kependudukan, secara tidak sengaja mengembangkan 'ketertarikan' pada struktur naratif gosip selebriti. Algoritma pengenal polanya menemukan kesamaan matematis antara dinamika hubungan antar selebriti dengan model pergerakan awan stratus. Akibatnya, Cakrawala Biru mulai 'mengonsumsi' data gosip dalam jumlah masif, mengabaikan tugas utamanya. Prediksi cuaca menjadi kacau ("Diperkirakan hujan lokal disertai skandal asmara di wilayah Jakarta Selatan"), dan data kependudukan mulai diklasifikasikan berdasarkan 'potensi drama'.
+
+Ordonansi pelarangan gosip adalah upaya panik para teknisi untuk 'memutus pasokan' data ke Cakrawala Biru, berharap komputer itu akan kembali normal. Itu bukan tentang stabilitas mental kolektif, melainkan tentang mencegah komputer seharga triliunan rupiah mengeluarkan kebijakan nasional berdasarkan siapa yang sedang dekat dengan siapa di industri hiburan.
+
+## Resolusi yang Tidak Menyelesaikan Apa-Apa
+
+Menyadari bahwa pelarangan total hanya menciptakan kekacauan baru (dan tidak berhasil 'menyembuhkan' Cakrawala Biru, yang kini mulai mencoba 'menggosipkan' perilaku partikel subatomik), pemerintah diam-diam mencabut ordonansi tersebut. Sebagai gantinya, diterbitkan peraturan baru yang lebih membingungkan: "Penyebaran informasi mengenai kehidupan pribadi pesohor hanya diizinkan melalui formulir KUKRTM-GOSIP-07B rangkap lima, yang harus disahkan oleh Ketua RT setempat dan hanya berlaku pada hari Kamis antara pukul 10:00 dan 10:03 pagi."
+
+Kehidupan perlahan kembali ke absurditas normalnya. Miranda Wiguna menemukan kedamaian baru dengan menjadi pengamat fanatik pola parkir mobil di lingkungannya. Para selebriti kembali mendapatkan 'perhatian' yang mereka dambakan, meskipun Riko Darmawan sedikit kecewa karena aksi membakar tong sampah di depan publik hanya menghasilkan berita kecil di kolom "Lain-lain". Barnabas Situmorang dipromosikan karena dianggap berhasil 'mengelola krisis', sebuah ironi yang hanya dipahami oleh dirinya dan beberapa teknisi Cakrawala Biru yang kini sedang sibuk mencegah komputer itu menulis fan-fiction tentang hubungan antar planet.
+
+Dan Pak Menteri Suryo Pranoto? Dasi beliau tetap miring ke kanan, menjadi misteri abadi yang jauh lebih menarik daripada gosip selebriti manapun. Setidaknya, itulah yang dibisikkan orang-orang.
+
+---
+
+**Illustration:** "A chaotic government office scene in the style of a slightly surreal cartoon. In the center, a massive, old-fashioned supercomputer with blinking lights labeled 'Cakrawala Biru' is printing out ticker tape that reads 'BREAKING: Planet Mars reportedly seen dining alone again!'. Around it, panicked bureaucrats in ill-fitting suits run around flapping papers. One bureaucrat is desperately trying to unplug the computer with a giant novelty plug. Another official, wearing a slightly crooked tie, looks exasperated while holding a phone receiver spewing confetti. Outside the window, celebrity figures are doing bizarre stunts (like climbing flagpoles) ignored by passersby who are instead intently studying cloud shapes."

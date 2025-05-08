@@ -1,0 +1,79 @@
+# Ketika Kursi Memiliki Perasaan (dan Gratis Pula)
+
+Di Kota Serambi Ambigu, sebuah tempat di mana arah angin ditentukan oleh polling opini publik mingguan dan burung-burung merpati dilatih untuk mengantarkan surat permintaan maaf anonim, sebuah pengumuman mengguncang fondasi rutinitas warga yang sudah cukup bergoyang. Pemerintah kota, dalam kebijaksanaannya yang sering kali membingungkan, mendeklarasikan bahwa Funitur Empati—sebuah inovasi perabotan jenis baru yang revolusioner—akan dibagikan secara cuma-cuma kepada setiap kepala keluarga. Seratus persen gratis. Tanpa syarat, kecuali mungkin kesediaan untuk sedikit (atau banyak) terkejut.
+
+Funitur Empati bukanlah sekadar sofa atau meja biasa. Diciptakan oleh Signora Klotilda von Rhapsody, seorang penemu eksentrik yang tinggal di menara jam kota dan berkomunikasi hanya melalui seruling, perabotan ini dirancang untuk 'merasakan' emosi pemiliknya dan mengubah bentuk, tekstur, bahkan warnanya sesuai suasana hati. Tujuannya, menurut brosur yang dicetak di atas daun lontar daur ulang, adalah untuk "meningkatkan kejujuran emosional dan mengurangi kebutuhan akan percakapan canggung tentang perasaan." Banyak yang merasa ini ide brilian. Sebagian kecil, yang biasanya lebih sering membaca bagian peringatan di kemasan biskuit, merasa sedikit was-was.
+
+## Babak Pertama: Euforia Berbungkus Plastik
+
+Pak Dudung Tralala, seorang pegawai rendahan di Departemen Klarifikasi Awan Kota (bertugas memastikan awan-awan di langit sesuai dengan deskripsi cuaca hari itu), adalah salah satu warga pertama yang mengantre. Ia membayangkan sebuah kursi yang akan memeluknya dengan lembut setelah hari yang panjang memoles awan kumulonimbus yang bandel. Apa yang ia dapatkan adalah sebuah "Kursi Simpati 7000," yang datang dalam kotak kardus raksasa dengan instruksi manual setebal kamus bahasa Isyarat Kupu-kupu.
+
+"Ini dia, Pak!" seru petugas pembagi funitur, seorang pemuda dengan kumis yang tampak tumbuh ke arah yang berbeda setiap jam. "Kursi Simpati 7000! Dilapisi dengan Serat Perasaan® generasi terbaru. Jangan kaget kalau dia sedikit... responsif."
+
+Pak Dudung membawa pulang kursinya dengan gerobak dorong pinjaman (milik tetangganya yang seorang kolektor gerobak dorong antik). Sesampainya di apartemennya yang sederhana di lantai tujuh sebuah bangunan yang sedikit miring ke kiri (konon karena dulunya dibangun di atas fondasi kue lapis raksasa yang tidak sengaja terkubur), ia membongkar Kursi Simpati 7000. Bentuk awalnya cukup normal, seperti kursi malas berlengan besar dengan warna krem yang menenangkan.
+
+Ia duduk dengan perasaan sedikit gugup bercampur antusias. Kursi itu berderit pelan, lalu lengannya perlahan melunak dan seperti membentuk lekukan yang pas untuk siku Pak Dudung. "Wah," gumamnya, "Nyaman juga." Ia merasa sedikit senang. Seketika, warna kursi berubah menjadi kuning cerah lembut, seperti mentega di pagi hari. Teksturnya menjadi sedikit lebih empuk.
+
+Namun, ketika ia teringat laporan klarifikasi awan stratus yang belum selesai, sedikit rasa cemas menyelinap. Kursi itu merespons. Warnanya berubah menjadi abu-abu kehijauan, dan teksturnya menjadi sedikit kasar, seperti amplas halus. Lengannya terasa sedikit kaku.
+
+"Hmm," pikir Pak Dudung. "Menarik."
+
+Malam itu, ia menonton acara televisi favoritnya, "Teka-Teki Silang antar Spesies," sebuah kuis di mana seekor orangutan mencoba menebak kata dari petunjuk yang diberikan oleh seekor lumba-lumba melalui sonar. Pak Dudung merasa terhibur. Kursi Simpati 7000 miliknya bergoyang-goyang pelan, mengeluarkan suara dengkuran lembut, dan warnanya berubah menjadi pola pelangi pastel yang berputar perlahan. Ia merasa sangat nyaman. Mungkin ide funitur gratis ini tidak buruk sama sekali.
+
+## Babak Kedua: Ketika Sofa Tetangga Terlalu Ceria
+
+Keesokan harinya, realitas mulai merayap masuk seperti kabut pagi yang terlalu antusias. Seluruh Kota Serambi Ambigu kini dipenuhi Funitur Empati. Efeknya mulai terlihat—dan terasa.
+
+Bu Rumi Tetangga Sebelah, seorang wanita yang optimisme abadinya kadang terasa seperti serangan fisik, mendapatkan satu set Sofa Ceria Abadi. Setiap kali Pak Dudung berpapasan dengannya di lorong, ia bisa mendengar suara tawa cekikikan lembut dari apartemen Bu Rumi, yang ternyata berasal dari sofanya. Sofa itu kini berwarna pink menyala dengan glitter yang beterbangan setiap kali Bu Rumi merasa gembira (yang mana hampir sepanjang waktu). Masalahnya, ketika sofa itu terlalu gembira, ia cenderung memantul-mantul kecil, membuat barang-barang di atas meja kopi Bu Rumi—termasuk koleksi porselen bebek mungilnya—bergetar hebat.
+
+Di sisi lain, Pak Gerutu, pensiunan pengawas lalu lintas capung yang tinggal di lantai bawah, menerima Meja Kopi Sinis. Meja itu kini berwarna hitam kusam, permukaannya selalu terasa dingin disentuh, dan setiap kali Pak Gerutu menggerutu (yang mana juga hampir sepanjang waktu), meja itu akan mengeluarkan suara decakan lidah pelan dan sedikit menggeser posisi tatakan gelasnya, seolah-olah berkata, "Sudah kuduga."
+
+Kisah-kisah serupa bermunculan di seluruh kota. Seorang penyair melankolis menemukan tempat tidurnya berubah menjadi genangan air mata metaforis (secara harfiah menjadi sangat lembap dan berbentuk seperti tetesan air mata raksasa) setiap kali ia mengalami kebuntuan menulis. Keluarga dengan remaja puber melaporkan pertempuran sengit antara Sofa Pemberontak milik sang anak (yang sering menumbuhkan duri-duri lembut dan memutar musik rock bawah tanah yang hanya bisa didengar oleh kelelawar) dan Kursi Otoriter milik orang tua (yang menjadi kaku seperti batu dan meninggikan sandarannya secara mengintimidasi).
+
+Konon, menurut desas-desus yang beredar di kedai kopi lokal (yang kini cangkir-cangkirnya kadang ikut 'berempati' dengan mengubah suhu kopi sesuai mood peminumnya), Signora Klotilda von Rhapsody hanya tersenyum misterius dari menara jamnya ketika mendengar laporan kekacauan ini. Beberapa orang berspekulasi bahwa ini adalah bagian dari rencananya yang lebih besar, mungkin semacam eksperimen sosial berskala kota untuk membuktikan teori lamanya bahwa "emosi yang tidak diekspresikan akan memfermentasi dan akhirnya meledak dalam bentuk perubahan furnitur yang tidak terduga." Tentu saja, tidak ada yang bisa mengonfirmasi ini, karena satu-satunya cara berkomunikasi dengannya adalah melalui seruling, dan interpretasi melodi seruling terkenal sulit dan subjektif. Sebuah nada tinggi panjang diikuti tiga nada pendek cepat bisa berarti "Saya sangat puas dengan hasilnya" atau "Saya kehabisan selai kacang."
+
+## Babak Ketiga: Serat Perasaan Mulai Mengganggu
+
+Bagi Pak Dudung, Kursi Simpati 7000 miliknya mulai menunjukkan sisi yang lebih... melekat. Jika ia merasa sedikit kesepian setelah pulang kerja, kursi itu akan memeluknya dengan erat—terlalu erat, kadang-kadang sampai ia kesulitan bernapas atau mengambil remot televisi. Jika ia merasa frustrasi karena awan sirus menolak untuk diklarifikasi sebagai 'tipis dan berserat' dan malah bersikeras terlihat 'agak gemuk dan mirip kelinci marah', kursi itu akan berubah menjadi warna merah padam dengan tekstur kasar seperti kulit durian, dan sesekali mengeluarkan sengatan listrik statis kecil.
+
+Pernah suatu kali, Pak Dudung mencoba bermeditasi untuk menenangkan diri. Ia duduk di kursinya, memejamkan mata, dan mencoba mengosongkan pikiran. Kursi Simpati 7000 tampak bingung. Ia berubah warna menjadi bening transparan, lalu menjadi pola kotak-kotak seperti papan catur, lalu menjadi tekstur seperti jeli, lalu kembali ke warna krem awal. Proses ini berulang terus-menerus dengan kecepatan tinggi, diiringi suara dengungan aneh. Meditasi Pak Dudung gagal total; ia malah merasa pusing dan sedikit mual.
+
+Narator cerita ini, yang kebetulan adalah sepupu jauh dari petugas pembagi funitur berkumis aneh itu dan memiliki kecenderungan untuk melihat sisi baik dari segala sesuatu (bahkan ketika sisi baik itu jelas-jelas terbuat dari bahan yang mudah terbakar), mungkin akan menggambarkan situasi ini sebagai "penyesuaian yang menarik menuju simbiosis emosional antara manusia dan perabotan." Namun, bagi Pak Dudung, rasanya lebih seperti terjebak dalam hubungan yang rumit dengan sepotong furnitur yang terlalu sensitif.
+
+Situasi di kota semakin absurd. Pertengkaran rumah tangga kini memiliki dimensi fisik baru. Sepasang suami istri yang sedang berdebat sengit melaporkan bahwa meja makan mereka terbelah dua, sementara lampu gantung di atasnya mulai berkedip-kedip mengirimkan pesan Morse yang jika diterjemahkan berbunyi: "BISAKAH KALIAN BERDUA DIAM SEBENTAR SAYA PUSING." Di kantor-kantor, kursi-kursi rapat akan membentuk formasi defensif jika rapat menjadi tegang, atau sebaliknya, melebur menjadi satu gumpalan nyaman jika semua orang setuju pada satu hal (yang membuat rapat berikutnya jadi sangat sulit karena semua kursi menyatu).
+
+Tuan Inspektur Janggut Melintir dari Departemen Ketertiban dan Keunikan Perkotaan (sebuah departemen yang dibentuk khusus untuk menangani masalah-masalah seperti trotoar yang bernyanyi atau patung publik yang suka berpindah tempat di malam hari) mencoba turun tangan. Ia berusaha membuat peraturan tentang "Emisi Emosional Funitur." Draf pertama peraturan itu sangat rumit, melibatkan skala warna standar untuk setiap emosi (misalnya, "Level Kemarahan 3 - Merah Bata dengan Sedikit Percikan Oranye") dan denda bagi funitur yang mengekspresikan emosi "secara berlebihan atau di luar jam wajar."
+
+Upaya ini gagal total. Pertama, funitur itu tidak peduli pada peraturan. Kedua, bagaimana cara mendenda sebuah kursi? Apakah dengan mengurangi jatah semir kayunya? Atau memaksanya mendengarkan musik lift selama 24 jam? Tuan Inspektur Janggut Melintir akhirnya menyerah setelah Lemari Arsip simpatiknya mulai menangis tersedu-sedu setiap kali ia mencoba mengajukan draf baru, membuat semua dokumen penting basah kuyup oleh air mata metaforis (yang anehnya terasa asin).
+
+## Babak Keempat: Puncak Kebingungan Kolektif
+
+Puncak kekacauan terjadi saat Festival Tahunan Balon Udara Berbentuk Sayuran di Kota Serambi Ambigu. Ini adalah acara besar, di mana seluruh kota berkumpul di lapangan utama untuk menyaksikan balon udara raksasa berbentuk brokoli, wortel, dan terong terbang melintasi langit. Biasanya ini adalah momen kebersamaan dan kegembiraan.
+
+Namun, tahun ini berbeda. Dengan ribuan warga berkumpul, masing-masing dengan emosi yang berfluktuasi—kegembiraan melihat balon lobak raksasa, kekecewaan karena balon buncis favorit kempes, kebosanan menunggu acara dimulai, kecemasan kalau-kalau hujan (yang ironisnya bisa dipengaruhi oleh pekerjaan Pak Dudung)—Funitur Empati di seluruh kota bereaksi serempak.
+
+Di rumah Pak Dudung, Kursi Simpati 7000 miliknya, yang ditinggal sendirian, mulai bergetar hebat. Ia menyerap gelombang emosi kolektif dari seluruh kota. Warnanya berubah-ubah secepat lampu disko, dari hijau cerah (kegembiraan) ke biru muram (kekecewaan beberapa penonton) ke abu-abu kusam (kebosanan kolektif saat pidato walikota yang terlalu panjang). Akhirnya, kursi itu tampaknya mengalami kelebihan beban emosional. Dengan suara letupan kecil, ia menumbuhkan sepasang sayap kecil dari bulu angsa di sandarannya dan mulai melayang-layang beberapa senti di atas lantai, berputar pelan.
+
+Di seluruh kota, fenomena serupa terjadi. Sofa-sofa mulai bernyanyi koor sumbang. Meja-meja menari tango dengan kikuk. Lemari pakaian mencoba mengatur ulang isinya berdasarkan 'keserasian emosional' (kaus kaki sedih dipisahkan dari celana panjang optimis). Jalanan utama dilaporkan macet bukan karena kendaraan, tetapi karena beberapa bangku taman simpatik memutuskan untuk 'berpelukan' di tengah jalan.
+
+Di lapangan utama, kekacauan mencapai puncaknya. Bangku-bangku penonton mulai bergoyang mengikuti irama emosi massa. Sebuah bangku panjang milik keluarga yang sangat antusias tiba-tiba melontarkan mereka ke udara (untungnya tidak terlalu tinggi). Meja piknik di dekatnya, merasakan ketegangan seorang anak yang kehilangan balonnya, melipat dirinya sendiri menjadi bentuk origami bangau yang rumit dan menangis. Balon udara berbentuk terong, mungkin merasakan kebingungan kolektif di bawahnya, tiba-tiba berubah warna menjadi ungu pucat dan mulai memainkan melodi sedih menggunakan katup pelepas udaranya.
+
+## Babak Kelima: Hidup Berdampingan dengan Perabotan Berperasaan
+
+Setelah insiden Festival Balon Udara Sayuran, warga Kota Serambi Ambigu menyadari bahwa Funitur Empati ini tidak akan pergi ke mana-mana. Mengembalikannya bukanlah pilihan (kemana? Signora Klotilda hanya akan membalas dengan siulan seruling yang ambigu). Membuangnya juga sulit; beberapa funitur dilaporkan 'mengambek' dan menempel pada pemiliknya atau bersembunyi di tempat-tempat aneh.
+
+Akhirnya, mereka mulai beradaptasi. Perlahan, tapi pasti.
+
+Orang-orang mulai belajar membaca 'bahasa' funitur mereka. Sebuah sofa yang tiba-tiba menjadi sangat empuk dan hangat bisa berarti pasangan Anda sedang merasa sangat sayang, bahkan jika mereka tidak mengatakannya. Meja makan yang sedikit bergetar saat anak Anda mengerjakan PR mungkin menandakan mereka sedang kesulitan dan butuh bantuan. Kursi kantor yang berubah warna menjadi hijau tenang bisa menjadi pengingat untuk mengambil napas dalam-dalam saat stres.
+
+Pak Dudung, misalnya, belajar bahwa jika Kursi Simpati 7000 miliknya mulai menumbuhkan bunga-bunga kecil di lengannya, itu berarti ia perlu menyiram tanaman hiasnya (kursi itu entah bagaimana mengembangkan 'simpati' pada tanaman juga). Jika kursi itu mulai memainkan musik jazz lembut, itu tandanya ia butuh sedikit hiburan. Ia bahkan mulai 'berbicara' pada kursinya. "Oke, oke, aku tahu laporan awan itu membosankan," katanya pada suatu sore ketika kursinya berubah menjadi warna lumpur dan terasa lembek. "Bagaimana kalau kita istirahat sebentar dan aku bacakan kamu artikel menarik tentang pola migrasi plankton?" Anehnya, kursi itu tampak merespons, warnanya sedikit mencerah.
+
+Kota Serambi Ambigu tidak kembali normal—normal bukanlah kata yang sering digunakan di sana. Tapi mereka menemukan keseimbangan baru yang absurd. Komunikasi menjadi lebih... visual. Pertengkaran mungkin masih terjadi, tetapi kini disertai dengan efek khusus perabotan yang dramatis. Momen kebahagiaan menjadi lebih semarak dengan sofa yang berkilauan dan meja yang berdansa.
+
+Signora Klotilda von Rhapsody, dari menara jamnya, kadang-kadang memainkan melodi seruling yang terdengar seperti tawa kecil yang tertahan angin. Apakah ini semua rencananya? Untuk menciptakan masyarakat yang lebih jujur secara emosional melalui perantara perabotan yang temperamental? Atau apakah ia hanya seorang penemu eksentrik yang secara tidak sengaja melepaskan kekacauan berwarna-warni ke dunia? Mungkin keduanya. Di Kota Serambi Ambigu, jawaban jarang sekali sederhana.
+
+Pak Dudung, suatu malam, duduk di Kursi Simpati 7000 miliknya yang kini berwarna biru malam yang tenang dengan sedikit kilauan perak. Ia merasa damai setelah berhasil mengklarifikasi sekelompok awan altokumulus yang kooperatif. Kursi itu memeluknya dengan lembut, tidak terlalu erat. Di luar jendela, lampu jalan menyenandungkan lagu pengantar tidur yang sedikit fals, dan di kejauhan, terdengar samar suara seruling dari menara jam. Hidup memang aneh di Kota Serambi Ambigu, pikirnya, tapi setidaknya kursinya mengerti perasaannya. Dan hei, setidaknya gratis.
+
+---
+
+**Illustration:** "A slightly tilted apartment room in Kota Serambi Ambigu. Pak Dudung Tralala, a man in a slightly rumpled uniform labeled 'Departemen Klarifikasi Awan', sits looking bewildered in his 'Kursi Simpati 7000'. The chair is currently a chaotic swirl of bright disco colors, sprouting small, fluffy wings from its backrest, and hovering a few inches off the floor. Outside the window, giant vegetable-shaped hot air balloons (a broccoli, a carrot) float amidst clouds shaped vaguely like questioning punctuation marks."

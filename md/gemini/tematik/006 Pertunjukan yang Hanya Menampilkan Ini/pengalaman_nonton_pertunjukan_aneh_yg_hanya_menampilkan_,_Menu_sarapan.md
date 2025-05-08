@@ -1,0 +1,43 @@
+# Simfoni Roti Gosong
+
+### Tiket Menuju Kebingungan Gastronomis
+
+Semua berawal dari sebuah brosur yang ditemukan terselip di antara tagihan kartu kredit dan surat peringatan dari asosiasi penghuni apartemen mengenai "insiden flamingo plastik di balkon". Brosur itu, dicetak dengan tinta ungu pudar di atas kertas daur ulang yang mencurigakan (terlalu mirip dengan kardus bekas pizza), mengiklankan sebuah acara yang begitu samar sekaligus begitu spesifik: "Pencerahan Fajar: Sebuah Perenungan Koreografis tentang Menu Sarapan". Lokasinya adalah "Teater Subatomik", sebuah nama yang terdengar jauh lebih megah daripada gang sempit berbau kubis di belakang pasar loak yang ternyata menjadi alamatnya.
+
+Barnaby Grumbles, seorang pria yang pekerjaannya melibatkan pemindahan angka dari satu kolom ke kolom lain dengan tingkat antusiasme yang setara dengan mengamati cat mengering, biasanya akan langsung membuang brosur semacam itu ke tempat sampah daur ulang yang sama mencurigakannya. Namun, ada sesuatu—mungkin kombinasi tipografi yang mengerikan dan janji "perenungan koreografis"—yang menggelitik bagian otaknya yang jarang digunakan, bagian yang bertanggung jawab atas keputusan impulsif seperti membeli pemanggang roti yang bisa mencetak ramalan cuaca atau mencoba belajar bahasa Isyarat Paus Biru. Jadi, dia membeli tiket. Secara daring, tentu saja, melalui situs web yang desainnya tampak seperti dibuat pada tahun 1998 dan tidak pernah diperbarui, lengkap dengan tombol GIF berputar dan latar belakang bintang berkelip.
+
+Malam pertunjukan tiba, bersamaan dengan gerimis yang memiliki kemampuan unik untuk membuat rambut Barnaby mengembang seperti spons laut yang terkejut. Teater Subatomik ternyata memang sekecil namanya, mungkin bahkan lebih kecil. Ruangannya remang-remang, berbau debu dan sedikit keputusasaan artistik. Penontonnya adalah kumpulan makhluk yang tampaknya melarikan diri dari berbagai konvensi yang berbeda—seorang wanita dengan topi berhiaskan sendok garpu mini, seorang pria berjanggut lebat yang hanya mengenakan rompi kulit dan celana korduroi hijau limau, dan beberapa individu lain yang ekspresinya menyiratkan bahwa mereka memahami lelucon kosmik yang Barnaby lewatkan. Barnaby duduk di kursi lipat yang reyot, terjepit di antara pria berjanggut dan seorang wanita tua yang merajut sesuatu yang bentuknya ambigu, bisa jadi syal, bisa jadi model skala usus dua belas jari.
+
+### Babak Pertama: Keajaiban Karbohidrat yang Membingungkan
+
+Lampu meredup. Keheningan yang canggung menyelimuti ruangan, hanya dipecah oleh suara derit kursi Barnaby dan desahan dramatis dari pria berjanggut. Tirai (yang lebih mirip seprai bernoda) terbuka perlahan, memperlihatkan... sebuah meja sarapan. Lengkap dengan taplak kotak-kotak merah putih yang sedikit miring. Tidak ada aktor. Tidak ada penari. Hanya meja.
+
+Selama lima menit penuh, tidak terjadi apa-apa. Penonton menahan napas. Wanita perajut berhenti merajut. Barnaby mulai curiga ini adalah semacam lelucon avant-garde yang sangat canggih, atau mungkin dia salah masuk ruangan dan ini adalah persiapan untuk pesta teh perkumpulan filateli lokal.
+
+Tiba-tiba, dari langit-langit, sepotong roti tawar raksasa (terbuat dari apa yang tampak seperti gabus insulasi) turun perlahan dengan sistem katrol yang berderit mengerikan. Roti itu berhenti tepat di atas meja. Kemudian, sebuah suara narator yang dalam dan bergema, seperti suara Tuhan jika Dia bekerja paruh waktu sebagai penyiar radio malam, mulai berbicara: "Roti. Pilar peradaban. Kanvas kosong bagi selai dan mentega. Saksi bisu perbincangan pagi yang canggung."
+
+Roti gabus itu kemudian mulai "dipanggang" oleh lampu sorot merah yang intensitasnya perlahan meningkat, mengeluarkan sedikit asap (yang baunya aneh, seperti kaus kaki terbakar). Proses "pemanggangan" ini berlangsung selama tujuh menit yang terasa seperti tujuh tahun. Beberapa penonton tampak terharu. Wanita bertopi sendok garpu menyeka air mata. Barnaby hanya merasa sedikit lapar dan sangat bingung.
+
+Pertunjukan berlanjut dengan pola serupa. Item menu sarapan berikutnya adalah "Telur Mata Sapi". Kali ini, seorang pria bertubuh sangat bulat, mengenakan kostum kuning telur ketat berwarna oranye terang, berguling-guling melintasi panggung dengan ekspresi penderitaan eksistensial yang mendalam. Setiap gulingan diiringi oleh bunyi "ceplok" dari pengeras suara. Ini berlangsung selama enam menit. Pria berjanggut di sebelah Barnaby bergumam, "Jenius. Metafora kerapuhan ego di pagi hari." Barnaby hanya berpikir bahwa pria itu mungkin butuh bantuan untuk bangun.
+
+### Intermezzo Aroma Kopi dan Kekacauan Bubur
+
+Setelah "Telur Mata Sapi" yang menggelinding pergi ke belakang panggung (dengan sedikit kesulitan karena kostumnya), panggung menjadi gelap gulita. Kemudian, aroma kopi yang sangat kuat—terlalu kuat, jenis aroma yang bisa membangunkan mumi—disemprotkan ke arah penonton dari beberapa lubang ventilasi tersembunyi. Tidak ada visual, tidak ada suara, hanya aroma kopi pekat selama tiga menit penuh. Barnaby mulai merasa mual. Wanita perajut mulai merajut dengan kecepatan panik.
+
+Berikutnya adalah "Bubur Ayam". Seorang penari tunggal muncul, mengenakan pakaian longgar berwarna krem pucat. Dia mulai bergerak dengan gaya yang tampaknya merupakan campuran antara tai chi yang sangat buruk dan upaya putus asa untuk mengusir lalat tak terlihat. Gerakannya tersentak-sentak, lalu mengalir, lalu tersentak lagi. Narator kembali: "Kekacauan tekstur. Kelembutan bertemu kegaringan. Sebuah simfoni kontradiksi dalam mangkuk." Penari itu kemudian menjatuhkan diri ke lantai dan menggeliat-geliat seperti sedang mengalami kram perut parah. Ini, rupanya, adalah representasi dari "cakwe dan ayam suwir".
+
+### Pencerahan Palsu dan Epilog yang Lebih Aneh
+
+Acara mencapai puncaknya (atau mungkin titik terendahnya, tergantung perspektif) dengan "Nasi Goreng". Proyektor menyala, menampilkan rekaman close-up nasi goreng yang diaduk dalam wajan dengan gerakan cepat dan kasar, diiringi musik elektronik yang hingar-bingar dan sesekali diselingi teriakan "Awas gosong!". Rekaman itu berulang selama sepuluh menit. Pada titik ini, Barnaby merasa otaknya mulai mencair dan menetes keluar melalui telinganya. Dia melirik jam tangannya. Baru satu jam berlalu. Rasanya seperti seumur hidup terjebak dalam iklan layanan masyarakat tentang bahaya sarapan yang monoton.
+
+Akhirnya, lampu menyala. Seorang pria kecil berkacamata tebal dan setelan beludru ungu naik ke panggung. Dia memperkenalkan diri sebagai "Maestro Alfonso, sang Konseptualis Kuliner". Dia membungkuk dalam-dalam, nyaris menyundul meja sarapan.
+
+"Terima kasih telah menyaksikan... Pencerahan Fajar!" serunya dengan suara melengking. "Saya harap Anda semua tercerahkan tentang... eh... substansi sarapan. Pertunjukan ini," lanjutnya, menurunkan suaranya menjadi bisikan konspiratif, "sebenarnya didanai oleh Konsorsium Produsen Sereal Internasional sebagai bagian dari kampanye pemasaran subliminal untuk meningkatkan konsumsi gandum olahan. Tapi shhh, jangan bilang siapa-siapa. Kami mencoba pendekatan artsy kali ini. Tampaknya... belum terlalu berhasil."
+
+Penonton bertepuk tangan dengan sopan, meskipun kebanyakan dari mereka tampak sama bingungnya dengan Barnaby. Pria berjanggut itu mendengus, "Sudah kuduga. Selalu ada agenda korporat di balik seni sejati." Wanita perajut sudah menyelesaikan rajutannya, yang kini jelas berbentuk penutup teko teh bergambar telur mata sapi.
+
+Barnaby berjalan keluar dari Teater Subatomik, kembali ke gerimis malam. Kepalanya terasa kosong sekaligus penuh dengan gambaran roti gabus dan pria berguling. Dia tidak yakin apakah dia baru saja menyaksikan sebuah karya seni yang gagal, iklan yang aneh, atau sekadar lelucon yang rumit. Satu hal yang pasti: besok pagi, dia mungkin akan melewatkan sarapan. Atau mungkin dia akan menatap roti bakarnya dengan penuh kecurigaan, bertanya-tanya apakah roti itu menyimpan makna tersembunyi atau hanya sekadar... roti. Mungkin keduanya. Di dunia yang bisa menghasilkan pertunjukan seperti itu, apa pun mungkin terjadi.
+
+---
+
+**Illustration:** "A dimly lit, cramped theater stage. Center stage is a slightly tilted breakfast table with a checkered tablecloth. Hanging precariously above it from a creaky pulley system is a giant slice of styrofoam toast being 'toasted' by an overly bright red spotlight. In the foreground, a bewildered man in an office shirt (Barnaby) watches with a mixture of horror and confusion, while next to him, a man with a huge beard and only a leather vest seems deeply moved, and an old lady knits furiously. The overall atmosphere is absurdly serious and comically underwhelming."

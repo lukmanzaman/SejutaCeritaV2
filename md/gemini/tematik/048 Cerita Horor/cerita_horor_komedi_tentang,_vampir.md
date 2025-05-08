@@ -1,0 +1,50 @@
+# Masalah Manajemen Keabadian Malam Hari
+
+## Keluhan Rutin Seorang Profesional Nokturnal
+
+Namaku Reginald Bosworth, dan aku punya masalah. Bukan masalah besar yang mengguncang dunia atau mengancam keberlangsungan spesies—itu terlalu merepotkan dan biasanya melibatkan banyak teriakan. Masalahku lebih bersifat… administratif. Aku adalah seorang vampir, atau lebih tepatnya, seorang profesional nokturnal dengan kebutuhan diet yang sangat spesifik dan jadwal tidur yang tidak konvensional. Tinggal di pinggiran kota Permai Asri Sejahtera ini seharusnya tenang, tapi ternyata lebih rumit dari sekadar menghindari sinar matahari dan benda-benda runcing dari kayu.
+
+Masalah terbesarku saat ini adalah Formulir 1040-UND, edisi revisi tahun ini. Birokrasi Keabadian, sebuah entitas yang tampaknya dikelola oleh goblin yang terlalu banyak minum kopi dan kurang tidur (ironis, mengingat sebagian besar klien mereka tidak tidur), terus-menerus mengubah aturan pelaporan pendapatan. Bagian C, baris 12b: "Pendapatan dari Sumber Tak Terduga dan/atau Korban yang Secara Teknis Masih Bisa Dianggap Sukarela Jika Dilihat dari Sudut Pandang Tertentu". Bagaimana cara menghitung depresiasi jubah jika hanya dipakai sesekali untuk acara formal Dewan? Dan apakah "sumber tak terduga" mencakup diskon 10% dari langganan bulanan suplai darah golongan O-negatif organik bebas gluten? Darah jenis itu, omong-omong, harganya sudah melampaui harga minyak mentah per liter, dan rasanya… yah, seperti rumput yang baru dipotong dicampur dengan sedikit rasa bersalah lingkungan. Aku rindu masa-masa ketika darah hanyalah darah, tanpa embel-embel etis dan label nutrisi.
+
+Lalu ada Bu Endang, tetangga sebelahku yang baik hati namun memiliki rasa ingin tahu yang intensitasnya bisa menyaingi lubang hitam mini. Dia tampaknya sangat terganggu oleh fakta bahwa aku hanya terlihat setelah matahari terbenam, dan kebunku lebih mirip lanskap bulan daripada taman tropis yang subur. "Pak Reginald," katanya suatu sore (yang bagiku adalah dini hari), sambil menyiram petunianya yang tampak terlalu ceria, "Kok tamannya layu terus, Pak? Kurang disiram, ya?" Aku hanya bisa bergumam sesuatu tentang preferensi estetika minimalis dan hama nokturnal yang sangat spesifik menyerang klorofil. Dia menatapku curiga, seolah menduga hamaku adalah aku sendiri.
+
+## Desas-desus dan Kesalahpahaman di Kompleks Permai
+
+Belakangan ini, kompleks Permai Asri Sejahtera diramaikan oleh bisik-bisik tentang "aktivitas aneh" di malam hari. Ada yang bilang melihat bayangan melintas cepat, ada yang mendengar suara-suara gaduh dari atap rumah kosong di ujung jalan (itu rumahku, dan aku tidak kosong, hanya sangat privat), dan ada pula yang bersumpah melihat mata merah bersinar dari balik semak-semak (itu mungkin hanya kucing Pak RT yang sedang kesal).
+
+Sebagian besar "aktivitas aneh" ini, sayangnya, bisa dilacak kembali kepadaku, meskipun bukan karena alasan yang mereka pikirkan. Misalnya, insiden atap bocor minggu lalu. Pukul tiga pagi, saat hujan deras mengguyur bumi seolah langit sedang mengadakan pesta cuci gudang awan, aku menyadari ada rembesan di langit-langit ruang baca. Dengan tekad seorang pria (atau vampir) yang tidak ingin koleksi buku edisi pertamanya rusak, aku memutuskan untuk memperbaikinya sendiri. Masalahnya, aku meminjam tangga dan peralatan dari Pak Budi tiga rumah dari sini (dia pikir aku sedang mengerjakan proyek seni malam hari, jangan tanya), dan aku sama sekali tidak paham cara kerja terpal modern. Hasilnya adalah aku terpeleset di genteng basah, menjatuhkan kunci inggris raksasa yang menimbulkan bunyi dentuman mengerikan, dan secara tidak sengaja menyangkutkan jubah kerjaku (bukan yang formal) di antena TV tetangga, menciptakan siluet yang, dari kejauhan dan dalam kondisi panik, mungkin terlihat seperti kelelawar raksasa yang sedang kesulitan parkir. Pak RT, yang kebetulan sedang ronda dengan senter yang sinarnya lebih redup dari semangat hidupnya, tentu saja langsung menyimpulkan yang terburuk.
+
+Belum lagi masalah teknologi. Aku mencoba memesan suplai darah mingguan melalui aplikasi "DarahSegar24/7" (slogannya: "Kepuasan Haus Anda, Privasi Terjaga!"). Alih-alih menerima paket dingin berisi kantong O-negatif yang ku idamkan, aku malah dikirimi lima liter jus delima organik. Lagi. Layanan pelanggannya, yang hanya bisa dihubungi via chatbot bernama "Vlad-E", bersikeras bahwa delima adalah "alternatif kaya zat besi yang trendi". Aku mencoba menjelaskan bahwa kebutuhanku sedikit lebih… fundamental, tapi Vlad-E hanya mengirimiku emoji jempol dan resep smoothie delima.
+
+## Investigasi Amatir Bu Endang
+
+Bu Endang, tampaknya terinspirasi oleh desas-desus dan artikel daring berjudul "10 Tanda Pasti Tetangga Anda Adalah Makhluk Malam Penghisap Energi (Plus Tips Mengusirnya dengan Bahan Dapur!)", memutuskan untuk mengambil tindakan. Penyelidikan amatirnya dimulai dengan taktik klasik: bawang putih. Suatu pagi (sore bagiku), aku menemukan seuntai bawang putih tergantung di gagang pagar rumahku. Ini tidak mengusirku, tapi karena aku memiliki alergi musiman terhadap serbuk sari Allium sativum (ironi yang kejam), aku menghabiskan satu jam berikutnya bersin-bersin tanpa henti, yang hanya memperkuat kecurigaan Bu Endang bahwa aku sedang mengalami semacam "reaksi supernatural".
+
+Langkah berikutnya lebih ambisius. Aku memergokinya suatu senja sedang menyelinap ke tamanku, membawa botol semprot berisi apa yang dia yakini sebagai air suci. Aku tahu itu bukan air suci karena pastor lokal sedang berlibur ke Bali (menurut buletin gereja yang entah bagaimana selalu berakhir di kotak suratku), dan Bu Endang terlihat bergumam doa yang lebih mirip resep rendang daripada pemberkatan. Air itu, yang pada dasarnya hanya air keran biasa, tentu saja tidak membakarku atau membuatku berasap. Namun, siraman ekstra itu sukses membunuh mawar terakhirku yang sudah sekarat. Minimalisme tamanku kini mencapai level baru.
+
+## Puncak Birokrasi dan Kekikukan
+
+Puncaknya datang dalam bentuk surat resmi—amplop berwarna krem pucat dengan logo Dewan Pengawas Entitas Nokturnal Lokal (DPENL) tercetak samar. Isinya? Panggilan untuk rapat dengar pendapat virtual mengenai "laporan aktivitas yang berpotensi menarik perhatian publik yang tidak diinginkan". Aku tahu ini pasti ulah Bu Endang dan Pak RT.
+
+Rapat Zoom itu adalah sebuah mimpi buruk teknologi rendah. Diadakan pukul 2 pagi (waktu standar nokturnal), panelisnya terdiri dari tiga vampir sepuh yang tampaknya lebih akrab dengan lonceng gereja daripada tombol mute. Ada Baron Von Klemperer yang terus berbicara dengan latar belakang suara peti mati berderit, Countess Eleonora yang kameranya hanya menampilkan dahinya, dan Pak Suryo, vampir lokal yang pensiun dari Departemen Keuangan dan sekarang mengaudit segalanya, termasuk penggunaan bandwidth Zoom.
+
+"Saudara Bosworth," suara Baron menggelegar, sedikit terdistorsi oleh koneksi internet yang tampaknya berasal dari abad ke-19, "Kami menerima laporan... kresek kresek... Anda terlihat... buffering... melayang?"  
+"Itu mungkin hanya lag, Baron," jawabku datar. "Atau saya sedang mencoba meraih buku di rak atas."  
+"Dan suara gaduh di atap?" tanya Pak Suryo tajam, seolah sedang mengaudit pengeluaran rumah tanggaku.  
+"Perbaikan darurat," jelasku. "Pipa bocor. Masalah tukang ledeng modern, mereka tidak mau bekerja di jam-jam yang masuk akal bagi kita."
+
+Tepat ketika aku sedang menjelaskan insiden kunci inggris raksasa, aku mendengar suara gedebuk dari luar jendela. Bu Endang, dalam upaya terakhirnya untuk mendapatkan bukti foto dengan ponsel tuanya, rupanya tersandung selang tamanku sendiri dan jatuh ke dalam tumpukan kantong kompos yang belum sempat kubuang (lagi-lagi, masalah jadwal pengangkutan sampah yang tidak sinkron dengan gaya hidupku).
+
+Aku harus meminta izin keluar dari rapat Zoom sebentar ("Maaf, ada gangguan domestik minor yang membutuhkan perhatian segera," kataku pada layar yang membeku), lalu bergegas keluar untuk membantu Bu Endang yang malang, yang kini tertutup daun kering dan kulit pisang. Dia menatapku dengan campuran antara takut dan malu.
+
+## Resolusi yang Tidak Terlalu Mengerikan
+
+Entah bagaimana, insiden kompos itu berhasil meredakan situasi. Aku membantu Bu Endang berdiri, membersihkan sedikit daun dari rambutnya (sambil menahan keinginan untuk berkomentar tentang bahaya mengintai di malam hari), dan dengan enggan menawarkan secangkir teh... atau mungkin jus delima? Dia menolak dengan sopan tapi terburu-buru, bergumam sesuatu tentang lupa mematikan kompor.
+
+Aku kembali ke rapat Zoom tepat waktu untuk mendengar keputusan DPENL: Peringatan ringan karena "menimbulkan potensi pelanggaran Statuta Kerahasiaan Entitas Nokturnal ayat 7, sub-bagian 3b: Menarik Perhatian Berlebihan Akibat Kekikukan Pribadi". Tidak ada denda, hanya saran untuk mengikuti kursus "Integrasi Sosial bagi Profesional Nokturnal di Era Digital". Aku mendesah.
+
+Hidup (atau apalah ini) kembali normal, atau senormal mungkin bagi seorang vampir di pinggiran kota. Bu Endang masih menatapku curiga, tapi setidaknya dia tidak lagi meninggalkan bawang putih di pagarku. Pak RT melambai canggung saat kami berpapasan (aku berangkat kerja, dia pulang ronda). Aku masih harus mengisi Formulir 1040-UND, dan suplai darahku masih menjadi masalah. Sore ini, paket "DarahSegar24/7" datang lagi. Aku membukanya dengan harapan tipis. Isinya? Jus tomat. Setidaknya kali ini bukan delima. Aku menghela napas panjang, meraih pembuka kaleng, dan merenungkan betapa rumitnya keabadian di abad ke-21.
+
+---
+
+**Illustration:** "A comically bored vampire in a slightly-too-large, old-fashioned smoking jacket, sitting at a modern computer desk cluttered with tax forms labeled 'Form 1040-UND'. He's sighing dramatically as he stares at a delivery box on the desk containing several large cartons of tomato juice, with a chatbot window open on the computer screen showing a cheerful thumbs-up emoji from 'Vlad-E'. Outside the window, a nosy neighbor peeks over the fence holding a garlic braid like a detective's magnifying glass. The overall mood is mundane suburban ennui mixed with gothic absurdity."

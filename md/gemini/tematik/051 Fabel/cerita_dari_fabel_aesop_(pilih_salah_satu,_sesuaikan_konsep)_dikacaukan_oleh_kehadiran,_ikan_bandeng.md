@@ -1,0 +1,45 @@
+# Taruhan Takdir di Tikungan Ketiga
+
+## Prolog Mengenai Perlombaan dan Seekor Ikan yang Salah Alamat
+
+Di Hutan Rindang Nan Lembab, sebuah area yang lebih terkenal karena populasi lumutnya yang beraneka ragam daripada prestasi atletiknya, sebuah peristiwa besar tengah disiapkan. Bukan sembarang peristiwa, melainkan Lomba Lari Legendaris Abad Ini (setidaknya menurut pamflet yang dicetak agak miring di atas daun talas kering). Perlombaan ini mempertemukan dua ikon lokal: Kura-kura Kuncoro, makhluk yang bergerak dengan kecepatan yang membuat pertumbuhan stalaktit tampak gegabah, dan Kelinci Kliwon, yang kecepatan legendarisnya hanya disaingi oleh kecemasannya yang kronis dan kecanduannya pada jus beri hutan fermentasi.
+
+Kuncoro menerima tantangan ini bukan karena kesombongan – sebuah emosi yang terlalu cepat untuk ia proses – tetapi karena horoskop paginya di lembaran embun meramalkan "perjalanan signifikan yang melibatkan elemen licin dan kemungkinan kontemplasi mendalam". Kliwon, di sisi lain, didorong oleh manajernya, seekor tupai ambisius bernama Roni, yang meyakinkannya bahwa kemenangan ini akan melambungkan jumlah pengikutnya di platform media sosial HutanGram. Taruhan pun dipasang, melibatkan tumpukan biji ek pilihan, beberapa kumbang badak langka, dan sepotong keju fermentasi yang aromanya saja sudah cukup untuk membuat pingsan musang yang paling tangguh sekalipun.
+
+Namun, di tengah hiruk-pikuk persiapan, ada satu elemen yang sama sekali tidak terduga dan, terus terang, membingungkan. Tergeletak dengan canggung di dekat garis start, memantulkan sinar matahari pagi yang menerobos kanopi dengan kilau perak yang membingungkan, adalah seekor ikan bandeng. Bukan representasi artistik, bukan metafora, tetapi seekor ikan bandeng asli, lengkap dengan sisik dan tatapan kosong yang khas. Seekor luwak tua yang bertugas sebagai panitia pendaftaran, Pak Prabowo, yang penglihatannya sudah tidak sebaik dulu, mengiranya sebagai botol minum metalik yang dibuang sembarangan dan hampir menendangnya ke semak-semak sebelum perhatiannya teralih oleh argumen sengit mengenai legalitas doping akar ginseng. Keberadaan ikan bandeng ini, yang kemudian dikenal sebagai Pak Bandeng Budiarjo (nama yang diberikan secara anumerta oleh para sejarawan hutan yang kebingungan), tidak dipertanyakan lebih lanjut. Kesalahan yang kelak akan disesali banyak pihak.
+
+## Babak Dimulainya Kekacauan Berlendir
+
+Peluit ditiup – atau lebih tepatnya, seekor burung pelatuk dibujuk untuk mematuk sebatang bambu dengan ritme tertentu. Kliwon melesat seperti proyektil berbulu yang ditenagai oleh campuran panik dan kafein beri. Dalam hitungan detik, ia hanya tinggal kenangan kabur di ujung lintasan. Kuncoro, sebaliknya, memulai perjalanannya. Langkah pertamanya melintasi garis start diiringi dengan perenungan singkat mengenai sifat fana garis itu sendiri. Apakah garis itu benar-benar ada jika tidak ada yang melihatnya? Atau apakah keberadaannya bergantung pada kesepakatan kolektif para penonton?
+
+Sementara Kliwon sudah melewati tikungan kedua, meninggalkan jejak debu dan aroma beri fermentasi, Kuncoro baru saja menyelesaikan meter ketiganya. Ia berhenti sejenak untuk mengagumi formasi jamur kuping yang menarik di akar pohon mahoni. "Sungguh tekstur yang menarik," gumamnya pada diri sendiri, mengeluarkan buku catatan kecil dari balik tempurungnya yang entah bagaimana selalu terasa sedikit lembab. "Mengingatkanku pada argumen Spinoza tentang substansi."
+
+Jauh di depan, Kliwon merasa sombong. Kemenangan sudah di depan mata. Ia memutuskan untuk tidur siang singkat di bawah pohon beringin rindang, sebuah keputusan klasik yang dalam cerita normal akan menjadi titik baliknya. Namun, ini bukan cerita normal. Ini adalah cerita yang melibatkan seekor ikan bandeng yang tidak pada tempatnya. Saat mencari posisi nyaman, Kliwon melihat sesuatu yang berkilau di antara rerumputan. "Ah, bantal pendingin berteknologi tinggi!" pikirnya, matanya sudah setengah terpejam. "Pasti salah satu sponsor." Tanpa pikir panjang, ia merebahkan kepalanya di atas... Pak Bandeng Budiarjo.
+
+Sensasi dingin dan sedikit licin itu awalnya terasa nyaman, sampai ikan itu menggeliat sedikit. Kliwon terbangun dengan kaget, jantungnya berdebar lebih kencang dari biasanya (dan itu sudah sangat kencang). "Apa-apaan ini?!" pekiknya, melompat mundur. Pak Bandeng, mungkin terganggu dari lamunannya sendiri (ikan bandeng punya lamunan?), mengepakkan ekornya dengan lesu. Bagi Kliwon yang sudah paranoid dan otaknya dibanjiri kafein, ini bukan sekadar ikan. Ini adalah pertanda. Mungkin alien. Mungkin mata-mata dari tim kura-kura. Mungkin... bantal pendingin yang rusak. Ia berlari tunggang langgang, bukan lagi menuju garis finis, tetapi menjauh dari "ancaman perak berlendir" itu.
+
+## Filosofi Kura-kura dan Intervensi Ikan
+
+Kuncoro terus berjalan. Lambat, mantap, dan penuh perenungan. Ia melewati pohon beringin tempat Kliwon seharusnya tidur nyenyak, tetapi hanya menemukan beberapa helai bulu kelinci dan aroma samar kepanikan. Ia mengangkat bahu filosofis (sebuah gerakan yang nyaris tak terlihat) dan melanjutkan perjalanan.
+
+Sesekali, ia melihat Pak Bandeng Budiarjo. Ikan itu tampaknya bergerak secara acak, kadang melompat-lompat kecil seolah mencoba mengingat bagaimana cara berenang di darat, kadang hanya terdiam, menatap kehampaan hutan dengan mata peraknya. Kuncoro mendapati kehadiran ikan itu menarik secara metafisik. "Sebuah anomali," catatnya di buku kecilnya. "Ikan di hutan. Apakah ini komentar tentang dislokasi dalam tatanan kosmik? Atau sekadar ikan yang sangat, sangat tersesat?"
+
+Sementara itu, Kliwon tersesat di bagian hutan yang bahkan tidak tercantum di peta lomba. Setiap kali ia merasa sudah menemukan jalan kembali, ia melihat kilatan perak di sudut matanya. Pak Bandeng Budiarjo entah bagaimana selalu muncul di tempat yang tak terduga. Di balik semak. Di atas dahan rendah. Sekali waktu, Kliwon bersumpah melihatnya mengintip dari balik air terjun kecil, meskipun tidak ada yang tahu bagaimana ikan itu bisa sampai di sana. Kliwon menjadi yakin bahwa ikan itu adalah agen rahasia yang dikirim untuk menyabotase karirnya. Atau mungkin ia mulai berhalusinasi efek samping dari jus beri jenis baru yang ia coba pagi itu.
+
+## Garis Finis yang Licin dan Putusan yang Membingungkan
+
+Dengan langkahnya yang tak kenal lelah (meskipun sangat, sangat lambat), Kuncoro akhirnya melihat garis finis. Para penonton yang tersisa (kebanyakan adalah keluarga dekat dan mereka yang kalah taruhan) tampak lesu. Di dekat pita finis, tergeletak Pak Bandeng Budiarjo, tampak lebih lesu dari biasanya. Sisiknya kusam, napasnya (jika ikan bandeng bernapas di darat) nyaris tak terlihat.
+
+Kuncoro berhenti sejenak. Ia menatap ikan itu, lalu menatap garis finis. Sebuah dilema etika yang kompleks muncul di benaknya. Apakah membiarkan makhluk lain menderita di ambang tujuan akhir sejalan dengan prinsip universal harmoni? Ataukah intervensi akan mengganggu tatanan alam yang sudah kacau ini? Setelah jeda yang terasa seperti keabadian geologis, Kuncoro membuat keputusan. Dengan dorongan lembut dari moncongnya, ia mendorong Pak Bandeng Budiarjo melewati garis finis, tepat sepersekian detik sebelum tempurungnya sendiri menyentuh pita.
+
+Keributan pecah. Apakah ikan yang menang? Apakah Kuncoro didiskualifikasi karena "bantuan antarspesies secara ilegal"? Pak Prabowo, si luwak panitia, pontang-panting mencari buku peraturan setebal batu bata. Setelah membolak-balik halaman yang berbau debu dan keputusasaan birokrasi, ia tidak menemukan pasal spesifik yang mengatur partisipasi atau bantuan terhadap pisces dalam lomba lari darat.
+
+Tepat saat itu, Kliwon muncul dari hutan, rambut acak-acakan, mata liar, sambil berteriak tentang konspirasi ikan perak dan bantal pendingin pembunuh. Situasi semakin tidak terkendali.
+
+Akhirnya, setelah rapat darurat yang melibatkan perdebatan sengit mengenai definisi "peserta" dan apakah insang bisa dianggap sebagai alat bantu pernapasan yang tidak sah, Pak Prabowo mengumumkan keputusan: Lomba dinyatakan batal demi hukum karena "interferensi iktiologis yang berlebihan dan tidak dapat dijelaskan".
+
+Kuncoro tidak keberatan. Ia sudah menemukan spesimen lumut kerak yang sangat menarik di dekat tiang finis. Kliwon mengancam akan menuntut panitia, sponsor, dan semua ikan bandeng di seluruh dunia. Dan Pak Bandeng Budiarjo? Ia terakhir terlihat dibawa terbang oleh seekor burung bangau besar, mungkin menuju takdirnya sebagai makan siang, atau mungkin menuju konferensi antarspesies tentang absurditas keberadaan. Moral cerita ini tetap menjadi misteri, tetapi kemungkinan besar melibatkan pelajaran untuk tidak pernah meremehkan potensi kekacauan seekor ikan bandeng yang salah tempat.
+
+---
+
+**Illustration:** "A frantic, wide-eyed cartoon rabbit wearing a sweatband tripping over a very confused-looking milkfish lying on a forest race track, while in the background, a philosophical tortoise slowly approaches the finish line, taking notes in a tiny damp notebook. The scene is chaotic and brightly colored."

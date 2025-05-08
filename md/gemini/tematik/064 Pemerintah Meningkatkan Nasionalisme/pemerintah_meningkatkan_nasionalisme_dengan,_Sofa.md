@@ -1,0 +1,43 @@
+# Operasi Kenyamanan Patriotik
+
+## Departemen yang Sedikit Terlupakan
+
+Di sebuah gedung pemerintahan yang warnanya menyerupai kesedihan hari Senin pagi, bersemayamlah Departemen Peningkatan Moral Bangsa dan Penataan Interior Strategis (DPMBPI). Departemen ini adalah jenis entitas birokrasi yang namanya lebih panjang dari daftar prestasinya. Tugas utamanya, secara teori, adalah memastikan warga negara merasa cukup patriotik, tetapi tidak terlalu patriotik hingga mulai mempertanyakan anggaran departemen itu sendiri. Belakangan ini, grafik patriotisme—yang diukur dengan metode survei yang kerahasiaannya hanya bisa disaingi oleh resep rahasia kolak pisang nenek pejabat tinggi—menukik tajam seperti burung camar yang salah mengira knalpot truk sebagai ikan sarden.
+
+Di tengah kepanikan yang sopan (kepanikan jenis ini melibatkan banyak sekali memo internal dan teh encer), muncullah sebuah ide. Ide ini tidak datang dari ledakan inspirasi jenius, melainkan lebih mirip sesuatu yang ditemukan mengendap di dasar cangkir kopi rapat yang sudah berlangsung enam jam terlalu lama. Ide tersebut adalah: Sofa.
+
+## Sang Arsitek Dudukan Nasionalis
+
+Figur sentral di balik Proyek Agung Sofa Nasionalis ini adalah Dr. Haryanto Wibisono, seorang pria dengan gelar doktor dari universitas online yang kredibilitasnya sering diperdebatkan di forum-forum internet larut malam. Dr. Haryanto adalah pelopor bidang "Psiko-Ergonomi Emosional", sebuah disiplin ilmu yang ia ciptakan sendiri setelah gagal meyakinkan dewan universitas mana pun bahwa bentuk sandaran kursi dapat memengaruhi preferensi politik seseorang.
+
+Menurut teori Dr. Haryanto yang rumit—yang melibatkan diagram alir yang membingungkan dan penggunaan kata "kuantum" yang agak serampangan—ada konfigurasi spesifik dari busa, pegas, dan sudut kemiringan yang dapat secara subliminal menanamkan rasa cinta tanah air pada individu yang duduk di atasnya. Ia menyebutnya "Resonansi Patriotik Intrinsik". Desain sofa andalannya, yang diberi nama kode "Seri Nusantara Nyaman 7", berwarna beige. Bukan sembarang beige, tapi jenis beige spesifik yang menurut Dr. Haryanto "beresonansi dengan frekuensi alfa gelombang otak kolektif bangsa". Detail kecil yang tampaknya sepele adalah isian sofanya – Dr. Haryanto bersikeras menggunakan bahan daur ulang jenis tertentu yang disebutnya "Serat Memori Nasional", yang sumbernya ia jaga kerahasiaannya seolah itu adalah lokasi harta karun terakhir.
+
+Bambang Prakoso, seorang pegawai negeri sipil tingkat menengah yang impian terbesarnya adalah dipindahkan ke departemen yang mengurusi perangko langka, ditugaskan mengawasi distribusi sofa-sofa ini. Bagi Bambang, proyek ini adalah satu lagi item dalam daftar panjang tugas-tugas absurd yang harus ia navigasi sebelum bisa pulang dan menonton serial detektif Skandinavia favoritnya. Ia membaca laporan Dr. Haryanto dengan alis terangkat satu sentimeter lebih tinggi dari biasanya, sebuah ekspresi yang dalam bahasa birokrasi berarti "Saya sangat meragukan kewarasan Anda, tetapi saya akan tetap menandatangani formulir ini."
+
+## Distribusi dan Disorientasi
+
+Program "Satu Rumah, Satu Sofa Patriotik" diluncurkan dengan kemeriahan yang diredam. Truk-truk berwarna beige (tentu saja) berkeliling, mengirimkan Seri Nusantara Nyaman 7 ke rumah-rumah warga terpilih secara acak—atau setidaknya, terpilih berdasarkan daftar alamat yang keakuratannya terakhir diperbarui saat disket masih dianggap teknologi mutakhir.
+
+Salah satu penerima yang kurang beruntung adalah Ibu Ratna, seorang pensiunan guru yang hanya menginginkan tempat nyaman untuk merajut dan sesekali mengutuk acara kuis di televisi. Sofa barunya terasa… aneh. Sudut sandarannya terasa sedikit terlalu tegak, bantalannya agak terlalu keras, dan warna beige-nya, alih-alih menenangkan, justru membuatnya teringat pada warna perban bekas.
+
+Laporan awal yang masuk ke meja Bambang sangat beragam. Ada beberapa laporan anekdotal tentang warga yang tiba-tiba merasa ingin menyanyikan lagu kebangsaan saat jeda iklan. Seorang pria dilaporkan mengecat pagar rumahnya dengan warna merah putih setelah tidur siang di sofa tersebut. Namun, lebih banyak lagi keluhan tentang sakit punggung, rasa gelisah yang tidak dapat dijelaskan, dan keinginan kuat yang aneh untuk membeli lebih banyak perabotan berwarna beige. Dr. Haryanto menepis keluhan ini sebagai "efek samping penyesuaian frekuensi patriotik" dan menyarankan para pengguna untuk "lebih merangkul energi nasionalistik sofa". Bambang, sementara itu, sibuk menyusun laporan kemajuan yang sangat selektif untuk atasannya, menyoroti kasus pengecatan pagar dan mengabaikan insiden sakit punggung massal.
+
+Ibu Ratna, di sisi lain, mulai memperhatikan sesuatu yang ganjil. Terkadang, saat ia duduk terlalu keras atau membersihkan debu di celah-celah sofa, serpihan-serpihan kecil seperti kertas kering keluar. Awalnya ia mengira itu hanya cacat produksi murahan. Suatu hari, ia berhasil mengambil serpihan yang cukup besar. Di bawah kaca pembesarnya, ia bisa melihat potongan teks: "...berjuang hingga titik darah penghabisan demi..." Itu tampak seperti potongan dari buku pelajaran sejarah yang sangat, sangat tua. Ia mengangkat bahu, menganggapnya sebagai keanehan lain dari sofa pemerintah yang aneh ini, lalu kembali merajut syal berwarna biru cerah, sebuah tindakan pemberontakan kecil terhadap dominasi beige di ruang tamunya.
+
+## Pengungkapan yang Tidak Disengaja
+
+Terobosan yang sesungguhnya tidak datang dari laboratorium Dr. Haryanto atau analisis data Bambang yang bias. Terobosan itu datang dari seorang petugas kebersihan junior bernama Dodo di gudang penyimpanan sofa cadangan. Dodo, yang memiliki hobi sampingan mengumpulkan benda-benda aneh, sedang menyapu ketika ia melihat sebuah sofa Seri Nusantara Nyaman 7 dengan sobekan kecil di bagian bawahnya. Penasaran, ia mengintip ke dalam. Bukan busa atau pegas yang ia lihat, melainkan tumpukan padat kertas-kertas usang yang diparut kasar. Ia menarik segumpal. Itu adalah halaman-halaman dari buku pelajaran Pendidikan Moral Pancasila edisi 1985, dicampur dengan pamflet kampanye "Cintailah Produk Dalam Negeri" dari dekade yang sama.
+
+"Serat Memori Nasional" Dr. Haryanto ternyata adalah nama puitis untuk ribuan ton materi propaganda usang yang entah bagaimana oleh departemen lain dianggap sebagai solusi "ramah lingkungan" untuk masalah limbah arsip nasional. Rupanya, alih-alih membakar atau mendaur ulang secara benar, seseorang memutuskan cara paling efisien adalah dengan menjadikannya isian sofa.
+
+Dodo melaporkan temuannya. Laporannya, seperti biasa dalam birokrasi, melakukan perjalanan panjang melalui berbagai meja, map, dan stempel, sebelum akhirnya mendarat di tumpukan "Akan Ditindaklanjuti Nanti (Mungkin)" di meja Bambang. Bambang membacanya sekilas, mendengus, lalu mengklasifikasikannya di bawah "Masalah Kualitas Bahan Baku Minor".
+
+## Kesimpulan yang Nyaman (Bagi Sebagian Orang)
+
+Meskipun kebenaran tentang isian sofa tersimpan aman dalam ketidakpedulian birokrasi, program "Satu Rumah, Satu Sofa Patriotik" secara resmi dinyatakan sukses besar. Angka-angka survei patriotisme, yang kini menyertakan pertanyaan baru seperti "Apakah Anda merasa lebih terhubung dengan bangsa saat duduk?", menunjukkan peningkatan tipis. Peningkatan ini, yang kemungkinan besar disebabkan oleh bias konfirmasi atau keengganan orang untuk mengakui bahwa sofa pemerintah membuat punggung mereka sakit, dirayakan dengan upacara sederhana yang melibatkan lebih banyak teh encer dan pidato panjang dari Dr. Haryanto tentang "validasi empiris resonansi beige".
+
+Bambang Prakoso mendapat promosi kecil ke Sub-Departemen Koordinasi Warna Interior Nasional. Dr. Haryanto mulai mengerjakan proyek berikutnya: keset selamat datang yang dapat menanamkan rasa hormat pada otoritas. Ibu Ratna, setelah beberapa bulan, diam-diam menyeret sofa beige-nya ke pinggir jalan pada malam pengumpulan sampah dan membeli sofa impor berwarna biru cerah yang sangat nyaman. Ia merasa sedikit bersalah, tetapi punggungnya terasa jauh lebih baik. Dan terkadang, saat ia duduk di sofa barunya, ia bersumpah masih bisa mencium bau samar kertas tua dan slogan-slogan yang terlupakan. Nasionalisme, tampaknya, bisa datang dalam bentuk yang paling tidak terduga dan paling tidak nyaman.
+
+---
+
+**Illustration:** "A slightly uncomfortable-looking beige sofa sitting in a dimly lit government office. Tiny shredded pieces of old paper with patriotic slogans faintly visible are escaping from a small tear in the cushion. A bored-looking bureaucrat in the background is ignoring the sofa while stamping a large pile of documents under a flickering fluorescent light. The overall mood is mundane yet absurdly bureaucratic."

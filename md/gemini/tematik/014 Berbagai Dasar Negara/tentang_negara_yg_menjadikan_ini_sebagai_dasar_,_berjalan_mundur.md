@@ -1,0 +1,81 @@
+# Arah Adalah Opsi yang Usang
+
+## Bab Pertama: Di Mana Kedatangan Berarti Kepergian Dilihat dari Sudut Lain
+
+Bambang Purnomo, seorang pria yang deskripsi fisiknya paling tepat adalah "cukup hadir", mendapati dirinya berdiri—atau lebih tepatnya, berusaha tidak jatuh—di apa yang diklaim sebagai bandara internasional Republik Progresif Munduristan. Kata "Progresif" dalam nama negara itu, menurut brosur pariwisata yang entah bagaimana berhasil tercetak menghadap ke depan, adalah sebuah ironi yang sengaja dibuat oleh Departemen Humor Nasional (sebuah departemen yang sangat serius dan memiliki anggaran yang mencurigakan besarnya).
+
+Masalah pertama Bambang adalah kerumunan. Bukan jumlahnya, tapi arah pergerakannya. Semua orang, mulai dari petugas bea cukai yang dengan sopan meminta maaf karena harus melihat paspornya dari belakang ("Maaf merepotkan, ini prosedur standar untuk memastikan kami tidak merindukan masa lalu Anda," katanya tanpa berkedip), hingga para penjemput yang melambai ke arah yang berlawanan dengan antusiasme yang membingungkan, bergerak mundur. Bukan mundur sesekali karena lupa mematikan kompor atau mempertanyakan pilihan hidup, tapi mundur secara konsisten, terarah, dan penuh keyakinan. Seolah-olah evolusi memutuskan untuk menekan tombol 'undo' pada fitur lokomosi manusia khusus untuk populasi negara ini, mungkin setelah kehilangan taruhan dengan platipus.
+
+"Permisi," Bambang mencoba bertanya pada seorang pria berseragam yang tampak seperti petugas informasi, meskipun ia sedang sangat fokus menatap pola retakan di dinding di belakang konternya seolah itu adalah peta harta karun. "Di mana saya bisa menemukan taksi?"
+
+Petugas itu, tanpa berbalik—sebuah manuver yang membutuhkan keseimbangan dan keyakinan tingkat tinggi—menjawab dengan suara yang bergema aneh dari arah punggungnya, seperti speaker yang dipasang terbalik. "Anda baru saja melewatinya, Tuan. Sekitar sepuluh langkah ke depan Anda... maksud saya, ke belakang Anda dari perspektif kami yang lebih tercerahkan."
+
+Bambang berbalik (maju, tentu saja, sebuah tindakan barbar yang membuatnya tampak mencolok seperti seseorang yang mengenakan kaus kaki dengan sandal di acara formal) dan melihat deretan taksi kuning cerah. Para sopir duduk dengan nyaman membelakangi setir, mengamati dunia yang berlalu melalui kaca spion yang ukurannya tidak proporsional, menyerupai perisai ksatria abad pertengahan yang dilapisi cermin.
+
+"Ah, terima kasih," kata Bambang, merasakan denyut samar di pelipisnya yang biasanya hanya muncul saat mencoba merakit furnitur Swedia atau memahami kebijakan pajak.
+
+"Sama-sama," jawab petugas itu, masih terpaku pada dinding. "Selamat menikmati kemunduran Anda yang tak terhindarkan di Munduristan. Atau selamat tinggal dari sudut pandang kedatangan Anda. Terserah."
+
+## Bab Kedua: Logika Berpaling dan Aspal yang Didesain untuk Tumit
+
+Perjalanan menuju hotel adalah sebuah simfoni kekacauan yang teratur. Sopir taksi, seorang pria bernama Agus yang kumisnya tampak tumbuh ke arah yang berlawanan dengan logika gravitasi (meskipun Bambang tidak yakin bagaimana itu mungkin secara biologis), mengemudi dengan keahlian yang setara dengan pemain biola buta yang memainkan komposisi rumit di atas roller coaster. Ia memutar setir dengan siku sambil matanya terpaku pada kaca spion raksasa. Sesekali ia melirik ke spion samping yang lebih kecil, yang tampaknya berfungsi sebagai 'prediksi cuaca sekunder' atau mungkin hanya untuk memeriksa apakah dunia masih berputar ke arah yang benar (atau salah, tergantung perspektif).
+
+"Jadi," Bambang memberanikan diri bertanya, suaranya sedikit bergetar karena manuver mendadak menghindari gerobak sayur yang juga didorong mundur. "Mengapa...?"
+
+"Mengapa kami berjalan mundur?" potong Agus, seolah pertanyaan itu adalah kata sandi rahasia untuk membuka ceramah standar kewarganegaraan Munduristan. "Ah, itu pertanyaan klasik para progradus (istilah lokal yang sedikit merendahkan untuk 'orang yang berjalan maju'). Jawaban singkatnya: karena lebih efisien dan jauh lebih filosofis."
+
+"Efisien?" Bambang mengernyit, mencoba mengabaikan fakta bahwa mereka baru saja hampir menabrak tiang lampu yang jelas-jelas berada di depan mobil.
+
+"Tentu saja," Agus memulai ceramahnya, nadanya seperti seorang guru fisika yang menjelaskan hukum termodinamika kepada seekor hamster. "Dengan berjalan mundur, Anda selalu tahu persis dari mana Anda berasal. Tidak ada kejutan dari masa lalu yang tiba-tiba muncul untuk menagih utang atau mengingatkan Anda pada potongan rambut memalukan di masa remaja. Anda juga lebih waspada terhadap apa yang ada di belakang Anda, yang secara metaforis dan harfiah, adalah masa depan Anda yang mendekat. Berjalan maju itu... sungguh gegabah. Seperti melompat dari tebing sambil berharap ada kasur di bawahnya. Anda tidak pernah tahu apa yang akan Anda tabrak."
+
+Bambang ingin sekali menunjukkan ironi yang menyakitkan bahwa dengan berjalan mundur, mereka justru secara konstan berada dalam bahaya menabrak sesuatu yang ada di depan mereka—masa kini yang nyata dan sering kali keras—tapi ia memutuskan untuk menyimpan argumen logisnya. Logika, tampaknya, adalah barang impor mewah di Munduristan, mungkin dikenai pajak tinggi. Jalanan di Munduristan memang sebuah keajaiban teknik sipil regresif; aspalnya memiliki tekstur khusus yang lebih nyaman untuk tumit daripada jari kaki, dan trotoarnya sedikit miring ke belakang, mungkin untuk membantu gaya berjalan nasional atau sekadar mempersulit turis.
+
+Hotel tempat Bambang menginap, The Backwards Glance Inn (sebelumnya bernama The Forward Leap Hotel, tapi diganti setelah 'Insiden Ketidaknyamanan Arah'), adalah sebuah mahakarya arsitektur yang membingungkan. Pintu masuknya berada di tempat yang biasanya merupakan tempat pembuangan sampah, lobi utamanya adalah area yang dulunya gudang penyimpanan linen, dan nomor kamar dihitung mundur dari lantai teratas. Kamar Bambang, nomor 301 (yang berarti lantai tiga, kamar pertama jika Anda masuk dari belakang koridor), memiliki jendela panorama yang menghadap tembok bata tetangga yang kokoh dan sebuah cermin berukuran penuh di dinding seberangnya. "Agar Anda selalu bisa melihat ke mana Anda seharusnya pergi—yaitu, menjauh dari sini," jelas bellboy yang mengantarkan kopernya sambil berjalan mundur keluar ruangan dengan anggun, hampir menabrak troli pembersih.
+
+## Bab Ketiga: Konspirasi Sepatu Kanan dan Misteri Alasan Sejati yang Mungkin Tidak Ada
+
+Hari-hari berikutnya adalah serangkaian benturan budaya minor dan kebingungan eksistensial ringan bagi Bambang. Ia mencoba makan di restoran di mana pelayan menyajikan hidangan penutup terlebih dahulu ("Untuk memastikan akhir yang manis," jelas manajer), diikuti hidangan utama, lalu hidangan pembuka, dan tagihan diberikan saat ia baru duduk. Ia mencoba menghadiri seminar antropologi lokal tentang "Pentingnya Mengabaikan Masa Depan", di mana pembicara menyampaikan kesimpulan di awal, lalu latar belakang, lalu pendahuluan di akhir presentasi, semua sambil menghadap papan tulis kosong seolah sedang berkomunikasi telepati dengan kapur. Ia bahkan mencoba membeli sepatu baru karena sol sepatunya mulai menipis akibat gesekan yang tidak wajar, hanya untuk menemukan bahwa semua toko sepatu di Munduristan secara eksklusif hanya menjual sepatu kanan. "Sepatu kiri dianggap akan muncul secara retrospektif dari masa lalu jika memang ditakdirkan untuk melengkapi pasangannya," terang pemilik toko dengan wajah datar. "Ini menghemat biaya inventaris."
+
+Semua penjelasan resmi yang ia dapatkan tentang tradisi berjalan mundur berkisar antara filosofi mendalam yang terdengar seperti kutipan dari kalender motivasi yang salah cetak ("Masa depan adalah ilusi yang menakutkan, masa lalu adalah kepastian yang nyaman dan bisa diedit") hingga alasan praktis yang sangat meragukan ("Secara signifikan mengurangi risiko tersandung akar pohon yang tidak terlihat dari depan, meskipun meningkatkan risiko jatuh ke selokan yang sangat terlihat"). Namun, Bambang, yang memiliki intuisi setajam sendok mentega, merasa ada sesuatu yang tidak beres. Ada lapisan kepastian yang terlalu dipaksakan dalam setiap penjelasan, seolah-olah seluruh populasi telah mengikuti kursus akting improvisasi yang sama dan menghafal skrip berjudul "Mengapa Mundur Itu Keren".
+
+Kecurigaannya memuncak menjadi paranoia ringan ketika ia secara tidak sengaja—saat mencoba berjalan mundur dalam upaya putus asa untuk berbaur dan hampir berakhir di dalam air mancur kota—mendengar percakapan lirih antara dua pejabat pemerintah berjas rapi (yang dikenakan terbalik) di sebuah kedai kopi (yang menyajikan kopi dingin terlebih dahulu, diikuti air panas dan bubuk kopi secara terpisah).
+
+"Apakah turis pejalan maju itu sudah mulai curiga tentang... kau tahu?" bisik pejabat pertama, sambil menyeruput kopinya dengan punggung menghadap meja bundar.
+
+"Si Purnomo? Mungkin. Dia terlalu banyak bertanya 'mengapa' seolah-olah itu kata yang punya arti," jawab pejabat kedua, membelakangi rekannya dengan sikap konspiratif. "Kita harus pastikan dia tidak sengaja menemukan dokumen itu di Arsip. Terutama bagian tentang insiden flamingo."
+
+Dokumen itu? Insiden flamingo? Jantung Bambang berdebar sedikit lebih cepat—maju, untungnya. Ini dia. Pasti ada alasan tersembunyi, sebuah konspirasi besar yang melibatkan unggas berwarna pink dan gaya berjalan nasional. Mungkin ini terkait dengan sumber daya alam rahasia yang hanya bisa ditemukan dengan berjalan mundur sambil menirukan gaya flamingo? Atau perjanjian kuno dengan entitas supernatural berbentuk flamingo yang menuntut gaya berjalan spesifik sebagai bentuk penghormatan?
+
+Didorong oleh campuran rasa ingin tahu ilmiah dan kebosanan ekstrem karena tidak bisa berjalan-jalan normal tanpa menabrak orang, Bambang memutuskan untuk melakukan penyelidikan amatir. Targetnya: Arsip Nasional Munduristan, sebuah bangunan megah berbentuk spiral terbalik yang konon menyimpan semua sejarah negara itu, dari belakang ke depan, seperti film yang diputar mundur.
+
+## Bab Keempat: Kebenaran yang Mengecewakan dan Jauh Lebih Konyol Dari Dugaan
+
+Menyelinap ke Arsip Nasional ternyata lebih mudah dari yang dibayangkan, sebuah fakta yang agak meresahkan tentang keamanan nasional Munduristan. Sistem alarm canggih mereka dirancang dengan brilian untuk menangkap penyusup yang datang dari depan; Bambang hanya perlu berjalan mundur dengan kikuk dan sesekali tersandung melewati sensor laser inframerah yang semuanya menghadap ke arah yang salah, seperti penjaga yang tertidur sambil menghadap dinding.
+
+Di dalam, arsip itu adalah labirin rak-rak buku yang berdebu dan sedikit miring, di mana buku-buku dan dokumen-dokumen disusun berdasarkan tanggal terbit terbalik dan tingkat kekonyolan. Bambang, dengan bantuan aplikasi senter di ponselnya (yang ia pegang menghadap ke belakang, lebih karena kebiasaan baru daripada kebutuhan), mulai mencari petunjuk tentang asal-usul tradisi berjalan mundur. Ia melewati dokumen-dokumen tentang "Reformasi Pajak Retrospektif Tahunan", "Panduan Resmi Memasak Mi Instan Secara Terbalik", dan "Undang-Undang Pembatasan Penggunaan Kata 'Mungkin'", hingga akhirnya menemukan sebuah map tipis berwarna beige pudar yang diberi label tulisan tangan miring: "Insiden Pendirian Bangsa: Kesalahan Ketik yang Menentukan Nasib (dan Arah)".
+
+Dengan tangan gemetar (maju, karena refleks lama sulit hilang), Bambang membuka map itu. Isinya bukan perjanjian rahasia antar-dimensi atau dekrit dari dewa pelindung yang kikuk. Isinya adalah selembar memo kumal dari Bapak Pendiri Munduristan yang legendaris, Jenderal Agung Suparman (yang patungnya di alun-alun kota menghadap ke belakang dan tampak sedikit malu), kepada juru ketik pribadinya, seorang wanita bernama Tuminah, sekitar 150 tahun yang lalu.
+
+Memo itu, ditulis dengan tergesa-gesa di secarik kertas bekas bungkus kacang, berbunyi:
+
+Kepada Sdri. Tuminah yang Terhormat (dan semoga lebih teliti dari biasanya),  
+Tolong segera ketikkan draf final Proklamasi Kemerdekaan kita yang agung. Poin utamanya adalah: Kita adalah bangsa pejuang yang akan selalu **MAJU** tanpa gentar menghadapi masa depan yang cerah! Jangan sampai salah!  
+Tertanda,  
+Jenderal Agung Suparman  
+(Yang sedang sedikit terburu-buru karena harus mengejar parade kemerdekaan yang sudah mulai tanpa saya)
+
+Di bawah memo itu, terlampir salinan Proklamasi Kemerdekaan Republik Progresif Munduristan yang asli, yang diketik dengan mesin tik tua yang beberapa tombolnya tampaknya sering macet. Di bagian paling krusial, di alinea yang menentukan arah bangsa, tertulis dengan jelas dan tanpa keraguan:
+
+"...dengan ini menyatakan dengan sungguh-sungguh bahwa Republik Progresif Munduristan adalah bangsa yang merdeka, berdaulat, dan berdedikasi, yang akan selalu **MUNDUR** tanpa gentar menghadapi masa depan yang cerah..."
+
+Rupanya, Sdri. Tuminah, yang mungkin sedikit lelah atau terganggu oleh suara parade di luar jendela, salah membaca tulisan tangan Jenderal Suparman yang terkenal seperti cakar ayam (atau mungkin hanya salah ketik karena tombol 'U' dan 'A' di mesin tiknya bersebelahan dan sering bertukar tempat seenaknya). Dan karena Jenderal Agung Suparman terlalu sibuk melambaikan tangan dari atas kereta kencana (yang ditarik kuda mundur) dan mungkin sedikit terlalu banyak menenggak minuman perayaan untuk memeriksa ulang draf final dengan seksama, Proklamasi itu dibacakan persis seperti yang tertulis di depan seluruh rakyat yang bersemangat.
+
+Ketika kesalahan fatal itu akhirnya disadari beberapa minggu kemudian, setelah laporan pertama tentang warga yang menabrak tiang bendera saat mencoba berjalan mundur mulai bermunculan, sudah terlambat. Rakyat Munduristan, yang terkenal sangat patuh pada hukum tertulis (bahkan jika hukum itu jelas-jelas konyol), sudah mulai dengan sungguh-sungguh dan penuh dedikasi mempraktikkan gaya berjalan baru mereka. Mengakui kesalahan sebesar itu akan sangat memalukan bagi pemerintah yang baru lahir. Jadi, dengan kecepatan birokrasi yang mengagumkan, mereka dengan cepat menciptakan serangkaian alasan filosofis, praktis, dan sedikit mistis untuk membenarkan dan bahkan mengagungkan gaya berjalan mundur tersebut. Tradisi itu mengakar lebih cepat dari rumput liar, dan sisanya, seperti kata mereka di Munduristan, adalah sejarah—yang sebaiknya dilihat dari belakang agar tidak terlalu menyakitkan.
+
+Bambang Purnomo terduduk lemas di lantai arsip yang berdebu, tawa getir yang tertahan keluar dari mulutnya. Bukan konspirasi jahat tingkat tinggi, bukan misteri kosmik yang mendalam. Bukan pula insiden flamingo. Hanya sebuah kesalahan ketik monumental yang disebabkan oleh kombinasi tulisan tangan buruk, mesin tik rewel, dan perayaan yang terlalu dini. Seluruh peradaban, seluruh identitas nasional, didasarkan pada sebuah typo sederhana.
+
+Ia bangkit perlahan, merapikan pakaiannya yang sedikit kusut, dan untuk pertama kalinya sejak menginjakkan kaki di tanah aneh ini, ia mulai berjalan mundur dengan mantap menuju pintu keluar. Bukan karena ia akhirnya tercerahkan oleh filosofi regresif mereka, bukan pula karena takut pada pemerintah. Ia melakukannya karena, tiba-tiba, berjalan maju terasa sangat... membosankan dan bisa ditebak. Dan di dunia yang sering kali terasa berjalan tanpa arah yang jelas, mungkin sedikit absurditas yang disengaja dan konsisten adalah satu-satunya bentuk kewarasan yang tersisa. Atau mungkin ia hanya ingin cepat-cepat sampai ke bandara dan memesan tiket sekali jalan—menghadap ke depan, tentu saja—ke mana saja yang setidaknya setuju ke arah mana mereka seharusnya bergerak.
+
+---
+
+**Illustration:** "A panoramic view of the capital city of Munduristan during rush hour. Crowds of people in business attire are walking backwards briskly on sidewalks designed with heel grips. Cars, designed with large rear windshields and tiny front ones, drive backwards. A politician is giving a speech from a balcony, facing the wall behind him while the crowd facing away listens intently via loudspeakers. In the foreground, a confused tourist, Bambang Purnomo, stands facing forward, holding a map upside down, looking utterly lost amidst the backwards-flowing chaos. The architectural style is slightly whimsical and illogical. The overall mood is absurdist comedy."

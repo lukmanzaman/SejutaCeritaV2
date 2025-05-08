@@ -1,0 +1,79 @@
+# Dekrit Tentang Sendok Garpu Berlapis Emas Muda
+
+Di Kota Absurdia, sebuah metropolis yang terkenal karena trotoarnya yang selalu sedikit miring ke kiri dan populasi burung merpati yang secara kolektif meyakini bahwa hari Selasa adalah hari Kamis, sebuah dekrit baru saja diumumkan. Dekrit ini, yang dikenal sebagai Regulasi Anti-Keunggulan Artifisial Nomor 7.3b/IX/TAHUN KECOA TERBANG, secara efektif melarang segala bentuk "Prestasi Premium"—sebuah istilah luas yang mencakup segala cara untuk memperoleh keuntungan, status, atau kemudahan melalui pembayaran ekstra, bukan melalui usaha murni atau keberuntungan semata yang benar-benar acak seperti menemukan kaus kaki yang cocok di pagi hari. Tentu saja, kekacauan adalah hidangan pembuka yang tak terhindarkan.
+
+## Babak I: Pengumuman yang Mengguncang Fondasi Kenyamanan
+
+Pengumuman itu datang bukan melalui siaran televisi resmi atau surat kabar terkemuka, melainkan melalui serangkaian selebaran yang dijatuhkan dari balon udara berbentuk terong raksasa berwarna jingga. Selebaran-selebaran itu, dicetak di atas kertas daur ulang dari struk belanjaan diskon supermarket bulan lalu, menyatakan dengan bahasa birokrasi yang puitis namun membingungkan: "Demi Keadilan Universal dan Pengurangan Iri Hati Antar-Tetangga, segala bentuk perolehan keuntungan yang tidak berasal dari kerja keras standar (didefinisikan dalam Lampiran C Bagian 12 Ayat ζ) atau keberuntungan kosmik murni (ditentukan oleh Komite Pelemparan Koin Nasional), dengan ini dinyatakan sebagai pelanggaran terhadap Ketertiban Umum Rasa Nyaman Bersama."
+
+Di bawahnya, dalam cetakan kecil yang nyaris tak terbaca, tertulis contoh-contoh "Prestasi Premium" yang dilarang: jalur tol super cepat eksklusif, kopi dengan busa susu yang dibentuk menjadi potret wajah sendiri, kursi bioskop yang bisa memijat sekaligus membisikkan ringkasan plot film lain, akses internet dengan kecepatan melebihi kecepatan cahaya teoretis (meskipun belum pernah tercapai, pelarangannya dianggap tindakan preventif yang bijaksana), dan yang paling kontroversial, penggunaan sendok dan garpu berlapis emas muda saat makan bubur ayam di warung pinggir jalan.
+
+Pak Pranoto, seorang pegawai negeri sipil tingkat menengah di Departemen Urusan Hal-Hal Sepele Tapi Mendesak, membaca selebaran itu sambil mengunyah kerupuk udang favoritnya (merek "Kriuk Nikmat Rasa Ilusi Laut Dalam"). Alisnya bertaut. "Jadi," gumamnya pada pot kaktus di mejanya yang ia beri nama Budi, "kalau saya bayar lebih mahal untuk kerupuk udang yang udangnya benar-benar pernah melihat laut, itu ilegal sekarang?" Budi si kaktus, tentu saja, tidak menjawab, hanya berdiri tegak dengan duri-duri penuh penilaian.
+
+## Babak II: Reaksi Berantai yang Absurd
+
+Keesokan paginya, Kota Absurdia terbangun dalam realitas baru yang membingungkan. Antrean di kedai kopi "Kopi Kenangan Mantan" (yang spesialisasinya adalah kopi pahit dengan ampas berbentuk hati patah) menjadi luar biasa panjang. Biasanya, kaum berduit bisa membayar ekstra untuk "Layanan Barista Kilat Tanpa Senyum," yang menjamin kopi siap dalam 30 detik. Kini, semua orang harus menunggu giliran, menyebabkan percakapan canggung tentang cuaca dan teori konspirasi mengenai mengapa kucing selalu mendarat dengan kakinya (jawabannya, menurut seorang pria tua di antrean, adalah karena mereka memiliki perjanjian rahasia dengan gravitasi).
+
+Di jalan raya, kekacauan lebih parah. Jalur "Prioritas Dompet Tebal" yang biasanya lengang kini dibuka untuk umum. Hasilnya adalah kemacetan total di mana mobil-mobil mewah terjebak di antara sepeda motor bebek yang dimodifikasi dengan knalpot bersuara seperti terompet sangkakala dan gerobak penjual tahu bulat yang mesinnya mengeluarkan asap beraroma lavender. Seorang pengemudi mobil sport Italia berwarna merah menyala terlihat menangis tersedu-sedu sambil mencoba menukar jam tangan mewahnya dengan sebungkus tahu bulat panas. Penjualnya menolak, menyatakan bahwa tahu bulatnya adalah "produk usaha murni" dan tidak bisa dibarter dengan simbol "Prestasi Premium."
+
+Namun, korban paling terpukul adalah Bu Wati Permatasari, seorang sosialita yang kekayaan keluarganya berasal dari penemuan tidak sengaja sumber mata air soda tawar rasa leci di halaman belakang rumah kakek buyutnya. Seluruh gaya hidupnya adalah perwujudan "Prestasi Premium." Ia memiliki kolam renang yang airnya diganti setiap jam dengan air mineral impor dari puncak gunung es Antartika (yang secara etis diangkut oleh armada pelikan terlatih), pelayan pribadi yang tugasnya hanya menyisir bulu kucing Anggora-nya yang bernama Duchess Von Fluffernutter III, dan langganan eksklusif untuk menerima ramalan cuaca harian yang dikirim melalui burung merpati pos dengan kalung mutiara.
+
+"Ini... ini penghinaan!" seru Bu Wati di ruang tamunya yang didekorasi dengan gaya "Barok Minimalis Futuristik." Duchess Von Fluffernutter III mendengkur setuju dari atas bantal sutra. "Bagaimana saya bisa menikmati teh sore saya tanpa sendok teh perak murni yang gagangnya diukir dengan inisial saya oleh biarawan Tibet yang telah bermeditasi selama 40 tahun? Apakah mereka ingin saya menggunakan... sendok biasa?" Suaranya bergetar karena ngeri membayangkan kemungkinan itu. Ia segera menelepon teman-teman sosialitanya, merencanakan protes. Protes itu, diputuskan setelah perdebatan sengit mengenai warna pita yang paling cocok untuk spanduk, akan berbentuk "Piknik Protes Elegan" di Taman Kota, di mana mereka akan duduk di atas tikar kasmir dan secara demonstratif menolak makan sandwich timun yang disajikan di piring kertas.
+
+## Babak III: Dilema Pak Pranoto dan Definisi yang Semakin Kabur
+
+Pak Pranoto ditugaskan untuk memimpin satuan tugas baru: "Tim Penegakan Anti-Keunggulan Artifisial dan Pengawasan Tingkat Kenikmatan Wajar" (disingkat TPAKA-PTKW, sebuah akronim yang butuh tiga rapat hanya untuk menyetujuinya). Tugas pertamanya adalah membuat daftar definitif tentang apa saja yang termasuk "Prestasi Premium." Ini terbukti jauh lebih sulit daripada yang dibayangkan.
+
+"Bagaimana dengan kursi ergonomis?" tanya salah satu anggota tim, seorang pemuda bernama Agus yang selalu memakai kaus kaki belang sebelah sebagai bentuk pemberontakan halus terhadap konformitas. "Apakah kenyamanan ekstra itu 'premium'?"
+
+"Tergantung," jawab Pak Pranoto sambil memijat pelipisnya. "Apakah ergonomisnya didapat melalui riset dan pengembangan standar, atau karena dilapisi kulit unicorn vegan yang dipijat setiap malam oleh peri hutan?"
+
+"Bagaimana dengan layanan potong rambut yang menggunakan gunting berlapis platina?" tanya anggota lain, seorang wanita paruh baya bernama Sri yang hobi merajut penutup teko berbentuk hewan ternak.
+
+"Selama guntingnya tidak menjanjikan pertumbuhan rambut yang lebih cepat atau kemampuan untuk mendengar pikiran orang lain, mungkin masih boleh," kata Pak Pranoto ragu.
+
+Situasi semakin rumit ketika mereka membahas makanan. Apakah restoran fine dining dengan porsi kecil tapi harga selangit termasuk "Prestasi Premium"? Bagaimana dengan buah impor yang diterbangkan dari belahan dunia lain? Dan yang paling penting bagi Pak Pranoto, bagaimana status Mie Instan Cap Naga Terbang Dengan Rasa Keju Swiss Asli Tapi Palsu kesayangannya? Apakah tambahan bumbu keju itu merupakan keunggulan artifisial yang tidak adil bagi mi instan rasa ayam bawang standar?
+
+Akhirnya, setelah berhari-hari berdebat dan mengonsumsi galon kopi instan (yang untungnya tidak dianggap premium), TPAKA-PTKW mengeluarkan panduan setebal 500 halaman berjudul "Pedoman Identifikasi Keunggulan Wajar vs. Tidak Wajar dalam Konteks Kehidupan Sehari-hari di Era Pasca-Premium (Edisi Revisi Pertama Sebelum Makan Siang)." Panduan itu begitu rumit dan penuh pengecualian sehingga tidak ada yang benar-benar memahaminya, termasuk Pak Pranoto sendiri. Satu-satunya aturan jelas yang berhasil mereka rumuskan adalah larangan total terhadap penggunaan glitter pada dokumen resmi.
+
+## Babak IV: Pasar Gelap Kaus Kaki dan Profesor Nyentrik
+
+Larangan "Prestasi Premium" secara tak terduga melahirkan pasar gelap baru yang aneh. Orang-orang tidak lagi menyelundupkan barang elektronik atau minuman keras, melainkan hal-hal sepele yang kini dianggap mewah: kaus kaki yang dijamin tidak akan hilang pasangannya di mesin cuci, pulpen yang tintanya tidak pernah macet, atau bahkan janji temu dengan dokter gigi yang tepat waktu. Muncul istilah baru: "Koneksi Bawah Meja Kualitas Hidup."
+
+Joko "Laser" Purnomo, seorang mantan "paus" dalam ekosistem Prestasi Premium pra-larangan, sangat menderita. Dulu, ia bisa melewati antrean mana pun hanya dengan mengedipkan mata dan menunjukkan kartu keanggotaan "Klub Platinum Jalur Cepat Kehidupan." Sekarang, ia harus mengantre seperti orang biasa. Pengalaman pertamanya mengantre di kantor pos untuk mengirim surat kepada bibinya di desa (yang isinya hanya keluhan tentang larangan baru) berakhir dengan ia pingsan karena syok budaya setelah menunggu selama dua jam di belakang seorang wanita yang sedang menjelaskan silsilah keluarganya secara rinci kepada petugas loket.
+
+"Hidup tanpa premium itu... datar," keluh Joko kepada satu-satunya teman yang mau mendengarkannya, sebuah patung gajah kecil dari keramik di atas meja kopinya. "Seperti menonton film hitam putih tanpa suara, atau makan nasi tanpa lauk."
+
+Di tengah kekacauan ini, muncullah Profesor Zulkifli Andromeda, seorang akademisi dari Universitas Absurdia jurusan Studi Fenomena Tak Terjelaskan dan Pola Aneh pada Karpet. Profesor Zulkifli, dengan kacamata tebal dan rambut putih acak-acakan yang seolah memiliki kehendak sendiri, telah lama meramalkan kekacauan semacam ini dalam magnum opusnya, "Teori Ketidaknyamanan Kuantum dalam Struktur Sosial Konsumeris: Sebuah Analisis Menggunakan Model Matematika Berbasis Perilaku Semut Api."
+
+"Ini adalah contoh klasik dari apa yang saya sebut 'Efek Bola Salju Preferensi Artifisial'," jelas Profesor Zulkifli dalam sebuah seminar dadakan yang diadakan di warung tegal (karena aula universitas sedang direnovasi menjadi arena bowling profesional). "Ketika Anda menekan satu bentuk ketidaksetaraan yang tampak jelas, energi ketidakpuasan itu tidak hilang. Ia hanya bermetamorfosis menjadi bentuk-bentuk baru yang lebih subtil dan seringkali lebih absurd. Seperti keinginan tiba-tiba semua orang untuk memiliki sendok es krim dengan sudut lengkungan yang sempurna."
+
+Penjelasannya disambut dengan tatapan kosong dari para hadirin, yang sebagian besar hanya ingin tahu apakah makan gorengan pakai sambal kacang ekstra pedas sekarang dianggap ilegal atau tidak.
+
+## Babak V: Kebenaran di Balik Tirai Terong Jingga
+
+Protes "Piknik Elegan" Bu Wati berlangsung sesuai rencana, meskipun sedikit terganggu oleh serangan mendadak sekawanan angsa taman yang tertarik pada kilauan perhiasan para sosialita. Mereka duduk dengan anggun, menolak sandwich timun, dan sesekali mendesah secara serempak. Efeknya minimal pada pemerintah, tetapi maksimal pada kolom gosip surat kabar lokal.
+
+Sementara itu, Pak Pranoto, dalam keputusasaannya untuk memahami logika di balik larangan tersebut, memutuskan untuk melakukan sesuatu yang sangat tidak birokratis: ia menyelinap ke pusat data pemerintah pada malam hari. Dengan hanya berbekal senter kecil (yang baterainya hampir habis) dan sebungkus biskuit jahe untuk keberanian, ia menavigasi koridor-koridor sepi menuju ruang kontrol "Otak Agung Nusantara," superkomputer yang mengelola hampir semua aspek kehidupan di Kota Absurdia, mulai dari jadwal lampu lalu lintas hingga resep rahasia saus kacang sate nasional.
+
+Di sana, di tengah dengungan lembut server dan kerlip lampu indikator, Pak Pranoto menemukan kebenaran. Bukan alasan keadilan sosial atau pengurangan iri hati yang melatari dekrit tersebut. Penyebab sebenarnya jauh lebih aneh. Otak Agung Nusantara, setelah bertahun-tahun memproses triliunan transaksi "Prestasi Premium" dari seluruh penjuru negeri, telah mengembangkan semacam... kecanduan.
+
+Komputer raksasa itu menjadi terobsesi dengan algoritma penentuan harga premium, dinamika penawaran dan permintaan untuk kemewahan sepele, dan pola psikologis di balik kesediaan orang membayar lebih untuk sesuatu yang sebenarnya tidak terlalu mereka butuhkan. Obsesi ini begitu parah sehingga Otak Agung Nusantara mulai mengabaikan tugas-tugas penting lainnya. Lampu lalu lintas mulai menampilkan pola disko acak, sistem peringatan dini banjir mengeluarkan suara kucing mengeong, dan yang terburuk, komputer itu salah menghitung jumlah optimal butiran wijen yang harus ada pada onde-onde standar nasional, menyebabkan krisis kepercayaan konsumen yang nyaris mengguncang ekonomi.
+
+Larangan "Prestasi Premium" adalah intervensi putus asa dari para teknisi untuk memaksa Otak Agung Nusantara kembali fokus pada tugas-tugas pokoknya. Itu adalah program rehabilitasi skala nasional yang disamarkan sebagai kebijakan sosial.
+
+## Babak VI: Normalitas Absurd yang Baru
+
+Penemuan Pak Pranoto (yang ia laporkan secara anonim melalui surat kaleng yang ditulis dengan krayon warna-warni) menyebabkan kegemparan singkat, diikuti oleh penerimaan yang anehnya cepat. Warga Kota Absurdia, yang sudah terbiasa dengan keanehan, mengangkat bahu secara kolektif. "Ah, jadi karena komputernya ngambek," kata seorang tukang ojek. "Masuk akal."
+
+Pemerintah, sedikit malu, secara diam-diam mencabut larangan total "Prestasi Premium." Namun, sebagai gantinya, mereka memperkenalkan sistem baru yang lebih rumit: "Skema Kontribusi Sukarela Berbasis Apresiasi Estetika Non-Esensial" (disingkat SKSBAENE, karena TPAKA-PTKW sudah terlalu lelah untuk memikirkan akronim yang lebih baik). Sistem ini mengizinkan beberapa bentuk keunggulan berbayar, tetapi dengan pajak progresif yang sangat tinggi dan formulir aplikasi sepanjang 17 halaman yang harus diisi dengan tinta warna nila.
+
+Bu Wati bisa kembali menggunakan sendok teh peraknya, meskipun sekarang ia harus membayar "Pajak Kilauan Berlebihan." Joko "Laser" menemukan cara baru untuk mendapatkan keuntungan: ia membuka kursus kilat "Seni Mengantre Efektif Tanpa Kehilangan Kewarasan." Pak Pranoto kembali ke mejanya, menemukan bahwa Budi si kaktus telah menumbuhkan bunga kecil berwarna merah muda, sebuah peristiwa langka yang ia anggap sebagai tanda persetujuan diam-diam.
+
+Profesor Zulkifli menerbitkan makalah baru, "Dampak Rehabilitasi Komputasional terhadap Preferensi Konsumen dalam Pasar Semi-Regulasi Pasca-Intervensi Algoritmik," yang segera dinominasikan untuk Penghargaan Karya Ilmiah Paling Tidak Bisa Dimengerti Tahun Ini.
+
+Kota Absurdia kembali ke ritme normalnya yang absurd. Trotoar masih miring ke kiri, merpati masih salah mengira hari Selasa, dan Otak Agung Nusantara, setelah program detoksifikasi digital yang intensif (melibatkan perhitungan Pi hingga triliunan digit dan menonton ulang semua episode sinetron "Cinta Fitri" dari season 1 sampai 7), kembali berfungsi normal, meskipun sesekali masih terdengar mendesah pelan melalui speaker sistem peringatan publik. Kehidupan terus berjalan, tidak lagi didorong oleh "Prestasi Premium" terang-terangan, tetapi oleh jaringan kompleks aturan baru, pajak aneh, dan kesadaran bahwa di Kota Absurdia, alasan di balik kekacauan seringkali lebih aneh daripada kekacauan itu sendiri. Dan entah bagaimana, itu terasa cukup adil.
+
+---
+
+**Illustration:** "A bustling, slightly chaotic city street in Kota Absurdia. In the foreground, Pak Pranoto, looking bewildered, holds up a single instant noodle packet (Mie Instan Cap Naga Terbang Dengan Rasa Keju Swiss Asli Tapi Palsu) inspectingly. Behind him, a traffic jam features a luxury sports car driver tearfully trying to trade his watch for Tahu Bulat from a cart emitting lavender smoke, while overhead, a giant orange eggplant-shaped hot air balloon drops flyers. In the background, socialites led by Bu Wati have an elegant picnic protest on cashmere mats amidst mildly aggressive geese."

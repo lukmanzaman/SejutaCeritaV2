@@ -1,0 +1,39 @@
+# Rotasi Rutin Reginald
+
+## Prolog Mengenai Ketidakpentingan Mutlak
+
+Mari kita luruskan satu hal sejak awal: cerita ini sama sekali tidak menarik. Jika Anda mencari petualangan mendebarkan, intrik yang memusingkan, atau bahkan sekadar anekdot yang cukup menghibur untuk diceritakan ulang saat makan malam canggung bersama mertua, Anda salah alamat. Ini adalah kisah tentang Reginald Puttersworth dan kipas angin mejanya. Ya, hanya itu. Tidak ada portal tersembunyi di belakangnya, kipas itu tidak dirasuki arwah penemu peniti yang frustrasi, dan ia tidak akan tiba-tiba mengembangkan kecerdasan buatan lalu menuntut upah minimum universal. Ini hanyalah sebuah kipas angin. Sebuah alat mekanis yang dirancang untuk menggerakkan udara dengan cara yang paling monoton. Dan Reginald? Yah, Reginald adalah pria yang hidupnya berjalan sejajar dengan tingkat kemonotonan kipas angin tersebut.
+
+## Zephyr Deluxe 3000 dan Filosofi Angin Buatan
+
+Kipas angin yang dimaksud adalah Zephyr Deluxe 3000. Namanya terdengar jauh lebih megah daripada wujud fisiknya. Ia terbuat dari plastik berwarna krem yang kusam—warna yang sepertinya dipilih khusus untuk menyamarkan debu sekaligus menyerap sisa-sisa semangat hidup di dalam ruangan. Zephyr Deluxe 3000 memiliki tiga bilah plastik transparan (yang kini lebih buram karena akumulasi partikel udara perkotaan yang tak terhindarkan), sebuah tombol putar dengan empat pengaturan (Mati, Pelan, Sedang, Kencang), dan satu tombol tekan untuk mengaktifkan fitur osilasi—kemampuan berputar ke kiri dan ke kanan dengan kecepatan yang dirancang secara ahli untuk memastikan tidak ada satu titik pun di ruangan yang menerima hembusan angin secara konsisten.
+
+Reginald Puttersworth, pemilik bangga (meskipun 'bangga' mungkin kata yang terlalu bersemangat untuk menggambarkan emosi Reginald tentang apa pun) dari Zephyr Deluxe 3000, menganggap kipas angin ini bukan sekadar alat. Baginya, ini adalah metafora. Metafora untuk apa? Reginald belum sepenuhnya yakin, tapi dia merasa itu adalah sesuatu yang penting, mungkin tentang konsistensi, atau ketidakkekalan angin, atau mungkin hanya tentang bagaimana plastik bisa dibentuk menjadi bilah. Dia sering duduk di kursi berlengan favoritnya (yang warnanya senada dengan kipas angin, sebuah kebetulan yang menurut Reginald memiliki makna kosmik terselubung), menatap Zephyr Deluxe 3000 berputar. Bukan menatap melalui kipas angin sambil melamunkan hal lain, tapi benar-benar menatap kipas angin itu sendiri. Dia mengamati sudut putarannya, mendengarkan dengungannya yang halus (yang menurutnya memiliki variasi nada mikro tergantung pada kelembaban udara), dan kadang-kadang, dia bahkan mencoba menghitung berapa kali kipas itu berosilasi sebelum dia kehilangan hitungan atau minat—biasanya yang terakhir terjadi lebih dulu.
+
+## Drama Hening di Pengaturan Kecepatan Dua
+
+Hari ini adalah hari Selasa. Di dunia Reginald, Selasa tidak jauh berbeda dengan Senin atau Rabu, kecuali mungkin program radio sore yang sedikit berbeda, yang biasanya tidak didengarkan Reginald karena terlalu fokus pada dengungan Zephyr Deluxe 3000. Pagi itu dimulai seperti biasa: Reginald bangun, membuat teh (tanpa gula, tanpa susu, hanya air panas dan kantong teh celup merek generik), dan duduk di kursinya. Udara terasa agak pengap. Ini adalah momen krusial. Keputusan harus dibuat. Pengaturan kecepatan mana yang akan dipilih?
+
+Reginald memandang kipas anginnya. Tombol putar itu seolah menantangnya. 'Pelan' mungkin terlalu subtil, nyaris tidak terasa. 'Kencang' terasa terlalu agresif untuk pagi hari, bisa-bisa menerbangkan remah roti (jika Reginald makan roti, yang jarang dilakukannya) atau, lebih buruk lagi, mengganggu tumpukan surat kabar lama yang sengaja tidak dia daur ulang karena "belum selesai dibaca" (dia tidak pernah membacanya). Pilihan jatuh pada 'Sedang'.
+
+Dengan penuh khidmat, seolah sedang mengaktifkan reaktor nuklir kecil, Reginald memutar kenop ke posisi '2'. Tiga bilah buram itu mulai berputar, perlahan tapi pasti, mencapai kecepatan jelajahnya. Dengungan familiar memenuhi ruangan. Reginald menghela napas lega. Keputusan telah dibuat. Keseimbangan termal ruangan mulai diatur.
+
+Namun, sekitar pukul 10:17 pagi, sebuah kejadian terjadi. Atau lebih tepatnya, sebuah variasi dalam pola yang mapan. Dengungan kipas angin tiba-tiba terdengar sedikit... berbeda. Bukan lebih keras, bukan lebih pelan, tapi ada semacam getaran tambahan, nada minor yang tidak biasa menyelinap di antara frekuensi standar. Reginald menegang di kursinya. Jantungnya berdebar sedikit lebih cepat—sesuatu yang biasanya hanya terjadi jika dia mencoba menaiki dua anak tangga sekaligus.
+
+Dia mendekati kipas angin itu, menempelkan telinganya ke bagian motor. Ya, benar. Ada suara 'krrr' halus yang sebelumnya tidak ada. Pikiran Reginald langsung berpacu. Apakah ini akhir dari Zephyr Deluxe 3000? Apakah motornya akan terbakar? Haruskah dia mematikannya? Tapi jika dia mematikannya, ruangan akan kembali pengap. Ini adalah dilema eksistensial tingkat rendah yang hanya bisa dipahami oleh seseorang yang telah menghabiskan bertahun-tahun mengamati kipas angin.
+
+Narator, yang mulai merasa bosan bahkan saat menceritakan kebosanan ini, ingin sekali menyela dan mengatakan, "Reginald, mungkin itu hanya debu yang tersangkut," tapi aturan penceritaan yang tidak jelas melarang intervensi semacam itu.
+
+## Anti-Klimaks dan Kelanjutan Rutinitas
+
+Setelah sekitar lima belas menit pengamatan intens (yang melibatkan mematikan kipas, meniup debu imajiner dari ventilasi belakang, dan menyalakannya kembali), suara 'krrr' itu menghilang se misterius kemunculannya. Mungkin memang hanya debu. Atau mungkin Zephyr Deluxe 3000 hanya sedang mengalami sedikit "mood swing" mekanis. Reginald kembali ke kursinya, sedikit terguncang oleh drama pagi itu, tetapi lega karena bencana (dalam skala Reginald) telah dihindari.
+
+Sisa hari itu berlalu tanpa insiden lebih lanjut yang melibatkan kipas angin. Reginald makan siang (sup kalengan, dipanaskan secukupnya), membaca beberapa halaman dari buku manual instruksi mesin cuci lamanya (dia menemukan bagian tentang siklus pra-rendam sangat menarik), dan sesekali melirik Zephyr Deluxe 3000 untuk memastikan dengungannya tetap normal.
+
+Saat matahari mulai terbenam, mewarnai langit dengan nuansa oranye dan ungu yang spektakuler di luar jendela apartemennya yang menghadap dinding bata gedung sebelah, Reginald sama sekali tidak menyadarinya. Fokusnya tertuju pada ritual mematikan kipas angin. Dengan gerakan yang sama khidmatnya seperti saat menyalakannya, dia memutar kenop kembali ke posisi 'Mati'. Bilah-bilah itu melambat, berputar beberapa kali karena sisa momentum, lalu berhenti total. Keheningan yang relatif (hanya dipecah oleh dengungan samar kulkas dan lalu lintas jauh) kembali menyelimuti ruangan.
+
+Reginald mengangguk puas. Satu hari lagi bersama Zephyr Deluxe 3000 telah berlalu. Tidak ada yang benar-benar terjadi. Dan itulah, dalam pandangan dunia Reginald yang aneh dan sangat tenang, inti dari segalanya. Besok, jika tidak ada aral melintang (seperti serangan mendadak burung camar yang salah navigasi atau invasi alien yang menyamar sebagai tukang ledeng, keduanya sangat tidak mungkin terjadi dalam radius kehidupan Reginald), ritual yang sama akan terulang kembali. Dan itu, entah bagaimana, sudah cukup.
+
+---
+
+**Illustration:** "A man with a perfectly bland expression, Reginald Puttersworth, sitting in a beige armchair in a relentlessly beige room, staring with intense, almost scientific focus at a slightly dusty, cream-colored oscillating desk fan (Zephyr Deluxe 3000). The fan is mid-oscillation, caught between pointing left and right. Outside the window, a stunning, vibrant sunset is completely ignored, with only a brick wall visible anyway. The overall mood is one of profound, almost comical, mundanity."

@@ -1,0 +1,41 @@
+# Konspirasi Ranjau Nabati Nasional
+
+## Departemen yang Seharusnya Tidak Ada, dan Memo yang Seharusnya Tidak Terkirim
+
+Di sudut paling berdebu dari gedung pemerintahan yang paling tidak penting, terjepit di antara Divisi Standarisasi Ukuran Lubang Donat dan Biro Pengawasan Pola Migrasi Kecoak Perkotaan, terdapat Departemen Pertanian Divisi Statistik dan Fenomena Agrikultural Tak Lazim (DPSFATL). Departemen ini begitu rahasia hingga para pegawainya sendiri sering lupa di mana mereka bekerja, atau bahkan mengapa. Kepala departemennya, seorang pria bernama Barnaby Flutterwing, menghabiskan sebagian besar waktunya bukan untuk menganalisis data panen anomali, melainkan mengurutkan koleksi capitan kuku berdasarkan dekade.
+
+Suatu Selasa pagi yang muram, yang dimulai seperti Selasa pagi muram lainnya (dengan kopi yang terasa seperti air bekas cucian kaos kaki dan semangat kerja serendah tekanan atmosfer di puncak gunung tertinggi yang belum ditemukan), Barnaby dihadapkan pada tugas monumental: mengirimkan laporan SANGAT RAHASIA TINGKAT KECAP ASIN mengenai "Insiden Tomat Varietas Lycopersicum Explodius V.2". Tomat ini, hasil karya Profesor Agastya Pradipta yang brilian namun eksentrik, memiliki kecenderungan yang agak merepotkan: matang dalam hitungan jam dan kemudian meledak dengan letupan riang mirip popcorn, menyebarkan biji dan jus ke radius tiga meter. Pemerintah, dalam kebijaksanaannya yang tak terbatas, memutuskan bahwa potensi kekacauan pasar saus tomat dan kepanikan publik (belum lagi potensi penggunaan tomat ini sebagai senjata pelempar oleh anak-anak nakal) membuatnya layak dirahasiakan.
+
+Barnaby, dengan jari gemetar karena kafein murahan dan kecemasan eksistensial ringan, mengetik email kepada atasannya, Balthazar Pumble (yang saat itu sedang menikmati liburan bermain golf holografik di resor simulasi bulan). Barnaby melampirkan laporan setebal 300 halaman (lengkap dengan diagram ledakan dan analisis lintasan biji). Dalam momen kelelahan mental yang hanya bisa dicapai oleh birokrat tingkat menengah, jarinya tergelincir. Alih-alih menekan 'Send', ia menekan tombol laknat yang terletak persis di sebelahnya: 'Reply All'. Dan daftar 'All' itu, berkat glitch sistem komputer berusia prasejarah yang ditenagai oleh hamster yang kelelahan, mencakup tidak hanya setiap kepala departemen (termasuk Divisi Penggantian Bohlam Lorong), tetapi juga, entah bagaimana, daftar kontak media yang bocor dari Departemen Humas bagian "Siapa Peduli".
+
+## Kepanikan, Paparazi, dan Penjelasan Ilmiah yang Tidak Membantu
+
+Detik berikutnya, Barnaby menyadari kesalahannya. Keringat dingin sebesar biji jagung mulai membanjiri dahinya. Ia mencoba membatalkan pengiriman, tetapi server pemerintah, yang beroperasi dengan kecepatan glasier yang sedang mempertimbangkan untuk bergerak, hanya menampilkan pesan error samar: "Operasi Tidak Dapat Dilakukan. Coba Lagi Tahun Depan."
+
+Sementara itu, di kantor redaksi tabloid daring "Fakta Terkini Atau Kami Karang Sendiri", seorang jurnalis bernama Jelita Paparazi melihat email aneh masuk. Subjeknya: "FWD: FWD: RE: SANGAT RAHASIA!!! - Laporan Insiden Tomat X-plode V.2". Lampirannya tampak lebih menarik daripada gosip terbaru tentang selebriti yang kepergok membeli diskon tisu toilet. Lima belas menit kemudian, berita utama terpampang di situs mereka: "BOM WAKTU TOMAT! PEMERINTAH SEMBUNYIKAN ANCAMAN RANJAU NABATI DARI RAKYAT! KLIK DI SINI UNTUK LIHAT FOTO EKSKLUSIF (YANG KAMI AMBIL DARI GOOGLE IMAGES)!"
+
+Kepanikan melanda. Harga saus tomat di supermarket anjlok drastis, sementara penjualan helm sepeda motor dan kacamata pelindung melonjak secara misterius. Orang-orang mulai berbisik tentang konspirasi tomat, ladang ranjau sayuran, dan kemungkinan invasi alien berbentuk buah. Teori-teori liar bermunculan lebih cepat daripada tomat Profesor Agastya matang.
+
+Pemerintah, dalam upaya damage control yang kikuk, mengadakan konferensi pers. Juru bicara, seorang pria dengan senyum kaku dan mata yang berkedip terlalu sering, membacakan pernyataan yang telah direvisi tujuh belas kali: "Fenomena tomat yang dilaporkan hanyalah... uh... varian musiman yang bersemangat. Ledakannya... murni ekspresi kegembiraan agrikultural akibat... eh... kondisi tanah yang sangat subur dan sinar matahari yang optimal. Tidak ada yang perlu dikhawatirkan. Silakan kembali membeli saus tomat." Pernyataan ini sama meyakinkannya seperti rubah yang mencoba menjual asuransi ayam.
+
+Di tengah kekacauan, Profesor Agastya Pradipta tampil di acara bincang-bincang pagi. Dengan antusiasme seorang anak kecil yang baru menemukan petasan, ia menjelaskan, "Ini bukan ancaman, ini terobosan! Bayangkan panen yang efisien! Tomat memetik dirinya sendiri! Ledakannya? Ah, itu hanya efek samping minor, semacam 'pop' ceria untuk merayakan kematangan. Sedikit berantakan, memang, tapi sangat memuaskan secara ilmiah!" Penjelasannya, alih-alih menenangkan, justru membuat ibu-ibu rumah tangga membayangkan dapur mereka dilanda hujan jus tomat.
+
+## Pesta Popcorn Tomat Nasional
+
+Berbekal koordinat dari laporan Barnaby yang bocor, sekelompok warga yang rasa penasarannya melebihi akal sehat mereka (dipimpin oleh seorang pria yang yakin tomat itu adalah sumber energi terbarukan) menemukan ladang percobaan rahasia Profesor Agastya. Mereka tiba tepat pada puncak siklus kematangan – momen yang oleh Profesor disebut "The Grand Finale".
+
+Barnaby, yang dikirim oleh atasannya (yang masih bermain golf, kini di lubang ke-17 simulasi Mars) untuk "membereskan kekacauan", tiba bersamaan dengan Profesor Agastya (yang membawa clipboard dan stopwatch). Apa yang mereka saksikan bukanlah bencana, melainkan pemandangan paling absurd tahun ini. Ribuan tomat matang serempak, meledak dengan rentetan 'pop-pop-pop' yang meriah, melontarkan serpihan merah dan biji ke udara seperti konfeti organik. Para warga, alih-alih lari ketakutan, malah tertawa dan mulai menangkap serpihan tomat di mulut mereka seolah-olah itu popcorn gratis. Ledakannya ternyata tidak berbahaya sama sekali, hanya sedikit lengket dan meninggalkan aroma seperti pabrik saus tomat yang meledak (dengan cara yang baik).
+
+Berita tentang "Pesta Popcorn Tomat Nasional" menyebar lebih cepat dari email Barnaby. Ketakutan berubah menjadi keingintahuan, lalu menjadi daya tarik wisata dadakan. Orang-orang berbondong-bondong datang dengan membawa ember, berharap bisa ikut panen raya berikutnya.
+
+## Epilog yang Agak Lengket
+
+Pemerintah, dengan kelincahan seekor badak yang mencoba balet, segera mengubah narasi. Insiden itu bukan lagi kebocoran memalukan, melainkan "Peluncuran Sukses Program Inovasi Pangan Ceria Nasional". Tomat meledak kini dikemas ulang sebagai "Kembang Api Organik Ramah Lingkungan" dan menjadi komoditas ekspor yang laris manis di negara-negara yang bosan dengan kembang api biasa.
+
+Profesor Agastya mendapatkan dana penelitian tak terbatas untuk proyek berikutnya: mengembangkan varietas durian yang bisa mengupas dirinya sendiri (meskipun ada kekhawatiran tentang potensi cedera akibat duri terbang). Jelita Paparazi memenangkan penghargaan jurnalistik kategori "Berita Paling Meledak-ledak Tahun Ini".
+
+Dan Barnaby Flutterwing? Secara ironis, ia dipromosikan menjadi Kepala Divisi Komunikasi Krisis Agrikultural Tak Terduga. Posisi baru ini memberinya kantor yang lebih besar, gaji yang lebih layak, dan tingkat kecemasan yang jauh lebih tinggi. Ia kadang merindukan hari-hari tenang saat satu-satunya ledakan yang perlu ia khawatirkan adalah jika koleksi capitan kuku antiknya jatuh dari rak. Tapi setidaknya, sekarang ia punya cerita menarik untuk diceritakan di pesta kantor (meskipun ia terlalu canggung untuk benar-benar pergi ke pesta kantor). Dunia, tampaknya, telah menemukan kenormalan barunya – kenormalan yang sedikit lebih merah, sedikit lebih lengket, dan jauh lebih absurd.
+
+---
+
+**Illustration:** "A chaotic and brightly colored scene set in a vast field under a blue sky. Thousands of red tomatoes are exploding like popcorn, showering startled but laughing people in red pulp and seeds. In the middle of the chaos, a flustered man in a cheap suit (Barnaby) is trying to shield himself with a briefcase, while an eccentric scientist with wild hair (Professor Agastya) gleefully takes notes on a clipboard amidst the tomato-splosion. The overall mood is absurdly festive and messy."

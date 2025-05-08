@@ -1,0 +1,47 @@
+# Dekrit Kuning Melengkung
+
+## Ketika Buah Menjadi Musuh Negara
+
+Semua bermula pada hari Selasa yang sangat biasa, yang menjadi luar biasa hanya karena sebuah pengumuman pemerintah yang disampaikan melalui saluran televisi nasional tepat setelah acara kuis sore bertajuk "Tebak Bau Kaus Kaki Siapa?". Pengumuman tersebut, dibacakan dengan nada datar oleh seorang juru bicara bernama Budi Susanto (yang wajahnya memiliki ekspresi permanen seolah baru saja menelan lalat asam), menyatakan bahwa mulai pukul 00:01 keesokan harinya, segala bentuk kepemilikan, distribusi, konsumsi, atau bahkan pemikiran nostalgik tentang buah Musa acuminata dan varietas hibridanya—atau yang lebih dikenal khalayak ramai sebagai Pisang—akan dianggap sebagai tindakan ilegal.
+
+Alasan resmi yang diberikan cukup membingungkan: "Ancaman terhadap Stabilitas Struktural Nasional dan Potensi Interferensi Frekuensi Radio". Tidak ada penjelasan lebih lanjut. Telepon ke kantor pemerintah hanya disambut nada sibuk atau, dalam satu kasus yang sangat aneh, suara rekaman paus mendengkur.
+
+Masyarakat bereaksi dengan cara yang bisa diprediksi dalam situasi yang sama sekali tidak dapat diprediksi: kepanikan total yang tidak terorganisir. Supermarket diserbu. Orang-orang terlihat menimbun pisang dalam jumlah yang tidak masuk akal—satu keluarga bahkan tertangkap kamera keamanan mencoba memasukkan satu tandan pisang Cavendish raksasa ke dalam bagasi mobil sedan kecil mereka, dengan hasil akhir yang lebih mirip seni instalasi abstrak daripada upaya penimbunan. Harga pisang di pasar gelap melonjak hingga setara dengan harga ginjal bekas pakai (kualitas sedang).
+
+## Birokrasi, Kesalahan Ketik, dan Nasib Sebuah Bangsa
+
+Di balik layar kekacauan ini, di sebuah kantor suram berdebu di lantai 17 Gedung Departemen Regulasi Hal-Hal Yang Sebaiknya Tidak Diregulasi (DRHSTYTD), duduklah Barnaby Klept. Barnaby adalah tipe pria yang keberadaannya sering kali baru disadari ketika ia tidak sengaja menyenggol tumpukan dokumen penting dari meja seseorang. Tugas utamanya adalah mengetik ulang draf regulasi ke dalam format resmi.
+
+Pada Senin sore yang menentukan itu, Barnaby sedang berjuang melawan kantuk pasca makan siang (nasi uduk dengan ekstra bawang goreng) dan setumpuk draf regulasi yang tingginya hampir menyaingi Gunung Bromo. Salah satu draf tersebut adalah larangan impor Paus Bungkuk (Megaptera novaeangliae) untuk akuarium pribadi, sebuah isu yang, sejujurnya, tidak terlalu mendesak. Namun, entah karena sisa lemak nasi uduk yang menyumbat sinapsis otaknya atau karena kibornya yang lengket akibat tumpahan kopi minggu lalu, jari Barnaby secara keliru mengetik "Pisang" alih-alih "Paus Bungkuk".
+
+Kesalahan ini, yang seharusnya bisa diperbaiki dengan tombol backspace sederhana, terlewat begitu saja. Dokumen itu melaju mulus melewati berbagai lapisan birokrasi—sebuah bukti nyata bahwa tidak ada yang benar-benar membaca apa pun di pemerintahan—hingga akhirnya ditandatangani oleh Menteri Tertinggi Urusan Apa Saja (MTUAS), seorang pria yang lebih tertarik pada koleksi perangko bergambar jamur langka daripada nasib negaranya.
+
+Barnaby baru menyadari kesalahannya ketika melihat berita malam dan hampir tersedak keripik kentang rasa rumput lautnya. Keringat dingin membasahi kemeja flanelnya. Mengakui kesalahan berarti menghadapi kemarahan MTUAS, yang konon pernah memecat seorang ajudan hanya karena dasinya sedikit miring ke kiri. Jadi, Barnaby memutuskan untuk melakukan apa yang selalu dilakukan birokrat kompeten dalam situasi sulit: diam seribu bahasa dan berharap masalahnya hilang sendiri.
+
+## Perlawanan Bawah Tanah dan Eksperimen Dapur
+
+Sementara Barnaby berkutat dengan rasa bersalahnya, masyarakat mulai beradaptasi dengan cara-cara yang kreatif dan seringkali menggelikan. Agnes Periwinkle, seorang pensiunan guru kimia yang menghabiskan masa tuanya merajut syal untuk kucing liar, tiba-tiba menemukan panggilan baru. Menggunakan pengetahuan kimianya yang luas (dan sedikit bantuan dari resep selai rahasia almarhumah neneknya), ia mulai memproduksi "Ekstrak Pisang Sintetis Murni" di laboratorium darurat di ruang tamunya. Produknya, yang dikemas dalam botol obat batuk bekas, dengan cepat menjadi komoditas panas di pasar gelap yang dikelola oleh jaringan pensiunan lainnya—mantan pustakawan yang ahli dalam kode rahasia, mantan tukang pos yang hafal setiap jalan tikus di kota, dan mantan akuntan yang bisa menyembunyikan transaksi pisang ilegal di balik laporan pajak yang paling rumit sekalipun.
+
+Di sisi lain spektrum keputusasaan, ada Reginald Piffle. Hidup Reginald berputar di sekitar rutinitas sarapan paginya: semangkuk pisang raja yang ditumbuk halus dengan sedikit madu dan taburan kayu manis. Larangan pisang telah menghancurkan dunianya. Ia mencoba mengganti pisang dengan buah lain: alpukat tumbuk (terlalu lembek dan hijau), apel parut (terlalu berair dan mengingatkannya pada makanan bayi), bahkan lobak kukus (sebuah eksperimen yang berakhir dengan Reginald menatap dinding kosong selama tiga jam sambil mempertanyakan makna keberadaannya). Kegagalannya dalam menemukan pengganti pisang yang memuaskan membuatnya jatuh ke dalam spiral kesedihan eksistensial ringan, yang hanya bisa diredakan dengan menonton ulang dokumenter tentang kehidupan lumut kerak.
+
+## Teori Konspirasi dan Upaya Penegakan Hukum yang Gagal
+
+Sementara itu, Profesor Quentin Quibble, Kepala Departemen Studi Komparatif Yang Tidak Berguna di Universitas Lokal, muncul sebagai pakar dadakan mengenai "Krisis Pisang". Ia mengembangkan teori yang semakin rumit tentang bagaimana pisang, melalui "resonansi frekuensi kalium" yang unik, secara diam-diam menjaga kestabilan lempeng tektonik dan mencegah keruntuhan pasar saham global. Ketiadaan pisang, menurutnya, akan memicu "Efek Domino Pisang", yang berpuncak pada invasi alien kadal dari dimensi ketujuh (meskipun bagian terakhir ini hanya ia sebutkan setelah minum terlalu banyak teh herbal fermentasi). Teorinya, meskipun tidak didukung oleh satu pun bukti ilmiah yang kredibel, menjadi sangat populer di kalangan penganut teori konspirasi dan orang-orang yang sekadar bosan.
+
+Upaya pemerintah untuk menegakkan larangan pisang sama kacaunya. Satuan Tugas Anti-Pisang (STAP), yang dibentuk dengan tergesa-gesa, lebih banyak menghabiskan waktu berdebat tentang desain seragam mereka (apakah warna khaki atau biru dongker lebih efektif untuk menyamar di pasar buah?) daripada benar-benar menangkap penyelundup. Sebuah operasi penyergapan besar-besaran di gudang yang dicurigai sebagai pusat distribusi pisang ilegal berakhir memalukan ketika petugas STAP menyita tiga ton sabun batangan berbentuk pisang yang ditinggalkan sebagai umpan oleh Agnes Periwinkle yang cerdik. Kepala STAP, dalam konferensi pers yang canggung, mencoba mengklaim bahwa sabun pisang tersebut juga merupakan ancaman karena "bisa disalahgunakan untuk membuat lantai menjadi licin secara strategis".
+
+## Sebuah Kebenaran yang Tidak Terduga dan Akhir yang... Biasa Saja
+
+Kekacauan terus berlanjut selama beberapa bulan. Pasar gelap pisang berkembang, teori Profesor Quibble semakin liar (ia sekarang mengklaim pisang adalah kunci komunikasi dengan lumba-lumba), dan Reginald Piffle akhirnya menemukan kedamaian semu dalam sarapan oatmeal hambar.
+
+Barnaby Klept, yang dihantui rasa bersalah dan mimpi buruk tentang dikejar oleh pisang raksasa bermata laser, akhirnya memutuskan untuk mengaku. Dengan lutut gemetar, ia menghadap MTUAS, siap menerima nasib terburuk.
+
+Namun, reaksi MTUAS sungguh di luar dugaan. "Kesalahan ketik?" ujarnya sambil mengamati perangko jamur terbarunya dengan kaca pembesar. "Oh, begitu. Tapi lihat data ini, Klept. Sejak larangan pisang diberlakukan, penjualan lobak naik 300%. Industri sabun kreatif melonjak. Orang-orang jadi lebih banyak bicara—meskipun kebanyakan mengeluh, tapi tetap saja, interaksi sosial! Larangan ini, secara tidak sengaja, justru bagus untuk perekonomian!"
+
+MTUAS tersenyum tipis. "Kita tidak bisa mencabutnya sekarang. Itu akan terlihat... tidak konsisten. Cari saja alasan baru. Bagaimana kalau... 'Pisang terbukti secara ilmiah dapat menyebabkan kebosanan kronis'? Atau 'Warna kuningnya tidak patriotik'? Ya, yang terakhir itu bagus. Tulis memo tentang itu, Klept."
+
+Dan begitulah, larangan pisang tetap berlaku, bukan karena ancaman struktural atau interferensi radio, tetapi karena kesalahan ketik birokratis dan keengganan pemerintah untuk mengakui bahwa mereka tidak tahu apa yang mereka lakukan. Masyarakat, seperti biasa, akhirnya beradaptasi. Pisang menjadi legenda urban, diceritakan kepada anak-anak sebagai buah mitos dari masa lalu yang liar dan penuh kalium. Agnes Periwinkle pensiun dengan nyaman di sebuah pulau tropis (yang ironisnya penuh dengan pohon pisang liar). Dan Barnaby Klept? Ia mendapat promosi karena dianggap sebagai arsitek di balik "kebijakan inovatif yang tak terduga". Kadang-kadang, absurditas adalah bentuk logika tertinggi.
+
+---
+
+**Illustration:** "A chaotic supermarket scene where people are frantically fighting over the last remaining bananas, one person trying to stuff a giant banana bunch into a tiny car trunk, while a government official on a nearby TV screen announces the banana ban with a deadpan expression. In the background, a tiny Barnaby Klept figure is sweating nervously behind a large pile of documents marked 'Top Secret'. The overall style should be cartoonish and absurdly exaggerated."

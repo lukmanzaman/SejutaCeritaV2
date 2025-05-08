@@ -1,0 +1,37 @@
+# Perputaran Logam Harian Kita
+
+## Pagi yang Menggertakkan
+
+Pagi di kota metropolitan Megalopolis Utara selalu dimulai dengan simfoni yang khas. Bukan kicauan burung—burung-burung sudah lama menyadari bahwa bersaing dengan suara lalu lintas adalah upaya sia-sia dan memutuskan pindah ke daerah pinggiran yang lebih apresiatif terhadap seni vokal mereka. Bukan pula dengungan mesin kopi dari kafe-kafe hipster, meskipun itu ada. Simfoni utama adalah suara kertakan ritmis yang samar-samar terdengar dari jendela-jendela apartemen: suara gigi yang beradu dengan baja vanadium yang diperkeras, alias sarapan.
+
+Di apartemen 7B, Basuki mengawali harinya seperti biasa. Ia duduk di meja makannya yang kokoh (terbuat dari beton bertulang, untuk alasan yang akan segera jelas), menghadapi sepiring "sarapan juara"-nya: sebuah mata bor auger ukuran sedang, disajikan dengan sedikit oli pelumas sebagai saus, dan segelas air keran untuk membantu proses menelan serpihan yang mungkin tersangkut. "Ah, merk 'Putaran Kilat' memang tidak pernah mengecewakan," gumamnya sambil menggerogoti ulir pertama dengan susah payah. "Gigitannya pas, tidak terlalu keras, tidak terlalu lunak."
+
+Tetangganya di seberang lorong, Bu Wati, punya pendapat berbeda. "Putaran Kilat? Itu kan untuk amatir!" serunya kemarin sore saat mereka berpapasan di lift yang dindingnya dilapisi karet tebal (lagi-lagi, untuk alasan keamanan struktural dan akustik). "Yang sejati itu 'Galian Inti Maksima'! Rasanya lebih... otentik. Lebih menantang email gigi." Basuki hanya tersenyum sopan, sebuah senyum yang memperlihatkan beberapa tambalan logam berkilauan di antara gigi aslinya yang tersisa. Perdebatan merk bor tanah adalah topik hangat yang tak pernah lekang oleh waktu, setara dengan perdebatan tim sepak bola atau pilihan politik di era-era yang lebih membosankan dulu.
+
+## Evolusi Kuliner yang Mengejutkan
+
+Bagaimana sebuah peradaban sampai pada titik di mana alat konstruksi berat dianggap sebagai sumber nutrisi utama masih menjadi misteri yang diperdebatkan oleh para antropolog (yang sebagian besar juga ompong). Beberapa teori menyebutkan kelangkaan pangan global yang absurd di abad sebelumnya, sementara yang lain menyalahkan sebuah acara masak realitas yang sangat berpengaruh berjudul "Bisakah Ini Digiling?" yang menampilkan seorang koki selebriti mencoba (dan seringkali gagal secara spektakuler) mengubah barang-barang non-pangan menjadi hidangan gourmet. Apa pun penyebabnya, faktanya adalah bor tanah kini mengisi rak-rak supermarket, tepat di antara sereal sarapan (yang sekarang dianggap makanan nostalgia eksotis) dan mie instan (yang hanya dimakan saat kondisi finansial benar-benar terdesak, atau saat gigi palsu sedang diperbaiki).
+
+Industri ini berkembang pesat. Ada bor tanah "organik" (ditambang dari lapisan tanah yang konon bebas polusi logam berat, meskipun tidak ada yang benar-benar bisa membedakannya), bor tanah "rendah karat" untuk mereka yang peduli kesehatan pembuluh darah, bahkan bor tanah "rasa buah" yang dilapisi perisa artifisial (sebuah inovasi yang umumnya dianggap menjijikkan oleh para puritan). Iklan-iklan di televisi menampilkan keluarga bahagia berkumpul di meja makan, mengertakkan gigi bersama-sama pada sepotong bor SDS-Max yang besar, dengan slogan seperti, "Bor Tanah 'Kuat Bersama': Menggali Kebahagiaan Keluarga Anda!"
+
+Tentu saja, ada Badan Pengawas Bor Tanah Pangan (BPBTP) yang memastikan setiap produk memenuhi standar keamanan minimal – artinya, ujungnya tidak terlalu tajam hingga bisa melubangi pipi saat dikunyah, dan kandungan timbalnya hanya sedikit di atas ambang batas yang mungkin menyebabkan kerusakan otak permanen. Birokrasi, seperti biasa, berjalan dengan efisiensinya yang terkenal lambat dan membingungkan. Formulir pengajuan izin edar bor tanah baru setebal kamus dan memerlukan sampel produk yang cukup untuk membangun fondasi rumah kecil.
+
+## Estetika Ompong dan Tantangan Gastrointestinal
+
+Adaptasi masyarakat terhadap diet baru ini sungguh luar biasa. Senyum ompong menjadi tren mode, dianggap sebagai tanda kedewasaan dan pengalaman kuliner. Klinik dokter gigi tumbuh subur, menawarkan berbagai layanan mulai dari penambalan super kuat, pencabutan profesional (untuk gigi yang menyerah pada tugasnya), hingga pemasangan implan titanium kelas industri. Perawatan saluran akar menjadi sama umumnya dengan potong rambut.
+
+Tentu saja, ada beberapa ketidaknyamanan kecil. Konstipasi menjadi masalah nasional, meskipun produsen bor tanah dengan cepat meluncurkan varian "kaya serat tungsten" untuk mengatasinya (dengan hasil yang beragam). Suara orang mengunyah di tempat umum bisa sangat mengganggu, terutama di bioskop atau perpustakaan. Dan insiden tersedak serpihan logam, meskipun jarang fatal berkat kemajuan teknik pertolongan pertama Heimlich yang dimodifikasi (melibatkan magnet industri), tetap menjadi perhatian.
+
+Namun, secara keseluruhan, orang-orang tampak menerima nasib kuliner mereka. "Ini melatih kesabaran," kata Basuki pada suatu sore, sambil mencoba mematahkan sepotong kecil mata bor spiral dengan gigi gerahamnya yang tersisa. "Dan membangun karakter. Makanan lembek di masa lalu? Itu membuat kita lemah." Ia akhirnya berhasil mematahkan potongan itu dengan bunyi 'KRAK!' yang memuaskan, mengabaikan rasa sakit tajam yang menusuk gusinya. Itu hanya bagian dari pengalaman.
+
+## Krisis dan Refleksi
+
+Beberapa waktu lalu, terjadi kepanikan singkat ketika pasokan bor tanah jenis HSS (High-Speed Steel) ukuran 10mm tiba-tiba langka di pasaran. Desas-desus menyebar liar: sabotase industri, kartel bor tanah menahan pasokan, bahkan invasi alien yang mengincar cadangan baja bumi (teori terakhir ini dengan cepat diabaikan karena terlalu masuk akal). Antrean panjang mengular di depan toko-toko perkakas yang merangkap sebagai toko kelontong. Orang-orang menimbun bor berbagai ukuran, takut akan kelaparan logam. Pemerintah terpaksa mengeluarkan pernyataan menenangkan, meyakinkan publik bahwa ini hanya masalah logistik sementara dan menyarankan warga untuk mencoba bor beton sebagai alternatif sementara. Krisis mereda dalam seminggu, tetapi meninggalkan trauma kolektif ringan dan peningkatan penjualan bor beton secara signifikan.
+
+Malam itu, Basuki menatap sisa bor auger di piringnya. Apakah hidup memang harus seperti ini? Menggerogoti logam keras tiga kali sehari? Ia teringat cerita kakeknya tentang makanan bernama "nasi" dan "sayur" – benda-benda lunak aneh yang konon bisa dikunyah tanpa risiko kehilangan gigi. Kedengarannya... membosankan. Tidak ada tantangan, tidak ada perjuangan, tidak ada bunyi kertakan yang memuaskan saat berhasil menaklukkan sepotong baja.
+
+Ia mengambil garpu (yang ujungnya juga terbuat dari baja keras, tentu saja) dan menusuk sisa bornya. Mungkin ini tidak ideal. Mungkin ada cara hidup yang lebih mudah. Tapi entah kenapa, membayangkan dunia tanpa perjuangan harian melawan sarapannya sendiri terasa hampa. Dengan tekad baru, ia memasukkan potongan terakhir ke mulutnya dan mulai mengunyah dengan semangat yang diperbarui. Bagaimanapun, besok adalah hari baru, dengan tantangan bor tanah yang baru pula.
+
+---
+
+**Illustration:** "A slightly stressed-looking man sitting at a reinforced concrete dining table, attempting to eat a large, rusty metal drill bit with a knife and fork like it's a steak. Bits of metal filings are scattered on the plate. In the background, a supermarket aisle is visible, stocked entirely with various types of drill bits in colorful packaging."

@@ -1,0 +1,43 @@
+# Nota Dinas Cephalopoda Wajib
+
+## Hari Ketika Tentakel Mengambil Alih Kalender
+
+Semuanya dimulai pada hari Selasa. Tentu saja Selasa. Hari Senin terlalu sibuk mengejar ketertinggalan akhir pekan, Rabu adalah titik tengah yang membosankan, Kamis sudah mengantisipasi Jumat, dan Jumat adalah pintu gerbang menuju kebebasan sementara. Selasa, bagaimanapun, adalah hari yang sempurna untuk birokrasi meluncurkan sesuatu yang benar-benar, secara fundamental, membingungkan. Hari itu, Pemerintah Republik Persatuan Nusantara Tercinta (selanjutnya disebut PRPN™), melalui Departemen Koordinasi Hal-Hal Yang Sepertinya Penting Tapi Mungkin Juga Tidak (selanjutnya disebut DKHYSPTTMJT®), mengeluarkan Aturan Baru Nomor 42.1b/VIII/Misc/Cephalo/2024. Isinya? Kewajiban Nasional untuk Memuja Gurita.
+
+Bukan sekadar menghargai. Bukan sekadar menyukai dalam batas wajar. Tapi memuja. Lengkap dengan ritual harian, altar mini di sudut rumah (spesifikasi ukuran dan material diatur dalam lampiran C, sub-bagian 7, paragraf 4a), dan nyanyian wajib yang melodinya terdengar mencurigakan mirip lagu iklan deterjen tahun 80-an, hanya saja liriknya diganti dengan pujian terhadap kecerdasan delapan lengan dan kemampuan kamuflase superior.
+
+Budi Santoso, seorang pria yang hidupnya didedikasikan untuk mengisi formulir dan memastikan margin dokumen sesuai standar ISO 9001:2015 di sebuah kantor subdivisi arsip tingkat kecamatan, membaca memo internal tersebut tiga kali. Pertama kali, ia mengira itu lelucon dari bagian IT. Kedua kali, ia curiga kop suratnya dipalsukan. Ketiga kali, ketika melihat stempel basah berlapis hologram dengan gambar gurita tersenyum samar (yang entah bagaimana tampak lebih mengancam daripada ramah), Budi mulai menerima kenyataan absurd tersebut.
+
+"Pak Hartono," panggil Budi ragu-ragu ke kubikel sebelah, tempat Pak Hartono sedang khusyuk mengurutkan klip kertas berdasarkan kilauannya. "Sudah baca memo baru... soal... uh... gurita?"
+
+Pak Hartono, seorang veteran birokrasi yang telah menyaksikan pergantian tiga presiden dan lima jenis mesin fotokopi, mendongak. "Ah, yang Aturan 42.1b? Tentu saja. Sudah saya tandai untuk implementasi segera. Jangan lupa mengisi Formulir Persetujuan Penyembahan Sefalopoda Tipe Gamma 7 sebelum jam makan siang, Budi. Ada penalti keterlambatan, diatur dalam lampiran F, sub-sub-bagian 12."
+
+Formulir itu sendiri adalah sebuah mahakarya kerumitan birokratis. Lima lembar, bolak-balik, dengan pertanyaan-pertanyaan seperti: "Sebutkan tiga kualitas gurita yang paling Anda kagumi (gunakan kata sifat yang disetujui dalam daftar terlampir)", "Apakah Anda bersedia menyediakan habitat air asin standar di kediaman Anda jika diperlukan untuk inspeksi spiritual mendadak?", dan "Berikan estimasi tingkat kekhusyukan Anda dalam skala 1-10 (1=kurang antusias, 10=siap menyatu dengan kesadaran kolektif moluska)". Ada juga bagian esai singkat tentang "Makna Tentakel Dalam Kehidupan Modern". Budi menatap formulir itu dengan nanar. Ini akan membutuhkan lebih dari sekadar satu cangkir kopi instan.
+
+## Pasar Gelap Ikon dan Kekacauan Akuatik
+
+Dalam beberapa hari, kota berubah. Toko-toko hewan peliharaan kehabisan stok gurita (harga melonjak drastis, memicu pasar gelap gurita mini ilegal). Penjual pernak-pernik dadakan muncul di sudut jalan, menjajakan patung gurita dari tanah liat, gantungan kunci berbentuk tentakel, dan stiker "Saya <3 Gurita" dengan berbagai font. Debat sengit terjadi di forum-forum online: apakah gurita cincin biru lebih suci daripada gurita Pasifik raksasa? Bagaimana cara melakukan ritual pagi jika Anda alergi makanan laut? Apakah menggunakan tinta gurita untuk menulis surat cinta dianggap sakral atau tidak higienis?
+
+Budi, setelah berjuang keras dengan Formulir Gamma 7 (dia akhirnya memberi nilai 7.5 pada skala kekhusyukan, berharap itu cukup meyakinkan tanpa terlihat berlebihan), mendapati dirinya terjebak dalam absurditas baru. Tetangganya, Bu Irma, seorang wanita yang sebelumnya hanya terobsesi dengan tanaman hiasnya, kini mengadakan sesi "Meditasi Tentakel Sinkron" setiap jam 5 pagi di balkon apartemennya, lengkap dengan suara rekaman desisan gurita yang diputar keras. Di kantor, Pak Hartono telah mengganti foto keluarganya di meja dengan gambar gurita Dumbo berukuran poster.
+
+Masalah muncul ketika Budi mencoba membeli "objek pemujaan" yang disetujui. Ternyata, tidak sembarang gurita bisa diterima. Harus ada sertifikat keaslian dari DKHYSPTTMJT®, yang tentu saja melibatkan pengisian formulir tambahan (Formulir Validasi Spiritualitas Akuatik Delta 3). Budi akhirnya membeli sebuah patung gurita keramik kecil dari pasar loak, berharap para inspektur (yang kabarnya akan datang tanpa pemberitahuan) tidak terlalu teliti. Dia meletakkannya di sudut ruang tamunya, di atas tumpukan majalah lama, dan mencoba menyanyikan lagu wajib dengan suara pelan. Rasanya sangat, sangat aneh.
+
+Sebuah detail kecil dalam Formulir Gamma 7 terus mengganggunya. Pertanyaan nomor 27b: "Estimasi volume sekresi kelenjar tinta sub-dermal per siklus bulan purnama (dalam mililiter, pembulatan ke bawah)." Budi mengisinya dengan "Tidak Tahu/Tidak Berlaku", karena dia tidak punya gurita sungguhan, apalagi yang mau repot-repot diukur tintanya saat bulan purnama. Tapi kenapa pertanyaan itu ada di sana?
+
+## Terungkapnya Misteri Tinta Beige Permanen
+
+Jawabannya datang seminggu kemudian, bukan melalui memo resmi, tapi melalui sebuah kebocoran informasi yang melibatkan seorang petugas kebersihan yang tidak sengaja mendengar percakapan di toilet eksekutif DKHYSPTTMJT® dan seorang jurnalis investigasi yang kebetulan sedang mencari cerita tentang skandal pengadaan tisu toilet.
+
+Ternyata, seluruh program pemujaan gurita ini adalah sebuah pengalihan isu kolosal yang dirancang dengan buruk. Bertahun-tahun sebelumnya, sebuah sub-komite rahasia di bawah DKHYSPTTMJT® (Sub-Komite Pewarnaan Langit dan Estetika Atmosfer, atau SKPLdEA) telah menyetujui proyek ambisius: mengecat langit secara permanen menjadi warna beige yang menenangkan. Mengapa beige? Karena ketua sub-komite saat itu sangat menyukai warna sofa di ruang tunggunya.
+
+Proyek ini membutuhkan pigmen dalam jumlah astronomis. Setelah riset panjang (dan mahal), ditemukan bahwa satu-satunya zat yang bisa menghasilkan warna beige permanen yang diinginkan, yang tahan terhadap sinar UV dan hujan asam, adalah tinta dari spesies gurita tertentu (Octopus mediocritus), yang hanya mengeluarkan tinta dalam jumlah signifikan ketika... merasa sangat dihormati dan sedikit stres secara spiritual. Ya, Anda tidak salah baca.
+
+Daripada mengakui proyek pengecatan langit yang gagal total (dan menghabiskan anggaran setara pembangunan tiga jembatan antar pulau), atau mencoba menjelaskan kebutuhan aneh akan tinta gurita terhormat, DKHYSPTTMJT® memilih solusi birokratis klasik: membuat aturan baru yang memaksa seluruh populasi untuk, entah bagaimana, berinteraksi secara 'spiritual' dengan gurita, dengan harapan ini akan memicu produksi tinta massal yang bisa dipanen secara diam-diam melalui sistem inspeksi mendadak. Formulir Gamma 7, terutama pertanyaan 27b, adalah alat utama mereka untuk memetakan potensi 'panen' tinta nasional.
+
+Ketika berita ini bocor, reaksi publik beragam. Ada yang marah, ada yang tertawa terbahak-bahak, ada yang merasa lega karena tidak perlu lagi menyanyikan lagu iklan deterjen versi gurita. Budi Santoso hanya bisa menggelengkan kepala. Dia melihat Formulir Gamma 7 yang sudah disetujuinya di meja, dengan stempel "DITERIMA - Potensi Tinta: Rendah" di pojok kanan atas.
+
+Program Pemujaan Gurita dibatalkan secara diam-diam seminggu kemudian, digantikan oleh program baru yang mewajibkan setiap warga negara memelihara lumut jenis tertentu untuk "stabilitas ekosistem mikro-urban". Pak Hartono dengan enggan menurunkan poster gurita Dumbonya, menggantinya dengan diagram siklus hidup lumut kerak. Budi dipindahkan ke bagian inventaris klip kertas, sebuah tugas yang entah bagaimana terasa lebih waras dibandingkan mengestimasi volume tinta gurita imajiner saat bulan purnama. Hidup, seperti biasa di bawah naungan birokrasi, terus berjalan dengan cara yang paling tidak terduga dan seringkali paling tidak masuk akal.
+
+---
+
+**Illustration:** "A bewildered man in a slightly-too-small office cubicle, nervously holding a tiny ceramic octopus statue towards a framed official government document titled 'Formulir Gamma 7'. The document is excessively long and filled with tiny print. On the desk nearby is a half-eaten sandwich and a mug that says 'World's Okayest Employee'. Outside the cubicle window, faint outlines of other office workers awkwardly trying to mimic octopus movements can be seen."

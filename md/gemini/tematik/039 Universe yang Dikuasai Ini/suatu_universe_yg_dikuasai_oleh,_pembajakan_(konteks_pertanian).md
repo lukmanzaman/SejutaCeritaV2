@@ -1,0 +1,49 @@
+# Bajak Laut Daratan Basah
+
+## Lembah yang Terlalu Bersemangat Bertani
+
+Di suatu lekukan geografi yang enggan tercatat dalam peta modern, terjepit di antara Pegunungan Malas dan Sungai Jarang Mengalir, terhamparlah Lembah Subur Berlebih. Nama ini, harus diakui, sedikit berlebihan, seperti menamai kucing rumahan "Singa Pembelah Benua". Kesuburannya memang lumayan, tapi yang benar-benar 'berlebih' adalah obsesi penduduknya pada agrikultur aneh dan, yang lebih penting, sistem sosial mereka yang berputar pada satu poros utama: pembajakan pertanian terstruktur.
+
+Ya, Anda tidak salah baca. Di Lembah Subur Berlebih, menjadi bajak laut pertanian bukan hanya karir, tapi juga profesi yang diatur oleh birokrasi. Kementerian Pengawasan Hasil Bumi dan Pembajakan Terstruktur (KPHBPT) adalah lembaga pemerintah yang, alih-alih memberantas pembajakan, justru menerbitkan izin, menetapkan kuota rampasan tahunan, dan memastikan semua formulir pembajakan (Formulir 3A untuk 'Pembajakan Terjadwal', Formulir 3B untuk 'Pembajakan Kejutan Hari Libur') diisi dengan benar, dalam rangkap tiga, menggunakan tinta biru standar ISO 9001:AGRI. Logika di baliknya, seperti yang pernah dijelaskan oleh seorang pejabat KPHBPT yang kelelahan kepada seorang wartawan yang tersesat, adalah "Jika Anda tidak bisa mengalahkan mereka, setidaknya buat mereka mengisi formulir."
+
+Di tengah ekosistem ganjil inilah hidup Barnaby Tumbuh, seorang petani yang antusiasmenya jauh melampaui bakat alaminya. Kebanggaan terbesar Barnaby, yang ia rawat melebihi istrinya sendiri (seandainya ia punya istri, yang mana tidak, karena sebagian besar wanita di lembah itu lebih tertarik pada pria dengan traktor bajak laut yang dimodifikasi), adalah Labu Bernyanyi miliknya. Ini bukan labu biasa. Berkat serangkaian eksperimen genetik rumahan yang melibatkan pupuk kompos dari sisa makan malam dan paparan musik barok selama 24 jam, labu raksasa ini akan berdengung merdu saat matang, menghasilkan nada-nada Vivaldi yang sedikit fals namun cukup mengesankan. Barnaby berencana mendaftarkannya ke "Pesta Panen Paling Aneh" tahunan, berharap memenangkan pita juara pertama yang didambakannya (dan voucher belanja pupuk senilai lima belas ribu Rupiah).
+
+Namun, awan gelap (secara metaforis, karena lembah ini sedang musim kemarau aneh) menggantung di atas ambisi Barnaby. Rumor beredar bahwa Kapten Garu Tajam, bajak laut pertanian paling ditakuti di seantero lembah – seorang pria dengan tatapan setajam ujung cangkul dan didampingi seekor angsa penyerang bernama Si Dengkus – mengincar Labu Bernyanyi milik Barnaby.
+
+## Formulir, Parit Kompos, dan Polka yang Meresahkan
+
+Barnaby, meskipun bukan pemikir strategis terhebat, tahu dia harus bertindak. Langkah pertamanya adalah mengunjungi kantor KPHBPT terdekat untuk mengisi Formulir 7B: "Permohonan Perlindungan Tanaman dari Pembajakan Tidak Terjadwal atau Sedikit Tidak Sopan". Sayangnya, formulir itu terselip di antara tumpukan "Laporan Kehilangan Wortel Kiri" dan "Pengaduan Terhadap Hama Tikus yang Tidak Mengikuti Jadwal Gigitan", dan kemungkinan besar baru akan diproses setelah musim panen berikutnya, atau setelah alam semesta mengalami keruntuhan panas, mana saja yang lebih dulu.
+
+Tak putus asa, Barnaby menerima serangkaian "Peringatan Pra-Pembajakan" resmi dari firma hukum Kapten Garu (yang terdiri dari satu orang bernama Bejo, seekor anjing malas, dan mesin tik yang suku cadangnya dikanibal dari pemanggang roti tua). Peringatan itu, ditulis dengan gaya legalistik yang membingungkan, pada intinya memberitahu Barnaby untuk "bersiap menerima kunjungan agrikultural yang mungkin sedikit memaksa" sekitar hari Selasa depan, "jika cuaca mengizinkan dan Si Dengkus sedang mood".
+
+Barnaby memutuskan mengambil tindakan sendiri. Pertahanan pertamanya adalah parit dangkal di sekeliling kebun labunya, yang ia isi dengan teh kompos fermentasi. Hasilnya adalah bau menyengat yang berhasil mengusir tetangga, tetapi tidak mungkin menghentikan traktor bajak laut. Selanjutnya, ia memasang jaring kamuflase dari daun bayam layu dan kawat jemuran berkarat. Labu Bernyanyi itu kini terlihat seperti gundukan sampah organik raksasa, yang mungkin justru menarik perhatian petugas kebersihan KPHBPT.
+
+Di tengah kepanikan ini, hadirlah Pak Pargiyono, inspektur KPHBPT. Bukan untuk membantu, tentu saja, tetapi untuk melakukan audit acak terhadap kuitansi pembelian pupuk Barnaby tahun lalu. Sambil mengabaikan cerita Barnaby tentang ancaman Kapten Garu, Pak Pargiyono justru fokus pada satu hal: Orang-orangan Sawah buatan Barnaby.
+
+Ini bukan orang-orangan sawah biasa. Dibuat dari suku cadang mesin cuci bekas, drum minyak kosong, dan sistem penggerak bertenaga engkol yang tidak dapat diprediksi, benda ini akan bergerak secara acak, mengayunkan lengan agitator mesin cuci, dan, yang paling penting, memainkan musik polka dari pemutar kaset rusak dengan volume memekakkan telinga. "Menurut Peraturan Kebisingan Agrikultural No. 42, sub-bagian C," kata Pak Pargiyono tegas, sambil mengeluarkan buku peraturan setebal bantal, "Emisi Polka yang Tidak Beralasan di atas 15 desibel adalah pelanggaran serius. Saya terpaksa mengeluarkan surat tilang." Barnaby hanya bisa menghela napas. Rupanya, birokrasi lebih menakutkan daripada bajak laut.
+
+## Serangan Fajar (atau Lebih Tepatnya, Sore Hari yang Canggung)
+
+Selasa sore datang lebih cepat dari yang diharapkan (atau mungkin jam matahari Barnaby yang rusak). Dari kejauhan, terdengar deru mesin diesel yang tidak harmonis dan suara angsa mendengus marah. Kapten Garu Tajam dan krunya tiba, bukan dengan kapal layar, melainkan konvoi traktor yang dimodifikasi secara mengerikan. Traktor-traktor itu dilengkapi meriam penyemprot pestisida, garu raksasa di bagian depan, dan bendera Jolly Roger bergambar tengkorak dengan topi petani. Si Dengkus, dengan helm baja kecil di kepalanya, berlari di depan, memimpin serangan dengan kombinasi kepakan sayap dan suara klakson yang mengintimidasi.
+
+Parit kompos dilewati dengan mudah menggunakan papan kayu darurat. Jaring kamuflase bayam disobek seperti tisu basah. Para bajak laut, dengan efisiensi brutal yang hanya bisa diasah melalui pengalaman bertahun-tahun mencuri kubis, menyerbu kebun Barnaby. Mereka mengabaikan kentang, wortel, bahkan selada Romaine yang tampak ranum. Tujuan mereka jelas: Labu Bernyanyi yang berdengung merdu di tengah kebun.
+
+Barnaby hanya bisa menonton dengan pasrah. Namun, saat Kapten Garu mengangkat cangkulnya, siap memanen paksa labu Vivaldi itu, sesuatu yang aneh terjadi. Kapten Garu memberi isyarat berhenti. "Bukan yang itu, bodoh!" bentaknya pada krunya. "Gali di dekat benda berisik itu!"
+
+Mereka bergegas menuju Orang-orangan Sawah Polka yang tampak tidak berbahaya. Saat cangkul pertama menghunjam tanah di dekat kakinya, mekanisme internal orang-orangan sawah itu, yang mungkin terpicu oleh getaran atau hanya karena memang jadwalnya untuk berulah, mulai menggila. Lengan agitatornya berputar liar, menghantam dua bajak laut hingga tersungkur. Musik polka yang mengerikan meledak dengan volume penuh, membuat Si Dengkus panik dan berlari berputar-putar sambil menabrak rekan-rekannya sendiri. Dan puncaknya, sebuah sistem penyiram air darurat (yang Barnaby pasang untuk mendinginkan motor mesin cuci tua di dalamnya) menyemprotkan air ke segala arah, membasahi kuyup Kapten Garu dan memadamkan semangat bajak lautnya.
+
+Di tengah kekacauan itu, terungkaplah segalanya. Kapten Garu tidak pernah benar-benar menginginkan Labu Bernyanyi itu; itu hanyalah pengalih perhatian. Target sebenarnya adalah varietas truffle langka yang dikenal sebagai Truffle Gundala Petir, yang secara misterius hanya tumbuh di tanah yang terus-menerus digetarkan oleh Orang-orangan Sawah Polka milik Barnaby. Sebuah fakta yang bahkan Barnaby sendiri tidak sadari.
+
+## Akibat yang Lembab dan Birokratis
+
+Para bajak laut mundur dengan kacau balau, basah kuyup, berlumpur, dan mungkin sedikit trauma oleh polka. Si Dengkus harus digendong kembali ke traktornya, gemetar hebat. Tepat saat debu mulai mengendap, Pak Pargiyono muncul kembali, entah dari mana.
+
+"Ah, Tuan Tumbuh," katanya, mengeluarkan buku tilangnya lagi. "Saya harus mendenda Anda atas Penggunaan Alat Pengusir Hama Tidak Berizin untuk Menghalangi Aktivitas Pembajakan Resmi, sesuai Formulir 11-G." Sambil menulis denda, matanya menangkap beberapa Truffle Gundala Petir yang tergali akibat kekacauan tadi. "Dan ini," lanjutnya, membungkuk dan mengumpulkan truffle dengan hati-hati ke dalam tas bukti KPHBPT, "adalah Temuan Agrikultural Tak Terduga yang Tidak Dilaporkan. Akan kami sita untuk 'penelitian lebih lanjut'."
+
+Barnaby ditinggalkan sendirian di kebunnya yang porak-poranda. Labu Bernyanyinya aman, masih berdengung lembut sebuah Minuet yang sumbang. Truffle berharganya (yang baru ia ketahui keberadaannya beberapa menit lalu) lenyap dibawa birokrasi. Ia menepuk Orang-orangan Sawahnya yang kini diam, hanya meneteskan sedikit air. "Mungkin," gumam Barnaby pada dirinya sendiri, "lain kali aku akan coba memutarkan lagu jazz."
+
+Konon, Truffle Gundala Petir itu tidak pernah sampai ke laboratorium penelitian KPHBPT. Direktur Jenderal kementerian, seorang pria dengan selera yang sangat mahal (dan etika yang sangat fleksibel), menikmatinya sebagai taburan di atas roti panggang menteganya setiap pagi selama seminggu penuh, tanpa pernah benar-benar menghargai potensinya untuk merevolusi industri kuliner lembah tersebut. Sungguh pemborosan yang tragis, atau mungkin hanya Selasa biasa di Lembah Subur Berlebih.
+
+---
+
+**Illustration:** "An absurdly modified farm tractor, bristling with pitchforks and spades like a pirate ship, getting sprayed by water from a wildly malfunctioning scarecrow made of washing machine parts and rusty drums, while pirates in farmer hats slip in the mud and a panicked goose wearing a tiny helmet runs in circles. In the background, a giant pumpkin seems to be humming contentedly."

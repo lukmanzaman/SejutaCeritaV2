@@ -1,0 +1,51 @@
+# Dekrit Astral Kota Klatenborg
+
+## Sebuah Pengantar dari Sudut Pandang yang Bijaksana (Menurut Saya)
+
+Anda tahu, hidup di Klatenborg ini sejatinya damai. Sampai, tentu saja, pemerintah kota memutuskan bahwa kedamaian saja tidak cukup. Mereka merasa perlu menambahkan sedikit... pizzazz kosmik. Begitulah ceritanya, suatu pagi yang cerah namun penuh firasat (setidaknya menurut kalender Jawa yang saya lihat sekilas sambil menunggu air jamu mendidih), sebuah dekrit baru mendarat di kotak surat setiap warga seperti meteor kecil yang sopan. Isinya? Oh, tidak banyak, hanya kewajiban baru untuk memilih satu benda langit—planet, bintang, nebula, lubang cacing kalau Anda cukup ambisius—untuk dipuja setiap Selasa Kliwon. Plus, bonus harian berupa ramalan bintang resmi dari Departemen Astrologi dan Perbintangan Kota (DAPK) yang baru dibentuk kilat.
+
+Saya, Sastro Purnomo, pensiunan ahli jamu dengan wawasan luas (terutama soal khasiat temulawak dan teori konspirasi minor), melihat ini sebagai langkah maju. Akhirnya, pemerintah mengakui kekuatan alam semesta! Tapi tetangga saya, Bambang Prakoso, seorang akuntan yang hidupnya diatur oleh spreadsheet dan tanggal jatuh tempo pajak, justru terlihat seperti baru saja diminta menghitung pembagian nol. Wajahnya pucat pasi. "Memuja... Jupiter, Pak Sastro?" tanyanya dengan nada seolah Jupiter baru saja mengiriminya tagihan tak terduga. "Bagaimana cara memujanya? Apakah perlu sesajen? Apakah ada formulir pajaknya?" Ah, Bambang. Jiwanya terlalu terikat pada gravitasi bumi, kurang apresiasi pada tarian kosmik yang agung. Atau mungkin dia hanya khawatir ini akan mengacaukan jadwal auditnya.
+
+## Kegelisahan Akuntan Menghadapi Alam Semesta
+
+Masalah Bambang bukan hanya soal bagaimana memuja, tapi apa yang harus dipuja. Pilihannya membentang dari Matahari yang terlalu jelas ("Terlalu mainstream," gumamnya) hingga ke Proxima Centauri ("Apakah sinyal pemujaan saya akan sampai sebelum saya pensiun?"). Dia sempat mempertimbangkan Nebula Kepiting, terdengar eksotis, tapi khawatir kepitingnya akan tersinggung jika ritualnya kurang khusyuk. Lubang Hitam Sagittarius A* sempat menarik perhatiannya karena kedengarannya sangat penting dan misterius, cocok untuk seseorang yang ingin dianggap lebih dari sekadar penghitung angka. Tapi kemudian dia membayangkan kolom debit dan kredit kosmik, dan kepalanya pusing.
+
+Ramalan bintang harian dari DAPK juga tidak membantu. Hari pertama dia membacanya, untuk zodiak Capricorn-nya (dia lahir tepat setelah tahun baru, sebuah fakta yang selalu membuatnya merasa sedikit terlambat dalam segala hal), tertulis: "Hari ini adalah hari yang signifikan. Mungkin. Cobalah untuk tidak tersandung trotoar yang tidak rata. Atau mungkin tersandung saja, siapa tahu ada keberuntungan di baliknya. Hindari warna beige." Bambang menatap kemeja beige favoritnya dengan curiga. Apakah ini pertanda? Atau hanya staf DAPK yang kehabisan ide?
+
+## Lika-Liku Birokrasi Intergalaksi Lokal
+
+Mendaftarkan objek pemujaan pilihan di kantor DAPK adalah pengalaman tersendiri. Gedungnya, bekas kantor pos tua yang dicat ulang dengan warna ungu kosmik yang agak norak, dipenuhi antrean warga yang sama bingungnya. Formulir "Registrasi Afiliasi Astral Warga" (Form RA-AW/KLTBG/2024-rev.2b) setebal proposal disertasi, menanyakan hal-hal seperti "Motivasi Pemujaan Anda (pilih salah satu: spiritual, iseng, disuruh pasangan, menghindari denda)" dan "Apakah Anda memiliki alergi terhadap cahaya bintang tertentu?".
+
+Saya sendiri mendaftar untuk memuja Sirius, Bintang Anjing. Petugasnya, seorang pemuda dengan mata setengah terpejam yang tampak lebih cocok menjaga rental VCD daripada gerbang kosmos, bertanya, "Sirius A atau Sirius B, Pak? Ini penting untuk data sensus energi astral." Saya jawab saja Sirius A, karena terdengar lebih premium. Di sebelah saya, seorang ibu berdebat sengit bahwa Pluto harus dianggap planet lagi karena dia sudah terlanjur membeli pernak-pernik bertema Pluto untuk altar pemujaannya. Bambang, setelah satu jam mengantre dan bolak-balik antara Mars ("Terlalu agresif untuk kepribadian saya") dan Saturnus ("Cincinnya mengingatkan saya pada laporan keuangan yang belum selesai"), akhirnya memilih... Bulan. "Praktis," katanya, "mudah dilihat, dan jadwal pasang surutnya cukup bisa diprediksi." Sangat Bambang.
+
+Menurut informasi internal saya (dari keponakan saya yang magang di bagian fotokopi DAPK), departemen ini dibentuk begitu cepat sampai-sampai papan namanya masih salah eja menjadi "Departemen Astrologi dan Perbintangan Kota". Mereka bahkan belum punya database benda langit yang lengkap; daftar awalnya hanya mencakup planet-planet tata surya dan beberapa rasi bintang populer yang gambarnya ada di kalender dinding.
+
+## Ritual Selasa Kliwon Perdana yang... Unik
+
+Selasa Kliwon pertama setelah dekrit itu tiba dengan kehebohan yang terorganisir seadanya. Alun-alun kota dipenuhi warga yang mencoba berbagai metode pemujaan. Pak Bejo, penjual sate, terlihat meniup terompet ke arah langit timur, berharap menarik perhatian Venus. Ibu Ratmi, guru TK, memimpin sekelompok anak menyanyikan "Bintang Kecil" dengan volume maksimal ke arah rasi Biduk. Beberapa orang mencoba yoga menghadap gugus bintang Pleiades, meskipun saat itu siang bolong dan Pleiades entah berada di belahan bumi mana.
+
+Bambang, tentu saja, memilih pendekatan yang lebih... akuntabel. Tepat pukul 12 siang, dia berdiri di dekat jendela kantornya, membungkuk sedikit ke arah langit (dia tidak yakin di mana posisi Bulan saat itu, jadi dia membungkuk ke arah umum "atas"), dan bergumam pelan, "Wahai Bulan yang terhormat, semoga laporan keuangan kuartal ini seimbang dan tidak ada audit mendadak. Terima kasih atas perhatiannya." Kemudian dia kembali bekerja, tampak sedikit lega. Saya yakin Bulan menghargai efisiensinya.
+
+## Teori Konspirasi dan Kaus Kaki Belang
+
+Tak lama kemudian, rumor mulai beredar seperti nebula yang mengembang. Kenapa tiba-tiba ada aturan aneh ini? Beberapa orang berbisik ini adalah pengalihan isu dari rencana pembangunan mal baru di atas taman kota. Yang lain, yang lebih dramatis, yakin Walikota mendapat bisikan gaib dari konstelasi Orion saat tidur siang. Saya pribadi menduga ini ada hubungannya dengan fluktuasi harga kedelai global yang tidak terjelaskan, tapi itu teori saya sendiri.
+
+Situasi memuncak ketika ramalan bintang DAPK mulai menjadi sangat spesifik. Suatu hari, ramalan untuk Pisces (Bambang hampir pindah ke Pisces setelah membaca ramalan Capricorn yang menyuruhnya "memeluk pohon beringin terdekat") berbunyi: "Bagi pemuja Nebula Kupu-Kupu, hari ini energi astral sangat tidak stabil. Hindari memakai kaus kaki belang dengan motif geometris. Konsekuensinya bisa... signifikan secara fiskal." Bambang, yang kebetulan sedang memakai kaus kaki hadiah ulang tahun dari bibinya (belang biru-kuning dengan gambar segitiga kecil), langsung panik. Dia menghabiskan sisa hari itu berjalan dengan satu kaki sedikit terangkat untuk menyembunyikan kaus kakinya. Kebetulan sore itu, mesin faksimili di kantornya rusak, menyebabkan keterlambatan pengiriman laporan penting. "Sudah saya duga!" seru Bambang, yakin itu adalah "konsekuensi fiskal" yang diramalkan. Padahal mesin faks itu memang sudah tua dan sering rewel.
+
+## Kebenaran yang Mengecewakan (atau Justru Lebih Lucu?)
+
+Kebenaran di balik Dekrit Astral Kota Klatenborg ternyata jauh lebih membosankan dan, dalam skala kosmik, sangat remeh. Beberapa minggu kemudian, sebuah memo internal yang bocor (lagi-lagi dari keponakan saya yang ahli fotokopi) mengungkap segalanya.
+
+Semua bermula dari proposal anggaran untuk "Program Pemuliaan Tanaman Bintang," sebuah inisiatif untuk melestarikan bunga Aster amellus langka yang tumbuh di perbukitan dekat Klatenborg. Namun, asisten baru Walikota, seorang sarjana sastra yang lebih terbiasa dengan metafora daripada terminologi botani, salah mengetik judul proposal menjadi "Program Pemujaan Bintang." Proposal itu, dengan segala detail tentang "kebutuhan spiritual warga" dan "harmonisasi energi kota dengan kosmos" (yang ditambahkan oleh si asisten agar terdengar lebih mengesankan), entah bagaimana lolos dari semua lapisan birokrasi tanpa ada yang benar-benar membacanya dengan teliti. Walikota, yang terlalu sibuk mempersiapkan pidato untuk peresmian patung jagung raksasa, menandatanganinya begitu saja.
+
+Ketika kesalahan itu akhirnya disadari (setelah DAPK terlanjur dibentuk dan formulir RA-AW/KLTBG/2024-rev.2b dicetak ribuan lembar), sudah terlambat untuk mundur tanpa kehilangan muka. Jadi, pemerintah kota memutuskan untuk jalan terus, berharap tidak ada yang menyadari absurditasnya. Ramalan bintang yang semakin aneh? Itu ulah staf magang DAPK yang bosan dan menemukan situs web "Random Prophecy Generator" saat jam makan siang.
+
+## Refleksi Akhir dari Seorang Pengamat (yang Merasa Paling Benar)
+
+Tentu saja, penjelasan resmi tentang "kesalahan administratif minor" ini tidak memuaskan bagi saya. Jelas ada sesuatu yang lebih besar di baliknya. Mungkin konspirasi produsen teleskop? Atau lobi dari peramal kartu tarot lokal? Saya tetap yakin kita harus waspada terhadap tanda-tanda dari langit. Atau setidaknya, waspada terhadap staf magang yang bosan dan punya akses internet.
+
+Bambang sendiri tampaknya sudah berdamai dengan kewajiban barunya. Dia tetap setia memuja Bulan setiap Selasa Kliwon, kadang sambil membawa bekal makan siangnya ke dekat jendela. Ramalan Bulan cenderung lebih bersahaja: "Hari ini Bulan akan tampak penuh... jika tidak mendung." atau "Waspadai kemungkinan gerhana... periksa kalender astronomi untuk detailnya." Cukup masuk akal, bahkan untuk seorang akuntan. Hidup di Klatenborg kembali normal, hanya sedikit lebih aneh, dengan sentuhan cahaya bintang dan aroma samar kebingungan birokrasi di udara.
+
+---
+
+**Illustration:** "A confused accountant in a slightly-too-tight beige shirt awkwardly bowing towards a window during the daytime inside a bland office cubicle, while outside the window, instead of the moon, there's a giant, overly detailed astrological chart filling the sky with bizarre symbols and tiny, frantic footnotes. Nearby, a half-eaten sandwich sits forlornly on his desk next to a ridiculously thick government form titled 'Astral Affiliation Registration'."

@@ -1,0 +1,51 @@
+# Gua Impian yang Terlalu Ramai
+
+## Di Mana Mamut Pun Sulit Parkir
+
+Di suatu sudut Zaman Pleistosen yang umumnya dikenal luas dan lapang – begitu lapangnya hingga Anda bisa mengayunkan seekor Megalonyx tanpa mengenai apa pun kecuali, mungkin, seekor Megalonyx lain yang kebetulan sedang lewat – terdapat sebuah anomali geografis dan demografis bernama Lembah Riuh Rendah. Lembah ini, alih-alih menjadi surga pastoral prasejarah yang tenang, justru merupakan metropolis gua pertama dan mungkin satu-satunya di planet ini yang menderita masalah yang kelak akan sangat akrab bagi peradaban-peradaban yang bahkan belum terpikir untuk menciptakan konsep 'antrian toilet': kepadatan penduduk.
+
+Gua-gua di sini tidak lagi sekadar lubang horizontal di tebing. Oh, tidak. Itu terlalu kemarin. Di Lembah Riuh Rendah, real estat vertikal adalah segalanya. Para arsitek batu (sebuah profesi yang muncul secara spontan karena kebutuhan mendesak, dan biasanya berakhir dengan banyak jari memar) telah berhasil menumpuk gua hingga tujuh lapis, menciptakan apa yang oleh seorang pengamat zaman modern (jika ada yang cukup sial untuk tersesat ke sana dengan mesin waktu) mungkin akan disebut sebagai "apartemen gua bersubsidi dengan ventilasi alami yang meragukan". Jalur perburuan utama terlihat seperti jalan tol Jakarta saat jam pulang kerja, hanya saja alih-alih mobil, dipenuhi oleh pemburu bertombak yang saling menyikut, mamut-mamut yang mencoba melakukan putaran balik ilegal, dan sesekali seekor Smilodon yang tersesat dan tampak sama bingungnya dengan semua orang.
+
+Di tengah hiruk-pikuk inilah tinggal Grungle, seorang individu Zaman Batu yang memiliki dua ciri khas: pandangan hidup yang secara umum masam, dan tempat tinggal di Gua 7-Lapisan-Atas-Sektor-Biru-Dekat-Air-Terjun-Bising, sebuah alamat yang membutuhkan dua batu tulis penuh untuk menuliskannya pada formulir sensus (yang juga diukir di batu tulis, tentu saja). Tinggal di lantai tujuh memberinya pemandangan lembah yang spektakuler – jika Anda menganggap pemandangan ribuan api unggun yang mengepulkan asap hingga membentuk awan permanen berwarna abu-abu kecoklatan sebagai sesuatu yang spektakuler – tetapi juga berarti perjuangan mendaki setiap malam yang akan membuat binaragawan modern menangis minta ampun.
+
+## Dilema Pagi dan Tetangga yang Terlalu Produktif
+
+Pagi hari di Lembah Riuh Rendah bukanlah tentang kicauan burung prasejarah atau embun segar di daun pakis raksasa. Pagi hari adalah tentang kebisingan. Khususnya, kebisingan dari Blorf, tetangga Grungle di Gua 6-Lapisan-Bawah-Sektor-Biru (tepat di bawahnya), yang tampaknya menderita insomnia kronis dan obsesi untuk memproduksi kapak batu dengan kecepatan industri. Setiap pukul tiga dini hari, tanpa gagal, suara TOK! TOK! KRETAK! TOK! akan bergema melalui lantai batu tipis, membangunkan Grungle dan memberinya banyak waktu untuk merenungkan ketidakadilan alam semesta sebelum matahari bahkan terpikir untuk terbit.
+
+"Apakah dia pikir kapak tumbuh di pohon?" gerutu Grungle pada dirinya sendiri suatu pagi, setelah tiga jam terjaga oleh simfoni perkusi litik Blorf. "Atau mungkin dia sedang membangun... kapak raksasa? Untuk melawan apa? Langit?"
+
+Selain teror auditori dini hari, kepadatan penduduk membawa serangkaian ketidaknyamanan lain. Mencari beri liar untuk sarapan telah menjadi olahraga kompetitif. Para "komuter pagi" – penduduk dari gua-gua pinggiran yang lebih jauh (baca: tebing yang lebih tidak stabil) – akan turun ke lembah sebelum fajar menyingsing, membersihkan setiap semak beri yang terlihat seperti pasukan belalang prasejarah yang sangat fokus pada vitamin C. Sumber air utama, Air Terjun Bising (nama yang sangat harfiah), memiliki antrian yang begitu panjang sehingga beberapa penduduk diketahui membawa bekal untuk tiga hari dan mendirikan tenda darurat dari kulit beruang.
+
+"Ini tidak bisa terus begini," gumam Grungle sambil mengunyah akar alot yang berhasil ia temukan setelah satu jam mencari. "Kita butuh... regulasi. Atau setidaknya, jadwal piket pemetikan beri."
+
+## Birokrasi Batu dan Formulir yang Memfosil
+
+Tentu saja, Lembah Riuh Rendah memiliki pemerintahan. Semacam. Dewan Tetua, sebuah kelompok pria dan wanita beruban yang kebijaksanaannya hanya dilampaui oleh kemampuan mereka untuk tidur selama rapat terpanjang, mengatur kehidupan lembah melalui serangkaian dekrit yang diukir pada lempengan batu raksasa yang secara kolektif dikenal sebagai "Aturan-Aturan Besar yang Sebaiknya Tidak Kamu Lupakan Kecuali Kamu Ingin Dipindahkan ke Gua Dekat Sarang Lebah Purba".
+
+Salah satu prestasi birokrasi terbesar mereka adalah Sistem Penomoran Gua Berbasis Ukiran Tulang Jari Kaki Badak Purba, atau SPG-BUTJBP. Tidak ada yang tahu persis siapa yang mencetuskan ide brilian (atau gila) ini, tetapi sistem ini melibatkan pengukiran pola rumit pada tulang jari kaki badak (sumber daya yang, anehnya, cukup melimpah) untuk menandai setiap unit gua. Masalahnya adalah, pola ukirannya sangat ambigu, manual interpretasinya setebal tiga mamut ditumpuk, dan satu-satunya orang yang mengaku memahaminya sepenuhnya adalah seorang tetua bernama Gork yang menghabiskan sebagian besar waktunya berbicara dengan lumut di dinding guanya. Namun, sistem ini adalah Hukum.
+
+Inilah yang menjadi inti masalah Grungle selanjutnya. Dipicu oleh kurang tidur kronis dan prospek sarapan akar selama sisa hidupnya, Grungle memutuskan untuk melakukan hal yang tak terpikirkan: mengajukan permohonan pindah gua. Dia mengincar sebuah lokasi di "pinggiran kota" – sebuah ceruk kecil di tebing curam yang, menurut rumor, hanya dihuni oleh seekor elang purba pemarah dan menawarkan privasi absolut.
+
+Proses aplikasi adalah mimpi buruk birokrasi. Formulir permohonan (tiga lempengan batu diorit seberat total dua puluh kilogram) harus diukir menggunakan alat pahat standar ISO-Batu-01 (yang hanya tersedia di Kantor Urusan Gua Pusat, buka setiap bulan purnama ketiga antara jam makan siang dan tidur siang). Grungle menghabiskan seminggu hanya untuk mengukir namanya dan alamatnya yang panjang. Petugas pemroses batu, seorang pria bernama Zorp yang memiliki antusiasme seekor siput yang baru saja makan obat tidur, memeriksa ukiran Grungle dengan kaca pembesar dari kristal (sebuah teknologi langka) selama dua hari sebelum akhirnya menyatakan, "Garis pada huruf 'G' Anda kurang melengkung tiga derajat. Aplikasi ditolak. Silakan coba lagi di siklus bulan berikutnya."
+
+## Kekacauan Administratif dan Eksodus Tak Disengaja
+
+Sementara Grungle meratapi nasib birokrasinya, sebuah krisis yang jauh lebih besar sedang membayangi Lembah Riuh Rendah, semua berkat SPG-BUTJBP yang agung. Gork, sang ahli lumut dan satu-satunya penafsir resmi ukiran tulang, suatu hari salah membaca serangkaian tulang. Alih-alih menugaskan patroli pengusir Smilodon ke Sektor Merah, dia secara tidak sengaja mengeluarkan dekrit – yang diukir dengan tergesa-gesa pada tulang paha Stegodon – yang menyatakan bahwa seluruh Lembah Riuh Rendah, efektif segera, ditetapkan sebagai "Zona Migrasi Wajib Menuju Lembah-Yang-Katanya-Lebih-Hijau-Di-Sana".
+
+Tidak ada yang tahu persis di mana Lembah-Yang-Katanya-Lebih-Hijau-Di-Sana itu berada. Gork sendiri hanya samar-samar menunjuk ke arah matahari terbenam sambil bergumam tentang "tempat di mana beri tumbuh sebesar kepala bayi mamut". Tetapi Dekrit adalah Dekrit. Kepanikan massal, yang biasanya hanya terjadi saat ada diskon besar-besaran pada kulit rusa kualitas premium, melanda lembah.
+
+Dalam kekacauan yang terjadi kemudian – penduduk mengemasi perkakas batu mereka, berdebat tentang rute migrasi terbaik, dan Blorf mencoba membawa serta seluruh koleksi kapaknya – Grungle mendapati dirinya secara tidak sengaja terbawa arus massa yang bergerak keluar lembah. Dia mencoba memprotes, menunjukkan bahwa ini mungkin hanya kesalahan administrasi lainnya, tetapi suaranya tenggelam dalam hiruk-pikuk eksodus.
+
+Anehnya, beberapa minggu kemudian, kabar mulai menyebar kembali ke lembah (dibawa oleh burung dara prasejarah yang sangat kelelahan). Rombongan migran, setelah berjalan tanpa tujuan ke arah matahari terbenam, secara kebetulan menemukan lembah lain. Lembah yang benar-benar kosong. Dan memang, berinya cukup besar (walaupun tidak sebesar kepala bayi mamut, mungkin lebih seperti kepalan tangan orang dewasa). Kesalahan birokrasi Gork secara tidak sengaja telah menyelesaikan masalah kepadatan penduduk Lembah Riuh Rendah.
+
+## Kesunyian yang Memekakkan Telinga
+
+Lembah Riuh Rendah kini terasa... lengang. Grungle mendapatkan gua idamannya di lantai dasar dengan akses mudah ke sumber air (yang antriannya kini hanya dua orang dan seekor tapir pemalu). Blorf dan kapak-kapaknya telah pergi. Tidak ada lagi kemacetan jalur mamut. Dia bahkan bisa menemukan beri liar tanpa harus bergulat dengan sesama pencari sarapan.
+
+Namun, Grungle mendapati dirinya duduk di depan guanya yang tenang, menatap api unggunnya yang berkedip-kedip dalam kesunyian yang hampir memekakkan telinga. Dia mulai merindukan suara TOK! TOK! KRETAK! dari bawah. Dia merindukan keramaian pagi di sumber air. Dia bahkan, entah kenapa, sedikit merindukan formulir batu Zorp yang menyebalkan.
+
+Ternyata, kepadatan penduduk, meskipun merepotkan, setidaknya membuat segalanya tidak membosankan. Grungle menghela napas panjang, sebuah suara yang terdengar sangat keras di lembah yang baru sunyi itu. Mungkin dia harus mulai belajar memahat kapak sendiri. Sekadar untuk memecah kesunyian. Atau mungkin, hanya mungkin, dia bisa mengirim surat (diukir di tulang, tentu saja) ke Lembah-Yang-Katanya-Lebih-Hijau-Di-Sana, menanyakan apakah mereka punya lowongan untuk seorang penggerutu profesional dengan pengalaman tinggal di lantai tujuh.
+
+---
+
+**Illustration:** "A absurdly overcrowded prehistoric valley, featuring multi-story cave 'apartments' stacked haphazardly up cliffs. Below, a chaotic traffic jam of grunting cavemen carrying spears, confused mammoths trying to U-turn, and a single bewildered sabertooth cat stuck in the middle. Smoke from countless cave fires creates a permanent smog cloud overhead. In the foreground, a grumpy caveman (Grungle) sits outside his top-floor cave, looking exasperatedly at the scene below, while faint 'TOK TOK' sound effects emanate from the cave beneath him. The style should be comical and slightly surreal, reminiscent of cartoonish absurdity."

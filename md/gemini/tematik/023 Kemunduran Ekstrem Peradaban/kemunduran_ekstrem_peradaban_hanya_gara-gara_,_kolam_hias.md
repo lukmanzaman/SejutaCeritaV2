@@ -1,0 +1,45 @@
+# Peradaban Ambles Gara Gara Air Mancur
+
+## Bencana Skala Kosmik Atau Sekadar Genangan?
+
+Banyak teori beredar, seperti jamur di roti tawar yang terlupakan di sudut lemari es kosmik, mengenai mengapa Peradaban Agung Manusia (selanjutnya disebut PAM, karena terdengar lebih resmi dan kurang menyedihkan) mengalami apa yang oleh para sejarawan pesimis disebut "Kemerosotan Total Tak Terhindarkan" dan oleh para optimis disebut "Penyesuaian Gaya Hidup Skala Besar dengan Fokus Kembali ke Alam... dan Lumpur." Teori-teori awal melibatkan hal-hal dramatis yang enak dibuat film: invasi alien dengan tentakel berwarna ungu lembayung, pandemi bersin global yang disebabkan oleh serbuk sari dari tanaman karnivora impor ilegal, atau bahkan kemungkinan yang paling membosankan, yaitu politisi akhirnya benar-benar mengacaukan segalanya tanpa bisa diperbaiki lagi.
+
+Namun, setelah penelitian bertahun-tahun yang melibatkan penggalian artefak, analisis data seismik yang membingungkan, dan wawancara mendalam dengan satu-satunya kura-kura saksi mata yang tersisa (yang komunikasinya terbatas pada anggukan lambat dan keinginan konstan untuk selada), konsensus ilmiah modern—atau setidaknya versi konsensus yang diteriakkan paling keras di konferensi akademik terakhir—menunjuk pada penyebab yang jauh lebih... basah. Dan, terus terang, agak memalukan. Yaitu, kolam hias. Ya, benda itu. Dengan ikan mas gemuk, teratai plastik, dan suara gemericik air yang menenangkan sekaligus menjengkelkan tergantung pada suasana hati Anda dan seberapa mendesak Anda perlu ke toilet.
+
+Saya, Barnaby Clutterbuck, sejarawan interdisipliner spesialisasi keruntuhan tak terduga dan penggemar teh herbal, akan memandu Anda melalui labirin sebab-akibat yang licin ini. Siapkan pelampung logika Anda, karena kita akan menyelam ke dalam absurditas.
+
+## Tren Estetika Yang Mengguncang Fondasi Bangsa
+
+Semua dimulai, seperti kebanyakan bencana peradaban, dengan tren. Bukan tren berbahaya seperti memakai sandal jepit di musim salju atau mencoba menjelaskan teori relativitas menggunakan boneka kaus kaki, melainkan tren yang tampak jinak: kolam hias di halaman belakang. Tiba-tiba saja, setiap orang yang merasa dirinya seseorang (atau setidaknya ingin tetangganya berpikir demikian) harus memiliki kolam hias. Ukurannya bervariasi dari genangan seukuran mangkuk sereal hingga danau buatan mini yang cukup untuk menampung kapal selam pribadi (jika saja kapal selam pribadi adalah benda yang umum saat itu, yang untungnya tidak).
+
+Puncak kegilaan ini, atau mungkin titik nol kesadaran kolektif, terpersonifikasi dalam diri Reginald Puddleworth III. Reginald bukanlah orang jahat, hanya saja ia memiliki terlalu banyak uang, terlalu sedikit selera, dan obsesi yang tidak sehat terhadap simetri akuatik. Kolam hiasnya bukanlah sekadar kolam; itu adalah sebuah pernyataan. Pernyataan yang sebagian besar berbunyi, "Lihat saya, saya bisa menyia-nyiakan air dan listrik lebih artistik daripada Anda!" Kolamnya dilengkapi sistem pencahayaan bawah air yang disinkronkan dengan pasar saham, air mancur yang menyemprotkan air mineral impor dari pegunungan Alpen Swiss (yang ironisnya membuat ikan koinya sedikit kembung), dan fitur paling revolusioner: sistem audio yang memungkinkan setiap ikan koi memiliki nada "gelembung" khasnya sendiri, menciptakan apa yang disebut Reginald sebagai "simfoni sisik". Para kritikus menyebutnya "mimpi buruk auditori".
+
+Demam kolam hias menyebar lebih cepat daripada gosip di kantor pajak. Orang-orang mulai mengukur status sosial bukan dari ukuran rumah atau kecepatan mobil internet mereka, tetapi dari jumlah ikan koi per meter persegi kolam dan tingkat kejernihan air (yang dicapai dengan filter berteknologi nano yang menghabiskan energi setara satu kota kecil).
+
+## Efek Domino Akuatik
+
+Bagaimana mungkin obsesi pada taman air mini ini meruntuhkan sebuah peradaban yang telah berhasil menciptakan pemanggang roti yang bisa menyanyikan lagu kebangsaan dan kaus kaki yang bisa menemukan pasangannya sendiri? Jawabannya terletak pada serangkaian konsekuensi tak terduga yang menggelinding seperti bola salju—atau lebih tepatnya, seperti ikan koi yang terlalu banyak makan pelet—menuruni bukit kewarasan.
+
+Pertama, muncul "Perang Dingin Kolam". Tetangga saling berlomba membangun kolam yang lebih besar, lebih dalam, lebih berkilauan. Ini meningkat dari sekadar pamer menjadi sabotase halus: membuang pewarna makanan biru ke kolam tetangga, menyetel frekuensi ultrasonik untuk membuat ikan koi lawan stres, atau bahkan mencuri tanaman teratai langka di malam hari. Ketegangan komunal meningkat hingga pada titik di mana Departemen Pertamanan harus membentuk unit anti-terorisme akuatik.
+
+Kedua, birokrasi menggila. Pemerintah, dalam upaya untuk mengatur kegilaan ini (dan mungkin mendapat bagian dari bisnis filter air), mengeluarkan serangkaian peraturan yang begitu rumit dan kontradiktif sehingga membutuhkan tim pengacara, ahli biologi kelautan, dan filsuf untuk menafsirkannya. Ada formulir izin untuk kedalaman kolam, warna ikan, jenis batu pinggiran, bahkan tingkat kebahagiaan rata-rata plankton. Akibatnya, sebagian besar layanan publik terhenti karena semua sumber daya birokrasi dialihkan untuk mengurus "Izin Gemericik Tingkat Lanjut" atau "Sertifikasi Kelayakan Hidup Bebatuan Hias".
+
+Ketiga, krisis sumber daya. Kolam-kolam ini rakus. Mereka menghabiskan air bersih dalam jumlah astronomis di saat sumber air mulai menipis. Mereka melahap listrik untuk pompa, filter UV, lampu LED disko bawah air, dan penghangat air (karena ikan koi Reginald Puddleworth III rupanya hanya mau berenang di suhu 23,7°C persis). Jaringan listrik mulai goyah, sering terjadi pemadaman bergilir yang ironisnya hanya menyisakan rumah-rumah dengan kolam hias mewah yang menyala terang benderang berkat generator pribadi mereka.
+
+Keempat, muncul gerakan perlawanan. "Front Pembebasan Halaman Rumput" (FPHR), kelompok militan pecinta rumput gajah dan pembenci gemericik air, memulai kampanye "Bumi Kering". Aksi mereka berkisar dari yang konyol (melepas bebek karet ke kolam-kolam mewah) hingga yang benar-benar merusak (menyemen saluran air utama kota sebagai protes terhadap pemborosan air). Alih-alih menyelesaikan masalah, mereka justru menambah kekacauan.
+
+## Tinjauan Akademis Tentang Tragedi Perikanan
+
+Sebagai sejarawan yang berdedikasi, tugas saya adalah menghubungkan titik-titik ini. Jelas sekali (bagi saya, setidaknya) bahwa keruntuhan PAM bukanlah akibat perang nuklir atau alien bersin. Itu adalah akibat langsung dari efek kumulatif obsesi kolam hias. Perang Dingin Kolam mengikis kohesi sosial. Birokrasi Kolam melumpuhkan pemerintahan. Krisis Energi Kolam mematikan industri. Dan FPHR, yah, mereka hanya membuat segalanya lebih buruk dengan gaya anarkis pecinta flora.
+
+Beberapa kolega saya yang kurang tercerahkan berpendapat bahwa kolam hias hanyalah gejala dari masalah yang lebih dalam—konsumerisme yang tak terkendali, ketidaksetaraan sosial, kegagalan kepemimpinan. Omong kosong, kataku! Itu terlalu rumit dan kurang menarik. Jauh lebih elegan dan memuaskan secara naratif untuk menyalahkan ikan mas dan teratai plastik. Bukti paling kuat? Di reruntuhan kota-kota PAM, struktur yang paling utuh sering kali adalah dasar beton dari kolam-kolam hias mewah, berdiri seperti monumen bisu untuk kebodohan akuatik mereka. Artefak yang paling umum ditemukan? Filter air berteknologi tinggi dan kerangka ikan koi berukuran tidak wajar. Jika itu bukan bukti, saya tidak tahu lagi apa itu. Mungkin saya perlu minum teh herbal lagi.
+
+## Setelah Air Surut Peradaban Pun Ikut
+
+Dan begitulah PAM berakhir. Bukan dengan ledakan dahsyat, tapi dengan suara gemericik air yang perlahan-lahan menghilang saat listrik padam untuk terakhir kalinya, diikuti oleh desahan kolektif kekecewaan dari jutaan ikan koi yang dimanjakan. Kini, keturunan mereka yang selamat hidup di genangan-genangan berlumpur, bermimpi tentang masa keemasan filter UV dan pelet makanan otomatis. Manusia yang tersisa kembali ke gaya hidup yang lebih sederhana, bercocok tanam di antara reruntuhan beton kolam, menggunakan patung flamingo taman sebagai orang-orangan sawah, dan kadang-kadang menatap pantulan mereka di genangan air hujan, bertanya-tanya di mana letak kesalahannya.
+
+Mereka mungkin tidak akan pernah tahu bahwa leluhur mereka menukar peradaban canggih dengan kesempatan untuk memiliki air mancur kecil yang cantik di halaman belakang. Sebuah pelajaran sejarah yang agak lembap, bukan? Tapi setidaknya, tidak ada lagi perdebatan tentang siapa yang punya ikan koi paling gemuk. Selalu ada sisi positifnya, bahkan dalam kemerosotan total.
+
+---
+
+**Illustration:** "A post-apocalyptic landscape where crumbling brutalist buildings are overgrown with weeds, but prominently featured in the foreground is a ridiculously ornate, albeit cracked and dry, garden pond basin made of marble, with a single, fat goldfish skeleton lying at the bottom, looking accusingly upwards. In the background, a lone figure wearing rags is attempting to grow a single turnip inside a broken garden gnome."

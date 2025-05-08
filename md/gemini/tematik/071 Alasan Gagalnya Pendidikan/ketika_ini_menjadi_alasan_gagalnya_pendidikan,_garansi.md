@@ -1,0 +1,81 @@
+# Riwayat Kertas Segel Pemahaman yang Kedaluwarsa
+
+Di Kota Tepian Awan, di mana kabut pagi sering kali beraroma melati dan awan rendah kadang meneteskan teh tawar hangat, sebuah revolusi pendidikan sedang bergolak, atau lebih tepatnya, menggelembung lalu pecah seperti balon sabun yang kelebihan angin. Semua bermula dari gagasan cemerlang—atau setidaknya dianggap cemerlang oleh pencetusnya—Profesor Alibran Kembangsepatu. Profesor Kembangsepatu, seorang pria dengan kacamata setebal dasar botol kecap dan antusiasme yang mampu menggerakkan lempeng tektonik (jika saja lempeng tektonik mau mendengarkan), memperkenalkan sistem "Edu-Garansi".
+
+Sistem ini, pada intinya, sederhana sekaligus membingungkan. Setiap paket pengetahuan yang diajarkan di sekolah—mulai dari tabel perkalian hingga teori relativitas khusus versi ringkas untuk anak SD—datang dengan kartu garansi resmi, lengkap dengan hologram kedip-kedip bergambar otak tersenyum dan masa berlaku. Jika dalam kurun waktu tertentu pengetahuan tersebut "rusak" (misalnya, terlupakan), "cacat produksi" (salah dipahami), atau "tidak sesuai spesifikasi" (tidak berguna dalam kehidupan sehari-hari, seperti kapan terakhir kali Anda perlu menghitung sudut kemiringan atap tetangga menggunakan trigonometri?), siswa berhak mengajukan klaim. Klaim bisa berupa "pengembalian dana" (melupakan pelajaran tersebut sepenuhnya, diganti dengan voucher diskon untuk kantin sekolah), "perbaikan" (sesi les tambahan dengan guru yang sama lelahnya), atau "penggantian unit baru" (mendapatkan paket pengetahuan lain yang sama sekali berbeda, seringkali dipilih secara acak dari "Keranjang Pengetahuan Sisa").
+
+## ## Babak Pertama: Euforia Hologram dan Formulir Tiga Rangkap
+
+Awalnya, sistem Edu-Garansi disambut dengan meriah. Para orang tua merasa tenang, membayangkan anak-anak mereka kini memiliki jaminan kualitas atas investasi pendidikan. Para siswa, tentu saja, melihat peluang emas. Bukan untuk belajar lebih giat, tetapi untuk mengeksploitasi sistem. Di garda depan eksploitasi ini adalah seorang siswa bernama Bejo Untung Terus. Bejo bukanlah siswa terpintar, tetapi ia memiliki bakat alami dalam membaca syarat dan ketentuan—bakat yang langka dan, dalam konteks Edu-Garansi, sangat berharga.
+
+Hari pertama sistem berlaku, Bejo langsung mengajukan klaim garansi untuk pelajaran "Alfabet Bahasa Indonesia". Alasannya? "Huruf 'Q' dan 'X' jarang dipakai, Pak. Ini jelas tidak sesuai spesifikasi kegunaan sehari-hari," argumennya di depan Ibu Guru Melati Stensilan, yang wajahnya sudah menunjukkan tanda-tanda kelelahan kronis bahkan sebelum jam istirahat pertama.
+
+Ibu Melati, setelah berkonsultasi dengan buku panduan Edu-Garansi setebal direktori telepon Kota Tepian Awan, terpaksa menyetujui klaim Bejo. Sebagai "penggantian unit baru", Bejo menerima paket pengetahuan "Cara Mengupas Salak Tanpa Melukai Jari Tingkat Pemula". Pengetahuan yang, harus diakui, lebih sering ia gunakan daripada huruf 'Q'.
+
+Keberhasilan Bejo memicu gelombang klaim massal. Seorang siswi bernama Rima Riang Gembira mengembalikan pengetahuan tentang "Siklus Air" karena hujan kemarin membuatnya basah kuyup, yang ia anggap sebagai bukti "kegagalan fungsi produk". Seorang siswa lain, Dodo Diam-diam Menghanyutkan, mencoba mengklaim garansi untuk pelajaran "Sejarah Kerajaan Majapahit" dengan alasan ia tidak bisa membuktikan keberadaan Gajah Mada secara pribadi. Klaimnya ditolak, bukan karena alasannya tidak masuk akal dalam logika Edu-Garansi, tetapi karena formulir klaimnya kurang satu materai bergambar tapir tersenyum.
+
+Profesor Kembangsepatu, dalam wawancara dengan koran lokal "Suara Tepian Awan" (yang oplahnya kadang bergantung pada apakah awan sedang bermurah hati meneteskan tinta cetak atau tidak), menyatakan sistem berjalan "sesuai desain". "Ini adalah bentuk akuntabilitas tertinggi!" serunya, sambil tanpa sengaja menjatuhkan prototipe "Garansi Perasaan Kasih Sayang Orang Tua" dari sakunya. "Jika pengetahuan tidak berfungsi, harus ada jaminan! Ini mendorong para pendidik untuk memberikan 'produk' terbaik!"
+
+Namun, di ruang guru, suasananya jauh dari akuntabel. Ibu Melati Stensilan kini menghabiskan lebih banyak waktu memproses formulir klaim garansi—yang harus ditulis tangan tiga rangkap menggunakan pulpen dengan tinta warna ungu terong—daripada mengajar. Tumpukan formulir di mejanya mulai menyaingi ketinggian Gunung Klepon di kejauhan. Formulir-formulir itu berbau campuran kertas murah, keringat dingin, dan keputusasaan samar.
+
+Kepala Sekolah, Bapak Plafon Jebol (namanya didapat bukan karena metafora, tapi karena insiden nyata saat demonstrasi Edu-Garansi pertama kali), mulai menunjukkan gejala stres akut. Ia sering terlihat berbicara sendiri dengan tumpukan kertas garansi, kadang menawarinya secangkir teh tawar hangat yang menetes dari atap kantornya. "Bagaimana ini, Formulir Nomor 3047B? Klaim garansi untuk 'Konsep Waktu'? Alasannya 'terasa berjalan terlalu lambat saat pelajaran Matematika'? Logis, memang, tapi bagaimana cara memperbaikinya?" gumamnya pada selembar kertas.
+
+## ## Babak Kedua: Spesialisasi Klaim dan Pengetahuan Alternatif
+
+Seiring berjalannya waktu, fenomena baru muncul. Siswa seperti Bejo Untung Terus tidak hanya ahli dalam mengajukan klaim, tetapi mereka mulai mengembangkan spesialisasi. Bejo, misalnya, menjadi pakar dalam klaim "Ketidaksesuaian Spesifikasi Kegunaan". Ia berhasil mengembalikan pelajaran tentang fotosintesis ("Saya bukan tumbuhan, Bu."), tabel periodik unsur ("Tidak ada satupun unsur ini di jajanan kantin."), bahkan cara membaca jam analog ("HP saya digital, lebih praktis."). Pengetahuan pengganti yang ia kumpulkan termasuk "101 Cara Mengikat Tali Sepatu dengan Gaya", "Sejarah Singkat Penemuan Karet Gelang", dan "Filosofi Dasar Permainan Congklak". Secara teknis, Bejo jadi tahu banyak hal, hanya saja bukan hal-hal yang ada di kurikulum.
+
+Rima Riang Gembira, di sisi lain, menjadi ahli klaim "Kerusakan Akibat Pemakaian Normal". Ia mengembalikan pengetahuan tentang tata krama ("Tapi teman saya mendorong duluan!"), kejujuran ("Saya bohong demi kebaikan, itu berarti konsepnya rusak kan?"), dan kesabaran ("Menunggu giliran klaim garansi ini saja sudah merusak kesabaran saya!"). Penggantinya seringkali berupa pengetahuan aneh seperti "Daftar Nama-nama Awan Cumulonimbus yang Terkenal di Distrik Sebelah" atau "Teknik Meniup Peluit Menggunakan Daun Singkong".
+
+Situasi ini menciptakan generasi siswa yang memiliki portofolio pengetahuan yang sangat eksentrik. Mereka mungkin tidak tahu ibu kota provinsi mereka, tapi sangat fasih menjelaskan perbedaan antara karet gelang alami dan sintetis. Mereka kesulitan menghitung 7x8, tapi bisa menjelaskan sejarah kompleks permainan gobak sodor di tiga kecamatan berbeda.
+
+Profesor Kembangsepatu, bukannya khawatir, malah melihat ini sebagai "diversifikasi portofolio intelektual". Dalam seminar Edu-Garansi berikutnya (yang tiketnya juga dilengkapi garansi kepuasan, bisa diklaim jika peserta merasa tidak tercerahkan), ia mempresentasikan data yang menunjukkan "peningkatan drastis dalam pengetahuan spesifik non-kurikuler". Ia bahkan mengusulkan adanya "Olimpiade Pengetahuan Garansi", di mana siswa akan diuji tentang cara mengupas mangga tercepat atau teknik melipat kertas menjadi bentuk bangau yang paling aerodinamis.
+
+Salah satu detail kecil dalam sistem Edu-Garansi yang awalnya dianggap sepele adalah "Klausul Keausan Konseptual". Klausul ini menyatakan bahwa pengetahuan yang terlalu sering digunakan tanpa "perawatan" (seperti membaca ulang atau latihan soal) bisa mengalami "keausan" dan memenuhi syarat untuk klaim. Ini dimaksudkan untuk mendorong pengulangan materi. Namun, siswa menafsirkannya secara harfiah. Seorang siswa bernama Udin Udahan Ah mengklaim garansi untuk kemampuan "Bernapas". Alasannya? "Saya pakai terus-menerus, Pak. Pasti sudah aus. Saya butuh pengganti." Klaim ini, setelah perdebatan sengit di Komite Garansi Pengetahuan Esensial (yang anggotanya terdiri dari tiga guru pensiunan dan seekor kucing belang tiga bernama Belang), akhirnya ditolak dengan alasan "Bernapas bukan produk Edu-Garansi, melainkan fitur bawaan pabrik". Ini menjadi preseden penting.
+
+Di tengah kekacauan ini, ada satu item yang diperkenalkan Profesor Kembangsepatu bersamaan dengan sistem Edu-Garansi, namun jarang diperhatikan: "Penghapus Memori Edu-Delete™ Mark II". Alat ini, berbentuk seperti penghapus papan tulis biasa tapi berwarna perak mengkilap dan mengeluarkan bunyi "zwing" lembut saat digesekkan ke dahi, dirancang untuk mempercepat proses "pengembalian dana" pengetahuan. Cukup gesekkan ke dahi siswa yang klaimnya disetujui, dan zwing, pengetahuan spesifik itu lenyap dari ingatan mereka. Awalnya alat ini jarang dipakai karena proses manual (yaitu membiarkan siswa lupa secara alami) dianggap lebih organik. Namun, seiring menumpuknya klaim, Edu-Delete™ Mark II mulai digunakan lebih sering. Terlalu sering.
+
+## ## Babak Ketiga: Insiden Kembalian Pengetahuan Massal dan Klausul Terakhir
+
+Puncak dari kegilaan Edu-Garansi terjadi pada hari yang kemudian dikenal sebagai "Selasa Kelabu Pengetahuan Nihil". Hari itu, karena kesalahan sistem komputerisasi baru yang seharusnya mempermudah proses klaim (diprogram oleh keponakan Bapak Plafon Jebol yang baru belajar coding dari tutorial daring), terjadi glitch. Sistem secara otomatis menyetujui SEMUA klaim garansi yang pernah diajukan dalam enam bulan terakhir, dan secara otomatis pula mengaktifkan protokol "pengembalian dana" massal melalui jaringan Edu-Delete™ Nirkabel (sebuah inovasi terbaru Profesor Kembangsepatu yang melibatkan menara pemancar sinyal di atas sekolah).
+
+Dalam sekejap, ZWING kolektif terdengar di seluruh Kota Tepian Awan. Siswa-siswa yang sedang belajar, bermain, bahkan tidur siang, tiba-tiba merasakan sensasi ringan di kepala mereka. Bejo Untung Terus, yang sedang asyik mempraktikkan "Teknik Melipat Serbet Menjadi Bentuk Angsa" (pengetahuan pengganti terbaru), tiba-tiba lupa cara melipat serbet. Ia juga lupa 101 cara mengikat tali sepatu, sejarah karet gelang, dan filosofi congklak. Yang lebih parah, ia juga lupa cara membaca formulir klaim garansi.
+
+Rima Riang Gembira lupa nama-nama awan dan teknik meniup peluit daun singkong. Tapi dia juga lupa konsep tata krama, kejujuran, dan kesabaran yang pernah ia kembalikan. Dodo Diam-diam Menghanyutkan, yang belum berhasil mengembalikan pengetahuan apa pun, tetap sama.
+
+Kekacauan total melanda. Siswa-siswa kehilangan sebagian besar pengetahuan mereka, baik yang kurikuler maupun yang non-kurikuler hasil klaim garansi. Mereka kembali ke kondisi nyaris seperti papan tulis bersih, tapi papan tulis yang sedikit bingung dan punya kecenderungan aneh untuk mencoba mengupas salak dengan cara yang salah.
+
+Para guru, yang juga terkena efek glitch (karena sistem secara keliru menganggap "pengetahuan tentang cara mengajar" juga produk Edu-Garansi), mendadak lupa cara menerangkan pelajaran. Ibu Melati Stensilan menatap kosong ke arah tumpukan formulir klaim, tidak lagi mengenali fungsinya. Bapak Plafon Jebol berhenti berbicara dengan kertas dan mulai mencoba menyeduh teh menggunakan dokumen garansi.
+
+Profesor Alibran Kembangsepatu, yang kebetulan sedang berada di luar jangkauan sinyal Edu-Delete™ Nirkabel (karena sedang mencari inspirasi di gua bawah tanah tempat tumbuhnya lumut berpendar), kembali ke kota dan mendapati pemandangan sureal. Sekolah yang hening, siswa yang menatap kosong, guru yang mencoba menggunakan kapur sebagai alat musik tiup.
+
+Panik, Profesor Kembangsepatu menyadari kesalahannya. Atau lebih tepatnya, ia menyadari bahwa sistemnya mengalami "cacat produksi skala masif". Ia teringat satu hal, sebuah klausul terakhir yang ia masukkan ke dalam sistem Edu-Garansi sebagai fitur keamanan darurat, terinspirasi dari garansi elektronik pada umumnya. Klausul ini tertulis di bagian paling bawah kartu garansi pertama yang pernah ia cetak, dengan huruf super kecil: "Garansi batal jika produk digunakan untuk tujuan selain yang dimaksudkan, atau jika pengguna menyanyikan Lagu Mars Edu-Garansi sambil berdiri dengan satu kaki menghadap utara saat bulan purnama."
+
+Itu dia! Satu-satunya harapan! Masalahnya, tidak ada yang ingat Lagu Mars Edu-Garansi. Lagu itu hanya dimainkan sekali saat peluncuran sistem, dan dianggap terlalu sumbang untuk diputar ulang. Profesor Kembangsepatu sendiri hanya ingat nadanya samar-samar, liriknya ia lupa total. Dan sialnya, sekarang bukan bulan purnama.
+
+## ## Babak Keempat: Harmoni Sumbang di Bawah Awan Teh Tawar
+
+Dalam keputusasaan, Profesor Kembangsepatu mengumpulkan sisa-sisa kesadarannya dan berlari ke ruang arsip sekolah (yang secara ajaib tidak terpengaruh sinyal karena dilapisi aluminium foil bekas bungkus nasi uduk). Di sana, di antara tumpukan rapor lama dan piala lomba tarik tambang yang sudah berkarat, ia menemukan satu-satunya rekaman kaset Lagu Mars Edu-Garansi.
+
+Ia membawa pemutar kaset tua ke tengah lapangan sekolah. Mengabaikan fakta bahwa bukan bulan purnama dan ia tidak tahu arah utara yang pasti (kompasnya adalah salah satu item yang pengetahuannya ia klaim garansikan sendiri karena "jarumnya selalu menunjuk ke arah yang sama, membosankan"), ia menekan tombol 'play'.
+
+Suara cempreng dan sumbang dari paduan suara guru yang dipaksa menyanyi memenuhi udara:  
+"Edu-Garansi, jaminan cerdas! (Cerdas!)  
+Otak encer, nilai pun puas! (Puas?)  
+Kalau lupa, janganlah resah! (Resah?)  
+Tukar tambah, masalah pun musnah! (Musnah!)  
+Garansi kami, tiada duanya! (Benarkah?)  
+Belajar kini, sungguh ceria...? (Tanda tanya)"
+
+Liriknya terdengar lebih seperti pertanyaan daripada pernyataan. Ajaibnya, atau mungkin karena logika absurd Kota Tepian Awan memang begitu, sesuatu terjadi. Tidak ada zwing pemulihan. Tidak ada pengetahuan yang kembali. Namun, perlahan, kabut kebingungan di mata para siswa dan guru mulai sedikit menipis. Mereka masih tidak ingat banyak hal, tetapi secercah kesadaran kembali. Kesadaran bahwa ada sesuatu yang salah dengan sistem garansi ini.
+
+Bejo Untung Terus menatap tangannya, lalu mencoba mengikat tali sepatunya. Gagal total. Tapi ia tidak lagi merasa perlu mencari formulir klaim. Ia hanya merasa... perlu belajar lagi cara mengikat tali sepatu. Ibu Melati Stensilan melihat tumpukan formulir dan merasakan dorongan aneh untuk membakarnya dan menari-nari di atas abunya. Bapak Plafon Jebol berhenti mencoba menyeduh teh dengan kertas.
+
+Profesor Kembangsepatu mematikan kaset. Sistem Edu-Garansi tidak batal total, tapi efeknya seolah ternetralisir oleh absurditas lagu marsnya sendiri. Kota Tepian Awan tidak kembali normal—kata 'normal' memang tidak pernah cocok untuk kota itu—tapi mereka mencapai semacam keseimbangan baru.
+
+Pendidikan dimulai lagi dari nol, atau mungkin dari minus satu. Kartu-kartu garansi masih ada, berserakan di mana-mana seperti confetti setelah pesta yang gagal. Tapi tidak ada yang peduli lagi untuk mengklaimnya. Mereka terlalu sibuk mencoba mengingat kembali hal-hal mendasar, seperti bagaimana cara kerja gravitasi (yang ternyata masih membuat orang tersandung) atau mengapa huruf 'Q' dan 'X' tetap ada meskipun jarang dipakai.
+
+Profesor Kembangsepatu tidak diadili. Ia hanya diberi tugas baru: merancang sistem garansi untuk kebahagiaan warga kota. Proyek itu, tentu saja, menemui masalahnya sendiri, tapi itu cerita untuk hari lain, mungkin saat awan meneteskan kopi susu. Pendidikan di Kota Tepian Awan mungkin gagal total karena Edu-Garansi, tapi setidaknya mereka semua kini ahli dalam satu hal: menyadari betapa absurdnya mencoba memberi garansi pada sesuatu yang seharusnya tumbuh, bukan dirakit.
+
+---
+
+**Illustration:** "A surreal scene in the city of Kota Tepian Awan, low fluffy clouds dripping lukewarm tea onto a schoolyard. In the center, Professor Alibran Kembangsepatu, wearing thick glasses, frantically plays a clunky old cassette player. Around him, students and teachers stand dazed, looking confusedly at warranty cards scattered like confetti. One student (Bejo) struggles to tie his shoelaces, another teacher (Ibu Melati) stares blankly at a huge pile of forms, and the principal (Bapak Plafon Jebol) looks thoughtfully at a dripping warranty card as if considering brewing it. A faint, silvery shimmer emanates from a nearby antenna tower labeled 'Edu-Delete™ Nirkabel'."

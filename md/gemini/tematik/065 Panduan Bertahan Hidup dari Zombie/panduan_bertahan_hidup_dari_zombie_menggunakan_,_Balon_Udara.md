@@ -1,0 +1,41 @@
+# Kiat Mengapung di Tengah Kegilaan Menggerogoti
+
+## Sebuah Pagi yang Agak Kurang Produktif
+
+Barnaby Buttercup, seorang pustakawan yang dedikasinya pada sistem klasifikasi Dewey hanya dilampaui oleh kecintaannya pada teh chamomile yang diseduh dengan benar, sedang menghadapi krisis eksistensial skala mikro. Seseorang—entah siapa, tapi Barnaby punya daftar tersangka yang mencurigakan, termasuk petugas kebersihan paruh waktu yang bersiul sumbang—telah meletakkan Sejarah Singkat Pembuatan Keju Cheddar di bagian Fiksi Ilmiah. Ini adalah pelanggaran protokol yang begitu mendasar, begitu biadab, sehingga Barnaby merasa perlu duduk sejenak, memijat pelipisnya, dan mempertimbangkan kembali pilihan karirnya.
+
+Saat itulah keributan dimulai. Bukan keributan biasa seperti jatuhnya troli buku atau perdebatan sengit tentang kelayakan novel vampir remaja, melainkan jenis keributan yang melibatkan banyak erangan, suara seret kaki yang tidak ritmis, dan sesekali bunyi kaca pecah diikuti oleh teriakan yang nadanya lebih menunjukkan kepanikan terminal daripada kemarahan biasa.
+
+"Gangguan lagi," gumam Barnaby, mengira itu hanyalah demonstrasi menentang denda keterlambatan buku yang baru dinaikkan lima ratus perak. Namun, ketika jendela perpustakaan pecah dan sesosok individu dengan tatapan kosong serta selera mode yang dipertanyakan mencoba merangkak masuk sambil mengeluarkan suara mirip blender rusak, Barnaby mulai curiga bahwa ini mungkin lebih serius daripada sekadar protes soal denda. Fenomena yang kemudian dikenal sebagai "Kegemaran Menggerogoti Massal" telah resmi dimulai, tepat saat Barnaby baru saja menemukan letak Sejarah Singkat Pembuatan Keju Cheddar yang benar. Prioritas, tentu saja.
+
+## Solusi Aeronautika yang Kurang Praktis
+
+Melarikan diri melalui pintu depan tampak tidak bijaksana, mengingat kerumunan "Individu Bermasalah Motorik" (begitu Barnaby menyebut mereka dalam benaknya, merasa istilah "zombie" agak terlalu melodramatis dan kurang deskriptif secara klinis) yang kini memenuhi jalanan seperti penonton konser gratis yang sangat antusias namun kurang koordinasi. Pintu belakang? Terhalang oleh tumpukan majalah National Geographic dari tahun 1978 yang belum sempat disortir.
+
+Di tengah keputusasaan yang mulai merayap seperti jamur di buku langka yang lembap, Barnaby teringat sesuatu. Sesuatu yang besar, berwarna-warni, dan sangat tidak praktis yang tersimpan di gudang arsip perpustakaan yang luasnya tidak masuk akal. Peninggalan dari Paman Bartholomew, seorang petualang eksentrik yang percaya bahwa cara terbaik bepergian adalah dengan memanaskan udara dalam kantong kain raksasa. Ya, sebuah balon udara. Lengkap dengan keranjang anyaman rotan dan pembakar propana yang tampak mengintimidasi. Mengapa benda itu ada di perpustakaan? Pertanyaan itu kalah penting dibandingkan fakta bahwa benda itu ada.
+
+Proses mengeluarkan dan mengembangkan balon di halaman belakang perpustakaan, di antara petak bunga mawar yang kini diinjak-injak oleh para Individu Bermasalah Motorik, adalah sebuah opera komedi kesalahan. Suara menderu dari pembakar propana menarik perhatian lebih banyak "penggemar" yang tidak diundang, yang mendekat dengan kecepatan siput yang sangat lapar. Barnaby, lebih fokus pada instruksi manual berbahasa Swedia yang membingungkan (Paman Bartholomew memang punya selera humor aneh), hanya sesekali mengusir mereka dengan sapu ijuk sambil bergumam, "Permisi, sedikit ruang, kalau tidak keberatan." Ia lebih khawatir soal potensi kerusakan pada kain balon daripada kemungkinan digerogoti.
+
+## Perspektif yang Lebih Tinggi, Masalah yang Sama
+
+Dengan sentakan yang kurang anggun dan nyaris membakar ujung jas tweed favoritnya, keranjang rotan itu terangkat dari tanah. Perpustakaan menyusut di bawah, begitu pula kerumunan yang kini tampak seperti kumpulan titik-titik lesu yang menggapai-gapai tanpa tujuan. Barnaby menghela napas lega, lalu segera menyadari masalah baru: ia kini terjebak dalam keranjang anyaman beberapa ratus meter di udara, bergerak ke arah mana pun angin membawanya, dengan persediaan terbatas berupa setengah bungkus biskuit jahe dan buku Teknik Anyaman Rotan Tingkat Lanjut yang ia selamatkan karena salah ditaruh di rak Biografi.
+
+Navigasi adalah konsep yang relatif bagi pilot balon udara pemula di tengah kiamat. Angin, tampaknya, tidak peduli dengan rencana Barnaby untuk mencari tempat pendaratan yang aman dan memiliki persediaan teh chamomile yang memadai. Balon itu melayang tanpa tujuan di atas kota yang porak-poranda, memberikan Barnaby pemandangan panorama kehancuran yang anehnya tenang dari ketinggian. Ia mencatat dalam buku catatan kecilnya: "Observasi: Koordinasi Individu Bermasalah Motorik sangat buruk. Tidak efisien. Mungkin perlu seminar manajemen waktu."
+
+Kelaparan mulai melanda. Biskuit jahe tidak akan bertahan selamanya. Barnaby mencoba melakukan manuver berani: menurunkan balon cukup rendah di atas atap sebuah supermarket untuk mencoba mengambil persediaan menggunakan pengait buku perpustakaan yang diikat pada tali panjang. Hasilnya? Ia berhasil mengait sekaleng makanan kucing rasa tuna, sebuah maneken lengan wanita, dan topi sombrero yang entah bagaimana tersangkut di antena parabola. Bukan hasil yang diharapkan.
+
+## Pertemuan di Ketinggian dan Filosofi Wicker
+
+Sesekali, Barnaby melihat upaya bertahan hidup lainnya dari ketinggian. Seorang pria mencoba menggiring sekawanan angsa melintasi sungai dengan rakit darurat terbuat dari botol plastik. Sekelompok orang terlihat membangun benteng pertahanan di pabrik kasur pegas, yang secara strategis tampak meragukan. Barnaby melambai sopan dari keranjangnya, merasa ada semacam solidaritas absurd di antara mereka yang mencoba bertahan hidup dengan cara-cara yang jelas-jelas tidak praktis.
+
+Sebuah momen menegangkan terjadi ketika angin tiba-tiba mati dan balon mulai turun perlahan menuju puncak gedung pencakar langit yang dipenuhi Individu Bermasalah Motorik yang tampak sangat tertarik pada keranjang anyaman besar yang mendekat. Kepanikan hampir menguasai Barnaby, tetapi kemudian matanya tertuju pada buku Teknik Anyaman Rotan Tingkat Lanjut. Dengan konsentrasi penuh, ia mulai mempelajari diagram pola anyaman silang ganda, bukan untuk memperbaiki apa pun, tetapi karena fokus pada kerumitan anyaman rotan terasa jauh lebih menenangkan daripada memikirkan nasibnya yang mungkin segera melibatkan banyak gigi dan sedikit percakapan. Anehnya, angin kembali bertiup tepat saat ia berhasil memahami perbedaan antara lilitan tunggal dan ganda, mendorong balon menjauh dari bahaya. Mungkin ada kekuatan kosmik dalam kerajinan tangan, pikirnya.
+
+## Menuju Cakrawala (dan Kehabisan Propana)
+
+Hari berganti minggu, atau mungkin baru beberapa hari, Barnaby kehilangan hitungan. Propana menipis. Persediaannya kini terdiri dari sekaleng makanan kucing tuna (yang mulai terlihat menggoda), maneken lengan (berguna sebagai teman bicara imajiner), topi sombrero (memberikan sedikit keteduhan), dan buku anyaman rotan. Ia melayang di atas lanskap yang sunyi, hanya ditemani suara angin dan sesekali erangan samar dari bawah.
+
+Saat matahari terbenam mewarnai langit dengan nuansa oranye dan ungu yang spektakuler, Barnaby mengeluarkan buku anyamannya. Mungkin, pikirnya, ia bisa membuat rak kecil dari beberapa helai rotan longgar di keranjang untuk menempatkan kaleng makanan kucing itu. Bukan karena perlu, tentu saja, tapi karena dalam menghadapi akhir peradaban, memiliki rak anyaman yang rapi terasa seperti sebuah pencapaian kecil yang signifikan. Dunia mungkin akan berakhir, tapi setidaknya, kaleng makanan kucingnya akan tertata dengan baik. Angin membawanya perlahan menuju cakrawala yang tidak pasti, sebuah titik kecil berwarna-warni di langit yang luas, membawa seorang pustakawan yang terlalu sopan dan pengetahuan mendalam tentang anyaman rotan.
+
+---
+
+**Illustration:** "A whimsical, slightly panicked librarian wearing a tweed jacket and a sombrero, peering down nervously from a brightly colored hot air balloon basket drifting low over a chaotic cityscape filled with comically clumsy zombies reaching up futilely. The librarian is attempting to snag a can of beans from a rooftop using a long rope with a book hook attached, but has instead caught a garden gnome."

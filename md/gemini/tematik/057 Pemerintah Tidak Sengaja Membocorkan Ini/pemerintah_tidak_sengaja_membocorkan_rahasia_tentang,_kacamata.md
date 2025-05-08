@@ -1,0 +1,39 @@
+# Aksesoris Pengatur Ketenangan Nasional
+
+## Sebuah Kebocoran yang Sangat Biasa Saja
+
+Insiden ini tidak dimulai dengan sirene meraung atau agen rahasia berkejar-kejaran di atap gedung. Tidak sama sekali. Insiden ini dimulai dengan Agnes Perwita, seorang staf junior di Sub-Direktorat Publikasi Kerajinan Tangan dan Dokumentasi Minor, Kementerian Urusan Sehari-hari (sering disingkat KUSut oleh para pegawainya yang memang tampak kusut), yang sedang berusaha mengunggah pola rajutan terbaru untuk "Syal Patriotik Model 7C". Komputernya, sebuah mesin yang tampaknya ditenagai oleh uap dan harapan palsu, sedang mengalami hari yang buruk. Setelah serangkaian klik yang penuh frustrasi dan gumaman tentang konspirasi teknologi, Agnes secara tidak sengaja mengunggah dokumen berlabel "Protokol Spektakel – Revisi Final – JANGAN Disebarluaskan – Serius!".
+
+Dokumen ini, alih-alih berisi instruksi merajut benang akrilik menjadi sesuatu yang menyerupai bendera kecil, ternyata berisi rincian lengkap tentang fungsi sejati kacamata. Bukan, bukan fungsi yang Anda pikirkan. Fungsi koreksi penglihatan, menurut dokumen setebal 84 halaman (lengkap dengan diagram yang membingungkan dan catatan kaki yang lebih panjang dari teks utamanya), hanyalah efek samping yang "cukup berhasil" dan "secara kebetulan menguntungkan secara komersial". Fungsi utamanya, yang dikembangkan sejak era Perang Dingin Jilid Dua (sebuah periode sejarah yang keberadaannya juga baru terungkap melalui catatan kaki nomor 237), adalah sebagai peredam emosi skala mikro.
+
+Ya, kacamata, benda yang bertengger di hidung jutaan orang, ternyata dirancang secara diam-diam oleh sebuah komite antar-kementerian yang sangat rahasia (Komite Harmonisasi Emosi Nasional dan Pengadaan Bingkai Ekonomis, atau KHENAPBE) untuk membuat pemakainya sedikit lebih… datar. Tidak terlalu sedih, tidak terlalu marah, tidak terlalu gembira, hanya… cukup. Cukup tenang untuk mengantre di bank tanpa mengeluh, cukup pasrah untuk menerima kenaikan harga bawang tanpa protes berarti, dan cukup netral untuk menonton debat politik tanpa merasa ingin melempar sepatu ke televisi.
+
+## Reaksi Publik yang Mengecewakan (Secara Statistik)
+
+Dokumen rahasia itu tergeletak di sudut terpencil situs web KUSut selama tiga minggu penuh, di antara pola rajutan taplak meja dan panduan membuat bunga dari sedotan bekas. Hanya satu orang yang mengunduhnya: seorang pensiunan bernama Pak Sobirin, yang mengira itu adalah pola baru untuk membuat penutup teko teh yang sangat kompleks. Ia mencetaknya, mengerutkan kening pada diagram sirkuit mikro alih-alih tusuk rantai, lalu menggunakannya sebagai alas tatakan gelas.
+
+Kebocoran sesungguhnya baru terjadi ketika seorang blogger spesialis teori konspirasi yang juga penggemar rajutan (kombinasi demografis yang ternyata tidak sekecil yang diperkirakan) menemukannya saat mencari inspirasi untuk rompi kucing. Dalam beberapa jam, "Spectaclegate", begitu julukan yang diberikan oleh netizen yang kreatif namun kurang orisinal, menjadi topik hangat… di beberapa forum online yang sangat spesifik.
+
+Reaksi publik secara umum bisa diringkas sebagai kebingungan ringan yang diikuti oleh ketidakpedulian massal. Beberapa orang mencoba melepas kacamata mereka untuk "merasakan emosi yang sesungguhnya", namun segera memakainya kembali karena dunia tampak kabur dan mereka jadi pusing. Yang lain menganggapnya sebagai berita bohong yang dirancang untuk mengalihkan perhatian dari isu yang lebih penting, seperti skandal terbaru tentang maskot pariwisata nasional yang mirip alien depresi.
+
+Pemerintah, melalui juru bicara KUSut yang tampak sama datarnya dengan efek yang dituduhkan pada kacamata, mengeluarkan bantahan resmi. Bantahan itu begitu penuh dengan jargon birokrasi dan kalimat pasif yang berbelit-belit sehingga secara tidak sengaja justru meyakinkan sebagian kecil orang yang tadinya ragu bahwa dokumen itu asli. "Pemerintah menyangkal adanya upaya sistematis terstruktur untuk melakukan modulasi afektif melalui perangkat optik yang beredar di pasaran bebas," demikian bunyi salah satu kalimat dalam siaran pers sepanjang lima halaman itu, yang membuat lebih banyak orang tertidur daripada tercerahkan.
+
+## Seorang Pria dan Kacamatanya
+
+Di tengah semua ini, hiduplah Budi Santoso, seorang akuntan di sebuah perusahaan yang memproduksi penjepit kertas. Budi adalah definisi berjalan dari kata "biasa-biasa saja". Hidupnya teratur, makan siangnya selalu nasi kotak yang sama setiap hari Selasa, dan puncaknya adalah ketika ia berhasil menyeimbangkan neraca keuangan di akhir bulan. Budi telah memakai kacamata berbingkai tebal sejak usia tujuh tahun.
+
+Ketika berita Spectaclegate sampai ke telinganya melalui obrolan di kantin kantor, Budi hanya mengangkat bahu. "Ah, masa? Saya pakai kacamata supaya bisa lihat angka-angka ini," katanya sambil menunjuk tumpukan kertas di mejanya.
+
+Namun, malam itu, saat menonton berita tentang kenaikan tarif parkir yang keterlaluan, Budi iseng melepas kacamatanya. Dunia menjadi buram, tetapi sesuatu yang aneh terjadi. Ia merasakan gelombang kemarahan yang tidak biasa. Ia ingin berteriak pada televisi. Ia ingin menulis surat protes yang sangat pedas. Ia bahkan sempat berpikir untuk mengorganisir demonstrasi kecil-kecilan di depan kantor pengelola parkir. Perasaan itu begitu kuat, begitu… hidup.
+
+Lalu kepalanya mulai pusing. Ia meraba-raba mencari kacamatanya di meja samping. Begitu benda itu kembali bertengger di hidungnya, dunia kembali fokus, dan gelombang kemarahan itu surut menjadi gerutuan ringan. "Hmm, mahal juga ya parkir sekarang," gumamnya, lalu mengganti saluran ke acara kuis yang menebak harga perabot rumah tangga. Rasa nyaman yang hampa kembali menyelimutinya. Ia merasa lebih baik. Atau setidaknya, ia merasa tidak lebih buruk, yang bagi Budi sudah cukup baik.
+
+## Dampak yang Tidak Terlalu Berdampak
+
+Beberapa minggu setelah Spectaclegate, kehebohan mereda. Industri kacamata melaporkan penurunan penjualan sebesar 0.02% (yang kemudian direvisi menjadi kenaikan 0.01% karena orang-orang panik membeli "kacamata cadangan non-pemerintah" yang sebenarnya tidak ada). Profesor Emir Hamzah, seorang akademisi dari universitas swasta kecil yang selama bertahun-tahun menerbitkan makalah tentang "Potensi Manipulasi Psiko-Optik dalam Perangkat Bantu Visual Komersial" dan selalu diabaikan, mencoba mengadakan konferensi pers. Hanya dihadiri oleh tiga wartawan magang yang salah alamat dan seekor kucing liar yang tertarik pada bau sandwich tuna di tasnya.
+
+Pada akhirnya, rahasia besar pemerintah tentang kacamata ternyata tidak lebih dari sekadar catatan kaki dalam sejarah keanehan nasional. Orang-orang terlalu sibuk dengan kehidupan mereka, dengan cicilan rumah, tagihan listrik, dan mencari tahu mengapa sinetron favorit mereka tiba-tiba mengubah alur ceritanya secara drastis. Kacamata tetaplah kacamata: alat untuk melihat lebih jelas, atau setidaknya, alat untuk membuat dunia terasa sedikit lebih mudah ditangani, satu hari datar pada satu waktu. Dan di suatu tempat di KUSut, Agnes Perwita akhirnya menemukan stapler-nya yang hilang, sebuah kemenangan kecil yang terasa jauh lebih signifikan daripada kebocoran rahasia negara mana pun.
+
+---
+
+**Illustration:** "A chaotic government office scene in the style of a whimsical cartoon. A bewildered civil servant named Agnes, wearing thick glasses herself, accidentally uploads a top-secret document titled 'Spectacle Protocol' instead of a knitting pattern onto an ancient computer. Scattered around her desk are balls of yarn, knitting needles, rubber chickens, and mugs saying 'World's Okayest Bureaucrat'. In the background, other bored officials are playing solitaire or watering plastic plants. The secret document itself shows bizarre diagrams of glasses emitting calming, wavy lines towards a blissfully unaware stick figure."

@@ -1,0 +1,43 @@
+# Balada Emas Bersisik Nasional
+
+## Ketika Pemerintah Memutuskan Ikan Itu Penting
+
+Di negara yang terkenal karena kemampuannya menghasilkan birokrasi lebih cepat daripada kelinci berkembang biak, muncullah sebuah inisiatif yang bahkan menurut standar lokal pun terasa agak... licin. Inilah Undian Ikan Mas Nasional, atau UIMAN, sebuah program pemerintah yang dirancang dengan tujuan mulia yang samar-samar, melibatkan probabilitas acak, dan, yang paling penting, seekor ikan mas. Bukan sembarang ikan mas, tentu saja. Ini adalah Ikan Mas Kencana Pilihan Pemerintah (IMKPP), spesimen yang konon dipilih melalui serangkaian tes ketat yang melibatkan tes kepribadian ikan, analisis kilau sisik, dan kemampuan berenang dalam pola geometris yang memuaskan secara estetika.
+
+Program ini dikelola oleh Direktorat Jenderal Lotere Hewan Peliharaan dan Peluang Akuatik (DJLHPA), sebuah lembaga yang keberadaannya saja sudah cukup untuk membuat auditor paling teliti sekalipun mengernyitkan dahi dan memutuskan untuk minum teh lebih awal. DJLHPA beroperasi dari gedung beton tanpa jendela yang tampaknya dirancang khusus untuk menekan segala bentuk kegembiraan spontan. Di dalamnya, pegawai negeri sipil yang lelah bergerak lamban di bawah cahaya lampu neon yang berkedip-kedip, memproses formulir UIMAN rangkap lima (warna pink untuk pemohon, kuning untuk arsip departemen, biru untuk sub-komite verifikasi akuatik, hijau untuk divisi keberuntungan acak, dan putih gading yang misterius yang tidak ada yang tahu untuk apa).
+
+## Algernon Fipple dan Kebutuhan yang Mendesak Akan Seekor Ikan
+
+Di tengah hiruk-pikuk administratif ini, hiduplah seorang pria bernama Algernon Fipple. Algernon adalah tipe pria yang bisa menghabiskan dua puluh menit di supermarket hanya untuk memutuskan antara dua merek biskuit yang hampir identik. Hidupnya adalah kanvas beige yang monoton, kecuali satu obsesi aneh yang membara: ia harus memenangkan UIMAN.
+
+Ini bukan soal ketenaran atau potensi nilai jual kembali si ikan (yang, menurut peraturan DJLHPA Pasal 11 Ayat 3b, secara tegas dilarang dan dapat dihukum dengan keharusan mengisi formulir tambahan). Tidak, kebutuhan Algernon jauh lebih spesifik dan, terus terang, lebih aneh. Algernon adalah seorang penemu amatir, dan proyek terbarunya adalah "Harmonisator Teh Domestik Otomatis" – sebuah mesin rumit dari kuningan, tabung kaca, dan roda gigi yang dirancang untuk menyeduh secangkir teh yang sempurna secara konsisten, disesuaikan dengan medan bio-listrik penggunanya. Masalahnya, komponen krusial terakhir, sebuah resonator frekuensi rendah yang sangat sensitif, hanya bisa dikalibrasi dengan benar oleh getaran tenang yang dipancarkan oleh ikan mas dari garis keturunan Kencana Pilihan Pemerintah. Jangan tanya kenapa. Algernon sendiri tidak yakin; ia hanya mengikuti diagram samar yang ditemukannya tertempel di bagian bawah kotak sereal bekas.
+
+Mendapatkan tiket UIMAN adalah sebuah cobaan tersendiri. Algernon harus menyediakan bukti tempat tinggal selama lima tahun terakhir, sertifikat kesehatan ikan peliharaan hipotetis (meskipun ia tidak punya ikan), dan esai 500 kata tentang "Mengapa Saya Layak Menjadi Penjaga Sisik Emas Kebanggaan Nasional". Ia menghabiskan tiga hari hanya untuk memilih jenis font esainya. Akhirnya, dengan tiket tergenggam erat di tangannya yang sedikit berkeringat, Algernon bergabung dengan jutaan warga lainnya dalam penantian yang menegangkan.
+
+## Teori Konspirasi dan Birokrat yang Bosan
+
+Tentu saja, tidak ada program pemerintah yang lengkap tanpa munculnya teori konspirasi. Quentin Quibble, seorang pria yang melihat pola tersembunyi dalam formasi awan dan jadwal bus kota, adalah suara terdepan dalam hal ini. Menurut Quentin, UIMAN adalah kedok. Ikan Mas Kencana Pilihan Pemerintah sebenarnya adalah wadah untuk kecerdasan buatan super canggih yang diam-diam mengendalikan pasar saham. Atau mungkin itu adalah alat komunikasi alien. Atau, teorinya yang paling populer minggu ini, sisik ikan itu dilapisi dengan agen penenang massal yang dilepaskan ke pasokan air melalui sistem filtrasi akuarium standar.
+
+Sementara Quentin menyebarkan pamflet buatannya sendiri ("Bangun! Ikan Mas Mengawasimu!"), pegawai di DJLHPA, seperti Ms. Periwinkle Clackett, melanjutkan pekerjaan mereka dengan efisiensi yang membosankan. Ms. Clackett telah bekerja di DJLHPA sejak awal berdirinya ("Hari yang suram," gumamnya suatu kali kepada pot kaktus di mejanya) dan telah melihat semuanya. Kegembiraan para pemenang, keputusasaan yang kalah, argumen sengit tentang ukuran kerikil akuarium yang benar – semuanya hanyalah kebisingan latar belakang dalam simfoni absurditas birokrasi. Baginya, IMKPP hanyalah item inventaris lain, seperti stapler atau map arsip, hanya saja yang ini perlu diberi makan sesekali.
+
+## Hari Pengundian yang Penuh Gelembung
+
+Hari pengundian tiba, disiarkan langsung di televisi nasional dengan kemegahan yang biasanya disediakan untuk pernikahan kerajaan atau final kompetisi menyanyi antar-departemen pemerintah. Prosesnya melibatkan mesin pengocok bola raksasa yang diisi bukan dengan bola bernomor, melainkan dengan pelet makanan ikan berwarna-warni. Sebuah lengan robotik yang canggung akan mengambil satu pelet secara acak, warnanya sesuai dengan nomor tiket pemenang. Itu adalah sistem yang rumit, mahal, dan tampaknya dirancang oleh seseorang yang memiliki terlalu banyak waktu luang dan akses tak terbatas ke anggaran pengadaan peralatan aneh.
+
+Setelah serangkaian pidato panjang yang membosankan dari pejabat DJLHPA tentang pentingnya tanggung jawab kepemilikan ikan, lengan robotik itu beraksi. Dengan serangkaian bunyi klik dan desis hidrolik, ia masuk ke dalam tabung pelet, berputar-putar sejenak seolah sedang mempertimbangkan pilihan makan malamnya, dan akhirnya muncul membawa satu pelet berwarna jingga terang.
+
+Di ruang tamunya yang sempit, Algernon Fipple menahan napas. Tiketnya... berwarna jingga terang. Jantungnya berdebar kencang, hampir mengganggu kalibrasi prototipe Harmonisator Teh miliknya di sudut ruangan. Dia telah menang. Dia akan mendapatkan ikannya.
+
+## Realitas Pasca-Kemenangan dan Keju yang Sempurna
+
+Mengambil hadiahnya ternyata lebih anti-klimaks daripada proses mendapatkannya. Algernon harus mengisi lebih banyak formulir ("Formulir Penerimaan Tanggung Jawab Akuatik," "Deklarasi Non-Komersialisasi Sisik," dll.), mendengarkan ceramah satu jam dari Ms. Clackett tentang jadwal makan ikan yang benar (disampaikan dengan nada monoton yang bisa membuat batu tertidur), dan akhirnya diberikan sebuah kantong plastik berisi air dan seekor ikan mas yang tampak biasa saja. Ikan itu, yang secara resmi bernama Spesimen 734 tetapi segera dinamai Algernon sebagai "Horatio", menatapnya dengan ekspresi ikan mas yang universal: campuran antara kebingungan ringan dan ketidaktertarikan total pada alam semesta.
+
+Quentin Quibble segera menyatakan bahwa Horatio yang diterima Algernon adalah tiruan, ikan asli telah dibawa ke fasilitas bawah tanah rahasia. Tapi Algernon tidak peduli. Dia membawa Horatio pulang, dengan hati-hati menempatkannya di akuarium kecil tepat di sebelah Harmonisator Teh Domestik Otomatisnya.
+
+Dan keajaiban terjadi. Begitu Horatio mulai berenang dengan gerakan malasnya yang khas, mesin itu berdengung hidup. Lampu-lampu kecil berkedip dalam urutan yang harmonis, roda gigi berputar dengan presisi yang memuaskan, dan dari cerat kecilnya, meneteslah secangkir teh Earl Grey yang sempurna – suhu, kekuatan, dan aroma yang tepat, seolah-olah diseduh oleh malaikat pencinta teh. Algernon menyesapnya. Itu adalah teh terbaik yang pernah ia rasakan.
+
+Rupanya, diagram di kotak sereal itu benar. Bangsa ini, tanpa menyadarinya, kini memiliki pasokan teh yang berpotensi sempurna secara konsisten, semua berkat lotere pemerintah yang absurd, seorang pria pemalu dengan mesin aneh, dan seekor ikan mas yang tidak tahu apa-apa bernama Horatio, yang terus berenang dalam lingkaran kecil, sama sekali tidak menyadari peran pentingnya dalam infrastruktur minuman panas nasional. Ms. Clackett, di kantornya yang suram, mencap formulir terakhir Algernon dengan bunyi "KLAK!" yang tegas, lalu kembali menatap pot kaktusnya, bertanya-tanya apakah sudah waktunya makan siang.
+
+---
+
+**Illustration:** "A slightly frazzled man, Algernon Fipple, nervously adjusting a ridiculously complex brass and glass tea-making machine. Next to the machine is a small, standard fish tank containing a single, bored-looking goldfish named Horatio. In the background, a stern-looking bureaucrat, Ms. Periwinkle Clackett, is visible through an office window, stamping forms with utter indifference. The overall style is whimsical, slightly cluttered, and absurd."

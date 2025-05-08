@@ -1,0 +1,43 @@
+# Rekatan Abadi Menuju Antah Berantah
+
+## Permulaan yang Melekat
+
+Semua bermula, sebagaimana kebanyakan malapetaka berskala peradaban, bukan dengan dentuman kosmik atau invasi alien berkulit hijau lumut yang alergi terhadap musik disko, melainkan dengan sesuatu yang jauh lebih banal: promosi beli-satu-gratis-satu untuk produk Lem Super merek baru bernama "Rekat Abadi". Produk ini menjanjikan daya rekat yang "melampaui ikatan molekuler paling mesra sekalipun", sebuah klaim pemasaran yang, secara mengerikan, ternyata tidak sepenuhnya bohong.
+
+Barnaby Tumpuk, seorang pria yang hidupnya didedikasikan untuk memastikan formulir B-7a tidak pernah tertukar dengan formulir B-7b (sebuah tugas yang jauh lebih kompleks dan berbahaya daripada kedengarannya), adalah salah satu dari jutaan orang pertama yang tergiur. Ia bekerja di Departemen Penyesuaian Minoritas Statistik, sebuah lembaga pemerintah yang keberadaannya hanya diketahui oleh mereka yang bekerja di sana dan, sesekali, oleh petugas sensus yang tersesat. Barnaby menyukai Rekat Abadi. Lem itu mengering seketika, bening sempurna, dan yang terpenting, murah. Ia mulai menggunakannya untuk segala hal: menempelkan slip rute ke dokumen, memperbaiki gagang cangkir teh favoritnya yang bergambar kucing memakai topi bowler, bahkan menambal lubang kecil di sol sepatunya. "Efisiensi!" gumamnya puas, tidak menyadari bahwa ia baru saja menempelkan fondasi keruntuhan dunianya.
+
+Keanehan dimulai secara perlahan, seperti tetesan air keran yang mengganggu di tengah malam yang sunyi. Mula-mula, hanya hal-hal kecil. Rekan kerja Barnaby, Priti Merpati, mengeluh gajinya secara misterius masuk ke rekening Departemen Perikanan Air Tawar Pedalaman. Sebuah memo internal tiba-tiba meminta anggaran darurat untuk pembangunan jembatan gantung melintasi koridor lantai tiga – sebuah proyek ambisius mengingat koridor tersebut hanya selebar tiga meter dan tidak melintasi apa pun kecuali mesin fotokopi yang rewel.
+
+"Kesalahan administrasi," gumam Barnaby sambil dengan hati-hati menempelkan catatan 'Perlu Investigasi Lebih Lanjut' pada memo jembatan tersebut menggunakan Rekat Abadi. "Pasti ada yang salah mengisi formulir C-12 revisi 4."
+
+## Eskalasi yang Semakin Lengket
+
+Namun, "kesalahan administrasi" mulai menyebar seperti noda kopi di atas peta perencanaan kota. Catatan pajak mulai menunjukkan angka-angka fantastis; seorang pensiunan guru tiba-tiba terdaftar memiliki pendapatan setara negara kecil di Pasifik, sementara sebuah korporasi multinasional tercatat hanya berutang pajak sebesar harga sebungkus permen karet. Paspor mulai menampilkan data yang campur aduk – foto seorang nenek baik hati terpampang di atas nama seorang penyelundup senjata internasional yang terkenal kejam.
+
+Sistem navigasi satelit menjadi korban berikutnya. Truk pengiriman barang diarahkan untuk mengambil jalan pintas melalui danau. Penerbangan komersial diperintahkan mendarat di lapangan golf. Seorang turis yang mencoba mencari museum seni malah berakhir di sebuah pabrik pengolahan limbah, di mana ia disambut dengan tatapan bingung oleh para pekerja yang juga bertanya-tanya mengapa jadwal pengiriman lumpur mereka tiba-tiba dialihkan ke galeri seni modern.
+
+Kepala Departemen Pengadaan Alat Tulis, Agnes Keriting, seorang wanita dengan keyakinan teguh pada efisiensi biaya dan tatapan mata yang bisa membekukan nitrogen cair, dengan keras membela keputusannya beralih ke Rekat Abadi. "Ini produk revolusioner!" serunya dalam rapat darurat yang diadakan di ruang rapat yang pendingin udaranya juga mulai bertingkah aneh setelah diperbaiki menggunakan lem yang sama. "Masalah ini pasti disebabkan oleh peretas dari, eh, Antartika! Atau mungkin fluktuasi medan magnet bumi! Jelas bukan karena lem berkualitas tinggi buatan kita!"
+
+Sementara itu, Barnaby Tumpuk, di tengah kekacauan yang membengkak, tetap menjadi mercusuar ketenangan yang membingungkan. Ia dengan tekun mendokumentasikan setiap anomali, membuat bagan alir yang semakin rumit, yakin bahwa akar masalahnya terletak pada pelanggaran prosedur pengarsipan nomor 7.3 ayat C. Ia mulai memperhatikan bahwa hampir semua dokumen atau benda yang bermasalah memiliki satu kesamaan: bekas samar dari Rekat Abadi. Tapi ia mengabaikannya. "Kebetulan semata," pikirnya. "Semua orang toh pakai lem ini sekarang."
+
+Di sudut lain kota, di sebuah universitas yang bangunannya juga perlahan-lahan mulai menunjukkan tanda-tanda aneh (pintu perpustakaan hanya mau terbuka ke dalam pada hari Selasa ganjil), Profesor Quentin Ganjil menerbitkan sebuah makalah. Judulnya: "Implikasi Adhesi Polimerik Terhadap Integritas Ontologis Data dalam Sistem Birokrasi Kompleks: Sebuah Hipotesis Keterikatan Kuantum." Isinya secara akurat menjelaskan bagaimana formula kimia Rekat Abadi, dalam kondisi tertentu (seperti dikeringkan di bawah cahaya lampu neon standar kantor dan terpapar getaran halus dari mesin penjual minuman otomatis), menciptakan efek samping tak terduga: ia tidak hanya merekatkan benda fisik, tetapi juga 'merekatkan' informasi konseptual yang terkait dengan benda tersebut pada tingkat data yang abstrak. Makalah itu, tentu saja, dibaca oleh tiga orang, termasuk ibu Profesor Ganjil (yang berkomentar bahwa sampulnya bagus) dan langsung dilupakan.
+
+## Puncak Kelengketan Absolut
+
+Bencana besar datang bukan dalam bentuk ledakan, melainkan dalam keheningan sistem yang membeku. Pasar saham global tiba-tiba berhenti total. Bukan karena crash, tapi karena perintah jual dan beli dari seluruh dunia secara misterius menjadi satu kesatuan yang tak terpisahkan, seperti spageti kuantum yang merekat erat. Tidak ada yang bisa membeli atau menjual apa pun. Kepanikan finansial yang biasanya hiruk pikuk digantikan oleh kebingungan massal yang canggung.
+
+Pada saat yang sama, Barnaby Tumpuk sedang berjuang dengan sebuah formulir Z-99 (Permohonan Izin untuk Mempertimbangkan Kembali Pengajuan Formulir Sebelumnya). Slip rute yang baru ditempelnya dengan Rekat Abadi tampak sedikit miring. Obsesi kerapiannya mengambil alih. Saat mencoba melepaskan slip itu untuk menempelkannya kembali dengan sempurna, tangannya terpeleset. Setetes Rekat Abadi jatuh mengenai formulir, setetes lagi mengenai mejanya. Dalam sepersekian detik yang menentukan, tangannya ikut menempel ke meja. Bersamaan dengan itu, formulir Z-99 yang kini menyatu dengan slip data personal Barnaby dan data acak dari meja (yang entah bagaimana terhubung ke sistem penggajian pusat dan database suaka margasatwa), secara otomatis memproses transfer seluruh dana pensiun Barnaby ke sebuah penangkaran llama di pegunungan Andes.
+
+"Oh, repot," hanya itu yang bisa diucapkan Barnaby, menatap tangannya yang kini menjadi bagian permanen dari lanskap mejanya.
+
+## Era Baru yang Tidak Terlalu Merekat
+
+Peradaban tidak runtuh dengan pekikan, tetapi dengan erangan birokrasi yang terhenti. Tanpa sistem data yang berfungsi, tanpa catatan yang bisa dipercaya, tanpa kemampuan untuk memindahkan uang atau barang secara terorganisir, masyarakat modern menggiling dirinya sendiri hingga berhenti. Lampu padam, komunikasi terputus, rantai pasokan mengering.
+
+Orang-orang kembali ke cara-cara lama yang tidak memerlukan lem super. Barter menjadi populer kembali, meskipun agak sulit menentukan nilai tukar antara sekarung kentang dan layanan perbaikan atap bocor ketika tidak ada kontrak tertulis yang bisa diandalkan (karena takut tintanya akan 'terekat' secara konseptual ke daftar belanjaan minggu lalu). Komunikasi kembali mengandalkan teriakan antar jendela dan kurir bersepeda yang mengandalkan ingatan, bukan GPS.
+
+Di reruntuhan Departemen Penyesuaian Minoritas Statistik, Barnaby Tumpuk, masih terpaku pada mejanya, mendiktekan memoarnya pada selembar serbet kertas (yang ia pastikan bebas dari Rekat Abadi) kepada seekor merpati yang kebetulan hinggap di jendela. Ia menyimpulkan bahwa keruntuhan peradaban disebabkan oleh kombinasi kualitas staples yang buruk dan kurangnya pelatihan dalam pengisian formulir rangkap tiga. Tangannya yang bebas sesekali mencoba meraih cangkir tehnya yang kini dingin, yang ironisnya, masih utuh berkat Rekat Abadi. Di luar, tupai-tupai dengan gembira membangun sarang dari serpihan dokumen-dokumen yang merekat aneh, tidak peduli pada nasib peradaban yang baru saja terpeleset pada setetes lem.
+
+---
+
+**Illustration:** "A bewildered man in a drab office suit permanently glued by his hand to a wooden desk overflowing with chaotic paperwork. Outside the grimy window, squirrels are cheerfully building a nest out of shredded, fused documents amidst a backdrop of a slightly decaying cityscape. The man has a look of mild annoyance rather than panic. A bottle labelled 'Rekat Abadi Super Glue' sits prominently but ignored on the desk."

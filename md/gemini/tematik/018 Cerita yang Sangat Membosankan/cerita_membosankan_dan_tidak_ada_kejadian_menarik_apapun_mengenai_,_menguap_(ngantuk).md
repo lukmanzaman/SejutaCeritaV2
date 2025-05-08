@@ -1,0 +1,51 @@
+# Simfoni Kebosanan di Frekuensi Rendah
+
+## Prelude Kuapan Kolosal yang Tak Terhindarkan
+
+Budi Susanto tidak sedang melakukan apa-apa. Ini bukan pernyataan filosofis tentang kekosongan aktivitas manusia modern, melainkan deskripsi literal yang menyakitkan. Ia duduk di kursinya, kursi ergonomis yang menjanjikan kenyamanan namun hanya berhasil mendistribusikan kebosanan secara merata ke seluruh tulang punggungnya. Di depannya, layar komputer menampilkan spreadsheet yang berisi angka-angka yang begitu tidak signifikan sehingga kemungkinan besar angka-angka itu sendiri merasa malu untuk eksis. Udara di ruangan terasa stagnan, didaur ulang oleh sistem AC yang mengeluarkan dengungan monoton pada frekuensi yang dirancang khusus untuk menginduksi tidur REM tanpa melalui tahap kantuk yang menyenangkan.
+
+Kebosanan yang dialami Budi bukanlah jenis kebosanan ringan yang bisa diusir dengan secangkir kopi atau scroll media sosial tanpa tujuan. Ini adalah Kebosanan Tingkat Lanjut, jenis yang memiliki massa jenis dan medan gravitasinya sendiri, menarik partikel-partikel semangat hidup keluar dari atmosfer pribadi Budi. Kebosanan ini begitu pekat, begitu absolut, sehingga Budi mulai curiga kalau kebosanan itu sendiri mungkin merupakan bentuk kehidupan parasit yang memakan waktu dan harapan.
+
+Dan kemudian, itu terjadi. Dimulai dari getaran halus di rahang bawahnya, sinyal biologis purba yang memberitahu alam semesta bahwa sistem operasi Budi sedang mempertimbangkan untuk masuk ke mode hibernate. Otot-otot wajahnya mulai melakukan koreografi involunter yang kompleks. Mulutnya terbuka, bukan karena ingin bicara atau makan, tetapi karena dorongan tak tertahankan untuk menyerap lebih banyak kebosanan dari udara sekitar, atau mungkin melepaskan sejumlah kecil jiwa yang sudah menyerah. Kuapan itu meletus—sebuah peristiwa seismik mikro di lanskap wajahnya, sebuah ngarai sementara terbuka di antara bibirnya, memperlihatkan sekilas dunia interior gigi geraham dan lidah yang sama tidak tertariknya dengan dunia luar. Kuapan itu begitu dahsyat, begitu epik dalam kemalasannya, hingga Budi yakin burung-burung di luar jendela berhenti berkicau sejenak untuk menghormatinya.
+
+## Investigasi Metafisik Terhadap Noda Kopi di Langit-Langit
+
+Setelah gelombang pasang kuapan surut, meninggalkan pantai kesadaran Budi yang lengket dengan residu kantuk, ia memutuskan untuk melakukan sesuatu. Bukan sesuatu yang produktif, tentu saja—itu akan melanggar hukum fisika kebosanan yang menguasai ruang kantor ini—tetapi sesuatu untuk sekadar membuktikan bahwa ia masih memiliki kendali motorik dasar. Matanya mengembara, mencari objek perhatian yang cukup menarik untuk menunda kuapan berikutnya, namun cukup membosankan agar tidak mengganggu status quo kemalasan universal.
+
+Pandangannya tertambat pada langit-langit. Secara spesifik, pada sebuah noda coklat samar di salah satu panel akustik. Noda itu memiliki bentuk yang ambigu, bisa jadi bekas tumpahan kopi dari lantai atas bertahun-tahun lalu, atau mungkin portal miniatur menuju dimensi lain yang secara eksklusif dihuni oleh varian kebosanan yang lebih eksotis. Budi mulai menganalisisnya dengan intensitas seorang arkeolog yang baru menemukan peta menuju Atlantis, hanya saja Atlantis dalam kasus ini mungkin hanyalah catatan pengeluaran kantor yang hilang.
+
+Apakah bentuknya mirip benua Australia jika dilihat oleh semut yang mabuk? Atau lebih mirip cetakan wajah sedih yang terbuat dari kentang tumbuk? Budi menghabiskan tujuh menit berikutnya—yang terasa seperti tiga era geologis—untuk memetakan kontur noda tersebut dalam pikirannya, memberinya nama (ia memutuskan untuk memanggilnya "Arthur"), dan bahkan mulai menyusun biografi singkat untuk Arthur si Noda Langit-Langit. Arthur, dalam imajinasi Budi yang terbius kebosanan, adalah noda kopi yang bercita-cita menjadi awan kumulonimbus, tetapi terjebak dalam birokrasi gravitasi dan plester langit-langit. Tepat ketika Budi hendak merumuskan teori tentang kehidupan sosial Arthur dengan noda-noda lain yang mungkin tak terlihat, sebuah suara menginterupsi. Grrrk... krrrk... ZZZT! Printer di sudut ruangan mengeluarkan suara tersedak yang menyakitkan, seolah mencoba memuntahkan dokumen penting yang bisa mengubah nasib perusahaan. Budi menahan napas. Apakah ini dia? Momen dramatis yang ditunggu-tunggu? Ternyata tidak. Itu hanya kertas macet. Lagi. Alarm palsu kebosanan level tiga. Budi menghela napas, merasa sedikit dikhianati oleh harapan palsu akan sebuah kejadian.
+
+## Pertemuan Puncak Para Pakar Kemalasan
+
+Pintu kubikel di seberang berderit terbuka. Wati, kolega Budi yang dikenal memiliki kemampuan untuk tidak melakukan apa-apa dengan efisiensi yang hampir mengagumkan, muncul dengan gerakan lambat seolah bergerak melalui madu kental. Ia berjalan mendekati meja Budi, berhenti beberapa langkah darinya, dan hanya berdiri di sana. Menatap. Tidak berkedip. Selama dua puluh tujuh detik penuh (Budi menghitung, itu lebih menarik daripada Arthur si Noda).
+
+Budi mulai merasa tidak nyaman. Apakah Wati datang untuk menyampaikan pesan rahasia dari Serikat Pekerja Pemalas? Atau mungkin dia adalah avatar fisik dari Kebosanan itu sendiri, datang untuk mengklaim jiwanya? Pikiran Budi berkelana liar. Mungkin Wati tahu tentang Arthur. Mungkin Wati adalah penjaga portal noda langit-langit. Tepat ketika Budi hendak bertanya apakah semuanya baik-baik saja, Wati menguap. Kuapannya tidak sehebat milik Budi, lebih seperti bisikan lembut dari jurang kantuk, tetapi waktunya sempurna. Seolah-olah mereka sedang melakukan duet kuapan yang telah dilatih secara diam-diam.
+
+Setelah kuapannya selesai, Wati akhirnya bicara, suaranya serak karena tidak digunakan. "Kopinya," katanya dengan nada sepenting seorang nabi yang menerima wahyu ilahi, "rasanya seperti air bekas cucian kaos kaki kemarin."
+
+Budi mengangguk perlahan, mencerna informasi krusial ini. "Ah," jawabnya, merasa bahwa respons yang lebih kompleks akan terlalu melelahkan.
+
+"Ya," lanjut Wati, matanya menyipit seolah sedang memecahkan kode Enigma. "Aku curiga mereka mengganti merek biji kopinya dengan serbuk gergaji rasa kopi." Ia kemudian berbalik dan berjalan kembali ke kubikelnya dengan kecepatan glasial yang sama, meninggalkan Budi untuk merenungkan konspirasi kopi kantor yang mengerikan ini. Kejadian ini, meskipun melibatkan interaksi manusia, secara ajaib berhasil meningkatkan level kebosanan di sekitar Budi sebesar 12%.
+
+## Percepatan Relativistik Menuju Ketiadaan Aktivitas
+
+Waktu, seperti yang diketahui oleh fisikawan dan orang-orang yang terjebak dalam rapat anggaran, bersifat relatif. Di zona kebosanan ekstrem Budi, waktu tidak hanya melambat; ia tampaknya telah memutuskan untuk berhenti sama sekali, atau mungkin bahkan berjalan mundur sedikit hanya untuk mengejek. Jarum detik pada jam dinding tampak bergetar di tempat, ragu-ragu untuk maju, seolah menyadari kesia-siaan perjalanannya menuju menit berikutnya yang sama membosankannya.
+
+Budi mencoba strategi lain: kafein. Ia berjalan ke pantry, melewati lorong yang diterangi lampu neon yang berkedip-kedip dengan ritme yang mengganggu, seperti kode Morse dari alam semesta yang mencoba mengatakan "MENYERAHLAH". Ia menuang kopi dari teko yang sudah duduk di sana entah sejak kapan. Cairan itu berwarna coklat kusam dan mengeluarkan aroma yang lebih mirip keputusasaan daripada biji kopi panggang. Rasanya? Wati benar. Itu adalah sebuah penghinaan terhadap konsep minuman hangat. Kopi itu tidak membangunkannya; itu hanya membuatnya lebih sadar akan betapa membosankannya segala sesuatu, termasuk upaya untuk tidak bosan.
+
+Ia kembali ke mejanya, merasa kalah. Spreadsheet itu masih ada di sana, angka-angkanya tampak mengejeknya sekarang. Keyboardnya mengkilat di bawah cahaya lampu, menantangnya untuk mengetik sesuatu, apa saja. Budi meletakkan jarinya di atas tombol 'J', tetapi tidak bisa memikirkan satu kata pun yang layak untuk diketik. Jerapah? Jalanan? Jaminan? Semuanya terasa terlalu... aktif.
+
+## Kuapan Omega: Penutup Lingkaran Ketiadaan
+
+Dan begitulah lingkaran itu hampir selesai. Kebosanan telah mencapai puncaknya, sebuah plato tinggi di mana tidak ada lagi yang bisa diharapkan atau ditakuti. Hanya ada... ini. Keadaan statis yang sempurna. Udara yang sama. Dengungan AC yang sama. Spreadsheet yang sama. Arthur si Noda Langit-Langit yang sama, mungkin sedang merenungkan nasibnya sebagai noda.
+
+Kesadaran ini memicu gelombang kedua. Kali ini, kuapan yang datang bukan hanya respons biologis, tetapi sebuah pernyataan filosofis. Sebuah pengakuan kekalahan total di hadapan Monotoni Agung. Mulut Budi terbuka lebih lebar dari sebelumnya, seolah mencoba menelan seluruh ruangan, seluruh bangunan, seluruh konsep waktu kerja itu sendiri. Ada suara retak kecil di udara—atau mungkin itu hanya suara sendi rahangnya yang protes. Selama sepersekian detik saat kuapan mencapai puncaknya, dunia di sekitar Budi tampak bergetar dan kabur, warna-warna memudar menjadi abu-abu. Apakah ia baru saja merobek fabrik ruang-waktu dengan kekuatan kuapannya? Ataukah hanya matanya yang berair karena terlalu lebar membuka mulut?
+
+Kuapan itu berakhir. Udara kembali masuk ke paru-parunya, terasa sama hambar dan tidak menariknya seperti sebelumnya. Budi mengedipkan mata. Semuanya kembali normal. Atau lebih tepatnya, kembali ke keadaan tidak normal yang membosankan itu. Ia menatap layar komputernya. Angka-angka di spreadsheet itu tampak sedikit bergeser. Atau mungkin tidak. Siapa yang peduli?
+
+Tidak ada kejadian menarik hari itu. Tidak ada sama sekali. Dan entah mengapa, kesadaran itu terasa hampir... memuaskan. Seperti menyelesaikan teka-teki silang yang semua jawabannya adalah "bosan". Budi bersandar di kursinya, siap untuk kuapan berikutnya. Mungkin kali ini ia bisa memecahkan rekor durasi. Itu setidaknya sesuatu.
+
+---
+
+**Illustration:** "A man in a dull office cubicle letting out a reality-warping yawn so immense it bends the straight lines of the cubicle walls and distorts the spreadsheet on his computer screen into swirling patterns. A coffee stain on the ceiling panel above him vaguely resembles a weeping potato. His coworker, a woman with an expression of profound disinterest, sips coffee that looks suspiciously like murky dishwater in the background."

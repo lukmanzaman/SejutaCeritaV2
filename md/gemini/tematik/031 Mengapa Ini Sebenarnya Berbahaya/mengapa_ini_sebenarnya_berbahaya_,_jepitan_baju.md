@@ -1,0 +1,51 @@
+# Regulasi Ultra-Violet untuk Binatu
+
+## Mengenai Barnabas dan Ketidakpentingan yang Terstruktur
+
+Barnabas Klumpuk adalah tipe pria yang keberadaannya di sebuah ruangan hanya akan disadari jika ia secara tidak sengaja bersin dengan volume yang melampaui batas desibel kesopanan umum. Sehari-hari, ia bekerja sebagai Arsiparis Tingkat Tiga di Departemen Klasifikasi Barang Rumah Tangga (DKBRT) Kota Metropolitan Raya, sebuah lembaga pemerintah yang misinya, sejauh yang Barnabas pahami, adalah memastikan bahwa setiap sendok garpu, keset kaki, dan—tentu saja—jepitan baju di kota itu memiliki kode identifikasi unik dan formulir riwayat hidup rangkap tujuh.
+
+Pekerjaan Barnabas melibatkan banyak sekali map berwarna krem dan aroma debu kertas yang khas, campuran antara kayu lapuk dan ambisi yang terlupakan. Puncak kegembiraannya datang setiap hari Selasa ketiga setiap bulan, ketika ia diizinkan untuk menyusun ulang koleksi klip kertas departemen berdasarkan gradasi warna spektrum yang terlihat, sebuah tugas yang ia lakukan dengan presisi seorang ahli bedah saraf yang sedang memisahkan atom. Jepitan baju, dalam skema besar katalogisasi DKBRT, hanyalah entri minor di bawah "Alat Penggantung Sementara, Sub-kategori: Berpegas, Varian: Plastik/Kayu/Logam, Tingkat Bahaya: Diabaikan Secara Statistik". Setidaknya, begitulah statusnya hingga Memo Internal 7-Omega-Biru mendarat di mejanya.
+
+## Memo yang Mengubah Segalanya (atau Setidaknya Persepsi tentang Binatu)
+
+Memo itu, secara teknis, tidak seharusnya sampai ke Barnabas. Mungkin kurir antar-departemen sedang mengalami gangguan konsentrasi minor akibat terlalu banyak mengonsumsi minuman energi rasa leci, atau mungkin sistem distribusi pneumatik kantor mengalami cegukan kuantum sementara. Apapun alasannya, dokumen berjudul "Evaluasi Komprehensif Mengenai Risiko Keamanan Intrinsik dan Ekstrinsik Tak Terduga yang Berpotensi Timbul dari Implementasi Piranti Jepit Berbasis Pegas Ganda dalam Konteks Paparan Radiasi Latar Belakang Normal dan Abnormal (Kode Referensi Internal: JEPIT-MERAH-BAHAYA-SEGERA-TINDAKLANJUTI-ATAU-KITA-SEMUA-CELAKA)" kini tergeletak di atas tumpukan formulir permohonan staples Barnabas.
+
+Memo itu adalah sebuah mahakarya prosa birokratis yang membingungkan. Ditulis dengan jargon ilmiah yang tampaknya dipinjam dari beberapa buku teks fisika yang dibaca terbalik saat penulisnya sedang demam, dokumen itu menguraikan sebuah teori yang sangat, sangat rumit. Intinya, jika dirangkum dengan mengabaikan sekitar 98% kata sifat dan adverbia yang tidak perlu, memo itu berhipotesis bahwa jepitan baju, terutama yang terbuat dari plastik berwarna cerah (merah muda dan kuning neon disebut sebagai tersangka utama), memiliki kapasitas resonansi yang belum pernah terdokumentasikan sebelumnya. Dalam kondisi atmosfer tertentu (misalnya, saat kelembaban udara tepat 63.4% dan ada siaran ulang opera sabun populer di televisi tetangga), jepitan-jepitan ini secara teoritis dapat bertindak sebagai lensa fokus mini untuk partikel sub-atomik eksotis yang biasanya tidak berbahaya. Partikel ini, setelah difokuskan, konon dapat menyebabkan efek yang tidak diinginkan, mulai dari gangguan sinyal Wi-Fi hingga, dalam skenario terburuk yang melibatkan penyelarasan jemuran yang sangat presisi dengan medan magnet bumi, potensi spontan mengubah kaus kaki katun menjadi sesuatu yang mirip selai nanas.
+
+Barnabas membaca memo itu tiga kali. Pertama dengan kebingungan, kedua dengan ketidakpercayaan, dan ketiga dengan perasaan dingin merayap di punggungnya – perasaan yang biasanya hanya muncul saat ia menyadari persediaan teh biskuit di laci mejanya hampir habis.
+
+## Lahirnya Sebuah Kepanikan yang Terorganisir
+
+Memo JEPIT-MERAH-BAHAYA ternyata adalah buah pikiran dari Bapak Drs. H. Adalbertus Purnomo, M.Si. (Adm.Pub.), Kepala Sub-Direktorat Keamanan Domestik Minor yang baru diangkat. Bapak Adalbertus, seorang pria dengan kumis yang dirawat lebih baik daripada rata-rata taman kota dan ambisi yang dapat dideteksi dari orbit rendah, melihat potensi krisis jepitan baju ini sebagai batu loncatan karirnya. Jika ia bisa 'menyelamatkan' kota dari ancaman yang bahkan tidak disadari oleh siapa pun, promosinya ke jabatan yang lebih tinggi (dan memiliki jendela kantor yang lebih besar) hampir terjamin.
+
+Dengan semangat membara, Adalbertus membentuk Satuan Tugas Khusus Penanggulangan Ancaman Jepitan (STKPAJ). Anggotanya direkrut dari berbagai departemen, dipilih bukan berdasarkan keahlian relevan (karena memang tidak ada yang relevan), melainkan berdasarkan ketersediaan dan tingkat kebosanan mereka di pekerjaan sebelumnya. STKPAJ segera memulai operasinya, yang sebagian besar terdiri dari rapat-rapat panjang di ruangan tanpa jendela, minum kopi basi, dan mendesain poster peringatan yang menampilkan gambar jepitan baju dengan tanda silang merah besar dan slogan seperti "Jepit Dengan Benar, atau Hadapi Konsekuensinya!"
+
+Entah bagaimana, nama Barnabas Klumpuk muncul dalam salah satu rapat STKPAJ. Mungkin karena memo itu ditemukan di mejanya, atau mungkin karena dalam sistem database kepegawaian kota, Barnabas secara keliru terdaftar memiliki "Pengalaman Mendalam dengan Objek Berpegas" (sebenarnya merujuk pada keahliannya memperbaiki mesin fotokopi tua yang sering macet). Apa pun alasannya, Barnabas tiba-tiba mendapati dirinya dipanggil untuk 'konsultasi ahli'.
+
+## Pelarian yang Kikuk dan Fisika Jemuran
+
+Barnabas, yang keahliannya lebih condong ke arah membedakan antara formulir B-12 dan B-12a, tentu saja panik. Ia mencoba menjelaskan bahwa ia hanyalah arsiparis biasa, tetapi penjelasannya dianggap sebagai kerendahan hati seorang jenius yang tertutup. Semakin ia menyangkal, semakin yakin STKPAJ bahwa Barnabas adalah kunci untuk memahami (dan mungkin mengendalikan) 'krisis jepitan'.
+
+Maka dimulailah periode paling aneh dalam hidup Barnabas. Ia mulai 'bekerja dari rumah' (yang sebenarnya berarti bersembunyi di apartemennya, hanya keluar untuk membeli mi instan saat larut malam). Ia diikuti oleh agen-agen STKPAJ yang menyamar (penyamaran mereka sangat buruk; siapa yang memakai jas hujan dan kacamata hitam di dalam toko roti?). Ia menemukan 'bukti' lebih lanjut yang sengaja ditinggalkan untuknya – grafik yang menunjukkan korelasi antara penjualan jepitan baju dan jumlah laporan kucing hilang, artikel ilmiah palsu tentang 'efek Doppler pada jemuran yang berayun', dan bahkan prototipe 'Detektor Fluktuasi Jepitan Kuantum' yang lebih mirip pemanggang roti yang dimodifikasi dengan antena TV.
+
+Pengejaran ini mencapai puncaknya ketika Barnabas, dalam upaya putus asa untuk membeli sabun cuci, secara tidak sengaja berjalan ke aula balai kota tempat STKPAJ sedang mengadakan 'Seminar Kesadaran Bahaya Jepitan Nasional'. Sebelum ia bisa berbalik, Adalbertus Purnomo sudah menariknya ke atas panggung, memperkenalkannya sebagai "Pakar Terkemuka di Bidang Dinamika Jepitan Terapan, Bapak Barnabas Klumpuk!"
+
+Di bawah sorotan lampu dan tatapan penuh harap dari ratusan warga yang ketakutan (dan beberapa yang hanya datang untuk camilan gratis), Barnabas diminta untuk menjelaskan 'penemuan revolusionernya'. Otaknya kosong. Satu-satunya hal yang terlintas adalah pelajaran fisika SMA yang hampir tidak ia pahami. Dalam kepanikan murni, Barnabas mulai berbicara.
+
+Ia mengoceh tentang vektor gaya, tegangan permukaan air pada pakaian basah, interaksi antara polimer plastik dan radiasi kosmik tingkat rendah, efek Coriolis pada jemuran yang berputar, dan bagaimana penyelarasan yang tepat antara jemuran, simpul tali jemuran, dan fase bulan dapat menciptakan 'resonansi harmonik pelindung' yang menetralkan partikel sub-atomik berbahaya. Itu adalah omong kosong total, campuran antara sains populer yang salah diingat dan keputusasaan murni.
+
+Anehnya, kerumunan itu terpesona. Penjelasan Barnabas, meskipun secara ilmiah setara dengan resep sup menggunakan batu bata dan harapan, terdengar sangat kompleks dan meyakinkan. Ada grafik imajiner, persamaan yang ditulis di udara dengan jarinya, dan gestur tangan yang dramatis.
+
+## Sebuah Promosi yang Tidak Diinginkan dan Akhir yang Rapi (Secara Birokratis)
+
+Pidato Barnabas yang tidak disengaja itu menjadi sensasi. Entah bagaimana, penjelasannya tentang 'resonansi harmonik pelindung' secara kebetulan memberikan 'solusi teoretis' untuk masalah yang diciptakan oleh memo Adalbertus. Adalbertus segera mengklaim kemenangan. Program STKPAJ dinyatakan sukses besar. Kota telah 'diselamatkan' dari ancaman yang tidak pernah ada.
+
+Sebagai 'penghargaan' atas kontribusinya yang 'tak ternilai', Barnabas Klumpuk dipromosikan. Ia diangkat menjadi Kepala Divisi Pengawasan Penjajaran Jemuran Strategis dan Mitigasi Risiko Partikel Binatu (DPPJSM RPB), sebuah posisi baru yang diciptakan khusus untuknya. Pekerjaan barunya melibatkan perancangan peraturan setebal 800 halaman tentang sudut optimal untuk menggantung celana dalam, jenis simpul tali jemuran yang disetujui pemerintah, dan jadwal rotasi jepitan baju berdasarkan kalender lunar.
+
+Hidup Barnabas tidak kembali normal. Malah menjadi jauh lebih aneh. Ia kini memiliki kantor sendiri (dengan jendela kecil yang menghadap tembok bata), seorang sekretaris yang terus-menerus bertanya tentang 'koefisien gesekan statis kaus kaki wol', dan tanggung jawab untuk memastikan bahwa setiap jemuran di Kota Metropolitan Raya mematuhi Protokol Penjajaran Harmonik Barnabas (nama yang ia benci).
+
+Kadang-kadang, di malam hari, Barnabas akan berdiri di balkon apartemennya, memegang protraktor dan buku panduan regulasi jemuran, menatap barisan pakaian yang tergantung di seberang jalan dengan campuran antara ngeri dan kelelahan yang mendalam. Jepitan baju, benda sederhana itu, telah menjeratnya dalam jaring absurditas birokrasi yang jauh lebih rumit daripada simpul tali jemuran mana pun. Dan bagian terburuknya? Gajinya naik lumayan.
+
+---
+
+**Illustration:** "A man in an ill-fitting suit (Barnabas Klumpuk) standing nervously on a stage, gesturing wildly while explaining nonsensical physics equations about laundry pegs drawn in the air with glowing lines. In the audience, confused but serious-looking people in official attire (STKPAJ members) are taking notes furiously. Behind him, a giant banner reads 'NATIONAL LAUNDRY PEG DANGER AWARENESS SEMINAR'. The overall style is slightly cartoonish and absurd."

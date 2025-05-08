@@ -1,0 +1,49 @@
+# Frekuensi Desahan Nasional
+
+## Awal Mula Sebuah Ketidaksengajaan yang Sangat Direncanakan untuk Tidak Terjadi
+
+Budi Santoso adalah jenis pegawai negeri sipil yang keberadaannya nyaris tidak terdeteksi oleh radar eksistensi manapun, termasuk sistem absensi biometrik kantornya yang kadang lebih memilih membaca sidik jari cicak ketimbang ujung jempolnya. Ia bekerja di lantai 17 Gedung Kementerian Komunikasi dan Informatika, sebuah bangunan megah berwarna abu-abu depresif yang ironisnya bertugas menjaga agar komunikasi bangsa tetap ceria dan informatif. Pekerjaan Budi sehari-hari melibatkan pergulatan sengit dengan arsip digital – sebuah labirin folder dalam folder yang dinamai dengan kode-kode seperti "REV_FINAL_FIX_BANGET_INI_ASLI_V5.docx" – tugas yang tingkat keseruannya hanya bisa disaingi oleh menonton cat tembok mengering di musim hujan.
+
+Suatu Selasa pagi yang lembap dan penuh kutukan lalu lintas Jakarta, Budi sedang dalam misi heroik menyortir file transkrip rapat Komite Pemilihan Warna Map Dinas Antar Departemen (sebuah komite yang, entah bagaimana, telah menghabiskan anggaran setara biaya peluncuran satelit kecil). Di tengah lautan kebosanan itu, kursor tetikusnya yang bergerak lesu tanpa sengaja melayang di atas sebuah tautan dengan nama file yang mencurigakan: FREKUENSI_KHUSUS_INTERNAL_SUPER_RAHASIA_JANGAN_PERNAH_DIKLIK_ATAU_KITA_SEMUA_MATI_POKOKNYA_SERIUS_INI_REVISI_3.mp3.
+
+Tentu saja, otak manusia, terutama otak yang telah direndam dalam larutan birokrasi pekat selama bertahun-tahun seperti milik Budi, memiliki mekanisme pertahanan diri yang aneh. Semakin sebuah tombol dilarang untuk ditekan, semakin jari telunjuk terasa gatal tak tertahankan. Dalam sepersekian detik keraguan yang dibumbui rasa penasaran tingkat kabupaten, Budi mengklik tautan itu. Komputernya sempat mengeluarkan bunyi "blip" kecil yang menyedihkan, lalu hening. Tidak terjadi apa-apa. Budi mengangkat bahu, menganggapnya hanya file rusak atau lelucon IT internal yang basi. Namun, di alam semesta digital yang tak kenal ampun, 0.87 detik adalah waktu yang lebih dari cukup bagi beberapa penggiat internet dengan terlalu banyak waktu luang dan koneksi serat optik untuk menyalin file tersebut ke domain publik.
+
+Apa isinya? Bukan kode nuklir, bukan rencana invasi alien, bukan pula resep rahasia rendang terenak sejagat raya. Isinya adalah sebuah siaran radio monoton yang membingungkan: suara ketukan keyboard tanpa henti, diselingi desahan lelah berkala, gelegak air dispenser, seruputan kopi pahit, dan sesekali suara kursi berderit. Semua itu diiringi musik latar instrumental yang terdengar seperti persilangan antara lagu tema lift rusak dan gamelan Jawa yang dimainkan oleh robot depresi.
+
+## Kepanikan di Tingkat Eselon Tertinggi (dan Warung Kopi Terdekat)
+
+Keesokan harinya, gedung Kemenkominfo dilanda kepanikan level "asteroid seukuran Pulau Jawa sedang menuju Bundaran HI". Bapak Ir. Raden Mas Aryo Penangsang VI, Kepala Biro Tata Kelola Frekuensi dan Arsip Tidak Penting (jabatan yang panjangnya berbanding terbalik dengan kontribusinya), berlari menyusuri koridor dengan kecepatan yang seharusnya tidak mungkin dicapai oleh pria berperut buncit penggemar soto babat. Wajahnya sepucat kertas HVS bekas fotokopi.
+
+"Budi!" serunya dengan napas tersengal, menerobos masuk ke kubikel Budi yang sempit, nyaris merobohkan tumpukan map warna pastel hasil rapat komite kemarin. "File itu! Frekuensi itu! Bocor! Ke publik! Internet gempar!"
+
+"File yang mana, Pak?" tanya Budi polos, sambil berusaha menyelamatkan koleksi karet gelang bekasnya yang terancam longsor dari meja.
+
+"Yang itu! Yang... yang bunyinya seperti kantor kita di hari Senin pagi!" pekik Pak Aryo, terlalu panik untuk mengingat nama file yang absurd itu.
+
+Rapat darurat segera diadakan di Ruang Krisis Utama, sebuah ruangan kedap suara yang biasanya digunakan untuk membahas kenaikan tunjangan diam-diam. Rapat berlangsung selama enam jam, menghasilkan tiga kesimpulan utama: 1) Harus ada yang disalahkan (kemungkinan besar Budi). 2) Perlu dibentuk tim investigasi khusus untuk mencari tahu bagaimana file itu bocor (padahal semua orang tahu Budi yang mengkliknya). 3) Perlu segera dirilis pernyataan pers resmi yang isinya cukup membingungkan agar tidak ada yang paham apa yang sebenarnya terjadi.
+
+Sementara itu, di Warung Kopi "Ngopi Dulu Gan" milik Slamet Purnomo – seorang filsuf paruh waktu dan penyebar gosip profesional yang entah kenapa dijuluki Slamet "Siaran" – frekuensi aneh itu menjadi topik terhangat mengalahkan isu kenaikan harga gorengan. Teori-teori liar bermunculan lebih cepat daripada jamur di musim hujan. Ada yang bilang itu adalah suara hantu pegawai lembur yang arwahnya terperangkap dalam sistem server. Ada yang yakin itu adalah kode rahasia yang dikirim oleh agen intelijen asing yang menyamar sebagai tukang kebun di taman kementerian. Ada pula yang berspekulasi bahwa itu adalah siaran eksperimental pemerintah untuk menghipnotis warga agar lebih patuh membayar pajak.
+
+Pernyataan resmi pemerintah yang akhirnya dirilis hanya menambah kekacauan. Pernyataan itu menyebutkan bahwa suara tersebut adalah "simulasi audit kebisingan latar belakang dalam rangka peningkatan efisiensi akustik ruang kerja aparatur sipil negara, yang secara tidak sengaja terunggah akibat anomali medan elektromagnetik yang disebabkan oleh aktivitas bintik matahari." Publik semakin bingung, dan siaran aneh itu makin viral.
+
+## Pengungkapan yang Lebih Absurd dari Masalahnya
+
+Merasa bersalah, takut kehilangan pekerjaan (dan sumber pasokan karet gelang bekas), serta didorong oleh rasa penasaran yang kini membengkak seukuran semangka, Budi memutuskan melakukan investigasi mandiri. Berbekal kopi saset tiga-rasa dan tekad baja seorang pegawai golongan IIIA, ia menyusuri kembali jejak digital FREKUENSI_KHUSUS_..._REVISI_3.mp3. Setelah berjam-jam mengklik folder-folder obskur dan membaca log server yang ditulis dalam bahasa yang tampaknya hanya dipahami oleh mesin faksimile kuno, ia menemukan sebuah folder tersembunyi berlabel "Proyek Sonata Senyap Nasional".
+
+Di dalamnya, terdapat dokumen presentasi PowerPoint dengan 178 slide yang menjelaskan sebuah proyek super rahasia nan ambisius dari Departemen Efisiensi Audit Kebisingan dan Harmonisasi Suara Kantor (DEAKHSK – sebuah departemen yang keberadaannya bahkan tidak diketahui oleh sebagian besar pegawai pemerintah lainnya). Proyek ini bertujuan merekam secara real-time seluruh suara ambient dari gedung-gedung pemerintahan utama di ibu kota. Tujuannya? Untuk dianalisis oleh sebuah Kecerdasan Buatan (AI) super canggih bernama "Gema Efisiensi" (yang ironisnya, masih dalam tahap pengembangan dan sering crash jika disuruh menganalisis lebih dari tiga suara berbeda secara bersamaan) guna mendeteksi pola-pola ketidakefisienan, kebosanan kronis, dan potensi pemborosan anggaran melalui analisis frekuensi desahan dan kecepatan ketukan keyboard.
+
+Siaran yang bocor itu, FREKUENSI_KHUSUS_..._REVISI_3.mp3, bukanlah kode rahasia, bukan suara hantu, bukan pula hipnotis massal. Itu adalah soundtrack literal kehidupan birokrasi Indonesia. Suara ketukan keyboard, desahan lelah, seruputan kopi, derit kursi – itulah kenyataan sehari-hari yang coba ditangkap oleh Proyek Sonata Senyap Nasional. Rahasia yang bocor bukanlah sesuatu yang berbahaya atau penting, melainkan sesuatu yang jauh lebih memalukan: bukti auditif betapa sedikitnya hal substansial yang sebenarnya terjadi di balik tembok abu-abu gedung pemerintahan. Itu adalah simfoni ketidakefisienan dalam format MP3.
+
+## Akibat yang Tak Terhindarkan dari Kebocoran Suara Desahan
+
+Ketika kebenaran (versi PowerPoint 178 slide) ini terungkap, kepanikan di Kemenkominfo mencapai level baru yang lebih absurd. Pernyataan resmi kedua dirilis, kali ini mengklaim bahwa siaran tersebut adalah "bagian dari program terapi musik eksperimental berbasis white noise alami untuk meningkatkan kesejahteraan psikologis dan produktivitas pegawai, yang diuji coba pada frekuensi terbatas." Pernyataan ini diterima publik dengan campuran antara geli dan putus asa.
+
+Budi Santoso, secara ajaib, tidak dipecat. Sebaliknya, ia dipromosikan (atau lebih tepatnya, disingkirkan) ke posisi baru sebagai Kepala Sub-Bagian Kurasi dan Pemeliharaan Arsip Suara Ambient Nasional di bawah DEAKHSK – sebuah posisi yang terdengar penting namun pada praktiknya hanya mengharuskannya memastikan rekaman suara dispenser galon tidak terlalu keras.
+
+Frekuensi Desahan Nasional, begitu julukan populer siaran itu, menjadi fenomena budaya. Para DJ meremixnya menjadi lagu-lagu dansa elektronik yang aneh. Para penderita insomnia menggunakannya sebagai pengantar tidur yang efektif. Bahkan ada perusahaan rintisan yang mencoba menjualnya sebagai "Suara Fokus Produktivitas Otentik".
+
+Slamet "Siaran" Purnomo, memanfaatkan momentum, mengubah warung kopinya menjadi kafe tematik "Sonata Senyap", lengkap dengan pengeras suara kecil di setiap meja yang memutar ulang FREKUENSI_KHUSUS_..._REVISI_3.mp3 dengan volume rendah. Anehnya, kafenya menjadi sangat populer di kalangan pegawai negeri yang merasa relate dengan suara latar tersebut. Dan di suatu tempat di lantai 17 Gedung Kemenkominfo, di tengah tumpukan arsip digital yang terus bertambah, terdengar suara ketukan keyboard yang monoton, sesekali diselingi desahan lelah – harmoni abadi birokrasi yang kini, tanpa sengaja, telah menjadi konsumsi publik.
+
+---
+
+**Illustration:** "A slightly panicked, nondescript office worker (Budi Santoso) sitting at a cluttered desk in a drab government office cubicle, staring wide-eyed at a computer screen displaying erratic sound waves labeled 'FREKUENSI_KHUSUS'. Behind him looms the exaggeratedly large, sweating, and horrified face of his boss (Pak Aryo Penangsang VI), peeking over the cubicle wall. Used rubber bands are scattered on the desk. The overall style is quirky, slightly surreal cartoonish."

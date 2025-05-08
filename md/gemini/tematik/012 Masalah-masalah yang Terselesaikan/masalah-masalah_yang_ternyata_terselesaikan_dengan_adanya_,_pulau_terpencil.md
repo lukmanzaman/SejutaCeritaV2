@@ -1,0 +1,39 @@
+# Kepulauan Penyelesaian Spontan
+
+## Ketika Masalah Menguap Begitu Saja
+
+Bagi Barnaby Kancing, seorang pria yang hidupnya didedikasikan untuk memastikan bahwa kolom A ditambah kolom B benar-benar menghasilkan angka yang tertera di kolom C (dan jika tidak, dunia mungkin akan berakhir, setidaknya menurut perasaannya), masalah utamanya bukanlah sekadar tumpukan formulir. Oh, bukan. Masalahnya adalah formulir-formulir itu tampaknya memiliki kemampuan reproduksi yang melebihi kelinci paling antusias di musim semi. Formulir SPT Tahunan kini meminta lampiran surat keterangan tidak pernah tersesat di Segitiga Bermuda, formulir klaim asuransi memerlukan saksi mata dari seekor lumba-lumba, dan formulir pendaftaran ulang klub filateli lokalnya menuntut bukti DNA bahwa perangkonya memang berasal dari tahun yang tertera. Hidup Barnaby adalah labirin kertas yang dirancang oleh birokrat gila.
+
+Di sudut kota yang lain, Penelope Gelang Rantai sedang berperang dengan musuh yang lebih modern namun tak kalah mengerikan: notifikasi ponselnya. Awalnya hanya getaran sopan, lalu menjadi rentetan bip tak henti-hentinya. Kini, notifikasi itu telah berevolusi. Notifikasi tentang email baru diikuti notifikasi pengingat untuk membaca email tersebut, lalu notifikasi survei kepuasan tentang notifikasi pengingat, dan puncaknya, notifikasi sistem yang memberitahukan bahwa kapasitas penyimpanan notifikasi hampir penuh. Penelope yakin ponselnya sedang mengembangkan kesadaran kolektif yang bertujuan menggulingkan kewarasannya.
+
+Sementara itu, Profesor Quentin Gumam, seorang linguis yang dedikasinya pada etimologi hanya bisa disaingi oleh ketidaksukaannya pada sepatu bersol karet, terjebak dalam pencarian seumur hidup. Ia bukan mencari makna hidup atau kota emas yang hilang. Bukan, Profesor Gumam terobsesi mencari lokasi geografis literal dari ungkapan "kehabisan kata-kata". Ia memiliki peta dunia yang dipenuhi pin merah di tempat-tempat di mana orang dilaporkan pernah "kehabisan kata-kata"—puncak gunung sunyi, ruang rapat dewan yang tegang, kencan pertama yang canggung. Teorinya adalah bahwa "kehabisan kata-kata" bukanlah metafora, melainkan semacam medan anomali linguistik yang bisa dipetakan. Masalahnya, datanya tidak konsisten dan dana penelitiannya mulai menipis seperti kesabaran editor jurnal ilmiah.
+
+## Agen Perjalanan Menuju Entah Kemana
+
+Secara kebetulan yang hanya mungkin terjadi dalam narasi yang sedikit malas atau sangat takdir (tergantung sudut pandang Anda), ketiga individu ini, pada hari yang sama namun dengan tingkat keputusasaan yang berbeda, menemukan brosur lusuh yang terselip di tempat-tempat paling tidak masuk akal. Brosur Barnaby ada di dalam kotak sereal gandumnya, brosur Penelope menyamar sebagai pembaruan syarat dan ketentuan aplikasi cuaca, dan brosur Profesor Gumam tergeletak di atas kamus Bahasa Proto-Indo-Eropa edisi ketujuhbelas miliknya.
+
+Brosur itu mengiklankan "Solusi Lenyap Sekejap", sebuah agen perjalanan yang logonya tampak seperti tanda tanya yang sedang mengangkat bahu. Deskripsinya samar: "Untuk masalah-masalah yang membuat Anda ingin menghilang. Kami punya tempat untuk itu." Kantornya terjepit di antara toko reparasi mesin faks kuno dan kedai kopi yang khusus menyajikan minuman berbasis lumut. Agennya, seorang pria bernama Pak Siluman yang berkomunikasi dalam campuran teka-teki Zen dan jargon birokrasi ("Perjalanan Anda terjadwal sesuai dengan ketidakpastian kosmik, mohon tandatangani di sini, di sini, dan di formulir tak terlihat ini"), hanya memberi mereka tiket sekali jalan ke sebuah tempat bernama Pulau Entahberantah. Tidak ada penjelasan lebih lanjut, kecuali gumaman tentang "tarif diskon untuk penderitaan spesifik".
+
+Mereka bertiga tiba di pulau itu dengan perahu reyot yang dikemudikan oleh seorang pria yang hanya berkomunikasi melalui dengusan. Pulau Entahberantah, terus terang, sangat mengecewakan. Hanya pasir, beberapa pohon kelapa yang tampak bosan, dan suara ombak yang monoton. Tidak ada spa tersembunyi, tidak ada pusat meditasi, tidak ada monster laut yang menarik. Hanya... pulau. Mereka mendirikan kemah darurat, masing-masing tenggelam dalam kesengsaraan spesifik mereka, menunggu sesuatu terjadi.
+
+## Efek Samping Ketiadaan yang Aneh
+
+Hari-hari berlalu dalam kebosanan tropis. Tapi kemudian, hal-hal aneh mulai (atau lebih tepatnya, berhenti) terjadi. Barnaby, saat mencoba menggambar diagram alir rencana bertahan hidup di pasir, menyadari bahwa dorongan kompulsif untuk membuat sub-bagian dan catatan kaki telah lenyap. Ia hanya menggambar garis lurus dari "Kelaparan" ke "Makan Kelapa". Itu saja. Rasanya... lega, sekaligus sedikit hampa, seperti kehilangan gigi bungsu yang menyakitkan namun akrab.
+
+Penelope, yang ponselnya kehabisan baterai pada hari kedua (sebuah peristiwa yang biasanya akan memicu serangan panik skala penuh), mendapati dirinya tidak merasakan getaran hantu di sakunya. Keheningan bukan lagi ancaman, melainkan... keheningan saja. Ia bahkan mulai memperhatikan pola awan, sesuatu yang sebelumnya hanya ia anggap sebagai latar belakang untuk filter Instagram.
+
+Profesor Gumam sedang menatap cakrawala, mencoba memetakan potensi lokasi "kehabisan kata-kata" di lautan, ketika sebuah pikiran sederhana namun revolusioner muncul: "Tunggu sebentar... 'kehabisan kata-kata' itu kan cuma kiasan, ya?" Seketika, obsesi bertahun-tahun itu mengempis seperti balon yang ditusuk. Ia merasa sedikit konyol, lalu sangat lapar.
+
+## Terapi Pulau Pasif-Agresif
+
+Perlahan tapi pasti, mereka menyadari sifat aneh Pulau Entahberantah. Pulau itu tidak memberikan solusi. Pulau itu, entah bagaimana, menyerap masalah-masalah spesifik yang mereka bawa. Bukan masalah fisik—formulir Barnaby mungkin masih berkembang biak di mejanya, ponsel Penelope mungkin sudah terisi penuh notifikasi jika dinyalakan, peta Profesor Gumam masih ada—tetapi esensi neurotik dari masalah itu sendiri. Kompleksitas birokrasi yang mencekik, kecemasan digital yang tak henti-hentinya, obsesi linguistik yang buntu—semuanya tersedot ke dalam pasir dan udara pulau, dinetralkan oleh atmosfer ketidakpedulian tropis yang mendalam.
+
+Pulau Entahberantah adalah penyerap sampah mental raksasa yang pasif-agresif. Ia tidak peduli dengan masalah Anda, dan justru karena ketidakpedulian itulah masalah tersebut kehilangan cengkeramannya.
+
+Ketika perahu pendengus itu kembali menjemput mereka seminggu kemudian, Barnaby, Penelope, dan Profesor Gumam adalah orang-orang yang sedikit berubah. Mereka tidak tercerahkan, tidak juga sepenuhnya sembuh. Barnaby masih seorang akuntan, tapi ia sekarang tahu kapan harus mengatakan "Ini di luar lingkup pekerjaan saya". Penelope masih menggunakan media sosial, tapi ia mematikan semua notifikasi kecuali dari ibunya (yang hanya menelepon jika ada keadaan darurat atau diskon besar-besaran). Profesor Gumam memulai proyek baru: menyelidiki mengapa manusia merasa perlu mengisi keheningan canggung dengan obrolan cuaca.
+
+Mereka tidak pernah membicarakan Pulau Entahberantah lagi, sebagian karena sulit dijelaskan, sebagian lagi karena mereka curiga Pak Siluman akan menagih biaya tambahan untuk "pemrosesan pasca-perjalanan". Namun, di suatu tempat di lautan luas, pulau itu tetap ada, diam-diam menunggu kiriman masalah berikutnya, siap untuk tidak melakukan apa-apa tentang hal itu dengan cara yang paling efektif.
+
+---
+
+**Illustration:** "A quirky travel agency office named 'Solusi Lenyap Sekejap'. An overly calm, vaguely unsettling travel agent (Mr. Siluman) sits behind a messy desk piled with paradoxical forms, offering a ticket to a bewildered accountant drowning in paperwork, a frazzled woman whose phone is visibly vibrating with a storm cloud of notification icons above it, and a confused professor holding a map covered in nonsensical pins. The logo behind the agent is a shrug emoji combined with a question mark. The style should be whimsical, slightly absurd, cartoonish realism."

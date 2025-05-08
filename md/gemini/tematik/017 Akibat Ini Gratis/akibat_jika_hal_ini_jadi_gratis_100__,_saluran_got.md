@@ -1,0 +1,61 @@
+# Revolusi Bawah Tanah Yang Sedikit Basah
+
+## Euforia Dari Lubang Tergelap
+
+Di kota Metropolis Megahjaya, sebuah kota yang lebih terkenal karena kemacetan lalu lintasnya yang legendaris daripada inovasi perkotaannya, terjadi sebuah peristiwa yang mengguncang fondasi peradaban—atau setidaknya, fondasi sistem pembuangan limbahnya. Pemerintah Kota, dalam sebuah langkah yang dipuji sebagai "terobosan fiskal abad ini" oleh mereka sendiri dan "agak aneh, sih" oleh beberapa pengamat yang lebih waras, mengumumkan kebijakan baru: Saluran Got Gratis 100%. Ya, Anda tidak salah dengar. Mulai tanggal satu bulan depan, seluruh aliran fluida domestik, dari air cucian piring hingga produk sampingan metabolisme yang paling pribadi, bebas mengalir ke perut bumi kota tanpa dipungut biaya sepeser pun.
+
+Bagi Budi Santoso, seorang akuntan junior yang hidupnya berputar di antara spreadsheet dan diskon supermarket, ini adalah berita terbaik sejak penemuan kalkulator saku. Dengan mata berbinar-binar dan jari-jari menari di atas kalkulator kesayangannya, dia menghitung potensi penghematan tahunan. "Luar biasa!" serunya pada pot kaktus di mejanya, satu-satunya makhluk hidup yang bersedia mendengarkan analisis keuangannya. "Dengan penghematan iuran got ini, aku bisa menambah investasi reksa dana sebesar 0,003% tahun ini! Atau mungkin beli kopi yang sedikit lebih mahal!"
+
+Kegembiraan Budi ternyata menular. Warga kota menyambut pengumuman itu dengan antusiasme yang biasanya hanya terlihat saat ada diskon besar-besaran minyak goreng atau tim sepak bola lokal secara tak sengaja memenangkan pertandingan. Ada pawai kecil di beberapa kompleks perumahan, di mana orang-orang membawa poster bertuliskan "Hidup Got Gratis!" dan "Akhirnya, Aliran Tanpa Beban!". Seorang ibu rumah tangga bahkan terlihat menangis haru di depan kamera TV lokal, berkata, "Sekarang saya bisa menyiram toilet tanpa merasa bersalah pada dompet saya." Dunia tampak lebih cerah, atau setidaknya, bagian bawah tanahnya terasa lebih ramah anggaran.
+
+## Bisikan Lembab Dari Kedalaman
+
+Namun, seperti halnya euforia yang didapat dari minuman energi murah, kegembiraan itu tidak bertahan lama tanpa efek samping yang aneh. Beberapa minggu setelah implementasi kebijakan "Got Gratis", keanehan mulai merayap naik dari kedalaman kota yang lembab.
+
+Pertama, muncul bau. Bukan bau got biasa yang sesekali menyapa hidung warga Metropolis Megahjaya. Ini adalah aroma baru, kompleks, dan sulit dijelaskan. Beberapa menggambarkannya sebagai "campuran antara kaus kaki basah politisi yang ditinggalkan di ruang sauna dan ambisi koki sushi yang gagal memahami konsep kesegaran." Bau itu datang dan pergi secara acak, kadang muncul di taman kota yang asri, kadang menyelinap masuk melalui ventilasi AC di gedung perkantoran mewah.
+
+Kemudian, genangan air setelah hujan ringan mulai bertahan lebih lama, seolah-olah sistem drainase kota tiba-tiba memutuskan untuk mengambil cuti panjang. Budi Santoso, terlalu sibuk membandingkan grafik pertumbuhan reksa dananya sebelum dan sesudah kebijakan got gratis, hanya menggerutu tentang "perubahan iklim yang merepotkan" saat harus melompati genangan setinggi mata kaki di depan kantornya. Media massa, seperti biasa, menyalahkan proyek pembangunan gedung pencakar langit terbaru atau fenomena El Niño yang entah bagaimana selalu menjadi kambing hitam universal. Tak seorang pun, tentu saja, yang menghubungkannya dengan kebijakan got gratis yang baru seumur jagung itu. Itu kan hanya... air mengalir. Apa masalahnya?
+
+## Simfoni Pipa dan Teori Hamster
+
+Keanehan meningkat dari sekadar olfaktori dan hidrologi menjadi sesuatu yang lebih... auditori. Laporan tentang suara-suara aneh dari lubang got mulai bermunculan, terutama di malam hari saat kota seharusnya terlelap dalam mimpi tentang cicilan dan rating acara TV. Deskripsi suaranya bervariasi. Ada yang mengklaim mendengar gemericik air yang terlalu antusias, "seperti air terjun mini yang sedang bergosip." Yang lain bersumpah mendengar suara mirip "sekumpulan bebek karet sedang mengadakan rapat dewan direksi."
+
+Pak Hardiman, seorang pensiunan guru filateli yang menghabiskan hari-harinya mengamati dunia dari jendela lantai satunya, menjadi sumber berita lokal ketika dia mengklaim melihat sesuatu yang sangat tidak biasa hanyut di selokan depan rumahnya. "Bukan daun atau sampah plastik biasa," katanya kepada wartawan buletin RT dengan nada serius. "Itu... perabotan miniatur. Sebuah sofa beludru kecil dan meja kopi mahoni. Sangat detail. Saya yakin itu skala 1:12." Klaim ini tentu saja ditertawakan, dianggap sebagai efek samping dari terlalu lama menghirup uap lem perangko.
+
+Dunia maya Metropolis Megahjaya pun meledak. Forum-forum online dan grup gosip WhatsApp dipenuhi teori konspirasi yang semakin liar. Ada yang percaya pemerintah sengaja membuat got gratis sebagai kedok untuk membangun bunker rahasia anti-kiamat di bawah kota. Yang lain menduga alien berlendir dari sistem bintang Proxima Centauri menggunakan jaringan got sebagai jalan tol antar-dimensi (meskipun instruksi eksplisit melarang keterlibatan antar-dimensi, rumor tetaplah rumor). Teori yang paling populer untuk sesaat adalah bahwa sindikat penyelundup hamster eksotis internasional menggunakan saluran got sebagai rute distribusi rahasia mereka, dan suara-suara aneh itu adalah gema dari roda hamster mini mereka.
+
+Seorang pria bernama Profesor Bambang "Gotolog" Wijaya, yang kualifikasi akademisnya tampaknya berasal dari menonton terlalu banyak video dokumenter alam di YouTube, tiba-tiba menjadi selebriti lokal. Dia muncul di acara bincang-bincang pagi, menjelaskan dengan penuh percaya diri tentang "resonansi frekuensi rendah akibat perubahan tekanan hidrostatik dalam sistem fluvial subteranian," yang pada dasarnya tidak berarti apa-apa tapi terdengar sangat ilmiah.
+
+## Investigasi Pribadi Berujung Kaus Kaki
+
+Budi Santoso akhirnya terusik dari lamunan finansialnya bukan oleh bau, suara, atau teori hamster, tetapi oleh sesuatu yang jauh lebih personal: kelembaban misterius yang mulai merayap naik dari lantai kamar mandinya, mengancam integritas struktural ubin keramik motif bunga kesayangannya. Potensi biaya renovasi yang tak terduga ini cukup untuk menggoyahkan proyeksi penghematannya.
+
+Berbekal senter LED mainan anaknya (karena senter sungguhan terakhir terlihat sedang digunakan sebagai pemberat kertas untuk tumpukan tagihan), Budi memutuskan untuk melakukan investigasi pribadi. Pada suatu malam yang gelap dan sedikit berbau, dia berjongkok di depan lubang got di dekat rumahnya, menyinari kedalaman yang kelam. Setelah beberapa menit matanya menyesuaikan diri dengan kegelapan dan aroma yang menusuk, dia tidak menemukan perabotan miniatur atau hamster eksotis. Yang dia temukan hanyalah kumpulan tutup botol soda, beberapa helai rambut yang tak teridentifikasi, dan—yang paling membingungkan—sebuah kaus kaki kiri bermotif nanas yang terlihat sangat mirip dengan kaus kaki kanannya yang hilang secara misterius minggu lalu. "Bagaimana bisa...?" gumamnya, lebih bingung daripada takut.
+
+## Pengakuan Mengejutkan Sang Penjaga Kedalaman
+
+Kebenaran, seperti sering terjadi dalam urusan birokrasi dan infrastruktur bawah tanah, ternyata jauh lebih aneh dan lebih banal daripada teori konspirasi mana pun. Jawabannya datang dari sumber yang paling tidak terduga: Pak Mamat, seorang petugas kebersihan veteran kota yang dikenal oleh rekan-rekannya sebagai "Si Bisu Got" karena keengganannya yang legendaris untuk berbicara lebih dari tiga kata sehari.
+
+Dalam sebuah wawancara eksklusif yang diterbitkan di halaman belakang buletin Paguyuban Warga RT 05/RW 12 (dicetak di atas kertas buram dengan sedikit noda kopi), Pak Mamat akhirnya buka suara. Ternyata, dia tidak bisu; dia hanya merasa tidak ada gunanya menjelaskan kerumitan pekerjaannya kepada orang-orang yang menganggap saluran got hanyalah lubang pembuangan.
+
+Pak Mamat mengungkapkan fakta yang mengejutkan: iuran pengelolaan got yang selama ini dibayarkan warga bukan hanya untuk menyedot lumpur atau memperbaiki pipa bocor. Sebagian besar dana itu, menurut Pak Mamat, dialokasikan untuk membayar "Sewa Ruang Hidup dan Hak Lintas Damai" kepada penghuni asli dan tak terlihat dari jaringan saluran got Metropolis Megahjaya. Penghuni itu bukanlah alien, hamster, atau agen rahasia, melainkan sebuah koloni jamur lendir semi-sentien (genus Physarum Megahjayanesis, spesies yang baru diketahui oleh Pak Mamat dan beberapa rekannya yang paling senior) yang ukurannya mencakup hampir seluruh bagian bawah kota.
+
+Jamur lendir raksasa ini, yang oleh Pak Mamat disebut sebagai "Si Bos Bawah," sangat teritorial dan memiliki preferensi yang sangat spesifik tentang aliran dan komposisi kimiawi di wilayahnya. Selama bertahun-tahun, "uang sewa" dari iuran warga digunakan untuk memberikan nutrisi spesifik (campuran pupuk organik dan larutan gula invert) yang menjaga Si Bos Bawah tetap tenang dan kooperatif.
+
+Kebijakan "Got Gratis 100%" adalah hasil dari kesalahan birokrasi tingkat tinggi. Seorang staf magang di Dinas Tata Kota, yang bertugas mengetik memo tentang "pembebasan lahan untuk proyek taman kota," secara keliru mengetik "pembebasan aliran untuk got kota." Memo ini, entah bagaimana, lolos dari berbagai lapisan pemeriksaan dan disetujui oleh pejabat tinggi yang lebih tertarik pada jamuan makan siang gratis daripada detail kebijakan infrastruktur.
+
+Akibatnya, aliran limbah mentah yang tidak diatur (dan tanpa "uang sewa" berupa nutrisi kesukaan) membanjiri wilayah Si Bos Bawah. Volume dan komposisi yang berubah drastis ini dianggap sebagai "pelanggaran privasi dan gangguan ketertiban umum" oleh koloni jamur lendir tersebut. Sebagai respons, Si Bos Bawah mulai "merenovasi" jaringannya sesuai keinginannya—menumbuhkan percabangan miselium baru dengan kecepatan tinggi (itulah sumber suara gemericik dan mirip bebek rapat), menyumbat beberapa saluran sebagai protes, dan sesekali "memuntahkan" benda-benda aneh yang tersangkut di dalamnya selama bertahun-tahun (menjelaskan perabotan miniatur dan kaus kaki Budi). Bau aneh itu? Itu adalah gas metabolit yang dilepaskan Si Bos Bawah saat sedang stres.
+
+## Normalitas Baru Beraroma Kompos
+
+Pengungkapan Pak Mamat (yang didukung oleh laporan dari beberapa petugas senior lainnya yang akhirnya berani angkat bicara) membuat balai kota Metropolis Megahjaya panik. Kebijakan got gratis segera dicabut dengan alasan "evaluasi teknis mendesak."
+
+Untuk menenangkan Si Bos Bawah, pemerintah kota menggelar acara yang mungkin paling absurd dalam sejarah administrasi publik: "Upacara Permintaan Maaf Nasional kepada Jaringan Miselium Bawah Tanah." Acara ini disiarkan langsung di televisi lokal, lengkap dengan pidato walikota yang sedikit canggung, paduan suara anak-anak menyanyikan lagu tentang pentingnya simbiosis mutualisme, dan persembahan simbolis berupa satu truk penuh pupuk kompos kualitas premium yang dituangkan ke lubang got utama di depan balai kota.
+
+Perlahan tapi pasti, kota mulai kembali normal. Bau aneh memudar menjadi aroma got biasa yang familiar. Suara-suara misterius lenyap. Genangan air surut lebih cepat. Budi Santoso kecewa karena impian penghematan finansialnya pupus, tetapi setidaknya lantai kamar mandinya berhenti terasa seperti spons basah.
+
+Metropolis Megahjaya kembali menjadi kota yang (relatif) normal, meskipun sekarang dengan kesadaran kolektif yang baru dan sedikit tidak nyaman bahwa peradaban mereka berdiri—dan mengalir—di atas koloni jamur lendir raksasa yang sensitif. Dan kadang-kadang, jika Anda beruntung (atau tidak beruntung), Anda masih bisa menemukan sendok perak antik, kancing manset era Victoria, atau bahkan topi bowler miniatur yang muncul secara misterius dari lubang got terdekat, sebagai pengingat halus tentang siapa sebenarnya yang memegang kendali di bawah sana. Normalitas baru telah tiba, dan baunya sedikit seperti kompos.
+
+---
+
+**Illustration:** "A surreal scene depicting the mayor of a city, wearing a formal suit and a hard hat, solemnly pouring a bag of premium organic compost into a large, ornate manhole in front of a city hall building, while a children's choir sings awkwardly nearby and news cameras film the event. In the background, a giant, barely visible network of glowing slime mold tendrils can be faintly seen snaking beneath the city streets."

@@ -1,0 +1,37 @@
+# Konstruksi Kekar Beraroma Vanila
+
+## Sebuah Warisan yang Agak Lengket
+
+Bambang Perkasa, seorang pria yang namanya menyiratkan kekuatan fisik yang mengesankan namun postur tubuhnya lebih mirip tanda tanya yang kelelahan, baru-baru ini mewarisi sebuah properti. Ini bukan sembarang properti. Jika properti lain dibangun dari batu bata, kayu, atau beton yang membosankan, rumah warisan Bambang terbuat seluruhnya dari… yah, protein shake. Lebih tepatnya, campuran kompleks whey isolate, kasein micellar, dan sedikit perasa vanila Madagaskar sintetis, yang dipadatkan melalui proses yang hanya diketahui oleh mendiang pamannya yang eksentrik dan, mungkin, beberapa ilmuwan makanan yang terlalu banyak waktu luang.
+
+Pamannya, seorang fanatik kebugaran yang percaya bahwa segala sesuatu dalam hidup harus berkontribusi pada penambahan massa otot, meninggalkan wasiat yang sangat spesifik namun membingungkan. "Kepada keponakanku Bambang," begitu bunyinya, "aku wariskan fondasi terkuat untuk masa depanmu. Konsumsilah kebijaksanaannya, serap kekuatannya, dan jangan biarkan meleleh di bawah tekanan." Bambang awalnya mengira ini adalah metafora filosofis yang dalam. Ternyata, pamannya benar-benar serius soal 'meleleh'.
+
+Rumah itu sendiri, terletak di pinggiran kota yang tenang di mana satu-satunya hal yang lebih aneh dari arsitekturnya adalah keheningannya, tampak seperti gumpalan marshmallow raksasa berwarna krem pucat. Dindingnya sedikit kenyal jika ditekan, dan pada hari yang cerah, mengeluarkan aroma samar tapi persisten seperti ruang ganti gym yang terlalu banyak disemprot pengharum ruangan. Kehidupan sehari-hari di rumah protein shake menghadirkan tantangan unik. Misalnya, sarapan Bambang sering kali melibatkan mengikis sedikit dinding bagian dalam, mencampurnya dengan air, dan voilà! Sarapan instan kaya protein. Membersihkan rumah juga rumit; penggunaan air panas berlebih bisa menyebabkan dinding 'menggumpal', sementara pembersih kimia tertentu bereaksi tak terduga dengan matriks protein, menghasilkan busa berwarna pelangi yang sulit dihilangkan.
+
+## Tantangan Termodinamika dan Fauna Lokal
+
+Masalah sebenarnya dimulai saat musim kemarau tiba dengan intensitas yang hanya bisa disaingi oleh semangat instruktur aerobik. Suhu melonjak, dan rumah Bambang mulai menunjukkan tanda-tanda ketidakstabilan struktural. Dindingnya mulai 'berkeringat' cairan kental berwarna susu. Lantainya menjadi lengket seperti permen karamel yang ditinggalkan di bawah sinar matahari. Yang lebih mengganggu, fauna lokal mulai menunjukkan minat yang tidak sehat pada kediaman Bambang. Seekor kucing siam milik tetangga, yang entah bagaimana memiliki otot bisep yang lebih jelas daripada Bambang, terlihat menjilati dinding pondasi dengan penuh semangat. Kemudian datanglah semut-semut, yang berbaris rapi seolah-olah sedang dalam misi suci untuk mengangkut butiran-butiran protein kembali ke sarang mereka, mungkin untuk membangun ratu semut super berotot.
+
+Putus asa, Bambang mencari bantuan dari tetangga sebelahnya, Ibu Siti Nurbaya 5.0. Ibu Siti, seorang pensiunan insinyur perangkat lunak yang kini mendedikasikan hidupnya pada otomatisasi rumah dan berkebun hidroponik, mendekati masalah ini dengan efisiensi teknokratis. "Menurut sensor kelembaban infrasonik saya dan analisis spektografik komposisi dinding," katanya sambil mengamati tabletnya yang menampilkan grafik 3D rumah Bambang, "rasio whey-kasein Anda tidak optimal untuk suhu lingkungan saat ini. Anda mengalami degradasi matriks protein tingkat beta."
+
+Solusinya, menurut Ibu Siti, adalah aplikasi "Nano-Coating Pelindung Hidrofobik rasa Alpukat". "Ini akan menciptakan penghalang mikro," jelasnya, "sekaligus memberikan profil asam lemak esensial yang bermanfaat bagi struktur." Bambang, yang tidak mengerti sepatah kata pun tetapi sangat ingin rumahnya berhenti meleleh, setuju.
+
+## Intervensi Korporat dan Resolusi Jeli
+
+Penyemprotan nano-coating alpukat memang berhasil… untuk sementara. Rumah itu kini mengeluarkan aroma alpukat yang samar, yang sayangnya, menarik jenis pengunjung baru: seekor bekantan yang tampak sangat bugar (kemungkinan besar hasil dari diet buah organik dan latihan panjat pohon yang intensif) yang mencoba menggigit sudut atap.
+
+Di tengah kekacauan inilah muncul sosok ramping berkemeja ketat dengan logo perusahaan "Otot Maksimal Nusantara". Dia memperkenalkan dirinya sebagai Agen Bugar Sejahtera. "Tuan Perkasa," katanya dengan senyum yang terlalu berkilau, "kami mendengar Anda mengalami sedikit… ketidaknyamanan struktural. Kami dari Otot Maksimal Nusantara menawarkan paket 'Pemeliharaan Properti Protein Premium'."
+
+Agen itu kemudian menjelaskan, dengan nada konspiratif, bahwa rumah Bambang sebenarnya adalah prototipe rahasia dari lini produk terbaru mereka: "Rumahku Ototku™ - Hunian yang Membangun Anda dari Dalam!". Rupanya, pamannya adalah salah satu investor awal yang eksentrik. Agen tersebut menawarkan kontrak pemeliharaan seumur hidup dengan biaya bulanan yang setara dengan cicilan rumah biasa, ditambah kewajiban untuk memberikan testimonial video setiap tiga bulan.
+
+Bambang, yang mulai merasa seluruh situasi ini lebih absurd daripada plot film fiksi ilmiah anggaran rendah, dengan sopan menolak tawaran itu. Agen Bugar Sejahtera hanya tersenyum lebih lebar, menyerahkan brosur mengkilap berisi gambar keluarga berotot tersenyum di depan rumah protein shake versi CGI, lalu pergi dengan langkah atletis.
+
+Ditinggal sendirian dengan rumahnya yang setengah meleleh, beraroma vanila-alpukat, dan dikerumuni satwa liar yang sadar kesehatan, Bambang mendapatkan ide. Sebuah ide gila, tentu saja, tapi dalam situasi ini, kewarasan tampak seperti pilihan yang membosankan. Dia menghabiskan sisa hari itu mengumpulkan bagian-bagian rumahnya yang paling cair ke dalam sebuah wadah plastik industri besar (yang secara misterius ditinggalkan pamannya di gudang). Dengan sedikit bantuan resep dari internet dan banyak pengadukan, dia berhasil mengubah genangan protein itu menjadi… jeli protein raksasa rasa vanila-alpukat.
+
+Keesokan paginya, Bambang dengan susah payah mendorong jeli raksasa itu ke pusat kebugaran lokal, "Gymnasium Gemilang", sebagai sumbangan anonim "untuk pemulihan pasca-latihan para anggota". Para anggota gym, yang selalu mencari cara baru untuk mengonsumsi protein, menyambut jeli bergoyang itu dengan antusiasme yang membingungkan.
+
+Rumah Bambang kini sedikit lebih kecil, beberapa sudutnya hilang, dan atapnya sedikit miring. Tapi anehnya, terasa lebih kokoh. Mungkin karena ventilasinya lebih baik, atau mungkin karena sebagian besar bagian yang paling tidak stabil sudah berakhir di perut para binaragawan. Bambang duduk di terasnya yang kini sedikit lebih lapang, menyesap air dari keran (yang untungnya masih terbuat dari logam biasa), dan merenung. Hidup di rumah protein shake memang merepotkan. Tapi setidaknya, dia tidak perlu khawatir kehabisan bahan sarapan. Dan siapa tahu, mungkin pamannya benar tentang kebijaksanaan dan kekuatan. Atau mungkin dia hanya orang tua aneh yang terlalu banyak minum protein shake. Bambang memutuskan untuk tidak terlalu memikirkannya.
+
+---
+
+**Illustration:** "A slightly melting, creamy-colored house made entirely of solidified protein shake, with a muscular Siamese cat licking the foundation wall, while the owner, a bewildered-looking man (Bambang), tries to apply a green avocado-flavored nano-coating spray, observed by a hyper-modern neighbor lady (Ibu Siti 5.0) holding a futuristic tablet showing complex graphs."

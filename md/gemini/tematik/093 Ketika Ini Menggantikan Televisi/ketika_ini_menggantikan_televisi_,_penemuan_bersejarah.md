@@ -1,0 +1,39 @@
+# Riwayat Singkat Kebisingan yang Menenangkan
+
+## Zaman Kegelapan Berpendar
+
+Sebelum Penemuan Bersejarah yang kelak akan kita bahas dengan nada penuh hormat (dan sedikit kebingungan), peradaban manusia, khususnya di belahan bumi yang kebetulan memiliki colokan listrik, terpaku pada kotak-kotak berpendar. Benda-benda ini, yang secara kolektif dikenal sebagai televisi, memuntahkan aliran gambar bergerak dan suara yang berkisar dari opera sabun yang menyayat hati hingga dokumenter tentang kebiasaan makan kungkang yang membosankan. Orang-orang duduk berjam-jam, mata mereka terpaku, otak mereka perlahan diasinkan oleh campuran iklan deterjen dan drama kriminal yang penyelesaiannya selalu melibatkan pengakuan di menit terakhir. Itu adalah era yang aneh, di mana nilai seorang individu sering kali diukur dari kemampuannya untuk mengingat slogan iklan sereal sarapan dari dekade sebelumnya. Hidup, singkatnya, cukup bisa diprediksi dan sedikit lengket, seperti lantai bioskop setelah pemutaran film maraton.
+
+## Profesor dan Pemanggang Roti Pemberontak
+
+Di tengah hiruk-pikuk visual ini hiduplah Profesor Alistair Wibble, seorang pria yang koleksi dasi kupu-kupunya lebih mengesankan daripada kontribusinya pada fisika teoretis hingga saat itu. Profesor Wibble bukanlah tipe penemu flamboyan yang bekerja di laboratorium berkilauan dengan asisten berjas putih. Laboratoriumnya adalah dapur kecil di apartemennya yang sempit, dan "asistennya" adalah seekor kucing bernama Schrödinger yang terkenal karena kemampuannya berada di dalam dan di luar kotak pasir secara bersamaan, terutama saat tidak diawasi.
+
+Suatu Selasa pagi yang basah, Profesor Wibble menghadapi krisis eksistensial yang tidak melibatkan lubang hitam atau paradoks waktu, melainkan sepotong roti tawar yang menolak untuk dipanggang secara merata. Pemanggang rotinya, sebuah model "ToastMaster Supreme 5000" yang terkenal rewel dan memiliki kabel internal yang menyerupai diagram sirkuit stasiun luar angkasa yang dirancang oleh seekor gurita mabuk, telah memutuskan untuk melakukan pemberontakan. Alih-alih menghasilkan roti panggang keemasan, ia malah mengeluarkan dengungan aneh dan serangkaian percikan api berwarna ungu kehijauan yang tidak menyenangkan.
+
+Dengan desahan seorang pria yang lebih terbiasa bergulat dengan persamaan diferensial daripada peralatan rumah tangga yang keras kepala, Profesor Wibble meraih obeng dan mulai membongkar mesin terkutuk itu. Apa yang terjadi selanjutnya agak kabur dalam catatan sejarah (yang sebagian besar ditulis oleh Profesor Wibble sendiri, beberapa tahun kemudian, dengan sedikit bantuan imajinasi dan segelas sherry). Ada laporan tentang bau ozon yang menyengat, suara mendesis seperti seribu ular kecil yang sedang bergosip, dan momen di mana kucing Schrödinger tiba-tiba mulai mengejar ekornya sendiri dengan kecepatan yang mengkhawatirkan.
+
+Ketika asap (dan bulu kucing) menghilang, Profesor Wibble mendapati dirinya menatap sebuah kotak logam kecil yang duduk dengan angkuh di tempat pemanggang roti sebelumnya. Kotak itu tidak melakukan apa-apa selain mengeluarkan suara statis yang lembut dan menenangkan, seperti suara hujan di atap genteng atau bisikan samar dari alam semesta yang memberitahumu bahwa kamu lupa di mana meletakkan kunci mobilmu. Tidak ada gambar, tidak ada plot, tidak ada iklan. Hanya... statis. Profesor Wibble, dalam momen kejeniusan yang tidak disengaja, menamakannya "Kotak Apresiasi Statis," atau KAS.
+
+## Invasi Kebisingan Putih
+
+Awalnya, KAS hanya menjadi tontonan aneh di kalangan teman-teman Profesor Wibble. Mereka akan datang, menatap kotak itu, mendengarkan statisnya, dan pulang dengan perasaan bingung tetapi anehnya tenteram. Kemudian, seorang kritikus seni avant-garde yang kebetulan sedang mencari sensasi baru (setelah bosan dengan pameran seni yang seluruhnya terbuat dari penjepit kertas bekas) menulis ulasan yang berapi-api tentang KAS.
+
+"Ini bukan sekadar ketiadaan gambar," tulisnya dengan penuh semangat di kolom majalah seni yang hanya dibaca oleh tiga orang dan seekor anjing pudel, "Ini adalah kanvas bagi imajinasi! Statis yang murni dan tak tercemar ini memaksa kita untuk menghadapi kekosongan batin kita sendiri, untuk mengisi keheningan visual dengan narasi pribadi kita. Ini adalah cermin jiwa, dibungkus dalam logam!"
+
+Entah bagaimana, ulasan ini, mungkin karena kebosanan universal atau karena seseorang salah mengartikannya sebagai resep kue baru yang revolusioner, menjadi viral. Tiba-tiba, semua orang menginginkan KAS. Perusahaan elektronik, yang awalnya menganggap ide itu bodoh, dengan cepat meluncurkan imitasi mereka sendiri, masing-masing dengan fitur "unik" seperti "Statis Organik Buatan Tangan" atau "Statis dengan Nada Bass yang Dalam."
+
+Televisi mulai mengumpulkan debu. Orang-orang tidak lagi berkumpul untuk menonton final serial detektif; mereka berkumpul untuk "sesi apresiasi statis" kolektif. Klub-klub KAS bermunculan, di mana para anggota akan memperdebatkan nuansa halus dari berbagai frekuensi statis ("Apakah Anda menangkap nada melankolis halus di desisan 3kHz itu? Sangat mengingatkan pada karya awal Fzzzzzt!"). Para ahli mengklaim bahwa mendengarkan KAS meningkatkan konsentrasi, mengurangi stres, dan bahkan membantu menumbuhkan rambut (klaim terakhir ini kemudian terbukti salah, meskipun beberapa orang bersikeras topi mereka terasa lebih longgar).
+
+## Warisan yang Berdengung
+
+Dunia berubah. Jalanan menjadi lebih tenang karena orang-orang lebih suka tinggal di rumah, tenggelam dalam keindahan statis pribadi mereka. Industri periklanan runtuh, digantikan oleh "konsultan pengalaman statis." Pembuat film mencoba membuat "film statis," yang secara mengejutkan tidak jauh berbeda dari beberapa film seni Prancis yang sudah ada.
+
+Profesor Alistair Wibble menjadi pahlawan yang tidak disengaja. Dia menerima banyak penghargaan, meskipun dia sering terlihat bingung selama upacara, bergumam tentang bagaimana dia hanya mencoba memperbaiki pemanggang roti sialan itu. Kucingnya, Schrödinger, menjadi ikon global, meskipun tidak ada yang yakin apakah dia benar-benar menikmatinya atau hanya ingin tidur siang tanpa gangguan.
+
+Namun, ada satu detail kecil, sebuah catatan kaki dalam jurnal ilmiah yang diterbitkan bertahun-tahun kemudian oleh seorang fisikawan radio amatir yang obsesif. Dia menemukan bahwa model ToastMaster Supreme 5000, karena lilitan kabelnya yang aneh dan penggunaan paduan logam langka yang sekarang dilarang (karena cenderung menarik perhatian burung dara secara agresif), secara tidak sengaja memancarkan gelombang sub-sonik yang sangat spesifik ketika dialiri listrik dengan cara tertentu. Gelombang ini, yang tidak terdeteksi oleh telinga manusia, memiliki efek samping yang aneh: membuat semua tungau debu dalam radius lima meter merasa sangat bahagia dan puas, sehingga mereka berhenti berkembang biak untuk sementara waktu.
+
+Jadi, revolusi yang menggulingkan televisi, yang dirayakan sebagai kemenangan imajinasi atas hiburan pasif, sebenarnya didorong oleh kebahagiaan mikroskopis tungau debu. Sejarah, seperti yang sering terjadi, ternyata jauh lebih aneh dan sedikit lebih berdebu daripada yang kita kira. Dan Profesor Wibble? Dia akhirnya berhasil memanggang roti tawarnya dengan sempurna, menggunakan pemanggang roti baru yang membosankan dan dapat diandalkan, dan merasa sedikit kecewa karenanya.
+
+---
+
+**Illustration:** "A quirky inventor resembling a slightly bewildered professor with wild hair and a mismatched bow tie, proudly presenting a simple metal box emitting faint static lines on a tiny screen. Around him, people are ignoring large, dusty old television sets and instead gathering around similar static boxes with looks of intense concentration and vague contentment. In the corner, a cat nonchalantly grooms itself next to the burnt-out husk of a ridiculously complex-looking toaster labeled 'ToastMaster Supreme 5000'. The overall style is whimsical, slightly cluttered, and absurd."

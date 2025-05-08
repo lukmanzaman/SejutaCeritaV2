@@ -1,0 +1,53 @@
+# Hari Ketika Lubang Berhenti Menganga
+
+## Bab Satu: Di Mana Alarm Gagal dan Kopi Menjadi Mitos
+
+Barnaby Grumbles terbangun bukan oleh simfoni digital alarmnya yang biasanya presisi hingga nanodetik, melainkan oleh keheningan yang menindas. Keheningan semacam ini biasanya hanya ditemukan di perpustakaan yang penjaganya sangat galak atau di ruang hampa udara sesaat sebelum lubang hitam menelan sebuah planet kecil yang tidak beruntung. Bagi Barnaby, seorang pria yang jadwal hidupnya diatur oleh denyut elektronik—mulai dari sikat gigi elektrik, pemanas air instan, mesin kopi otomatis, hingga komputer akuntansinya yang menyimpan rahasia kelam angka-angka—keheningan ini adalah bencana eksistensial skala pribadi.
+
+Ia meraba-raba nakas, mencari tombol snooze pada jam alarmnya yang gelap gulita. Nihil. Ponselnya, yang semalam ia colokkan dengan penuh keyakinan pada stop kontak di dinding, juga mati total, layaknya ikan buntal yang kehabisan udara di daratan. kepanikan mulai merayapi tulang punggung Barnaby seperti pasukan semut yang sedang melakukan manuver militer. Tanpa kopi paginya, fungsi kognitifnya akan menurun drastis ke level amuba yang sedang bingung. Tanpa jadwal digitalnya, harinya akan menjadi serangkaian improvisasi kacau yang pasti berakhir dengan ia memakai dua kaus kaki berbeda warna dan mengirim laporan pajak ke alamat yang salah.
+
+Dengan langkah gontai seorang zombie yang baru kehilangan tujuan hidupnya (yaitu otak segar), Barnaby menuju dapur. Mesin kopinya menatapnya dengan tatapan kosong dan dingin. Lampu indikatornya yang biasanya bersinar ceria seperti mercusuar harapan di pagi hari, kini padam total. Ia mencoba mencolokkannya ke stop kontak lain. Hasilnya sama. Ia bahkan mencoba stop kontak di kamar mandi, tempat ia biasa mengisi daya sikat gigi elektriknya. Tetap saja, tidak ada percikan kehidupan elektronik.
+
+Saat itulah ia melihat selembar pamflet resmi terselip di bawah pintu apartemennya. Warnanya beige membosankan, jenis warna yang dipilih oleh komite birokrasi yang ingin terlihat serius tapi sebenarnya tidak tahu apa yang mereka lakukan. Judulnya ditulis dengan huruf kapital yang mengintimidasi: "PEMBERITAHUAN PENTING: IMPLEMENTASI PERATURAN KESEJAHTERAAN EMOSIONAL NASIONAL No. 42/KEEN/2024 TENTANG PENONAKTIFAN LUBANG SUMBER KETIDAKBAHAGIAAN (STOP KONTAK LISTRIK)."
+
+Barnaby membacanya dengan mata membelalak, jantungnya berdebar lebih kencang daripada saat ia menyadari telah salah memasukkan angka nol pada laporan keuangan klien penting. Isinya, secara ringkas (karena dokumen pemerintah jarang sekali ringkas), menyatakan bahwa berdasarkan studi mendalam yang dilakukan oleh Institut Kajian Kebahagiaan Terapan (yang belum pernah didengar Barnaby sebelumnya), ditemukan korelasi kuat antara keberadaan stop kontak listrik di dinding dan tingkat ketidakbahagiaan masyarakat. Teorinya, lubang-lubang menganga itu secara subtil menyedot energi positif dan memancarkan aura kesuraman laten. Solusinya? Menonaktifkan semua stop kontak secara nasional, demi kebahagiaan bersama. Efektif segera.
+
+"Menyedot kebahagiaan?" gumam Barnaby. "Yang menyedot kebahagiaanku sekarang adalah ketidakmampuan membuat secangkir kopi sialan!"
+
+## Bab Dua: Alternatif Absurd dan Pasar Gelap Kabel
+
+Kekacauan melanda kota lebih cepat daripada gosip di kantor. Orang-orang berkerumun di jalanan, bukan untuk protes (setidaknya belum), tapi untuk saling bertanya dengan panik bagaimana cara mengisi daya ponsel mereka. Beberapa mencoba metode putus asa seperti menggosok ponsel ke karpet atau menempelkannya ke kucing yang sedang tidur (tidak berhasil, dan kucingnya marah). Antrean panjang terbentuk di depan toko-toko yang menjual power bank bertenaga surya, yang tentu saja langsung ludes dalam hitungan menit, menyisakan rak-rak kosong dan harapan yang pupus.
+
+Pemerintah, dalam kebijaksanaannya yang tak terbatas, mengumumkan "Solusi Energi Alternatif Rakyat". Munculah pedagang-pedagang kaki lima dadakan yang menjual perangkat-perangkat aneh. Barnaby, dalam keputusasaannya untuk mendapatkan kafein, tergoda membeli "Generator Kinetik Emosional 3000" dari seorang pria bernama Pak Sastro yang memiliki senyum terlalu lebar dan kumis yang tampaknya hidup mandiri.
+
+"Cara kerjanya mudah, Pak!" jelas Pak Sastro dengan antusias. "Anda cukup salurkan emosi negatif Anda—marah, frustrasi, kesal karena tidak bisa nonton serial favorit—ke dalam pedal ini. Semakin kuat emosi Anda, semakin besar listrik yang dihasilkan!" Ia menunjuk sebuah rakitan aneh yang terlihat seperti sepeda statis yang dirakit oleh insinyur mabuk menggunakan suku cadang mesin jahit dan hamster wheel (untungnya tanpa hamster). Sebuah kabel menjuntai dari dinamo kecil yang terhubung ke pedal.
+
+Barnaby, didorong oleh kebutuhan kafein yang akut, membeli alat itu. Ia membawanya pulang, memasang kabelnya ke mesin kopi, dan mulai mengayuh sambil memikirkan semua ketidakadilan di dunia: larangan stop kontak, laporan pajak yang menumpuk, fakta bahwa kaus kakinya mungkin tidak serasi hari ini. Mesin kopi itu berkedip lemah, lalu mengeluarkan suara erangan menyedihkan sebelum mati lagi. Rupanya, tingkat kemarahan Barnaby hanya cukup untuk menghasilkan listrik setara kunang-kunang yang sedang lesu.
+
+Sementara itu, pasar gelap mulai berkembang. Bukan narkoba atau senjata, melainkan kabel ekstensi, stop kontak portabel ilegal, dan bahkan jasa "colok listrik selundupan" di lokasi-lokasi rahasia. Tetangga Barnaby, Bu Retno, seorang pensiunan guru yang biasanya ramah, kini terlihat sering keluar masuk apartemennya membawa tas besar yang mencurigakan dan berbisik tentang "sambungan murni" dengan harga premium.
+
+Birokrasi pun tak mau kalah dalam menambah kekacauan. Untuk mendapatkan izin khusus menggunakan listrik (misalnya untuk peralatan medis), seseorang harus mengisi Formulir IJL-7B/Rev.4, yang membutuhkan tanda tangan dari Departemen Energi Alternatif, Departemen Kesehatan Emosional, Departemen Keindahan Interior Perkotaan, dan, entah kenapa, Departemen Urusan Burung Kenari Nasional. Prosesnya diperkirakan memakan waktu antara enam bulan hingga kiamat kecil.
+
+## Bab Tiga: Bau Konspirasi dan Memo yang Bocor
+
+Hari-hari berlalu dalam kabut kelelahan rendah kafein dan frustrasi mengayuh generator emosional. Barnaby mulai memperhatikan sesuatu yang aneh. Di tengah kekacauan tanpa listrik ini, iklan-iklan besar untuk perusahaan bernama "AetherWatt" mulai bermunculan di mana-mana. Mereka menawarkan solusi "Energi Nirkabel Revolusioner" yang bisa mengalirkan listrik langsung ke perangkat tanpa perlu kabel atau stop kontak. Harganya? Sangat mahal, tentu saja. Dan teknologinya? Masih agak misterius dan belum teruji secara luas.
+
+Kecurigaan Barnaby tumbuh seperti jamur di musim hujan. Mengapa larangan stop kontak ini begitu mendadak? Mengapa solusinya kebetulan datang dari satu perusahaan besar yang baru muncul? Dan siapa sebenarnya Institut Kajian Kebahagiaan Terapan itu? Ia mencoba mencari informasinya di perpustakaan kota (karena internet di rumahnya mati), tetapi hanya menemukan referensi samar dan alamat kantor yang ternyata adalah toko binatu yang sudah tutup.
+
+Kemudian, datanglah momen pencerahan, bukan dari bola lampu (karena tidak ada listrik), melainkan dari selembar kertas kusam yang diselipkan di bawah pintu apartemennya oleh sosok misterius berjubah (yang mungkin saja petugas pengantar pizza yang salah alamat, tapi Barnaby lebih suka versi misterius). Kertas itu adalah salinan memo internal yang bocor dari Kementerian Keharmonisan Visual.
+
+Memo itu, yang ditulis dengan jargon birokrasi yang memusingkan, pada intinya mengungkapkan kebenaran yang jauh lebih masuk akal (dan sinis) daripada teori lubang penyedot kebahagiaan. Studi yang menjadi dasar pelarangan itu ternyata dibiayai sepenuhnya oleh AetherWatt. Data "korelasi" antara stop kontak dan ketidakbahagiaan sebenarnya adalah data keluhan masyarakat tentang tagihan listrik AetherWatt yang mahal dalam uji coba terbatas mereka. Lubang stop kontak tidak menyedot kebahagiaan; tagihan AetherWatt-lah yang melakukannya.
+
+Dan sebagai puncaknya, Menteri Keharmonisan Visual, Reginald Pompous, yang dengan fasih berbicara di televisi tentang bahaya laten lubang dinding, ternyata memiliki saham dalam jumlah yang sangat signifikan di AetherWatt. Larangan stop kontak bukanlah kebijakan demi kesejahteraan emosional, melainkan skema pemasaran paling absurd dan merepotkan dalam sejarah peradaban manusia.
+
+## Bab Empat: Kemarahan Bertenaga Kinetik dan Normalitas yang Baru
+
+Kebenaran menyebar lebih cepat daripada listrik di kabel tembaga (seandainya masih ada). Kemarahan publik meledak. Kali ini, orang-orang tidak hanya bingung; mereka marah. Menariknya, banyak yang menyalurkan kemarahan mereka dengan mengayuh Generator Kinetik Emosional mereka sekuat tenaga. Untuk sesaat, kota itu diterangi oleh kedipan sporadis lampu-lampu kecil dan suara dengungan mesin kopi yang mencoba hidup kembali, didorong oleh amarah kolektif.
+
+Pemerintah, menghadapi potensi pemberontakan bertenaga emosi negatif, buru-buru mencabut Peraturan No. 42/KEEN/2024. Stop kontak diaktifkan kembali. Namun, tentu saja, tidak semudah itu. Sekarang ada peraturan baru tentang "Standarisasi Pemasangan Kembali Lubang Sumber Energi" yang melibatkan formulir baru (Formulir SPK-Reaktivasi/Alfa) dan inspeksi oleh teknisi bersertifikat dari Akademi Listrik Emosional Nasional (yang baru dibentuk kemarin).
+
+Barnaby Grumbles akhirnya bisa menikmati kopi paginya lagi. Alarm digitalnya kembali bernyanyi. Komputernya menyala, siap menampilkan angka-angka yang membosankan. Hidup kembali normal, atau setidaknya senormal mungkin setelah mengalami trauma kolektif akibat lubang dinding yang dituduh mencuri kebahagiaan. Generator Kinetik Emosional 3000 kini teronggok di sudut ruangan, menjadi pajangan aneh dan pengingat absurditas birokrasi dan keserakahan korporasi. Terkadang, saat merasa sangat kesal dengan tagihan listrik (yang ironisnya sekarang lebih mahal karena biaya "reaktivasi"), Barnaby tergoda untuk mengayuhnya lagi. Bukan untuk listrik, tapi sekadar untuk menyalurkan emosi. Siapa tahu, mungkin memang ada gunanya.
+
+---
+
+**Illustration:** "A chaotic city street scene where people are desperately trying to charge their phones using absurd methods: one person vigorously rubbing a phone against a fluffy cat, another attaching wires to a potato, while in the background, a government official in a crisp suit nervously pedals a giant, steampunk-style 'Emotional Kinetic Generator' powering a single dim lightbulb above his head. Panic and dark humor fill the air, rendered in a slightly exaggerated cartoon style."

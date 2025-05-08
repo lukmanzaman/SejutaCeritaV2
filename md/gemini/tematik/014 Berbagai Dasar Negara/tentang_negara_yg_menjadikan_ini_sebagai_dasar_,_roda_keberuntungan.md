@@ -1,0 +1,39 @@
+# Perputaran Agung Republik Untungnesia
+
+### Di Mana Nasib Ditentukan Oleh Putaran, Bukan Rapat Paripurna
+
+Republik Untungnesia bukanlah negara biasa. Tentu saja, banyak negara mengklaim hal serupa, biasanya merujuk pada kekayaan budaya, lanskap menakjubkan, atau fakta bahwa mereka memiliki jumlah jenis keju per kapita tertinggi di belahan bumi selatan. Untungnesia berbeda. Keunikannya terletak pada fondasi pemerintahannya: sebuah Roda Keberuntungan raksasa yang dipoles mengkilap, berdiameter dua puluh meter, dan ditempatkan dengan megah di alun-alun ibu kota, Berputarjaya. Roda ini, yang secara resmi dikenal sebagai "Arbitrator Agung Takdir Nasional" (AATN), adalah penentu akhir dari segala urusan negara, mulai dari kebijakan pajak hingga pemilihan duta besar untuk negara-negara yang bahkan mungkin tidak ada lagi.
+
+Ide ini, seperti kebanyakan ide brilian yang mengubah peradaban, lahir dari keputusasaan dan sedikit terlalu banyak minuman fermentasi lokal yang disebut "Cairan Pencerah Pikiran" (efek samping utamanya adalah kehilangan ingatan jangka pendek dan keinginan kuat untuk menari cha-cha). Bapak Pendiri Untungnesia, seorang mantan akuntan bernama Budi Santoso yang bosan setengah mati dengan rapat komite yang tak berkesudahan, suatu malam, setelah sesi meneguk Cairan Pencerah Pikiran yang agak berlebihan, menatap kincir ria di pasar malam lokal. "Mengapa tidak?" gumamnya pada tiang lampu terdekat (yang tidak menjawab, karena tiang lampu jarang sekali terlibat dalam diskusi filosofis tentang tata negara). "Politik itu kan pada dasarnya lotere. Mengapa tidak membuatnya... lebih jujur?"
+
+Maka, lahirlah Untungnesia, negara di mana setiap pagi pukul sembilan tepat, AATN diputar oleh "Penjaga Putaran" terpilih (posisi ini juga ditentukan oleh putaran roda sebelumnya, tentu saja). Hasil putaran menentukan agenda nasional hari itu. Bisa jadi "Pajak Penghasilan Naik 15%", "Hari Libur Nasional Mendadak untuk Merayakan Jenis Jamur Langka", atau, pada suatu Selasa yang sangat membingungkan, "Semua Warga Wajib Mengenakan Topi Berbentuk Bebek".
+
+### Birokrasi Berbasis Peluang
+
+Bekerja sebagai pegawai negeri di Untungnesia adalah pengalaman yang... dinamis. Ambil contoh Pak Basuki, Kepala Departemen Penyesuaian Kebijakan Acak. Tugasnya adalah menerjemahkan hasil putaran AATN menjadi peraturan yang bisa (semacam) diterapkan. Ini adalah pekerjaan yang membutuhkan tingkat fleksibilitas mental yang biasanya hanya ditemukan pada guru yoga yang sangat lentur atau seekor gurita yang mencoba membuka toples selai kacang.
+
+Suatu Senin pagi, AATN mendarat di sektor "Reformasi Transportasi: Semua Kendaraan Harus Bergerak Mundur". Pak Basuki menghela napas panjang, memijat pelipisnya, dan mulai menyusun memo internal. "Perhatian," tulisnya, "Sesuai dengan Putaran Agung 47B/Senin, mulai pukul 10:00 hari ini, semua kendaraan bermotor, sepeda, gerobak dorong, dan skuter listrik diwajibkan untuk beroperasi dalam mode mundur hingga pemberitahuan lebih lanjut. Pengecualian diberikan untuk ambulans yang membawa pasien dengan kondisi kritis dan dapat membuktikan bahwa bergerak maju secara signifikan lebih cepat, dengan formulir persetujuan rangkap tiga."
+
+Tentu saja, kekacauan terjadi. Jalanan dipenuhi bunyi klakson yang marah dan serangkaian tabrakan kecil yang membingungkan. Namun, secara ajaib, tingkat kecelakaan fatal justru menurun drastis, kemungkinan besar karena semua orang bergerak sangat lambat dan sangat hati-hati. Minggu berikutnya, AATN memutuskan "Kembali ke Mode Maju, Tapi Klakson Hanya Boleh Dibunyikan dengan Nada Minor". Pak Basuki hanya bisa mengangkat bahu. Setidaknya itu lebih mudah diimplementasikan.
+
+### Efek Samping Tak Terduga dari Ketidakpastian Konstan
+
+Kehidupan di Untungnesia, bagi warganya, adalah latihan terus-menerus dalam beradaptasi. Mereka terbiasa bangun pagi dan memeriksa "Berita Putaran Harian" untuk mengetahui apakah hari ini mereka harus membayar pajak baru untuk bayangan mereka sendiri atau apakah pemerintah tiba-tiba memutuskan bahwa warna ungu adalah ilegal.
+
+Namun, ada efek samping yang menarik. Karena ketidakpastian adalah norma, warga Untungnesia menjadi sangat ahli dalam perencanaan jangka pendek dan improvisasi. Mereka juga mengembangkan rasa humor yang sangat kering dan kemampuan luar biasa untuk menemukan sisi baik dari situasi paling absurd sekalipun. Ketika AATN memutuskan "Semua Anjing Peliharaan Diberi Jabatan Kehormatan di Pemerintahan Lokal", para pemilik anjing tidak panik. Mereka malah sibuk membuatkan lencana kecil untuk hewan peliharaan mereka dan memperdebatkan departemen mana yang paling cocok untuk seekor chihuahua pemarah (Departemen Pengaduan Publik, tentu saja).
+
+Ada juga teori yang beredar, biasanya dibisikkan di kedai kopi setelah tengah malam, bahwa AATN sebenarnya tidak sepenuhnya acak. Beberapa orang curiga ada pola tersembunyi, mungkin dikendalikan oleh Penjaga Putaran yang licik atau bahkan oleh komite rahasia yang menggunakan roda sebagai kambing hitam untuk kebijakan-kebijakan aneh mereka. Seorang profesor statistika bernama Profesor Herman pernah mencoba membuktikannya, menghabiskan bertahun-tahun mengumpulkan data putaran, mencari bias atau algoritma tersembunyi. Usahanya berakhir sia-sia ketika AATN suatu hari mendarat di sektor "Semua Data Statistik Dianggap Tidak Valid dan Harus Digunakan Sebagai Pembungkus Ikan". Profesor Herman, setelah merenung sejenak, memutuskan untuk membuka toko ikan. Ternyata cukup menguntungkan.
+
+### Krisis dan Putaran Penentu
+
+Ketahanan sistem Untungnesia benar-benar diuji ketika negara tetangga yang jauh lebih besar dan jauh lebih konvensional, Republik Serius Banget, tiba-tiba menyatakan klaim atas Pulau Kecil Berbatu yang secara teknis milik Untungnesia (meskipun satu-satunya penghuninya adalah koloni burung camar yang sangat teritorial). Ketegangan meningkat. Duta besar dipanggil pulang. Pidato berapi-api (dari pihak Republik Serius Banget) disiarkan.
+
+Di Untungnesia, semua mata tertuju pada AATN. Pagi itu, alun-alun Berputarjaya penuh sesak. Penjaga Putaran, seorang wanita paruh baya bernama Ibu Siti yang sebelumnya adalah seorang pembuat kue, tampak sedikit gugup. Dengan dorongan yang mantap, roda berputar... berputar... melambat... dan akhirnya berhenti di... "Wajib Belajar Bahasa Burung Camar Selama Satu Minggu".
+
+Ada keheningan sesaat. Lalu, tawa meledak. Bukan tawa mengejek, tapi tawa lega yang aneh. Di seberang perbatasan, para jenderal Republik Serius Banget, yang mengharapkan deklarasi perang atau setidaknya pernyataan diplomatik yang tegas, benar-benar bingung. Laporan intelijen mereka tentang "wajib belajar bahasa burung camar" dianggap sebagai kode rahasia yang sangat canggih atau lelucon yang sangat buruk. Setelah beberapa hari kebingungan, dan karena tidak tahu harus berbuat apa lagi, mereka diam-diam menarik klaim mereka atas pulau itu. Ternyata, absurditas bisa menjadi bentuk pertahanan yang sangat efektif.
+
+Apakah sistem pemerintahan Untungnesia ideal? Mungkin tidak. Apakah itu efisien? Jelas tidak. Apakah itu adil? Tergantung pada putaran roda hari itu. Tapi entah bagaimana, negara itu terus berjalan, berputar bersama rodanya, sebuah monumen hidup untuk gagasan bahwa terkadang, cara terbaik menghadapi ketidakpastian hidup adalah dengan melemparkannya pada putaran keberuntungan dan berharap yang terbaik. Atau setidaknya, berharap tidak mendarat di sektor "Wajib Memakai Celana di Kepala". Lagi.
+
+---
+
+**Illustration:** "A massive, ornate Wheel of Fortune stands in a bustling town square. Instead of money amounts, the segments have bizarre government policies written on them like 'Mandatory Duck Hats Tuesday' and 'Speak Only in Rhyme'. A slightly stressed-looking official in a suit is taking notes as the wheel, spun by an ordinary-looking woman in an apron, lands on 'Declare War on Bad Weather'. Citizens in the background react with mild amusement and resignation."

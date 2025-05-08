@@ -1,0 +1,41 @@
+# Lampion Memadamkan Akal Sehat
+
+## Di Mana Semuanya Bermula, Mungkin
+
+Sejarah, seperti yang sering terjadi, cenderung lebih tertarik pada ledakan besar, invasi alien yang spektakuler, atau setidaknya pandemi bersin yang mematikan, ketika mencoba menjelaskan mengapa sebuah peradaban memutuskan untuk, yah, berhenti menjadi peradaban. Jarang sekali sejarah meluangkan waktu untuk mempertimbangkan kemungkinan yang jauh lebih membosankan, namun secara retrospektif, jauh lebih mungkin: bahwa semuanya berantakan hanya karena benda kecil yang bersinar dan digantung. Dalam kasus Kota Metropolis Gemerlap (nama yang ironisnya akan segera kehilangan relevansinya), benda itu adalah lampion.
+
+Bukan lampion biasa, tentu saja. Ini adalah era inovasi yang tak terkendali, di mana setiap objek rumah tangga, dari sikat gigi hingga penutup lubang got, harus memiliki versi "pintar" yang terhubung ke internet dan mungkin mampu memesan pizza secara mandiri (meskipun belum ada yang berhasil membuat penutup lubang got memesan pizza topping yang benar). Jadi, ketika "Lampion Aura Cemerlang X-9000" diluncurkan, dengan janji tidak hanya menerangi ruangan tetapi juga "menyelaraskan chakra interior" dan "memancarkan frekuensi kebahagiaan kuantum" (istilah pemasaran yang diciptakan oleh seorang intern yang baru saja menonton dokumenter fisika yang disalahpahami), publik menyambutnya dengan antusiasme yang biasanya hanya diperuntukkan bagi diskon besar-besaran atau kemunculan tiba-tiba kucing lucu di internet.
+
+## Fenomena Frekuensi Kebahagiaan
+
+Lampion Aura Cemerlang X-9000 memang indah. Terbuat dari serat bambu bio-luminisen yang direkayasa secara genetik (karena "alami" saja tidak cukup menjual), lampion ini memancarkan cahaya lembut yang berubah warna sesuai dengan "mood ruangan" – sebuah fitur yang sangat ambigu sehingga selalu tampak benar. Dalam beberapa minggu, lampion ini ada di mana-mana. Orang-orang menggantungnya di ruang tamu, kamar tidur, kamar mandi, bahkan di dalam kulkas (dengan alasan "menjaga kesegaran emosional sayuran").
+
+Pasar saham meroket untuk perusahaan pembuat lampion, "Sinar Abadi Jaya Sentosa", yang sebelumnya hanya dikenal karena memproduksi bola lampu hemat energi yang cenderung meledak secara spontan. Para pakar mulai bermunculan di acara bincang-bincang pagi, memuji-muji manfaat psikologis lampion. Seorang psikolog terkenal, Dr. Bambang Pencerahan (nama asli: Bambang Sudrajat, tapi "Pencerahan" terdengar lebih meyakinkan), menyatakan bahwa paparan terus-menerus terhadap cahaya lampion dapat meningkatkan IQ hingga 15 poin dan secara signifikan mengurangi keinginan untuk berdebat tentang politik di media sosial. Klaim terakhir ini saja sudah cukup untuk membuat penjualan meroket.
+
+Di tengah euforia ini, ada satu suara sumbang. Namanya Agus Prawiro, seorang pegawai rendahan di Departemen Statistik dan Hal-Hal Kurang Penting Lainnya. Agus, yang pekerjaannya sehari-hari melibatkan penghitungan jumlah staples yang hilang di kantor, mulai memperhatikan anomali. "Produktivitas nasional turun 8%," gumamnya pada suatu pagi, sambil menatap grafik yang menurun tajam. "Penjualan kopi turun drastis, tapi penjualan teh herbal 'Ketenangan Jiwa' naik 500%. Dan yang paling aneh," lanjutnya kepada rekan kerjanya yang sedang asyik mengatur ulang lampion mini di mejanya, "jumlah orang yang melaporkan 'kehilangan kunci rumah saat sedang di dalam rumah' meningkat secara eksponensial."
+
+Rekannya hanya tersenyum lembut, matanya memancarkan ketenangan kosong yang mulai menjadi ciri khas pengguna lampion. "Mungkin mereka terlalu bahagia untuk peduli pada hal-hal duniawi seperti kunci, Gus," jawabnya, sebelum kembali menyenandungkan lagu tema iklan Lampion Aura Cemerlang X-9000.
+
+## Komite dan Kekacauan Cahaya Remang
+
+Ketika lampu jalan mulai diganti dengan Lampion Aura Cemerlang versi raksasa, dan laporan tentang pilot pesawat yang "terlalu damai untuk mendarat" mulai bermunculan, pemerintah akhirnya memutuskan untuk bertindak. Mereka membentuk "Komite Tinggi Pengkajian Dampak Luminositas Nasional" (KTPDLN), sebuah nama yang begitu panjang sehingga rapat pertama hanya dihabiskan untuk mencoba menghafalnya.
+
+Komite ini, yang terdiri dari birokrat karir, seorang selebriti yang menjadi duta lampion, dan Dr. Bambang Pencerahan sendiri, menghabiskan enam bulan berikutnya memperdebatkan hal-hal krusial. Bukan tentang potensi bahaya lampion, tentu saja, tetapi tentang warna cahaya lampion mana yang paling kondusif untuk "diskusi produktif tingkat tinggi" (mereka akhirnya memilih warna nila lembut) dan apakah biskuit yang disajikan saat rapat harus bebas gluten atau tidak (keputusan ini ditunda tanpa batas waktu).
+
+Sementara itu, di luar gedung komite yang diterangi cahaya nila lembut, keadaan mulai menjadi... aneh. Orang-orang mulai melupakan cara mengoperasikan mesin cuci. Pertemuan bisnis berubah menjadi sesi meditasi massal yang tidak direncanakan. Penggunaan kalimat kompleks menurun drastis, digantikan oleh serangkaian "wow" dan "hmm" yang penuh makna (atau begitulah yang mereka rasakan). Bursa saham runtuh, bukan karena panik, tetapi karena para pialang saham terlalu sibuk mengagumi pola cahaya di langit-langit kantor mereka.
+
+Agus Prawiro, dalam tindakan putus asa terakhir, mencoba menyajikan datanya kepada KTPDLN. Dia menunjukkan korelasi yang tak terbantahkan antara peningkatan penjualan lampion dan penurunan tajam dalam kemampuan memecahkan teka-teki silang tingkat dasar secara nasional. Tanggapan komite? Mereka menyarankan agar Agus mencoba memasang Lampion Aura Cemerlang X-9000 di ruang kerjanya. "Mungkin Anda hanya perlu sedikit menyelaraskan chakra statistik Anda, Pak Agus," kata ketua komite dengan senyum ramah namun kosong.
+
+## Redupnya Sebuah Era
+
+Keruntuhan itu tidak datang dengan ledakan, tetapi dengan desahan kolektif yang puas. Teknologi tinggi perlahan-lahan ditinggalkan, bukan karena rusak, tetapi karena mengoperasikannya terasa... terlalu merepotkan. Gedung pencakar langit menjadi tempat yang bagus untuk menggantung lebih banyak lampion. Jalan raya yang kosong menjadi tempat yang damai untuk duduk dan menatap cahaya. Pengetahuan tentang pertanian, teknik, bahkan cara membuat api tanpa bantuan pemantik elektrik pintar, memudar dari ingatan kolektif, tergantikan oleh pengetahuan mendalam tentang gradasi warna lampion mana yang paling cocok dengan suasana senja.
+
+Beberapa generasi kemudian, Kota Metropolis Gemerlap – sekarang dikenal hanya sebagai "Lembah Cahaya Tenang" – adalah tempat yang sangat berbeda. Penduduknya hidup dalam komunitas kecil, bertukar hasil kebun sederhana dan kerajinan tangan dari serat tanaman. Mereka adalah orang-orang yang damai, tenang, dan sangat, sangat tidak produktif menurut standar lama. Di pusat setiap desa berdiri sebuah tiang tinggi, dihiasi dengan sisa-sisa Lampion Aura Cemerlang X-9000 yang sudah tidak berfungsi, kini dihormati sebagai relik suci dari "Zaman Pencerahan Agung".
+
+Seorang arkeolog dari peradaban tetangga (yang untungnya tidak pernah tergila-gila pada lampion) suatu hari menemukan tablet data tua milik Agus Prawiro. Dengan susah payah, dia menerjemahkan grafik dan statistik yang rumit itu. Kesimpulannya sungguh mengejutkan. "Luar biasa," gumam sang arkeolog. "Peradaban ini tampaknya runtuh karena... pencahayaan interior yang berlebihan?" Asistennya, seorang pemuda dari Lembah Cahaya Tenang, hanya tersenyum lembut. "Itu bukan keruntuhan, Tuan," katanya dengan suara halus. "Itu adalah transisi menuju kedamaian sejati. Lihat betapa indahnya cahaya senja memantul pada lampion suci itu?"
+
+Arkeolog itu menghela napas. Sejarah memang punya selera humor yang aneh. Dan terkadang, humor itu datang dalam bentuk bola lampu gantung yang terlalu ambisius.
+
+---
+
+**Illustration:** "A surreal cityscape of crumbling, vine-covered skyscrapers under a dusky sky, inhabited by people in simple, almost primitive clothing. The only light sources are thousands of colorful, softly glowing lanterns hanging everywhere, from windows, bridges, and makeshift poles. One person in the foreground is peacefully attempting to barter a potato for a particularly shiny, but non-functional, lantern, while ignoring a discarded, dusty smartphone lying nearby."

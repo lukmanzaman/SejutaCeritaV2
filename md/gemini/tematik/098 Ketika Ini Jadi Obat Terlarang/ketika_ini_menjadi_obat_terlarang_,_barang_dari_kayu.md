@@ -1,0 +1,43 @@
+# Misteri Serbuk Gergaji Jati Ngangenin
+
+## Awal Mula Kegemparan Serat Kayu
+
+Semua berawal dari Pak Jumadi Prawirohardjo, seorang pria paruh baya yang hidupnya begitu teratur hingga jadwal buang air besarnya bisa digunakan untuk menyetel jam atom—seandainya ada yang cukup peduli untuk melakukannya. Pak Jumadi bekerja di Dinas Kearsipan Wilayah IV Kota Depok, sebuah institusi yang tingkat kepentingannya sering disetarakan dengan mempelajari pola migrasi kutu kasur. Suatu sore yang lembap dan membosankan, seperti kebanyakan sore di Depok, Pak Jumadi sedang membersihkan kursi goyang peninggalan kakek buyutnya. Kursi itu terbuat dari kayu jati tua yang sudah lapuk di beberapa bagian, mengeluarkan serbuk halus setiap kali digoyang.
+
+Karena alergi debu—atau mungkin sekadar iseng karena bosan—Pak Jumadi tanpa sengaja menghirup segumpal serbuk kayu jati tersebut. Efeknya tidak langsung terasa. Mula-mula hanya bersin-bersin biasa. Namun, sepuluh menit kemudian, Pak Jumadi mendapati dirinya menangis tersedu-sedu mengenang masa kecilnya saat bermain kelereng di bawah pohon mangga yang sudah lama ditebang untuk pembangunan apartemen (yang kini mangkrak). Tidak hanya itu, tangannya tiba-tiba bergerak sendiri, meraih pisau dapur dan sebatang pensil, lalu mulai mengukir miniatur kursi goyang dari pensil tersebut dengan detail yang luar biasa. Selama tiga jam berikutnya, Pak Jumadi, dalam keadaan setengah sadar dan berlinang air mata nostalgia, berhasil memproduksi dua belas miniatur perabotan dari berbagai alat tulis kantor.
+
+Keesokan harinya, merasa agak aneh tapi segar, Pak Jumadi membawa salah satu miniatur buatannya ke kantor. Rekannya, Bu Sri Lestari dari bagian fotokopi, mengagumi karya itu. Pak Jumadi, dalam kemurahan hati yang tidak biasa (mungkin sisa efek serbuk kemarin), memberikan sedikit serbuk kayu dari kursi goyangnya yang ia simpan di kantong plastik kecil, "Untuk inspirasi," katanya, tanpa tahu persis apa maksudnya.
+
+Bu Sri, yang sedang jenuh dengan pekerjaannya memfotokopi formulir cuti rangkap lima, mencoba menghirup serbuk itu di toilet. Hasilnya spektakuler. Ia tidak hanya mengenang masa lalunya sebagai juara lomba menyanyi tingkat RT, tetapi juga mendadak memiliki kemampuan melipat kertas fotokopi menjadi origami berbentuk hewan-hewan purba yang akurat secara anatomis. Kabar tentang "serbuk ajaib" Pak Jumadi menyebar lebih cepat dari gosip perselingkuhan kepala dinas. Dalam seminggu, separuh pegawai Dinas Kearsipan Wilayah IV terlihat sesekali menyeka air mata sambil mengukir, melipat kertas, atau melakukan kerajinan tangan tak terduga lainnya dengan tatapan menerawang.
+
+## Lahirnya Badan Pengawasan Obat dan Serat Kayu Terlarang
+
+Fenomena ini akhirnya sampai ke telinga pemerintah pusat, yang seperti biasa, bereaksi dengan kepanikan terstruktur. Setelah rapat kabinet darurat yang diwarnai perdebatan sengit tentang apakah serbuk kayu termasuk narkotika golongan satu atau hanya suplemen peningkat kreativitas, dibentuklah sebuah badan baru: Badan Pengawasan Obat dan Serat Kayu Terlarang (BPOSKT). Dipimpin oleh Bapak Drs. H. Bambang Subagyo, M.Si., Ph.D. (Gelar Ph.D.-nya didapat dari Universitas Korespondensi Antah Berantah), BPOSKT segera menetapkan Kayu Jati jenis tertentu, yang kemudian populer disebut "Jati Ngangenin", sebagai zat terlarang.
+
+Operasi penertiban pun dimulai. Razia besar-besaran digelar di toko-toko mebel antik, pengrajin kayu, bahkan di rumah-rumah warga yang memiliki perabotan kayu jati tua. Tim BPOSKT, yang terdiri dari mantan petugas Satpol PP dan beberapa sarjana kehutanan yang salah jurusan, bergerak dengan sigap namun sering kali salah target. Mereka pernah menggerebek sebuah pabrik tusuk gigi, menyita seluruh persediaan dengan alasan "potensi disalahgunakan menjadi serbuk mikro," dan menangkap seorang penjual arang kayu karena dianggap sebagai "pengedar produk turunan kayu ilegal."
+
+Pak Jumadi, sang sumber masalah yang tak disengaja, tentu saja panik. Kursi goyang keramatnya kini menjadi barang bukti paling dicari di republik ini. Dengan bantuan Bu Sri (yang kini ahli membuat peta pelarian dari kertas bekas), Pak Jumadi menyembunyikan kursi itu di gudang arsip kantor, di antara tumpukan dokumen sensus penduduk tahun 1978 yang tak seorang pun pernah membukanya lagi.
+
+## Investigasi yang Berbelit dan Seorang Tukang Kayu Eksentrik
+
+Penyelidikan BPOSKT dipimpin oleh Inspektur Wibowo, seorang pria yang memiliki keyakinan teguh bahwa semua masalah di dunia bisa diselesaikan dengan formulir yang tepat dan materai yang cukup. Wibowo mencurigai adanya sindikat besar di balik peredaran "Jati Ngangenin". Fokus utamanya tertuju pada Pak Bejo, seorang tukang kayu tua yang tinggal di pinggiran Depok. Pak Bejo dikenal eksentrik; ia hanya mau mengerjakan pesanan mebel jika bintang-bintang berada pada konstelasi yang tepat, dan sering terlihat berbicara dengan kusen pintu.
+
+Rumah Pak Bejo memang penuh dengan potongan kayu jati tua. Inspektur Wibowo yakin inilah pusat distribusinya. Penggerebekan pun dilakukan. Namun, yang ditemukan hanyalah tumpukan kayu biasa, beberapa alat pahat berkarat, dan seekor kucing belang tiga yang menatap tim BPOSKT dengan pandangan menghina. Pak Bejo, saat diinterogasi, hanya menjelaskan bahwa ia mengumpulkan kayu tua karena "mereka memiliki jiwa dan cerita," sebuah penjelasan yang membuat Inspektur Wibowo pusing dan meminta formulir pemeriksaan kejiwaan (yang ternyata belum tersedia di BPOSKT). Pak Bejo jelas bukan gembong narkoba kayu yang mereka cari; dia hanyalah seorang pria tua penyuka kayu dengan selera humor kosmik yang aneh. Dia adalah umpan palsu yang sempurna.
+
+Sementara itu, di gudang arsip, Pak Jumadi mulai menyadari sesuatu yang janggal. Efek "Ngangenin" dari serbuk kayu kursinya terasa semakin lemah. Miniatur yang dihasilkannya kini lebih mirip gumpalan kayu tak berbentuk. Bu Sri juga mengeluh origami hewan purbanya mulai kehilangan detail. Mereka berdua, dalam keputusasaan kreatif, memutuskan untuk memeriksa kursi goyang itu lebih teliti.
+
+## Penemuan yang Mengubah Segalanya (Lagi)
+
+Dengan menggunakan kaca pembesar pinjaman dari bagian mikrofilm, mereka menemukan sumber masalah sebenarnya. Bukan kayu jatinya yang menyebabkan efek psikoaktif. Melainkan sejenis jamur mikroskopis berwarna ungu pucat yang tumbuh di serat-serat kayu lapuk kursi tersebut! Jamur inilah, Mycelium Nostalgiaformis Depokensis (nama sementara yang diberikan Bu Sri), yang melepaskan spora pemicu kenangan dan dorongan mengukir. Kayu jati tua itu hanyalah inangnya.
+
+Penemuan ini menghadirkan dilema baru. Bagaimana cara menjelaskannya pada BPOSKT tanpa harus menyerahkan kursi goyang keramat itu? Dan bagaimana nasib para "pecandu" serbuk kayu yang kini mengalami sakau kreativitas?
+
+Pak Jumadi, dalam momen pencerahan yang dipicu oleh sisa-sisa spora jamur terakhir, mendapat ide. Ia mengumpulkan serpihan jamur yang tersisa, mencampurnya dengan tepung sagu, dan mengemasnya dalam kapsul obat batuk kosong. Ia kemudian secara anonim mengirimkan sampel "obat penawar" ini ke kantor BPOSKT dengan catatan: "Untuk mengatasi epidemi Jati Ngangenin, fokus pada jamurnya, bukan kayunya. Salam, Mantan Pengguna."
+
+Inspektur Wibowo, setelah menerima paket misterius itu dan mengisi tiga formulir laporan barang bukti tak dikenal, memutuskan untuk mengujinya (setelah melalui rapat internal selama dua hari). Hasilnya positif. BPOSKT pun mengalihkan fokus operasinya dari tukang kayu ke pemburu jamur. Perburuan "Jati Ngangenin" berubah menjadi perburuan Mycelium Nostalgiaformis Depokensis.
+
+Pak Jumadi dan Bu Sri akhirnya bisa bernapas lega. Kursi goyang itu tetap aman di gudang arsip, kini hanya sebuah kursi tua biasa tanpa kekuatan magis. Kehidupan di Dinas Kearsipan Wilayah IV Kota Depok kembali normal, atau senormal mungkin di tempat seperti itu. Hanya saja, sesekali, jika angin bertiup dari arah gudang arsip, beberapa pegawai mengaku mencium aroma samar jamur dan tiba-tiba merasa ingin sekali mengenang masa lalu sambil melipat kertas. Tapi itu mungkin hanya perasaan mereka saja. Atau mungkin juga tidak. Di Depok, siapa yang bisa benar-benar tahu?
+
+---
+
+**Illustration:** "A chaotic scene inside a dusty Indonesian government archive warehouse. An anxious middle-aged man in a civil servant uniform (Pak Jumadi) and a woman (Bu Sri) are secretly examining an old teak rocking chair with a magnifying glass, revealing tiny glowing purple mushrooms. Around them, stacks of old documents lean precariously. In the background, inept BPOSKT officers in ill-fitting uniforms are comically searching for wood dust, one sniffing a wooden ruler suspiciously."

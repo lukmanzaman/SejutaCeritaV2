@@ -1,0 +1,51 @@
+# Kalender Yang Seharusnya Tetap Dilipat Rapi
+
+### Babak Satu Dimana Sebuah Kesalahan Kecil Memiliki Konsekuensi Temporal Yang Agak Merepotkan
+
+Budi Santoso adalah tipe pria yang keberadaannya sering kali baru disadari ketika ia tidak sengaja menumpahkan kopi ke dokumen penting atau ketika mesin fotokopi di dekat mejanya mengeluarkan suara seperti seekor badger yang terjepit di knalpot. Pagi itu, mesin fotokopi—sebuah artefak prasejarah bermerek "Kronos Kopi 5000" yang entah bagaimana masih berfungsi meskipun usianya jelas sudah melampaui usia pensiun normal untuk peralatan kantor—memutuskan untuk melakukan protes eksistensialnya tepat ketika Budi sedang menggandakan dokumen paling sensitif yang pernah ia sentuh seumur hidupnya sebagai Staf Pelaksana Junior di Sub-Direktorat Penyesuaian Waktu dan Tanggal Merah Tak Terduga, sebuah cabang birokrasi yang begitu kabur eksistensinya hingga bahkan Google Maps pun menyerah untuk menandainya.
+
+Dokumen itu bersampul merah marun dengan stempel besar bertuliskan: "SANGAT AMAT RAHASIA SEKALI – JIKA ANDA MEMBACANYA, ANGGAP SAJA TIDAK PERNAH TERJADI". Judulnya lebih membingungkan lagi: "Prosedur Operasional Standar Penanganan Anomali Kalender Siklus Bulan Ketujuh Belas dan Implikasinya Terhadap Jadwal Libur Nasional (Revisi 34b)". Tugas Budi sederhana: buat lima salinan untuk rapat mendadak Kepala Sub-Direktorat, Pak Purnomo. Tapi Kronos Kopi 5000 punya rencana lain. Mesin itu macet, mengeluarkan bunyi grrr-krtk-krtk-ZZZZT yang mengerikan, dan menelan halaman tiga dokumen rahasia itu.
+
+Dalam kepanikan khas pegawai rendahan yang membayangkan karirnya berakhir sebelum sempat dimulai, Budi mencoba berbagai manuver heroik: menekan semua tombol secara acak, menggoyang-goyang mesin itu (yang hanya menghasilkan suara kertak lebih keras), dan akhirnya, dalam sebuah tindakan putus asa yang didorong oleh kafein dan rasa takut, mencoba 'mengakali' sistem digital mesin itu dengan menyambungkannya ke laptop kantornya via kabel USB yang ia temukan di laci berisi klip kertas berkarat dan permen basi. Entah bagaimana, alih-alih memperbaiki kemacetan, tindakan ini justru memicu serangkaian peristiwa digital yang aneh. Sebuah notifikasi pop-up muncul di layar laptop Budi: "File 'Revisi_34b_FINAL_SANGAT_RAHASIA_JANGAN_SEBARKAN.pdf' berhasil dikirim ke 'Grup WA Alumni SMA Tunas Bangsa 98'".
+
+Budi membeku. Grup WhatsApp itu beranggotakan lebih dari dua ratus orang, termasuk mantan pacarnya, guru fisikanya yang galak, dan seorang pria yang kini menjadi influencer makanan jalanan dengan jutaan pengikut yang terkenal suka menyebarkan gosip apa saja. Rahasia negara tentang sistem penanggalan baru saja bocor ke tempat yang lebih buruk dari WikiLeaks: grup alumni SMA.
+
+### Babak Dua Dimana Kepanikan Menyebar Lebih Cepat Dari Jadwal Libur Yang Baru
+
+Pak Purnomo, seorang pria yang rambutnya menipis sebanding dengan tingkat kesabarannya terhadap birokrasi, sedang menikmati momen langka ketenangan dengan secangkir kopi ketiga paginya ketika Budi menerobos masuk ke ruangannya dengan wajah sepucat kertas HVS bekas.
+
+"Pak... ada... ada sedikit masalah teknis... temporal... digital," gagap Budi, berusaha keras tidak menyebut kata 'WhatsApp' atau 'Alumni SMA'.
+
+Butuh waktu sekitar lima belas menit penjelasan yang berbelit-belit dan penuh perumpamaan yang tidak nyambung (Budi membandingkan kebocoran data dengan ketumpahan kuah soto ke keyboard) sebelum Pak Purnomo akhirnya mengerti skala bencana yang terjadi. Reaksinya adalah keheningan yang mencekam selama tiga puluh detik, diikuti oleh erangan panjang yang terdengar seperti suara paus terdampar yang baru menyadari ia lupa mematikan kompor di rumah.
+
+"Siklus Bulan Ketujuh Belas... Budi, apakah kamu sadar apa yang baru saja kamu lakukan?" suara Pak Purnomo bergetar. "Itu bukan sekadar jadwal libur! Itu... itu adalah fondasi dari... yah, sesuatu yang sangat rumit dan sebaiknya tidak dibicarakan!"
+
+Sementara itu, dunia luar mulai bereaksi. Tagar #KalenderRahasia dan #HariRabuHilang (meskipun dokumen itu tidak menyebutkan apa pun tentang hari Rabu) menjadi trending topic. Stasiun TV berita 24 jam menampilkan 'pakar waktu' dadakan yang berspekulasi tentang kemungkinan adanya bulan ke-13 yang tersembunyi atau bahwa Tahun Baru sebenarnya jatuh pada pertengahan Juli. Seorang presenter berita dengan sangat serius bertanya, "Apakah ini berarti zodiak kita selama ini salah?"
+
+Pemerintah, melalui Kementerian Urusan Hal-Hal Sepele (KUHS), mengeluarkan pernyataan resmi yang ditulis dengan gaya birokrasi paling murni: "Terkait informasi yang beredar mengenai potensi penyesuaian sistem penanggalan, kami menegaskan bahwa kalender Gregorian yang berlaku saat ini adalah sistem yang valid dan teruji. Adapun dokumen internal yang mungkin secara tidak sengaja tersirkulasi adalah bagian dari studi komparatif historis yang tidak relevan dengan praktik penjadwalan waktu kontemporer. Masyarakat diimbau untuk tetap tenang dan melanjutkan aktivitas seperti biasa, terutama membayar pajak tepat waktu." Pernyataan ini tentu saja sama sekali tidak menenangkan siapa pun dan hanya menambah bahan bakar ke api spekulasi.
+
+Budi, yang kini merasa seperti tokoh utama dalam novel thriller konspirasi murahan, mencoba menghapus jejak digitalnya, tetapi terlambat. Screenshot dokumen itu sudah menyebar luas, terutama bagian paling aneh: catatan kaki tentang "Hari Selipan Periodik" yang terjadi setiap 47 hari sekali. Deskripsinya samar: "Sebuah jeda temporal mikro yang diperlukan untuk rekonsiliasi diskrepansi kronologis minor akibat akumulasi inersia birokrasi. Tidak terdeteksi secara sadar, namun berkontribusi pada perasaan 'déjà vu' atau sensasi kehilangan kunci padahal ada di saku."
+
+### Babak Tiga Dimana Kebenaran Ternyata Jauh Lebih Konyol Dari Konspirasi
+
+Kepanikan mencapai puncaknya ketika sebuah memo internal kedua—yang sialnya terselip di antara tumpukan kertas di dekat Kronos Kopi 5000 dan ikut terkirim oleh Budi dalam kekacauan itu—mulai dianalisis oleh para netizen detektif. Memo ini, berjudul "Tindak Lanjut Rapat Komite Penanggulangan Keruntuhan Waktu Potensial (Edisi Darurat Teh Sore)", mengungkap kebenaran yang jauh lebih aneh dan, sejujurnya, lebih memalukan daripada konspirasi tingkat tinggi mana pun.
+
+Ternyata, "Sistem Penanggalan Siklus Bulan Ketujuh Belas" bukanlah kalender alternatif aktif atau rahasia kosmik. Itu adalah sistem cadangan yang dibuat pada tahun 1950-an oleh Kepala Biro Perencanaan Waktu pertama KUHS, seorang pria eksentrik bernama Profesor Radjiman Widjojoatmodjo, yang sangat terobsesi dengan gagasan bahwa waktu, seperti karet gelang, bisa meregang, menyusut, atau bahkan putus sama sekali. Profesor Radjiman, didorong oleh ketakutan irasional bahwa kalender Gregorian suatu hari nanti akan mengalami "kerusakan sistem fatal" (ia tidak pernah merinci apa penyebabnya, hanya bergumam tentang "burung hantu mekanis" dan "pengaruh medan magnet Jupiter"), merancang kalender cadangan yang sangat rumit ini sebagai jaring pengaman.
+
+Kalender Siklus Bulan Ketujuh Belas lengkap dengan Hari Selipan dan aturan kabisat yang membingungkan itu tidak pernah dimaksudkan untuk digunakan. Itu hanya disimpan di arsip terdalam KUHS, sebuah monumen kekhawatiran berlebihan seorang birokrat eksentrik. Alasan utama kerahasiaannya? Bukan karena kekuatannya yang mengubah waktu, tetapi karena para penerus Profesor Radjiman merasa malu mengakui bahwa pemerintah pernah menghabiskan anggaran—meskipun kecil—untuk mengembangkan rencana darurat temporal yang begitu absurd. Kebocoran ini adalah bencana humas, bukan krisis kronologis. Rahasia besarnya adalah bahwa tidak ada rahasia besar, hanya sebuah kekonyolan birokrasi masa lalu.
+
+### Babak Empat Dimana Semua Kembali Normal Kecuali Perasaan Aneh Setiap 47 Hari Sekali
+
+Setelah kebenaran (atau setidaknya versi kebenaran yang paling masuk akal dan paling tidak menarik) terungkap, kehebohan publik mereda secepat kemunculannya. Orang-orang kembali ke rutinitas mereka, menganggap seluruh insiden itu sebagai lelucon internet atau bukti lain ketidakbecusan pemerintah. Beberapa kelompok kecil pemuja waktu memang terbentuk, mengadakan pertemuan rahasia untuk 'merasakan' Hari Selipan, tetapi sebagian besar orang hanya mengangkat bahu.
+
+Budi Santoso tidak dipecat. Rupanya, memecat seseorang karena membocorkan rahasia yang ternyata memalukan adalah proses administrasi yang terlalu rumit. Sebagai gantinya, ia 'dipromosikan secara lateral' ke Divisi Pengarsipan Dokumen Yang Mungkin Berguna Tapi Mungkin Juga Tidak, sebuah ruangan tanpa jendela di basement gedung KUHS. Tugas barunya adalah menyortir berton-ton dokumen tua yang berbau debu dan keputusasaan.
+
+Pak Purnomo selamat dari badai itu, sebagian besar karena tidak ada orang lain yang cukup gila untuk mengambil alih jabatannya. Ia kembali menikmati kopinya, meskipun sekarang dengan sedikit rasa waspada setiap kali mendengar suara mesin fotokopi.
+
+Kehidupan terus berjalan. Kalender Gregorian tetap kokoh di dinding dan layar gawai. Namun, entah mengapa, setiap sekitar 47 hari, banyak orang melaporkan perasaan aneh yang samar—perasaan seperti baru saja melewatkan sesuatu yang penting, atau seperti ada jeda singkat dalam aliran waktu yang tidak bisa dijelaskan. Mungkin hanya efek plasebo massal. Atau mungkin... Profesor Radjiman tidak sepenuhnya salah.
+
+Di ruang arsipnya yang sunyi, Budi menemukan sebuah map lain yang bahkan lebih tua, bertuliskan: "Protokol Darurat Jika Hari Kamis Secara Tidak Sengaja Bertukar Tempat Dengan Selasa Sore – Draf Awal". Ia menatapnya sejenak, lalu dengan hati-hati meletakkannya kembali ke tumpukan paling bawah. Kali ini, ia tidak akan mendekati mesin fotokopi mana pun.
+
+---
+
+**Illustration:** "A chaotic government office scene in the style of a whimsical cartoon. Papers are flying everywhere. In the center, a panicked, sweating office worker (Budi) stands helplessly before a malfunctioning, smoking photocopy machine (Kronos Kopi 5000). On the wall behind him, a bizarre-looking clock has its hands tangled and points to impossible times like 'Late-ish' and 'Nearly Teatime'. Another bureaucrat (Pak Purnomo) is seen in the background clutching his head in despair next to a coffee mug labeled 'Yesterday Was Just Today Running Late'."

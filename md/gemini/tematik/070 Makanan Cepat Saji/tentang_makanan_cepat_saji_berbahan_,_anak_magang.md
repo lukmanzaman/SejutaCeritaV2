@@ -1,0 +1,49 @@
+# Burger Budi Bikin Bingung
+
+## Manual yang Lebih Berat dari Ekspektasi Karir
+
+Budi menatap Manual Operasional Krakatau Krunchies Edisi Revisi ke-17 Jilid 3B dengan perasaan campur aduk antara kagum dan ingin segera mencari pekerjaan lain, mungkin sebagai penata batu nisan yang tuntutannya tidak serumit ini. Manual itu, yang sampulnya berwarna oranye menyala serupa matahari terbenam di planet yang atmosfernya sebagian besar terdiri dari gas tawa, memiliki ketebalan yang bisa menyaingi kamus medis dan berat yang cukup untuk menahan pintu anti-badai. Budi, seorang anak magang yang baru saja dilepaskan dari rahim pendidikan formal ke dunia kerja yang kejam dan berbau minyak jelantah, merasa bahwa memahaminya adalah tugas pertamanya yang paling monumental.
+
+"Ingat, Budi," kata Pak Herman, manajer cabang yang rambutnya tampak menipis secara eksponensial sebanding dengan jumlah keluhan pelanggan per jam, "Manual ini bukan sekadar panduan. Ini adalah napas kita, detak jantung kita, cetak biru eksistensi Krakatau Krunchies. Setiap koma, setiap titik dua, setiap instruksi untuk mengelap meja searah jarum jam pada hari Selasa ganjil, itu semua sakral." Pak Herman mengatakannya dengan nada datar yang menyiratkan bahwa ia sudah mengucapkan kalimat itu ribuan kali, mungkin dalam tidurnya sekalipun.
+
+Budi mengangguk dengan khidmat, mencoba menyerap setiap kata seolah itu adalah wahyu ilahi, padahal kemungkinan besar hanya salinan dari memo internal yang ditulis oleh departemen Sumber Daya Manusia yang terlalu banyak minum kopi dan kurang tidur. Tugas pertama Budi, sesuai Bab 1, Ayat 3, Paragraf C manual: "Memastikan Stok Saus Tomat Cadangan Tidak Kurang dari Level 'Optimisme Hati-hati' dan Tidak Lebih dari 'Euforia Berlebihan'." Budi menghabiskan dua jam pertama mencoba menginterpretasikan grafik level saus tomat yang tampak seperti diagram sirkuit pesawat ulang-alik.
+
+Krakatau Krunchies sendiri adalah sebuah anomali dalam lanskap kuliner cepat saji. Mereka tidak membanggakan kecepatan pelayanan (yang seringkali setara dengan kecepatan lempeng tektonik bergerak) atau kebersihan (yang lebih merupakan konsep teoretis daripada praktik nyata), melainkan pada pengalaman "letusan rasa" dari menu andalan mereka: Letusan Lava Burger. Burger ini, menurut brosur promosi yang ditulis dengan gaya puitis berlebihan, "akan membawa lidah Anda pada perjalanan vulkanik menuju kepuasan tertinggi," yang secara praktis berarti burger itu sangat pedas dan sausnya cenderung meledak ke mana-mana saat digigit.
+
+## Saus Misterius dan Pelanggan yang Mempertanyakan Realitas
+
+Hari kedua Budi dihabiskan di stasiun persiapan bahan, sebuah area di belakang yang remang-remang dan beraroma seperti kaus kaki basah yang dilupakan di dalam loker gym. Tugasnya: mempersiapkan "Bumbu Rahasia Krakatau," komponen kunci dari Letusan Lava Burger. Manual, di Bab 7, Sub-bab "Keajaiban Bubuk Oranye," memberikan instruksi yang membingungkan: "Campurkan Bahan Alfa dan Bahan Beta dengan perbandingan Fibonacci yang dimodifikasi. Aduk searah rotasi Bumi jika bulan sedang purnama, berlawanan arah jika gerhana. Lakukan dengan semangat patriotisme yang membara namun tetap menjaga kerendahan hati seorang pertapa."
+
+Budi, yang nilai Fisika dan Ilmu Sosialnya pas-pasan, mencoba sebaik mungkin. Dia mengunduh aplikasi fase bulan, mencoba mengingat rasio Fibonacci (apakah itu 1, 1, 2, 3 atau 1, 2, banyak?), dan berusaha membangkitkan semangat patriotisme dengan menyenandungkan lagu "Maju Tak Gentar" sambil mengaduk bubuk oranye terang yang berbau samar seperti keju basi dan ambisi yang gagal. Hasilnya adalah gumpalan oranye yang tampak tidak lebih rahasia daripada debu di bawah sofa.
+
+Situasi menjadi lebih aneh ketika Budi harus berinteraksi dengan pelanggan saat jam sibuk karena kekurangan staf (sesuai manual Bab 12: "Kekurangan Staf adalah Kesempatan untuk Pertumbuhan Karakter"). Seorang wanita paruh baya dengan kacamata setebal dasar botol soda memesan, "Satu Letusan Lava Burger, tapi tolong tanpa roti, tanpa daging, tanpa selada, tanpa acar. Saya hanya mau saus lavanya saja, disajikan di mangkuk sup." Budi, setelah berkonsultasi dengan manual (tidak ada instruksi spesifik untuk permintaan ini), memutuskan untuk menagih harga burger penuh dan menyajikan semangkuk saus oranye panas. Wanita itu tersenyum puas, menyeruput saus itu seolah itu adalah bouillabaisse terbaik di Marseille.
+
+Kemudian datang seorang pria berjas rapi yang mengembalikan kentang gorengnya. "Maaf," katanya dengan sopan, "Tapi kentang ini... terlalu Euclidean. Garis-garisnya terlalu lurus, sudutnya terlalu siku-siku. Saya mengharapkan sesuatu yang lebih... fraktal. Lebih mencerminkan kekacauan indah alam semesta." Budi hanya bisa meminta maaf dan menawarkan untuk menggoreng batch baru, berharap kali ini minyaknya cukup panas untuk menciptakan bentuk yang lebih tidak teratur. Rumor mulai beredar di antara staf (yang jumlahnya menyusut menjadi Budi, Pak Herman, dan mesin kasir yang kadang mengeluarkan suara seperti orang mendesah) bahwa Bumbu Rahasia itu mungkin mengandung zat psikoaktif ringan, atau mungkin hanya MSG dalam dosis yang berpotensi mengubah susunan DNA. Budi mulai mencurigai bubuk oranye itu, bertanya-tanya apakah patriotisme yang ia coba bangkitkan saat mengaduk telah secara tidak sengaja mengaktifkan komponen terlarang.
+
+## Sandi Kentang dan Wahyu Birokratis
+
+Puncak keanehan terjadi ketika Budi dipindahkan ke stasiun kentang goreng, yang manualnya (Bab 9: "Simfoni Emas Renyah") memiliki tingkat kerumitan yang membuat persiapan bumbu rahasia tampak seperti permainan anak-anak. Instruksinya termasuk: "Potong kentang dengan sudut presisi 37,5 derajat pada sisi panjang, dan 52,5 derajat pada sisi pendek, menciptakan jajaran genjang kentang yang optimal secara aerodinamis saat dicelupkan ke dalam saus. Suhu minyak harus dijaga pada 176,67 derajat Celcius, diverifikasi setiap 7 menit menggunakan termometer inframerah sambil menyanyikan bait pertama lagu 'Rayuan Pulau Kelapa' dengan nada minor."
+
+Budi, dengan ketelitian seorang ahli bedah saraf yang bekerja pada semut, mencoba mengikuti instruksi tersebut. Dia menggunakan busur derajat yang entah bagaimana tersedia di dapur, termometer inframerah yang tampaknya lebih cocok untuk mengukur suhu permukaan bintang, dan menyanyikan "Rayuan Pulau Kelapa" dengan nada sumbang yang membuat minyak di penggorengan berdesis tidak setuju. Pak Herman, sementara itu, mondar-mandir seperti kucing di atas atap seng panas, sesekali berbisik panik ke telepon genggamnya, menyebutkan kata-kata seperti "Parameter Budi," "Deviasi Kentang," dan "Fase Tiga Hampir Selesai."
+
+Saat itulah Budi, dalam upayanya memotong kentang dengan sudut yang tepat sambil menyanyikan nada minor yang salah, secara tidak sengaja menjatuhkan sekeranjang kentang berbentuk jajaran genjang aneh ke lantai. Pola jatuhnya kentang itu, secara kebetulan yang hanya mungkin terjadi dalam alam semesta yang dirancang oleh komite yang mabuk, membentuk urutan kode biner yang aneh. Pak Herman, yang kebetulan melihatnya, tiba-tiba berhenti mondar-mandir. Matanya melebar. Dia mendekati Budi, bukan dengan kemarahan, tetapi dengan ekspresi yang campur aduk antara lega dan ngeri.
+
+"Budi," kata Pak Herman, suaranya bergetar. "Kamu... kamu berhasil."  
+"Berhasil apa, Pak?" tanya Budi, bingung, sambil menunjuk tumpukan kentang di lantai. "Berhasil membuat kekacauan?"  
+"Bukan," bisik Pak Herman, melihat sekeliling seolah dinding punya telinga (yang, mengingat standar bangunan Krakatau Krunchies, mungkin saja benar). "Kamu berhasil memecahkan... Tes Kentang."
+
+Ternyata, seluruh pengalaman magang Budi, manual yang absurd, instruksi yang tidak masuk akal, pelanggan yang aneh (beberapa di antaranya adalah aktor bayaran dari kantor pusat), bahkan rumor tentang Bumbu Rahasia (yang sebenarnya hanya campuran rempah biasa dengan pewarna makanan agresif), adalah bagian dari program penilaian psikologis rahasia yang dirancang oleh Departemen Pengembangan Sumber Daya Manusia Krakatau Krunchies Global. Tujuannya: mencari individu dengan tingkat kepatuhan buta, ketahanan terhadap stres absurd, dan kemampuan untuk berfungsi dalam lingkungan birokrasi yang kacau balau – kualitas ideal untuk manajer masa depan di perusahaan tersebut. Pola potongan kentang dan nyanyian lagu daerah adalah validator akhir, semacam captcha korporat yang dirancang untuk menyaring kandidat yang terlalu banyak bertanya atau terlalu rasional.
+
+## Karir yang Tidak Diminta Tapi Diterima
+
+Budi, yang hanya ingin belajar membuat burger dan mungkin mendapat uang saku, kini ditawari posisi "Asisten Manajer Junior Bidang Pengawasan Prosedur Absurd." Dia tidak yakin harus merasa tersanjung atau takut. Dia telah lulus ujian yang tidak dia sadari sedang diikutinya, hanya dengan menjadi dirinya sendiri: seorang pemuda yang terlalu literal dan terlalu patuh pada aturan tertulis, tidak peduli seberapa gilanya aturan itu.
+
+Pak Herman menepuk pundak Budi. "Selamat datang di manajemen, Nak. Manualnya ada di Bab 15 sampai 27. Lebih tebal, tentu saja."
+
+Budi menatap masa depannya, yang tampak seperti tumpukan manual yang semakin tinggi, diselingi oleh pelanggan aneh dan kentang goreng berbentuk geometris. Dia menghela napas, mengambil manual baru yang disodorkan Pak Herman, dan bertanya, "Apakah ada instruksi spesifik tentang cara menghela napas yang benar sesuai standar perusahaan, Pak?"
+
+Pak Herman hanya tersenyum lelah. "Bab 18, Ayat 7, Paragraf F," jawabnya. "Selamat membaca."
+
+---
+
+**Illustration:** "A nervous intern named Budi, wearing an ill-fitting Krakatau Krunchies uniform, meticulously measuring the angle of a potato slice with a protractor while singing off-key, surrounded by bizarrely shaped fries and a manager peeking anxiously from behind a giant, ridiculously thick employee manual labeled 'Sacred Texts Vol. 3B'."

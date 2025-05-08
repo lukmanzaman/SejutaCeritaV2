@@ -1,0 +1,49 @@
+# Manual Keselamatan Untuk Kemarin Sore
+
+## Departemen yang Mengingat Terlalu Banyak
+
+Departemen Pengarsipan Kenangan Masa Lalu (DPKMP) adalah salah satu entitas birokrasi yang keberadaannya lebih sering menimbulkan kerutan di dahi daripada solusi nyata. Terletak di gedung beton abu-abu yang arsitekturnya tampak seperti seseorang mencoba membangun trapesium tetapi menyerah di tengah jalan, DPKMP memiliki mandat yang mulia namun samar: memastikan bahwa nostalgia, fenomena psikologis yang membuat orang merindukan masa lalu yang mungkin tidak pernah seindah itu, tidak lepas kendali dan menyebabkan, yah, sesuatu yang buruk. Apa tepatnya "sesuatu yang buruk" itu, tidak ada yang benar-benar yakin, bahkan kepala departemen sekalipun, seorang pria bernama Tuan Wijoyo yang menghabiskan sebagian besar waktunya mencoba menyusun ulang staples berdasarkan tanggal kedaluwarsa hipotetisnya.
+
+Di sinilah kita menemukan Reginald Pumble, seorang pegawai tingkat menengah di Divisi Pencegahan Kerinduan Akut. Reginald adalah pria yang rambutnya mulai menipis dengan cara yang seolah meminta maaf atas kehadirannya, dan matanya memiliki kilatan permanen seseorang yang baru saja mengingat episode kartun Sabtu pagi dari tiga puluh tahun yang lalu. Ironisnya, atau mungkin justru sangat logis dalam logika bengkok birokrasi, Reginald adalah pecandu nostalgia kelas kakap. Meja kerjanya dipenuhi pernak-pernik dari era yang telah lama berlalu: sebuah telepon putar yang tidak terhubung ke mana pun, tumpukan kaset video Beta yang labelnya sudah pudar, dan sebuah boneka mainan berbentuk landak biru yang tampaknya sedang dalam krisis kecepatan paruh baya. Tugasnya adalah mencegah orang lain bernostalgia terlalu banyak, sebuah pekerjaan yang setara dengan menugaskan serigala untuk menjaga domba, jika domba-domba itu terus-menerus mengembik tentang betapa hebatnya rumput di tahun 1987.
+
+## Alarm Sereal dan Kepanikan Tingkat Oranye
+
+Suatu Selasa pagi yang mendung—hari yang sempurna untuk merenungkan betapa lebih cerahnya matahari di masa lalu—suasana di DPKMP menjadi tegang. Lampu alarm berwarna oranye yang biasanya hanya berkedip saat Tuan Wijoyo salah menekan tombol interkom mulai berputar-putar dengan intensitas yang mengkhawatirkan. Sebuah memo internal, dicetak di atas kertas berwarna salmon yang khas (warna resmi untuk "Kepanikan Terkendali"), diedarkan dengan kecepatan yang tidak biasa bagi para pegawai negeri.
+
+Memo tersebut, yang ditulis dengan jargon birokrasi yang begitu padat hingga hampir bisa digunakan sebagai pemberat kertas, mengumumkan Status Peringatan Tingkat Oranye. Penyebabnya? Peluncuran kembali sereal sarapan legendaris dari tahun 80-an, "Crunchy Critters". Menurut memo itu, kembalinya sereal berbentuk binatang kecil yang renyah dan sarat gula ini telah memicu "Gelombang Nostalgia Tak Terkendali Skala Nasional" (GNTTSN). Dikhawatirkan GNTTSN ini dapat menyebabkan serangkaian efek samping yang tidak diinginkan, mulai dari penurunan produktivitas nasional karena orang-orang terlalu sibuk menonton ulang iklan lama di internet, hingga potensi runtuhnya pasar saham karena investor tiba-tiba memutuskan bahwa saham perusahaan pembuat yoyo lebih menjanjikan.
+
+Reginald, meskipun secara internal sangat gembira mendengar kembalinya Crunchy Critters (dia masih ingat dengan jelas rasa manis buatan dan hadiah mainan plastik murahan di dalam kotaknya), ditugaskan oleh Tuan Wijoyo (yang berhasil melepaskan diri dari teka-teki staplesnya) untuk memimpin "Tim Investigasi Cepat Tanggap Bahaya Nostalgia" (TICTBN). Tugasnya: mengidentifikasi dan mengukur bahaya nyata yang ditimbulkan oleh kebangkitan sereal tersebut.
+
+## Ekspedisi ke Masa Lalu yang Hadir Kembali
+
+Penyelidikan Reginald membawanya ke sudut-sudut kota yang tampaknya membeku dalam waktu. Pertama, dia mengunjungi Barnaby Button, seorang kolektor memorabilia fanatik yang tinggal di sebuah apartemen yang begitu otentik mereplikasi tahun 1970-an sehingga udara di dalamnya pun terasa sedikit beraroma asap rokok kretek dan deterjen merek lama. Dindingnya dilapisi wallpaper berpola geometris oranye dan cokelat yang memusingkan, dan satu-satunya sumber cahaya berasal dari lampu lava yang berdenyut lamban. Barnaby, yang mengenakan kemeja poliester ketat dan celana cutbray, menyambut Reginald dengan antusiasme berlebihan.
+
+"Bahaya? Nostalgia itu indah, kawan!" seru Barnaby, menunjuk ke rak penuh kotak Crunchy Critters edisi asli. "Ini bukan sekadar sereal, ini portal! Portal ke masa ketika musik disko masih berjaya dan politik belum serumit sekarang!"
+
+Reginald mencoba bertanya tentang potensi bahaya, seperti risiko tersedak mainan plastik kecil atau kerusakan gigi akibat kadar gula yang ekstrem. Barnaby hanya tertawa. "Itu bagian dari pesonanya! Sedikit bahaya membuat hidup lebih menarik, tidak seperti dunia kapas steril kita sekarang!" Reginald pergi dari sana dengan perasaan sedikit mual, entah karena pola wallpaper atau argumen Barnaby.
+
+Selanjutnya, Reginald melacak Profesor Quentin Quibble, seorang ilmuwan independen (baca: pengangguran dengan gelar PhD dan laboratorium darurat di garasi ibunya) yang mengklaim sedang di ambang penyulingan "Esensi Nostalgia Murni". Laboratoriumnya adalah kekacauan tabung reaksi yang menggelegak, kabel-kabel yang berseliweran, dan bau samar ozon bercampur aroma permen karet rasa anggur.
+
+"Crunchy Critters adalah katalisator yang sempurna!" jelas Profesor Quibble dengan mata berbinar liar. "Molekul rasanya beresonansi pada frekuensi memori limbik tertentu! Saya hampir berhasil mengisolasinya menjadi minuman energi! Bayangkan, Reginald, sebuah minuman yang bisa membuatmu merasa seperti baru saja memenangkan pertandingan sepak bola sekolah atau mendapatkan ciuman pertama lagi!"
+
+"Tapi... apa efek sampingnya?" tanya Reginald, membayangkan potensi kekacauan jika seluruh kota tiba-tiba berperilaku seperti remaja hormonal.
+
+"Efek samping?" Profesor Quibble tampak bingung. "Mungkin sedikit keinginan tak terkendali untuk memakai celana jins belel dan mendengarkan musik rock lawas? Detail kecil!"
+
+Reginald juga sempat berdebat singkat dengan anggota militan dari Aliansi Pemusnahan Kenangan Usang (APKU), sekelompok orang berpakaian serba abu-abu yang berunjuk rasa di depan supermarket yang menjual Crunchy Critters. Pemimpin mereka, seorang wanita bernama Greta Grimstone yang berbicara dengan nada datar monoton, menyatakan bahwa setiap ingatan akan masa lalu adalah langkah menuju kemunduran spesies. "Masa lalu adalah ilusi berbahaya!" serunya melalui megafon. "Fokus pada masa kini! Beli produk baru! Tingkatkan PDB!" Argumennya terdengar anehnya mirip dengan iklan korporat.
+
+## Umpan Palsu dan Kebenaran yang Lebih Aneh
+
+Selama penyelidikannya, Reginald memang menemukan beberapa "bahaya" yang dilaporkan DPKMP. Ada seorang akuntan yang bersikeras membayar tagihan menggunakan cek karena "kartu kredit itu penemuan baru yang tidak bisa dipercaya". Ada lonjakan penjualan pemutar kaset portabel, meskipun tidak ada yang menjual kaset lagi. Bahkan ada laporan tentang sekelompok orang dewasa yang mencoba membangun benteng dari selimut di taman kota. Namun, semua itu terasa... tidak signifikan. Lebih seperti keeksentrikan massal daripada ancaman nyata.
+
+Kecurigaan Reginald mulai tumbuh. Dia kembali ke kantor DPKMP yang suram, melewati lorong-lorong yang dipenuhi lemari arsip berdebu berisi formulir-formulir yang mungkin tidak pernah dibaca siapa pun. Dia menyelinap ke ruang arsip utama, tempat dokumen-dokumen paling rahasia (dan mungkin paling membosankan) disimpan. Di sana, di antara laporan tentang "Potensi Bahaya Emosional dari Lagu Anak-Anak Era Perang" dan "Analisis Risiko Mengingat Ulang Tahun Nenek", dia menemukan sebuah folder tipis berlabel "Proyek Crunchy Critters - Rencana Kontingensi Tingkat Oranye".
+
+Isinya bukanlah data tentang bahaya nostalgia. Sebaliknya, isinya adalah serangkaian memo internal antara Tuan Wijoyo dan beberapa pejabat tinggi lainnya. Mereka tidak khawatir tentang bahaya Crunchy Critters; mereka justru senang dengan kembalinya sereal itu. Peluncuran kembali tersebut adalah alasan sempurna untuk mengumumkan keadaan darurat palsu, membenarkan anggaran departemen yang membengkak, dan menciptakan ilusi bahwa DPKMP sebenarnya melakukan sesuatu yang penting. "Gelombang Nostalgia Tak Terkendali" itu hanyalah orang-orang yang menikmati sarapan mereka. Bahaya sebenarnya bukanlah mengingat masa lalu, tetapi birokrasi yang hidup dengan menciptakan ketakutan akan hal itu.
+
+Reginald berdiri terpaku di ruang arsip yang remang-remang, folder di tangannya. Dia, sang pecandu nostalgia, telah ditugaskan untuk menyelidiki bahaya yang diciptakan oleh departemen yang seharusnya melindunginya dari bahaya itu. Ironi situasi ini begitu tebal sehingga hampir bisa dirasakan, seperti lapisan gula pada Crunchy Critters.
+
+Apa yang harus dia lakukan? Membongkar konspirasi ini? Melaporkannya? Atau... mungkin dia bisa pulang, menuangkan semangkuk besar Crunchy Critters, menyalakan televisi (yang tabungnya masih berfungsi baik), dan menonton kartun lama? Pilihan terakhir terdengar sangat menarik. Sangat, sangat menarik. Mungkin sedikit nostalgia tidak akan membahayakan siapa pun. Terutama jika disajikan dengan susu dingin.
+
+---
+
+**Illustration:** "An absurdly cluttered office desk belonging to Reginald Pumble. On the desk are a non-functional rotary phone tangled in wires, stacks of Beta video tapes, a dusty blue hedgehog toy wearing tiny reading glasses, and an open box of 'Crunchy Critters' cereal spilling colourful animal shapes. In the background, an orange emergency light is flashing weakly on a grey, brutalist office wall. Reginald himself is visible only partially, slumped over the desk, seemingly asleep or lost in a nostalgic daydream, a single Crunchy Critter stuck to his cheek."

@@ -1,0 +1,47 @@
+# Protokol Sakura Tujuh Belas
+
+## Di Mana Efisiensi Bertemu Estetika Bonsai
+
+Di jantung distrik bisnis yang begitu steril hingga debu pun perlu membuat janji temu untuk bisa mendarat, berdirilah menara perkantoran Soranoate International. Gedung ini bukan sekadar tumpukan baja dan kaca; ia adalah sebuah ekosistem, sebuah biosfer korporat yang beroperasi di bawah prinsip-prinsip yang, terus terang saja, membuat teori relativitas Einstein tampak seperti resep kue mangkuk yang terlalu sederhana. Di sini, budaya Jepang – atau setidaknya, interpretasi yang sangat spesifik dan sedikit membingungkan tentangnya – bukanlah sekadar kebijakan perusahaan; ia adalah hukum alam semesta itu sendiri.
+
+Masuki Adi Nugroho, seorang jiwa malang yang baru saja terdampar di pantai birokrasi Soranoate. Adi, seperti kebanyakan manusia normal, menganggap kemajuan karir bergantung pada hal-hal sepele seperti kompetensi, kerja keras, dan mungkin sesekali membawa donat untuk rapat Senin pagi. Namun, di Soranoate, parameter kesuksesan diukur dengan metrik yang berbeda: ketepatan sudut membungkuk (protokol Sakura Tujuh Belas menetapkan 17 derajat, dengan toleransi plus-minus 0,5 derajat, dipantau oleh drone mini yang melayang tanpa suara), kemampuan menyusun laporan dalam format haiku (lima-tujuh-lima suku kata, ditambah "resonansi jiwa" yang tidak terukur), dan penguasaan seni menata alat tulis di meja sesuai prinsip feng shui yang diadopsi secara aneh dari kuil Zen yang mungkin bahkan tidak pernah ada.
+
+Adi sedang dalam masalah besar. Bukan masalah biasa seperti lupa membalas email atau salah memasukkan data. Masalahnya jauh lebih fundamental. Dia harus menyelesaikan presentasi untuk "Proyek Fuji-Max," sebuah inisiatif yang begitu rahasia dan penting sehingga tidak ada seorang pun yang benar-benar tahu apa tujuannya, kecuali bahwa itu melibatkan "sinergi disruptif" dan "paradigma pasar berikutnya." Tenggat waktunya? "Saat rembulan mencapai puncak keindahannya di kuadran langit ketiga," sebuah deskripsi puitis yang diterjemahkan oleh departemen personalia menjadi "Jumat, pukul 15:07 WIB." Yang lebih buruk, setiap slide presentasi memerlukan stempel persetujuan dari Fudenosuke Mark III, robot kaligrafi perusahaan yang terkenal rewel, dan ringkasan dalam bentuk haiku yang "menggetarkan sanubari." Sudut membungkuk Adi yang secara konsisten meleset ke angka 18 derajat sudah membuatnya mendapat Peringatan Pertama (disampaikan melalui gulungan perkamen yang diantarkan oleh kurir berkostum ninja). Kegagalan Proyek Fuji-Max bisa berarti seppuku metaforis dari karirnya.
+
+## Intrik Haiku dan Konspirasi Hamster
+
+Perjuangan Adi dimulai dengan Fudenosuke Mark III. Mesin kuno berteknologi tinggi ini menolak menyetujui slide pertama Adi. Alasannya? "Terdeteksi adanya turbulensi spiritual dalam sapuan kuas digital Anda," demikian bunyi pesan kesalahan yang tercetak rapi di kertas washi. Turbulensi spiritual? Adi bahkan kesulitan memutuskan antara nasi uduk atau bubur ayam untuk sarapan; turbulensi spiritual adalah konsep yang terlalu mewah untuknya.
+
+Putus asa, Adi mencari bantuan Yuki Indrawati, seorang analis data senior yang memiliki reputasi sebagai satu-satunya orang di gedung itu yang sesekali mengedipkan mata saat mendengar istilah seperti "optimalisasi kaizen kuantum." Yuki, dengan senyum misterius yang bisa berarti apa saja mulai dari "saya tahu rahasia alam semesta" hingga "saya lupa di mana saya parkir," setuju untuk membantu dengan haiku, tetapi memperingatkan Adi tentang Fudenosuke. "Mesin itu lebih sensitif daripada sensor parkir mobil mewah yang baru dicuci," bisiknya.
+
+Sementara Yuki berjuang menyulap kata-kata menjadi syair lima-tujuh-lima tentang grafik pai dan proyeksi pendapatan kuartalan, Adi memutuskan untuk menyelidiki "turbulensi spiritual"-nya. Penyelidikannya membawanya ke sudut terlupakan di lantai 47: Ruang Simulasi Taman Zen Digital. Tempat itu berdebu dan jarang digunakan, mungkin karena sesi meditasi wajib mingguan sudah cukup menyiksa. Di konsol simulator tua, Adi menemukan log aktivitas yang aneh. Bukan log sesi meditasi yang gagal, melainkan catatan deteksi anomali sonik frekuensi tinggi – tercatat hampir setiap sore, tepat pada saat Adi mencoba mendapatkan persetujuan Fudenosuke. Ini jelas bukan suara seruling shakuhachi standar perusahaan.
+
+Di tengah penyelidikannya, atasan Adi, Tanaka Excellencio – seorang pria dengan nama yang terdengar seperti hasil persilangan antara manajer menengah Jepang dan gladiator Romawi – memanggilnya. Kantor Tanaka adalah sebuah anomali tersendiri. Di satu sisi, dindingnya dihiasi kaligrafi bertuliskan "Disiplin" dan "Kehormatan." Di sisi lain, rak-raknya dipenuhi koleksi figur karakter kawaii yang jumlahnya mencengangkan: kucing keberuntungan yang mengedip, panda ninja mini, dan yang paling menonjol, sebuah figur hamster bersayap edisi terbatas yang, menurut rumor, bisa menyanyikan lagu tema serial anime obskur dari tahun 80-an.
+
+"Nugroho-san," kata Tanaka, suaranya setajam katana yang baru diasah, "Proyek Fuji-Max adalah ujian semangat bushido Anda. Kegagalan tidak dapat ditoleransi. Turbulensi spiritual Anda mengganggu wa (harmoni) departemen kita." Saat berbicara, matanya tanpa sengaja melirik gantungan kunci berbentuk Pinguin Samurai yang menggantung di tas Adi – hadiah ulang tahun dari keponakannya. Adi merasa ada yang aneh, tapi tidak bisa menentukan apa.
+
+## Pencerahan Frekuensi Tinggi dan Seni Menyuap Terselubung
+
+Malam itu, dengan bantuan secangkir kopi instan yang kekuatannya mendekati bahan bakar roket, Adi berhasil menghubungkan titik-titik. Anomali sonik frekuensi tinggi dari log simulator cocok dengan spesifikasi teknis… figur Hamster Ninja Bernyanyi edisi kolektor milik Tanaka Excellencio. Ternyata, setiap sore, Tanaka menyalakan hamster bernyanyinya itu untuk "meningkatkan chi positif" di ruangannya. Fudenosuke Mark III yang malang, dengan sensor spiritualnya yang terlalu canggih, salah menginterpretasikan nada tinggi melengking dari hamster itu sebagai "turbulensi jiwa" tingkat tinggi, dan secara keliru menganggap Adi sebagai sumbernya karena kebetulan mejanya berada dalam jangkauan gelombang suara tersebut.
+
+Saat itulah peran Yuki menjadi jelas. Dia pernah mengalami hal serupa setahun sebelumnya. Proyeknya gagal disetujui Fudenosuke karena Tanaka saat itu sedang terobsesi dengan figur Kelinci Tsukimi Elektronik yang mengeluarkan suara mochi ditumbuk dalam frekuensi ultrasonik. Yuki membantu Adi bukan hanya karena kasihan, tapi juga sebagai bentuk balas dendam pasif-agresif terhadap kegilaan kawaii atasannya.
+
+Dan Pinguin Samurai itu? Ternyata gantungan kunci Adi adalah item super langka dari seri Neo-Sengoku Critters, yang Tanaka sudah incar selama berbulan-bulan di forum kolektor daring. Seluruh omelan tentang bushido dan wa hanyalah taktik rumit untuk menekan Adi, dengan harapan Adi akan melakukan kesalahan fatal sehingga Tanaka bisa "menyita" gantungan kunci itu sebagai "kompensasi atas gangguan harmoni perusahaan." Dedikasi Tanaka pada budaya Jepang ternyata hanyalah kedok canggih untuk menutupi hobinya yang agak kekanak-kanakan. Budaya perusahaan yang diagung-agungkan itu hanyalah alat untuk mencapai tujuan pribadi yang absurd.
+
+Dengan pencerahan ini, Adi menyusun rencana. Dia meminta Yuki merevisi salah satu haiku menjadi:
+
+Grafik menanjak,  
+Hamster ninja bernyanyi,  
+Profit melonjak.
+
+Esok paginya, Adi mengajukan slide-slidenya ke Fudenosuke. Saat robot itu memindai haiku terakhir, sirkuit logikanya tampaknya mengalami korsleting singkat. Mesin itu berdengung aneh, mengeluarkan kepulan asap kecil beraroma teh hijau, lalu dengan enggan mencetak stempel persetujuan di semua slide.
+
+Tepat sebelum menyerahkan presentasi kepada Tanaka, Adi dengan khidmat melepas gantungan kunci Pinguin Samurai dari tasnya. "Tanaka-sama," katanya dengan suara datar, berusaha meniru nada biksu Zen yang bosan, "Dalam semangat wabi-sabi dan ketidakkekalan segala sesuatu, saya mempersembahkan artefak duniawi ini. Semoga ia menemukan kedamaian dalam koleksi Anda."
+
+Mata Tanaka Excellencio berbinar seperti lampu neon yang baru dinyalakan. Dia menerima pinguin itu dengan kedua tangan, seolah menerima pusaka kekaisaran. Proyek Fuji-Max, yang isinya mungkin sama membingungkannya dengan manual perakitan furnitur Swedia yang diterjemahkan ke bahasa Klingon, disetujui di tempat dengan pujian atas "presentasi yang menunjukkan kedalaman pemahaman spiritual."
+
+Adi tidak dipromosikan, tapi setidaknya dia masih punya pekerjaan. Dia belajar pelajaran berharga hari itu: di Soranoate International, kunci kesuksesan bukanlah menguasai protokol Sakura Tujuh Belas, melainkan memahami katalog mainan terbaru dari Akihabara. Sore itu, dia terlihat sedang serius meneliti harga pasar figur Alpaca Astronot edisi terbatas. Di luar jendela, drone pengukur sudut membungkuk melayang tanpa tujuan, mungkin juga merindukan makna di balik eksistensinya yang sangat spesifik.
+
+---
+
+**Illustration:** "An office worker in a slightly-too-tight suit bowing awkwardly at exactly 17 degrees in front of a fussy calligraphy robot (Fudenosuke Mark III), while a tiny drone hovers nearby measuring the angle with a laser beam. In the background, a stern-looking boss (Tanaka Excellencio) with a Roman-gladiator-sounding name beams lovingly at a shelf overflowing with ridiculously cute kawaii character figures, including a singing ninja hamster. The office decor is a bizarre mix of high-tech minimalism and traditional Japanese elements like shoji screens displaying error messages."

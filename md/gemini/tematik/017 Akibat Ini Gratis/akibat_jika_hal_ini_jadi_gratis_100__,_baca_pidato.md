@@ -1,0 +1,39 @@
+# Riwayat Resmi Orasi Wajib Kota Tepian Sungai
+
+## Sebuah Kebijakan yang Terlalu Murah Hati
+
+Semua bermula pada hari Selasa yang sangat biasa, jika definisi 'biasa' mencakup hujan meteor lokal berukuran kerikil dan keputusan Dewan Kota Tepian Sungai yang, dalam retrospeksi, bisa digambarkan sebagai 'kurang dipertimbangkan secara menyeluruh'. Dewan Kota, dalam sebuah rapat yang terkenal karena durasinya yang memecahkan rekor (lima jam penuh membahas warna baru untuk tempat sampah umum), secara tidak sengaja mengesahkan Amandemen 17b/IX-Omega. Amandemen ini, terselip di antara peraturan tentang tinggi maksimal rumput halaman depan dan larangan memelihara wombat sebagai hewan peliharaan dalam ruangan, menyatakan bahwa "kegiatan membaca pidato di muka umum kini menjadi hak bebas biaya bagi seluruh warga."
+
+Tentu saja, maksud asli dari amandemen tersebut, seperti yang kemudian dijelaskan oleh Walikota Budi Prakoso dengan wajah merah padam dan keringat sebesar biji jagung, adalah menghapus biaya sewa podium dan mikrofon di alun-alun kota. Namun, kata-kata memiliki kecenderungan licik untuk berarti persis seperti yang tertulis, terutama ketika tidak ada yang benar-benar membacanya dengan teliti sebelum mengetuk palu. Hasilnya? Seluruh penduduk Kota Tepian Sungai tiba-tiba merasa memiliki kewajiban moral, atau setidaknya kesempatan emas yang tak boleh disia-siakan, untuk membacakan pidato. Kapan saja. Di mana saja. Gratis.
+
+## Wabah Orasi Tak Terkendali
+
+Hari pertama pasca-amandemen berjalan relatif normal, hanya ditandai oleh beberapa kebingungan di kedai kopi "Seduh Senja". Barnaby, sang barista yang biasanya hanya perlu mendengar "kopi hitam satu," kini harus mendengarkan orasi tiga menit berjudul "Refleksi Filosofis Mengenai Kafein dan Perannya dalam Masyarakat Urban Kontemporer" sebelum bisa mulai menggiling biji kopi. Di seberang jalan, Ibu Ratna, yang ingin membeli sebungkus permen karet, merasa perlu membacakan naskah sepanjang dua halaman folio tentang "Pentingnya Menjaga Kesehatan Gigi dan Gusi Melalui Kunyahan Berkelanjutan." Penjaga toko, Pak Udin, hanya bisa mengangguk sopan sambil matanya perlahan glasir.
+
+Situasi memburuk secara eksponensial pada hari kedua. Lalu lintas macet total bukan karena kecelakaan, tetapi karena seorang pengendara sepeda motor memutuskan untuk berhenti di tengah persimpangan tersibuk kota untuk membacakan pidato dadakan tentang "Manajemen Waktu Efektif dalam Berkendara Roda Dua." Pidato tersebut ironisnya berlangsung selama dua puluh menit. Antrean di bank menjadi mirip sesi debat parlemen, dengan setiap nasabah membacakan pidato terperinci mengenai tujuan transaksi mereka, lengkap dengan data pendukung dan grafik imajiner.
+
+Bahkan momen-momen paling intim pun tak luput. Seorang pemuda bernama Kevin mencoba melamar kekasihnya, Sarah, di taman kota. Alih-alih berlutut dengan cincin, ia mengeluarkan setumpuk kertas setebal kamus dan mulai membacakan "Analisis Komprehensif Mengenai Potensi Sinergi Hubungan Jangka Panjang Antara Individu K dan Individu S." Sarah, setelah mendengarkan pendahuluan, tiga bab utama, dan lampiran pertama, tertidur di bangku taman.
+
+## Teori Konspirasi dan Teh Herbal
+
+Biro Investigasi Fenomena Aneh Kota (sebuah departemen yang didirikan setelah insiden 'angsa berbicara' tahun lalu, yang ternyata hanya seorang ventriloquist iseng) mulai menyelidiki. Teori awal berkisar dari hipnosis massal melalui siaran radio lokal hingga efek samping dari merek teh herbal baru yang populer, "Tenang Tentram," yang iklannya menjanjikan "kejernihan pikiran dan keberanian berekspresi." Beberapa sampel teh diuji, tetapi hasilnya hanya menunjukkan kandungan chamomile yang sedikit berlebihan dan tidak ada jejak agen pemicu orasi.
+
+Seorang pustakawan kota, Ibu Larasati—wanita yang sangat percaya pada ketertiban alfabetis dan sangat tidak percaya pada spontanitas—menyatakan bahwa ini adalah keruntuhan peradaban verbal. "Orang-orang tidak lagi berbicara," keluhnya sambil merapikan kartu katalog untuk kesekian kalinya, "mereka menyatakan. Mereka mendeklamasikan. Sebentar lagi kita akan membutuhkan catatan kaki hanya untuk memesan roti bakar!" Ia bahkan mulai menuntut agar setiap pidato yang dibacakan di ruang publik harus disertai daftar pustaka yang benar sesuai standar Asosiasi Pustakawan Antar Galaksi (sebuah organisasi yang ia klaim sangat nyata, meskipun kantor pusatnya tampaknya berpindah-pindah antara dimensi saku dan lemari arsipnya).
+
+Narator kisah ini, seorang sejarawan lokal paruh waktu yang lebih sering mendokumentasikan pola migrasi capung daripada peristiwa kota, awalnya menganggap ini hanyalah sebuah tren sosial yang aneh. Namun, ketika tukang posnya mulai membacakan pidato sepanjang lima belas menit tentang "Tantangan Logistik dalam Pengiriman Surat di Era Digital" hanya untuk menyerahkan tagihan listrik, ia menyadari bahwa sesuatu yang jauh lebih fundamental—dan melelahkan—sedang terjadi. Ia mulai mencatat setiap insiden pidato spontan dalam buku besar berjudul "Kronik Orasi Tak Diundang," yang dengan cepat menjadi lebih tebal dari buku telepon (sebuah artefak kuno yang masih ia simpan karena alasan sentimental).
+
+## Pencerahan yang Terlambat dan Solusi Setengah Hati
+
+Krisis mencapai puncaknya ketika pertandingan sepak bola antar-RT harus dihentikan karena kedua tim bersikeras membacakan pidato manifesto strategi mereka sebelum kick-off, diikuti oleh wasit yang membacakan interpretasinya sendiri tentang aturan permainan, lengkap dengan analisis historis evolusi offside. Pertandingan itu akhirnya dibatalkan setelah tiga jam pidato dan belum ada satu pun tendangan bola.
+
+Walikota Budi Prakoso akhirnya dipaksa keluar dari persembunyiannya (di ruang penyimpanan arsip Dewan Kota, di belakang tumpukan proposal taman bermain yang ditolak). Dalam konferensi pers darurat—yang ironisnya, ia mulai dengan pidato formal sepanjang empat puluh lima menit—ia akhirnya mengklarifikasi makna sebenarnya dari Amandemen 17b/IX-Omega. "Gratis biaya itu maksudnya gratis sewa podium!" teriaknya, suaranya pecah karena frustrasi dan dehidrasi. "Bukan berarti kalian harus pidato setiap lima menit! Tolong hentikan!"
+
+Pengumuman ini disambut dengan keheningan canggung, diikuti oleh gumaman kolektif dari kerumunan wartawan dan warga yang berkumpul. Seseorang di barisan belakang kemudian dengan ragu-ragu mengangkat tangan dan bertanya, "Jadi... apakah klarifikasi ini juga perlu dibacakan dalam bentuk pidato?"
+
+Perlahan, sangat perlahan, Kota Tepian Sungai mulai kembali normal. Orang-orang mulai berbicara lagi, meskipun kadang masih ada jeda canggung di mana mereka tampak menahan keinginan untuk mengeluarkan catatan. Kedai kopi kembali melayani pesanan singkat. Lalu lintas kembali macet karena alasan yang lebih biasa, seperti orang berhenti mendadak untuk membeli durian.
+
+Amandemen 17b/IX-Omega direvisi dengan bahasa yang sangat spesifik dan membosankan untuk menghindari kesalahpahaman di masa depan. Namun, warisan dari "Minggu Orasi Besar" tetap ada. Kota Tepian Sungai kini dikenal sebagai kota dengan penduduk paling fasih dalam menyampaikan pendapat terstruktur, meskipun kadang masih ada laporan tentang seseorang yang secara tidak sadar memulai presentasi PowerPoint imajiner saat memesan martabak. Dan teh "Tenang Tentram"? Penjualannya justru meroket, mungkin karena orang-orang merasa sangat perlu untuk menenangkan diri setelah semua itu.
+
+---
+
+**Illustration:** 'A chaotic town square scene where everyone, from the street vendor selling colourful balloons to a dog walker holding a leash attached to an unimpressed poodle, is formally reading speeches from lecterns or scrolls, causing utter gridlock and confusion. In the background, the town hall has a banner awkwardly revised to read "Speech Podium Rental: NOT Free, Just Slightly Less Expensive Now". The style should be whimsical and slightly surreal.'

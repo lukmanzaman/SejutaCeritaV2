@@ -1,0 +1,41 @@
+# Piksel Abuabu Pembawa Petaka
+
+## Ketika Nostalgia Menjadi Kriminalitas Tingkat Tinggi
+
+Semua bermula pada suatu Selasa pagi yang cerah dan tidak menyenangkan, seperti kebanyakan Selasa pagi lainnya di Neo-Surabaya, kota yang bangga dengan jaringan trem layang bertenaga uap geotermal dan larangan penggunaan sendok garpu berbahan nikel setelah pukul tujuh malam (sebuah peraturan yang asal-usulnya hilang ditelan rapat komite yang membosankan). Pada Selasa itu, Pemerintah Republik Serikat Nusantara Raya, melalui Departemen Keseimbangan Visual dan Harmonisasi Spektrum (DeKeViHaS), secara resmi mengumumkan bahwa televisi hitam putih, beserta segala turunannya termasuk monitor monokrom antik dan osiloskop bekas Perang Dingin, kini diklasifikasikan sebagai Zat Psikoaktif Kategori Satu. Setara, jika tidak lebih berbahaya, dari bunga telang ungu yang direndam dalam air soda selama tiga purnama berturut-turut.
+
+Alasannya? Paparan gelombang monokromatik, demikian bunyi siaran pers resmi yang dicetak pada kertas berwarna off-white yang menenangkan (ironis sekali), "terbukti secara anekdotal dan berdasarkan studi kasus yang sangat terbatas namun cukup meyakinkan, dapat menginduksi kondisi disosiatif akut yang dikenal sebagai Monochromatic Reality Distortion Syndrome (MRDS)". Gejalanya termasuk kehilangan kemampuan membedakan warna primer, hasrat tak tertahankan untuk mengenakan topi fedora, dan kecenderungan untuk berbicara dengan narasi film noir. Pemerintah khawatir ini akan merusak tatanan sosial yang sudah rapuh, yang fondasinya dibangun di atas iklan deterjen berwarna cerah dan serial drama dengan filter warna teal and orange.
+
+Bagi Barnabas "Nabas" Wicaksono, seorang pria paruh baya yang menghabiskan sebagian besar hidupnya mengurusi artefak teknologi usang di Museum Kegagalan Inovasi (sebuah institusi yang didanai oleh perusahaan yang produknya paling sering dipamerkan di sana), pengumuman ini datang pada saat yang paling tidak tepat. Baru kemarin sore, ia berhasil memenangkan lelang daring sebuah televisi tabung "Pandawa 12 Inci" buatan tahun 1978 dalam kondisi nyaris sempurna, lengkap dengan antena telinga kelinci yang sedikit penyok di ujung kanannya. Ia berencana menjadikannya pusat perhatian di ruang tamunya, sebuah oase analog di tengah gempuran layar sentuh dan asisten virtual yang sok tahu. Kini, benda impiannya itu setara dengan sekoper plutonium curian.
+
+## Perburuan di Lorong Waktu yang Salah Belok
+
+Inspektur Aglaia Bulan dari Divisi Penindakan Barang Antik Berbahaya (DPBAB) – sebuah cabang baru DeKeViHaS yang dibentuk dengan tergesa-gesa dan kekurangan dana – ditugaskan untuk memimpin operasi "Kilau Pudar". Target utamanya: Nabas Wicaksono dan Pandawa 12 Inci miliknya. Aglaia adalah tipe penegak hukum yang mendekati pekerjaannya dengan semangat seorang akuntan pajak yang menemukan selisih tiga rupiah dalam laporan keuangan multinasional. Ia percaya pada prosedur, formulir rangkap tiga, dan kekuatan tatapan mata tajam yang dilatihnya di depan cermin setiap pagi.
+
+"Menurut data intelijen," kata Aglaia pada rapat timnya, yang terdiri dari dua petugas magang yang lebih tertarik pada pembaruan status media sosial mereka dan seekor anjing pelacak bernama Biskuit yang alergi debu, "subjek adalah kolektor barang rongsokan berlisensi. Kemungkinan besar ia tidak bersenjata, tapi mungkin berbahaya secara estetika. Kita harus mendekat dengan hati-hati. Ingat, paparan visual pada perangkat target bisa menyebabkan Anda mulai berpikir bahwa hujan selalu turun di malam hari saat Anda patah hati."
+
+Pengejaran Nabas berlangsung layaknya adegan film kejar-kejaran yang disutradarai oleh seseorang yang baru belajar menggunakan fitur slow-motion. Nabas, dengan Pandawa 12 Inci terbungkus sarung bantal motif bunga aster, mencoba berbaur di Pasar Barang Antik Bratang, tempat di mana keanehan adalah norma dan jam dinding bisa tawar-menawar harga sendiri (itu hanya rumor, tentu saja, tapi rumor yang cukup persisten). Aglaia dan timnya menyisir pasar, menginterogasi penjual piringan hitam yang hanya mau menjawab dalam bentuk lirik lagu keroncong dan pedagang perangko yang bersikeras bahwa perangko Ratu Wilhelmina bisa digunakan sebagai alat kontrasepsi (klaim ini sedang diselidiki oleh departemen lain).
+
+Sementara itu, media menggoreng isu ini hingga gosong. Profesor Zulkifli Andalas, seorang "pakar efek visual" yang kredibilitasnya bersumber dari kemampuannya memakai dasi kupu-kupu tanpa terlihat seperti pelayan restoran, muncul di setiap program bincang-bincang. "Gelombang monokrom," jelasnya dengan nada serius, sambil menunjuk grafik berwarna pelangi yang entah apa hubungannya, "beresonansi dengan frekuensi nostalgia laten di otak reptil kita. Ini memicu pelepasan chronotonin, hormon fiktif yang baru saya ciptakan, yang membuat kita percaya bahwa masa lalu selalu lebih baik, padahal jelas-jelas tidak ada AC dan internet lemot waktu itu!"
+
+## Ketika Kebenaran Berwarna Abu-abu
+
+Nabas akhirnya terpojok di sebuah gang buntu di belakang toko reparasi radio tabung. Di satu sisi, Inspektur Aglaia dengan tatapan kemenangannya. Di sisi lain, Biskuit si anjing pelacak yang sedang bersin hebat karena tumpukan kapasitor bocor.
+
+"Menyerahlah, Wicaksono!" seru Aglaia, mengacungkan formulir penangkapan. "Anda berhak untuk tetap diam, tapi kami lebih suka jika Anda menjelaskan mengapa Anda membahayakan kestabilan warna bangsa ini!"
+
+"Membahayakan?" Nabas terengah, memeluk TV tuanya. "Ini hanya televisi! Benda ini bahkan tidak bisa menangkap siaran digital! Satu-satunya yang bisa ditonton di sini adalah semut perang atau, kalau beruntung, film Gombloh yang diputar ulang stasiun lokal!"
+
+Saat itulah sesuatu yang aneh terjadi. Layar Pandawa 12 Inci itu tiba-tiba menyala, bukan dengan semut perang, tapi dengan logo statis "WarnaWarni Megah Corp" – produsen televisi berwarna terbesar di Nusantara Raya – diikuti teks berjalan: "Terima kasih telah berpartisipasi dalam Uji Coba Pasar V.8.2. Larangan TV Hitam Putih akan dicabut minggu depan. Nikmati diskon 10% untuk produk WarnaWarni seri terbaru dengan menunjukkan berita penangkapan Anda."
+
+Keheningan melanda gang itu, hanya dipecah oleh suara bersin Biskuit dan dengung samar dari trafo TV tua. Inspektur Aglaia menatap layar, lalu ke formulirnya, lalu ke Nabas, lalu kembali ke layar. Ekspresinya adalah campuran sempurna antara kebingungan birokratis dan kesadaran bahwa ia baru saja menjadi pion dalam skema pemasaran yang sangat rumit dan absurd.
+
+Profesor Zulkifli Andalas, yang kebetulan sedang diwawancarai langsung via holo-link di ujung gang, tergagap. "Ah... ya... chronotonin... rupanya memiliki efek samping yang tidak terduga dalam dosis tinggi... terkait... eh... diskon musiman."
+
+Nabas hanya bisa menatap TV tuanya. Jadi, seluruh kepanikan nasional, perburuan dramatis, status buronannya... semua itu hanyalah focus group discussion yang menyamar? Ia tidak tahu harus tertawa atau mulai mencari pengacara yang berspesialisasi dalam kasus trauma akibat iklan terselubung.
+
+Larangan itu memang dicabut minggu depannya, digantikan oleh peraturan baru yang mewajibkan semua TV hitam putih menampilkan logo sponsor minuman bersoda setiap 15 menit. Nabas memutuskan untuk menyimpan Pandawa 12 Incinya di gudang. Entah mengapa, pesona monokromnya terasa sedikit ternoda oleh realitas korporat berwarna cerah. Inspektur Aglaia dipindahkan ke divisi pengawasan meteran parkir, sebuah pekerjaan yang, menurutnya, jauh lebih bisa diprediksi. Dan Profesor Zulkifli? Ia menghilang dari peredaran, dikabarkan sedang mengembangkan teori baru tentang bahaya psikologis dari nada dering polifonik. Neo-Surabaya kembali normal, atau setidaknya, senormal kota yang melarang sendok garpu nikel setelah jam tujuh malam.
+
+---
+
+**Illustration:** "A slightly bewildered man in a batik shirt clutching an old, rabbit-eared black and white TV wrapped in a flowery pillowcase, cornered in a grimy alleyway by a stern-looking female officer in an overly formal uniform holding a giant form, while a small dog in the background sneezes dramatically amidst discarded electronic parts. The TV screen suddenly displays a bright, corporate logo 'WarnaWarni Megah Corp' with a tiny message about a discount. The overall style is quirky, slightly surreal, reminiscent of vintage sci-fi book covers but with Indonesian elements."

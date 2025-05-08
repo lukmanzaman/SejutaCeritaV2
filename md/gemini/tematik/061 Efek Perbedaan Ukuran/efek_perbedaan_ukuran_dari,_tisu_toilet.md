@@ -1,0 +1,43 @@
+# Gulungan yang Menggulung Dunia
+
+## Standar yang Sedikit Menyimpang
+
+Barnaby Buttercup bukanlah tipe orang yang mudah terpengaruh gejolak dunia luar. Perang dagang antar benua, penemuan spesies baru amfibi bercahaya di kedalaman Palung Mariana, atau bahkan tren mode terbaru yang melibatkan topi berbentuk buah-buahan tropis, semua itu melintas di radar Barnaby tanpa menimbulkan riak sedikit pun. Namun, ada satu hal yang bisa mengguncang fondasi eksistensinya yang tertata rapi: penyimpangan standar. Dan pagi itu, standar telah menyimpang dengan cara yang paling personal dan mengganggu. Di kamar mandinya.
+
+Masalahnya terletak pada gulungan tisu toilet. Bukan sembarang gulungan, tentu saja, melainkan gulungan yang baru saja dia pasang, merek "Lembut Abadi" yang selalu dia percaya. Setelah melakukan ritual pengukuran paginya—sebuah kebiasaan yang dia anggap sama pentingnya dengan menyikat gigi atau memeriksa apakah alam semesta masih berjalan sesuai hukum fisika yang dapat diprediksi—dia menemukan anomali yang mengerikan. Diameter gulungan tersebut, ketika diukur dengan jangka sorong digital presisi tinggi miliknya (yang baru dikalibrasi minggu lalu), menunjukkan angka 109,8 milimeter. Ini adalah bencana. Standar Internasional Gulungan Kamar Mandi ISO 9001:2015-Addendum B, yang salinannya terbingkai rapi di dinding ruang kerjanya, dengan jelas menyatakan diameter minimum 110 milimeter. Penyimpangan 0,2 milimeter mungkin terdengar sepele bagi kaum awam, tetapi bagi Barnaby, ini adalah keretakan pertama dalam struktur keteraturan alam semesta.
+
+## Operasi Penyelidikan Gulungan
+
+Barnaby, yang menyandang gelar tidak resmi sebagai "Konsultan Harmonisasi Dimensi Domestik" (gelar yang dia ciptakan sendiri setelah membaca pamflet tentang feng shui), segera meluncurkan investigasi skala penuh. Dia tidak bisa membiarkan anomali ini berlalu begitu saja. Ini bukan sekadar tisu toilet; ini adalah simbol. Simbol potensi kekacauan yang merayap masuk ke dalam benteng keteraturannya.
+
+Tersangka pertama: Nyonya Periwinkle, tetangga sebelah rumahnya yang memiliki senyum manis tapi tatapan mata yang menyimpan rahasia tentang proporsi gula yang tidak konsisten. Barnaby pernah meminjamkan secangkir gula, dan Nyonya Periwinkle mengembalikannya dalam wadah yang—Barnaby yakin setelah pengukuran saksama—bervolume 3% lebih kecil. Mungkinkah wanita ini adalah agen rahasia dari organisasi penyusutan global, yang kini merambah ke ranah produk sanitasi? Barnaby menginterogasinya dengan dalih menanyakan resep bolu pisang, menyelipkan pertanyaan-pertanyaan licik tentang preferensi merek tisu toilet dan pandangannya tentang standarisasi metrik. Nyonya Periwinkle hanya menatapnya bingung, menawarkan sepotong bolu (yang ukurannya, tentu saja, langsung dicatat Barnaby dalam buku catatannya untuk diukur nanti). Jelas, dia menyembunyikan sesuatu, atau mungkin dia hanya bingung mengapa ada orang yang membahas diameter tisu toilet sambil makan bolu.
+
+Selanjutnya, Barnaby mengunjungi toko kelontong tempat dia membeli gulungan terkutuk itu. Sang penjaga toko, seorang pria bernama Stanley yang tampaknya telah mencapai tingkat zen melalui kebosanan kronis, hanya mengangkat bahu ketika Barnaby memaparkan teorinya tentang konspirasi penyusutan selulosa. "Ukuran ya ukuran, Pak," kata Stanley, sambil menguap. "Kadang besar, kadang kecil. Kayak harapan hidup pelanggan toko ini." Stanley jelas merupakan jalan buntu, mungkin bagian dari konspirasi, atau lebih mungkin, dia hanya tidak peduli.
+
+Investigasinya membawanya ke tempat-tempat yang semakin absurd. Dia mencoba mewawancarai Marmalade, seekor kucing oranye gembul yang sering terlihat tidur di atas tumpukan kardus di belakang pabrik tisu lokal. Barnaby yakin Marmalade adalah mata-mata industri, mengumpulkan data tentang ketebalan lapisan dan kekuatan tarik. Marmalade hanya mengeong, menjilat cakarnya, dan kembali tidur, sebuah tindakan yang Barnaby tafsirkan sebagai penolakan halus untuk bekerja sama.
+
+## Aliansi Selulosa Substandar
+
+Semakin dalam Barnaby menggali, semakin yakin dia bahwa ini adalah ulah sebuah entitas jahat. Dia mulai merumuskan teori tentang "Aliansi Selulosa Substandar" (ASS)—sebuah kartel global rahasia produsen tisu toilet yang beroperasi dalam bayang-bayang, secara sistematis mengurangi ukuran produk mereka sepersekian milimeter setiap tahun. Tujuannya? Keuntungan marjinal yang, jika diakumulasikan selama beberapa dekade, bisa mendanai pembangunan markas bulan rahasia atau membeli pulau pribadi berbentuk gulungan tisu. Pengurangan ukuran ini, menurut Barnaby, juga secara halus merusak moral masyarakat, menciptakan ketidaknyamanan bawah sadar yang berkontribusi pada kecemasan global dan penurunan kualitas tidur kolektif.
+
+Berbekal keyakinan ini, dan peta kota yang ditandai dengan lokasi-lokasi mencurigakan (pabrik kertas, kantor pusat perusahaan pembersih, dan kedai kopi yang menyajikan latte dengan busa yang terlalu tipis), Barnaby melacak lokasi pertemuan rahasia ASS berikutnya. Petunjuknya datang dari brosur yang dia temukan tertiup angin di dekat pabrik tisu: "Pertemuan Tahunan Asosiasi Daur Ulang Pulp & Kertas Regional - Aula Serbaguna Kenanga Indah." Itu dia! Nama yang membosankan itu jelas merupakan samaran yang sempurna.
+
+## Konfrontasi di Aula Serbaguna
+
+Aula Serbaguna Kenanga Indah ternyata persis seperti namanya: sebuah ruangan besar berwarna krem pucat dengan kursi-kursi lipat logam dan bau samar disinfektan. Tidak ada laser pengaman, tidak ada penjaga berjas hitam, hanya beberapa orang paruh baya yang tampak lelah mengenakan lanyard dan mendiskusikan efisiensi pemutihan klorin. Barnaby menyelinap masuk, menyamar sebagai "pengamat industri" (dia membawa klipbor kosong untuk menambah kredibilitas).
+
+Di atas meja registrasi, dia melihat setumpuk dokumen. Salah satunya berjudul "Proyek Pengurangan Dimensi Gulungan Tahap 3." Bingo! Ini dia bukti yang tak terbantahkan! Jantungnya berdebar kencang saat dia mengambil satu salinan. Dia akan membongkar konspirasi ini!
+
+Namun, saat dia membaca lebih lanjut di bawah cahaya neon yang berkedip-kedip, antusiasmenya memudar. Dokumen itu memang membahas pengurangan dimensi, tetapi bukan dimensi tisu itu sendiri. Melainkan dimensi inti karton di tengah gulungan. Tujuannya adalah untuk menghemat beberapa gram kardus per gulungan, sebuah inisiatif ramah lingkungan (dan sedikit menghemat biaya) yang membosankan. Tidak ada konspirasi jahat, tidak ada markas bulan, hanya diskusi tentang diameter tabung karton.
+
+## Kebenaran yang Banal dan Penggaris Bengkok
+
+Di tengah presentasi PowerPoint yang sangat detail tentang tren pasar tisu toilet di kuartal ketiga (lengkap dengan grafik pai yang tampak menyedihkan), sebuah kesadaran yang mengerikan menyelimuti Barnaby. Mungkin... mungkin tidak ada konspirasi sama sekali. Mungkin perbedaan 0,2 milimeter itu hanyalah variasi manufaktur yang wajar. Atau mungkin—dan pikiran ini membuatnya merasa sedikit mual—penggaris digital kesayangannya sedikit bengkok sejak insiden minggu lalu ketika dia secara tidak sengaja menjatuhkannya saat mencoba meraih volume ke-17 dari Ensiklopedia Sejarah Perkakas Makan Dunia. Atau, kemungkinan yang paling menyedihkan, dia mungkin hanya salah mengambil merek tisu toilet di toko kelontong, terlalu sibuk merenungkan simetri tumpukan kaleng kacang polong di rak seberang.
+
+Kebenaran, seperti sering terjadi dalam hidup, ternyata jauh lebih banal dan kurang menarik daripada konspirasi global yang rumit. Tidak ada Aliansi Selulosa Substandar. Hanya ada kemungkinan kesalahan pengukuran, variasi produksi minor, atau keteledoran sederhana. Dunia tidak runtuh karena tisu toilet yang sedikit lebih kecil; hanya obsesi Barnaby yang membuatnya terasa seperti itu.
+
+Barnaby meninggalkan aula serbaguna dengan perasaan campur aduk antara lega dan kecewa. Dia kembali ke rumah, ke kamar mandinya, dan menatap gulungan tisu toilet "Lembut Abadi" yang kini tampak biasa saja. Namun, sebuah obsesi baru mulai terbentuk. Jika penggarisnya bisa bengkok, bagaimana dengan penggaris lainnya? Dia mengeluarkan semua alat ukurnya: penggaris kayu, meteran gulung, pita ukur kain. Dia harus memastikan semuanya sesuai dengan Standar Internasional Penggaris Lurus (SIPL Versi 3.14, yang tentu saja dia miliki salinannya). Investigasi baru saja dimulai. Lagi.
+
+---
+
+**Illustration:** "A man in pajamas, looking extremely concerned, meticulously measuring a toilet paper roll with a high-tech digital caliper in a brightly lit but otherwise ordinary bathroom. Around him, subtle visual gags like a framed 'ISO 9001:2015-Addendum B' certificate on the wall, and perhaps a tiny, suspicious-looking rubber duck observing him. The style should be slightly cartoonish and absurd."

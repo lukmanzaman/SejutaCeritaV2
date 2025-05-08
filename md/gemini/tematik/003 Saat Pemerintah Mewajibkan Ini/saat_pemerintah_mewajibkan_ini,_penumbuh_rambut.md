@@ -1,0 +1,39 @@
+# Dekrit Folikel Nasional
+
+## Peraturan yang Tumbuh Begitu Saja
+
+Hari itu dimulai seperti hari Selasa lainnya bagi Arman Wijaya, seorang pria yang pekerjaannya melibatkan pemindahan angka dari satu kolom ke kolom lain di layar komputer, sebuah proses yang ia yakini, dalam skala kosmik, sama pentingnya dengan menyusun ulang butiran pasir di pantai saat air pasang. Kehidupannya berjalan dalam ritme yang nyaman dan dapat diprediksi: bangun, minum kopi instan (rasa ‘mungkin kopi’), bekerja, makan siang (nasi kotak ‘misteri lauk’), bekerja lagi, pulang, menonton acara televisi tentang orang-orang yang berpura-pura menyukai satu sama lain, lalu tidur. Siklus ini hanya terganggu oleh akhir pekan, yang biasanya ia habiskan dengan merenungkan bagaimana cara terbaik untuk tidak melakukan apa-apa.
+
+Namun, Selasa ini berbeda. Di tengah keheningan kantor yang hanya dipecah oleh dengungan AC yang lelah dan ketukan jari di kibor, sebuah pengumuman resmi pemerintah disiarkan melalui pengeras suara darurat yang biasanya hanya digunakan untuk latihan kebakaran atau peringatan tentang diskon besar-besaran di koperasi pegawai. Suara seorang pejabat yang terdengar seperti baru saja menelan kamus birokrasi menggelegar:
+
+"Perhatian kepada seluruh Warga Negara yang Terhormat dan Berambut Kurang Optimal! Berdasarkan Peraturan Pemerintah Nomor 17/RAMBUT/2024 tentang Optimalisasi Pertumbuhan Rambut Nasional Demi Ketahanan Estetika Bangsa, mulai hari ini, setiap warga negara berusia 18 hingga 65 tahun diwajibkan untuk menggunakan Penumbuh Rambut Resmi Pemerintah™ merek 'Folikel Jaya Abadi'. Penggunaan wajib minimal dua kali sehari. Inspeksi ketebalan rambut akan dilakukan secara berkala oleh Satuan Tugas Penegakan Folikel (SATGAS PENFOL). Ketidakpatuhan akan dikenakan sanksi administratif berupa denda setara harga tiga buah durian Montong kualitas ekspor."
+
+Hening. Dengungan AC terdengar semakin lelah. Ketukan kibor berhenti. Arman menatap layar komputernya, lalu perlahan meraba puncak kepalanya yang, sejujurnya, lebih mirip landasan pacu mini daripada hutan lebat. Ia tidak pernah menganggap rambutnya sebagai masalah. Baginya, rambut adalah sesuatu yang ada di sana (atau mulai tidak ada), seperti alis atau kuku jari kaki. Memikirkannya secara aktif terasa aneh, seperti mencoba mengingat warna kaus kaki yang ia pakai kemarin.
+
+## Birokrasi Berakar Rambut
+
+Keesokan harinya, suasana kota berubah. Antrean panjang mengular di depan apotek-apotek pemerintah, tempat 'Folikel Jaya Abadi' didistribusikan. Proses mendapatkannya pun tak kalah rumit. Warga harus mengisi Formulir Aplikasi Penumbuhan Rambut (F-APR) rangkap lima, melampirkan fotokopi KTP, Kartu Keluarga, Akta Kelahiran (untuk memastikan usia di atas 18), Surat Keterangan Catatan Kepolisian (untuk memastikan tidak ada niat jahat menumbuhkan rambut), dan pas foto terbaru ukuran 4x6 dengan latar belakang warna biru langit cerah (menunjukkan harapan akan rambut yang lebat), serta sampel tiga helai rambut (jika masih ada) dalam plastik klip berlabel.
+
+Arman, setelah mengambil cuti setengah hari yang berharga, berhasil mendapatkan sebotol 'Folikel Jaya Abadi'. Botolnya berwarna hijau terang yang menyakitkan mata, dengan gambar kepala seorang pria tersenyum lebar memamerkan rambut tebal seperti karpet Persia. Cairannya sendiri berbau seperti campuran rumput laut basi dan pembersih lantai pinus. Petunjuk penggunaannya sederhana: "Oleskan pada area yang membutuhkan stimulasi folikular. Pijat lembut dengan gerakan melingkar searah jarum jam (jika di Belahan Bumi Utara) atau berlawanan arah jarum jam (jika di Belahan Bumi Selatan). Jika Anda berada tepat di khatulistiwa, silakan berkonsultasi dengan ahli geografi rambut terdekat."
+
+Efek samping mulai bermunculan di seantero kota. Tetangga Arman, Pak Broto, yang sebelumnya memiliki kepala plontos mengkilap, kini rambutnya tumbuh keriting tak beraturan dengan warna jingga terang, membuatnya tampak seperti korban ledakan di pabrik Cheetos. Sekretaris di kantor Arman, Mbak Wati, rambutnya tumbuh lurus sempurna tapi hanya di sisi kiri kepalanya, sementara sisi kanannya tetap tipis. Ada pula laporan tentang orang-orang yang bulu hidungnya tumbuh memanjang hingga bisa dikepang, atau alis yang menyatu membentuk satu garis tebal di dahi, memberikan ekspresi terkejut permanen.
+
+SATGAS PENFOL mulai berpatroli. Mereka terdiri dari pria dan wanita berseragam khaki dengan helm khusus yang dilengkapi alat pengukur kepadatan folikel laser. Mereka bisa menghentikan siapa saja di jalan, mengarahkan laser ke kepala target, dan mencatat hasilnya di tablet. "Ketebalan Anda di bawah standar minimal, Pak! Tingkatkan aplikasi Folikel Jaya Abadi atau siapkan dana denda!" seru seorang petugas kepada seorang pria paruh baya yang mencoba menyembunyikan kepalanya dengan topi koran.
+
+## Konspirasi Sisir dan Sampo
+
+Arman mulai curiga. Semua ini terasa terlalu... aneh, bahkan untuk standar peraturan pemerintah yang kadang memang suka iseng. Ia mulai melakukan investigasi kecil-kecilan, menggunakan keahliannya dalam menelusuri angka di kolom yang berbeda. Ia menemukan pola aneh dalam data impor bahan baku kimia dan lonjakan keuntungan mendadak pada beberapa perusahaan kosmetik yang sebelumnya tidak terkenal.
+
+Suatu malam, saat menyamar sebagai petugas kebersihan (dengan seragam pinjaman dan kumis palsu dari sikat botol), Arman berhasil menyelinap ke kantor Dinas Pertumbuhan Rambut Nasional (DIPERTARNAS). Di sana, di antara tumpukan formulir F-APR dan botol 'Folikel Jaya Abadi' kosong, ia menemukan sebuah memo rahasia yang ditandai "SANGAT PENTING & AGAK MEMALUKAN".
+
+Memo itu mengungkap kebenaran yang jauh lebih banal dan absurd daripada teori konspirasi alien atau pengendalian pikiran. Ternyata, peraturan ini adalah hasil lobi intensif dari Konsorsium Industri Perawatan Rambut Nasional (KIPRANAS), sebuah kelompok yang terdiri dari produsen sisir, sampo, kondisioner, pomade, gel, hairspray, dan jepit rambut yang bisnisnya sedang lesu akibat tren gaya rambut minimalis. Mereka meyakinkan pemerintah bahwa kepala yang lebih berambut akan secara signifikan meningkatkan Produk Domestik Bruto (PDB) melalui peningkatan konsumsi produk perawatan rambut. Argumen tentang "Ketahanan Estetika Bangsa" hanyalah pemanis birokrasi. 'Folikel Jaya Abadi' sendiri diformulasikan dengan tergesa-gesa oleh seorang ahli kimia KIPRANAS yang lebih berpengalaman dalam membuat sabun cuci piring, sehingga efek sampingnya yang aneh dianggap sebagai "variasi tak terduga dalam ekspresi folikular".
+
+## Epilog Beraroma Pinus
+
+Arman keluar dari gedung DIPERTARNAS dengan perasaan campur aduk antara lega dan lebih bingung dari sebelumnya. Kebenarannya ternyata tidak mengerikan, hanya... konyol. Ia kembali ke apartemennya, mengoleskan 'Folikel Jaya Abadi' sesuai aturan (ia memilih gerakan searah jarum jam, merasa lebih aman begitu), dan menatap cermin. Rambutnya mulai tumbuh, memang. Tidak lebat seperti karpet Persia, lebih mirip lumut yang tumbuh enggan di batu bata, dan warnanya agak kehijauan di bawah cahaya lampu kamar mandi.
+
+Ia mengangkat bahu. Setidaknya ia tidak akan didenda bulan ini. Di televisi, berita malam mengumumkan rencana peraturan baru dari pemerintah: program Wajib Tersenyum Minimal Sudut 17,5 Derajat Saat Berinteraksi Dengan Petugas Publik. Arman menghela napas panjang, bertanya-tanya apakah ada Konsorsium Industri Dokter Gigi yang sedang melobi di balik layar. Hidup di kota itu memang tidak pernah membosankan, hanya seringkali melelahkan dengan cara yang sangat spesifik dan sulit dijelaskan.
+
+---
+
+**Illustration:** "A comical scene depicting the 'Follicle Enforcement Task Force' (SATGAS PENFOL) in khaki uniforms and helmets with laser follicle density meters, awkwardly measuring the sparse hair of a bewildered office worker (Arman) on a busy city street. In the background, another citizen has wildly orange, curly hair resembling Cheetos."

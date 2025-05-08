@@ -1,0 +1,41 @@
+# Manual Pemeliharaan Properti Berpendar
+
+### Tentang Fenomena Arsitektural yang Sedikit Mengejutkan
+
+Agus Pambudi bukanlah tipe orang yang sengaja mencari perhatian. Jika ada skala 'keinginan untuk menonjol' dari satu sampai sepuluh, Agus mungkin berada di angka minus tiga, suatu tempat di zona nyaman antara 'tidak terlihat sama sekali' dan 'dikira bagian dari perabotan'. Jadi, bisa dibayangkan betapa terusiknya zona nyaman tersebut ketika ia, melalui serangkaian kesalahpahaman birokrasi perumahan yang melibatkan formulir rangkap tujuh dan materai yang posisinya miring sepersekian derajat, menjadi pemilik sah satu-satunya rumah di Kompleks Griya Asri Tentram Sejahtera Sentosa (disingkat GATSS, karena pengembangnya kehabisan ide saat rapat penamaan) yang seluruh strukturnya, dari pondasi hingga antena TV palsu di atap, terbuat dari koloni padat kunang-kunang yang diatur secara presisi.
+
+Rumah itu sendiri, secara obyektif, cukup spektakuler. Di malam hari, ia memancarkan cahaya hijau keemasan yang lembut dan berdenyut, membuat lampu jalan di depannya tampak seperti lilin ulang tahun yang hampir padam. Tetangga-tetangganya, yang rumahnya terbuat dari bahan-bahan membosankan seperti batu bata dan semen, memiliki reaksi beragam. Ada yang menganggapnya sebagai instalasi seni modern yang agak berlebihan, ada yang curiga itu adalah pusat kegiatan sekte pemuja serangga malam, dan ada Pak RT, seorang pensiunan pegawai negeri sipil bernama Hardjanto, yang hanya khawatir properti tersebut tidak memiliki Izin Mendirikan Bangunan (IMB) yang sesuai untuk 'struktur berbasis arthropoda bioluminesen'.
+
+Agus sendiri, setelah minggu pertama yang penuh dengan kebingungan dan upaya sia-sia menghubungi customer service pengembang (yang ternyata nomornya sudah dialihkan ke layanan pesan suara berbahasa Mandarin), mulai mencoba beradaptasi. Tinggal di dalam rumah kunang-kunang memiliki kelebihan dan kekurangan. Kelebihannya, ia tidak pernah butuh lampu di malam hari dan tagihan listriknya nol rupiah (meskipun ada 'Tagihan Pemeliharaan Ekosistem Mikro' bulanan yang jumlahnya misterius dan dibayar via transfer ke rekening atas nama 'Yayasan Cahaya Nusantara Lestari', yang alamat kantornya ternyata sebuah warung pecel lele). Kekurangannya, interior rumah selalu memiliki aroma samar seperti hutan lembab setelah hujan, dan kadang-kadang, jika Agus bersin terlalu keras, sebagian dinding akan berkedip panik selama beberapa detik.
+
+### Manual Pengguna yang Kurang Membantu
+
+Bersama kunci rumah (yang anehnya terbuat dari logam biasa, sebuah ironi yang tidak luput dari perhatian Agus), ia juga menerima sebuah buku panduan setebal kamus, berjudul "Panduan Operasional dan Pemeliharaan Unit Hunian Berbasis Luminos Agregatus Tipe Delta-7". Buku itu ditulis dalam bahasa teknis yang tampaknya sengaja dirancang untuk membingungkan, penuh dengan diagram-diagram rumit yang lebih mirip sirkuit elektronik daripada denah rumah, dan bab-bab seperti "Manajemen Fluktuasi Emisi Foton Spontan" dan "Prosedur Darurat Penggantian Unit Sub-Klaster Apabila Terjadi Kegagalan Sinkronisasi Bioluminesen Massal".
+
+Salah satu bagian yang paling sering dibaca Agus (dengan kerutan dahi yang semakin dalam setiap kali membacanya) adalah tentang "Sumber Daya dan Nutrisi". Tertulis di sana: "Unit Luminos Agregatus beroperasi secara optimal dengan asupan berkala 'Formula Nutrisi Bio-Aktif K-77'. Kegagalan memberikan asupan sesuai jadwal dapat mengakibatkan penurunan efisiensi pendaran, ketidakstabilan struktural minor, dan kemungkinan unit memasuki mode hibernasi defensif (lihat Lampiran C: Prosedur Membangunkan Klaster yang Merajuk)."
+
+Agus tidak pernah menerima suplai 'Formula Nutrisi Bio-Aktif K-77' tersebut. Ia berasumsi, dengan optimisme naif seorang pemilik rumah baru, bahwa rumah itu bersifat swasembada, mungkin menyerap energi dari sinar bulan atau getaran positif dari tetangga yang ramah (meskipun poin terakhir ini agak diragukan).
+
+### Ketika Kedipan Mulai Redup
+
+Masalah dimulai sekitar tiga bulan setelah Agus pindah. Awalnya hanya beberapa 'panel' kunang-kunang di area dapur yang tampak sedikit lebih redup dari biasanya. Agus mengabaikannya, menganggapnya sebagai variasi alami atau mungkin kunang-kunang di area itu sedang ingin tidur siang lebih lama. Namun, keremangan itu mulai menyebar. Sudut ruang tamu mulai kehilangan kilaunya, dan kamar mandi, yang tadinya seterang studio foto, kini memiliki atmosfer gua yang agak muram.
+
+Tetangga mulai bergosip lebih kencang. Ibu-ibu arisan di seberang jalan berspekulasi bahwa rumah itu 'kehabisan baterai'. Pak Hardjanto, sang RT, mengirim surat resmi (diketik dengan mesin tik tua dan beraroma kapur barus) yang menanyakan tentang "penurunan estetika visual properti yang berpotensi mempengaruhi nilai jual kawasan".
+
+Agus mulai panik. Ia mencoba berbagai solusi yang ia temukan di forum-forum online tentang perawatan serangga eksotis (meskipun tidak ada yang secara spesifik membahas rumah dari kunang-kunang). Ia mencoba menyemprotkan air gula ke dinding (hasilnya hanya lengket dan mengundang semut), memainkan musik klasik dengan volume rendah (kunang-kunangnya tampak tidak peduli), bahkan mencoba bermeditasi di tengah ruang tamu sambil memvisualisasikan cahaya terang (yang hanya membuatnya sakit kepala).
+
+### Penemuan di Gudang Belakang (yang Juga Terbuat dari Kunang-Kunang)
+
+Dalam keputusasaannya, Agus memutuskan untuk menjelajahi satu-satunya bagian rumah yang belum pernah ia masuki: gudang kecil di halaman belakang. Pintu gudang itu agak macet, terbuat dari lapisan kunang-kunang yang lebih padat dan tampak sedikit kesal karena lama tidak dibuka. Setelah sedikit usaha dan banyak permintaan maaf kepada pintu tersebut, Agus berhasil masuk.
+
+Di dalam gudang yang remang-remang (karena kunang-kunangnya juga mulai redup), di antara tumpukan peralatan berkebun yang aneh (seperti penyiram tanaman dengan ujung berbentuk corong dan garu tanah yang bergetar), Agus menemukan jawabannya. Bukan formula K-77 dalam bentuk cair atau bubuk seperti yang ia bayangkan. Melainkan sebuah mesin seukuran kulkas kecil dengan label "Unit Sintesis Nutrisi Otomatis K-77 (Versi Beta - Jangan Disentuh Tanpa Sarung Tangan Timbal)". Di sebelahnya ada beberapa karung besar berisi bahan baku: satu bertuliskan "Konsentrat Fermentasi Ubi Cilembu Tingkat Lanjut", satu lagi "Ekstrak Protein Jangkrik Kering Beku", dan yang terakhir "Debu Bintang Imitasi (Untuk Aroma)".
+
+Sebuah catatan kecil tertempel di mesin itu, ditulis tangan dengan spidol permanen yang mulai luntur: "Agus, maaf lupa kasih tahu. Mesin ini bikin makanan buat rumahnya. Tinggal campur bahan sesuai takaran di buku manual halaman 472, terus nyalain. Listriknya nyedot dari rumah sebelah, jangan bilang-bilang ya. Salam, Budi - Dept. Proyek Eksperimental (Divisi yang Sudah Dibubarkan)."
+
+Tiba-tiba semuanya menjadi jelas. Tagihan 'Pemeliharaan Ekosistem Mikro' yang misterius itu mungkin bukan untuk kunang-kunangnya, tapi untuk menutupi biaya listrik yang dicuri dari rumah Pak Hardjanto. Pengembangnya bukan hanya bangkrut, tapi juga lari dari tanggung jawab dengan cara yang paling absurd. Dan rumahnya tidak sedang sekarat karena kesedihan eksistensial, tapi karena kelaparan.
+
+Agus menghela napas panjang, campuran antara lega dan putus asa. Ia sekarang tahu apa yang harus dilakukan. Ia harus menjadi koki pribadi untuk rumahnya sendiri, meracik makanan dari ubi fermentasi dan jangkrik kering. Ia melirik ke luar jendela gudang, ke arah rumah utamanya yang berpendar semakin redup. Setidaknya, ia sekarang punya tujuan hidup yang jelas: menjaga agar rumahnya tidak pingsan karena kelaparan. Dan mungkin, mencari cara membayar tagihan listrik Pak Hardjanto secara diam-diam.
+
+---
+
+**Illustration:** "A slightly stressed Indonesian man, Agus Pambudi, wearing a perplexed expression, stands in front of his glowing house made entirely of fireflies. He is awkwardly holding a giant bag labeled 'Konsentrat Ubi Cilembu' and another labeled 'Ekstrak Jangkrik'. Some parts of the firefly house are noticeably dimmer than others. In the background, a nosy neighbor (Pak RT Hardjanto) peeks suspiciously from behind his curtains. The overall style is a whimsical, slightly surreal cartoon."

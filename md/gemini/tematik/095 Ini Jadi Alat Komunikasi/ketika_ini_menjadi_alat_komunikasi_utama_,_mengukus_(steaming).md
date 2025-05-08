@@ -1,0 +1,43 @@
+# Kantor Urusan Berasap Pekat
+
+## Kedatangan Yang Lembab
+
+Barnabas Prawiro bukanlah tipe orang yang mudah terkejut. Ia pernah selamat dari insiden lift jatuh (hanya satu lantai, tapi lift itu penuh dengan penjual ensiklopedia yang panik), pernah secara tidak sengaja memenangkan lomba makan kerupuk tingkat kecamatan karena tersedak, dan pernah diyakinkan oleh seorang sales bahwa ia membutuhkan pemanggang roti yang bisa mencetak ramalan cuaca. Namun, hari pertamanya di Kantor Departemen Validasi Aroma dan Tekanan Uap (KEDVATU) berhasil menguji batas kewarasannya yang selama ini ia banggakan cukup tangguh.
+
+Gedung KEDVATU sendiri tampak normal dari luar, sebuah bangunan beton era 70-an yang menjemukan, terjepit di antara toko fotokopi 24 jam dan warung soto yang aroma kuahnya kadang lebih informatif daripada berita pagi. Namun, begitu Barnabas mendorong pintu kaca (yang berembun parah dari dalam), ia disambut oleh pemandangan—dan sensasi—yang luar biasa. Udara di lobi terasa hangat dan lembab seperti di dalam rumah kaca yang lupa dibuka ventilasinya. Bukan hanya itu, udara tersebut dipenuhi lapisan tipis kabut yang berputar-putar malas, membawa aroma samar jahe, serai, dan sesuatu yang mengingatkan Barnabas pada kaus kaki basah yang terlupakan di dasar tas olahraga.
+
+Seorang wanita di meja resepsionis, yang namanya tertera sebagai "Pramesti - Penerima Uap", tidak menyapanya dengan kata-kata. Alih-alih, ia mengarahkan sebuah ceret listrik kecil berwarna pastel ke arah Barnabas dan menekan tombolnya. Ceret itu mendesis sejenak, lalu mengeluarkan kepulan uap singkat berbentuk seperti tanda tanya yang agak miring. Barnabas, setelah membaca buku panduan orientasi KEDVATU setebal tiga halaman (yang sebagian besar isinya adalah peringatan untuk tidak menyentuh pipa-pipa panas), mengangguk kaku. Ini rupanya cara mereka bertanya "Ada perlu apa?".
+
+## Bahasa Kepulan dan Desisan
+
+Barnabas ditugaskan ke Divisi Klasifikasi Intensitas Wangi, sebuah nama yang terdengar jauh lebih penting daripada pekerjaan sebenarnya, yaitu memastikan bahwa uap yang dihasilkan oleh berbagai departemen lain memiliki tingkat keharuman yang "sesuai standar birokrasi". Ruang kerjanya adalah sebuah kubikel yang dilengkapi dengan meja reyot, kursi yang rodanya hanya mau berputar ke kiri, dan sebuah alat aneh yang tampak seperti persilangan antara mesin kopi espresso dan alat penyulingan kimia skala kecil. Ini, dijelaskan oleh Pak Djoko (tetangga kubikelnya yang berkomunikasi dengan helaan napas panjang dan gestur tangan putus asa), adalah "Komunikator Uap Pribadi" model standar.
+
+Rapat pertamanya adalah pengalaman yang mengubah hidup, atau setidaknya mengubah persepsinya tentang rapat. Kepala Divisi, Ibu Ratmi—seorang wanita berperawakan mungil dengan tatapan mata setajam jarum dan kecintaan yang jelas pada teh melati—memimpin rapat dari balik meja mahoninya yang besar. Di atas meja itu bertengger sebuah samovar tembaga antik yang berkilauan, lengkap dengan ukiran naga dan keran kecil yang rumit.
+
+Ibu Ratmi memulai rapat dengan memutar keran samovarnya. Kepulan uap tebal beraroma melati pekat menyembur ke atas, membentuk awan kumulus mini yang melayang sejenak sebelum perlahan menyebar. Menurut interpretasi Pak Djoko (yang ia sampaikan melalui serangkaian kedipan mata dan gerakan bahu), ini berarti "Selamat pagi, mari kita mulai membahas Laporan Efisiensi Penguapan Kuartal Ketiga."
+
+Seorang staf lain, Budi, menanggapi dengan menyalakan pressure cooker kecil di mejanya. Setelah beberapa detik mendesis tegang, katupnya terbuka dan mengeluarkan semburan uap pendek yang tajam, beraroma pandan. Ini, bisik Pak Djoko (secara harfiah berbisik, karena ia tampaknya menolak menggunakan alat komunikasinya sendiri), berarti "Laporan siap, Bu. Ada sedikit anomali pada data penguapan divisi Riset & Pengembangan Aroma Sintetis."
+
+Diskusi berlanjut dalam simfoni desisan, kepulan, dan semburan uap. Barnabas berusaha keras mengikuti. Uap tipis dan cepat tampaknya berarti persetujuan. Kepulan tebal dan lambat menandakan keraguan. Semburan mendadak dari pressure cooker jelas merupakan sanggahan keras, terutama jika disertai aroma yang agak menyengat seperti belerang atau—dalam satu kasus yang menegangkan—durian. Barnabas mencatat dengan panik: "Uap beraroma kayu manis = usulan anggaran diterima? Uap bau telur rebus = perlu data tambahan? Mengepul seperti lokomotif tua = sangat tidak setuju atau hanya kehabisan air?"
+
+## Insiden Form Kertas Yang Rumit
+
+Masalah dimulai ketika Barnabas perlu meminta persetujuan untuk formulir penggantian biaya transportasinya—sebuah formulir kertas biasa yang terasa sangat primitif di lingkungan KEDVATU. Ia diberitahu bahwa ia perlu mendapatkan "validasi uap" dari tiga departemen berbeda.
+
+Percobaan pertamanya adalah dengan Departemen Keuangan. Ia mendekati loket yang dijaga oleh seorang pria berkumis tebal yang sedang sibuk memoles panci pengukus bertingkat. Barnabas, dengan gugup, menyalakan Komunikator Uap Pribadinya, mencoba menghasilkan kepulan lembut yang menurut buku panduan berarti "Permisi, mohon bantuannya." Sayangnya, karena baru pertama kali, ia tanpa sengaja menekan tombol "turbo steam". Alat itu meraung seperti mesin jet mini dan menyemburkan uap panas langsung ke wajah pria berkumis. Uap itu tidak beraroma apa pun kecuali air mendidih murni, yang rupanya dalam bahasa KEDVATU merupakan penghinaan terburuk. Pria itu balas menyemburkan uap dari panci pengukusnya—semburan dahsyat beraroma petai busuk yang membuat Barnabas mundur terhuyung-huyung. Formulirnya ditolak mentah-mentah, atau lebih tepatnya, dikukus hingga lepek.
+
+Pak Djoko, menyaksikan kejadian itu dengan ekspresi yang merupakan campuran antara kasihan dan geli, menepuk bahu Barnabas. Ia kemudian membuat serangkaian gerakan tangan yang rumit, menunjuk ke formulir Barnabas, lalu ke arah koridor lain, dan mengakhirinya dengan gestur mengipasi diri, seolah-olah kepanasan. Barnabas menduga ini berarti "Coba departemen lain, tapi hati-hati, situasinya bisa memanas."
+
+## Perang Uap Antar Divisi
+
+Perjalanan Barnabas mencari validasi uap membawanya ke jantung konflik antar-departemen yang telah membara selama bertahun-tahun: perseteruan sengit antara Divisi Aroma Alami dan Divisi Aroma Sintetis mengenai hak paten untuk "Aroma Hujan Pertama di Pagi Hari". Ketika Barnabas tiba di perbatasan kedua divisi tersebut (ditandai dengan garis selotip di lantai dan perbedaan mencolok dalam tingkat kelembaban udara), ia mendapati dirinya terjebak di tengah baku tembak uap.
+
+Dari sisi Aroma Alami, semburan-semburan uap beraroma sereh, daun jeruk, dan bunga kenanga ditembakkan dengan presisi tinggi. Dari sisi Aroma Sintetis, kepulan-kepulan uap berwarna aneh (ungu muda, hijau neon) dengan bau seperti permen karet dan pembersih lantai membalas dengan tak kalah sengit. Udara menjadi begitu pekat oleh uap dan aroma yang bertabrakan hingga Barnabas hampir tidak bisa melihat ujung hidungnya sendiri. Ia hanya bisa meringkuk di balik pot tanaman pakis besar (yang tampak layu karena overdosis uap), memegangi formulirnya yang kini semakin kusut.
+
+Entah bagaimana, di tengah kekacauan itu, formulirnya tertiup angin (atau lebih tepatnya, terdorong oleh hembusan uap beraroma lavender palsu) dan mendarat tepat di atas samovar Ibu Ratmi, yang kebetulan sedang lewat untuk menengahi pertikaian. Ibu Ratmi menatap formulir yang basah kuyup itu, lalu menatap Barnabas yang mengintip dari balik pakis. Ia memutar keran samovarnya, menghasilkan kepulan uap melati yang sangat singkat namun tegas.
+
+Barnabas tidak tahu pasti apa artinya, tapi Pak Djoko, yang muncul entah dari mana, memberinya acungan jempol samar sebelum menguap (kali ini uap sungguhan dari mulutnya sendiri, bukan dari alat). Ketika kabut pertempuran sedikit mereda, Barnabas menemukan formulirnya tergeletak di mejanya, sudah ditandatangani dan dicap dengan stempel KEDVATU yang sedikit berair. Prosesnya tetap menjadi misteri, tapi setidaknya ia bisa mengklaim biaya transportasinya. Mungkin ada logika tersembunyi di balik semua kepulan ini, pikirnya, atau mungkin juga tidak. Di KEDVATU, terkadang lebih baik tidak bertanya dan cukup nikmati saja kehangatannya.
+
+---
+
+**Illustration:** "A chaotic Indonesian government office interior filled with thick, swirling steam clouds in various colors and densities emanating from bizarre contraptions on desks (kettles, pressure cookers, an ornate samovar). Employees, including a bewildered man in batik shirt (Barnabas) peeking from behind a wilted potted fern, communicate solely through these steam bursts. One employee aims a steaming kettle aggressively at another who recoils amidst petai-scented steam. Funny, absurd, slightly retro bureaucratic setting."

@@ -1,0 +1,43 @@
+# Resolusi Senggol Semesta
+
+## Sebuah Gang yang Sebenarnya Tidak Terlalu Mengganggu, Sampai PBB Ikut Campur
+
+Gang Senggol Kanan Kiri, tempat saya menghabiskan sebagian besar hidup saya mencoba menghindari senggolan yang tak terhindarkan, bukanlah tempat yang buruk. Tentu, lebarnya mungkin hanya cukup untuk satu gerobak bakso dan setengah pejalan kaki yang sangat kurus secara bersamaan, tapi kami punya semacam harmoni aneh di sana. Harmoni yang melibatkan banyak permintaan maaf singkat, gerakan menghindar yang terlatih, dan pemahaman diam-diam bahwa jika kucing Pak Sobirin tidur di tengah jalan, ya sudah, hari itu Anda lewat jalan memutar yang lebih jauh tiga blok. Saya Barnaby Buttercup, dan saya adalah saksi mata—atau mungkin lebih tepatnya, korban—dari hari ketika Perserikatan Bangsa-Bangsa memutuskan bahwa gang kami adalah masalah global yang mendesak.
+
+Semua dimulai dengan sebuah surat. Bukan surat biasa yang berisi tagihan atau undangan pernikahan keponakan jauh yang tidak pernah Anda temui. Ini adalah surat dengan kop surat PBB yang mewah, dicetak di atas kertas yang terasa lebih penting daripada ijazah sarjana saya, dan diantarkan oleh seorang kurir yang tampak kebingungan, seolah dia salah belok di Jenewa dan entah bagaimana berakhir di depan pintu rumah saya yang catnya mengelupas. Isi surat itu, setelah diterjemahkan dari enam bahasa resmi PBB dan jargon birokrasi yang memusingkan, pada intinya mengatakan: "Selamat! Gang Anda telah terpilih untuk implementasi percontohan Resolusi 9876-Omega tentang Harmonisasi Dimensi Gang Global dan Pengurangan Gesekan Interpersonal Skala Mikro."
+
+Saya membacanya tiga kali. Awalnya saya pikir ini semacam penipuan canggih. Mungkin ada pangeran dari negara antah-berantah yang butuh bantuan saya untuk mentransfer dana pengelolaan gang. Tapi kemudian, Bu Warung sebelah, yang entah bagaimana selalu tahu segalanya sebelum terjadi (dia mengklaim punya "koneksi satelit pribadi"), mengonfirmasi berita itu. "Oh iya, Barnaby," katanya sambil mengelap meja dengan lap yang meragukan kebersihannya, "Resolusi 9876-Omega. Bagus itu. Katanya mau bikin gang kita selevel standar internasional. Mungkin nanti kita dapat bintang Michelin untuk kategori 'gang paling tidak bikin lecet siku'."
+
+## Kedatangan Para Ahli Gesekan
+
+Seminggu kemudian, mereka datang. Tim Implementasi PBB, dipimpin oleh seorang wanita bernama Ms. Penelope Pinstripe. Dia mengenakan setelan bisnis berwarna abu-abu yang tampak kaku dan sepatu hak tinggi yang jelas-jelas tidak dirancang untuk permukaan gang kami yang berbatu dan kadang becek. Di belakangnya ada dua asisten yang membawa berbagai alat aneh: meteran laser, alat pengukur kelembapan udara (untuk apa?), dan sesuatu yang tampak seperti pendeteksi hantu tapi ternyata adalah "Sensor Gesekan Interpersonal Akustik".
+
+"Selamat pagi, warga Gang Senggol Kanan Kiri," kata Ms. Pinstripe dengan senyum tipis yang tidak mencapai matanya. "Kami di sini untuk membawa gang Anda ke abad ke-21, sesuai mandat global."
+
+Hal pertama yang mereka lakukan adalah mengukur lebar gang. Ini memakan waktu hampir sepanjang hari karena mereka terus berdebat tentang definisi "titik terlebar" dan apakah tonjolan tembok rumah Pak RT yang dibangun tahun 70-an itu dihitung atau tidak. Kemudian, mereka memasang Sensor Gesekan di beberapa titik strategis. Alat ini, menurut Ms. Pinstripe, akan "memantau tingkat ketidaknyamanan vibrasional yang disebabkan oleh interaksi fisik antar penghuni". Dengan kata lain, alat itu akan berbunyi bip setiap kali ada yang kesenggol.
+
+Awalnya, ini terdengar seperti ide buruk. Dan memang benar. Hari pertama sensor dipasang, gang kami terdengar seperti arena permainan arcade yang rusak. Bip bip bip bip! Setiap kali ada yang mencoba melewati jemuran Bu Wati, bip! Setiap kali dua orang berpapasan sambil membawa belanjaan, bip bip! Puncaknya adalah ketika Schrödinger, kucing Pak Sobirin yang terkenal suka muncul dan menghilang seenaknya, berhasil memicu tiga sensor sekaligus hanya dengan meregangkan badan. Tidak ada yang tahu pasti bagaimana caranya, tapi begitulah Schrödinger.
+
+## Teori Konspirasi dan Umpan Merah Herring
+
+Keadaan menjadi semakin aneh. Beberapa warga mulai mengembangkan teori konspirasi. Pak RT curiga ini adalah cara PBB untuk memata-matai resep rahasia sambal Bu Warung (yang memang legendaris pedasnya). Beberapa remaja mengklaim sensor itu sebenarnya pemancar gelombang pengendali pikiran yang membuat semua orang ingin membeli produk sponsor PBB (yang entah apa). Ini jelas umpan palsu, pengalihan perhatian yang konyol. Masalah sebenarnya, seperti yang coba saya sampaikan tapi tidak ada yang mendengarkan, adalah bahwa kebijakan ini sendiri sudah gila.
+
+Saya sendiri, sebagai narator yang mungkin sedikit bias karena kurang tidur akibat suara bip sensor, mulai curiga ada agenda tersembunyi. Mengapa gang kami? Apakah ini ada hubungannya dengan insiden "Perang Ember" tahun lalu antara Blok A dan Blok B karena masalah rebutan jemuran? Atau mungkin ini semua gara-gara Pak Sobirin menamai kucingnya Schrödinger, yang dianggap sebagai provokasi intelektual oleh komite PBB urusan fisika kuantum terapan? Semua kemungkinan ini berputar di kepala saya, membuat saya semakin yakin bahwa ada sesuatu yang lebih besar di balik layar. Mungkin Ms. Pinstripe sebenarnya agen rahasia dari negara pesaing yang ingin mencuri formula efisiensi senggolan kami? (Ya, saya akui, teori saya juga mulai sedikit liar).
+
+## Puncak Absurditas: Insiden Meteran Laser
+
+Klimaksnya terjadi pada suatu sore yang gerah. Tim PBB sedang melakukan "kalibrasi ulang sensitivitas gesekan" menggunakan meteran laser mereka. Entah bagaimana, sinar laser itu secara tidak sengaja memantul dari tutup panci Bu Warung yang mengkilap, mengenai lonceng angin tua milik Pak RT, memantul lagi ke kaca spion motor yang diparkir sembarangan, dan akhirnya mengenai mata Schrödinger si kucing, yang kebetulan sedang duduk di atas tumpukan karung kosong, tampak merenungkan dualitas keberadaannya.
+
+Apa yang terjadi selanjutnya agak kabur. Ada suara desisan keras (dari kucing atau dari alat PBB, tidak jelas), kilatan cahaya singkat, dan teriakan panik dari asisten Ms. Pinstripe yang sepatunya tersangkut di lubang selokan. Ketika debu mereda, meteran laser itu rusak, Ms. Pinstripe tampak sangat kesal, dan Schrödinger sudah menghilang, hanya menyisakan getaran aneh di udara dan bau samar ikan asin.
+
+Perdebatan sengit pun pecah. Tim PBB menyalahkan "infrastruktur gang yang tidak kooperatif" dan "interferensi fauna lokal yang tidak terduga". Warga gang menyalahkan "teknologi PBB yang terlalu sensitif" dan "kurangnya pemahaman tentang dinamika kucing lokal". Pak RT mencoba menengahi dengan menyarankan agar semua pihak mengisi formulir keluhan rangkap lima, sesuai prosedur standar kelurahan.
+
+## Epilog yang Sama Membingungkannya
+
+Anehnya, seminggu setelah insiden meteran laser, tim PBB menghilang begitu saja. Tidak ada pamit, tidak ada laporan akhir. Sensor-sensor gesekan dicabut secara diam-diam di tengah malam. Surat resmi datang beberapa minggu kemudian, menyatakan bahwa proyek percontohan di Gang Senggol Kanan Kiri dihentikan karena "ketidaksesuaian warna tinta pada formulir aplikasi awal dengan standar ISO 314159 ayat 2b". Bukan karena kekacauan yang ditimbulkannya, bukan karena protes warga, tapi karena warna tinta. Tinta!
+
+Kehidupan di Gang Senggol Kanan Kiri perlahan kembali normal. Suara bip-bip digantikan oleh suara tawar-menawar harga sayur, teriakan anak-anak bermain, dan sesekali, suara "aduh!" saat ada yang kesenggol. Kami kembali pada harmoni kami yang sedikit kacau. Saya masih belum yakin apa sebenarnya tujuan PBB datang ke gang kami. Mungkin memang hanya soal warna tinta. Atau mungkin, seperti Schrödinger si kucing, beberapa hal di dunia ini memang ditakdirkan untuk ada dan tidak ada pada saat bersamaan, tanpa penjelasan yang memuaskan. Dan terus terang, setelah semua itu, saya lebih memilih senggolan fisik daripada senggolan birokrasi kapan saja. Setidaknya yang pertama lebih cepat selesai.
+
+---
+
+**Illustration:** "A absurdly narrow and cluttered alleyway ('Gang Senggol Kanan Kiri') where a stern-looking woman in a pristine business suit (Ms. Penelope Pinstripe) is trying to measure the alley width with a ridiculously oversized laser measure device, while two nervous assistants struggle with bizarre 'acoustic friction sensors' that are beeping wildly. Residents peek curiously from windows, a mischievous cat (Schrödinger) sits ambiguously half-visible on a pile of sacks, and UN flags are haphazardly stuck onto cracked walls next to hanging laundry. The style should be cartoonish, chaotic, and reminiscent of bureaucratic absurdity meeting messy reality."

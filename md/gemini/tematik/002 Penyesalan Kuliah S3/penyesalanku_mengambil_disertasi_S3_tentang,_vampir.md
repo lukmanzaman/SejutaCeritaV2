@@ -1,0 +1,45 @@
+# Derita Akademis Beraroma Bawang Putih
+
+### Sebuah Pengakuan di Jam Tiga Pagi
+
+Ada momen-momen tertentu dalam hidup seorang calon doktor yang membuatnya mempertanyakan seluruh rangkaian keputusan yang membawanya ke titik tersebut. Biasanya momen ini terjadi sekitar jam tiga pagi, ditemani secangkir kopi keempat yang rasanya sudah seperti air bekas cucian kaos kaki, dan layar laptop yang memancarkan cahaya kebiruan yang seolah berkata, "Kau tahu, menyerah juga pilihan, lho." Bagi saya, Budi Santoso, momen pencerahan kelam ini datang ketika saya menyadari bahwa memilih topik disertasi tentang "Representasi Vampir dalam Kesusastraan Gotik Transilvania Abad ke-19: Sebuah Analisis Semiotik dan Keterkaitannya dengan Pola Migrasi Kelelawar Buah" mungkin, mungkin, adalah sebuah kekeliruan strategis berskala monumental.
+
+Penyesalan saya bukanlah jenis penyesalan heroik yang sering digambarkan dalam film-film tentang penemu yang gagal. Bukan. Ini lebih mirip penyesalan seseorang yang secara sukarela memutuskan untuk menghabiskan beberapa tahun terbaik hidupnya mengarungi samudra tinta akademis yang keruh, hanya untuk menemukan bahwa di ujung pelayaran, yang menanti bukanlah pulau harta karun berupa gelar PhD yang berkilauan, melainkan sebuah rawa birokrasi yang dipenuhi nyamuk metaforis seukuran kepalan tangan. Dan ya, nyamuk-nyamuk itu mungkin juga punya preferensi golongan darah tertentu.
+
+### Pembimbing yang Lebih Misterius dari Subjeknya
+
+Masalah dimulai, seperti kebanyakan masalah akademis, dengan pemilihan dosen pembimbing. Profesor Arman adalah legenda di departemen Sastra Bandingan. Legenda karena dua alasan: pertama, beliau adalah satu-satunya profesor yang pernah menerbitkan makalah di jurnal Antropologi Gaib Internasional (yang kemudian diketahui hanya memiliki dua pelanggan: ibunya dan perpustakaan universitas itu sendiri), dan kedua, karena kantornya lebih mirip toko barang antik yang baru saja mengalami gempa bumi kecil daripada ruang kerja seorang akademisi.
+
+"Ah, vampir!" seru Profesor Arman saat saya mengajukan proposal, matanya berbinar dengan cara yang membuat saya curiga beliau belum tidur sejak era Renaisans. "Pilihan yang berani, Nak Budi! Sangat... menggigit." Beliau terkekeh sendiri, suara tawanya seperti kerikil yang digiling dalam blender tua. "Saran saya," lanjutnya, mencondongkan tubuh ke depan seolah berbagi rahasia negara, "jangan terlalu terpaku pada teks. Data primer itu penting. Coba saja lakukan observasi partisipatif. Mungkin kunjungi beberapa klub malam Goth? Atau, Anda tahu..." Beliau mengedipkan mata. "...cari saja sumbernya langsung. Bawa kalung bawang putih, untuk formalitas."
+
+Saya hanya bisa mengangguk sopan, sambil mencatat dalam hati untuk menjadwalkan ulang konsultasi berikutnya ke jam kantor yang lebih... terang.
+
+### Perpustakaan Bagian Kegelapan
+
+Riset saya membawa saya ke sudut-sudut perpustakaan universitas yang jarang terjamah sinar matahari, apalagi akal sehat. Bagian "Folklor dan Studi Okultisme Terapan" terletak di lantai basement, diapit oleh ruang penyimpanan arsip mikrofilm yang sudah punah dan toilet yang konon berhantu (atau setidaknya, sistem pembilasnya mengeluarkan suara-suara yang sangat sugestif). Penjaga bagian ini adalah Ibu Laksmi, seorang wanita paruh baya dengan tatapan setajam silet dan kemampuan untuk muncul dan menghilang di antara rak-rak buku tanpa suara, seolah-olah beliau sendiri adalah subjek penelitian yang menyamar.
+
+Komunikasi dengan Ibu Laksmi adalah sebuah seni tersendiri. Beliau tidak pernah berbicara. Jika Anda bertanya tentang lokasi buku, beliau akan menunjuk dengan jari kurusnya yang panjang ke arah rak yang dimaksud, lalu menghilang. Jika Anda terlambat mengembalikan buku, Anda akan menemukan catatan ancaman samar yang ditulis dengan tinta merah di slip peminjaman hari berikutnya, seperti "Keterlambatan memiliki konsekuensi... temporal." Suatu kali, saya menemukan catatan kaki di buku langka tentang ritual pemakaman Wallachia yang berbunyi: "Metodologi penulis ini meragukan. Sumber primer saya mengatakan sebaliknya. - L." Saya mulai curiga Ibu Laksmi memiliki akses ke sumber primer yang tidak tercantum dalam katalog perpustakaan mana pun.
+
+### Komunitas Pengamat yang Terlalu Kritis
+
+Di era digital ini, bahkan subjek penelitian yang paling esoteris pun memiliki komunitas online-nya sendiri. Saya segera menemukan forum "Diskusi Ilmiah Entitas Nokturnal" (DIEN), yang anggotanya tampaknya terdiri dari campuran akademisi gadungan, penggemar berat novel vampir remaja, dan beberapa akun anonim yang menggunakan avatar berupa siluet kelelawar dan menulis dengan gaya bahasa yang sangat formal dan sedikit kuno.
+
+Bab tiga saya, yang membahas diet vampir berdasarkan analisis teks Bram Stoker, menuai badai kritik di DIEN. Sebuah akun bernama "VladTepesFan_1483" menulis esai sepanjang 2000 kata yang membantah klaim saya bahwa vampir mungkin sesekali menikmati secangkir teh herbal. "Absurd!" tulisnya. "Entitas abadi seperti kami memiliki metabolisme yang jauh lebih efisien. Teh herbal hanya untuk turis!" Akun lain, "Erzsébet_Bathory_Official" (saya sangat ragu ini akun resmi), mengeluh bahwa saya mengabaikan kontribusi signifikan vampir wanita dalam sejarah. Diskusi itu dengan cepat berubah menjadi perdebatan sengit tentang apakah darah golongan O lebih bernutrisi daripada AB+, lengkap dengan grafik dan kutipan dari jurnal medis yang meragukan. Ini adalah peer review dari neraka, atau setidaknya, dari sudut internet yang sangat gelap dan aneh.
+
+### Titik Balik yang Tidak Diharapkan
+
+Setelah bertahun-tahun berjuang melawan kantuk, keraguan diri, dan komentar pedas dari penggemar vampir online, saya akhirnya berhasil mempertahankan disertasi saya. Sidang berjalan alot. Salah satu penguji bertanya apakah saya sudah mempertimbangkan dampak perubahan iklim terhadap pola migrasi vampir. Saya berhasil menjawab dengan menggabungkan data meteorologi abad ke-19 dengan kutipan dari Carmilla, yang tampaknya cukup memuaskan mereka (atau mungkin hanya membuat mereka bingung). Saya dinyatakan lulus, dengan revisi minor (yang terasa seperti mayor).
+
+Saya merasa lega. Bebas. Siap untuk memulai hidup baru sebagai Dr. Budi Santoso, mungkin mengajar Sastra Pengantar atau menulis artikel untuk majalah populer tentang "Lima Mitos Vampir yang Keliru". Namun, alam semesta, dalam kebijaksanaannya yang tak terbatas dan seringkali kejam, punya rencana lain.
+
+Seminggu setelah yudisium, sebuah amplop tebal dengan stempel lilin bergambar kelelawar yang sedang mengenakan kacamata baca tiba di alamat saya. Isinya bukan ijazah kehormatan atau tawaran pekerjaan. Isinya adalah undangan resmi, dicetak di atas kertas perkamen yang terasa anehnya dingin, untuk menghadiri "Simposium Internasional Tahunan ke-7 tentang Etika Bio-Hemoglobin, Manajemen Sumber Daya Abadi, dan Tantangan Birokrasi Nokturnal di Milenium Ketiga". Lokasinya: sebuah kastil yang tampak mencurigakan di Pegunungan Carpathian, Rumania. Kehadiran saya, sebagai "Pakar Terkemuka Bidang Studi Vampirologi Kontemporer", bersifat wajib.
+
+Terlampir adalah tiket pesawat kelas ekonomi (dengan transit 14 jam di bandara yang bahkan belum pernah saya dengar namanya), voucher makan siang untuk satu kali (menu: Sup Borscht atau pilihan vegetarian - salad bit), dan setumpuk formulir aplikasi keanggotaan "Aliansi Profesional Nokturnal Global" (APNG). Formulir itu meminta informasi detail seperti "Frekuensi Konsumsi Rata-Rata (dalam liter/bulan)", "Metode Akuisisi Sumber Daya yang Disukai (pilih semua yang berlaku: Donasi Sukarela, Kemitraan Strategis, Lainnya - sebutkan)", dan tentu saja, kolom "Golongan Darah Favorit (untuk keperluan statistik dan perjodohan)".
+
+Saat itulah penyesalan yang sesungguhnya menghantam saya. Bukan kesulitan risetnya. Bukan Profesor Arman atau Ibu Laksmi. Bukan pula troll internet bergigi taring. Penyesalan saya adalah karena disertasi saya ternyata benar. Vampir itu nyata. Dan yang lebih mengerikan, mereka ternyata sangat, sangat birokratis. Saya sekarang terjebak. Bukan oleh kekuatan gelap, tapi oleh prospek menghabiskan sisa keabadian (atau setidaknya, karir akademis saya) mengisi formulir rangkap tiga dan menghadiri rapat komite tentang standar kebersihan peti mati.
+
+Saya menatap formulir APNG, lalu ke tumpukan buku disertasi saya. Mungkin, pikir saya dengan getir, topik tentang pola makan hamster tidak seburuk itu. Setidaknya hamster tidak mengadakan simposium tahunan di Rumania. Atau mungkin mereka melakukannya, siapa tahu? Dunia akademis memang tempat yang aneh.
+
+---
+
+**Illustration:** "A comically stressed PhD student with glasses and wild hair, sitting slumped at a desk piled high with gothic vampire books and even higher stacks of bureaucratic forms labeled 'APNG Membership Application - Form 7B'. He's staring in sheer horror at an invitation letter decorated with a bat wearing a tiny monocle, announcing a 'Symposium on Nocturnal Bureaucracy'. In the background, a travel poster shows a slightly cheesy-looking Romanian castle with a banner reading 'Welcome APNG Delegates! Free Borscht!'"

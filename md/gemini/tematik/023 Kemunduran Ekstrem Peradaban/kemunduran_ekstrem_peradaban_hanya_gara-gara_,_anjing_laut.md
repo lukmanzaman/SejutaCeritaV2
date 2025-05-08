@@ -1,0 +1,58 @@
+# Riwayat Memilukan Keruntuhan Akibat Mamalia Licin
+
+## Bab Satu: Di Mana Kita Merenungkan Kaleng dan Tali
+
+Barnaby "Barn" Gumpalan menatap tumpukan kaleng berkarat di mejanya dengan tatapan yang bisa digambarkan sebagai campuran antara kebosanan kronis dan penghargaan samar terhadap metalurgi pra-Keruntuhan. Di era sekarang, Era Kaleng dan Tali (begitu para sejarawan—yang kini sebagian besar terdiri dari orang-orang yang bisa mengingat cara mengikat simpul mati—menyebutnya), kaleng bekas sup kacang adalah puncak teknologi komunikasi jarak jauh. Barn adalah seorang Arsiparis Tingkat Tiga di Departemen Pemilahan Benda-Benda Masa Lalu yang Mungkin Berguna (atau DPBBMPMB), sebuah lembaga yang tujuannya sama mulianya dengan namanya yang kikuk. Tugasnya hari ini: menyortir gulungan mikrofilm yang secara ajaib selamat dari Pemadaman Besar, yang ironisnya disebabkan oleh upaya menyelamatkan data.
+
+Sebagian besar mikrofilm berisi hal-hal membosankan: laporan pajak perusahaan pembuat penjepit kertas, katalog mode pakaian selam tahun 2077 (didominasi warna neon dan insang palsu), dan risalah rapat komite perencanaan kota tentang penempatan pot bunga baru di alun-alun (sebuah perdebatan sengit yang berlangsung tujuh tahun). Namun, satu gulungan menarik perhatian Barn. Judulnya samar-samar terbaca: "Lampiran Tambahan Revisi Minor Ketiga, Regulasi Global tentang Interaksi Akustik dan Perilaku Kinestetik Mamalia Pinnipedia, Sub-Pasal 7b, Ayat 12(c)". Barn menghela napas. Terdengar seperti birokrasi tingkat dewa, jenis yang bisa membuat pohon paling antusias pun layu karena bosan. Tapi ada catatan kecil di kotaknya, ditulis tangan dengan tinta pudar: "Mungkin ini awal dari segalanya?"
+
+Segalanya. Kata yang berat. Era Kaleng dan Tali bukanlah zaman keemasan. Listrik menjadi mitos, internet adalah legenda urban yang diceritakan untuk menakut-nakuti anak kecil ("Kalau tidak habiskan buburmu, server data raksasa akan datang dan mencuri jiwamu!"), dan puncak hiburan malam adalah melihat siapa yang bisa melempar batu paling jauh ke reruntuhan gedung pencakar langit terdekat. Bagaimana peradaban yang pernah begitu canggih—yang hampir berhasil menciptakan roti panggang yang tidak pernah gosong—bisa berakhir seperti ini? Dan apa hubungannya dengan mamalia pinnipedia, yang Barn ingat dari buku bergambar anak-anak yang compang-camping adalah istilah mewah untuk... anjing laut?
+
+## Bab Dua: Profesor, Birokrat, dan Kumis yang Menjanjikan
+
+Menurut mikrofilm yang setengah terbakar itu (dibaca dengan susah payah menggunakan kaca pembesar dan cahaya lilin), semua bermula dari Profesor Alistair Wibble. Wibble adalah seorang ahli biologi kelautan dengan antusiasme yang berlebihan terhadap segala sesuatu yang licin dan bersirip. Suatu hari, saat ekspedisi ke kepulauan terpencil yang bahkan tidak ada di peta (kemungkinan karena pembuat petanya lupa menggambarnya), Wibble mengklaim telah menemukan spesies anjing laut baru. Dia menamakannya Phoca adorabilis wibblei, atau "Anjing Laut Menggemaskan Wibble". Ciri khasnya, menurut catatan Wibble yang penuh superlatif, adalah matanya yang "seperti kolam cokelat cair yang bisa membuat malaikat menangis" dan kemampuannya mengeluarkan suara "ciapan lembut yang menyembuhkan luka batin".
+
+Dunia, yang saat itu sedang dilanda kebosanan kolektif pasca-penemuan roti panggang anti-gosong, menyambut berita ini dengan antusiasme yang tidak proporsional. Anjing Laut Menggemaskan Wibble menjadi sensasi global dalam semalam. Gambar rekonstruksi digitalnya (yang mencurigakan mirip boneka anjing laut yang dijual di toko suvenir bandara) menghiasi mug, kaus, dan bahkan tato temporer.
+
+Di sinilah Henrietta Pringle masuk. Henrietta adalah Kepala Sub-Direktorat Jenderal Perlindungan Fauna Laut yang Belum Teridentifikasi Secara Pasti tapi Mungkin Penting. Dengan efisiensi birokrasi yang dingin dan presisi seorang ahli bedah yang memotong kabel bom waktu, Henrietta menyusun regulasi paling komprehensif, rumit, dan terus terang, gila dalam sejarah perlindungan hewan. "Regulasi Global tentang Interaksi Akustik dan Perilaku Kinestetik Mamalia Pinnipedia" (atau RGIAKBMP, karena birokrat menyukai akronim yang tidak mungkin diucapkan) dirancang untuk melindungi Phoca adorabilis wibblei, tetapi karena "prinsip kehati-hatian universal", regulasi itu diperluas untuk mencakup semua anjing laut, hidup atau mati, nyata atau sekadar diduga ada.
+
+RGIAKBMP berisi pasal-pasal seperti:
+
+  * Larangan berbisik dalam radius 500 meter dari garis pantai mana pun antara jam 8 malam hingga 6 pagi, karena dapat "mengganggu siklus tidur potensial anjing laut".
+
+  * Kewajiban bagi semua kapal laut untuk memasang "peredam suara lambung kapal" bersertifikat internasional untuk meminimalkan "polusi akustik bawah air tingkat rendah".
+
+  * Pembatasan ketat pada pembangunan infrastruktur apa pun (termasuk kastil pasir) di area yang mungkin menjadi rute migrasi anjing laut, berdasarkan model komputer yang sangat kompleks dan hampir selalu salah.
+
+  * Pasal 7b, Ayat 12(c) yang terkenal: Larangan melakukan "gerakan tangan mendadak atau tepuk tangan antusias" di hadapan perwakilan resmi pemerintah negara lain jika ada kemungkinan representasi visual atau auditori anjing laut (termasuk gambar atau suara rekaman) dalam jarak pandang atau dengar. Pelanggaran dianggap sebagai "tindakan provokasi antarspesies".
+
+
+
+
+Sementara dunia mencoba memahami implikasi RGIAKBMP (kebanyakan dengan menggaruk-garuk kepala dan bertanya-tanya apakah Henrietta Pringle benar-benar serius), seorang oportunis bernama Chad "The Seal" McSwagger melihat peluang emas. Chad adalah influencer gaya hidup dengan jumlah pengikut yang berbanding terbalik dengan kedalaman kontennya. Dia meluncurkan produk "Esensi Kebahagiaan Anjing Laut"—sebotol kecil air laut (mungkin diambil dari keran kamar mandinya) yang diklaim mengandung "getaran positif yang dipanen secara etis dari aura anjing laut bahagia". Harganya? Setara dengan gaji bulanan seorang guru. Dan orang-orang membelinya. Mereka membelinya dalam jumlah besar, berharap mendapatkan sedikit "kebahagiaan anjing laut" dalam hidup mereka yang semakin diatur oleh RGIAKBMP.
+
+## Bab Tiga: Insiden Tepuk Tangan dan Keruntuhan Perlahan
+
+Dampak RGIAKBMP mulai terasa seperti jamur yang tumbuh lambat di dinding kamar mandi peradaban. Proyek konstruksi global terhenti karena hampir setiap garis pantai dianggap "habitat potensial". Perdagangan internasional melambat menjadi merangkak karena kapal-kapal harus mengantri untuk sertifikasi peredam suara atau mengambil rute memutar yang tidak masuk akal untuk menghindari "koridor akustik anjing laut". Kabel komunikasi bawah laut, urat nadi internet global, harus dipindahkan berkali-kali dengan biaya triliunan dolar karena analisis baru menunjukkan bahwa getaran data mungkin mengganggu pola makan anjing laut (meskipun tidak ada bukti anjing laut pernah mengeluh).
+
+Ekonomi mulai goyah, bukan karena satu pukulan telak, tetapi karena ribuan sayatan kecil birokrasi dan kegilaan konsumerisme. Orang-orang menghabiskan tabungan mereka untuk "Esensi Kebahagiaan Anjing Laut" dan produk turunan absurd lainnya (seperti "Peluit Ultrasonik Pemanggil Anjing Laut" yang hanya bisa didengar oleh kelelawar bingung), sementara industri vital tercekik oleh regulasi.
+
+Puncaknya adalah "Insiden Tepuk Tangan Internasional". Selama Konferensi Tingkat Tinggi tentang Keberlanjutan Laut (ironisnya diadakan di sebuah hotel mewah jauh dari laut mana pun), Kanselir Agung Boronia, Gunther Grumbleson, sangat terkesan oleh presentasi tentang efisiensi turbin angin bawah air yang baru. Dalam luapan antusiasme yang jarang terjadi, dia bertepuk tangan. Tepuk tangan yang meriah. Sayangnya, di layar besar di belakang podium, sedang ditampilkan video promosi pariwisata pesisir yang menampilkan seekor anjing laut sedang berjemur.
+
+Delegasi dari Republik Tetangga yang Sensitif, dipimpin oleh Duta Besar Yvette Yapperton (yang alergi terhadap bulu anjing laut dan antusiasme), segera mengajukan protes diplomatik resmi, mengutip Pasal 7b, Ayat 12(c). Boronia dituduh melakukan "agresi akustik simbolis" dan "pelecehan kinestetik antarspesies". Krisis diplomatik meledak. Negara-negara saling menuduh melanggar RGIAKBMP dengan cara-cara yang semakin absurd. Perang dagang pecah karena dugaan "penyelundupan suara tepuk tangan ilegal". Aliansi retak. Dalam beberapa bulan, ketegangan yang dipicu oleh tepuk tangan dan seekor anjing laut (di layar) memicu serangkaian konflik regional kecil yang dengan cepat meningkat menjadi Pemadaman Besar—serangkaian sabotase infrastruktur global yang saling terkait dan tidak terkoordinasi yang secara efektif mematikan jaringan listrik dan komunikasi dunia. Peradaban, yang sudah rapuh oleh regulasi konyol dan ekonomi berbasis air garam botolan, runtuh seperti rumah kartu di tengah badai.
+
+## Bab Empat: Catatan Kaki yang Mengubah Segalanya
+
+Barn Gumpalan menggosok matanya yang lelah karena cahaya lilin. Jadi, itu dia. Keruntuhan peradaban modern disebabkan oleh seekor anjing laut super menggemaskan, seorang birokrat yang terlalu efisien, seorang influencer bodoh, dan tepuk tangan yang terlalu keras. Kisah yang menyedihkan, absurd, dan sangat manusiawi. Dia hendak menggulung kembali mikrofilm itu ketika matanya menangkap sesuatu di bagian paling akhir catatan Profesor Wibble—sebuah catatan kaki yang ditulis dengan huruf sangat kecil, hampir tak terlihat.
+
+Dengan kaca pembesar yang bergetar, Barn membaca: "P.S. Eksperimen boneka animatronik Phoca prototypus v.3 berjalan sukses melampaui ekspektasi. Efek 'mata kolam cokelat cair' sangat meyakinkan. Dana penelitian tambahan hampir pasti disetujui. Mungkin sebaiknya segera membongkarnya sebelum ada yang curiga?"
+
+Barn terdiam. Lilin berkedip-kedip, menciptakan bayangan menari di dinding arsip yang lembap. Anjing Laut Menggemaskan Wibble. Sensasi global. Pemicu regulasi gila, kegilaan massal, krisis diplomatik, dan akhirnya, keruntuhan peradaban... adalah boneka mekanik. Kebohongan kecil seorang ilmuwan yang putus asa mencari dana penelitian telah menjadi bola salju absurditas yang menghancurkan dunia.
+
+Bukan anjing laut yang menghancurkan mereka. Itu adalah ketidakmampuan mereka untuk mempertanyakan, obsesi mereka pada sensasi, kepatuhan buta pada birokrasi, dan kesediaan kolektif untuk percaya pada omong kosong hanya karena dikemas dengan baik. Anjing laut—atau lebih tepatnya, ketiadaan anjing laut yang sebenarnya—hanyalah katalisatornya.
+
+Barn menghela napas panjang, sebuah suara kecil di keheningan Era Kaleng dan Tali. Dia dengan hati-hati menggulung kembali mikrofilm itu dan meletakkannya kembali di tumpukan "Mungkin Berguna". Mungkin memang berguna, sebagai pengingat abadi akan kapasitas tak terbatas umat manusia untuk kebodohan yang spektakuler. Lalu, dia meraih dua kaleng kosong dan seutas tali, bersiap mengirim pesan ke departemen sebelah: "Stok lilin menipis. Ada sisa sup kacang?" Komunikasi harus terus berjalan, bahkan jika didasarkan pada teknologi kaleng bekas dan ironi sejarah.
+
+---
+
+**Illustration:** "A chaotic scene in a futuristic (but now dilapidated) United Nations-style assembly hall. World leaders in slightly tattered suits are yelling and throwing paper airplanes at each other. In the center, a giant screen shows a ridiculously cute, almost cartoonish seal blinking innocently. One leader is dramatically clutching his chest after clapping too loud, while another tries to sell bottled seawater labeled 'Seal Happy Essence' from a briefcase. Outside the window, people are communicating using tin cans and string between crumbling skyscrapers."

@@ -1,0 +1,47 @@
+# Energi Permata Penggerak Roda
+
+## Ketika Bahan Bakar Menjadi Isu Kerajaan (Secara Harfiah)
+
+Kota Gerimis Sore bukanlah tempat yang akan Anda temukan di brosur pariwisata gemerlap, kecuali mungkin di bagian "Contoh Nyata Perencanaan Tata Kota yang Terinspirasi oleh Semangkuk Mi Instan yang Jatuh". Kota ini terkenal karena tiga hal: tingkat kelembapannya yang membuat jamur tumbuh di gagang pintu, sistem transportasi umumnya yang beroperasi berdasarkan kombinasi antara jadwal keberangkatan imajiner dan doa, serta monarki seremonialnya yang begitu seremonial hingga kebanyakan warganya lupa mereka punya raja. Raja Ferdinand VII sendiri lebih sering terlihat di klub filateli lokal daripada di balkon istana (yang catnya sudah mengelupas sejak era pra-internet).
+
+Namun, ketidakjelasan eksistensi Gerimis Sore tiba-tiba terusik oleh sebuah krisis yang sangat, sangat nyata dan mengganggu: bahan bakar minyak menguap dari pasaran lebih cepat daripada janji politisi setelah pemilu. SPBU-SPBU berdiri seperti monumen kesedihan berbahan beton dan besi tua, antrean kendaraan mengular lebih panjang dari sejarah dinasti raja itu sendiri, dan Pak Bejo, sopir angkot legendaris rute 03, mulai serius mempertimbangkan untuk melatih kuda nil peliharaannya (yang entah bagaimana ia dapatkan) untuk menarik angkotnya. Situasi sungguh genting, atau setidaknya sangat merepotkan.
+
+## Penemuan yang Lebih Mengejutkan dari Kaus Kaki yang Hilang Tiba-Tiba Muncul di Kulkas
+
+Di tengah keputusasaan kolektif yang mulai menyerupai suasana hati di hari Senin pagi, muncullah secercah harapan dari tempat yang paling tidak terduga: laboratorium Profesor Agastya Pranadipa. Profesor Pranadipa adalah tipe ilmuwan yang Anda bayangkan jika Anda diminta membayangkan seorang ilmuwan oleh seseorang yang hanya pernah melihat ilmuwan di kartun. Rambutnya berdiri menantang gravitasi, kacamata tebalnya sering bertengger di ujung hidung, dan laboratoriumnya adalah simfoni kekacauan antara tabung reaksi, kabel-kabel tak dikenal, dan tumpukan jurnal ilmiah yang kemungkinan besar digunakan sebagai tatakan gelas kopi.
+
+Suatu sore, saat sedang menguji coba prototipe mesin "Pembangkit Energi Kuantum Berbasis Getaran Harmonik Sendok Garpu" (nama masih dalam pengembangan), Profesor Pranadipa secara tidak sengaja menyenggol sebuah replika mahkota kecil—hadiah dari keponakannya yang baru pulang studi tur dari museum lokal—hingga jatuh tepat ke dalam ruang pembakaran eksperimental mesin tersebut. Alih-alih ledakan kecil atau sekadar bunyi klontang yang menyedihkan, mesin itu justru menderu hidup dengan kekuatan yang belum pernah terjadi sebelumnya, mengeluarkan raungan halus yang anehnya sedikit beraroma seperti beludru mahal dan bunga lili segar. Asap knalpotnya? Berkilauan samar seperti debu emas halus.
+
+Setelah serangkaian uji coba panik yang melibatkan berbagai perhiasan (cincin kawin neneknya hanya menghasilkan bunyi gedebuk pelan, anting mutiara istrinya membuat mesin batuk-batuk, gesper sabuk kulit imitasi bahkan tidak direspons), Profesor Pranadipa sampai pada kesimpulan yang mengguncang fondasi fisika dan kewarasan: hanya objek dengan struktur, komposisi logam mulia, dan tata letak batu permata spesifik seperti mahkota—atau setidaknya replika mahkota yang sangat mirip—yang dapat diubah menjadi bahan bakar super efisien oleh mesin anehnya. Hipotesisnya melibatkan sesuatu tentang "resonansi frekuensi kristal laten" dan "matriks energi toroidal", yang kedengarannya cukup ilmiah untuk membungkam pertanyaan lebih lanjut, setidaknya untuk sementara.
+
+Pengumuman penemuan ini ke publik disambut dengan reaksi campuran antara ketidakpercayaan total, tawa histeris, dan secercah harapan putus asa. "Jadi... mobil saya sekarang minum perhiasan?" tanya Bu Wati di pasar, sambil memegangi gelang imitasi di tangannya dengan tatapan curiga.
+
+## Birokrasi Mahkota dan Lahirnya Kadar Royal Octane
+
+Pemerintah Gerimis Sore, yang biasanya bergerak secepat glasier yang sedang berlibur, tiba-tiba menunjukkan efisiensi mengejutkan. Dalam waktu singkat, dibentuklah Departemen Energi Alternatif dan Perhiasan Kerajaan (DEAPK), sebuah badan birokrasi baru yang langsung tenggelam dalam tugas mulia merumuskan peraturan penggunaan mahkota sebagai bahan bakar. Bapak Sugondo, seorang pria dengan kumis lebat dan kecintaan abadi pada formulir rangkap tujuh, ditunjuk sebagai kepalanya.
+
+Muncullah prosedur baru yang membingungkan: warga harus membawa mahkota mereka (jika punya) ke "Stasiun Pengisian Mahkota Umum" (SPMU) yang baru didirikan (sebelumnya SPBU). Di sana, petugas berseragam khusus (lengkap dengan kaca pembesar dan sarung tangan putih) akan melakukan verifikasi keaslian (atau setidaknya kemiripan struktural), mengukur "Kadar Royal Octane" (KRO) berdasarkan kombinasi rumit antara karat emas, kejernihan batu permata, dan "aura kebangsawanan" (poin terakhir ini masih dalam perdebatan sengit di komite teknis), lalu memproses mahkota tersebut melalui mesin adaptasi Profesor Pranadipa untuk menghasilkan beberapa liter "MahkotaBBM".
+
+Tentu saja, kekacauan segera menyusul. Pasar gelap mahkota imitasi meledak. Bu Wati kembali mengeluh karena mobil L300 kesayangannya mogok total setelah diisi dengan "MahkotaBBM" dari mahkota plastik berglitter yang dibelinya di pasar malam ("Kata penjualnya minimal KRO 88! Penipu!"). Pak Bejo, setelah gagal total memodifikasi angkotnya agar bisa berjalan dengan tiara pinjaman, terlihat murung di pangkalan, merindukan masa-masa indah ketika masalah terbesarnya hanyalah mencari uang receh untuk kembalian.
+
+## Pengorbanan Kerajaan dan Twist Replika yang Mengejutkan
+
+Tekanan publik segera beralih ke Istana. Rakyat menuntut agar Mahkota Agung Gerimis Sore, pusaka kerajaan yang tak ternilai (setidaknya secara historis, nilai KRO-nya belum teruji), dikorbankan demi mobilitas nasional. Raja Ferdinand VII, yang lebih peduli pada kelengkapan koleksi prangko bertema kupu-kupunya, merasa sangat tertekan. Mahkota itu, meskipun jarang dipakai, adalah simbol—atau setidaknya pengingat bahwa ia seharusnya menjadi simbol sesuatu.
+
+Di tengah rapat kabinet darurat yang dipenuhi dengungan AC tua dan aroma putus asa, Raja Ferdinand VII akhirnya membuat pengakuan yang mengejutkan. Dengan suara pelan, ia mengakui bahwa Mahkota Agung yang dipajang di museum dan dikagumi (oleh segelintir turis yang tersesat) itu... sebenarnya palsu. Replika berkualitas sangat tinggi, memang, tapi tetap saja replika. Yang asli? Hilang bertahun-tahun lalu dalam sebuah insiden memalukan yang melibatkan pesta kostum bertema bajak laut, terlalu banyak minuman bersoda, dan seekor burung beo yang sangat pandai meniru suara alarm mobil.
+
+Keheningan melanda ruangan. Bapak Sugondo menjatuhkan pulpennya. Profesor Pranadipa, yang dipanggil sebagai ahli, justru tampak tercerahkan. "Tunggu sebentar!" serunya, kacamata tebalnya hampir melorot. "Replika itu! Saya ingat ceritanya! Replika itu dibuat oleh kakek buyut saya, seorang ahli perhiasan eksentrik yang terobsesi dengan 'geometri sakral' dan 'paduan logam alkimia'! Komposisinya pasti unik! Itu menjelaskan mengapa replika mahkota mainan itu bekerja! Justru replika inilah yang memiliki struktur dan resonansi frekuensi yang tepat!"
+
+Paradoks yang indah sekaligus membingungkan: bukan mahkota asli yang berharga, melainkan replika buatan seorang pengrajin gila yang kini menjadi kunci energi bangsa. Kebenaran, seperti sering terjadi di Gerimis Sore, jauh lebih aneh daripada fiksi.
+
+## Normalitas Baru yang Berkilauan (dan Sedikit Berbau Beludru)
+
+Kehidupan di Gerimis Sore akhirnya menemukan ritme barunya yang absurd. SPMU menjadi pemandangan biasa, lengkap dengan antrean orang membawa segala macam hiasan kepala berkilauan (beberapa sangat diragukan ke-"mahkota"-annya). Perdebatan tentang etika "membakar warisan" (meskipun sekarang diketahui hanya replika) sesekali masih muncul di kolom opini koran lokal, namun segera tenggelam oleh keluhan tentang harga KRO yang fluktuatif.
+
+Pencurian mahkota (atau benda apa pun yang samar-samar mirip mahkota) meningkat drastis. Raja Ferdinand VII, secara ironis, menemukan Mahkota Agung yang asli terselip di bawah tumpukan majalah panduan memancing di gudang istana. Ia menatapnya sejenak, lalu mengangkat bahu dan kembali mencari koleksi prangkonya. Mahkota asli itu, dengan segala sejarah dan kemegahannya, kini tak lebih dari pajangan berdebu yang bahkan tidak cukup bagus untuk ditukar dengan seliter MahkotaBBM.
+
+Profesor Pranadipa? Ia sudah beralih ke proyek berikutnya: meneliti potensi energi kinetik dari gerakan menguap massal saat rapat pagi dan apakah tongkat kerajaan bisa disuling menjadi pelumas mesin ramah lingkungan. Warga Gerimis Sore, sementara itu, sudah mulai memandang kota-kota lain yang masih bergantung pada bensin cair yang membosankan itu sebagai kaum barbar terbelakang. Mereka punya MahkotaBBM, bahan bakar para raja—atau setidaknya, bahan bakar dari replika mahkota para raja yang hilang. Dan entah bagaimana, di Gerimis Sore, itu semua terasa sangat normal.
+
+---
+
+**Illustration:** "A chaotic gas station transformed into a 'Crown Fuelling Station' (SPMU sign visible). People are queueing with outlandish, cheap-looking crowns and tiaras. A uniformed attendant with a magnifying glass is suspiciously inspecting a plastic glittery crown held by a worried-looking middle-aged woman next to a rusty pickup truck. In the background, a slightly mad-scientist looking professor is excitedly trying to fit a sceptre into a car's oil cap. The overall mood is absurdly bureaucratic yet mundane."

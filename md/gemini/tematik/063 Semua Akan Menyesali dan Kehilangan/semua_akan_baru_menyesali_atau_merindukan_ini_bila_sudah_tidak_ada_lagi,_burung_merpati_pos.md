@@ -1,0 +1,41 @@
+# Kepakan Sayap yang Tak Kembali Lagi
+
+## Pagi yang Terlalu Sunyi di Astinapura
+
+Ada sebuah kebenaran universal yang jarang diakui, mungkin karena terlalu jelas atau terlalu merepotkan untuk dipikirkan: Anda baru benar-benar menghargai sesuatu ketika benda itu lenyap secara misterius, kemungkinan besar diculik oleh sindikat bajing terbang internasional atau sekadar memutuskan pensiun dini ke pantai tropis tanpa pemberitahuan. Bagi warga Astinapura, sebuah kota yang terjebak dalam anomali temporal di mana tahun 1998 sepertinya menolak untuk berlalu, kebenaran ini menghantam tepat di gendang telinga pada suatu Selasa pagi yang cerah. Yang hilang bukanlah dompet, kunci mobil, atau bahkan harapan akan masa depan yang lebih baik (itu sudah lama hilang), melainkan sesuatu yang jauh lebih fundamental: suara kepakan sayap merpati pos.
+
+Bambang Sutjipto, seorang pria yang menghabiskan empat dekade hidupnya mengategorikan buku berdasarkan warna sampul di perpustakaan kota (sebuah sistem yang, anehnya, tidak pernah berhasil diadopsi di tempat lain), adalah orang pertama yang menyadari ada sesuatu yang sangat, sangat salah. Setiap pagi, tepat pukul 08:17, sebuah simfoni kepakan sayap yang presisi akan mengalun di udara saat gelombang pertama merpati pos memulai tugas mulianya mengirimkan tagihan, surat cinta yang salah alamat, dan pamflet diskon toko furnitur lokal. Bagi Bambang, ini bukan sekadar suara; ini adalah metronom kosmik, satu-satunya detak jantung teratur di alam semesta yang kacau balau.
+
+Namun, pada Selasa itu, pukul 08:17 berlalu dalam keheningan yang memekakkan. Pukul 08:18 masih sunyi. Pukul 08:20, hanya suara dengung samar dari lemari es tetangga dan keluhan samar seorang penjual lotre di ujung jalan. Bambang merasakan sensasi dingin menjalari tulang punggungnya, sensasi yang biasanya hanya muncul ketika ia menyadari telah salah meletakkan buku resep masakan di bagian fiksi ilmiah. Merpati-merpati itu tidak datang.
+
+## Investigasi Irama yang Hilang
+
+Kabar menyebar lebih cepat daripada gosip tentang perselingkuhan walikota dengan patung pahlawan di alun-alun kota. Kantor Pos Astinapura, sebuah bangunan megah bergaya kolonial yang lebih sering dikunjungi rayap daripada pelanggan, mendadak ramai. Di tengah kerumunan yang panik, berdiri Bu Retno, kepala kantor pos yang memiliki ketenangan seorang biksu Zen yang baru saja memenangkan undian. Atau setidaknya, itulah yang ia coba tampilkan. Di balik senyum tipisnya, otaknya berputar secepat baling-baling helikopter yang mencoba lepas landas di dalam lemari. Seluruh sistem logistik kota, yang entah bagaimana masih mengandalkan burung untuk pengiriman jarak dekat, lumpuh total.
+
+"Tenang, tenang," kata Bu Retno kepada kerumunan yang mulai mengacungkan kepalan tangan dan amplop kosong. "Mungkin mereka hanya... macet di lalu lintas udara. Atau ada konferensi merpati mendadak yang tidak diumumkan." Penjelasan ini sama meyakinkannya dengan klaim bahwa kucing bisa bermain catur.
+
+Sementara itu, Bambang Sutjipto, didorong oleh kebutuhan fisiologis akan ritme kepakan sayap yang hilang, memulai investigasinya sendiri. Ia tidak peduli dengan surat-surat yang tertunda; ia peduli pada irama yang hilang, detak metronom yang menjaga kewarasannya (atau apa pun yang tersisa darinya). Tujuan pertamanya adalah menemui Profesor Al Ghozali, seorang ornitologis lokal yang reputasinya dibangun di atas teori-teori yang membuat teori konspirasi paling liar sekalipun tampak seperti berita cuaca.
+
+Profesor Ghozali, ditemukan sedang mencoba mengajarkan bahasa isyarat pada seekor burung gereja di atap rumahnya, menyambut Bambang dengan antusiasme seorang ilmuwan gila yang baru saja menemukan cara mengubah timah menjadi keju. "Ah, Tuan Sutjipto! Kehilangan merpati, ya?" serunya, nyaris jatuh dari genting. "Sudah kuduga! Ini jelas pekerjaan medan elektromagnetik anomali yang dipicu oleh resonansi frekuensi rendah dari musik dangdut koplo yang diputar terlalu keras di hajatan semalam! Burung-burung itu tersedot ke dalam pusaran temporal!"
+
+Bambang mengangguk pelan, mencatat dalam buku notes kecilnya: "Teori 1: Dangdut Koplo = Lubang Waktu." Ini tampak masuk akal, setidaknya dalam konteks Astinapura.
+
+Penyelidikan Bambang membawanya ke berbagai sudut kota yang aneh. Ia menyaksikan seorang ibu rumah tangga mencoba mengikat pesan ke kaki ayam jagonya, yang segera mematuk pesan itu hingga hancur. Ia melihat sekelompok remaja mencoba meluncurkan surat menggunakan ketapel raksasa, yang berakhir dengan mengenai jendela kantor walikota. Keputusasaan mulai merayap, seperti lumut di dinding kamar mandi yang lembap. Dunia tanpa kepakan sayap merpati terasa... datar. Tidak berirama.
+
+## Frekuensi Baru di Cakrawala
+
+Saat hampir menyerah dan mulai mempertimbangkan untuk menggunakan detak jam dinding sebagai metronom pengganti (sebuah ide yang membuatnya bergidik), Bambang melihat sesuatu yang tidak biasa di cakrawala. Sebuah menara baru, ramping dan berkilauan, menjulang tinggi di atas pepohonan di pinggir kota. Menara itu tidak ada di sana minggu lalu. Dengan rasa ingin tahu yang mengalahkan keputusasaannya, ia berjalan mendekat.
+
+Semakin dekat ia ke menara, semakin ia merasakan sesuatu yang aneh. Bukan suara, tapi semacam... getaran. Getaran berirama yang halus, hampir tak terasa, namun sangat presisi. Dan kemudian ia melihatnya. Ratusan, mungkin ribuan, merpati pos duduk dengan tenang di sekitar dasar menara, kepala mereka mengangguk-angguk mengikuti irama getaran yang tak terdengar itu. Mereka tidak hilang. Mereka hanya menemukan beat baru.
+
+Investigasi lebih lanjut (yang melibatkan menyogok seorang teknisi menara dengan sebungkus keripik singkong) mengungkapkan kebenaran yang absurd. Menara itu adalah pemancar sinyal 5G terbaru, dipasang oleh perusahaan properti "Masa Depan Cerah Realty" (yang ironisnya, masih menggunakan mesin faks untuk komunikasi internal). Sinyal 5G itu sendiri tidak berbahaya bagi merpati, tetapi salah satu frekuensi harmoniknya, akibat kesalahan kalibrasi kecil oleh teknisi yang sedang mengantuk, secara kebetulan menghasilkan denyut ritmis yang sempurna pada frekuensi 120 denyut per menit – tempo yang sama dengan lagu disko klasik favorit para merpati (fakta ini tidak diketahui secara luas). Mereka terpikat oleh irama baru yang stabil dan memesona ini, melupakan tugas mereka, surat-surat mereka, dan kepakan sayap mereka sendiri.
+
+Bu Retno, setelah diberi tahu, hanya bisa menghela napas panjang dan mulai mengetik email pertamanya dalam sepuluh tahun terakhir. Profesor Al Ghozali mengklaim kemenangannya, menyatakan bahwa "medan elektromagnetik anomali" memang benar adanya, hanya saja bentuknya lebih mirip tiang daripada pusaran waktu, dan penyebabnya bukan dangdut koplo, melainkan "disko digital".
+
+Bambang Sutjipto berdiri di depan menara, mendengarkan denyut 5G yang halus. Awalnya ia merasa dikhianati. Metronom alaminya telah digantikan oleh teknologi dingin. Tapi kemudian, ia mulai merasakan iramanya. Stabil. Presisi. Agak... menenangkan. Ia mengeluarkan buku notesnya, mencoret "Dangdut Koplo = Lubang Waktu," dan menulis: "Ritme Baru: 120 bpm. Sinkronisasi jadwal pukul 08:00."
+
+Astinapura perlahan beradaptasi. Email menjadi norma baru, meskipun beberapa warga lansia masih terlihat melempar roti tawar bertuliskan pesan ke arah menara 5G, berharap ada merpati yang bosan dengan irama disko digital dan ingin kembali ke tugas lamanya. Merpati-merpati itu, tampaknya, cukup bahagia dengan konser pribadi mereka. Dan Bambang Sutjipto? Ia menemukan kedamaian dalam ritme baru itu, bukti bahwa bahkan di dunia yang paling absurd sekalipun, selalu ada irama yang bisa diikuti, selama Anda mau mendengarkan. Meskipun, jauh di lubuk hatinya, ia sedikit merindukan suara kepakan sayap yang tidak sempurna namun penuh karakter itu. Sesuatu yang baru Anda sadari betapa berharganya ketika ia digantikan oleh denyut sinyal telepon seluler.
+
+---
+
+**Illustration:** "A large group of pigeons wearing tiny disco-era headphones are gathered around the base of a sleek, modern 5G tower, nodding their heads rhythmically in unison. One pigeon in the foreground is attempting to teach another pigeon some disco dance moves. In the background, a confused-looking man in librarian glasses (Bambang) is holding a stethoscope to the tower, trying to hear the beat."

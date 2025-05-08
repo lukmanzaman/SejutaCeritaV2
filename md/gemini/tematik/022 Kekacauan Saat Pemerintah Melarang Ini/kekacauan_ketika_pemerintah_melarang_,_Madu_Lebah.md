@@ -1,0 +1,45 @@
+# Heksagonalitas yang Meresahkan
+
+## Dekrit Nektar Nihil
+
+Semua berawal pada hari Selasa yang membosankan, jenis Selasa di mana satu-satunya hal menarik yang terjadi adalah seseorang salah mengirim email ke seluruh perusahaan tentang jadwal libur kucingnya. Namun, Selasa ini berbeda. Selasa ini, Pemerintah, dalam kebijaksanaannya yang seringkali sulit dipahami dan lebih sering lagi sulit dijelaskan, memutuskan untuk melarang Madu Lebah. Ya, madu. Benda manis, lengket, berwarna keemasan yang biasanya Anda oleskan pada roti bakar atau campurkan ke dalam teh saat tenggorokan terasa gatal.
+
+Pengumuman resmi, yang disampaikan melalui siaran televisi oleh seorang juru bicara dengan ekspresi wajah seperti baru saja menelan kamus hukum, menyatakan bahwa madu dilarang demi "kesehatan nasional dan stabilitas emosional masyarakat". Rupanya, sebuah studi yang baru-baru ini diterbitkan (oleh lembaga yang namanya terdengar seperti dibuat oleh generator nama acak: Institut Kajian Keseimbangan Gula Alami dan Dampak Psikologisnya) mengklaim bahwa konsumsi madu berlebih menyebabkan "euforia sementara yang tidak produktif" dan "kecenderungan akut untuk bersenandung lagu-lagu rakyat di jam kerja". Publik, tentu saja, bereaksi dengan campuran kebingungan, ketidakpercayaan, dan keinginan mendadak untuk membeli madu sebanyak mungkin sebelum benar-benar hilang.
+
+Bagi Barnaby Bumble, seorang peternak lebah generasi kelima yang namanya ironisnya terdengar sangat lebah-sentris, berita ini seperti sengatan langsung ke jantung bisnis keluarganya. Barnaby, pria yang lebih nyaman berbicara dengan ratu lebahnya daripada dengan sesama manusia, menatap kosong ke arah ribuan sarang lebahnya. "Jadi," gumamnya pada lebah terdekat yang sibuk mengumpulkan nektar seolah tidak ada hari esok (yang, dalam kasus madu, memang benar), "Apa yang harus kulakukan sekarang? Beternak lalat buah untuk selai?" Lebah itu hanya berdengung, mungkin sebuah respons filosofis yang mendalam, atau mungkin hanya ingin Barnaby menyingkir dari bunga favoritnya.
+
+## Birokrasi Rasa Sirup Jagung
+
+Di gedung Kementerian Regulasi Bahan Pangan Manis (KRBPM) yang megah dan penuh lorong membingungkan, Agnes Pinter sedang bergulat dengan Formulir KHM-17B: Konfirmasi Heksagonal Madu. Agnes adalah tipe birokrat yang percaya bahwa masalah serumit apa pun dapat diselesaikan dengan formulir yang tepat, terutama jika formulir itu memiliki setidaknya lima salinan karbon. Tugasnya hari ini adalah memastikan semua peternak lebah seperti Barnaby mengisi formulir tersebut dengan benar, menyatakan bahwa mereka telah "menghentikan segala aktivitas produksi zat manis berbasis nektar yang melibatkan serangga Hymenoptera dari famili Apidae".
+
+"Bagian C, sub-bagian 4, ayat ii," gumam Agnes pada dirinya sendiri, "Apakah Anda bersedia mengganti ternak lebah Anda dengan serangga penghasil pemanis alternatif yang disetujui pemerintah, seperti kumbang gula atau ngengat sirup?" Ia menggelengkan kepala. Bahkan baginya, ini terdengar agak mengada-ada. Diam-diam, ia membuka laci mejanya, mengeluarkan toples kecil madu semanggi yang diselundupkan dari pasar gelap kemarin, dan mencolek sedikit dengan ujung jarinya. Larangan ini benar-benar menyulitkan.
+
+Sementara itu, Pasukan Anti-Madu (PAM) mulai beraksi. Unit khusus ini, terdiri dari mantan petugas parkir dan pustakawan yang terlalu bersemangat, mengenakan seragam kuning-hitam mencolok yang membuat mereka terlihat seperti tawon kebesaran yang tersesat. Mereka dilengkapi dengan "Detektor Aroma Nektar" (sebenarnya hanya hidung yang sangat sensitif dilatih dengan sampel madu ilegal) dan jaring kupu-kupu ukuran industri. Operasi pertama mereka adalah menggerebek sebuah kafe kecil yang dicurigai masih menyajikan teh dengan madu. Penggerebekan itu berakhir dengan kekacauan ketika seorang petugas PAM secara tidak sengaja menjaring seorang pelanggan yang sedang menikmati croissant almond (yang, ironisnya, bebas madu).
+
+## Bisikan Manis di Lorong Gelap
+
+Seperti yang sering terjadi ketika sesuatu yang disukai dilarang, pasar gelap madu segera berkembang pesat. Di lorong-lorong belakang kota, sosok-sosok mencurigakan berbisik, "Psst, mau yang manis? Asli, bukan sirup jagung." Salah satu pemain utama dalam dunia bawah tanah yang lengket ini adalah Reginald "Reg" Splinter. Reg, seorang pria paranoid yang selalu merasa diikuti oleh lebah (bahkan sebelum larangan), menggunakan metode distribusi yang unik: drone pengantar pizza yang dimodifikasi.
+
+"Kode 'Pepperoni Ekstra' berarti madu hutan liar," jelas Reg kepada pelanggan barunya, seorang wanita tua yang tampak putus asa memegang boneka porselen. "Kode 'Nanas di Pizza', nah itu madu bunga liar biasa. Jangan pernah pesan 'Jamur Ganda', itu kode untuk sirup maple palsu yang aku coba jual minggu lalu. Kesalahan besar." Harga madu meroket. Orang-orang mulai menukar barang-barang berharga – jam tangan, perhiasan, bahkan ginjal (menurut rumor yang belum dikonfirmasi) – demi satu toples kecil cairan emas terlarang itu. Kegilaan madu telah melanda.
+
+## Eksperimen Profesor Quibble dan Sengatan Kebenaran
+
+Di tengah kekacauan ini, Profesor Quentin Quibble, seorang ilmuwan yang laboratoriumnya lebih sering menghasilkan ledakan kecil daripada penemuan berguna, melihat peluang. "Jika alam tak bisa menyediakannya, sains harus menciptakannya!" serunya dengan antusias kepada asistennya yang tampak lelah (yang tugas utamanya adalah membersihkan sisa-sisa eksperimen yang gagal). Profesor Quibble bertekad menciptakan madu sintetis pertama di dunia.
+
+Percobaan pertamanya melibatkan serbuk gergaji, ekstrak dandelion, dan sedikit air mata penyesalan (milik asistennya). Hasilnya adalah zat berwarna coklat kehijauan yang rasanya, menurut catatan laboratorium Quibble, "seperti kaus kaki basah yang direndam dalam kesedihan". Percobaan berikutnya dengan gelatin, pewarna makanan kuning, dan harapan murni juga gagal total, menghasilkan jeli yang memantul dengan agresif.
+
+Namun, di tengah kegagalannya yang spektakuler, Profesor Quibble secara tidak sengaja menemukan sesuatu yang jauh lebih menarik daripada madu sintetis. Saat mencoba meretas jaringan internal KRBPM untuk mencari "formula rahasia madu" (yang tentu saja tidak ada), ia malah menemukan memo internal yang sangat rahasia. Memo itu mengungkapkan alasan sebenarnya di balik larangan madu. Bukan karena studi tentang euforia atau produktivitas. Ternyata, beberapa minggu sebelumnya, seorang pejabat sangat tinggi (namanya disamarkan dengan kode "Pejabat Omega") mengadakan pesta pribadi. Di pesta itu, ia menyajikan minuman yang dikiranya anggur putih mahal, padahal sebenarnya adalah sebotol besar madu fermentasi hasil eksperimen keponakannya yang aneh. Efeknya, menurut memo itu, "sangat memalukan, melibatkan tarian meja, pengakuan cinta pada tiang lampu, dan upaya berulang kali untuk berkomunikasi dengan patung taman menggunakan bahasa isyarat yang tidak koheren". Untuk menutupi insiden memalukan ini, larangan madu nasional diberlakukan dengan alasan kesehatan palsu. Ini adalah efek kaleidoskop kebenaran yang paling lengket.
+
+## Resolusi yang Lengket
+
+Profesor Quibble, yang lebih tertarik pada gosip daripada sains murni, segera membocorkan memo itu. Caranya? Dengan menempelkannya pada drone pizza Reg Splinter berikutnya yang terbang melintasi kota (dengan sedikit tambahan catatan "Ini bukan pepperoni!"). Kebenaran menyebar lebih cepat daripada aroma roti panggang madu di pagi hari.
+
+Kemarahan publik meledak. Tapi bukan karena mereka dibohongi tentang bahaya madu. Mereka marah karena alasan pelarangan itu begitu konyol dan egois. Protes meletus, bukan menuntut madu kembali, tapi menuntut Pejabat Omega menari di atas meja di depan umum.
+
+Menghadapi tekanan, Pemerintah, melalui Agnes Pinter (yang tampak lebih stres dari biasanya dan jarinya sedikit lengket), mengeluarkan "Klarifikasi Mengenai Status Regulasi Zat Manis Heksagonal". Larangan madu dicabut. Namun, digantikan dengan Pajak Madu Khusus (yang tarifnya berubah-ubah tergantung mood Menteri Keuangan) dan peraturan baru yang menyatakan madu hanya boleh dikonsumsi "untuk tujuan terapeutik setelah berkonsultasi dengan ahli feng shui lebah bersertifikat".
+
+Barnaby Bumble kembali beternak lebah, meskipun sekarang ia harus mengisi Formulir LKM-22C (Laporan Konsistensi Madu) setiap minggu. Reg Splinter mengalihkan bisnis drone pizzanya untuk menyelundupkan keju impor ilegal. Profesor Quibble kembali ke laboratoriumnya, sekarang mencoba membuat selai dari debu kosmik. Dan Agnes Pinter? Dia masih menyimpan madu di lacinya, tapi kali ini, sebotol madu fermentasi. Hanya untuk jaga-jaga, katanya. Selasa depan mungkin akan lebih menarik.
+
+---
+
+**Illustration:** "A clumsy squadron of the Anti-Honey Squad (PAM) in oversized yellow-and-black beekeeper-like uniforms, tripping over each other while trying to raid a quaint breakfast table using giant butterfly nets and sniffing devices that look suspiciously like vacuum cleaner hoses. A single cartoon bee hovers nearby, looking utterly bewildered. The style is whimsical and slightly retro comic book art."

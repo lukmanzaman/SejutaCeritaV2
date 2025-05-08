@@ -1,0 +1,37 @@
+# Klorofil Meruntuhkan Akronim
+
+### Sebuah Pengantar yang Mungkin Tidak Perlu Tapi Tetap Ditulis
+
+Baiklah, mari kita luruskan satu hal sejak awal. Anda mungkin pernah mendengar desas-desus, bisik-bisik di lorong-lorong kantor yang kini ditumbuhi lumut, atau mungkin membaca coretan arang di dinding bekas pusat perbelanjaan megah tentang "Masa Kegelapan Daun". Mereka bilang peradaban kita, dengan segala pencapaian gemilangnya seperti Wi-Fi gratis di taman kota dan mesin pembuat kopi yang bisa mengingat nama Anda (dan diam-diam menghakimi pilihan susu Anda), runtuh karena… tanaman hias. Ya, Anda tidak salah dengar. Bukan perang nuklir, bukan serangan alien dengan selera fesyen buruk, bukan pula kehabisan sumber daya alam yang vital seperti kuota internet bulanan. Tapi tanaman. Benda hijau yang tugas utamanya hanya duduk manis di pot dan melakukan fotosintesis sesekali.
+
+Nama saya Budi Santoso, dan saya dulu, di masa lalu yang terasa seperti mimpi demam, adalah Staf Sub-bagian Verifikasi Kelembaban Ruang Divisi Tanaman Merambat Indoor di Departemen Pengawasan Pertumbuhan Vegetasi Interior, atau DPPVI. Akronim yang, jujur saja, lebih panjang dari rata-rata harapan hidup tanaman sukulen di tangan pemula. Tugas saya? Memastikan tingkat kelembaban udara di sekitar Scindapsus pictus di lobi-lobi gedung pemerintahan sesuai standar SNI 7432.b ayat 4 paragraf C. Pekerjaan yang mulia, saya tahu. Dan dari sudut pandang saya yang terinformasi (dan sedikit lembab), saya bisa katakan: ya, ini semua salah tanaman hias itu. Jangan percaya omongan para revisionis sejarah yang menyalahkan hal-hal sepele seperti keruntuhan ekonomi global atau kelumpuhan birokrasi total. Itu distraksi. Fokus pada klorofilnya.
+
+### Ledakan Hijau yang Tidak Terkendali
+
+Semuanya dimulai dengan cukup polos. Satu dua orang mulai memajang kaktus mini di meja kerja. Lalu muncul era Monstera Deliciosa yang lubang-lubangnya dianggap sebagai puncak estetika alam semesta. Tiba-tiba, semua orang ingin sepotong hutan hujan tropis di apartemen studio mereka yang sempit. Instagram dipenuhi foto #UrbanJungle, #PlantParent, dan #MySansevieriaIsJudgingYou. Harga satu pot Aglaonema 'Pride of Sumatra' dengan tiga daun bisa setara dengan uang muka sepeda motor bekas.
+
+Pemerintah, dalam kebijaksanaannya yang tak terbatas (dan kepanikannya melihat potensi pajak yang belum tergali), membentuk DPPVI. Awalnya kami hanya diminta mendata. Tapi kemudian, seperti tanaman rambat yang dibiarkan liar, tugas kami berkembang. Regulasi muncul entah dari mana. Ada aturan tentang jarak minimal antar pot Calathea untuk mencegah "persaingan akar yang tidak sehat". Ada formulir izin untuk memiliki lebih dari lima jenis Philodendron. Ada aplikasi wajib lapor kondisi daun harian (lengkap dengan foto resolusi tinggi dan analisis tingkat klorofil berbasis AI yang sering salah mengira debu sebagai penyakit jamur).
+
+### Ketika Pot Mengalahkan Produktivitas
+
+Kompetisi menjadi liar. Tetangga saling mengintai koleksi tanaman tetangga lain melalui jendela, mencatat jadwal pemupukan dengan kecurigaan seorang mata-mata perang dingin. Pasar gelap daun variegata bermunculan di gang-gang gelap, di mana orang bertransaksi dengan suara berbisik, menukar ginjal (metaforis, semoga) untuk satu stek Monstera Adansonii Variegata yang ukurannya tak lebih besar dari cap jempol. Produktivitas nasional anjlok. Rapat-rapat penting ditunda karena CEO-nya harus menyiram Anggrek Bulan langka miliknya tepat pukul 10:17 pagi sesuai rekomendasi aplikasi DPPVI-Mobile v3.7 (yang baru diupdate dan kini memakan RAM lebih banyak dari game AAA).
+
+Para insinyur nuklir kedapatan berdebat sengit di forum online bukan tentang fisi atau fusi, tapi tentang apakah pupuk NPK 16-16-16 lebih baik dari guano kelelawar untuk merangsang pertumbuhan tunas baru Alocasia Black Velvet. Petani padi beralih menanam Anthurium Veitchii karena margin keuntungannya lebih menggiurkan, menyebabkan kelangkaan beras yang coba diatasi pemerintah dengan program "Satu Pot Tanaman Hias untuk Satu Karung Beras" yang gagal total karena tidak ada yang mau menukar koleksi berharga mereka.
+
+### Insiden Lampu Ungu dan Kejatuhan yang Tak Terhindarkan
+
+Lalu datanglah "Insiden Lampu Ungu Nasional". Suatu malam, dalam upaya kolektif untuk memberikan "spektrum cahaya optimal" bagi jutaan tanaman kesayangan mereka, hampir seluruh penduduk serentak menyalakan grow light LED ungu berdaya tinggi. Jaringan listrik nasional, yang sudah megap-megap karena harus melayani server DPPVI yang terus membengkak, akhirnya menyerah. Kegelapan total melanda. Sistem komunikasi lumpuh – bukan karena frekuensi tanaman seperti teori konspirasi populer yang disebarkan oleh Sub-bagian Metafisika Vegetasi DPPVI, tapi karena teknisi menara BTS sedang sibuk mengikuti lelang online untuk Philodendron Gloriosum.
+
+Kepanikan massal terjadi. Orang-orang keluar rumah, bukan untuk mencari bantuan, tapi untuk memastikan tanaman mereka baik-baik saja di tengah kegelapan, menyinarinya dengan senter ponsel sampai baterai habis. Tanpa listrik, tanpa internet, tanpa panduan dari DPPVI-Mobile, peradaban mulai terurai lebih cepat dari daun Calathea yang kekurangan air. Sistem otomatis kota berhenti berfungsi. Kereta layang berhenti di tengah rel, penumpangnya lebih khawatir tentang nasib Ficus Lyrata di rumah daripada nasib mereka sendiri.
+
+### Zaman Baru Pertukaran Stek
+
+Dan di sinilah kita sekarang. Gedung-gedung pencakar langit yang dulu melambangkan kemajuan kini menjadi terarium raksasa yang pengap, ditumbuhi tanaman liar yang merambat di antara reruntuhan kubikel kantor. Teknologi canggih teronggok berdebu. Orang-orang kembali ke sistem barter. Kemarin saya melihat seorang mantan profesor fisika kuantum menukar sebuah tablet canggih (yang layarnya retak dan baterainya habis) dengan sebongkah kompos yang terlihat menjanjikan. Nilai tukar resmi saat ini kira-kira: satu kaleng sarden kadaluwarsa setara dengan tiga daun Syngonium sehat.
+
+Saya sendiri? Saya masih di sini, mencoba bertahan hidup. Pengetahuan saya tentang verifikasi kelembaban ruang kini tak ada artinya. Saya mencoba memulai hidup baru sebagai "Konsultan Kesehatan Tanaman Lokal", tapi persaingannya ketat. Semua orang merasa diri mereka ahli sekarang.
+
+Jadi, ya. Ketika Anda melihat reruntuhan peradaban modern di sekitar Anda, ingatlah kata-kata Budi Santoso. Ini bukan salah keserakahan korporasi, bukan salah politik yang memecah belah, bukan pula asteroid. Ini semua dimulai dari pot-pot kecil berisi tanah dan daun hijau itu. Mereka terlihat polos, tapi di balik setiap helai daun, mengintai potensi keruntuhan total. Klorofil, kawan, adalah zat yang berbahaya jika disalahgunakan oleh birokrasi yang kelewat antusias. Sekarang permisi, saya harus mencari cara menukar kalkulator ilmiah peninggalan kantor ini dengan beberapa benih bayam. Setidaknya bayam bisa dimakan.
+
+---
+
+**Illustration:** "A chaotic cityscape where skyscrapers are overgrown with massive, out-of-control houseplants like Monstera and Philodendron. People in ragged business suits are bartering ridiculously large, rare plants for basic necessities like canned food. In the foreground, a man in an old, slightly damp official-looking uniform (Budi Santoso) is desperately trying to trade a dusty scientific calculator for a small bag of compost, looking utterly defeated. Add a patrol officer in a green uniform with a 'Photosynthesis Patrol' badge suspiciously eyeing a citizen watering a tiny succulent."

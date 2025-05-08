@@ -1,0 +1,75 @@
+# Hikayat Binatang Bertanduk yang Kurang Prospektif
+
+Konon kabarnya, di kota Glimpang Gempita, sebuah metropolis yang terkenal karena trotoarnya yang selalu miring tiga derajat ke kiri dan populasi merpati yang secara kolektif percaya bahwa remah roti adalah mata uang universal, pernah terjadi sebuah demam ekonomi yang unik sekaligus memilukan. Ini bukan tentang saham teknologi tinggi atau mata uang kripto yang bentuknya menyerupai sayuran akar, melainkan tentang sesuatu yang jauh lebih… berbulu. Ini adalah kisah peringatan, sebuah memoar kolektif tentang mengapa menaruh harapan finansial pada hewan berkaki empat yang anggun namun problematik adalah ide yang setara dengan mencoba mengeringkan lautan menggunakan kipas tangan.
+
+## Bab Satu: Pesona Fauna dan Fatamorgana Finansial
+
+Semua bermula ketika Tuan Proklamir Gemilang tiba di Glimpang Gempita. Ia datang tidak dengan kereta kencana atau mobil mewah, melainkan mengendarai sepeda roda tiga yang dimodifikasi dengan knalpot yang mengeluarkan gelembung sabun beraroma melati. Tuan Proklamir adalah sosok karismatik dengan kumis yang tampaknya memiliki kesadaran sendiri dan seringkali menunjuk ke arah yang berlawanan dengan arah pembicaraannya. Pakaiannya selalu licin, seolah baru saja disetrika oleh uap dari gunung berapi mini pribadi. Di tangannya, ia selalu membawa sebuah teko berbentuk bebek berwarna biru langit yang secara misterius selalu tampak sedikit bocor, meninggalkan jejak tetesan air mineral kemanapun ia pergi – Teko Bebek Bocor Abadi, begitu warga kemudian menjulukinya.
+
+Tuan Proklamir memperkenalkan sebuah konsep revolusioner: "Rusa Emas Megah Jaya." Ini bukan sekadar peternakan rusa biasa. Oh, tidak. Menurut brosur mengkilap yang dicetak pada kertas yang terasa seperti kulit jeruk kering, rusa-rusa ini adalah aset biologis multi-fungsi. "Bayangkan!" seru Tuan Proklamir dalam presentasi pertamanya di Balai Kota Glimpang Gempita (yang atapnya sedikit melengkung ke dalam, seolah sedang merenung). "Rusa-rusa ini tidak hanya menghasilkan daging rendah kolesterol dan tanduk yang indah untuk pajangan! Tidak! Mereka dilatih untuk menghasilkan keju artisanal dengan rasa unik—setiap rusa memiliki profil rasa kejunya sendiri! Ada rasa 'Senja di Padang Rumput yang Melankolis', ada 'Kejutan Listrik Statis Ringan', bahkan ada varian langka 'Penyesalan Setelah Makan Tiga Porsi Bakso'!"
+
+Kerumunan terkesiap. Keju dari rusa? Ini melampaui batas nalar, tapi Tuan Proklamir belum selesai. "Lebih dari itu!" lanjutnya, kumisnya bergetar hebat seolah mendeteksi ladang keju terdekat. "Tanduk mereka berfungsi sebagai hotspot Wi-Fi alami dengan kecepatan… cukup! Cukup untuk memeriksa cuaca atau memesan kaos kaki bermotif alpukat secara daring! Dan yang terpenting," ia merendahkan suaranya seolah membagikan rahasia alam semesta, "rusa-rusa pilihan kami memiliki kemampuan prekognitif terbatas! Mereka bisa memberikan petunjuk samar—melalui kedutan telinga atau pola langkah kaki—tentang nomor lotre yang… mungkin akan keluar!"
+
+Pak Sobirin Kipasangin, seorang akuntan paruh baya yang hidupnya selama ini diatur oleh keseimbangan debit dan kredit serta jadwal minum teh pukul empat sore tepat, merasa dunianya terguncang. Ia, seperti banyak warga Glimpang Gempita lainnya, terpesona. Logika akuntansinya yang kaku berdebat sengit dengan visi seekor rusa yang memancarkan Wi-Fi sambil menghasilkan keju rasa melankolis. Visi rusa menang telak.
+
+"Ini adalah masa depan!" gumam Pak Sobirin kepada tetangganya, Ibu Rumbai Meriah, yang terkenal karena koleksi tutup botol langka dari seluruh penjuru kelurahan. "Investasi yang tidak hanya menguntungkan, tapi juga… puitis!"
+
+Ibu Rumbai mengangguk setuju, matanya berkaca-kaca membayangkan hotspot gratis dari tanduk rusa di halaman belakang rumahnya. Demam "Rusa Emas Megah Jaya" pun dimulai.
+
+## Bab Dua: Penjualan Sendok Bengkok dan Kaus Kaki Lipat Sendiri
+
+Antusiasme warga Glimpang Gempita mencapai tingkat absurditas baru. Orang-orang mulai menjual barang-barang pribadi mereka untuk membeli 'saham rusa'. Pasar loak dadakan bermunculan di setiap sudut jalan, menjajakan harta karun yang sebelumnya dianggap tidak berharga. Pak Sobirin Kipasangin, dengan berat hati, menjual koleksi perangko langka bergambar capung bersin miliknya. Ibu Rumbai Meriah melepas koleksi tutup botolnya, termasuk yang paling berharga: tutup botol soda edisi terbatas yang konon bisa bersiul lagu kebangsaan jika dipanaskan dengan benar.
+
+Seorang pemuda bernama Joko Peluit menjual satu set sendok pusaka keluarganya yang semuanya sedikit bengkok ke arah yang sama, diklaim memiliki 'energi positif untuk pencernaan'. Seorang nenek menawarkan kaus kaki yang bisa melipat dirinya sendiri (meskipun butuh waktu sekitar tiga hari dan seringkali salah lipat). Semua demi selembar sertifikat kepemilikan bagian tubuh rusa—ada yang dapat 'seperempat tanduk kiri bagian atas', ada yang 'hak eksklusif atas bulu di sekitar telinga kanan', bahkan ada paket investasi mikro 'partisipasi dalam produksi keju rasa Senin Pagi'.
+
+Tuan Proklamir Gemilang semakin bersinar. Ia mondar-mandir di kota, Teko Bebek Bocor Abadinya meninggalkan jejak lembap di mana-mana, mengumpulkan pundi-pundi dari warga yang rela menukar warisan keluarga demi janji kekayaan berbasis fauna. Ia bahkan membuka 'Kantor Pusat Rusa Emas Megah Jaya' di sebuah bangunan bekas pabrik kerupuk udang yang masih menyisakan aroma samar lautan dan penyesalan. Di dalamnya, beberapa ekor rusa percontohan dipajang, tampak bingung dan sesekali mengunyah brosur investasi yang tercecer.
+
+"Lihatlah keanggunan mereka!" seru Tuan Proklamir saat tur investor perdana. "Perhatikan kilau mata mereka! Itu bukan sekadar pantulan cahaya, itu adalah pemrosesan data prekognitif!"
+
+Salah satu rusa tiba-tiba bersin keras, menghasilkan semburan debu emas tipis yang membuat beberapa investor terbatuk namun juga terkesan. "Ah, efek samping minor dari kalibrasi Wi-Fi tanduk," jelas Tuan Proklamir tanpa berkedip. "Sepenuhnya normal dan menambah nilai estetika."
+
+Pak Sobirin, yang kini memegang sertifikat 'Hak Sewa Jangka Panjang Atas Pola Langkah Kaki Kanan Belakang Rusa Nomor 7', merasa sangat optimis. Ia mulai merencanakan liburan ke Pulau Bumbu Rujak, destinasi impiannya yang konon pantainya terbuat dari kacang tanah tumbuk halus.
+
+## Bab Tiga: Ketika Keju Menolak Berkolaborasi dan Wi-Fi Hanya Tersambung ke Situs Aneh
+
+Bulan-bulan pertama adalah masa penantian penuh harap. Para investor berkumpul setiap sore di dekat 'Kantor Pusat', berharap mendapat kabar baik tentang produksi keju atau bocoran nomor lotre. Namun, kenyataan mulai merayap masuk, sepelan siput yang membawa tas belanjaan.
+
+Pertama, masalah keju. Rusa-rusa itu, alih-alih menghasilkan keju artisanal, malah terlihat mogok kerja. Mereka menolak memakan pakan khusus yang dirancang untuk merangsang 'kelenjar keju imajiner' mereka. Beberapa laporan menyebutkan rusa-rusa itu malah membentuk kelompok diskusi filsafat kecil, memperdebatkan makna eksistensi rumput dan apakah bayangan mereka memiliki perasaan. Seorang gembala yang frustrasi melaporkan bahwa seekor rusa jantan alfa menolak menghasilkan keju 'Kejutan Listrik Statis Ringan' dengan alasan "tidak sesuai dengan visi artistik pribadinya" dan malah mencoba memproduksi sesuatu yang ia sebut 'Keheningan Canggung Setelah Lelucon Garing'. Hasilnya? Gumpalan hambar yang terasa seperti udara basi.
+
+Kedua, Wi-Fi tanduk. Ternyata benar ada sinyal, tetapi sangat lemah dan aneh. Koneksinya hanya stabil jika pengguna berdiri dengan satu kaki sambil menyanyikan lagu anak-anak tentang pelangi. Lebih parah lagi, hotspot itu tampaknya memiliki preferensi situs web yang sangat spesifik. Pengguna hanya bisa mengakses tiga jenis situs: toko daring yang menjual исключительно kaus kaki dengan motif sayuran akar, forum teori konspirasi yang mengklaim bahwa semua teko di dunia secara diam-diam berkomunikasi satu sama lain (sebuah gagasan yang membuat beberapa orang melirik curiga pada Teko Bebek Bocor Abadi milik Tuan Proklamir), dan sebuah blog yang didedikasikan untuk ulasan mendalam tentang berbagai jenis awan.
+
+Ketiga, prediksi lotre. Pola langkah kaki dan kedutan telinga rusa ternyata lebih merupakan ekspresi kebingungan atau gatal biasa daripada kode numerik mistis. Nomor-nomor yang 'diramalkan' seringkali tidak ada dalam sistem lotre Glimpang Gempita, seperti "angka 7 berkaki tiga" atau "warna ungu muda". Satu-satunya 'prediksi' yang hampir akurat adalah ketika seekor rusa menendang ember berisi angka-angka, dan beberapa angka yang tumpah kebetulan cocok dengan dua digit terakhir nomor pemenang minggu itu. Tuan Proklamir menyebutnya "bukti konsep yang menjanjikan." Para investor menyebutnya "kebetulan yang menyakitkan."
+
+Selain itu, muncul masalah logistik yang tak terduga. Rusa-rusa itu mulai menunjukkan perilaku eksentrik. Beberapa mengembangkan hobi baru: mencoba masuk ke dalam jam kakek antik atau menyeimbangkan diri di atas topi fedora milik warga yang sedang berjalan. Yang lain menolak makan kecuali jika disajikan di atas piring porselen bermotif bunga aster dan hanya jika formasi awan di langit berbentuk seperti kelinci yang sedang bermain ukulele. Biaya perawatan melonjak. Premi asuransi untuk kerusakan properti akibat 'kenakalan rusa' menjadi topik hangat di Glimpang Gempita.
+
+Puncaknya adalah ketika kotoran rusa mulai menunjukkan fenomena aneh: bersinar redup dalam gelap dan mengeluarkan dengungan lembut yang samar-samar terdengar seperti lagu-lagu dari pertunjukan musik populer era 70-an. Ini menarik perhatian Departemen Sanitasi dan Kebudayaan Kota, yang mengeluarkan surat peringatan tentang "polusi cahaya dan suara berbasis fauna."
+
+## Bab Empat: Filsafat Rusa, Dengungan Malam, dan Teko yang Tertinggal
+
+Situasi semakin memburuk. Rusa-rusa yang seharusnya menjadi mesin uang kini lebih mirip sekelompok filsuf berbulu yang merepotkan. Diskusi mereka tentang 'hakikat kehijauan rumput' semakin intens, seringkali berlangsung hingga larut malam, diterangi oleh cahaya lembut dari kotoran mereka sendiri yang berdengung merdu. Para investor yang mencoba menagih janji keuntungan malah seringkali terjebak dalam debat filosofis yang panjang dan melelahkan.
+
+"Tapi, Pak Sobirin," ujar seekor rusa betina bernama Cendana (menurut label telinganya), matanya menatap jauh, "Apakah 'keuntungan' itu nyata? Atau hanya konstruksi sosial yang kita proyeksikan pada aliran energi universal yang termanifestasi sebagai… yah, sebagai kita yang sedang makan rumput?"
+
+Pak Sobirin Kipasangin, yang hanya ingin tahu kapan dividen kejunya cair, hanya bisa menghela napas panjang. Rencananya ke Pulau Bumbu Rujak terasa semakin jauh, seperti fatamorgana di gurun akuntansi. Ia mulai curiga bahwa investasi ini mungkin sedikit… kurang diperhitungkan.
+
+Kegelisahan menyebar di Glimpang Gempita. Orang-orang yang dulu bangga dengan sertifikat 'kepemilikan bulu rusa' kini menyembunyikannya di laci paling bawah, di antara tagihan listrik yang belum dibayar dan resep kue bolu yang gagal. Ibu Rumbai Meriah terlihat murung, seringkali memandangi botol-botol kosong, merindukan tutupnya yang berharga. Joko Peluit mencoba meluruskan kembali sendok-sendoknya, namun energi positif pencernaannya tampaknya sudah hilang.
+
+Suatu pagi, kabar mengejutkan menyebar secepat gosip di pasar ikan: Tuan Proklamir Gemilang telah menghilang. Kantor Pusat Rusa Emas Megah Jaya ditemukan kosong, kecuali kawanan rusa yang kini sedang mengadakan seminar tentang 'Dampak Psikologis Embun Pagi pada Serangga Kecil' dan, di tengah ruangan, tergeletak Teko Bebek Bocor Abadi. Teko itu anehnya sudah tidak bocor lagi. Ketika diangkat, terasa ringan dan kosong, kecuali secarik kertas kecil di dalamnya.
+
+Dengan tangan gemetar, Pak Sobirin mengambil kertas itu. Isinya bukan peta harta karun atau permintaan maaf, melainkan sebuah catatan singkat yang ditulis dengan tinta aroma melati: "Terima kasih atas partisipasinya. Ingat, investasi terbaik adalah pada diri sendiri… dan mungkin pada teko berkualitas baik. P.S: Bebek ini sekarang milik Anda."
+
+Teko itu sendiri tidak memberikan petunjuk lebih lanjut. Tidak ada peta rahasia, tidak ada kode tersembunyi. Itu hanyalah sebuah teko berbentuk bebek, kini kering dan sunyi, simbol bisu dari sebuah skema investasi yang absurd. Beberapa warga mencoba menghubungkannya ke internet menggunakan tanduk rusa terdekat, berharap teko itu adalah server rahasia atau semacamnya, namun hanya berhasil mengakses ulasan tentang awan Cirrostratus.
+
+## Bab Lima: Epilog Seekor Merpati dan Pelajaran Berharga (yang Mungkin Salah)
+
+Dan begitulah akhir dari demam "Rusa Emas Megah Jaya" di Glimpang Gempita. Kota itu perlahan pulih, meskipun sedikit lebih bijak dan jauh lebih skeptis terhadap hewan berkuku belah yang menawarkan koneksi internet. Rusa-rusa itu akhirnya diadopsi oleh sebuah taman safari lokal, di mana mereka dilaporkan terus melanjutkan studi filosofis mereka dan sesekali mencoba 'memprediksi' menu makan siang penjaga kebun binatang (dengan tingkat akurasi yang sama rendahnya). Cahaya dan dengungan dari kotoran mereka secara bertahap memudar, menjadi legenda urban lainnya di kota yang sudah penuh dengan keanehan itu.
+
+Pak Sobirin Kipasangin tidak pernah sampai ke Pulau Bumbu Rujak. Ia kehilangan sebagian besar tabungannya, namun menemukan panggilan baru. Pengalamannya berdebat dengan rusa memberinya wawasan unik tentang pola pikir non-linear. Ia kini bekerja paruh waktu sebagai 'Interpreter Bentuk Awan untuk Merpati yang Bingung', sebuah profesi yang ternyata cukup diminati di Glimpang Gempita. Teko Bebek kini menghiasi meja kerjanya, pengingat abadi akan bahaya mencampuradukkan fauna dan finansial.
+
+Kisah ini, kawan, saya ceritakan kepada Anda bukan hanya sebagai hiburan. Saya sendiri? Yah, saya dulu salah satu investor awal. Saya menukar koleksi langka saya—stoples berisi udara dari berbagai puncak gunung—demi 'hak partisipasi dengungan kotoran rusa'. Pelajaran yang saya dapat? Sangat berharga. Jangan pernah berinvestasi pada sesuatu yang lebih tertarik pada kontemplasi daripada komoditas.
+
+Sekarang, jika Anda permisi, saya harus pergi. Saya baru saja mendengar tentang peluang investasi baru yang sangat menjanjikan: kerikil berpikiran jernih. Mereka tidak banyak bicara, tidak butuh Wi-Fi, dan yang terpenting, mereka tidak menghasilkan keju dengan rasa eksistensial. Tampaknya jauh lebih stabil. Atau mungkin tidak. Di Glimpang Gempita, siapa yang tahu pasti?
+
+---
+
+**Illustration:** "A whimsical scene in the slightly crooked city of Glimpang Gempita. In the foreground, Pak Sobirin Kipasangin, a flustered middle-aged man in accountant attire, holds a perpetually leaking blue duck-shaped teapot. Behind him, several deer are ignoring potential investors; one deer wears glasses and lectures another deer using a blade of grass as a pointer, another deer has Wi-Fi symbols faintly glowing around its antlers, and a third deer is attempting to balance elegantly on top of a tall, old-fashioned hat worn by a passerby. The background shows quirky buildings leaning slightly and pigeons looking confusedly at clouds."

@@ -1,0 +1,39 @@
+# Sekrup Bangsa Menuju Kegelapan
+
+## Sebelum Baut Menjadi Masalah Nasional
+
+Budi Santoso, seorang pria yang profesinya bisa diringkas sebagai "mengisi formulir dan berharap yang terbaik", menjalani hidup yang biasa-biasa saja di Republik Agak Maju Sedikit Mundur (RAMSM). RAMSM adalah negara yang bangga akan kemampuannya untuk hampir mencapai standar internasional dalam hal-hal seperti jumlah pusat perbelanjaan per kapita dan kecepatan rata-rata keluhan di media sosial. Kehidupan Budi, seperti negaranya, penuh dengan ketidaksempurnaan kecil yang bisa ditoleransi: keran yang kadang meneteskan irama jazz yang membingungkan, koneksi internet yang kecepatannya bergantung pada fase bulan, dan tetangga sebelah yang memelihara ayam jago dengan krisis identitas (berkokok di jam-jam acak, kadang mencoba mengeong). Semuanya normal, dalam definisi normal yang agak longgar.
+
+Di ibu kota, di gedung megah yang dibangun dengan filosofi "lebih banyak pilar lebih baik", duduklah para anggota Dewan Perwakilan Rakyat (DPR) RAMSM. Mereka adalah kumpulan individu yang terpilih melalui proses yang melibatkan banyak spanduk, janji-janji samar, dan senyum lebar yang sedikit tegang. Salah satu figur yang cukup menonjol, setidaknya karena koleksi batiknya yang selalu tampak baru disetrika meskipun rapat berlangsung berjam-jam, adalah Drs. H. Bambang Suwiryo, M.Si. Beliau dikenal memiliki satu obsesi partikular: keteraturan mekanis. Di waktu luangnya, yang ironisnya cukup banyak, beliau mengoleksi obeng. Bukan sembarang obeng, tapi obeng dari berbagai zaman dan negara, masing-masing dengan filosofi putaran yang berbeda. Hobi ini dianggap eksentrik namun tidak berbahaya, seperti memelihara kura-kura atau percaya bahwa bumi itu datar berbentuk donat.
+
+Tidak ada yang menyangka bahwa obsesi pribadi Drs. Bambang akan segera menjadi masalah nasional, bahkan masalah peradaban.
+
+## RUU yang Mengubah Arah Segalanya (Secara Literal)
+
+Semua berawal dari sebuah Rapat Paripurna yang sangat membosankan. Agenda hari itu dipenuhi rancangan undang-undang yang terdengar penting tapi sulit dipahami, seperti "Optimalisasi Sinergi Hilirisasi Birokrasi Berbasis Kearifan Lokal" dan "Tata Kelola Limbah Emosional Perkotaan". Di tengah kantuk kolektif, Drs. Bambang Suwiryo mengajukan usulannya: Rancangan Undang-Undang tentang Penyeragaman Arah Putaran Ulir Nasional (RUU PAPUN).
+
+Intinya sederhana: semua benda berulir di RAMSM – sekrup, baut, mur, tutup botol, bohlam lampu, keran air, apa saja – wajib hukumnya mengikuti standar tunggal. Kanan untuk mengencangkan, kiri untuk melonggarkan. Titik. Argumentasinya? Efisiensi, modernitas, dan agar rakyat tidak bingung lagi saat mencoba membuka botol selai nanas impor yang ternyata menganut paham putaran kiri radikal.
+
+"Ini adalah langkah maju menuju peradaban yang terstandarisasi!" seru Drs. Bambang dengan semangat, sambil tanpa sadar memutar-mutar pulpennya searah jarum jam. Anggota dewan lain, yang pikirannya sudah melayang ke menu makan siang atau jadwal pertandingan sepak bola malam nanti, menganggap RUU ini tidak kontroversial. "Ah, sekrup saja, apa salahnya?" pikir mereka. RUU PAPUN disahkan dengan suara bulat dalam waktu kurang dari lima belas menit, sebuah rekor kecepatan legislatif yang biasanya hanya tercapai saat membahas kenaikan tunjangan. Media massa melaporkannya sekilas, diapit berita tentang selebriti yang mengadopsi tapir dan penemuan varian baru rasa mi instan (rasa penyesalan).
+
+## Efek Kupu-Kupu Versi Mur Baut
+
+Budi Santoso pertama kali merasakan dampak RUU PAPUN saat mencoba mengganti bohlam lampu terasnya yang putus. Bohlam baru, produksi lokal sesuai standar baru, masuk dengan mulus. Masalah muncul saat ia mencoba melepas bohlam lama yang ternyata produk impor dari negara yang percaya pada kebebasan arah putaran. Setelah berjuang selama setengah jam, diiringi sumpah serapah halus dan keringat yang mulai berbau keputusasaan, bohlam itu akhirnya pecah di tangannya. "Aneh," gumam Budi, "biasanya tidak sesulit ini."
+
+Itu baru permulaan. Seminggu kemudian, keran dapurnya yang menganut aliran kiri (untuk membuka) macet total. Tukang ledeng langganannya datang, melihat keran itu, menghela napas panjang, lalu mengeluarkan perkakas baru berkilauan yang harganya membuat Budi mempertimbangkan kembali pentingnya air mengalir. "Standar baru, Pak," kata tukang ledeng itu dengan nada pasrah. "Semua alat lama saya sekarang ilegal. Keran Bapak ini termasuk barang antik pemberontak."
+
+Kekacauan merambat pelan tapi pasti. Di bengkel-bengkel, mobil-mobil mogok menumpuk karena baut mesinnya berasal dari era pra-PAPUN. Pabrik-pabrik berhenti beroperasi karena mesin raksasa mereka dirakit dengan sekrup-sekrup non-konformis berukuran absurd. Tutup botol kecap manis menjadi musuh publik nomor satu, menolak dibuka oleh tangan-tangan yang terbiasa dengan putaran standar baru. Jembatan layang mulai berderit aneh karena mur-baut pengencangnya tidak bisa diperiksa atau diganti oleh teknisi yang hanya dibekali kunci pas "kanan-keras-kiri-longgar".
+
+Pemerintah mencoba mengatasi masalah dengan membentuk "Satgas Percepatan Implementasi PAPUN" dan meluncurkan kampanye "Putar Kanan Demi Masa Depan!", lengkap dengan jingle ceria yang nadanya sangat kontras dengan realitas di lapangan. Namun, kerusakan sudah terjadi. Infrastruktur RAMSM, yang ternyata disatukan oleh konsensus arah putaran yang rapuh dan beragam, mulai rontok.
+
+## Kemunduran yang Terstruktur
+
+Dalam setahun, RAMSM berubah drastis. Gedung-gedung pencakar langit yang dulu berkilauan kini tampak muram, beberapa jendelanya ditutupi papan kayu karena engselnya macet permanen. Jalanan lebih lengang, bukan karena transportasi publik efisien, tapi karena sebagian besar kendaraan menyerah pada tirani baut standar baru. Orang-orang mulai kembali pada teknologi yang tidak terlalu bergantung pada ulir: paku, pasak kayu, tali-temali, dan lem super (yang ironisnya, tutup tubenya juga sering macet).
+
+Budi Santoso kini ahli membuka kaleng sarden menggunakan batu pipih dan kesabaran tingkat dewa. Komunikasi jarak jauh kembali mengandalkan kurir bersepeda atau, untuk urusan sangat mendesak, merpati pos yang dilatih khusus untuk menghindari menara BTS yang bautnya mulai kendor. Drs. H. Bambang Suwiryo, sang arsitek kekacauan ini, menghilang dari peredaran. Beberapa rumor mengatakan ia mundur ke vilanya, dikelilingi koleksi obengnya yang kini tak ternilai harganya (atau justru sama sekali tidak berguna), meratapi efisiensi yang ia coba ciptakan. Rumor lain, yang lebih gelap, menyebutkan ia terjebak di kamar mandinya sendiri karena gagang pintunya menganut sistem putaran ganda yang kompleks dan kini ilegal.
+
+Peradaban di RAMSM tidak runtuh dengan ledakan dahsyat, melainkan dengan bunyi 'klik' yang salah arah, derit logam yang menyerah, dan gerutuan kolektif menghadapi tutup botol yang membangkang. Mereka telah mencapai kemunduran ekstrem, bukan karena perang atau wabah, tapi karena kesepakatan bulat anggota dewan yang terhormat tentang arah putaran sekrup. Sebuah pelajaran sejarah yang sangat spesifik dan agak memalukan. Budi, sambil mengikat sandalnya yang putus dengan serat daun pisang, hanya bisa tersenyum kecut. Setidaknya, hidup jadi lebih sederhana. Dan tidak ada lagi rapat paripurna yang membosankan di TV. Itu saja sudah merupakan kemajuan tersendiri, bukan?
+
+---
+
+**Illustration:** "A man in a slightly ragged suit (Budi Santoso) looking utterly defeated, trying to open a stubborn jar of pickles with a primitive-looking rock on a cluttered kitchen table. In the background, through a window, a modern cityscape is visible but subtly decaying, with a few boarded-up windows on skyscrapers and a wonky-looking bridge. A single, smug-looking screw rolls near the jar. The overall style should be cartoonish, absurd, and slightly melancholic, capturing the essence of Douglas Adams' humor."

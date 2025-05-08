@@ -1,0 +1,54 @@
+# Krisis Moneter Miniatur di Kelas Tiga
+
+## Episentrum Kegemparan Lima Ratusan
+
+Sekolah Dasar Negeri Harapan Jaya 07 Pagi adalah sebuah institusi pendidikan yang, jika boleh jujur, lebih sering menjadi bahan pembicaraan karena keanehannya daripada prestasi akademiknya. Terletak di sudut kota yang lebih dikenal karena kemacetan daripada kecerdasan kolektif warganya, sekolah ini beroperasi di bawah serangkaian peraturan yang tampaknya dirancang oleh sebuah komite yang baru saja menyelesaikan sesi minum teh kamomil kadaluwarsa dalam jumlah besar. Dan episentrum keanehan terbaru berlokasi tepat di Kelas 3B.
+
+Masalahnya sederhana namun membingungkan: uang receh. Bukan ketiadaannya, yang merupakan masalah lazim di banyak institusi, melainkan kelebihannya. Secara spesifik, koin pecahan Rp 500,- berwarna perak yang menampilkan gambar melati di satu sisi dan, yang lebih penting bagi sebagian orang, seekor monyet bergelantungan dengan tatapan penuh teka-teki di sisi lain. Setiap laci meja siswa, setiap kantong seragam yang kendur, bahkan beberapa kotak bekal yang paling tidak beruntung, kini dipenuhi oleh koin-koin ini. Mereka muncul entah dari mana, seperti jamur di musim hujan atau politisi saat musim kampanye.
+
+Di tengah kekacauan logam ini, duduklah Budi, seorang siswa yang kemampuan akademisnya hanya sedikit di atas rata-rata lumut dinding, tetapi memiliki bakat luar biasa dalam mengamati pola retakan di langit-langit kelas. Baginya, invasi koin ini hanyalah gangguan minor dari kontemplasi arsitekturalnya. Yang lebih terusik adalah wali kelas mereka, Bu Susi. Seorang wanita paruh baya dengan ketenangan yang nyaris patologis dan koleksi kaktus di mejanya yang jumlahnya terus bertambah secara mencurigakan, seolah-olah tanaman berduri itu bermultiplikasi saat tidak ada yang melihat.
+
+Kepala Sekolah, Pak Broto, seorang pria gempal dengan keyakinan teguh bahwa solusi untuk segala permasalahan, mulai dari atap bocor hingga penurunan minat baca, adalah upacara bendera tambahan dan pidato yang lebih panjang dari daftar dosa seorang koruptor kelas kakap, segera mengambil alih komando.
+
+## Investigasi Logam dan Logika Bengkok
+
+Kelebihan likuiditas mendadak ini menimbulkan serangkaian masalah logistik yang tak terduga di lingkungan kelas 3 SD. Laci meja, yang biasanya berfungsi sebagai tempat peristirahatan terakhir bagi penghapus yang tergigit dan rautan pensil tumpul, kini menjadi brankas mini yang tidak diinginkan. Setiap pergerakan siswa diiringi simfoni gemerincing yang membuat pelajaran musik terdengar monoton. Kantin sekolah, yang biasanya berjuang menjual permen rasa buah yang warnanya terlalu cerah untuk dianggap alami, tiba-tiba menghadapi krisis pasokan akut. Semua siswa kini memiliki daya beli setara mogul properti skala mikro.
+
+Pak Broto, dengan semangat seorang detektif film noir yang kelebihan kafein, membentuk "Tim Investigasi Fenomena Koin Berlebih" (TIFKB). Anggotanya? Dirinya sendiri (sebagai ketua, otak, dan motivator), Bu Susi (yang entah bagaimana berhasil tampak bosan sekaligus waspada), dan Pak Jajang, penjaga sekolah legendaris yang kemampuannya untuk tidur dalam posisi duduk menantang hukum fisika dan biologi.
+
+Teori pertama, atau lebih tepatnya, kambing hitam pertama, adalah Doni. Putra seorang pengusaha lokal yang definisinya tentang "uang jajan" bisa membiayai anggaran pertahanan negara kecil, Doni sering membawa mainan baru yang membuat teman-temannya iri. "Pasti dia!" seru Pak Broto dalam rapat TIFKB pertama (yang diadakan di ruang guru sambil menyeruput teh yang rasanya seperti harapan yang pupus). "Ini cara anak orang kaya pamer! Menyebarkan recehan seperti remah roti untuk burung gereja!" Namun, teori ini segera runtuh ketika Doni sendiri ditemukan sedang mengeluh karena tidak bisa menemukan buku gambarnya di bawah tumpukan koin di lacinya.
+
+Teori kedua lebih ambisius dan melibatkan konspirasi industri. "Ini pasti ulah Pabrik Permen Manis Sejahtera!" tuduh Pak Broto, matanya menyipit penuh kecurigaan. "Mereka sengaja membanjiri pasar dengan koin agar anak-anak membeli produk mereka! Taktik pemasaran gerilya yang licik!" Surat protes resmi pun dilayangkan, ditulis dengan gaya bahasa yang formal namun penuh kemarahan terpendam, dan kemungkinan besar berakhir di tempat sampah kantor pos karena alamat yang ditulis Pak Broto lebih mirip teka-teki silang daripada tujuan surat.
+
+Sementara investigasi berputar-putar seperti gasing mabuk, sebuah detail kecil, sepele, dan nyaris tak terlihat, melayang di latar belakang. Bu Susi, di sela-sela mengawasi anak-anak menyalin tulisan dari papan tulis atau saat jam istirahat, sering terlihat asyik dengan setumpuk koin Rp 500,- di mejanya. Bukan menghitung, melainkan memilah. Dengan konsentrasi seorang ahli permata, ia memisahkan koin-koin tertentu. Ketika ditanya Budi suatu kali, jawabannya singkat dan datar, "Monyet tahun 1997. Tatapannya... filosofis." Tak ada yang menganggapnya lebih dari sekadar keeksentrikan guru lainnya. Selain itu, ada peraturan sekolah nomor 117B, ayat 3, sub-ayat c, yang entah siapa penulisnya, mengharuskan siswa membawa "Sumbangan Sukarela Hari Jumat" dalam bentuk koin, tanpa pernah menyebutkan jumlah minimum, maksimum, atau tujuan pastinya. Peraturan ini biasanya diabaikan, kecuali oleh beberapa orang tua yang terlalu patuh.
+
+## Eureka di Bawah Langit-Langit Retak
+
+Investigasi TIFKB menemui jalan buntu yang lebih buntu dari pikiran politisi saat ditanya program kerjanya. Pak Broto mulai putus asa dan mempertimbangkan untuk mengadakan sesi doa bersama atau menyewa dukun sekolah (jika profesi itu ada). Anak-anak, di sisi lain, dengan cepat beradaptasi. Koin-koin itu kini menjadi bahan baku menara, amunisi perang jentik jari, atau sekadar alat pemberat kertas yang sangat tidak efisien.
+
+Di tengah keriuhan yang semakin tidak terkendali, Budi, dalam posisi favoritnya – menatap langit-langit seolah mencari jawaban atas misteri alam semesta di antara retakan plester – secara tidak sengaja menyenggol kotak pensilnya. Isinya, termasuk sejumlah koin ilegal, berhamburan di lantai dengan bunyi yang memekakkan telinga. Saat memunguti artefak belajarnya, matanya menangkap selembar kertas kecil, terlipat rapi di antara serpihan penghapus dan koin bergambar monyet.
+
+Penasaran, Budi membukanya. Tulisan tangan rapi, yang langsung dikenalnya sebagai milik Bu Susi, tertera di sana:
+
+Memo Internal: Distribusi Surplus Dana SSJ Periode Minggu Ke-2  
+Status: Target tercapai (175% dari alokasi tidak jelas).  
+Tindakan: Kelebihan dana (Rp xxx.xxx,- dalam pecahan 500) didistribusikan kembali secara pro-rata ke rekening pemegang aset (laci siswa).  
+Catatan Tambahan: Harap pisahkan koin emisi 1997 (monyet filosofis) untuk koleksi pribadi. Pengembalian dilakukan saat jam olahraga untuk efisiensi.
+
+Seolah ada bola lampu imajiner meledak di atas kepala Budi (yang untungnya tidak menambah retakan di langit-langit), semuanya menjadi jelas. Ini bukan sabotase industrial, bukan pameran kekayaan terselubung, apalagi invasi alien berbentuk koin. Ini adalah puncak gunung es dari birokrasi sekolah dasar yang berjalan dengan logikanya sendiri yang bengkok dan tidak dapat dipahami oleh akal sehat manusia normal.
+
+Bu Susi, dalam efisiensinya yang dingin dan rasionalitasnya yang melenceng, telah menginterpretasikan "Sumbangan Sukarela Hari Jumat" sebagai target pendapatan mingguan yang wajib dipenuhi. Ketika sumbangan minggu itu (kemungkinan besar didongkrak oleh sumbangan jumbo dari orang tua Doni yang salah paham mengira itu untuk biaya piknik ke planet Mars) melampaui target yang entah berapa dan untuk apa, Bu Susi, layaknya seorang manajer keuangan yang patuh pada prosedur, memutuskan untuk "mengembalikan surplus anggaran" kepada "para pemangku kepentingan" – yaitu, siswa-siswi malang kelas 3B. Metode distribusinya? Menyelinap seperti ninja saat anak-anak sedang sibuk berlari-lari di lapangan dan memasukkan koin ke laci mereka satu per satu. Tentu saja, sambil memilah harta karun pribadinya, si monyet filosofis tahun 1997.
+
+## Resolusi Recehan dan Pelajaran Berharga (Mungkin)
+
+Penjelasan Budi kepada Pak Broto berlangsung alot. Kepala Sekolah itu terus menyela dengan teori baru yang melibatkan medan magnet bumi dan pengaruh gerhana bulan parsial. Namun, setelah Budi menunjukkan memo Bu Susi dan menjelaskannya dengan analogi pembagian kue ulang tahun yang terlalu besar, Pak Broto akhirnya mengerti. Ekspresinya bukan marah, melainkan campuran antara lega (karena tidak harus berurusan dengan hantu atau mata-mata pabrik permen) dan kebingungan total.
+
+Bu Susi dipanggil. Dengan ketenangan seorang biksu Zen yang baru saja mencapai pencerahan, ia membenarkan tindakannya. Baginya, itu adalah prosedur logis. Mengembalikan kelebihan dana kepada sumbernya adalah praktik manajemen yang sehat. Ia bahkan sedikit tersinggung ketika Pak Broto menyebut tindakannya "agak aneh". "Efisiensi bukanlah keanehan, Pak," ujarnya datar, sambil merapikan posisi kaktus di mejanya.
+
+Keputusan akhir diambil: koin-koin tersebut harus dikumpulkan kembali. Operasi pengumpulan ini memakan waktu tiga hari, melibatkan seluruh siswa kelas 3B, beberapa guru sukarelawan, dan Pak Jajang (yang lebih banyak tertidur di atas tumpukan karung koin). Dana yang terkumpul, setelah dihitung ulang tiga kali dan menghasilkan tiga angka berbeda, akhirnya dialokasikan untuk membeli proyektor baru yang kemungkinan besar akan menghabiskan sisa masa baktinya di dalam kardus di gudang.
+
+Kelas 3B perlahan kembali normal, meskipun kini setiap siswa melirik curiga setiap kali Bu Susi berjalan di antara deretan meja. Budi kembali pada hobinya menatap langit-langit, kini dengan pemahaman baru yang menyedihkan tentang betapa absurdnya dunia orang dewasa, terutama ketika melibatkan peraturan yang tidak jelas, guru yang terlalu berdedikasi pada interpretasi literal, dan tentu saja, uang receh. Peraturan Sumbangan Sukarela Hari Jumat diamandemen dengan tambahan klausul: "Sumbangan bersifat sukarela. Jika terjadi kelebihan, mohon jangan dikembalikan. Gunakan untuk tujuan mulia lainnya yang akan ditentukan kemudian oleh komite yang belum terbentuk." Dunia pendidikan, setidaknya di SDN Harapan Jaya 07 Pagi, kembali aman dari inflasi recehan. Untuk saat ini.
+
+---
+
+**Illustration:** "An elementary school classroom in chaos. Coins (Rp 500 denomination with monkeys visible) are overflowing from every student's desk drawer. One student is trying to build a tiny coin tower, another looks distressed as coins spill from his lunchbox. In the foreground, a calm female teacher with glasses (Bu Susi) is meticulously sorting coins on her desk next to an unnaturally large collection of cacti. The school principal (Pak Broto) stands in the doorway looking utterly bewildered, holding a crumpled official-looking letter addressed to a candy factory. A single student (Budi) is staring intently at a crack in the ceiling, oblivious to the metallic pandemonium."

@@ -1,0 +1,53 @@
+# Udara Yang Kau Hirup Kini Berlisensi
+
+## Sebuah Memo Pagi dan Sedikit Kekurangan Oksigen Logika
+
+Hari itu dimulai seperti hari-hari lainnya di kantor Komite Regulasi Udara Global (KRUG) Perserikatan Bangsa-Bangsa cabang London Selatan: dengan secangkir teh yang suam-suam kuku dan perasaan samar bahwa dunia mungkin sedikit lebih masuk akal jika dijalankan oleh sekumpulan hamster yang dilatih bermain catur. Barnaby Quill, Analis Data Pernapasan Junior Tingkat Tiga (sebuah jabatan yang terdengar jauh lebih penting daripada kenyataannya, yang sebagian besar melibatkan menatap spreadsheet yang berkedip-kedip), menyesap tehnya dan memeriksa memo pagi.
+
+Memo itu, dicetak di atas kertas berwarna salmon pucat yang menurut peraturan PBB No. 47B ayat 6c hanya boleh digunakan untuk pengumuman kebijakan yang "berpotensi mengubah paradigma respirasi global", mengumumkan implementasi penuh Kebijakan Kuota Hirupan Oksigen (KHO) yang baru. Barnaby tersenyum tipis. Akhirnya! Setelah bertahun-tahun perencanaan, rapat komite yang tak terhitung jumlahnya (beberapa di antaranya bahkan dihadiri oleh orang-orang yang benar-benar terjaga), dan perdebatan sengit mengenai apakah nitrogen harus dihitung sebagai "pengotor" atau "penambah volume atmosfer yang netral secara fiskal", kebijakan revolusioner itu siap diluncurkan.
+
+Intinya sederhana, setidaknya bagi orang-orang seperti Barnaby yang terbiasa membaca dokumen setebal batu bata yang menjelaskan cara mengisi formulir permintaan staples. Setiap warga dunia kini memiliki alokasi harian hirupan oksigen, dihitung menggunakan Algoritma Keseimbangan Atmosfer Personal (AKAP) yang super canggih. Algoritma ini, yang dirahasiakan bahkan dari sebagian besar staf KRUG (konon untuk mencegah "penyalahgunaan oksigen skala industri"), mempertimbangkan faktor-faktor seperti Indeks Massa Tubuh, ketinggian tempat tinggal relatif terhadap permukaan laut rata-rata global (yang nilainya sendiri masih diperdebatkan di sub-komite lain), dan, menurut rumor yang beredar di lorong kantor, frekuensi seseorang menggunakan emoji terong dalam pesan teks. Tujuannya mulia: memastikan distribusi oksigen yang adil dan berkelanjutan bagi semua umat manusia, dan mungkin juga mengurangi jumlah orang yang mendesah terlalu keras saat antre di kantor pos.
+
+## Inhalo-Meter: Sahabat Baru Paru-Paru Anda (atau Bukan)
+
+Tentu saja, kebijakan sehebat ini membutuhkan alat pemantauan yang canggih. Masuklah Inhalo-Meter™ seri 7, sebuah perangkat kecil berwarna krem ​​yang wajib dipasang di dekat lubang hidung setiap individu berusia di atas tiga tahun (batas usia yang juga merupakan hasil kompromi alot antara faksi "bayi juga bernapas" dan "biarkan balita bebas"). Alat ini, menurut brosur resminya, "secara non-invasif dan dengan presisi kuantum" mengukur volume oksigen yang dihirup dan mengirimkan datanya secara nirkabel ke server pusat KRUG setiap lima belas menit.
+
+Barnaby bertugas menganalisis data awal dari distriknya, Wilayah Suburban Tenggara London 12B. Dan di sinilah keanehan mulai muncul, seperti jamur di roti tawar yang terlupakan. Spreadsheet-nya menunjukkan anomali yang membingungkan. Nyonya Higgins, seorang pensiunan berusia 87 tahun yang aktivitas utamanya adalah merajut dan mengomentari gaya rambut presenter berita, secara konsisten melebihi kuota hariannya pada pukul 10 pagi, meskipun ia bersumpah hanya duduk diam sambil menonton acara berkebun. Sebaliknya, Gary "Gaz"Throttlebottom, seorang kurir sepeda yang menempuh jarak setara London-ke-Brighton setiap hari, selalu memiliki surplus oksigen yang signifikan di akhir sifnya.
+
+"Pasti ada glitch pada sensor Nyonya Higgins," gumam Barnaby, sambil membuat catatan di kolom 'Anomali Perangkat Lunak (Untuk Diperbaiki Kapan-kapan)'. "Dan Gaz... mungkin dia menemukan teknik pernapasan efisien yang belum dipatenkan. Atau mungkin dia tidak benar-benar mengayuh sepedanya, hanya meluncur menuruni bukit." Bagi Barnaby, kemungkinan bahwa kebijakan atau alatnya yang bermasalah sama absurdnya dengan ide bahwa angsa bisa bermain trombon. Sistemnya sempurna; penggunanya yang kadang-kadang sedikit... tidak sinkron.
+
+## Pasar Gelap Udara Segar dan Dilema Moral Joki Pernapasan
+
+Namun, anomali data hanyalah puncak gunung es birokrasi. Di dunia nyata, KHO dengan cepat menciptakan ekonomi bawah tanah yang aneh. Muncul pasar gelap "Voucher Hirupan Ekstra" (biasanya ditukar dengan barang-barang penting seperti cokelat atau episode terbaru serial TV yang semua orang tonton). Lebih aneh lagi adalah fenomena "Joki Pernapasan" – individu yang dibayar untuk duduk diam dan bernapas sesedikit mungkin, lalu mentransfer "sisa kuota" mereka (melalui aplikasi pihak ketiga yang jelas ilegal tapi sangat populer) kepada klien yang membutuhkan lebih banyak udara, seperti para eksekutif yang harus banyak bicara dalam rapat atau penyanyi opera amatir.
+
+Barnaby menghabiskan sebagian besar waktunya mencoba melacak transaksi ilegal ini, merasa seperti detektif dalam film noir murahan, hanya saja alih-alih melacak permata curian, dia melacak mililiter oksigen yang tidak dilaporkan. "Ketidakpatuhan ini merusak integritas data!" keluhnya pada monitor komputernya, yang hanya merespons dengan kedipan kursor yang tenang. Dia tidak pernah berhenti untuk bertanya mengapa orang merasa perlu menyewa joki pernapasan; baginya, itu hanyalah pelanggaran peraturan lain yang harus ditindak.
+
+## Dr. Fumbleworth Menjelaskan Segalanya (Semacam)
+
+Dalam upaya mencari pencerahan (atau setidaknya kambing hitam), Barnaby memberanikan diri menemui atasannya, Dr. Penelope Fumbleworth, Kepala Divisi Analisis Respirasi Komparatif dan Studi Atmosfer Eksotis. Dr. Fumbleworth adalah seorang wanita dengan rambut yang tampaknya menentang gravitasi dan kecenderungan menjelaskan konsep sederhana dengan analogi fisika kuantum yang rumit.
+
+"Ah, Quill," sapanya, tanpa mengalihkan pandangan dari diagram tiga dimensi rumit yang menampilkan sesuatu yang tampak seperti persilangan antara paru-paru dan diagram sirkuit. "Anomali data, ya? Sudah kuduga. Itu semua karena fluktuasi stokastik inheren dalam matriks oksigen alveolar, dikombinasikan dengan resonansi harmonik medan magnet Jupiter yang secara kebetulan sejajar dengan siklus pasang surut Sungai Thames bulan ini."
+
+Barnaby mengangguk perlahan, mencoba terlihat paham, meskipun otaknya terasa seperti baru saja diisi dengan puding beras. "Jadi... bukan glitch di Inhalo-Meter?"
+
+"Glitch?" Dr. Fumbleworth tertawa, suara yang mirip kelereng jatuh di atas seng. "Anak muda, tidak ada yang namanya glitch dalam sistem sekompleks ini. Yang ada hanyalah manifestasi tak terduga dari hukum alam yang belum sepenuhnya kita katalogkan. Anggap saja sebagai... umpan balik kosmik. Sekarang, jika Anda permisi, saya harus menyelesaikan perhitungan efek bayangan bulan Phobos pada efisiensi fotosintesis di wilayah Amazon."
+
+Barnaby mundur dari ruangan itu, merasa lebih bingung dari sebelumnya, tetapi juga anehnya lega. Jika seorang doktor dengan gelar sepanjang namanya mengatakan itu bukan glitch, maka pasti bukan glitch. Mungkin Nyonya Higgins memang secara tidak sadar melakukan pernapasan kuantum.
+
+## Kebenaran yang Tersembunyi di Balik Tumpukan Formulir Tiga Rangkap
+
+Beberapa minggu kemudian, saat mencari formulir permintaan cuti tahunan (Formulir PBB 881/C-Sub Bagian Rekreasi Karyawan), Barnaby secara tidak sengaja menjatuhkan tumpukan map berdebu dari rak paling atas. Salah satu map, bertanda "PROYEK CHIMERA – SANGAT RAHASIA (Buang Setelah Dibaca, Lalu Bakar Abunya, Lalu Buang Abu Abunya)", terbuka di lantai.
+
+Rasa ingin tahu (sesuatu yang biasanya dia tekan demi menjaga tekanan darahnya tetap stabil) menguasainya. Dia memungut selembar kertas – sebuah memo internal dari lima tahun lalu, dari departemen yang bahkan belum pernah dia dengar: Departemen Studi Kebosanan Lanjutan dan Eksperimen Sosial Skala Makro.
+
+Memo itu, dengan bahasa birokrasi yang dingin dan efisien, menguraikan tujuan sebenarnya dari "Proyek Chimera", yang kemudian berganti nama menjadi Kebijakan Kuota Hirupan Oksigen. Itu sama sekali bukan tentang menyelamatkan planet atau mendistribusikan udara secara adil. Itu adalah eksperimen sosial raksasa. Tujuannya: untuk menguji batas toleransi manusia terhadap peraturan yang semakin absurd dan tidak logis yang diberlakukan oleh otoritas pusat. Inhalo-Meter dirancang sengaja untuk menghasilkan data yang sebagian besar acak, hanya untuk melihat bagaimana individu, pasar, dan pemerintah bereaksi terhadap kekacauan yang dihasilkan. Algoritma AKAP yang rumit? Omong kosong belaka, dibuat untuk menambah lapisan legitimasi palsu. Oksigen tidak pernah menjadi masalah; yang jadi masalah adalah seberapa banyak omong kosong yang bisa diterima orang sebelum mereka benar-benar kehilangan akal sehatnya.
+
+Barnaby duduk di lantai, dikelilingi oleh kertas-kertas yang mengungkapkan kegilaan sistematis tempat dia bekerja. Seluruh karirnya, kebanggaannya pada pekerjaannya, keyakinannya pada logika KRUG, semuanya runtuh seperti rumah kartu yang dibangun di atas mesin cuci yang sedang berputar. Dia adalah roda penggerak kecil dalam lelucon kosmik raksasa.
+
+Untuk sesaat, dia mempertimbangkan untuk menjadi whistleblower. Membocorkan memo itu ke pers. Menjadi pahlawan rakyat. Tapi kemudian dia memikirkan cicilan rumahnya, koleksi perangko antiknya, dan kenyamanan relatif dari pekerjaan yang, meskipun absurd, setidaknya memberinya akses ke teh suam-suam kuku gratis.
+
+Dengan desahan pelan (yang untungnya tidak terdeteksi oleh Inhalo-Meter yang mungkin sedang offline untuk "pemeliharaan terjadwal"), Barnaby dengan hati-hati mengumpulkan kertas-kertas itu, memasukkannya kembali ke dalam map, dan meletakkannya kembali di rak paling atas, di belakang ensiklopedia tentang jamur lendir Bolivia. Dia mengambil Formulir 881/C, kembali ke mejanya, dan mulai menulis laporan baru: "Proposal Peningkatan Akurasi Inhalo-Meter Melalui Integrasi Algoritma Pembacaan Medan Bio-Energetik Lokal (Versi Beta)". Dunia mungkin gila, tapi setidaknya laporannya akan rapi.
+
+---
+
+**Illustration:** "A frantic-looking office worker in a slightly-too-small suit, Barnaby Quill, sitting amidst overflowing filing cabinets labeled 'Oxygen Quotas' and 'Breathing Infractions'. He's nervously looking at a ridiculously complex chart projected on the wall showing Jupiter influencing a teacup, while holding a memo stamped 'TOP SECRET JOKE'. Outside the window, people are comically trying to avoid breathing too much, some wearing snorkels indoors, while another person dressed as a 'Breathing Jockey' naps peacefully on a park bench. The overall style should be reminiscent of quirky, detailed cartoons with a touch of bureaucratic absurdity."

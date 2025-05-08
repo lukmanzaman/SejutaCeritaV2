@@ -1,0 +1,43 @@
+# Dekrit Penyembahan Barang Sia-sia
+
+## Sebuah Pengumuman yang Mengguncang Fondasi Kewarasan
+
+Hari itu dimulai seperti hari Selasa lainnya di kota metropolis yang lebih terkenal karena kemacetan sporadisnya daripada inovasi birokrasinya. Matahari bersinar dengan intensitas yang membuat aspal terlihat seperti akan meleleh menjadi genangan hitam lengket, dan para komuter terjebak dalam simfoni klakson yang harmonis secara tidak sengaja. Lalu, datanglah pengumuman itu. Bukan melalui siaran pers megah atau dekrit yang dibacakan dari balkon istana, melainkan melalui notifikasi push aplikasi layanan publik resmi yang biasanya hanya memberitahu tentang jadwal pemadaman listrik bergilir atau diskon pajak bumi dan bangunan.
+
+Bunyinya, kurang lebih, seperti ini: "PERATURAN PEMERINTAH NOMOR 42-BIS-REVISI-VII/2024: Dalam rangka meningkatkan Apresiasi Nasional terhadap Kreativitas Manufaktur dan Memperkuat Ketahanan Mental Kolektif Melalui Penerimaan Absurditas Kehidupan Modern, seluruh warga negara DIWAJIBKAN untuk memilih dan melakukan ritual pemujaan mingguan terhadap satu (1) buah Barang Paling Tidak Berguna yang dibeli secara daring."
+
+Tentu saja, reaksi pertama mayoritas penduduk adalah mengabaikannya sebagai hoax atau, kemungkinan besar, kesalahan ketik yang monumental dari seorang intern magang yang terlalu banyak mengonsumsi kopi instan dan kurang tidur. Namun, ketika stasiun televisi nasional menayangkan wawancara dengan seorang pejabat berkumis lebat dari "Direktorat Jenderal Optimalisasi Sumber Daya Tak Berwujud dan Kebahagiaan Sporadis" (sebuah direktorat yang keberadaannya baru disadari oleh 99.8% populasi hari itu), keraguan mulai memudar, digantikan oleh kebingungan kolektif yang masif.
+
+Pejabat itu, Bapak Drs. Raden Mas Ignatius Prawirodiningrat (atau "Pak Ig" bagi mereka yang berani mempersingkat nama aristokratiknya), menjelaskan dengan nada datar namun penuh keyakinan bahwa aturan ini adalah "terobosan fundamental dalam paradigma pembangunan karakter bangsa." Ketika ditanya apa definisi "barang paling tidak berguna", Pak Ig hanya tersenyum samar, menyesap air mineral dari gelas kristal (yang ironisnya cukup berguna), dan menjawab, "Itulah bagian dari proses penemuan jati diri kolektif kita. Parameter ketidakbergunaan bersifat subjektif namun terukur secara spiritual."
+
+## Perburuan Suci di Rimba Daring
+
+Dalam sekejap, lanskap e-commerce nasional berubah drastis. Produk-produk yang sebelumnya mendekam di halaman ke-57 hasil pencarian, seperti "cetakan es batu bentuk kumis Firaun", "sarung tangan untuk memegang satu buah anggur", atau "alarm penanda waktu untuk mengedipkan mata", mendadak menjadi trending. Harga-harga melonjak. Diskusi di forum-forum online yang tadinya membahas politik atau resep rendang, kini dipenuhi perdebatan sengit tentang tingkat ketidakbergunaan relatif antara "sisir untuk hamster botak" dan "penyangga ponsel untuk dipasang di dahi kucing".
+
+Salah satu warga yang paling bersemangat menyambut dekrit ini adalah Bambang Sutisna, seorang akuntan paruh baya yang hidupnya selama ini diatur oleh logika dan angka. Bagi Bambang, aturan ini adalah kesempatan emas untuk keluar dari rutinitas debit-kredit yang monoton. Setelah berhari-hari melakukan riset mendalam (dengan spreadsheet perbandingan fitur dan tingkat ketidakbergunaan, tentu saja), Bambang akhirnya menetapkan pilihannya: sebuah "pemisah kuning telur otomatis berbentuk babi merah muda yang bisa bersiul lagu 'Nenek Moyangku Seorang Pelaut' jika baterainya tidak habis". Ia membelinya seharga tiga kali lipat gaji bulanannya dari sebuah toko online bernama "Gudang Absurditas Universal".
+
+Sementara itu, Dr. Clarissa Widyadhana, seorang akademisi yang sebelumnya spesialisasi dalam "Studi Kritis Meme Kucing di Era Post-Truth", mendadak menjadi selebriti. Ia diundang ke berbagai acara talkshow untuk memberikan pencerahan tentang makna filosofis di balik pemujaan barang tak berguna. "Ini," jelasnya dengan kacamata melorot di hidung, "adalah bentuk zen modern. Dengan memuja ketidakbergunaan, kita mengakui kesia-siaan inheren dalam eksistensi materialistik, sehingga mencapai pencerahan... atau setidaknya, diskon pajak." Penjelasannya seringkali diikuti keheningan canggung dari pembawa acara.
+
+## Eskalasi Absurditas dan Bisikan di Balik Layar
+
+Keadaan menjadi semakin aneh. Pemerintah mengeluarkan "Panduan Teknis Pelaksanaan Ritual Pemujaan Barang Tak Berguna Vol. 1", setebal 300 halaman, yang isinya lebih membingungkan daripada membantu. Panduan tersebut mencakup diagram alir yang rumit tentang posisi duduk yang benar saat memuja (menghadap Barat Laut jika barangnya terbuat dari plastik, Tenggara jika mengandung unsur logam), serta daftar lagu-lagu instrumental yang direkomendasikan (kebanyakan komposisi minimalis yang terdengar seperti suara AC rusak).
+
+Muncul pasar gelap untuk barang-barang yang "kurang berguna tapi artistik", karena barang "paling tidak berguna" sudah menjadi terlalu mainstream dan mahal. Ada juga laporan tentang kelompok-kelompok sempalan yang memuja "barang yang hampir berguna tapi gagal total", seperti "payung dengan lubang di tengah" atau "sepatu roda dengan roda berbentuk kubus".
+
+Saya sendiri, sebagai narator yang kebetulan bekerja paruh waktu di bagian arsip fotokopi Direktorat Jenderal Optimalisasi Sumber Daya Tak Berwujud (pekerjaan yang definisinya sendiri sudah mendekati ketidakbergunaan), mendengar desas-desus. Seorang kolega yang suka berbisik di dekat mesin dispenser air galon (mesin yang seringkali lebih banyak mengeluarkan angin daripada air) mengatakan bahwa seluruh aturan ini adalah hasil dari taruhan iseng antara dua pejabat tinggi saat rapat anggaran yang membosankan. Yang lain berspekulasi ini adalah skema pengalihan isu dari kenaikan harga cabai keriting yang meroket. Ada juga teori konspirasi yang melibatkan alien kadal yang menyamar dan ingin mempelajari psikologi manusia melalui observasi perilaku irasional. Saya pribadi lebih condong pada teori kesalahan ketik monumental yang sudah terlanjur disahkan karena tidak ada yang berani mengakui kekeliruan pada Pak Ig.
+
+## Klimaks yang Antiklimaks
+
+Ritual pemujaan mingguan menjadi pemandangan biasa. Di taman-taman kota, orang-orang terlihat duduk bersila di depan barang-barang aneh, menggumamkan mantra yang diambil dari lirik lagu pop lawas atau buku manual microwave. Bambang Sutisna, misalnya, setiap Minggu pagi, dengan khidmat meletakkan pemisah kuning telur babinya di atas altar kecil yang terbuat dari tumpukan struk belanja, lalu menyanyikan lagu "Nenek Moyangku Seorang Pelaut" dengan nada sumbang sambil mencoba memisahkan kuning telur dari putihnya (yang selalu gagal karena baterai babinya memang sudah habis sejak hari pertama).
+
+Lalu, suatu Selasa pagi, tanpa peringatan apa pun, notifikasi push baru muncul: "PEMBERITAHUAN: Peraturan Pemerintah Nomor 42-BIS-REVISI-VII/2024 dinyatakan TIDAK BERLAKU EFEKTIF SEJAK TANGGAL PEMBERITAHUAN INI. Terima kasih atas partisipasinya. Harap kembali ke aktivitas normal."
+
+Tidak ada penjelasan. Tidak ada permintaan maaf. Pak Ig menghilang dari peredaran, kabarnya mengambil cuti panjang untuk "retret spiritual mencari makna kegunaan". Dr. Clarissa kembali menulis disertasi tentang meme kucing. Harga "sisir hamster botak" anjlok.
+
+Kota kembali normal, atau senormal mungkin bagi kota yang baru saja melewati fase absurditas kolektif. Namun, sesuatu telah berubah. Orang-orang kini saling memandang dengan sedikit rasa curiga, seolah bertanya-tanya barang tak berguna apa yang mungkin masih disembunyikan tetangga mereka di bawah tempat tidur.
+
+Dan Bambang Sutisna? Ia tetap melakukan ritual mingguannya. Bukan karena aturan, tapi karena, seperti yang ia katakan pada saya sambil mengelap pemisah kuning telur babinya yang berdebu, "Entah kenapa, ini membuat Senin pagi terasa sedikit... lebih bisa ditoleransi." Mungkin, pada akhirnya, itulah satu-satunya kegunaan dari semua ketidakbergunaan ini. Atau mungkin juga tidak. Siapa yang tahu? Yang jelas, tagihan kartu kredit saya untuk membeli "pembuka botol bertenaga surya yang hanya berfungsi di malam hari" masih harus dibayar.
+
+---
+
+**Illustration:** "A chaotic, brightly lit online marketplace homepage overflowing with absurdly useless items: a solar-powered flashlight that only works in the dark, a teapot made of sponges, square roller skate wheels, gloves for holding single grapes, a hamster comb for bald hamsters. Tiny, bewildered human figures are frantically clicking 'Add to Cart'. The overall style should be whimsical, slightly surreal, and reminiscent of a crowded 'Where's Waldo?' scene, emphasizing digital consumerist absurdity."

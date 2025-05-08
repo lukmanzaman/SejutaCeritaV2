@@ -1,0 +1,37 @@
+# Gedung Sumber Waras Nan Ironis
+
+## Departemen Kearsipan dan Misteri Mesin Fotokopi
+
+Gedung Perkantoran Sumber Waras Sejahtera adalah sebuah monumen beton yang didedikasikan untuk inefisiensi birokrasi. Di dalamnya, labirin koridor berwarna krem pucat berkelok-kelok tanpa tujuan yang jelas, menghubungkan departemen-departemen yang namanya terdengar penting namun fungsinya tetap menjadi misteri bahkan bagi pegawainya sendiri. Salah satu episentrum kebingungan kronis ini adalah Departemen Kearsipan Dokumen Penting (Tapi Entah Untuk Apa), sebuah ruangan luas yang dipenuhi rak-rak logam menjulang berisi map-map yang kemungkinan besar tidak pernah dibuka sejak zaman Pencerahan Eropa.
+
+Masalah utama departemen ini, selain pertanyaan fundamental mengenai keberadaannya, adalah Mesin Fotokopi Model XJ-7 "OmniCopy" yang legendaris. Legendaris bukan karena kemampuannya menyalin dokumen, melainkan karena kemampuannya yang luar biasa untuk tidak berfungsi dengan cara-cara yang spektakuler dan kreatif. Mesin ini bisa macet hanya karena melihat kertas mendekat, mencetak halaman kosong dengan tinta hitam pekat, atau kadang-kadang, mengeluarkan suara mendengung aneh yang mirip paus terdampar sebelum akhirnya mati suri selama tiga hari kerja.
+
+Pak Broto, kepala departemen yang rambutnya menipis seiring dengan kesabarannya terhadap XJ-7, telah mencoba segalanya. Ia memanggil teknisi (yang hanya menggelengkan kepala dan menggumamkan sesuatu tentang "arus balik kuantum"), mengadakan ritual pengusiran roh mesin (atas saran Bu Wati dari bagian Keuangan Spiritual), bahkan mencoba berbicara lembut pada mesin tersebut (yang hanya menghasilkan bunyi kreeek yang lebih keras). Kegagalan XJ-7 telah menjadi sumber stres kolektif, menunda pengarsipan dokumen-dokumen yang (secara teoretis) penting, dan menyebabkan antrean panjang pegawai yang frustrasi membawa setumpuk kertas seolah-olah sedang mengantre sembako di akhir zaman.
+
+## Munculnya Sang Juru Selamat Pedas
+
+Di tengah keputusasaan inilah muncul sosok tak terduga: Parjo, seorang petugas kebersihan junior yang baru dipindahkan dari divisi sanitasi luar angkasa (divisi yang dibubarkan karena anggarannya dialihkan untuk membeli kalender dinding bergambar kucing lucu untuk seluruh gedung). Parjo adalah pria pendiam yang sebagian besar waktunya dihabiskan untuk menyapu debu-debu eksistensial di sudut-sudut ruangan dan mengonsumsi bekal makan siangnya dengan khidmat.
+
+Bekal makan siang Parjo selalu sama: nasi putih dengan lauk sederhana, ditemani sebotol kecil sambal berwarna merah menyala yang baunya bisa membuat bulu hidung keriting dari jarak lima meter. Sambal ini, racikan pribadi ibunya di kampung yang resepnya dijaga lebih ketat daripada kode nuklir, adalah sumber kebahagiaan sederhana Parjo di tengah monotonnya pekerjaan. Ia biasa makan di meja kecil di sudut ruang arsip, tak jauh dari singgasana Mesin Fotokopi XJ-7 yang terkutuk.
+
+Pada suatu Selasa pagi yang kelabu, ketika XJ-7 memutuskan untuk melakukan protes diam dengan menolak menyala sama sekali, Pak Broto hampir saja melempar stapler ke arah mesin tersebut. Antrean sudah mengular sampai ke pintu, dan udara dipenuhi gerutuan tertahan. Tepat pada saat puncak krisis itulah, Parjo membuka bekalnya. Aroma sambal ibunya yang menusuk—campuran cabai rawit pilihan, terasi bakar, dan kemungkinan kecil bahan bakar roket—mulai menyebar perlahan di ruangan.
+
+Beberapa pegawai mengernyitkan hidung. Pak Broto, yang indra penciumannya sudah kebal karena bertahun-tahun menghirup bau kertas tua, tidak terlalu memperhatikan. Parjo menyantap makanannya dengan tenang. Beberapa menit kemudian, sesuatu yang ajaib terjadi. Tanpa disentuh siapa pun, lampu indikator XJ-7 berkedip hijau. Mesin itu mengeluarkan bunyi bip ceria, seolah baru bangun dari tidur panjang yang nyenyak.
+
+Seorang pegawai pemberani mencoba memasukkan kertas. Swush! Clack! Kertas itu tersalin dengan sempurna. Satu lagi. Berhasil. Satu bundel penuh. Mesin itu bekerja tanpa cela, lebih lancar dari yang pernah mereka saksikan. Semua orang terperangah. Pak Broto menatap mesin itu, lalu ke arah Parjo yang masih asyik dengan sambalnya, lalu kembali ke mesin. Ia menganggapnya kebetulan kosmik belaka.
+
+## Teori Konspirasi dan Solusi Tak Sengaja
+
+Namun, "kebetulan" itu terus berulang. Setiap kali XJ-7 mulai bertingkah—entah itu menolak kertas, mencetak hieroglif Mesir kuno, atau sekadar mogok kerja—masalahnya seolah menguap begitu saja sekitar waktu makan siang Parjo. Pak Broto mulai curiga. Ia bukanlah orang yang percaya takhayul (kecuali jika menyangkut angka sial dan kucing hitam yang menyeberang jalan sambil membawa cermin pecah), tetapi polanya terlalu jelas untuk diabaikan.
+
+Ia mulai melakukan observasi rahasia. Ia mencatat waktu kerusakan mesin dan waktu Parjo membuka botol sambal keramatnya. Korelasinya seratus persen. Ia bahkan mencoba meminta Parjo makan lebih awal suatu hari ketika mesin itu macet parah. Benar saja, lima menit setelah aroma pedas menyengat memenuhi udara, XJ-7 kembali berfungsi normal.
+
+Pak Broto mengembangkan sebuah teori yang begitu absurd sehingga ia sendiri hampir tidak mempercayainya: entah bagaimana, uap atau partikel mikroskopis dari sambal super pedas Parjo memiliki efek ajaib pada komponen internal XJ-7 yang rewel. Mungkin capsaicin-nya melumasi roda gigi yang macet? Atau panasnya mengatur ulang sirkuit yang korslet? Atau mungkin, mesin itu hanya takut pada sambal tersebut?
+
+Ia tidak berani mengutarakan teorinya kepada siapa pun, takut dianggap gila atau lebih buruk lagi, harus mengisi formulir laporan kejadian aneh rangkap tujuh. Sebaliknya, ia mengambil tindakan eksekutif yang pragmatis. Ia mempromosikan Parjo menjadi "Spesialis Konservasi Atmosfer Ruang Arsip", memberinya meja permanen tepat di sebelah XJ-7, dengan satu tugas utama: memastikan ia selalu makan siang tepat waktu di mejanya, dengan sambal andalannya.
+
+Sejak saat itu, Departemen Kearsipan Dokumen Penting (Tapi Entah Untuk Apa) menjadi departemen yang paling efisien di Gedung Sumber Waras Sejahtera, setidaknya dalam hal fotokopi. Mesin XJ-7 bekerja tanpa henti, didorong oleh kekuatan misterius sambal pedas. Para pegawai lain dari departemen berbeda mulai berdatangan, bukan hanya untuk fotokopi, tetapi juga untuk merasakan "aura positif" di sekitar mesin yang kini legendaris karena keandalannya. Mereka tidak tahu bahwa keandalan itu berbau terasi dan cabai rawit. Parjo, sang pahlawan tanpa tanda jasa, terus menikmati makan siangnya, tidak menyadari bahwa botol sambal kecilnya telah menyelamatkan departemen dari jurang kekacauan birokrasi—satu suapan pedas pada satu waktu. Dan Pak Broto? Ia mulai mempertimbangkan untuk membudidayakan cabai di pot bunga jendela kantornya. Untuk jaga-jaga.
+
+---
+
+**Illustration:** "A chaotic office scene in washed-out beige tones. In the center, a massive, outdated photocopier (Model XJ-7 OmniCopy) is glowing faintly with a healthy green light. Next to it, a humble janitor character, Parjo, is peacefully eating rice from a lunchbox, a small bottle of incredibly vibrant red chili sauce open beside him, releasing visible, almost cartoonish spicy fumes that subtly drift towards the photocopier's vents. Around them, bewildered office workers in slightly rumpled attire stare in disbelief at the functioning machine, while the balding department head, Pak Broto, secretly takes notes in a small notepad, looking conspiratorial."

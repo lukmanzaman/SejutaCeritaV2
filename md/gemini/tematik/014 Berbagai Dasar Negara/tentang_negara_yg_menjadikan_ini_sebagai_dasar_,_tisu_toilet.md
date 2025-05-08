@@ -1,0 +1,45 @@
+# Republik Gulungan Agung
+
+## Asal Muasal yang Agak Lembap
+
+Di peta dunia yang sudah penuh sesak dengan negara-negara yang membanggakan bendera, lagu kebangsaan, dan sejarah berdarah-darah, terselip sebuah anomali geografis yang dikenal sebagai Republik Gulungan Agung, atau Resiga. Negara ini tidak didirikan di atas pertumpahan darah, deklarasi kemerdekaan yang heroik, atau bahkan penemuan sumber daya alam yang melimpah. Tidak, Resiga lahir dari sebuah kesalahpahaman kolosal yang melibatkan seorang kurir antar-benua yang mengantuk, sebuah peti kemas berisi prototipe tisu toilet ultra-lembut, dan seorang Bapak Bangsa yang kebetulan sedang mengalami krisis pencernaan parah saat dokumen penting negara seharusnya tiba.
+
+Legenda (yang kini tertulis dalam Konstitusi Serat Halus pasal 1 ayat 1) menyebutkan bahwa Bapak Bangsa Agung, Purnomo Lembut Sentosa, sedang duduk termenung di singgasana daruratnya (sebuah kursi kayu reyot di gudang pelabuhan) menantikan dokumen perjanjian dagang vital. Kurir yang kelelahan, setelah perjalanan 72 jam non-stop melintasi tiga samudra dan satu insiden kecil dengan burung camar pencuri paspor, salah menyerahkan peti kemas berisi gulungan-gulungan putih lembut alih-alih map berisi kertas perjanjian. Purnomo, dalam kondisi perut yang kurang kondusif dan mata yang agak kabur, membuka peti itu. Cahaya mentari pagi menyinari gulungan-gulungan itu, menciptakan aura surgawi. Dalam deliriumnya, Purnomo menganggap gulungan itu adalah pertanda ilahi, sebuah mandat suci untuk membangun peradaban baru yang didasarkan pada... kelembutan, daya serap, dan perforasi yang rapi. Dokumen perjanjian dagang yang asli, konon, berakhir sebagai pembungkus ikan di pasar lokal beberapa hari kemudian, memicu krisis diplomatik minor yang segera dilupakan orang karena sibuk mengagumi gulungan suci pendiri negara.
+
+## Birokrasi Pergulungan
+
+Sejak saat itu, kehidupan di Resiga berputar mengelilingi prinsip-prinsip fundamental pergulungan. Pemerintahnya memiliki struktur yang unik. Ada Kementerian Kelembutan Primer yang bertugas memastikan standar minimal kehalusan serat pada setiap produk nasional. Ada Direktorat Jenderal Perforasi Presisi yang mengawasi agar setiap lembar mudah disobek tanpa menyebabkan keruwetan struktural. Dan tentu saja, Departemen Urusan Lapis Ganda (dan Ganjil), sebuah badan yang terus-menerus terlibat dalam perdebatan sengit mengenai superioritas jumlah lapisan – sebuah isu yang telah memecah belah bangsa selama beberapa generasi.
+
+Rapat kabinet sering kali diwarnai adu argumen tentang apakah tekstur timbul (embossed) merupakan kemewahan yang tidak perlu atau justru hak asasi warga negara. Undang-undang baru secara rutin disahkan untuk mengatur hal-hal seperti "Indeks Kekuatan Tarik Basah Minimum" dan "Prosedur Standar Penggulungan Ulang Darurat". Ekonomi negara ini, tentu saja, sangat bergantung pada industri pulp dan kertas, dengan Bursa Efek Resiga menampilkan ticker yang melacak harga komoditas seperti "Serat Virgin Grade A" dan "Kontrak Berjangka Gulungan Jumbo".
+
+Warga negara Resiga menganggap tisu toilet bukan sekadar alat kebersihan, melainkan simbol status, identitas nasional, dan bahkan ekspresi spiritual. Di rumah-rumah, gulungan dipajang di tempat-tempat terhormat. Anak-anak diajari seni melipat tisu menjadi bentuk-bentuk rumit (Origami Gulung) sejak usia dini. Festival tahunan terbesar adalah "Hari Pembukaan Gulungan Pertama", di mana gulungan raksasa seremonial diarak keliling ibu kota sebelum disobek lembar pertamanya oleh Presiden (dengan teknik sobekan yang telah dilatih berbulan-bulan).
+
+## Krisis Serat Nasional
+
+Semuanya berjalan relatif lancar (atau setidaknya, selembut mungkin) hingga suatu hari yang naas, yang kemudian dikenal sebagai "Selasa Sobek". Negara dilanda kepanikan massal. Desas-desus menyebar lebih cepat dari noda kopi di kemeja putih: pasokan tisu toilet nasional menipis secara drastis. Rak-rak di supermarket yang biasanya penuh dengan gulungan berbagai merek dan ketebalan, kini melompong seperti janji politisi setelah pemilu.
+
+Pemerintah segera membentuk Satuan Tugas Krisis Pergulungan (Satgas Krisgul). Juru bicara pemerintah, seorang pria berkumis tebal bernama Basuki Robek Halus, tampil di televisi nasional dengan wajah tegang. "Warga Resiga yang terkasih," ujarnya, suaranya bergetar sedikit, "kami memahami kekhawatiran Anda. Kami sedang menyelidiki penyebab kelangkaan ini. Ada indikasi sabotase dari pihak luar yang iri dengan standar kebersihan superior kita." Ini adalah **Umpan Palsu** klasik ala pemerintah Resiga; menyalahkan pihak luar selalu lebih mudah daripada mengakui bahwa sistem logistik internal mereka serumit instruksi perakitan perabot Swedia.
+
+Di tengah kekacauan, **perspektif berbeda** muncul. Ibu Ratna, seorang pensiunan guru, mengeluh di pasar, "Bagaimana saya bisa membuat hiasan bunga tisu untuk pesta teh cucu saya jika tidak ada bahan bakunya?" Sementara itu, di sudut gelap sebuah gang, seorang pria licin bernama Jono "Tiga Lapis" menawarkan gulungan selundupan berkualitas rendah dengan harga selangit. "Barang langka, bos. Asli impor gelap dari negeri seberang yang tidak mengenal perforasi," bisiknya. Di dalam gedung Kementerian Kehalusan Primer, seorang analis data junior bernama Ardi Kertas Tipis menatap layar komputernya dengan ngeri. Data menunjukkan bukan sabotase, melainkan kesalahan fatal dalam algoritma prediksi permintaan yang baru diterapkan – algoritma itu secara keliru menganggap bahwa populasi Resiga tiba-tiba beralih menggunakan metode pembersihan alternatif yang melibatkan daun talas.
+
+## Penemuan yang Merobek Kenyataan
+
+Ardi, seorang pemuda canggung yang lebih nyaman berbicara dengan spreadsheet daripada manusia, merasa ada yang lebih aneh dari sekadar algoritma yang ngaco. Didorong oleh rasa ingin tahu (dan ketakutan akan dipecat), ia mulai menggali arsip digital kementerian pada malam hari. Dengan menggunakan kata kunci seperti "Purnomo", "kurir", "gudang", dan "perut mules", ia secara tidak sengaja menemukan sebuah file terenkripsi yang sangat tua, tersembunyi di balik folder berjudul "Resep Sambal Rahasia Nenek Menteri".
+
+Setelah berjam-jam mencoba berbagai kombinasi kata sandi (termasuk "gulung123" dan "lembutbanget"), ia akhirnya berhasil membukanya dengan kata sandi "sambalterasi". Isinya bukanlah resep sambal, melainkan pindaian dokumen kusam dan berbau ikan – dokumen perjanjian dagang asli yang seharusnya diterima Purnomo Lembut Sentosa puluhan tahun lalu. Tak ada satu kata pun tentang tisu toilet, kelembutan, atau perforasi. Yang ada hanyalah pasal-pasal membosankan tentang tarif impor ikan teri dan kuota ekspor rotan. Di bagian bawah, ada catatan tulisan tangan Purnomo: "Perut masih sakit. Butuh kertas lembut. Mana kurirnya?"
+
+Ardi terpaku. Seluruh fondasi negara, sejarah yang diajarkan di sekolah, lagu kebangsaan yang syairnya memuji daya serap – semuanya didasarkan pada sakit perut dan salah kirim paket. Kebenaran ini begitu absurd, begitu... tidak higienis. Haruskah ia mengungkapkannya? Akankah negara runtuh jika mitos pendiriannya terkoyak?
+
+## Resolusi yang Digulung Rapi
+
+Ardi memutuskan untuk bertindak. Dengan gemetar, ia mengirim email anonim berisi dokumen itu ke semua stasiun TV besar dan kantor berita. Resiga gempar. Ada demonstrasi kecil, beberapa editorial pedas, dan talk show yang membahas "Kebenaran di Balik Gulungan".
+
+Namun, yang terjadi selanjutnya sungguh di luar dugaan. Alih-alih krisis identitas nasional, rakyat Resiga justru... menerima kenyataan itu dengan mengangkat bahu kolektif. Ternyata, setelah puluhan tahun hidup dalam budaya pergulungan, mereka sudah terlalu nyaman. Seorang kolumnis terkenal menulis, "Jadi, negara kita didirikan karena salah paham dan sakit perut? Justru itu membuatnya semakin Resiga! Kita adalah bangsa yang mampu menciptakan makna dari hal paling biasa sekalipun, bahkan selembar tisu toilet!"
+
+Pemerintah dengan cepat memanfaatkan sentimen ini. Mereka merevisi narasi sejarah, menyebutnya sebagai "Keajaiban Kesalahpahaman Ilahi". Purnomo Lembut Sentosa kini dipuja bukan hanya sebagai Bapak Bangsa, tetapi juga sebagai "Visioner Perut Sensitif". Krisis kelangkaan tisu toilet segera teratasi (ternyata algoritma itu memang salah, dan beberapa truk pengangkut hanya salah belok ke negara tetangga).
+
+Pada akhirnya, Resiga tetaplah Resiga. Negara yang bangga dengan tisu toiletnya, meskipun kini mereka tahu alasannya sedikit konyol. Ardi Kertas Tipis tidak dipecat; ia malah dipromosikan menjadi Kepala Divisi Manajemen Kesalahpahaman Strategis. Dan kehidupan terus bergulir, selembar demi selembar, dengan kelembutan dan daya serap yang terjamin oleh konstitusi.
+
+---
+
+**Illustration:** "A slightly panicked government official in a suit, wearing a toilet paper roll like a crown, standing behind a podium addressing a crowd of citizens who are holding up empty toilet paper tubes like protest signs. The scene is chaotic but comical, with a national flag featuring a stylized toilet roll waving in the background."

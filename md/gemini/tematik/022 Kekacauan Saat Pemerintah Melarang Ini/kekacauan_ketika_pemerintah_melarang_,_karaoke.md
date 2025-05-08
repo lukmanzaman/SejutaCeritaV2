@@ -1,0 +1,57 @@
+# Getaran Sumbang Merdu Bangsa
+
+## Dekrit Senyap yang Memekakkan Telinga
+
+Kota Metropolisonix, sebuah aglomerasi urban yang lebih dikenal karena koleksi lubang jalannya yang mengalahkan kawah Bulan daripada pencapaian budayanya, memiliki satu detak jantung yang konstan: karaoke. Bukan sembarang karaoke, tapi jenis karaoke yang merakyat, hingar-bingar, dan sering kali melibatkan mikrofon yang kualitasnya hanya sedikit di atas kaleng bekas yang diikat tali. Setiap malam, dari bilik-bilik remang beraroma disinfektan murah hingga ruang tamu yang disulap jadi panggung dadakan, warga Metropolisonix meluapkan emosi mereka melalui lagu-lagu pop lawas dan dangdut koplo dengan tingkat akurasi nada yang bervariasi liar. Karaoke adalah pelumas sosial, katarsis komunal, dan satu-satunya alasan mengapa angka penjualan obat sakit kepala tidak meroket lebih tinggi lagi.
+
+Hingga suatu Selasa pagi yang cerah dan sama sekali tidak mencurigakan, pemerintah kota, melalui entitas birokrasi yang terdengar penting namun fungsinya ambigu, Biro Urusan Nada Sumbang (BUNS), mengeluarkan Dekrit Nomor 42-Bis/BUNS/III/Thn.Berjalan. Isinya, jika disarikan dari jargon birokrasi setebal lima halaman yang dicetak bolak-balik di atas kertas daur ulang berkualitas rendah, adalah: karaoke dilarang. Total. Mutlak. Segala bentuk aktivitas menyanyi terpandu musik minus-one, baik komersial maupun domestik, dianggap sebagai tindakan subversif terhadap "Optimalisasi Harmoni Publik dan Reduksi Desibel Tak Terstruktur".
+
+Kepala BUNS, seorang pria bernama Supratman Kertaslipat, yang namanya terdengar seperti gabungan antara pahlawan nasional dan alat tulis kantor, tampil di televisi lokal dengan ekspresi datar yang hanya bisa dicapai setelah bertahun-tahun mengurus formulir rangkap tujuh. "Ini demi kebaikan kita bersama," ujarnya, sambil sesekali merapikan tumpukan kertas di mejanya yang tampaknya tidak berhubungan dengan topik pembicaraan. "Ketidakselarasan vokal kolektif telah mencapai ambang batas yang mengkhawatirkan. Kita perlu... menata ulang lanskap sonik kota."
+
+Warga Metropolisonix awalnya bereaksi dengan kebingungan kolektif yang sunyi. Larangan karaoke? Itu sama absurdnya dengan melarang orang mengedip atau mengeluh tentang cuaca. Tapi ketika malam tiba dan lampu warna-warni di ruko-ruko karaoke tetap padam, kepanikan halus mulai merayap seperti jamur di dinding kamar mandi yang lembap.
+
+## Simfoni Kekacauan di Ruang Publik
+
+Hari-hari berikutnya di Metropolisonix terasa... aneh. Udara yang biasanya dipenuhi lengkingan sumbang dari bilik-bilik karaoke kini terasa kosong, hampa, seperti lagu tanpa reff. Kekosongan ini, tampaknya, tidak bisa ditoleransi oleh sistem saraf kolektif warga. Tanpa saluran resmi untuk mengekspresikan gejolak batin melalui lagu patah hati era 90-an, tekanan mulai mencari katup pelepasan alternatif.
+
+Orang-orang mulai bernyanyi. Spontan. Di mana saja. Dan hampir selalu, buruk sekali.
+
+Seorang kasir minimarket tiba-tiba melantunkan lagu balada rock dengan nada meleset satu oktaf penuh saat memberikan kembalian. Rapat dewan kota yang membahas anggaran perbaikan trotoar berubah menjadi ajang adu falsetto tak terkendali ketika seorang anggota dewan mencoba menyampaikan argumennya lewat lagu perjuangan yang liriknya ia ganti sekenanya. Di bus kota, seorang ibu rumah tangga dengan tentengan penuh sayuran menangis tersedu-sedu sambil menyanyikan lagu tentang cinta yang hilang, membuat kondektur bingung harus menagih ongkos atau menawarkan tisu.
+
+Di tengah kekacauan sonik ini, hiduplah Budi "Suara Emas" Purnomo. Julukan itu, tentu saja, ironis. Budi adalah juara bertahan Lomba Karaoke Antar-RT se-Kelurahan Mekar Jaya, sebuah gelar yang ia raih bukan karena kualitas vokalnya yang setara Pavarotti, melainkan karena kemampuannya menghapal lirik lagu obskur dan daya tahan paru-parunya yang mengagumkan. Larangan karaoke telah menghancurkan dunianya. Ia kini menghabiskan hari-harinya duduk termangu di teras rumah, menatap nanar mikrofon kesayangannya yang kini tak lebih dari pemberat kertas berbentuk aneh.
+
+Sementara itu, Dr. Amelia Serunai, seorang sosiolog dengan spesialisasi Pola Perilaku Urban dalam Kondisi Stres Akustik (sebuah bidang yang ia ciptakan sendiri karena tidak ada yang mau mempekerjakannya di bidang lain), melihat ini sebagai peluang emas. Ia berkeliaran di kota dengan perekam suara dan buku catatan, mendokumentasikan fenomena "ledakan vokal spontan". Grafiknya mulai menunjukkan pola-pola aneh: korelasi antara tingkat kelembapan udara dan pemilihan genre lagu, atau lonjakan nada tinggi pada hari Senin pagi. Teorinya semakin rumit, melibatkan psikoakustik, dinamika kelompok, dan pengaruh fase bulan terhadap pita suara.
+
+## Teori Konspirasi dan Mikrofon Selundupan
+
+Karena penjelasan resmi dari BUNS terasa sama memuaskannya dengan makan kerupuk tanpa nasi, teori konspirasi mulai merebak lebih cepat daripada diskon musiman di toko sepatu. Ada yang bilang ini ulah lobi industri musik rekaman yang iri dengan pendapatan karaoke. Yang lain menyalahkan kelompok aktivis "Anti Kebisingan Malam Hari" yang anggotanya konon hanya tiga orang pensiunan galak dan seekor kucing tuli. Bahkan ada desas-desus tentang alien dari planet sunyi yang terganggu oleh vibrasi lagu "Kopi Dangdut". Ini semua, tentu saja, adalah **umpan palsu** yang mengalihkan perhatian dari kebenaran yang jauh lebih ganjil.
+
+Pasar gelap pun tumbuh subur. Di lorong-lorong belakang pertokoan, transaksi rahasia terjadi: VCD karaoke bajakan berpindah tangan, baterai mikrofon AA dijual dengan harga selangit, dan bahkan ada layanan ilegal "bisikkan lirik" bagi mereka yang sudah lupa cara bernyanyi tanpa teks berjalan di layar.
+
+Budi Purnomo, didorong oleh keputusasaan dan sisa-sisa semangat juaranya, mencoba mengorganisir sebuah "Konser Senyap" di alun-alun kota. Idenya adalah berkumpul dan bernyanyi bersama dalam hati. Sayangnya, konsep ini terlalu abstrak bagi warga Metropolisonix. Aksi itu berakhir kacau ketika orang-orang mulai berebut mikrofon imajiner dan saling tuduh menyanyikan bagian reff yang salah.
+
+Di kantornya yang dipenuhi tumpukan formulir, Bapak Supratman Kertaslipat tetap teguh. Ia merilis statistik baru yang menunjukkan "Penurunan Signifikan Angka Kesalahan Pengetikan di Kantor Pemerintahan Sejak Larangan Karaoke", sebuah klaim yang hubungannya dengan karaoke sama jelasnya dengan hubungan antara harga telur puyuh dan siklus bintik matahari.
+
+## Kebenaran yang Bergetar di Balik Layar
+
+Dr. Amelia Serunai, dalam upayanya mencari pola yang lebih koheren, iseng membandingkan data "ledakan vokal spontan"-nya dengan data seismograf kota dari Badan Meteorologi, Klimatologi, dan Geofisika lokal (yang kantornya kebetulan bersebelahan dengan penjual gado-gado langganannya). Ia menemukan sesuatu yang ganjil. Sejak larangan karaoke diberlakukan, tercatat peningkatan aktivitas seismik mikro yang aneh. Gempa-gempa kecil yang nyaris tak terasa, namun cukup untuk membuat semua teko di kota bersiul serempak setiap pukul 15:07.
+
+Dengan rasa ingin tahu yang kini mengalahkan rasa laparnya akan gado-gado, Dr. Amelia menyusup ke ruang arsip BUNS. Penjagaannya longgar; petugas lebih sibuk menyusun formulir berdasarkan warna daripada mengawasi pintu. Di antara tumpukan dokumen berdebu berlabel "Lain-lain" dan "Mungkin Penting, Mungkin Juga Tidak", ia menemukan sebuah map tipis bertuliskan "Proyek Resonansi Harmonis Lokal - SANGAT RAHASIA (Jangan Dibuka, Serius)".
+
+Isinya mengejutkan dan sangat, sangat bodoh. Bertahun-tahun lalu, seorang ilmuwan pemerintah yang sedikit eksentrik (dan mungkin terlalu banyak menonton film fiksi ilmiah murahan) secara tidak sengaja menemukan bahwa getaran kolektif frekuensi rendah yang dihasilkan oleh ribuan mesin karaoke murahan di seluruh Metropolisonix memiliki efek menstabilkan lempeng tektonik mikro di bawah kota. Getaran sumbang itu, secara harfiah, menjaga kota tetap tenang. Larangan karaoke, yang didasarkan pada argumen "harmoni publik" Bapak Supratman yang naif, telah menghilangkan "lem" sonik tersebut. Kota secara perlahan mulai... bergetar.
+
+Ini adalah **efek kaleidoskop** yang mengubah segalanya. Kekacauan di jalanan, nyanyian spontan, bahkan mungkin kemurungan Budi Purnomo, bukanlah semata-mata reaksi psikologis atas hilangnya hiburan. Itu adalah manifestasi dari ketidakstabilan geologis halus yang dipicu oleh kesunyian paksa. Pemerintah tahu, atau setidaknya Bapak Supratman mulai curiga ketika mejanya mulai bergeser sendiri sedikit demi sedikit setiap sore, tetapi terlalu malu untuk mengakui bahwa kebijakan andalannya didasarkan pada ketidaktahuan fundamental tentang fisika dan geologi (dan musik).
+
+## Resolusi Nada Tinggi yang Canggung
+
+Dr. Amelia, merasa ini adalah penemuan abad ini (atau setidaknya penemuan paling aneh minggu ini), memutuskan untuk bertindak. Dengan bantuan Budi Purnomo, yang keahliannya dalam perkabelan sistem suara karaoke ternyata berguna untuk menyabotase sistem pengeras suara internal kantor BUNS, ia membocorkan temuan tersebut saat Bapak Supratman sedang memberikan konferensi pers (tentang pentingnya menggunakan penjepit kertas ukuran standar).
+
+Publik terhenyak. Alien? Lobi musik? Ternyata bukan. Penyebabnya adalah kombinasi antara fisika akustik yang aneh dan birokrasi yang inkompeten. Bapak Supratman mencoba menyangkal, mengutip pasal-pasal dalam Dekrit 42-Bis, tetapi grafik seismograf yang diproyeksikan Dr. Amelia di dinding di belakangnya, yang menunjukkan korelasi sempurna antara penurunan aktivitas karaoke dan peningkatan getaran tanah, berbicara lebih keras daripada argumennya yang terbata-bata.
+
+Dalam kepanikan dan demi menghindari tuntutan hukum massal (dan kemungkinan digulingkan oleh massa yang marah karena teko mereka terus bersiul), larangan karaoke segera dicabut. Namun, karena pemerintah tidak bisa begitu saja mengakui kesalahan, larangan itu diganti dengan serangkaian peraturan baru yang lebih membingungkan: "Standar Operasional Prosedur Vokal Berlisensi Geoteknik". Kini, setiap tempat karaoke wajib memiliki seismometer mini, dan hanya lagu-lagu dengan "koefisien resonansi aman" yang boleh dinyanyikan. Ada juga rumor tentang mikrofon bersertifikat "Anti-Getar Tektonik" yang akan segera diluncurkan.
+
+Metropolisonix kembali bernyanyi, meskipun sedikit lebih hati-hati dan dengan kesadaran baru yang aneh akan lempeng tektonik di bawah kaki mereka. Budi Purnomo menjadi pahlawan lokal lagi, kali ini bukan hanya karena daya tahan paru-parunya, tetapi juga karena ia (secara tidak sengaja) membantu menyelamatkan kota. Ia bahkan membuka kursus "Teknik Vokal Aman Gempa". Dr. Amelia menerbitkan makalahnya, yang segera dinominasikan untuk Ig Nobel Prize. Dan Bapak Supratman Kertaslipat? Ia dipindahkan ke departemen yang dianggap kurang krusial: Biro Urusan Stapler Hilang dan Penjepit Kertas Bengkok. Kota kembali normal, atau setidaknya, versi normal Metropolisonix yang baru dan sedikit lebih bergetar.
+
+---
+
+**Illustration:** "A chaotic city street scene in Metropolisonix. People are spontaneously bursting into terrible song in random places: a businessman singing opera into a traffic cone, a street vendor belting out a power ballad while juggling vegetables, a tiny old lady serenading a confused pigeon. In the background, a government building labelled 'BUNS' has tiny cracks forming on its walls, and a seismograph needle inside is going wild. The overall mood is absurdly cheerful chaos."

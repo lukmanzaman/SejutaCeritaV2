@@ -1,0 +1,39 @@
+# Akar Permasalahan Sesungguhnya
+
+## Ketika Pagi Tak Lagi Sama, Secara Radikal
+
+Budi Susetyo terbangun dengan perasaan yang sangat, sangat salah. Bukan jenis perasaan salah seperti lupa mematikan kompor atau tidak sengaja mengirim pesan memalukan ke grup kantor, melainkan jenis perasaan salah yang melibatkan ketidakmampuan total untuk menggerakkan anggota tubuh mana pun, digantikan oleh sensasi aneh seperti… berakar. Ya, berakar. Di tanah. Dingin, lembap, dan penuh cacing (dia hanya berasumsi tentang cacing, tapi rasanya sangat mungkin).
+
+Alih-alih langit-langit kamar kosnya yang bernoda rembesan air hujan musiman, pandangannya dipenuhi oleh hamparan langit biru cerah yang diselingi awan putih gembul yang tampak terlalu ceria untuk situasi genting ini. Dia mencoba mengucek mata, sebuah tindakan refleksif yang sia-sia karena, yah, dia tidak lagi memiliki tangan. Atau mata dalam pengertian konvensional. Yang dia miliki sekarang adalah dahan-dahan yang menjulur canggung dan dedaunan hijau lembut yang bergetar setiap kali angin sepoi-sepoi berbaik hati menyapanya.
+
+"Oke, Budi," pikirnya, sebuah proses mental yang untungnya masih berfungsi meskipun otaknya kini tampaknya terdistribusi di seluruh jaringan xilem dan floem. "Jangan panik. Mungkin ini hanya mimpi yang sangat spesifik dan detail secara botani. Mimpi buruk setelah makan nasi goreng kambing semalam suntuk." Tapi aroma tanah basah, sengatan matahari pagi di kulit kayunya (kulit kayu!), dan suara riuh rendah aktivitas taman kota terasa terlalu nyata untuk sekadar ilusi pencernaan. Dia adalah sebatang pohon. Lebih spesifik lagi, berdasarkan kelopak merah muda pucat yang mulai bermekaran di beberapa ujung rantingnya, dia adalah pohon sakura. Sebuah pohon sakura di tengah taman kota yang ramai. Situasi ini jelas tidak tercakup dalam buku panduan bertahan hidup mana pun yang pernah dia baca sekilas di toko buku.
+
+## Seni Fotosintesis dan Penghindaran Anjing
+
+Beberapa jam pertama sebagai flora dilalui Budi dengan kepanikan internal yang hebat, diselingi dengan periode kebingungan total dan sesekali rasa ingin tahu yang aneh. Dia menyadari bisa merasakan air meresap melalui akarnya – sensasi yang menghidrasi sekaligus menggelitik. Sinar matahari bukan lagi sesuatu yang dihindari dengan tirai, tapi sumber energi vital yang diserap setiap daunnya dengan rakus. Fotosintesis, ternyata, terasa seperti dengungan halus nan memuaskan di seluruh sistem percabangannya.
+
+Namun, idilis keheningan alam segera terusik oleh realitas kehidupan taman kota. Sepasang kekasih remaja memilih tempat tepat di bawah naungannya untuk bertengkar tentang siapa yang terakhir kali lupa mengisi pulsa. Budi, yang kini secara harfiah tidak bisa ke mana-mana, terpaksa menjadi pendengar setia drama percintaan picisan mereka. Dia mencoba menjatuhkan beberapa kelopak bunga sebagai isyarat halus agar mereka pindah, tapi si gadis malah memungutnya sambil berkata, "Lihat, bahkan pohon ini tahu kita ditakdirkan bersama!" Budi mendesah dalam hati, sebuah tindakan yang hanya menghasilkan gemerisik daun yang lebih melankolis.
+
+Kemudian datanglah bencana yang lebih nyata: seekor anjing pudel dengan pita merah muda mencolok memutuskan bahwa pangkal batang Budi adalah toilet umum paling strategis di taman itu. Sebuah penghinaan yang tak terlukiskan. Budi ingin sekali menendang, atau setidaknya menggonggong balik, tapi yang bisa dia lakukan hanyalah berdiri diam, merasakan kehangatan yang tidak diinginkan meresap ke kulit kayunya. "Baiklah," pikirnya getir, "catat: musuh bebuyutan baru – anjing kecil dengan selera fashion buruk."
+
+Di tengah kekacauan eksistensial ini, secercah ingatan muncul. Pupuk! Pupuk organik super edisi terbatas yang dia beli dari sebuah situs web bernama "AlamHarmoniMetafisika.co.geocities.biz" (nama domainnya saja seharusnya sudah menjadi peringatan). Deskripsinya menjanjikan "pertumbuhan spiritual" dan "koneksi mendalam dengan Gaia," yang Budi anggap sebagai jargon pemasaran untuk membuat tomatnya lebih besar. Deskripsi kecilnya juga menyebutkan "efek samping transformatif yang jarang namun spektakuler." Mungkin 'spektakuler' dalam kasus ini adalah sinonim untuk 'mengubahmu jadi pohon hias'.
+
+## Komunitas Berakar dan Nasihat Beringin
+
+Hari-hari berlalu menjadi minggu-minggu. Budi mulai beradaptasi, lebih karena tidak punya pilihan lain. Dia belajar membedakan jenis-jenis burung hanya dari suara kepakan sayap mereka (burung gereja berisik, merpati malas, gagak terdengar seperti sedang menghakimi semua orang). Dia juga mengembangkan ketidaksukaan mendalam pada tukang kebun taman, Pak Jajang, yang membawa gunting pangkas raksasa dengan tatapan yang seolah berkata, "Sedikit pemangkasan di sini, sedikit di sana, tidak ada yang akan menyadarinya." Setiap kali Pak Jajang mendekat, Budi secara naluriah akan "mengencangkan" akarnya dan mencoba terlihat serapi mungkin, berharap tidak dianggap sebagai cabang yang perlu didisiplinkan.
+
+Lalu, sesuatu yang lebih aneh terjadi. Dia mulai "mendengar" pohon-pohon lain. Bukan suara, lebih seperti gelombang kesadaran kolektif yang lambat dan tenang. Ada pohon mangga di seberang jalan yang terus-menerus mengeluh tentang ulat bulu. Ada deretan palem raja yang sombong di dekat gerbang taman, membanggakan ketinggian mereka. Dan ada pohon beringin tua besar di sebelahnya, sumber kebijaksanaan botani yang tak terduga.
+
+“Manusia… mereka selalu terburu-buru,” begitu "pikiran" beringin itu bergema suatu sore yang tenang. “Mereka datang dan pergi. Angin, hujan, musim… itu yang abadi. Fokus pada akarmu, anak muda. Serap cahayanya. Abaikan anjingnya.”
+
+Ini, Budi sadari, adalah panduan bertahan hidupnya. Bukan tentang mencari cara kembali menjadi manusia (kemungkinan itu tampak semakin absurd setiap harinya), tapi tentang bagaimana menjadi pohon sakura terbaik yang dia bisa. Dia belajar dari beringin tentang cara menyimpan air selama kemarau singkat, cara merasakan perubahan cuaca jauh sebelum manusia dengan aplikasi ramalan cuaca mereka menyadarinya, dan yang terpenting, seni kesabaran agung yang hanya bisa dimiliki oleh organisme yang mengukur waktu dalam dekade, bukan menit. Ternyata, menjadi pohon melibatkan lebih sedikit pajak penghasilan dan lebih banyak filosofi daripada yang dia bayangkan.
+
+## Mekar di Tempat yang Tak Terduga
+
+Musim semi tiba, dan bersamaan dengan itu, pengalaman paling transenden dalam kehidupan baru Budi: dia mekar. Seluruh percabangannya meledak dalam lautan kelopak merah muda pucat yang lembut. Rasanya seperti bersin selama seminggu penuh, tapi dengan cara yang indah. Orang-orang berkumpul di bawahnya, mengambil foto, mengagumi keindahannya. Untuk pertama kalinya sejak transformasinya, Budi merasa… berguna. Atau setidaknya, enak dipandang.
+
+Dia masih Budi Susetyo di dalam sana, seorang pria yang merindukan kemampuan untuk menggaruk hidungnya dan memesan mi instan larut malam. Tapi dia juga sesuatu yang lain sekarang – bagian dari siklus alam yang lebih besar, penanda musim, sumber keteduhan (dan kadang-kadang target pudel). Hidup sebagai pohon sakura mungkin bukan pilihan karir yang dia rencanakan, tapi setidaknya pemandangannya bagus. Dan hei, dia tidak perlu lagi khawatir tentang tagihan kartu kredit. Selalu ada sisi positif, bahkan jika sisi positif itu melibatkan fotosintesis dan komunikasi telepatik dengan beringin. Dia hanya perlu memastikan Pak Jajang tidak terlalu bersemangat dengan guntingnya tahun ini. Itu akan menjadi bencana sejati.
+
+---
+
+**Illustration:** "A slightly grumpy-looking cherry blossom tree standing in a busy city park. The tree has subtle human-like worried eyes drawn onto its bark. Around it, oblivious humans picnic, a dog is suspiciously sniffing its base, and a gardener with oversized pruning shears eyes it thoughtfully. The overall mood is absurdly mundane yet bizarre."

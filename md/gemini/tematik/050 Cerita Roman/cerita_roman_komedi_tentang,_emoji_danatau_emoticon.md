@@ -1,0 +1,105 @@
+# Hikayat Piktogramia dan Kedipan Mata Semikolon
+
+Di kota Piktogramia, sebuah metropolis yang trotoarnya terbuat dari mosaik simbol-simbol usang dan lampu lalu lintasnya menampilkan variasi wajah tersenyum atau cemberut tergantung arus kendaraan, emosi adalah komoditas yang tampak. Warga tidak hanya merasakan perasaan; mereka menampilkannya, sering kali melalui perangkat genggam kecil yang memproyeksikan ikon pilihan di atas kepala mereka, atau lencana fisik yang disematkan di kerah baju dengan tingkat keseriusan yang biasanya hanya diperuntukkan bagi penghargaan militer. Ini adalah tempat di mana kesalahpahaman bisa terjadi bukan karena kata-kata yang salah, melainkan karena pemilihan ikon :-P yang kurang tepat pada saat pemakaman kenegaraan.
+
+## ## Bab Satu: Perpustakaan Agung Simbol dan Seniman Eksentrik
+
+Keping Wajah adalah seorang pria dengan kerapian yang hampir menyakitkan. Profesinya sebagai Pustakawan Kepala di Arsip Agung Emotikon Piktogramia menuntut ketelitian semacam itu. Tugasnya adalah mengkatalogkan, merawat, dan sesekali membersihkan debu dari artefak-artefak ekspresi digital yang telah pensiun: mulai dari ":-)" klasik era pra-grafis hingga "Emoji Terong yang Disalahartikan Secara Global" yang kontroversial dari dekade lalu. Keping sendiri lebih menyukai kesederhanaan; proyeksi di atas kepalanya jarang menyimpang dari wajah netral standar (😐), sesekali bergeser ke wajah berpikir (🤔) saat mempertimbangkan sistem desimal Dewey untuk kategori ikon baru. Obsesinya saat ini, yang ia simpan rapat-rapat bagaikan rahasia negara tingkat tinggi, adalah pada simbol semikolon berkedi p (;)). Baginya, itu bukan sekadar kedipan jenaka; itu adalah portal menuju nuansa, misteri semiotika yang belum terpecahkan, sebuah mahakarya ambiguitas dalam lautan kepastian piktografik.
+
+Di sisi lain spektrum Piktogramia hiduplah Senyum Lebar. Namanya, ironisnya, jarang terefleksi dalam proyeksi standarnya. Senyum adalah seorang seniman, atau lebih tepatnya, seorang "perakit sensasi simbolis". Bengkelnya adalah kekacauan kreatif yang terdiri dari kawat, pegas, lampu LED mini, dan potongan-potongan akrilik berwarna cerah. Ia menciptakan emotikon fisik tiga dimensi yang mencoba menangkap perasaan-perasaan yang, menurutnya, terlalu liar dan kompleks untuk palet standar. Karyanya yang terbaru, sebuah konstruksi berputar yang menampilkan kombinasi spiral hipnotis dan tanda tanya terbalik yang samar-samar ceria, ia beri nama "Kebingungan Optimistis". Saat ini, ia sedang dalam misi untuk mendaftarkan ciptaannya itu di Balai Kota, sebuah proses birokrasi yang terkenal lebih rumit daripada merakit emotikon itu sendiri.
+
+Pertemuan tak terelakkan mereka terjadi bukan di Balai Kota, melainkan di lorong sunyi Arsip Agung. Senyum Lebar, dalam antusiasmenya mencari inspirasi bentuk-bentuk ikonik kuno (atau mungkin hanya tersandung kakinya sendiri, narator ini tidak yakin seratus persen), secara tidak sengaja menyenggol sebuah etalase kaca berisi koleksi langka "Wajah Sedih Berkepanjangan Era Pencerahan Piktogram" (sebuah seri yang menampilkan berbagai tingkat kemurungan dengan detail air mata yang menakjubkan). Keping Wajah, yang sedang melakukan inspeksi rutin pada kelembapan relatif di sekitar koleksi ":-O" antik, bergegas mendekat, wajah netralnya berkedut sedikit menjadi sesuatu yang mendekati kepanikan terstruktur (😟).
+
+"Hati-hati!" seru Keping, suaranya setenang bisikan di perpustakaan pada umumnya, namun dengan nada urgen yang tersembunyi. "Itu... itu adalah spesimen Kemurungan Klasik nomor 7! Sangat rapuh!"
+
+Senyum Lebar, dikelilingi pecahan kaca metaforis dan emotikon sedih yang bergulingan, hanya bisa menyengir – sebuah ekspresi yang tampaknya otomatis dan tidak sesuai dengan situasi. "Ups! Maaf! Benda-benda ini terlihat sangat... murung. Mungkin sedikit udara segar bisa membantu?" Proyeksi di atas kepalanya berputar liar antara wajah minta maaf (😥) dan wajah menyeringai nakal (짓궂은).
+
+Keping menghela napas, udara keluar seperti desisan pelan dari katup uap yang terlalu banyak bekerja. "Udara segar," gumamnya, seolah kata-kata itu berasal dari bahasa asing yang tidak menyenangkan, "tidak termasuk dalam protokol konservasi standar." Ia berjongkok untuk mulai mengumpulkan artefak yang berserakan, gerakannya presisi dan hati-hati. Saat itulah matanya tertumbuk pada perangkat aneh yang tergantung di leher Senyum – "Kebingungan Optimistis" buatannya. Proyeksi Keping berkedip sejenak menjadi (🤨). "Simbol apa... itu?"
+
+Senyum Lebar mengangkat perangkatnya dengan bangga. "Ini? Ini mahakarya terbaru saya! 'Kebingungan Optimistis'. Untuk saat-saat ketika Anda tidak tahu apa yang terjadi, tapi Anda punya firasat bagus tentangnya."
+
+Keping hanya menatap. "Tidak ada dalam Katalog Universal Simbol Emosi," katanya datar. "Kode ISO-nya berapa?"
+
+Senyum tertawa, suara yang seperti dentingan lonceng angin di tengah badai kecil. "Kode? Ini seni, Tuan Pustakawan! Bukan sekrup atau baut!"
+
+Saat itulah, di tengah kekacauan kecil pecahan kaca dan emosi yang tidak terklasifikasi, sebuah ketertarikan yang aneh dan tidak logis mulai bersemi, seperti bunga liar yang tumbuh di celah-celah trotoar piktogram.
+
+## ## Bab Dua: Kencan Simbolis dan Misteri Semikolon
+
+Interaksi canggung di arsip ternyata hanyalah awal dari serangkaian pertemuan yang semakin aneh antara Keping Wajah dan Senyum Lebar. Entah bagaimana alam semesta Piktogramia, atau mungkin hanya jadwal bus kota yang tidak efisien, terus mendorong mereka ke jalur yang sama. Suatu hari, Keping menemukan Senyum sedang berdebat sengit dengan mesin penjual otomatis yang menolak mengeluarkan minuman "Haus Penasaran" (sebuah soda edisi terbatas dengan ikon tanda tanya mengambang di dalamnya). Keping, dengan pengetahuannya yang ensiklopedis tentang antarmuka mesin Piktogramia, berhasil membujuk mesin itu dengan urutan penekanan tombol yang benar, sebuah tindakan yang membuat Senyum menatapnya dengan kekaguman yang tidak proporsional (🤩).
+
+Sebagai ucapan terima kasih, Senyum menyeret Keping ke sebuah acara bawah tanah yang disebut "Slam Puisi Emotikon". Di sebuah gudang remang-remang yang diterangi oleh cahaya berkedip dari proyektor-proyektor usang, para "penyair" naik ke panggung dan menampilkan rangkaian emotikon yang cepat dan seringkali membingungkan, mencoba menceritakan kisah atau mengekspresikan ide-ide kompleks hanya dengan simbol. Keping merasa seperti berada di planet lain. Seseorang menampilkan urutan 👽➡️💔➡️🍕➡️🥳, yang rupanya merupakan alegori mendalam tentang alienasi pasca-putus cinta yang disembuhkan oleh pizza dan pesta dadakan. Keping, yang proyeksinya tetap setia pada (😐), mencatat dalam hati bahwa kombinasi tersebut secara teknis melanggar beberapa aturan tata bahasa emotikon dasar.
+
+Senyum, di sebelahnya, tampak terpesona. "Lihat?" bisiknya, menunjuk seorang wanita yang baru saja menampilkan kombinasi kompleks 🚀🤔⏳️🤯. "Dia sedang berbicara tentang relativitas waktu dalam perjalanan antariksa dan dampaknya pada persepsi diri! Bukankah itu luar biasa?"
+
+Keping hanya bisa bergumam, "Saya rasa... simbol roketnya sedikit miring ke kiri."
+
+Meskipun (atau mungkin karena) perbedaan fundamental dalam pandangan dunia mereka, ketertarikan terus tumbuh. Keping, dalam upaya untuk "memahami subjek", mulai mengamati Senyum Lebar dengan intensitas seorang peneliti yang mempelajari spesies langka. Dia mencoba memetakan reaksinya menggunakan palet emotikon standar. Ketika "Kebingungan Optimistis" milik Senyum mengalami korsleting kecil dan mengeluarkan percikan api (yang secara aneh membuatnya tampak lebih artistik), Keping dengan sungguh-sungguh menawarkan proyeksi "Simpati" standar (😔). Senyum hanya tertawa dan memperbaikinya dengan jepit rambut dan selotip, menggumamkan sesuatu tentang "karakter tambahan".
+
+Mereka bahkan mencoba berkencan, meskipun konsep "kencan" di Piktogramia seringkali melibatkan negosiasi simbolis yang rumit. Kencan pertama mereka adalah piknik di Taman Piktogram Pusat. Senyum membawa bekal yang seluruhnya berbentuk emotikon: sandwich berbentuk wajah tersenyum (🥪😊), buah-buahan yang diukir menjadi hati (🍓❤️), dan kue mangkuk dengan hiasan wajah kaget (🧁😮). Keping, sebagai tanggapan, membawa sebuah buku tebal berjudul "Sejarah dan Etiket Penggunaan Emotikon dalam Korespondensi Formal Abad ke-21". Percakapan mereka tersendat-sendat, seringkali diselingi oleh upaya Keping untuk menemukan emotikon yang "tepat" untuk merespons anekdot Senyum yang berbelit-belit, sementara Senyum mencoba menjelaskan nuansa "Kegembiraan yang Agak Mencurigakan" yang ia rasakan saat melihat seekor tupai mencoba mencuri sandwich berbentuk senyumnya.
+
+Sementara itu, obsesi Keping terhadap semikolon berkedi p (;) semakin dalam. Dia menghabiskan malam-malamnya di arsip, meneliti manuskrip-manuskrip digital kuno, mencari petunjuk tentang asal-usul dan makna sebenarnya. Teori-teorinya menjadi semakin liar. Mungkin itu adalah kode rahasia yang ditinggalkan oleh perancang antarmuka awal? Mungkin itu adalah kunci untuk membuka tingkat kesadaran emosional yang lebih tinggi? Atau, seperti yang pernah ia curigai pada pukul tiga pagi setelah terlalu banyak mengonsumsi minuman energi rasa "Euforia Artifisial", mungkin itu adalah representasi simbolis dari alam semesta itu sendiri – titik koma yang memisahkan keberadaan dan ketiadaan, dengan kedipan mata kosmik. (Narator ini merasa perlu menambahkan bahwa Keping mungkin memerlukan sedikit tidur.)
+
+Sebuah fenomena aneh mulai terjadi di Piktogramia. Setiap kali ketegangan emosional yang tidak terungkapkan menumpuk di antara warga – frustrasi di kantor pajak emotikon, kecemasan kolektif tentang pembaruan perangkat lunak proyeksi terbaru, atau bahkan hanya gelombang besar kerinduan yang tidak terucapkan – cuaca akan merespons dengan cara yang aneh. Hujan gerimis berupa ikon air mata kecil (💧😢) akan turun di distrik keuangan. Angin kencang akan membawa hembusan simbol tawa terbahak-bahak (🤣) melalui taman-taman. Kabut tebal beraroma kebingungan (🌫️😕) akan menyelimuti persimpangan jalan. Ini adalah pertanda, meskipun tidak ada yang tahu persis pertanda apa, kecuali mungkin bahwa kota itu secara kolektif membutuhkan terapi atau setidaknya pembaruan emotikon yang lebih baik.
+
+Secara kebetulan yang mencurigakan, cuaca simbolis ini tampak semakin intensif seiring Keping dan Senyum menghabiskan lebih banyak waktu bersama, emosi mereka sendiri menjadi semakin kompleks dan sulit untuk dikategorikan dengan ikon standar.
+
+## ## Bab Tiga: Kompetisi Agung dan Wahyu Semikolon
+
+Kabar tentang "Kompetisi Emotikon Paling Ekspresif Tahun Ini" menyebar ke seluruh Piktogramia seperti api digital. Ini adalah acara tahunan yang prestisius, disponsori oleh Konsorsium Komunikasi Simbolis (sebuah entitas yang namanya jauh lebih megah daripada kantor mereka yang agak sempit di atas toko roti bagel). Hadiah utamanya? Emotikon pemenang akan ditambahkan ke dalam Katalog Universal Simbol Emosi standar, sebuah kehormatan yang setara dengan mendapatkan bintang di Piktogramia Walk of Fame (yang trotoarnya, tentu saja, bertatahkan emotikon selebriti terkenal).
+
+Senyum Lebar melihat ini sebagai kesempatan emasnya. "Kebingungan Optimistis" miliknya, meskipun masih sedikit korslet sesekali, adalah kandidat yang sempurna. Dia yakin itu mewakili ceruk emosional yang penting namun terabaikan. Dia mendaftarkan diri, mengisi formulir rangkap tiga yang meminta deskripsi detail tentang "spektrum afektif yang dituju" dan "potensi kesalahpahaman lintas budaya" dari ciptaannya.
+
+Keping Wajah awalnya skeptis. Kompetisi semacam itu, menurut pandangan arsiparisnya, cenderung mempromosikan sensasionalisme daripada integritas semiotik. Namun, setelah menghabiskan lebih banyak waktu dengan Senyum, dan setelah menemukan sebuah catatan kaki yang sangat kecil dalam teks kuno tentang "simbol-simbol melampaui batas standar", keraguannya mulai goyah. Dia bahkan mendapati dirinya secara tidak sadar menggunakan proyeksi (🤔) lebih sering ketika memikirkan potensi "Kebingungan Optimistis".
+
+Di sisi lain, seorang pesaing tangguh muncul: Tuan Rapi Presisi, seorang insinyur simbol dari perusahaan teknologi raksasa "SynthoCorp" (parodi dari... yah, Anda tahu). Ciptaannya adalah sebuah bola bercahaya sempurna yang memancarkan cahaya putih lembut dan diberi nama "Kebahagiaan Terstandarisasi Versi 7.3". Itu efisien, dapat diprediksi, dan sama sekali tidak memiliki jiwa – perwujudan sempurna dari emosi yang disetujui korporat (😊, tapi tanpa kehangatan). Para pakar industri (orang-orang yang memakai lencana emotikon "Pakar" (🧐) dengan sangat serius) memprediksi kemenangannya.
+
+Malam kompetisi tiba. Aula Besar Balai Kota dipenuhi penonton yang bersemangat, proyeksi di atas kepala mereka berkelap-kelip seperti lautan bintang digital. Para juri duduk di meja tinggi, wajah mereka tersembunyi di balik topeng emotikon hakim yang sangat besar (👨‍⚖️). Tuan Rapi Presisi mempresentasikan "Kebahagiaan Terstandarisasi"-nya dengan grafik dan diagram alir yang rumit, menjelaskan algoritma kepuasan dan metrik ketenangan yang terukur. Penonton bertepuk tangan sopan, meskipun beberapa proyeksi menunjukkan sedikit kebosanan (😑).
+
+Kemudian giliran Senyum Lebar. Dia naik ke panggung, "Kebingungan Optimistis" berputar sedikit tidak menentu di lehernya. Dia tidak menggunakan grafik. Dia hanya berbicara tentang saat-saat dalam hidup ketika ketidakpastian terasa penuh harapan, ketika tersesat adalah awal dari penemuan. Dia berbicara tentang keindahan dalam ketidaktahuan yang ceria. "Kebingungan Optimistis" miliknya tampak merespons, spiralnya berputar lebih cepat, tanda tanyanya bersinar lebih terang. Ada gumaman di antara penonton. Beberapa proyeksi mulai beralih ke (🤔) dan bahkan beberapa (😮).
+
+Para juri tampak bingung. Mereka saling berbisik di balik topeng mereka. Emotikon Rapi Presisi tampak lebih menarik dari sudut pandang teknis, tetapi ada sesuatu yang mentah dan jujur tentang ciptaan Senyum. Ketua juri berdeham, siap mengumumkan keputusan mereka...
+
+Tiba-tiba, pintu aula terbuka dengan keras. Keping Wajah berdiri di sana, terengah-engah, rambutnya yang biasanya rapi sedikit acak-acakan. Proyeksi di atas kepalanya bukan lagi (😐) atau (🤔), melainkan sesuatu yang baru, sesuatu yang berkedip-kedip – sebuah semikolon raksasa (;)) yang berdenyut dengan energi aneh.
+
+"Tunggu!" serunya, suaranya lebih keras dari yang pernah didengar siapa pun darinya. "Ada sesuatu yang harus kalian ketahui!"
+
+Dia berlari ke depan panggung, mengabaikan tatapan bingung para juri dan Tuan Rapi Presisi yang tampak tersinggung (😠). "Semikolon ini!" Keping menunjuk ke proyeksi di atas kepalanya. "Ini bukan hanya tanda baca! Bukan hanya kedipan! Selama ini kita salah!"
+
+Dia mengeluarkan sebuah gulungan digital kuno yang ditemukannya di bagian terdalam arsip. "Menurut teks ini, 'Codex Semiotica Absurdum', semikolon berkedi p awalnya dirancang bukan sebagai simbol statis, tetapi sebagai... katalis! Sebuah kunci untuk membuka spektrum emosi manusia yang tidak terwakili oleh ikon standar!"
+
+Sebelum ada yang bisa bereaksi, Keping melakukan sesuatu yang sama sekali tidak terduga. Dia melihat sebuah plakat besar berbentuk semikolon (;) – lambang resmi Konsorsium Komunikasi Simbolis – yang tergantung di dinding. Dengan kekuatan yang didorong oleh adrenalin dan kafein berlebihan, dia melompat, meraih plakat itu, dan memutarnya sembilan puluh derajat berlawanan arah jarum jam.
+
+Ada suara klik yang aneh, diikuti oleh dengungan rendah yang memenuhi aula. Lampu-lampu berkedip. Proyeksi emotikon di atas kepala semua orang mulai berkedip-kedip tidak menentu, seperti sinyal TV yang buruk. Kemudian, sesuatu yang luar biasa terjadi. Gelombang perasaan murni – bukan simbol, bukan ikon, tapi sensasi mentah – menyapu kerumunan. Orang-orang tertawa terbahak-bahak tanpa proyeksi (🤣), yang lain menitikkan air mata kelegaan tanpa (😢). Ada desahan kolektif pemahaman, ledakan empati yang tiba-tiba.
+
+Di tengah gelombang itu, "Kebingungan Optimistis" milik Senyum Lebar bersinar paling terang. Orang-orang tiba-tiba mengerti apa yang ingin disampaikannya. Itu bukan hanya kebingungan, bukan hanya optimisme, tapi perpaduan unik keduanya – harapan yang berani di tengah ketidaktahuan. Para juri melepaskan topeng mereka, wajah asli mereka menunjukkan kekaguman yang tulus.
+
+"Kebahagiaan Terstandarisasi" milik Tuan Rapi Presisi berkedip sekali, lalu padam sama sekali, tidak mampu bersaing dengan kompleksitas emosi manusia yang sebenarnya. Hujan emotikon air mata di luar jendela berhenti seketika, digantikan oleh sinar matahari biasa yang membosankan namun menyenangkan.
+
+## ## Bab Empat: Percakapan Pasca-Simbolis dan Masa Depan Ekspresi
+
+Kekacauan emosional yang disebabkan oleh aktivasi semikolon perlahan mereda, meninggalkan suasana kelelahan yang aneh namun memuaskan di Aula Besar. Orang-orang saling memandang dengan cara baru, seolah baru pertama kali benar-benar melihat melampaui proyeksi digital di atas kepala mereka. Para juri, tanpa topeng mereka, mengumumkan Senyum Lebar sebagai pemenang dengan suara bulat, meskipun kompetisi itu sendiri terasa agak tidak relevan sekarang.
+
+Di sudut aula yang lebih tenang, Keping Wajah dan Senyum Lebar berdiri berhadapan. Proyeksi semikolon Keping telah kembali normal, meskipun kedipannya tampak sedikit lebih lembut, lebih penuh pengertian. "Kebingungan Optimistis" Senyum berputar perlahan, memancarkan cahaya yang tenang.
+
+Untuk pertama kalinya, mereka mencoba berbicara tanpa terlalu bergantung pada simbol. Itu canggung. Ada jeda yang panjang, salah pilih kata, dan beberapa tawa gugup.
+
+"Jadi," Keping memulai, merapikan kerahnya yang tidak kusut. "Katalis semiotik. Siapa sangka?"
+
+Senyum terkekeh. "Aku selalu tahu ada lebih banyak hal daripada sekadar wajah tersenyum dan jempol ke atas." Dia menatap Keping, tatapannya langsung dan tidak terhalang oleh ikon. "Kamu... kamu cukup berani tadi."
+
+Keping merasakan sensasi aneh di pipinya, sesuatu yang tidak dapat diwakili oleh (😊) atau bahkan (😳). Mungkin itu adalah "rasa malu yang menyenangkan"? Dia tidak yakin. "Yah," katanya. "Penelitian yang ekstensif membuahkan hasil. Dan... aku tidak ingin Tuan Rapi Presisi menang dengan kebahagiaan palsunya." Ada jeda lagi. "Dan aku... aku pikir 'Kebingungan Optimistis' itu... brilian."
+
+Senyum benar-benar tersenyum kali ini, senyum lebar yang sesungguhnya, bukan nama atau proyeksi. "Terima kasih, Keping."
+
+Mereka tidak membutuhkan emotikon untuk memahami perasaan yang mulai tumbuh di antara katalog-katalog kuno dan karya seni yang kacau. Itu adalah sesuatu yang lebih tua, lebih mendasar, dan jauh lebih membingungkan daripada simbol apa pun yang bisa mereka rancang.
+
+Piktogramia memasuki era baru. Emotikon tidak hilang – mereka terlalu nyaman untuk komunikasi cepat dan lelucon visual – tetapi orang-orang mulai lebih menghargai nuansa percakapan tatap muka dan kompleksitas perasaan yang tidak terucap. Arsip Agung Emotikon, di bawah arahan bersama Keping dan Senyum (sebuah pengaturan yang mengejutkan banyak orang, terutama staf arsip yang lebih konservatif), menjadi pusat inovasi sekaligus pelestarian. Mereka mulai mengeksplorasi cara-cara baru untuk mewakili emosi, tidak hanya melalui ikon statis tetapi juga melalui seni interaktif, instalasi kinetik, dan bahkan "puisi simbolis multisensori".
+
+Tuan Rapi Presisi terlihat terakhir kali di sebuah kafe, dengan murung mencoba merancang emotikon baru untuk perasaannya saat itu. Dia menyebutnya "Kekecewaan Eksistensial yang Dipicu oleh Ironi Kosmis dan Kurangnya Pengakuan Pasar™", meskipun itu lebih mirip gumpalan abu-abu yang sedikit bergetar (dan mungkin melanggar beberapa hak cipta merek dagang).
+
+Keping dan Senyum, sementara itu, sering terlihat berjalan-jalan di taman, terkadang berdebat tentang interpretasi emotikon tertentu, terkadang hanya diam, menikmati kebingungan optimistis dari hubungan mereka yang sedang berkembang. Proyeksi mereka masih ada, tetapi lebih sering mati daripada menyala. Suatu sore, duduk di bengkel Senyum yang berantakan, dikelilingi oleh prototipe emotikon yang setengah jadi, mereka mulai membuat sketsa ide untuk simbol baru – simbol hanya untuk mereka. Mungkin semikolon yang mengedip pada spiral yang berputar? Atau mungkin hanya dua tangan yang saling berpegangan, sebuah ikon kuno yang ternyata masih sangat kuat. Karena pada akhirnya, seperti yang mungkin akan dicatat oleh narator ini dengan sedikit kedipan mata kering, beberapa perasaan terbaik adalah perasaan yang tidak memerlukan ikon sama sekali.
+
+---
+
+**Illustration:** "A slightly chaotic artist workshop. In the center, a meticulous librarian type (Keping Wajah) awkwardly holds hands with a vibrant, energetic artist type (Senyum Lebar). Above the librarian's head flickers a large, glowing semicolon emoticon (;)). Around the artist's neck hangs a strange, spinning contraption made of wires and lights, representing 'Optimistic Confusion'. Scraps of metal, LEDs, and half-finished bizarre emoticons litter the tables and floor. The overall mood is awkwardly romantic and whimsically cluttered."

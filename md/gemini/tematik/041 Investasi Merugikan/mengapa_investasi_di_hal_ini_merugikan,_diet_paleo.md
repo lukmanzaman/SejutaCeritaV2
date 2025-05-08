@@ -1,0 +1,43 @@
+# Perburuan Steak Purba di Era Digital
+
+## Sebuah Pencerahan (atau Keracunan Informasi)
+
+Budi Prakoso bukanlah orang yang mudah terombang-ambing. Kecuali jika ombaknya datang dari layar ponsel pintarnya, dikemas dalam bentuk infografis berwarna cerah dan testimoni dari seseorang dengan otot perut lebih terpahat daripada patung Yunani kuno. Suatu Selasa pagi yang muram, ketika kopi instannya terasa seperti air cucian kaus kaki dan semangat kerjanya berada di level plankton yang sedang tidur siang, Budi menemukan sebuah artikel berjudul: "Lepaskan Belenggu Roti! Kembalilah ke Akar Leluhur dengan Diet Paleo dan Raih Kesehatan Abadi!"
+
+Artikel itu, yang ditulis oleh seorang influencer bernama "Grognak si Pemburu Modern" (nama aslinya mungkin Bambang, tapi siapa peduli?), menjanjikan bukan hanya penurunan berat badan, tapi juga peningkatan fungsi otak, energi tak terbatas, dan kemampuan untuk bergulat dengan beruang (klaim terakhir ini mungkin sedikit dilebih-lebihkan, tapi Budi sedang tidak dalam mood untuk skeptis). Bagi Budi, yang pencapaian atletik tertingginya adalah berhasil membuka toples selai yang macet, ini terdengar seperti tiket emas menuju versi dirinya yang lebih baik, lebih kuat, dan mungkin sedikit lebih berbulu.
+
+Dia tidak melihatnya sebagai sekadar diet. Oh, tidak. Itu terlalu dangkal. Ini adalah investasi. Investasi pada mesin biologis paling canggih yang pernah ada: tubuhnya sendiri. Mengembalikan pengaturannya ke setelan pabrik Zaman Batu. Sebuah strategi jangka panjang untuk mengoptimalkan aset primordialnya. Dengan tekad membara seorang startup founder yang baru saja mendapat pendanaan (atau setidaknya, seorang pria paruh baya yang baru saja menemukan alasan untuk membeli daging mahal), Budi menyatakan perang terhadap karbohidrat olahan dan menyambut era baru supremasi protein hewani.
+
+## Aksi Akuisisi Aset Prasejarah
+
+Investasi, seperti yang diketahui Budi dari seminar daring gratis yang pernah diikutinya, membutuhkan modal. Maka, dimulailah fase akuisisi aset. Pertama, ia menyadari bahwa gaya hidup pemburu-pengumpul modern membutuhkan kapasitas penyimpanan yang signifikan. Kulkas standarnya, yang penuh dengan sisa pizza semalam dan yogurt kedaluwarsa, jelas tidak memadai. Solusinya? Sebuah freezer horizontal berukuran nyaris sama dengan mobil Smart Fortwo, yang dipesannya secara daring dengan fitur "Pembekuan Cepat Zaman Es". Harganya setara dengan biaya sewa apartemennya selama tiga bulan, tapi Budi meyakinkannya sebagai "infrastruktur fundamental" untuk portofolio Paleonya. Freezer itu kini mendominasi ruang tamunya, berdengung pelan seperti mammoth mekanis yang sedang bermeditasi, siap menampung berton-ton daging buruan (yang ironisnya, diburu dari supermarket daring dengan label "organik", "bebas jelajah", dan "diberi makan rumput pilihan oleh peri hutan").
+
+Selanjutnya, Budi mengidentifikasi kebutuhan akan peralatan spesialis. Artikel Grognak menyebutkan pentingnya sumsum tulang sebagai superfood Paleo. Untuk itu, Budi membeli "Palugada 9000: Alat Ekstraksi Sumsum Tulang Ergonomis", sebuah alat dari baja tahan karat yang tampak seperti persilangan antara kunci inggris raksasa dan alat penyiksaan abad pertengahan. Harganya? Cukup untuk membeli beberapa lusin tulang sapi biasa di pasar, tapi ini ergonomis dan memiliki klaim "desain terinspirasi kapak genggam Neandertal".
+
+Tak berhenti di situ, Budi berlangganan "Kotak Misteri Leluhur", layanan bulanan yang mengiriminya sampel makanan Paleo otentik. Kotak pertama berisi akar talas kering yang kerasnya menyaingi batu bata, segenggam jangkrik panggang (yang Budi yakinkan dirinya terasa "seperti kacang, jika kacang itu punya kaki dan antena"), dan sebotol kecil "Air Embun Pegunungan Purba" (yang mencurigakan mirip air keran dengan sedikit rasa tanah).
+
+Tentu saja, investasi fisik harus diimbangi dengan investasi kebugaran. Budi mendaftar di "Gym Go-Gua Fit", sebuah pusat kebugaran butik yang mengganti treadmill dengan jalur lari berbatu kerikil (yang sukses membuat pergelangan kakinya terkilir di minggu pertama) dan barbel dengan replika batu sungai berbobot aneh. Sesi favoritnya adalah "Simulasi Perburuan", di mana anggota gym mengejar proyektor yang menampilkan gambar rusa digital di dinding sambil membawa tombak busa.
+
+## Dividen yang Meragukan dan Biaya Tak Terduga
+
+Hari-hari Budi kini diisi dengan aroma daging panggang yang menusuk hidung (tetangganya mulai mengeluh), mengunyah alotnya dendeng bison saat rapat (tatapan rekan kerjanya berkisar dari iba hingga jijik), dan mencoba menjelaskan kepada kasir supermarket mengapa dia membeli alpukat senilai gaji magang ("Ini lemak sehat fundamental," gumamnya, sambil menggesek kartu kreditnya dengan gemetar).
+
+Anggaran makannya membengkak seperti perut kembung setelah menelan sebongkah akar talas keras. Harga sepotong salmon liar Atlantik membuatnya berpikir untuk mulai memancing di selokan depan kantor. Energi tak terbatas yang dijanjikan Grognak terasa lebih seperti fluktuasi gula darah yang liar, membuatnya bersemangat selama lima belas menit diikuti oleh keinginan kuat untuk hibernasi selama tiga jam.
+
+Investasi sahamnya di "Daging Mammoth Lestari Inc." (sebuah startup yang mengklaim sedang dalam proses mengkloning mammoth untuk pasar kuliner kelas atas) berakhir tragis. Setelah mentransfer sejumlah uang yang membuatnya ingin menangis ke dalam freezer raksasanya, situs web perusahaan itu menghilang, bersama dengan dana investasinya. Penyelidikan singkat oleh temannya yang ahli IT mengungkapkan bahwa "kantor pusat" perusahaan itu adalah alamat IP yang terlacak ke sebuah warung internet di pinggiran kota, kemungkinan besar dioperasikan oleh seseorang yang pemahaman tentang Zaman Es hanya sebatas menonton film kartun.
+
+Puncak investasinya terjadi pada suatu Sabtu sore yang tenang. Berbekal Palugada 9000 dan sebongkah tulang kaki sapi raksasa (yang dibelinya dengan harga premium sebagai "Tulang Leluhur Terotentikasi"), Budi mencoba mengekstrak sumsum yang berharga itu di meja dapurnya yang terbuat dari particle board murah. Dengan ayunan penuh semangat seorang ksatria Zaman Batu yang kelaparan, Palugada 9000 menghantam tulang... dan meja dapur. Hasilnya adalah suara retakan yang memekakkan telinga, tulang yang masih utuh, Palugada 9000 yang sedikit penyok, dan lubang menganga di tengah meja dapurnya. Tetangga lantai bawah, yang mungkin mengira sedang terjadi pergeseran lempeng tektonik lokal, segera menelepon petugas keamanan gedung.
+
+## Rekalibrasi Portofolio Purba
+
+Dihadapkan pada meja dapur yang hancur, freezer yang setengah kosong (karena daging mahal itu cepat habis), dan rekening bank yang menangis pilu, Budi melakukan apa yang dilakukan investor cerdas: dia tidak panik. Dia... merekalibrasi.
+
+Dia menjual freezer raksasa itu di forum jual beli daring (dengan kerugian 70%, dikategorikan sebagai "penyusutan aset"). Palugada 9000, setelah gagal dijual sebagai alat dapur, dipasarkan ulang sebagai "Instalasi Seni Konseptual: Dialog Manusia Modern dengan Kekuatan Primitif" dan secara mengejutkan laku dibeli oleh galeri seni avant-garde (dengan keuntungan kecil, yang segera habis untuk menutupi biaya perbaikan meja dapur).
+
+Budi menyimpulkan, dalam momen pencerahan yang dipicu oleh sebungkus keripik kentang rasa barbekyu (yang jelas non-Paleo tapi terasa surgawi), bahwa investasi Paleo sejatinya bukanlah tentang memiliki barang-barang Zaman Batu, tetapi tentang merangkul semangat Zaman Batu. Semangat pemburu-pengumpul.
+
+Jadi, dia sekarang "berburu" diskon daging di supermarket pada hari Selasa (hari mendekati kedaluwarsa) dan "mengumpulkan" poin loyalitas serta voucher potongan harga. Dia masih menghindari roti gandum utuh (karena Grognak bilang begitu), tapi diam-diam mulai memasukkan kembali nasi merah ke dalam menunya ("Itu kan biji-bijian liar," alasannya pada diri sendiri). Kerugian finansial sebelumnya? Ah, itu hanya "seleksi alam ekonomi," proses alami yang menyingkirkan mereka yang kurang adaptif dalam lanskap investasi modern. Dia merasa jauh lebih bijaksana sekarang. Lebih berevolusi. Dan yang terpenting, dia bisa membeli alpukat lagi tanpa perlu mempertimbangkan pasar gelap organ tubuh.
+
+---
+
+**Illustration:** "A slightly overweight man in office attire, Budi Prakoso, awkwardly attempting to swing a giant, medieval-looking metal tool (Palugada 9000) down onto a large bone resting on a cheap kitchen table. The table is mid-explosion, particle board fragments flying everywhere, while Budi has a look of intense concentration mixed with impending doom. In the background, a ridiculously oversized freezer hums ominously. The style should be cartoonish and exaggerated, capturing the absurdity and chaos of the moment."

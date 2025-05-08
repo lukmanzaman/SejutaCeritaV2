@@ -1,0 +1,51 @@
+# Konspirasi Gula Tingkat Tinggi
+
+## Alarm Berbunyi di Perut Bumi (dan Dompet Beberapa Orang)
+
+Di kedalaman yang cukup nyaman di bawah Gunung Salak—gunung berapi yang menurut beberapa ahli geologi lokal lebih sering digunakan sebagai latar belakang foto pre-wedding daripada ancaman vulkanik nyata—terdapat fasilitas yang keberadaannya dirahasiakan dari hampir semua orang, kecuali mereka yang memiliki tingkat keamanan 'Kakao Level 7' atau lebih tinggi. Bunker Cadangan Cokelat Strategis Global (BCSG), sebuah nama yang terdengar lebih mengesankan daripada isinya, yang sebenarnya hanyalah gudang raksasa penuh cokelat. Bukan sembarang cokelat, tentu saja, melainkan varietas paling langka, paling mahal, dan paling dirahasiakan: Theobroma Ultima.
+
+Legenda urban (yang hanya beredar di kalangan sangat terbatas kolektor cokelat elit dan agen rahasia pencinta makanan penutup) mengatakan bahwa sebatang Theobroma Ultima bisa menyebabkan kondisi euforia permanen, atau setidaknya membuat Anda melupakan cicilan KPR selama seminggu penuh. Dan pagi itu, seluruh pasokan dunia Theobroma Ultima lenyap. Lenyap seperti janji politisi setelah pemilu.
+
+Inspektur Bambang "Bams" Perwira dipanggil. Bams adalah tipe pria yang kemejanya selalu tampak satu ukuran terlalu kecil dan kacamatanya selalu sedikit miring, seolah dunia di sekitarnya memang tidak pernah lurus. Dia membawa buku manual setebal batu bata berjudul "Prosedur Operasional Standar Keamanan Fasilitas Penyimpanan Makanan Strategis (Edisi Revisi ke-17, Sub-Bab Cokelat)". Dia membukanya ke halaman pertama. "Pasal 1, Ayat 1," gumamnya pada dinding bunker yang dingin dan metalik, "Dalam situasi darurat kehilangan properti, langkah pertama adalah memastikan properti tersebut memang hilang dan bukan hanya salah taruh." Dia mengangguk mantap, puas dengan kebijaksanaan manual itu. Ruangan penyimpanan raksasa di depannya memang kosong melompong, kecuali debu halus dan aroma samar-samar yang membingungkan antara vanila, ozon, dan kekecewaan pahit.
+
+## Para Tersangka yang Lebih Aneh dari Resep Cokelat Itu Sendiri
+
+Sistem keamanan BCSG dirancang oleh tim paranoid yang tampaknya percaya bahwa ancaman terbesar datang dari ninja pelompat laser dan semut telepatik. Pintu titanium setebal kepala kerbau, sensor gerak yang bisa mendeteksi napas seekor lalat dari jarak 50 meter, dan penjaga bersenjata yang dilatih untuk menembak siapa saja yang mencoba menyelundupkan wafer ke dalam fasilitas. Pencurian ini tampak mustahil secara fisika, logika, dan bahkan akal sehat dasar.
+
+Bams, dengan manualnya sebagai kompas moral dan investigatif, mulai mengumpulkan petunjuk. Yang pertama adalah Profesor Quentin Quibble, seorang fisikawan kuantum eksentrik yang menyewa laboratorium kecil di sudut bunker untuk meneliti "resonansi kebahagiaan intrinsik dalam partikel kakao". Profesor Quibble ditemukan sedang bermeditasi di depan diagram papan tulis yang penuh rumus tak terpahami dan gambar yang tampak seperti kucing Schrödinger sedang menikmati secangkir cokelat panas.
+
+"Inspektur," kata Profesor Quibble tanpa membuka mata, "Partikel-partikelnya bergolak. Frekuensi Theobroma Ultima... unik. Ia beresonansi dengan... yah, dengan segalanya, jika Anda melihatnya dari dimensi yang tepat. Mungkin cokelat itu tidak hilang, Inspektur. Mungkin ia hanya bertransisi ke keadaan eksistensi yang berbeda. Seperti kaus kaki saya yang sering hilang di mesin cuci."
+
+Bams mencatat di buku kecilnya: "Tersangka 1: Profesor Gila. Motif: Membuktikan teori aneh. Alibi: Kaus kaki hilang." Ini jelas petunjuk palsu kelas berat, pikir Bams, mengabaikan fakta bahwa separuh kaus kakinya sendiri juga sering mengalami transisi eksistensial serupa.
+
+Petunjuk kedua lebih berbulu. Segerombolan tupai, yang entah bagaimana berhasil bertahan hidup dan berkembang biak di sistem ventilasi BCSG (sebuah anomali biologis yang oleh para ilmuwan bunker disebut "Fenomena Tupai Salak Bawah Tanah"), terlihat sangat gelisah hari itu. Beberapa bahkan tampak membawa remah-remah yang mencurigakan mirip bungkus aluminium foil emas, ciri khas Theobroma Ultima. Bams sempat mencoba menginterogasi seekor tupai, tetapi hanya mendapat jawaban berupa decitan marah dan lemparan kacang almond busuk. Manual Keamanan tidak memiliki prosedur untuk interogasi hewan pengerat mutan. Ini pasti pengalihan, Bams memutuskan.
+
+Petunjuk ketiga adalah Robot Pembersih Ultra-Canggih Tipe 7, atau RCUC-7. Robot ini bertugas menjaga lantai bunker tetap bersih mengkilap, tugas yang dilakukannya dengan efisiensi tanpa cela dan dengungan monoton yang menenangkan. Anehnya, rekaman kamera internal RCUC-7 selama 12 jam sebelum pencurian terhapus bersih. Pesan error yang muncul hanya "Kesalahan Sistem 42: Partisi Memori Penuh Cokelat?". Bams menatap RCUC-7 dengan curiga. Robot itu balas menatap dengan lensa kameranya yang biru dan tak berkedip. "Menurut Pasal 112, Ayat 3b," Bams membacakan dari manualnya, "Setiap peralatan elektronik yang menunjukkan perilaku mencurigakan harus diperiksa oleh teknisi bersertifikat atau, jika tidak tersedia, dipukul pelan dengan kunci Inggris." RCUC-7 berdengung sedikit lebih keras.
+
+## Dalang di Balik Layar (dan Debu Kakao)
+
+Sementara Bams sibuk mengumpulkan petunjuk palsu dan berkonsultasi dengan manualnya yang semakin tidak relevan, sebuah nama terus muncul dalam bisik-bisik staf BCSG yang ketakutan: Madame Esmeralda Von Chocoheim. Seorang sosialita Eropa misterius, pewaris kekayaan cokelat kuno, dan konon memiliki obsesi yang tidak sehat terhadap Theobroma Ultima. Dikatakan bahwa dia pernah mencoba membeli seluruh pasokan dunia dengan menawarkan sebuah negara kecil di Pasifik Selatan sebagai barter. Tawaran itu ditolak (negara kecil itu ternyata tidak memiliki pantai yang bagus).
+
+Bams awalnya mengabaikan rumor ini sebagai gosip murahan. Namun, ketika dia tidak sengaja menumpahkan kopi paginya ke panel kontrol RCUC-7 saat mencoba "memeriksanya" dengan ujung sepatunya, sesuatu yang aneh terjadi. Robot itu tidak korslet. Sebaliknya, ia memproyeksikan hologram kecil di udara. Bukan pesan darurat, melainkan wajah tersenyum sinis Madame Esmeralda Von Chocoheim.
+
+"Ah, Inspektur Perwira," suara hologram itu mendesis, terdengar seperti sutra yang digosokkan ke parutan keju. "Saya lihat Anda menemukan mainan kecil saya. Cukup ceroboh, menumpahkan kopi seperti itu. Tapi tak apa, rencananya sudah selesai."
+
+Terungkaplah kebenarannya, yang jauh lebih absurd daripada teori Profesor Quibble atau konspirasi tupai. Madame Von Chocoheim, yang ternyata adalah salah satu arsitek sistem keamanan BCSG bertahun-tahun lalu (sebelum dipecat karena mencoba memasang air mancur cokelat di ruang server), telah menanamkan backdoor di RCUC-7. Dia tidak perlu ninja atau laser. Dia hanya perlu meretas robot pembersih.
+
+RCUC-7 tidak mencuri cokelat batangan secara fisik. Itu terlalu kasar. Menggunakan pemancar frekuensi sonik ultra-rendah yang disamarkan sebagai pengharum ruangan otomatis (aroma vanila yang Bams cium!), robot itu menggetarkan molekul Theobroma Ultima pada frekuensi spesifik—frekuensi yang rumusnya ia curi dari catatan Profesor Quibble (coretan di papan tulis!). Keunikan struktur molekul Theobroma Ultima membuatnya sangat rentan. Cokelat batangan itu tidak dicuri, mereka dilarutkan menjadi debu kakao sub-mikroskopis yang tak terlihat. Debu ini kemudian disedot melalui sistem ventilasi darurat rahasia (yang juga dirancang Madame) dan dikumpulkan di sebuah silo tersembunyi di suatu tempat di bawah perkebunan teh di Puncak.
+
+## Akhir yang Manis (atau Pahit, Tergantung Perspektif)
+
+"Tapi... bagaimana?" gagap Bams, manualnya terlepas dari genggamannya.
+
+"Sains, Inspektur sayang," kata hologram Madame. "Dan sedikit obsesi yang tidak sehat. Sekarang, jika Anda permisi, saya punya monopoli euforia global untuk dibangun." Hologram itu berkedip dan menghilang.
+
+Namun, kopi Bams yang tumpah tadi ternyata bukan sekadar kecelakaan. Kafein dosis tinggi yang merembes ke sirkuit RCUC-7 menyebabkan reaksi berantai yang tidak terduga. Sistem navigasi robot itu menggila, membuatnya berputar tak terkendali sebelum menabrak dinding dan secara tidak sengaja mengaktifkan sistem pemadam kebakaran darurat bunker. Bukan air yang keluar, melainkan busa anti-statis super lengket yang dirancang untuk melumpuhkan penyusup elektronik. Busa itu menyelimuti RCUC-7 dan, secara kebetulan, juga menyumbat saluran ventilasi rahasia Madame.
+
+Di Puncak, Madame Von Chocoheim mendapati silo pengumpulnya hanya berisi udara beraroma vanila dan kekecewaan yang pekat. Rencananya gagal karena kombinasi kopi murahan dan sistem pemadam kebakaran yang terlalu bersemangat. Dia ditangkap beberapa jam kemudian saat mencoba menyuap penjaga pintu tol dengan resep cokelat truffle rahasia keluarganya.
+
+Inspektur Bams, meskipun tidak sepenuhnya mengerti apa yang terjadi, menulis laporan akhir yang mengaitkan keberhasilan investigasi dengan kepatuhannya pada manual (terutama pasal tentang memeriksa peralatan dengan hati-hati, meskipun dia menggunakan sepatunya). Dia dipromosikan menjadi Kepala Divisi Investigasi Anomalitas Kuliner Antar Benua. Cadangan Theobroma Ultima memang hilang selamanya, berubah menjadi debu tak terlihat yang kini mungkin melapisi paru-paru para pekerja di perkebunan teh Puncak, membuat mereka sedikit lebih bahagia tanpa tahu mengapa. Profesor Quibble menerbitkan makalah tentang "Potensi Transmutasi Kakao Melalui Tumpahan Kopi yang Tidak Disengaja", yang segera memenangkan Ig Nobel Prize. Dan tupai-tupai mutan? Mereka tetap menjadi hama, sesekali terlihat mencoba mengunyah kabel serat optik dengan tatapan euforia yang samar di mata kecil mereka. Dunia, seperti biasa, terus berputar dengan cara yang aneh dan sedikit lengket.
+
+---
+
+**Illustration:** "A chaotic scene inside a high-tech underground bunker. Inspector Bams, a slightly disheveled man in an ill-fitting suit, stares in confusion at a cleaning robot (RCUC-7) covered in sticky foam, which has crashed into a wall. Holographic dust motes resembling cocoa powder float in the air. In the background, Professor Quibble meditates blissfully in front of a complex equation involving chocolate bars and quantum symbols. Mutant squirrels wearing tiny foil hats peek from ventilation shafts. The overall style is whimsical, absurd, and slightly retro-futuristic."

@@ -1,0 +1,57 @@
+# Melodi Pemusnah Massal
+
+## Kota yang Bernyanyi (dengan Aroma Menyengat)
+
+Gempita Raya bukanlah kota yang akan Anda temukan di brosur pariwisata, kecuali jika brosur tersebut didesain oleh seseorang dengan selera humor yang sangat gelap atau indra penciuman yang sudah menyerah total pada kehidupan. Kota ini lebih dikenal karena TPA-nya, Tempat Pembuangan Akhir yang ironisnya tidak pernah benar-benar akhir, melainkan terus tumbuh secara vertikal dan horizontal, mengancam untuk menelan distrik pinggiran kota seperti puding karamel raksasa yang kedaluwarsa. Tumpukan sampah ini, yang oleh penduduk setempat dijuluki "Gunung Harum Semerbak" (sebuah contoh sarkasme lokal yang berkembang subur seperti jamur di lereng gunung itu sendiri), mengeluarkan buket aroma kompleks yang merupakan perpaduan antara telur busuk, kaus kaki basah yang terlupakan, ambisi politik yang gagal, dan sedikit nada putus asa.
+
+Di tengah keputusasaan olfaktori ini, hiduplah Barnaby Kertasura. Barnaby bukanlah pahlawan. Dia bahkan bukan karakter pendukung yang menarik. Dia adalah pegawai rendahan di Dinas Kebersihan dan Pertamanan Gempita Raya, divisi Pertamanan, yang ironisnya lebih banyak menghabiskan waktu memikirkan sampah daripada bunga marigold. Pekerjaannya sebagian besar melibatkan pengisian formulir dalam rangkap tiga tentang mengapa formulir rangkap dua sebelumnya tidak cukup, dan sesekali menyapu daun kering yang berani tumbuh di dekat bayangan Gunung Harum Semerbak. Namun, Barnaby memiliki hobi rahasia: dia adalah seorang kolektor audiophile yang sangat tidak konvensional. Dia mengumpulkan suara-suara urban – derit pintu engsel berkarat, lengkingan rem angkot mendadak, pertengkaran suami-istri dari apartemen sebelah, dan tentu saja, simfoni mekanis dari armada truk sampah kota. Dia menyebut proyeknya "Simfoni Bising Peradaban". Ini adalah proyek yang tidak pernah ia tunjukkan pada siapa pun, terutama karena bunyinya lebih mirip kucing yang sedang disiksa dengan garpu tala daripada sebuah simfoni.
+
+## Penemuan yang Tidak Disengaja (dan Tidak Musikal)
+
+Suatu Selasa pagi yang sangat Gempita Raya sekali (artinya: mendung, berbau aneh, dan diwarnai suara klakson yang tak sabaran), Barnaby sedang menjalankan misi pengumpulan suara terbarunya. Dia berdiri di dekat salah satu kaki Gunung Harum Semerbak, mikrofon paraboliknya diarahkan pada sebuah truk sampah tua yang sedang mengerang seperti paus sekarat saat mencoba memadatkan muatannya. Tiba-tiba, seorang anak kecil dengan sepeda butut melintas, membunyikan klaksonnya yang bunyinya mirip bebek tercekik. Hampir bersamaan, seekor kucing liar melompat dari tumpukan kardus, mengeluarkan suara mengeong panik yang tinggi, dan sebuah kaleng soda kosong yang dilempar dari jendela apartemen di atas mendarat di trotoar dengan desisan antiklimaks.
+
+Kombinasi suara – bebek tercekik, kucing panik, desisan soda – secara tidak sengaja terekam oleh mikrofon Barnaby bersamaan dengan erangan truk sampah. Dan kemudian sesuatu yang aneh terjadi. Tumpukan sampah tepat di depan Barnaby, setinggi manusia dewasa dan sebagian besar terdiri dari sisa makanan restoran Italia kemarin malam, tampak bergetar. Bukan getaran biasa karena truk, tapi getaran halus, seperti jeli raksasa yang sedang geli. Lalu, dengan suara pffft yang sangat lembut, sebagian kecil dari tumpukan itu runtuh menjadi gundukan debu halus berwarna abu-abu kecokelatan.
+
+Barnaby mengerjap. Dia melihat mikrofonnya, lalu ke tumpukan sampah yang kini sedikit lebih pendek, lalu kembali ke mikrofonnya. Mungkin dia kurang tidur. Mungkin aroma metana sudah mulai mempengaruhi otaknya. Dia mengangkat bahu, menganggapnya sebagai anomali acak yang sering terjadi di Gempita Raya (seperti hujan katak sesekali atau walikota yang tiba-tiba memutuskan untuk berbicara hanya dalam bahasa isyarat selama seminggu). Dia menyimpan rekamannya dan kembali ke kantor untuk mengisi formulir tentang formulir.
+
+## Pertemuan Dua Pikiran Eksentrik
+
+Namun, suara pffft itu terus menghantuinya. Malam itu, di apartemen kecilnya yang penuh dengan rekaman suara aneh, Barnaby memutar ulang kombinasi suara bebek-kucing-soda-truk itu. Dia mencoba memisahkannya, menganalisis frekuensinya dengan perangkat lunak audio murah yang ia unduh secara ilegal. Hasilnya adalah kekacauan sonik. Itu adalah anti-musik. Itu adalah suara yang akan membuat anjing menggonggong tanpa henti dan bayi menangis histeris.
+
+Merasa frustrasi dan sedikit gila, Barnaby teringat sebuah nama: Profesor Alula Nada. Profesor Nada adalah legenda lokal, seorang ahli akustik brilian yang karirnya tergelincir setelah ia bersikeras bahwa pola terbang burung camar dapat digunakan untuk memprediksi pasar saham (prediksinya secara konsisten salah, kecuali satu kali ketika secara kebetulan bertepatan dengan jatuhnya harga saham produsen pakan burung). Profesor Nada sekarang menjalankan laboratorium independen di ruang bawah tanah sebuah toko roti tua, didanai oleh proyek-proyek aneh seperti mencoba mengajarkan ikan mas bermain terompet.
+
+Dengan sedikit keberanian cair dari sebotol limun kedaluwarsa, Barnaby mengunjungi Profesor Nada. Laboratorium itu persis seperti yang dibayangkan: berantakan, penuh kabel berseliweran, osiloskop berkedip-kedip, dan koleksi garpu tala berbagai ukuran yang tergantung di dinding seperti trofi berburu yang sangat spesifik. Profesor Nada sendiri, seorang pria kecil dengan rambut putih acak-acakan dan kacamata tebal yang membuatnya terlihat seperti burung hantu yang terkejut, sedang mencoba menyetem biola menggunakan frekuensi dengungan lemari es.
+
+Barnaby, dengan canggung, menjelaskan penemuannya. Profesor Nada mendengarkan dengan saksama, sesekali menyela dengan pertanyaan seperti, "Apakah desisan sodanya diet atau reguler? Itu penting untuk harmonik ketiga," atau "Apakah kucingnya jantan atau betina? Resonansi vokal mereka berbeda secara signifikan pada oktaf kelima." Anehnya, Profesor Nada tidak menertawakan Barnaby. Sebaliknya, matanya berbinar di balik kacamata tebalnya.
+
+"Menarik!" seru Profesor Nada, hampir menjatuhkan biolanya. "Ini sesuai dengan teori saya tentang Resonansi Destruktif Molekuler! Setiap materi, Kertasura, setiap atom, bergetar pada frekuensi unik. Jika Anda dapat menemukan frekuensi resonansi yang tepat, atau lebih tepatnya, kombinasi frekuensi disonan yang menciptakan interferensi destruktif pada ikatan molekulernya... Anda bisa, secara teoretis, membongkar materi itu!"
+
+"Membongkar sampah?" tanya Barnaby, tidak yakin apakah dia baru saja menemukan solusi untuk masalah Gempita Raya atau hanya teman baru yang sama anehnya dengan dirinya.
+
+"Tepat! Dengan musik! Atau, lebih tepatnya, dengan anti-musik!" Profesor Nada menyeringai, memperlihatkan gigi yang tampak seperti baru saja digunakan untuk mengunyah baut. "Kita perlu mereplikasi suara itu, memperkuatnya! Kita butuh generator nada presisi tinggi, amplifier raksasa, dan mungkin beberapa terompet tuba yang dimodifikasi!"
+
+## Demonstrasi yang Menggemparkan (Secara Harfiah)
+
+Meyakinkan Walikota Basuki Megafon adalah tantangan tersendiri. Walikota Megafon adalah tipe orang yang percaya bahwa solusi untuk setiap masalah adalah berbicara lebih keras tentangnya. Setelah presentasi yang panjang dan penuh jargon teknis dari Profesor Nada (yang sebagian besar terdengar seperti omong kosong ilmiah, yang mungkin memang begitu), dan demonstrasi kecil menggunakan tumpukan kulit pisang dan generator nada portabel (yang berhasil mengubah kulit pisang menjadi debu halus beraroma pisang samar), Walikota Megafon akhirnya setuju untuk demonstrasi publik. Mungkin karena dia melihat potensi pidato yang sangat keras di depan kerumunan besar.
+
+Hari demonstrasi tiba. Sebuah panggung didirikan di tepi Gunung Harum Semerbak. Profesor Nada memasang serangkaian pengeras suara raksasa yang tampak seperti dipinjam dari konser rock dewa-dewa Norse, semuanya terhubung ke konsol penuh tombol dan kabel yang dikendalikan oleh Barnaby. Kerumunan warga Gempita Raya berkumpul, sebagian penasaran, sebagian skeptis, sebagian besar hanya berharap ada makanan gratis.
+
+Profesor Nada memberikan pengantar singkat (yang dengan cepat diambil alih oleh Walikota Megafon untuk pidato berapi-api tentang 'era baru kebersihan sonik'). Lalu, Barnaby, dengan tangan gemetar, menekan tombol 'PLAY'.
+
+Bukannya suara pffft lembut, yang keluar adalah raungan sonik yang mengerikan. Itu adalah kombinasi suara bebek tercekik, kucing panik, desisan soda, dan erangan truk sampah, tetapi diperkuat seribu kali lipat. Kaca jendela di gedung-gedung terdekat bergetar hebat. Anjing-anjing mulai melolong serempak. Beberapa warga langsung pingsan. Walikota Megafon menjatuhkan megafonnya dan menutupi telinganya.
+
+Tetapi berhasil. Gunung Harum Semerbak bergetar. Bukan getaran halus, tapi getaran dahsyat seperti gempa bumi lokal. Perlahan, tapi pasti, bagian depan gunung sampah itu mulai runtuh, bukan menjadi bongkahan, tetapi menjadi awan debu abu-abu kecokelatan yang membubung ke udara. Dalam beberapa menit, sebagian besar tumpukan sampah yang terlihat telah lenyap, digantikan oleh kabut debu yang menyelimuti area tersebut.
+
+## Akibat yang Tak Terduga (dan Berirama)
+
+Gempita Raya menjadi bersih. Anehnya bersih. Gunung Harum Semerbak menyusut drastis dalam beberapa minggu berikutnya berkat aplikasi rutin 'terapi sonik' (meskipun warga harus memakai penutup telinga kelas industri). Barnaby dan Profesor Nada dielu-elukan sebagai pahlawan.
+
+Namun, ada efek samping yang tidak terduga. Debu abu-abu kecokelatan itu, yang awalnya dianggap tidak berbahaya, ternyata memiliki sifat psikoaktif yang aneh. Siapa pun yang menghirupnya dalam jumlah yang cukup (yang hampir semua orang di Gempita Raya) mulai mengembangkan kecintaan yang tak dapat dijelaskan pada musik polka. Jalan-jalan dipenuhi orang-orang yang bersenandung polka, toko-toko memainkan polka tanpa henti, dan bahkan kucing-kucing liar tampak menggerakkan ekor mereka mengikuti irama oom-pah-pah.
+
+Gempita Raya telah memecahkan masalah sampahnya, hanya untuk menggantinya dengan epidemi polka. Barnaby Kertasura, sang kolektor suara bising, kini hidup di kota terbersih sekaligus paling monoton secara musikal di dunia. Profesor Nada, tentu saja, melihat ini sebagai peluang baru dan segera membuka "Institut Penelitian Akustik Polka". Walikota Megafon, setelah pulih dari trauma sonik, mengklaim bahwa polka selalu menjadi bagian dari visi pembangunannya untuk kota, dan segera membentuk marching band polka resmi balai kota.
+
+Dan begitulah Gempita Raya, kota yang pernah terkenal karena baunya, kini terkenal karena iramanya. Sebuah irama yang sama, terus-menerus, selamanya. Setidaknya, sampai seseorang secara tidak sengaja menemukan kombinasi suara baru yang mengubah semua orang menjadi penggemar berat death metal. Tapi itu cerita untuk hari lain.
+
+---
+
+**Illustration:** "A chaotic city square in Gempita Raya, previously overshadowed by a mountain of garbage now reduced to a smaller hill. In the foreground, Barnaby Kertasura awkwardly holds a parabolic microphone while Professor Alula Nada maniacally conducts giant, rusty speakers blasting visible sound waves towards the remaining trash heap. Dust clouds swirl around, and scattered citizens, including the mayor holding a dropped megaphone, are inexplicably breaking into spontaneous, slightly crazed polka dances, some with confused pets joining in. The overall mood is absurdly cheerful yet sonically painful."

@@ -1,0 +1,45 @@
+# Undian Kehormatan Katana Emas
+
+## Sebuah Pengumuman yang Mengguncang Dunia Perkantoran
+
+Bagi Budi Santoso, seorang akuntan junior di firma akuntansi "Hitung Cepat Pasti Untung" (yang mottonya seringkali lebih optimis daripada kenyataan laporan keuangannya), hidup adalah serangkaian angka yang monoton dan secangkir kopi instan yang terlalu manis. Hari-harinya diisi dengan menatap layar spreadsheet yang memancarkan cahaya biru redup, sesekali diselingi suara ketukan keyboard dari rekan kerja yang sama-sama tampak kehilangan semangat hidup. Hingga suatu pagi, sebuah pamflet berwarna mencolok, diselipkan di bawah pintu kantor oleh entah siapa, mengubah segalanya. Atau setidaknya, mengubah rutinitas paginya yang biasanya hanya diisi dengan mencari donat sisa dari rapat kemarin.
+
+Pamflet itu mengiklankan "Lotere Nasional Shinobi Sejahtera", sebuah program baru yang—menurut teks promosinya yang penuh tanda seru—disponsori langsung oleh Kementerian Urusan Tak Terduga dan Kebudayaan Populer (sebuah kementerian yang keberadaannya sering diperdebatkan dalam rapat kabinet, biasanya setelah makan siang). Hadiah utamanya bukanlah tumpukan uang yang bisa membuat orang pensiun dini dan membeli pulau pribadi kecil-kecilan, melainkan sesuatu yang jauh lebih... spesifik. Pemenang utama akan mendapatkan "Kesempatan Emas Seumur Hidup untuk Dilatih Menjadi Ninja Modern di bawah Bimbingan Master Kenjiro Legendaris".
+
+Budi, yang pengetahuan tentang ninja hanya sebatas film kartun masa kecil dan beberapa meme di internet, agak bingung. "Ninja modern?" gumamnya pada dirinya sendiri, sambil mencoba mengabaikan tumpukan faktur yang menatapnya penuh harap. "Apakah itu berarti mereka bisa menyelinap masuk ke sistem pajak tanpa terdeteksi?" Imajinasi Budi melayang. Mungkin ninja modern bertugas mengirimkan surat tilang super cepat atau mengaudit laporan keuangan perusahaan multinasional dalam semalam. Kedengarannya... lebih menarik daripada menghitung penyusutan aset tetap. Di sudut pamflet, ada gambar siluet seseorang berjongkok di atap gedung pencakar langit, memegang sesuatu yang tampak seperti laptop alih-alih pedang. Di bawahnya, tulisan kecil: "Teknologi adalah Katana Baru Kami!"
+
+Yang paling menarik perhatian Budi adalah kalimat: "Termasuk akomodasi penuh dan tunjangan harian setara gaji manajer menengah!" Kata 'tunjangan' dan 'manajer menengah' adalah mantra sakti bagi Budi. Dia tidak terlalu peduli soal menjadi ninja, tapi prospek tunjangan dan status setara manajer? Itu seperti menemukan oasis di tengah gurun spreadsheet. Tanpa pikir panjang, dia mengisi formulir pendaftaran online yang rumit, yang entah mengapa menanyakan hal-hal seperti "Seberapa cepat Anda bisa melipat pakaian sambil menahan napas?" dan "Pilih senjata ninja favorit Anda: a) Shuriken b) Kusarigama c) Stapler Kantor d) Lainnya (sebutkan)". Budi memilih Stapler Kantor, berpikir itu pilihan yang paling praktis.
+
+## Proses Seleksi yang Lebih Aneh dari Laporan Laba Rugi
+
+Beberapa minggu kemudian, sebuah email resmi dengan subjek "SELAMAT! Anda Memasuki Tahap Bayangan!" mendarat di kotak masuk Budi. Rupanya, jawaban "Stapler Kantor"-nya dianggap "luar biasa inovatif dan menunjukkan pemikiran di luar kotak bambu tradisional". Tahap seleksi pertama diadakan di sebuah gedung olahraga tua yang disewa khusus, yang baunya seperti campuran keringat, kapur barus, dan harapan yang pupus.
+
+Para kandidat lain tampak... berdedikasi. Ada seorang pria kurus tinggi bernama Joko "Bayangan" Prakoso yang datang mengenakan pakaian serba hitam ketat (yang sepertinya dibeli dari toko perlengkapan tari balet) dan terus-menerus mencoba berjalan tanpa suara di lantai kayu yang berderit keras. Ada juga seorang wanita paruh baya bernama Ibu Laksmi yang membawa tas jinjing besar berisi "ramuan herbal ninja" buatannya sendiri, yang aromanya membuat beberapa kandidat pingsan.
+
+Tes pertama adalah "Menyelinap Melewati Sensor Gerak". Panitia, yang terdiri dari beberapa pegawai negeri sipil berwajah datar yang mengenakan lencana bertuliskan "Panitia Lotere Shinobi", memasang serangkaian bel kecil yang dihubungkan dengan benang tipis di sepanjang ruangan. Tugasnya sederhana: lewati tanpa membunyikan bel. Joko "Bayangan" mencoba merayap seperti ular, tapi kakinya tersangkut benang dan dia berakhir terjerat seperti kepompong yang gagal. Ibu Laksmi mencoba melemparkan bubuk tidurnya ke arah bel, yang tentu saja tidak berhasil dan hanya membuat panitia bersin-bersin.
+
+Budi, yang merasa ini semua semakin tidak masuk akal, memutuskan untuk melakukan apa yang biasa dia lakukan saat menghindari bosnya yang ingin menanyakan progres laporan: dia berjalan saja lurus ke depan dengan tatapan kosong, seolah-olah tidak ada apa-apa di sana. Ajaibnya, dia tidak menyentuh satu benang pun. Salah satu panitia mencatat sesuatu di papannya. "Pendekatan Zen yang mengejutkan," gumamnya. "Atau mungkin dia hanya beruntung."
+
+Tes kedua adalah "Identifikasi Jejak Kaki Musuh". Para kandidat diberi selembar kertas berisi berbagai macam jejak: sepatu bot, sandal jepit, sepatu hak tinggi, dan... jejak kaki bebek. Tugasnya adalah menentukan mana yang paling mungkin ditinggalkan oleh "agen musuh". Sementara yang lain berdebat sengit tentang sudut langkah dan tekanan tumit, Budi, yang teringat pada tetangganya yang memelihara bebek di halaman belakang, dengan yakin menunjuk jejak kaki bebek. "Jelas ini," katanya. "Bebek bisa sangat licik." Panitia saling berpandangan, lalu salah satu dari mereka mengangkat bahu. "Logika yang tidak terduga. Dicatat."
+
+Tes terakhir adalah "Ujian Kesabaran: Menunggu Antrian Birokrasi". Para kandidat diminta duduk di kursi plastik yang tidak nyaman selama tiga jam tanpa melakukan apa-apa, hanya untuk diberitahu bahwa formulir mereka kurang satu materai. Ini, menurut panitia, adalah simulasi realistis dari banyak misi ninja modern yang melibatkan kesabaran tingkat tinggi saat berurusan dengan administrasi pemerintah. Banyak kandidat yang menyerah, mengumpat, atau tertidur. Budi, yang sudah terbiasa menunggu berjam-jam di kantor pajak atau bank, hanya duduk tenang sambil menghitung ulang anggaran bulanannya dalam hati. Dia lulus dengan nilai tertinggi.
+
+## Pengumuman Pemenang dan Sebuah Kebenaran yang Lebih Aneh dari Angka Kredit
+
+Hari pengumuman tiba. Budi, bersama beberapa finalis lain yang tampak tegang (termasuk Joko yang masih mencoba berjalan tanpa suara dan Ibu Laksmi yang kehabisan ramuan), dikumpulkan di aula utama Kementerian Urusan Tak Terduga. Panggung dihiasi spanduk besar bertuliskan "Shinobi Sejahtera: Mengabdi dalam Bayangan!".
+
+Seorang pejabat tinggi berpidato panjang lebar tentang pentingnya ninja dalam era digital dan bagaimana program ini akan merevolusi... sesuatu. Budi tidak terlalu mendengarkan; dia lebih fokus pada meja prasmanan di sudut ruangan. Akhirnya, nama pemenang diumumkan. Dan, sungguh di luar dugaan Budi sendiri, namanya yang disebut.
+
+"Budi Santoso! Dengan pendekatan inovatifnya terhadap stapler kantor dan kesabarannya yang luar biasa dalam menghadapi birokrasi, dialah Shinobi Sejahtera kita!"
+
+Budi naik ke panggung, bingung tapi senang membayangkan tunjangan setara manajer menengah. Pejabat itu menyerahkan sebuah map tebal. "Ini kontrak Anda dan detail pelatihan di bawah Master Kenjiro."
+
+Budi membuka map itu dengan antusias. Di halaman pertama, tertulis besar-besar: "Selamat Datang di Divisi Kearsipan Rahasia Tingkat Tinggi (Kode Nama Operasi: Ninja Fotokopi)". Di bawahnya, deskripsi tugas: "Bertanggung jawab untuk menyortir, mengklasifikasikan, dan memfotokopi dokumen rahasia negara dengan kecepatan dan keakuratan setingkat ninja. Kemampuan menyelinap diperlukan untuk mengambil kertas dari printer tanpa mengganggu departemen lain. Penguasaan stapler kantor adalah aset utama."
+
+Tidak ada kata tentang tunjangan setara manajer menengah. Hanya gaji standar pegawai arsip, ditambah bonus kecil jika berhasil memfotokopi lebih dari seribu halaman dalam sehari. Master Kenjiro Legendaris ternyata adalah nama mesin fotokopi canggih buatan Jepang yang baru dibeli kementerian.
+
+Budi terdiam. Dia melihat ke arah panitia yang tersenyum puas. Dia melihat ke arah Joko "Bayangan" yang tampak patah hati. Dia melihat ke arah Ibu Laksmi yang sedang menawarkan ramuan penenang pada Joko. Hidupnya, yang tadinya serangkaian angka monoton, kini berubah menjadi serangkaian tumpukan kertas yang harus difotokopi. Setidaknya, dia sekarang punya alasan bagus untuk menguasai stapler kantornya. Mungkin dia bisa mengembangkannya menjadi senjata rahasia. Siapa tahu? Di dunia birokrasi, segalanya mungkin terjadi.
+
+---
+
+**Illustration:** "An awkward-looking office accountant, Budi Santoso, standing on a stage decorated with 'Shinobi Sejahtera' banners, looking utterly confused while holding a thick folder labeled 'Ninja Fotokopi Division'. Around him, stern-faced government officials in suits applaud politely, while a sleek, high-tech photocopier named 'Master Kenjiro' gleams menacingly in the background. One losing ninja candidate sulks in the corner, tangled in red tape."

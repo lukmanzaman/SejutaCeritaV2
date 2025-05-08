@@ -1,0 +1,45 @@
+# Kilau Fana di Antrean Fana
+
+### Di Mana Logika Berakhir dan Antrean Dimulai
+
+Pagi itu, Kota Megapolitan tidak seperti biasanya. Bukan karena tingkat polusinya tiba-tiba turun ke level yang bisa ditoleransi oleh paru-paru normal, atau karena sistem transportasi publiknya secara ajaib berfungsi tanpa ada satu pun armada yang mogok di tengah persimpangan paling krusial. Tidak, pagi itu berbeda karena ribuan orang, dari berbagai lapisan stratosfer sosial, memutuskan bahwa berdiri berdesak-desakan di bawah terik matahari tropis selama delapan jam adalah penggunaan waktu yang jauh lebih produktif daripada, katakanlah, bekerja atau memastikan kucing peliharaan mereka tidak mencoba menguasai dunia melalui kontrol pikiran berbasis dengkuran.
+
+Penyebab kegilaan massal ini adalah peluncuran produk terbaru dari Pancaran Semesta Kosmetika (yang oleh para pesaingnya dengan sinis disingkat PSK): "Serum Kilau Kejora Fajar Abadi Edisi Terbatas Sekali Seumur Hidup Atau Sampai Stok Habis, Mana Saja yang Lebih Dulu". Nama yang, harus diakui, lebih panjang dari daftar efek sampingnya—yang menurut rumor, belum teridentifikasi sepenuhnya karena para ilmuwan di lab PSK terlalu sibuk mengagumi kilauannya sendiri di cermin.
+
+Winda Lestari, seorang jurnalis gaya hidup yang tingkat sinismenya hanya bisa disaingi oleh mesin penjual otomatis yang menelan uang tanpa mengeluarkan minuman, ditugaskan meliput fenomena ini. "Ini bukan berita, ini studi kasus histeria massal," gerutunya pada editornya melalui telepon genggam yang baterainya sudah sekarat karena terlalu banyak memotret ekspresi putus asa di wajah para pengantre.
+
+"Anggap saja antropologi urban, Win," jawab suara editornya yang terdengar seperti sedang mengunyah keripik singkong dengan semangat olimpiade. "Cari tahu kenapa serum seharga ginjal bekas ini bisa bikin orang lupa caranya berpikir rasional. Ada bonus kalau kau bisa bawa pulang satu botol untukku." Winda menutup telepon dengan perasaan campur aduk antara ingin muntah dan ingin bergabung dengan sekte pemuja serum tersebut, hanya untuk melihat apa yang terjadi.
+
+### Misteri Serum dan Rumor yang Lebih Berkilau
+
+Menurut brosur resmi (yang dicetak di atas kertas berbahan dasar serat bambu langka yang hanya tumbuh di lereng gunung berapi aktif dan dipetik oleh perawan desa saat bulan purnama), Serum Kilau Kejora Fajar Abadi mengandung "Partikel Cahaya Sub-Atomik" yang diekstrak dari "embun pagi di dimensi keempat" dan "Filtrat Kebahagiaan Murni™". Klaimnya? Membuat kulit penggunanya tidak hanya tampak lebih muda, tapi juga "memancarkan aura positif yang mampu menenangkan bayi menangis dan melunakkan hati petugas pajak."
+
+Tentu saja, rumor yang beredar di antrean jauh lebih menarik. Ada yang bilang serum itu mengandung serbuk dari meteorit yang jatuh di halaman belakang rumah CEO PSK. Ada lagi yang bersumpah serum itu dibuat dari air mata unicorn yang menangis karena menonton sinetron melodrama lokal. Versi paling populer, yang disebarkan oleh seorang pria berjaket kulit di tengah kerumunan yang jelas-jelas kepanasan, adalah bahwa serum itu bisa memberikan kemampuan telepati terbatas, khusus untuk menebak kapan diskon besar-besaran akan datang. Ini adalah umpan palsu yang sangat efektif; orang-orang mulai saling pandang dengan curiga, mencoba membaca pikiran tentang posisi antrean masing-masing.
+
+Winda mewawancarai beberapa pengantre. Ibu Ratna, seorang sosialita yang datang dengan sopir pribadi dan payung ber-AC, mengaku tidak tahu persis apa fungsi serum itu. "Tapi semua teman arisan saya sudah pesan, darling. Masa saya ketinggalan? Nanti apa kata dunia?" Di sebelahnya, Pak Broto, yang memperkenalkan diri sebagai "Kurator Koleksi Kosmetik Langka Nusantara", menunjukkan foto-foto koleksinya di ponsel: lipstik edisi pelantikan presiden pertama, bedak dingin peninggalan kerajaan Majapahit (diragukan keasliannya), dan kini, ia bertekad menambahkan Serum Kilau Kejora ke museum pribadinya (yang berlokasi di lemari kaca ruang tamunya).
+
+### Perjuangan Mendapatkan Kilau atau Sekadar Kotaknya
+
+Menjelang siang, pintu Pusat Perbelanjaan Raksasa Megah Jaya Sentosa akhirnya dibuka. Kerumunan yang tadinya hanya berdesakan kini berubah menjadi tsunami manusia yang menyerbu konter PSK. Winda, terdorong oleh naluri jurnalistik (dan sedikit ketakutan akan kemarahan editornya jika pulang tanpa cerita), ikut terseret arus.
+
+Suasana di dalam lebih mirip zona perang daripada area perbelanjaan. Orang-orang saling sikut, beberapa bahkan menggunakan tas belanja desainer sebagai senjata tumpul. Sistem penjualan online yang katanya canggih, dengan "antrean virtual berbasis kecerdasan buatan yang adil dan merata", langsung lumpuh setelah menerima traffic setara dengan seluruh populasi benua kecil yang mencoba memesan pizza secara bersamaan.
+
+Di tengah kekacauan, Winda melihat sesuatu yang aneh. Beberapa orang yang berhasil mendapatkan kotak serum terlihat lebih tertarik pada tas belanja kertas berwarna perak holografik yang diberikan gratis daripada isi serumnya. Mereka memegang tas itu dengan hati-hati, memotretnya dari berbagai sudut, sementara kotak serumnya sendiri dimasukkan begitu saja ke dalam tas lain yang lebih besar. Ini adalah petunjuk pertama, sebuah anomali kecil dalam narasi besar kegilaan serum.
+
+Winda berhasil mendekati konter, nyaris terjepit di antara Pak Broto yang sedang bernegosiasi sengit dengan petugas tentang kemungkinan membeli sampel kosong, dan seorang influencer muda yang sedang melakukan siaran langsung sambil menangis haru (atau mungkin karena terjepit). Dengan sisa tenaga dan kelicikan yang hanya dimiliki jurnalis yang kepepet deadline, Winda berhasil menyodorkan kartu kreditnya dan mendapatkan satu kotak terakhir Serum Kilau Kejora Fajar Abadi. Kemenangan kecil yang terasa hampa.
+
+### Efek Kaleidoskop: Ketika Tas Lebih Berharga dari Serum
+
+Dalam perjalanan pulang, terjebak macet (karena Kota Megapolitan selalu menemukan cara untuk kembali normal dengan caranya sendiri), Winda membuka kotak serumnya. Isinya adalah botol kecil berisi cairan keemasan yang berkilauan lembut. Tidak ada aura magis, tidak ada bisikan dari dimensi keempat. Baunya seperti campuran bunga melati dan cairan pembersih lantai.
+
+Lalu, ponselnya berdering. Editornya lagi. "Win, kau tidak akan percaya ini! Berita baru masuk! Ternyata tas belanja PSK yang perak itu dirancang oleh 'Si Seniman Misterius Trotoar' yang grafiti-nya kemarin viral karena disangka peta harta karun alien! Harga tasnya di pasar kolektor sekarang lima kali lipat harga serumnya!"
+
+Winda terdiam, menatap tas belanja perak holografik yang tergeletak di kursi sebelahnya. Kemudian dia melihat kotak serum di tangannya. Semua kegilaan, antrean panjang, desas-desus absurd, perjuangan brutal... ternyata bukan karena serumnya. Bukan karena Partikel Cahaya Sub-Atomik atau Filtrat Kebahagiaan Murni™. Itu semua karena tas kertas gratisannya. Efek kaleidoskop realitas baru saja menghantam Winda dengan kekuatan penuh. Informasi baru ini mengubah segalanya. Kehebohan ini adalah tentang seni jalanan yang tidak sengaja bertemu kapitalisme oportunistik.
+
+Dia mulai tertawa. Tawa yang berawal dari kekesalan, berubah menjadi geli, dan akhirnya menjadi tawa lepas seorang yang baru saja menyaksikan puncak absurditas alam semesta terwujud dalam bentuk antrean kosmetik.
+
+Beberapa minggu kemudian, Serum Kilau Kejora Fajar Abadi diam-diam ditarik dari peredaran. Bukan karena efek samping berbahaya atau protes konsumen. Menurut siaran pers resmi PSK yang sangat singkat dan penuh tipo, penarikan dilakukan karena "ketidaksesuaian minor pada tingkat kilauan yang tidak memenuhi standar kesempurnaan imajiner kami". Namun, Winda tahu cerita sebenarnya dari sumber dalamnya: ternyata serum itu menyebabkan alergi aneh pada sebagian kecil pengguna – mereka mulai bersin dengan nada dasar yang sama persis dengan jingle iklan PSK. Sebuah ironi puitis yang hanya bisa diciptakan oleh alam semesta yang punya selera humor aneh. Tas belanjanya? Kini dipajang di galeri seni modern, dihargai setara mobil sedan kelas menengah. Dan Winda? Dia menulis artikel investigasi tentang fenomena tersebut, yang memenangkan penghargaan "Tulisan Paling Membingungkan Tahun Ini". Dia tidak pernah memakai serum itu, tapi tas belanjanya dia simpan. Siapa tahu, mungkin suatu hari nanti bisa ditukar dengan pulau kecil. Atau setidaknya, persediaan keripik singkong seumur hidup.
+
+---
+
+**Illustration:** "A chaotic scene inside a brightly lit, overly sterile cosmetics counter. Exaggeratedly desperate shoppers with wild eyes are elbowing each other, reaching frantically for small, glowing golden serum bottles. In the foreground, a woman in a chic but slightly disheveled journalist outfit is holding up a shimmering silver paper bag with a cryptic graffiti symbol on it, looking more bewildered by the bag than the serum box she also holds. In the background, a bored-looking shop assistant yawns widely amidst the pandemonium. The overall style is cartoonish and absurd, reminiscent of Terry Gilliam's animations."

@@ -1,0 +1,37 @@
+# Departemen Pesan Menjadi Batu
+
+## Perihal Komunikasi Yang Benar Benar Permanen
+
+Di lantai empat setengah Gedung Birokrasi Sentral, sebuah bangunan yang didesain oleh arsitek yang jelas-jelas membenci sinar matahari dan kebahagiaan, Departemen Komunikasi Permanen (DKP) sedang mengalami revolusi. Atau mungkin lebih tepatnya, sebuah pembekuan massal yang terorganisir. Sejak Memo Internal 7-Gamma-Stroke-9 tentang "Optimalisasi Penyampaian Pesan Non-Reversibel" disahkan—sebuah memo yang ironisnya dikirim melalui sistem email lama yang rentan terhapus—cara orang menyampaikan ketidaksetujuan, perintah mendesak, atau sekadar ucapan "selamat pagi" yang sangat tegas, telah berubah secara fundamental.
+
+Alat komunikasi utama yang baru adalah Kepala Medusa Bersertifikat™ (KMB), Seri IV "GorgonEye". Setiap unit datang dalam wadah titanium berpendingin, lengkap dengan manual setebal buku telepon kota kecil (yang isinya sebagian besar adalah peringatan hukum dan diagram cara tidak melihat langsung ke dalamnya) dan sepasang Kacamata Pelindung Reflektif Optima™ model "Jangan Kaku". Penggunaannya, secara teori, sederhana: arahkan ujung bisnis kepala ke penerima yang dituju (atau setidaknya ke arah umum mereka), tekan tombol aktivasi berlapis timah, dan pesan Anda akan terkirim dengan tingkat finalitas yang sebelumnya hanya bisa diimpikan oleh manajer tingkat menengah yang frustrasi. Penerima, atau apa pun yang kebetulan berada di jalur sorotan pandangan maut itu, akan menerima pesan tersebut dalam bentuk transformasi instan menjadi patung batu yang sangat detail. Efisien. Permanen. Sedikit merepotkan jika Anda salah sasaran dan mengenai mesin fotokopi kesayangan departemen. Lagi.
+
+## Seorang Pegawai Bernama Cecil Dan Kegelisahan Optik
+
+Cecil Bumbleforth, seorang pegawai rendahan di Sub-bagian Verifikasi Stempel Karet, mendapati dirinya menatap KMB Unit 7 dengan kecemasan yang biasanya hanya dia rasakan ketika menyadari persediaan biskuit jahe di laci mejanya menipis secara misterius. Hari ini, dia harus mengirim memo konfirmasi penerimaan formulir B-12(γ) kepada atasannya, Tuan Horace Grumblesole, seorang pria yang komunikasinya sebelum era KMB sebagian besar terdiri dari geraman dan tatapan tajam yang, sejujurnya, tidak terlalu jauh berbeda efeknya.
+
+Masalahnya bukan pada pengiriman pesan itu sendiri. Cecil sudah hafal protokolnya: isi Formulir Permintaan Aktivasi KMB rangkap lima, dapatkan stempel persetujuan dari tiga sub-departemen berbeda (termasuk Departemen Pencegahan Pembekuan Tidak Sengaja), kenakan Kacamata Optima™, dan berdoa agar Tuan Grumblesole sedang tidak membungkuk untuk mengikat tali sepatunya pada saat transmisi. Masalahnya adalah Cecil agak rabun dekat, dan Kacamata Optima™ cenderung membuat segalanya terlihat sedikit... hijau dan bergoyang. Membidik dengan akurat menjadi tantangan tersendiri. Terakhir kali dia mencoba mengirim pesan "Setuju" ke bagian Keuangan, dia secara tidak sengaja membekukan seekor lalat yang sedang sial melintas, menciptakan karya seni miniatur yang kini dipajang (lengkap dengan plakat "Insiden 4B") di lobi.
+
+"Sudah siap, Cecil?" tanya Brenda Putterworth dari meja seberang, sambil mengkilapkan Kacamata Optima™ miliknya dengan kain mikrofiber khusus anti-gorgon. Brenda adalah veteran KMB, terkenal karena kemampuannya membekukan target bergerak seukuran tikus kantor dari jarak dua puluh meter. Dia pernah memenangkan taruhan kantor dengan membekukan donat terakhir di troli makanan ringan tepat sebelum Barnaby dari Akuntansi bisa meraihnya.
+
+"Hampir, Brenda," gumam Cecil, menyetel fokus imajiner pada KMB Unit 7. "Hanya memastikan sudutnya tepat. Tuan Grumblesole duduk di dekat jendela hari ini. Tidak ingin mengenai pot tanaman kaktus kesayangannya." Pot kaktus itu, sebuah spesimen berduri bernama 'Spike', adalah satu-satunya hal di kantor yang tampaknya ditakuti Tuan Grumblesole. Ada rumor bahwa kaktus itu pernah jatuh menimpa prototipe awal KMB, dan secara ajaib, kaktus itu yang menang.
+
+## Insiden Internasional Kecil Dan Seni Interpretasi Patung
+
+Proses pengiriman pesan berjalan lebih lancar dari yang Cecil khawatirkan. Dengan bantuan Brenda yang memberikan arahan seperti navigator kapal ("Sedikit ke kiri... tidak, kiri saya... tahan... AKTIFKAN!"), seberkas energi tak terlihat melesat melintasi ruangan. Tidak ada suara, hanya keheningan mendadak yang diikuti oleh bunyi "cling" samar saat pena Tuan Grumblesole jatuh dari tangannya yang kini sekeras granit. Misi berhasil. Tuan Grumblesole telah menerima konfirmasi formulir B-12(γ) dalam format yang paling tidak bisa diperdebatkan.
+
+Namun, drama hari itu belum berakhir. Beberapa jam kemudian, kepanikan melanda lantai empat setengah. Sebuah pesan KMB darurat diterima dari Departemen Hubungan Antar Lembaga. Pesan itu sendiri cukup standar – permintaan data kuartalan – tetapi targetnya meleset. Alih-alih mengenai kepala departemen mereka, sorotan pandangan maut itu entah bagaimana terpantul oleh nampan roti lapis aluminium foil dan mengenai Duta Besar Republik Kecil Tetangga yang kebetulan sedang berkunjung untuk membahas perjanjian impor keju.
+
+Situasi menjadi tegang. Membatalkan pembekuan bukanlah pilihan (teknologi itu masih dalam tahap "sangat eksperimental dan cenderung meledak"). Diplomasi normal juga sulit dilakukan ketika salah satu pihak secara permanen membeku dalam pose terkejut dengan sepotong roti gandum menempel di dagunya.
+
+Di sinilah Cecil, secara tak terduga, menjadi pahlawan. Saat para petinggi panik, Cecil, dengan kacamatanya yang sedikit miring, mengamati patung sang Duta Besar. "Lihat," katanya pelan, menunjuk ke arah tangan patung yang membatu. "Jari telunjuknya menunjuk ke formulir perjanjian keju. Dan ekspresinya... itu bukan keterkejutan. Itu... persetujuan antusias!"
+
+Semua orang menoleh. Benar saja, jika dilihat dari sudut yang tepat, dengan sedikit imajinasi dan keinginan kuat untuk menghindari perang dagang gara-gara roti lapis, ekspresi sang Duta Besar memang bisa diartikan sebagai "Ya Tuhan, keju ini luar biasa! Saya setuju!". Krisis diplomatik berhasil dihindari berkat interpretasi kreatif terhadap seni patung yang tidak disengaja. Cecil mendapat pujian (dalam bentuk anggukan singkat dari Tuan Grumblesole yang sudah kembali normal setelah jam kerja, karena efek KMB Seri IV ternyata hanya bertahan selama 8 jam kerja standar, sebuah detail yang terlupakan dalam manual).
+
+## Realitas Yang Membatu
+
+Keesokan harinya, Cecil kembali bekerja, menemukan memo baru di mejanya. Kali ini bukan dari Tuan Grumblesole, tetapi sebuah patung kecil berbentuk jempol ke atas, terbuat dari batu giok halus. Itu adalah bonus kinerjanya. Di dunia komunikasi permanen, apresiasi pun disampaikan dengan cara yang solid. Cecil meletakkannya di sebelah patung lalat beku. Koleksinya bertambah. Dia mulai berpikir, mungkin sistem ini tidak terlalu buruk. Setidaknya, tidak ada lagi rapat panjang yang membosankan. Kecuali jika Anda adalah pembicara utama dan seseorang memutuskan untuk memberikan "umpan balik permanen" di tengah presentasi Anda.
+
+---
+
+**Illustration:** "A bewildered office worker wearing overly large, green-tinted safety goggles nervously aiming a futuristic, chrome Medusa head device (with wires coming out of the neck stump) across a cluttered, beige office cubicle farm. In the background, a half-petrified man (mid-sneeze) stands frozen next to a water cooler, and a small, perfectly petrified pigeon sits atop a filing cabinet labeled 'PENDING PETRIFICATION'."

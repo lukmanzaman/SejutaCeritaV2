@@ -1,0 +1,85 @@
+# Peraturan Absurd Tentang Panel dan Puja Puji
+
+Di Kota Puspalarang, yang sebelumnya hanya dikenal karena obsesi kolektif terhadap budidaya bunga krisan dan festival layang-layang tahunan yang sering berakhir ricuh karena perebutan benang gelasan, sebuah dekrit baru turun dari langit birokrasi. Dekrit ini, dikenal sebagai REGULASI BARU NOMOR 77/KOMIK/2024, mewajibkan seluruh warga untuk memuja komik Jepang, atau manga, sebagai bagian integral dari kehidupan spiritual dan kewarganegaraan. Kebijakan ini diterima dengan tingkat kebingungan yang hanya bisa disaingi oleh instruksi perakitan furnitur impor tanpa gambar.
+
+Pak Tejo, seorang pegawai negeri sipil paruh baya di Dinas Pertamanan dan Pemakaman Bunga Layu, kini mendapati dirinya dipindahtugaskan ke lembaga baru yang dibentuk secara kilat: Kantor Urusan Komikologi dan Ilustrasi Sakral (KUKIS). Meja kerjanya yang dulu dihiasi pot-pot anggrek bulan mini, kini dijejali tumpukan manga genre isekai dan shonen yang sampulnya menampilkan karakter-karakter dengan mata sebesar piring makan dan rambut yang menentang hukum gravitasi. Ia menatap lembaran peraturan baru itu dengan pandangan kosong, mencoba memahami mengapa kini ia harus mengurus izin pendirian "Altar Manga Rumahan" alih-alih izin pemangkasan pohon beringin keramat.
+
+## Babak Baru Kehidupan Bernegara (dan Berpanel)
+
+Kota Puspalarang bereaksi dengan cara yang bisa ditebak: kombinasi antara kepanikan, kepatuhan buta, dan oportunisme licik. Bu Susi, tetangga sebelah Pak Tejo yang terkenal dengan kebun mawarnya yang presisi dan gosipnya yang lebih presisi lagi, adalah salah satu yang pertama beradaptasi. Dengan semangat ’45 yang biasanya ia curahkan untuk lomba menghias gapura 17-an, ia mengubah teras rumahnya menjadi kuil manga mini.
+
+"Lihat, Pak Tejo!" serunya suatu pagi, menunjuk tumpukan manga Naga Bola Z (parodi dari serial populer tentang bola-bola naga) yang ditata di atas meja antik, dikelilingi rangkaian bunga sedap malam dan kenanga. "Ini saya persembahkan untuk Sang Goku, semoga panen mangga saya tahun ini berlimpah!"
+
+Pak Tejo hanya bisa mengangguk pelan, otaknya masih mencoba memproses hubungan kausalitas antara seorang petarung alien fiktif dengan hasil panen mangga di iklim tropis. "Iya, Bu Susi. Sangat... artistik," gumamnya, memperhatikan bagaimana Bu Susi dengan khidmat menyalakan dupa di depan gambar karakter berambut kuning jabrik. Di sebelahnya, sebuah volume Narutoh Shippudding (kisah ninja remaja penyuka mi instan) diletakkan terbuka pada halaman yang menampilkan jurus bayangan, seolah-olah sedang memberikan wejangan pagi.
+
+Di kantor KUKIS yang baru, suasananya tak kalah absurd. Kepala Dinas, Bapak Purnomo Adi Kertas, seorang mantan pejabat dari Direktorat Jenderal Perikanan Air Tawar yang terkenal karena tesisnya tentang pola kawin ikan cupang hias, tampak sama bingungnya. Ia mondar-mandir di ruangannya yang kini dihiasi poster-poster Satu Potong (petualangan bajak laut mencari harta karun legendaris) dan Pahlawan Akademiaku (sekolah untuk pahlawan super remaja).
+
+"Tejo!" panggil Pak Purnomo, suaranya terdengar seperti orang yang baru saja menelan kamus istilah manga tanpa dikunyah. "Sudah kau siapkan formulir standar untuk laporan 'Penampakan Panel Ilahi'? Kemarin ada warga lapor melihat pesan tersembunyi di efek suara 'DOOOM!' di halaman 78 volume 12 Serangan Titanik (parodi tentang raksasa pemakan manusia). Katanya itu pertanda harga cabai akan naik."
+
+Pak Tejo menghela napas. "Sedang saya kerjakan, Pak. Tapi ada sedikit kendala teknis. Di kolom 'Jenis Mukjizat', apakah kita perlu membedakan antara 'Kilatan Latar Belakang Inspiratif' dan 'Gelembung Dialog Profetik', Pak?" Ia memegang sebuah buku manga usang miliknya dari masa muda, sebuah judul obskur berjudul Pertarungan Taman Gembira, kisah tentang kompetisi berkebun yang penuh intrik dan penggunaan pupuk kompos ilegal. Buku itu ia simpan di laci paling bawah, di antara formulir cuti dan bon pembelian pupuk NPK tahun lalu. Ia sama sekali tak menyangka buku ini akan punya peran di kemudian hari.
+
+Sementara itu, di sudut lain Kota Puspalarang, Agus Pranoto, seorang pemuda pengangguran yang selama ini dikenal sebagai "Agus Komikus" karena hobi menggambar komik strip lokal yang tidak pernah laku berjudul Petualangan Si Jalu, Ayam Jago Pemberani, mendadak menjadi figur penting. Salah satu karyanya yang paling obskur, sebuah cerita fantasi berjudul Legenda Pedang Roti Tawar, secara kebetulan memiliki gaya gambar dan desain karakter yang samar-samar mirip dengan manga Ksatria Zodiak (parodi tentang ksatria berbaju zirah kosmik) yang sedang populer. Karena misinterpretasi massal dan kebutuhan mendesak akan "teks suci lokal," komik Agus diangkat menjadi salah satu bacaan wajib sekunder.
+
+Agus, yang tadinya hanya ingin menggambar ayam jago memakai blangkon, kini dipaksa memberikan "Tausiyah Panel" mingguan di balai kota. Ia berdiri di podium, memegang komiknya yang dicetak seadanya, mencoba menjelaskan makna filosofis di balik gambar seekor ayam yang sedang mematuk cacing tanah.
+
+"Dan... eh... lihatlah garis tegas pada paruh Si Jalu ini," Agus tergagap, menunjuk panel komiknya yang diproyeksikan ke layar besar. "Ini melambangkan... eh... keteguhan hati dalam menghadapi... cacing kehidupan! Ya! Cacing kehidupan yang licin dan penuh... eh... tanah!" Penonton mengangguk-angguk khidmat, beberapa bahkan mencatat di buku notes bergambar karakter Detektif Conan si Bocah Pintar (parodi detektif cilik).
+
+## Munculnya Aliran dan Pasar Gelap Kitab Suci Bergambar
+
+Tak butuh waktu lama bagi warga Kota Puspalarang untuk terpecah menjadi berbagai "aliran" interpretasi manga. Muncul "Sekte Shonen Garis Keras" yang percaya bahwa hanya manga pertarungan yang penuh teriakan dan jurus pamungkas yang mengandung kebenaran hakiki. Mereka sering berkumpul di alun-alun kota, mempraktikkan pose-pose jurus sambil meneriakkan nama-nama serangan aneh.
+
+Di sisi lain, terbentuk "Denominasi Shojo Romantis" yang meyakini bahwa makna terdalam kehidupan tersembunyi dalam tatapan mata penuh bintang, latar belakang bunga-bunga berkilauan, dan dialog cinta yang melodramatis. Para pengikutnya sering terlihat menangis haru sambil membaca adegan perpisahan di bawah pohon sakura (yang di Puspalarang diganti dengan pohon mangga karena lebih mudah ditemukan).
+
+Pak Tejo, dalam kapasitasnya sebagai petugas KUKIS, harus menengahi perdebatan sengit antara kedua kubu ini. Suatu hari, ia dipanggil untuk melerai pertikaian di depan toko buku lokal. Penyebabnya? Seorang anggota Sekte Shonen bersikeras bahwa sampul manga Sailor Bulan (parodi gadis penyihir pembela kebenaran) edisi terbaru mengandung kode rahasia tentang teknik pukulan baru, sementara anggota Denominasi Shojo mengklaim itu adalah representasi alegoris dari kerentanan emosional remaja putri.
+
+"Menurut peraturan pasal 5 ayat 3b," Pak Tejo membacakan dari buku panduan KUKIS yang baru dicetak kemarin, suaranya datar menahan lelah, "Interpretasi sampul harus didasarkan pada konsensus komite panelis independen yang belum terbentuk. Jadi, untuk sementara, harap anggap sampul itu... yah... sekadar sampul." Kedua pihak tampak tidak puas, tetapi bubar dengan gumaman tidak jelas tentang "birokrasi yang tidak memahami kedalaman naratif."
+
+Seiring dengan meningkatnya "kesalehan manga," pasar gelap pun berkembang. Volume pertama dari seri-seri klasik seperti Astro Boy si Anak Robot (parodi bocah robot legendaris) atau edisi terbatas dengan sampul alternatif menjadi barang buruan yang harganya melambung tinggi. Muncul calo-calo yang menawarkan "jasa interpretasi panel" atau "pembacaan garis tangan berdasarkan gaya gambar."
+
+Bu Susi, dengan kecerdikannya yang biasa, mulai membudidayakan "Tanaman Keberuntungan Manga," yaitu tanaman hias biasa yang potnya ditempeli stiker karakter anime chibi. Harganya tiga kali lipat dari tanaman biasa, dan laris manis. "Ini sudah diberkati dengan energi positif dari halaman tengah Kapten Tsubasa si Jenius Bola (parodi pemain sepak bola berbakat)," promosinya kepada para pembeli yang antusias.
+
+Pak Tejo hanya bisa menggelengkan kepala. Ia lebih khawatir tentang tugas barunya: mengaudit "Persembahan Manga" yang dikumpulkan dari kuil-kuil rumahan. Ia harus memastikan tidak ada volume bajakan atau doujinshi (komik buatan penggemar) ilegal yang diselundupkan sebagai persembahan resmi. Pekerjaan ini membawanya ke rumah-rumah warga, di mana ia disambut dengan pemandangan altar manga yang semakin megah dan aneh. Ada yang dihiasi lampu kelap-kelip, ada yang dilengkapi air mancur mini, bahkan ada yang memasang layar LCD kecil yang menampilkan adegan-adegan pertarungan ikonik secara berulang.
+
+Suatu sore, saat sedang mengaudit altar milik seorang pensiunan guru SD, Pak Tejo menemukan sesuatu yang menarik di antara tumpukan manga Doraemon si Kucing Ajaib (parodi kucing robot dari masa depan). Terselip sebuah volume Pertarungan Taman Gembira miliknya yang dulu ia pinjamkan ke murid guru tersebut dan tak pernah dikembalikan. Sampulnya sudah kusam, bergambar dua orang kakek sedang beradu argumen sengit tentang pH tanah sambil mengacungkan sekop. Pak Tejo mengambilnya kembali diam-diam, menyelipkannya di tas kerjanya. Entah kenapa, ia merasa buku ini mungkin akan berguna. Sebuah firasat aneh yang tidak berdasar, seperti plot twist di manga murahan.
+
+## Ziarah Agung ke Pulau Kue Utuh dan Wahyu Tak Terduga
+
+Puncak dari kegilaan kolektif ini datang beberapa bulan kemudian. Berdasarkan interpretasi yang sangat dipaksakan dari panel terakhir volume terbaru Satu Potong, di mana karakter utama menunjuk ke arah peta yang tidak jelas, KUKIS mengumumkan "Ziarah Agung Nasional." Tujuannya: sebuah pulau kecil tak berpenghuni di lepas pantai utara yang secara kebetulan bentuknya agak mirip roti tart jika dilihat dari sudut tertentu saat bulan purnama oleh orang yang sedikit juling. Pulau itu, berdasarkan dekrit baru, dinamai "Pulau Kue Utuh."
+
+Seluruh negeri gempar. Tiket kapal dan pesawat ke kota pesisir terdekat ludes dalam hitungan jam. Orang-orang menjual harta benda mereka untuk biaya perjalanan, semua demi mencapai Pulau Kue Utuh yang konon menyimpan "Harta Karun Pencerahan Panel Terakhir." Pak Tejo, tentu saja, ditugaskan menjadi bagian dari panitia lapangan, memastikan para peziarah mengikuti "protokol ziarah manga" yang benar (termasuk membawa minimal tiga volume manga berbeda genre sebagai bekal spiritual).
+
+Perjalanan menuju Pulau Kue Utuh adalah sebuah komedi kesalahan epik. Rombongan peziarah, termasuk Bu Susi yang membawa bekal rendang dan satu set lengkap manga Si Cantik Pemanah Asmara (parodi kisah romantis di sekolah), terus-menerus melihat pertanda di mana-mana. Awan yang berbentuk seperti topi jerami karakter Satu Potong, kucing liar yang mengeong dengan nada mirip efek suara "MEOW!" di manga komedi, semuanya dianggap sebagai petunjuk ilahi.
+
+Agus Komikus juga ikut dalam rombongan, diarak seperti nabi. Orang-orang terus bertanya padanya tentang makna tersembunyi di balik gambar ayam jago di komiknya. Agus, yang semakin tertekan, mulai mengarang jawaban yang semakin absurd. "Garis melengkung di ekor Si Jalu ini," katanya pada kerumunan yang berdesakan di dek kapal feri yang penuh sesak, "adalah simbol... eh... relativitas ruang-waktu dalam konteks pencarian pakan!"
+
+Di tengah kekacauan ini, Pak Tejo mencoba menjaga kewarasannya. Ia duduk di sudut kapal, membaca kembali Pertarungan Taman Gembira miliknya. Ceritanya sederhana: persaingan antara dua klub berkebun di SMA, Klub Krisan Melati dan Klub Anggrek Liar, untuk memenangkan Lomba Taman Sekolah Tahunan. Penuh dengan tips berkebun aneh dan dialog tentang manfaat kompos cacing.
+
+Ketika rombongan akhirnya mencapai Pulau Kue Utuh – yang ternyata hanyalah pulau karang tandus yang penuh burung camar dan bau amis – kekecewaan mulai terasa. Tidak ada harta karun, tidak ada pencerahan, hanya batu dan ombak. Para peziarah mulai gelisah. Pak Purnomo Adi Kertas, Kepala KUKIS, tampak pucat pasi.
+
+Saat itulah terjadi sesuatu yang tak terduga. Seekor burung camar besar, mungkin terganggu oleh keributan, menukik dan menyambar topi Pak Purnomo. Topi itu terbang dan mendarat tepat di atas sebuah batu karang yang bentuknya sedikit aneh. Agus Komikus, yang kebetulan sedang berdiri di dekat situ dan refleksnya terasah oleh berbulan-bulan menghindari pertanyaan sulit, melompat dan mencoba menangkap topi itu. Ia tersandung, jatuh, dan tangannya secara tidak sengaja menunjuk ke arah batu karang tempat topi itu mendarat.
+
+Kerumunan terdiam. Lalu seseorang berteriak, "Lihat! Sama seperti di panel terakhir Legenda Pedang Roti Tawar! Sang pahlawan menunjuk Batu Takdir!"
+
+Semua mata tertuju pada Agus, lalu pada batu karang itu. Kebetulan, di komik Agus, memang ada panel di halaman terakhir (yang ia gambar asal-asalan karena dikejar deadline) yang menampilkan pahlawan ayamnya menunjuk sebuah batu aneh setelah mengalahkan naga (yang lebih mirip cicak obesitas).
+
+Sebelum Pak Tejo bisa menjelaskan bahwa itu hanya kebetulan konyol, massa sudah bersorak. Agus Komikus dianggap telah "memenuhi nubuat." Batu karang itu segera dinyatakan sebagai situs suci. Orang-orang mulai berebut menyentuhnya, beberapa bahkan mencoba mencuilnya sebagai relik.
+
+Di tengah euforia baru itu, Pak Tejo memperhatikan sesuatu di dekat batu karang "suci" itu. Tumbuh sejenis tanaman merambat aneh dengan bunga berwarna ungu belang-belang oranye. Ia mengenali tanaman itu. Itu adalah "Anggrek Macan Genit," tanaman hibrida fiktif yang menjadi kunci kemenangan Klub Anggrek Liar dalam cerita Pertarungan Taman Gembira. Tanaman yang menurut buku itu hanya bisa tumbuh di tanah dengan kadar garam dan guano burung camar yang sangat spesifik.
+
+Pak Tejo tertegun. Entah bagaimana, fiksi dari manga tuanya yang obskur muncul di dunia nyata, di pulau terpencil ini. Apakah ini juga bagian dari "mukjizat manga"? Atau hanya kebetulan biologis yang luar biasa aneh? Ia memutuskan untuk tidak memberitahu siapa pun. Biarlah mereka sibuk dengan batu karang dan Agus Komikus. Ia menyimpan kembali Pertarungan Taman Gembira ke dalam tasnya. Beberapa misteri lebih baik dibiarkan tetap terlipat di antara halaman-halaman kertas.
+
+## Kembali ke Normalitas (yang Sama Absurdnya)
+
+Beberapa minggu setelah Ziarah Agung, sebuah memo internal bocor dari Istana Kepresidenan. Ternyata, REGULASI BARU NOMOR 77/KOMIK/2024 adalah hasil dari kesalahan ketik fatal. Seharusnya peraturan itu tentang "Memajukan Industri Komik Lokal," bukan "Memuja Komik Jepang." Seorang juru ketik magang salah mendengar instruksi saat rapat anggaran dan sisanya, seperti kata mereka, adalah sejarah (yang sangat memalukan).
+
+Peraturan itu segera dicabut dengan peraturan baru yang tidak kalah membingungkan (REGULASI BARU NOMOR 88/TARIAN/2024 tentang Wajib Interpretasi Cuaca Melalui Gerakan Tari Kontemporer), tetapi dampaknya sudah terlanjur menyebar.
+
+Kota Puspalarang perlahan kembali normal, meskipun "normal" kini memiliki definisi yang sedikit berbeda. Altar-altar manga dibongkar, meskipun beberapa warga masih menyisakan satu atau dua volume di rak buku sebagai kenang-kenangan "masa pencerahan." Bu Susi kembali fokus pada mawar-mawarnya, meskipun kadang ia masih bergumam tentang "kekuatan panel bunga" saat menyiram tanaman.
+
+Agus Komikus, setelah popularitas sementaranya, kembali menjadi pengangguran. Namun, kini ia memiliki cerita aneh untuk diceritakan (meskipun tidak ada yang benar-benar percaya). Ia mencoba membuat sekuel Legenda Pedang Roti Tawar, tapi kali ini dengan sengaja memasukkan elemen-elemen absurd dari pengalamannya. Komiknya tetap tidak laku.
+
+Pak Tejo dikembalikan ke Dinas Pertamanan dan Pemakaman Bunga Layu. Meja kerjanya kembali dihiasi anggrek bulan mini. Namun, ia tetap menyimpan Pertarungan Taman Gembira di laci paling bawah. Sesekali, saat jam makan siang, ia membukanya, membaca tentang persaingan berkebun yang sengit itu. Ia masih belum bisa menjelaskan tentang Anggrek Macan Genit di Pulau Kue Utuh. Mungkin, pikirnya, beberapa hal di dunia ini memang seabsurd plot manga. Dan mungkin, itu tidak apa-apa. Setidaknya, kini ia punya bahan obrolan yang sangat aneh untuk reuni keluarga berikutnya. Kantor Urusan Komikologi dan Ilustrasi Sakral (KUKIS) dibubarkan, gedungnya kini dialihfungsikan menjadi Sanggar Senam Lansia Meraih Bintang. Pak Purnomo Adi Kertas dipindahkan lagi, kali ini ke Badan Pengawasan Obat dan Makanan Hewan Peliharaan. Kabarnya, ia sedang meneliti dampak psikologis makanan kucing rasa ikan salmon pada pola tidur hamster. Kehidupan di Kota Puspalarang terus berjalan, selapis lebih aneh dari sebelumnya.
+
+---
+
+**Illustration:** "A middle-aged Indonesian man in a slightly oversized civil servant uniform (Pak Tejo) stands confusedly in front of a bizarre home altar made of stacked Japanese manga volumes (like 'Naga Bola Z' and 'Narutoh Shippudding' parodies), decorated with elaborate flower arrangements (roses, jasmine) and burning incense sticks, while his overly enthusiastic neighbor woman (Bu Susi) beams proudly beside it, gesturing towards a manga panel showing a character with spiky hair."

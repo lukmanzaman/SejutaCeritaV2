@@ -1,0 +1,49 @@
+# Prosesi Pemilahan Tanpa Henti
+
+## Sebuah Kota yang Terlalu Biasa untuk Dibicarakan
+
+Ada kota-kota yang terkenal karena pemandangannya yang menakjubkan, sejarahnya yang kaya, atau mungkin masakannya yang lezat. Lalu ada Grimsville. Grimsville terkenal karena… yah, tidak terkenal karena apa pun, sebenarnya. Kota ini adalah monumen bagi ketiadaan peristiwa menarik. Jalan-jalannya lurus membosankan, bangunan-bangunannya berwarna krem yang sama membosankannya, dan cuacanya selalu terasa seperti hari Selasa sore yang mendung, bahkan di hari Minggu pagi yang cerah. Puncak pencapaian Grimsville, satu-satunya hal yang sering dibanggakan oleh Walikota Bumble yang sama tidak menariknya, adalah program daur ulangnya. Program ini dianggap sebagai yang paling efisien, paling ketat, dan, tentu saja, paling membosankan di seluruh negeri.
+
+Dan di jantung operasi daur ulang yang membosankan ini adalah Barnaby Button. Barnaby adalah definisi berjalan dari kata 'biasa'. Tingginya rata-rata, berat badannya rata-rata, dan antusiasmenya terhadap pekerjaan sebagai Petugas Verifikasi Kontainer Daur Ulang Senior (sebuah jabatan yang terdengar jauh lebih penting daripada kenyataannya) juga sangat rata-rata, mendekati nol absolut. Pekerjaannya, yang pada dasarnya melibatkan memastikan bahwa warga Grimsville memisahkan botol plastik jenis PET (Polyethylene Terephthalate) dari jenis HDPE (High-Density Polyethylene) dengan benar, adalah pekerjaan yang akan membuat biksu Zen yang paling sabar pun mempertanyakan pilihan karirnya. Cerita ini, perlu diperingatkan sejak awal, kemungkinan besar akan sama membosankannya dengan pekerjaan Barnaby. Jangan berharap ada ledakan, pengejaran mobil, atau bahkan dialog yang sangat cerdas. Ini Grimsville, ingat?
+
+## Rutinitas yang Menggiling Jiwa (dan Plastik)
+
+Setiap pagi, Barnaby akan bangun tepat pukul 6:17 pagi (tidak ada alasan khusus untuk waktu ini, hanya saja jam weker digitalnya kebetulan macet di angka itu beberapa tahun lalu dan Barnaby terlalu malas untuk memperbaikinya). Dia akan sarapan sereal gandum tanpa rasa dengan susu rendah lemak, mengenakan seragam kremnya yang sedikit terlalu ketat di bagian pinggang, dan berjalan kaki sejauh 1,3 kilometer ke Pusat Pemrosesan Material Terpilah Grimsville (sebuah nama yang jelas dirancang oleh komite yang sangat bosan).
+
+Hari-harinya dihabiskan di bawah cahaya lampu neon yang berkedip-kedip, menatap ban berjalan yang membawa aliran sampah terpilah yang tak ada habisnya. Tugasnya adalah memastikan tidak ada kontaminasi silang. Botol susu HDPE tidak boleh bercampur dengan botol soda PET. Karton susu berlapis lilin harus masuk ke wadah terpisah dari karton jus biasa. Dan Tuhan melarang jika ada yang mencoba menyelundupkan plastik jenis 7 (Lainnya) ke dalam aliran jenis 3 (PVC)! Pelanggaran semacam itu bisa memicu serangkaian formulir peringatan berwarna pastel yang harus diisi rangkap lima.
+
+Nyonya Periwinkle, tetangga sebelah Barnaby yang pensiunan guru kimia dan sekarang mendedikasikan hidupnya untuk fanatisme daur ulang, sering mampir ke pusat pemrosesan hanya untuk memastikan Barnaby melakukan pekerjaannya dengan benar. "Barnaby, anakku," katanya suatu pagi, matanya menyipit menatap botol yogurt yang tampak mencurigakan di ban berjalan, "apakah kamu yakin itu polipropilena jenis 5? Teksturnya terlihat sedikit terlalu kaku. Bisa jadi itu campuran kopolimer yang tidak teridentifikasi!" Barnaby hanya mengangguk, sudah terlalu lelah bahkan untuk berpura-pura peduli. Dia tahu botol itu jenis 5, sama seperti dia tahu bahwa makan siangnya nanti adalah sandwich keju hambar di atas roti gandum.
+
+## Getaran yang Tidak Diinginkan dan Opera Otomatis
+
+Namun, bahkan dalam lautan kebosanan Grimsville, terkadang muncul riak-riak kecil yang aneh. Beberapa minggu terakhir, warga mulai melaporkan fenomena ganjil. Kucing-kucing di seluruh kota, misalnya, tiba-tiba mulai berjalan mundur. Tidak ada yang tahu mengapa. Dokter hewan bingung, ahli perilaku hewan menyerah. Penyebabnya, yang tidak diketahui siapa pun (termasuk narator ini, yang sejujurnya juga mulai bosan), adalah prosedur pemilahan plastik jenis 7 yang terlalu teliti di pusat daur ulang. Proses penghancuran dan pemadatan yang sangat spesifik untuk jenis plastik 'Lainnya' ini secara tidak sengaja menghasilkan getaran subsonik pada frekuensi yang tepat untuk mengacaukan sistem navigasi internal kucing. Tapi tentu saja, ini hanya teori membosankan yang tidak mungkin benar.
+
+Lalu terjadilah Insiden Botol Sampo. Suatu hari Selasa yang sangat membosankan, Barnaby, dalam momen kelalaian sesaat yang disebabkan oleh pemikiran tentang betapa membosankannya warna dinding di seberangnya, secara tidak sengaja melemparkan botol sampo bekas (jelas HDPE, jenis 2) ke dalam wadah yang ditujukan untuk PVC (jenis 3). Tidak ada alarm berbunyi. Tidak ada lampu merah berkedip. Yang terjadi adalah mesin sortir otomatis raksasa di ujung jalur pemrosesan, sebuah mesin bernama 'SortiMax 5000' yang biasanya hanya mengeluarkan bunyi dengungan monoton, tiba-tiba mulai menyanyikan aria "Nessun Dorma" dari opera Turandot karya Puccini. Dengan nada yang sangat, sangat sumbang.
+
+Seluruh pusat pemrosesan terdiam. Para pekerja menatap SortiMax 5000 dengan mulut ternganga. Barnaby merasakan firasat buruk yang samar-samar, seperti rasa ingin bersin yang tidak kunjung datang. Walikota Bumble, yang kebetulan sedang melakukan tur inspeksi dadakan (untuk memastikan tingkat kebosanan tetap optimal), tampak sangat tidak senang. "Mesin opera? Ini tidak ada dalam manual prosedur standar!" geramnya.
+
+## Eskalasi Keanehan yang Tetap Saja Membosankan
+
+Narator ini merasa perlu menekankan sekali lagi: meskipun ada mesin sortir yang menyanyikan opera, ini tetaplah Grimsville. Jangan berharap kekacauan yang seru. Yang terjadi selanjutnya adalah serangkaian gangguan kecil yang lebih menyebalkan daripada menarik. Lampu-lampu jalan di seluruh kota mulai berkedip-kedip mengikuti irama sumbang SortiMax 5000. Roti panggang yang dibuat di Grimsville sekarang secara konsisten gosong hanya di sisi kiri. Dan semua jam digital, mulai dari jam tangan hingga microwave, mulai menampilkan waktu dalam format angka Romawi kuno (yang membuat semua orang terlambat karena butuh waktu lama untuk mencari tahu jam berapa sekarang).
+
+Nyonya Periwinkle, tentu saja, punya teori. "Ini pasti karena kontaminasi PVC itu, Barnaby!" serunya, menyerbu kantor Barnaby dengan setumpuk grafik kimia. "Residu klorin dari botol sampo itu pasti bereaksi dengan sirkuit logika fuzzy SortiMax, menciptakan loop umpan balik harmonik yang tidak stabil dan secara tidak sengaja mengakses database musik klasik yang mungkin tersembunyi di dalam chip pemrosesannya! Ini sangat tidak efisien!"
+
+Barnaby hanya menatap kosong. Dia lebih khawatir tentang bagaimana cara menghentikan nyanyian itu karena suara sumbang SortiMax membuatnya sakit kepala.
+
+## Klimaks Birokrasi yang Luar Biasa
+
+Menyelesaikan masalah di Grimsville tidak pernah mudah atau cepat. Untuk mereset SortiMax 5000, Barnaby dan Nyonya Periwinkle (yang menunjuk dirinya sendiri sebagai konsultan ahli) harus melalui prosedur yang sangat rumit. Ini melibatkan pengisian Formulir Permintaan Perbaikan Mesin Sortir Otomatis (FPPMSO) 27B/Revision 6, yang terdiri dari tujuh lembar kertas karbon berwarna berbeda (masing-masing untuk departemen yang berbeda, tentu saja). Mereka harus merinci sifat masalah ("mesin menyanyikan opera dengan nada sumbang"), kemungkinan penyebab ("kontaminasi silang HDPE/PVC yang tidak disengaja, kemungkinan diperburuk oleh loop umpan balik harmonik"), dan solusi yang diusulkan ("menekan tombol reset merah besar").
+
+Setelah mengisi formulir dengan susah payah (dan berdebat selama dua puluh menit tentang apakah kata 'sumbang' cukup teknis untuk Bagian Teknik Mesin), mereka harus mendapatkan tanda tangan persetujuan dari Kepala Departemen Pemeliharaan, Kepala Departemen Keamanan Data, Kepala Departemen Kebisingan Lingkungan, dan, tentu saja, Walikota Bumble sendiri. Proses ini memakan waktu tiga hari kerja penuh.
+
+Akhirnya, dengan formulir yang sudah ditandatangani dan distempel dengan benar, Barnaby diizinkan menekan tombol reset merah besar di panel kontrol SortiMax 5000. Ada bunyi 'klik' yang memuaskan. Mesin itu terdiam. Keheningan yang membosankan kembali menyelimuti pusat pemrosesan.
+
+## Kembali ke Ketiadaan Peristiwa
+
+Dan begitulah. Seperti yang sudah diperingatkan, tidak ada hal menarik yang benar-benar terjadi. Mesin berhenti bernyanyi. Lampu jalan berhenti berkedip. Roti panggang kembali normal. Jam digital kembali menampilkan angka Arab yang membosankan. Barnaby kembali ke pekerjaannya memandangi sampah. Nyonya Periwinkle kembali mengomel tentang jenis resin. Walikota Bumble kembali membanggakan efisiensi program daur ulang kotanya.
+
+Semuanya kembali normal di Grimsville. Yah, hampir semuanya. Sebagai efek samping terakhir yang tidak dapat dijelaskan dari seluruh kejadian ini, semua tupai di kota itu sekarang tampaknya hanya bisa berkomunikasi satu sama lain menggunakan sandi Morse. Orang-orang sering melihat mereka duduk di dahan pohon, mengetuk-ngetukkan kacang ek dengan pola titik-garis-titik yang rumit. Tapi, hei, itu Grimsville. Hal-hal aneh yang membosankan terjadi sepanjang waktu. Barnaby hanya mengangkat bahu dan berjalan pulang, siap untuk menyambut hari membosankan lainnya yang dipenuhi plastik dan keheningan. Setidaknya kucing-kucing sudah berjalan maju lagi. Itu sudah cukup menarik untuk hari ini.
+
+---
+
+**Illustration:** "A man in a slightly-too-tight beige uniform (Barnaby) and an elderly woman with sharp eyes (Mrs. Periwinkle) tediously filling out multi-colored carbon-copy forms in front of a large, silent, slightly sad-looking industrial sorting machine (SortiMax 5000). Outside the window, a squirrel is intently tapping an acorn against a tree branch in a distinct dot-dash-dot pattern."

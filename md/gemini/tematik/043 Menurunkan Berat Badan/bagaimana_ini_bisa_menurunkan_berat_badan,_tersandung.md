@@ -1,0 +1,85 @@
+# Ketika Gravitasi Memilih Korbannya Secara Acak
+
+Pak Tumijan adalah pria yang hidupnya didominasi oleh dua hal: kecintaannya pada Opor Ayam Spesial Lebaran buatan istrinya (yang entah bagaimana selalu tersedia sepanjang tahun) dan perjuangannya melawan timbangan digital di kamar mandi yang sepertinya memiliki dendam pribadi terhadapnya. Timbangan itu, merek ‘Akurat Tapi Jahat 3000’, selalu menunjukkan angka yang sama: Terlalu Banyak Opor. Suatu pagi Selasa yang cerah dan tidak istimewa di Kota Gerobak Goyang, kota yang terkenal karena trotoarnya dirancang oleh seseorang yang mungkin terinspirasi oleh lukisan surealis atau sekadar mabuk tuak aren, Pak Tumijan mengalami sebuah pencerahan—atau lebih tepatnya, sebuah kejatuhan.
+
+## Bab I: Insiden Trotoar Pembuka Wawasan
+
+Peristiwa itu terjadi tepat di depan Toko Kelontong "Ada Tapi Tak Lengkap" milik Pak Sobirin. Sebuah ubin trotoar, yang telah lama menunjukkan tanda-tanda ingin melepaskan diri dari kungkungan semen di sekitarnya, akhirnya berhasil dalam misinya tepat ketika sepatu Pak Tumijan—sepasang sepatu kulit imitasi merek 'Kulit Badak KW Super' yang sol kanannya sedikit goyang—melintas di atasnya. Dunia Pak Tumijan berputar sejenak, diiringi simfoni klakson sepeda motor dan pekikan kaget seorang ibu yang sedang menawar harga kangkung. Ia mendarat dengan gaya yang kurang anggun, lebih mirip karung beras yang dijatuhkan dari truk, tepat di depan tumpukan karung berisi bawang merah.
+
+Anehnya, selain sedikit memar di ego dan siku, Pak Tumijan merasa… ringan? Tentu saja itu hanya imajinasi, pikirnya. Mana mungkin terjatuh bisa membuat berat badan berkurang? Itu tidak masuk akal, bahkan untuk standar Kota Gerobak Goyang yang kadang menjadikan ketidakmasukakalan sebagai mata uang tidak resmi. Namun, rasa penasaran menggerogotinya. Setibanya di rumah, setelah membersihkan debu bawang dari celananya dan menahan ceramah Bu Sulasmi tentang pentingnya memperhatikan jalan ("Bukan cuma memperhatikan warung makan, Pak!"), ia memberanikan diri melangkah ke atas timbangan 'Akurat Tapi Jahat 3000'.
+
+Matanya membelalak. Jarum digital itu menunjukkan angka yang 0,3 kilogram lebih rendah dari kemarin. Nol koma tiga! Itu bukan angka yang bisa diabaikan dalam dunia pertimbangan Pak Tumijan. Biasanya, penurunan sebesar itu membutuhkan setidaknya dua hari puasa opor ayam, sebuah pengorbanan yang hampir mustahil. Mungkinkah? Mungkinkah tersandung adalah kunci rahasia alam semesta untuk menurunkan berat badan? Ide itu begitu absurd, begitu revolusioner, sehingga Pak Tumijan merasa perlu mencatatnya di buku catatan kecil bersampul gambar bebek tersenyum yang selalu dibawanya. Di bawah judul "Observasi Fenomena Kejatuhan Tak Terduga", ia menulis: "Selasa: Tersandung ubin depan toko Pak Sobirin. Efek samping: sedikit malu, celana kotor, potensi penurunan berat badan 0,3 kg. Perlu investigasi lebih lanjut."
+
+## Bab II: Eksperimen Keseimbangan yang Disengaja
+
+Berbekal hipotesis yang goyah namun penuh harapan ini, Pak Tumijan memulai fase eksperimentalnya. Ia tidak bisa begitu saja sengaja menjatuhkan diri di depan umum; reputasinya sebagai warga yang (relatif) waras harus dijaga. Maka, ia memulai dengan langkah-langkah kecil dan 'tidak disengaja'. Ia mulai sering berjalan di area trotoar yang terkenal paling tidak rata. Ia 'lupa' mengikat tali sepatunya dengan benar. Ia bahkan beberapa kali 'tersandung' karpet di ruang tamunya sendiri saat Bu Sulasmi tidak melihat.
+
+Setiap 'insiden' kecil ini ia catat dengan cermat: lokasi, jenis permukaan, gaya jatuh (jika terjadi), tingkat keterkejutan orang sekitar (jika ada), dan yang terpenting, perubahan berat badan setelahnya. Hasilnya bervariasi. Tersandung karpet hanya menghasilkan omelan Bu Sulasmi. Nyaris terjatuh di pasar karena menginjak kulit pisang (yang entah kenapa selalu ada di dekat penjual ikan asin) tidak memberikan efek signifikan. Namun, sebuah 'kecelakaan' kecil di tangga kantor kelurahan, di mana ia sedikit terpeleset di anak tangga ketiga dari bawah (yang memang terkenal licin karena sering ketumpahan es teh manis sisa rapat), kembali menunjukkan penurunan 0,1 kg.
+
+Pak Tumijan mulai mengembangkan teori. Bukan sekadar jatuh, tapi elemen kejutan dan ketidakteraturan sepertinya krusial. Jatuh yang terlalu direncanakan tidak efektif. Harus ada momen di mana tubuh benar-benar kehilangan keseimbangan secara tak terduga, memaksa setiap otot untuk bereaksi panik, membakar kalori dalam sekejap mata panik tersebut. Ia bahkan mulai memperhatikan ubin trotoar spesifik di depan Toko Kelontong Pak Sobirin itu. Ubin itu, yang kini ia juluki "Ubin Pencerahan", tampak memiliki potensi kinetik yang unik. Ia mulai rutin berjalan melewatinya, seolah-olah secara kebetulan, berharap ubin itu kembali 'berbaik hati'. Sepatu 'Kulit Badak KW Super' dengan sol goyangnya menjadi alas kaki favoritnya, 'alat bantu' dalam misinya.
+
+Sementara itu, sebuah selebaran tentang diet baru bernama "Diet Udara Segar Pegunungan Alpen Kemasan Botol" mulai beredar di kota. Banyak warga yang tertarik, membayangkan menghirup udara impor mahal bisa melunturkan lemak. Bu Sulasmi sempat menyarankan Pak Tumijan mencobanya. "Siapa tahu berhasil, Pak. Lebih aman daripada Bapak sering hampir cium aspal begitu," katanya suatu malam, sambil menyajikan sepiring kecil opor sebagai 'penenang'. Pak Tumijan hanya tersenyum misterius. Ia punya metodenya sendiri, metode yang lebih… membumi. Secara harfiah.
+
+## Bab III: Wabah Keseleo dan Teori Profesor Kribo
+
+Perubahan pada lingkar pinggang Pak Tumijan, meskipun lambat, mulai terlihat. Kemeja batiknya terasa sedikit lebih longgar. Ia bisa menaiki tangga tanpa perlu jeda di tengah jalan untuk mengatur napas (atau mungkin karena ia lebih fokus mencari potensi bahaya terpeleset). Keberhasilan ini tak luput dari perhatian tetangga. Ibu-ibu arisan mulai berbisik. Bapak-bapak di warung kopi mulai bertanya-tanya.
+
+"Pak Tumijan, kok sekarang kelihatan lebih… gesit? Rahasianya apa? Ikut senam poco-poco baru di balai desa?" tanya Pak RT suatu sore.
+
+Pak Tumijan, setelah ragu-ragu sejenak dan memastikan tidak ada ubin longgar di dekatnya, akhirnya membocorkan sedikit rahasianya. Bukan tentang sengaja tersandung, tentu saja, tapi lebih ke arah "meningkatkan kewaspadaan terhadap gravitasi" dan "memanfaatkan energi kinetik tak terduga". Penjelasan yang ambigu itu, seperti biasa di Kota Gerobak Goyang, disalahartikan dengan antusiasme yang berlebihan.
+
+Dalam seminggu, kota itu dilanda epidemi 'ketidakseimbangan'. Orang-orang mulai berjalan dengan gaya yang aneh, sedikit terhuyung-huyung, mata mereka awas mencari retakan trotoar atau kulit buah yang tergeletak. Beberapa bahkan sengaja memakai sepatu dengan ukuran berbeda atau sol yang tidak rata. Istilah baru bermunculan: "Jatuh Elegan", "Tersandung Progresif", "Metode Ubin Goyang". Toko obat Pak Sobirin kehabisan stok plester luka dan minyak urut.
+
+Fenomena ini menarik perhatian Profesor Kribo Adiwiyata, ilmuwan lokal eksentrik yang laboratoriumnya terletak di lantai atas sebuah toko reparasi radio rusak. Profesor Kribo, dengan rambutnya yang menentang gravitasi dan kacamata tebal yang selalu melorot, segera mengumumkan bahwa ia telah menemukan penjelasan ilmiah di balik "Fenomena Penurunan Berat Badan Akibat Disorientasi Spasial Temporer"—begitu ia menyebutnya.
+
+"Saudara-saudara sekalian!" serunya dari balkon laboratoriumnya, menggunakan pengeras suara yang terbuat dari kaleng biskuit bekas. "Setelah observasi mendalam dan perhitungan rumit menggunakan Sempoa Kuantum Ciptaan Saya™, saya menyimpulkan bahwa tindakan tersandung yang tidak disengaja memicu pelepasan 'Energi Kaget Absurd' dalam tubuh! Energi ini, saudara-saudara, secara selektif membakar lemak visceral sambil meningkatkan metabolisme rasa malu! Semakin tidak terduga dan semakin dekat dengan objek memalukan (seperti tumpukan bawang atau patung bebek di taman kota), semakin besar kalori yang terbakar!"
+
+Profesor Kribo bahkan mulai mengembangkan prototipe "Sepatu Anti-Balance 5000", sepatu yang dirancang khusus untuk memaksimalkan potensi tersandung tanpa menyebabkan cedera serius (klaim yang sangat diragukan). Sepatu itu memiliki sol yang tidak rata secara acak dan tali sepatu yang cenderung lepas sendiri pada saat-saat paling tidak tepat. Ia juga mengklaim sedang meneliti efek tambahan dari mengonsumsi sambal super pedas Bu Sulasmi sebelum melakukan 'sesi ketidakseimbangan', berteori bahwa kombinasi capsaicin dan adrenalin akibat nyaris jatuh menciptakan 'ledakan metabolik'.
+
+Diet Udara Segar Pegunungan Alpen Kemasan Botol langsung dilupakan. Semua orang kini terobsesi dengan metode tersandung. Kota Gerobak Goyang menjadi semakin… goyang.
+
+## Bab IV: Eskalasi Ketidakstabilan dan Pasar Gelap Kerikil
+
+Antusiasme warga terhadap Metode Tersandung mencapai tingkat yang mengkhawatirkan sekaligus menggelikan. Pemerintah kota, yang awalnya bingung, akhirnya memutuskan untuk 'mengatur' fenomena ini demi 'keamanan'. Mereka memasang papan-papan peringatan baru: "Awas! Zona Potensi Tersandung Produktif!", "Harap Menjatuhkan Diri dengan Tertib", dan bahkan "Dilarang Tersandung Berjamaah di Jam Sibuk". Ironisnya, upaya 'pengamanan' ini—seperti memperbaiki beberapa trotoar dengan semen yang kualitasnya meragukan atau menambahkan polisi tidur mini di tempat-tempat tak terduga—justru menciptakan tantangan baru dan membuat praktik tersandung semakin artistik dan penuh perhitungan.
+
+Muncul aliran-aliran baru. Ada "Aliran Kulit Pisang Zen" yang fokus pada penerimaan kejatuhan tak terduga. Ada "Gaya Batu Bata Lepas Dinamis" yang memerlukan timing presisi. Pak Tumijan sendiri, sang pionir, kini dianggap sebagai guru besar, meskipun ia sendiri mulai merasa metode ini sedikit… berlebihan. Ia merindukan masa-masa ketika tersandung hanyalah kecelakaan memalukan, bukan bagian dari program kesehatan komunal.
+
+Sepatu 'Kulit Badak KW Super' miliknya dengan sol kanan yang goyang kini menjadi barang koleksi yang dicari. Orang-orang menawarinya harga tinggi, tapi Pak Tumijan menolak. Sepatu itu memiliki nilai historis. Sementara itu, Sepatu Anti-Balance 5000 buatan Profesor Kribo laku keras, meskipun banyak keluhan tentang memar misterius dan kecenderungan sepatu itu untuk berjalan ke arah yang berbeda dari penggunanya.
+
+Pasar gelap pun tumbuh. Bukan narkoba atau barang selundupan, melainkan kerikil. Ya, kerikil dengan bentuk dan tekstur yang dianggap 'ideal' untuk diletakkan secara strategis demi menciptakan potensi tersandung yang optimal. Muncul istilah seperti "Kerikil Tajam Pembakar Lemak" atau "Batu Kali Licin Peningkat Metabolisme". Transaksi dilakukan di gang-gang sempit pada malam hari, dengan kode-kode rahasia seperti "Apakah gravitasi sedang bersahabat malam ini?"
+
+Bu Sulasmi hanya bisa geleng-geleng kepala melihat kegilaan ini. Namun, ia tetap setia menyediakan sambal super pedasnya, yang kini laris manis bukan hanya sebagai pelengkap opor, tapi juga sebagai 'suplemen pra-jatuh'. Ia bahkan menambahkan varian baru: "Sambal Keseimbangan Goyah", dengan tingkat kepedasan yang diklaim bisa membuat penggunanya melihat bintang-bintang bahkan sebelum benar-benar jatuh.
+
+Pak Tumijan sendiri mulai merasa jenuh. Berat badannya memang turun beberapa kilogram lagi, tapi ia juga mendapatkan koleksi memar baru setiap minggu dan gaya berjalannya menjadi permanen sedikit miring ke kanan, seolah-olah terus menerus mengantisipasi serangan mendadak dari trotoar. Ia mulai berpikir, mungkin ada cara lain yang lebih… stabil?
+
+## Bab V: Klimaks di Festival Ubin Longgar Tahunan
+
+Kegilaan mencapai puncaknya saat pemerintah kota, dalam upaya merangkul (dan mungkin memonetisasi) tren ini, mengumumkan penyelenggaraan "Festival Ubin Longgar Tahunan Kota Gerobak Goyang". Acara ini dijanjikan akan menampilkan berbagai atraksi, termasuk Lomba Tersandung Estetik, Seminar "Fisika Kuantum di Balik Keseleo" oleh Profesor Kribo, dan tentu saja, Pameran Kerikil Langka. Puncak acara adalah pemilihan "Duta Tersandung Kota Gerobak Goyang", sebuah gelar kehormatan yang akan diberikan kepada warga yang menunjukkan dedikasi dan 'ketidakseimbangan terkontrol' paling menginspirasi.
+
+Pak Tumijan, mau tak mau, didorong oleh warga untuk ikut serta. Ia adalah sang legenda, sang penemu metode. Ia merasa tertekan. Di hari festival, suasana kota begitu meriah sekaligus aneh. Orang-orang berjalan dengan gaya yang dilebih-lebihkan, beberapa sengaja membawa barang-barang yang mudah jatuh. Aroma minyak urut bercampur dengan bau sambal dari stan Bu Sulasmi yang ramai diserbu peserta.
+
+Profesor Kribo berkeliling dengan Sepatu Anti-Balance 5000 versi terbarunya, yang kini dilengkapi lampu LED berkedip dan mengeluarkan suara "Aduh!" setiap kali hampir terjatuh. Ia membagikan brosur tentang teori 'Energi Kaget Absurd'.
+
+Tibalah giliran Pak Tumijan untuk menunjukkan kebolehannya di 'Arena Ubin Goyang Utama', sebuah area trotoar yang sengaja dibuat tidak rata secara ekstrem. Ia melangkah ragu, mengenakan sepatu 'Kulit Badak KW Super' kesayangannya. Tekanan terasa berat. Semua mata tertuju padanya. Ia harus tersandung, tapi bagaimana caranya agar terlihat alami namun spektakuler?
+
+Saat ia berjalan melewati replika raksasa dari "Ubin Pencerahan" (ubin asli di depan toko Pak Sobirin kini diberi plakat dan dilindungi kaca antipeluru), kakinya tiba-tiba benar-benar tersangkut. Bukan karena ubin atau kerikil yang sengaja diletakkan. Bukan pula karena sol sepatunya yang goyang. Melainkan karena tali sepatunya, yang entah bagaimana berhasil mengikat dirinya sendiri pada sebuah baut kecil yang mencuat dari dasar replika ubin itu—baut yang sama sekali tidak ada dalam desain awal dan mungkin dipasang oleh petugas kebersihan yang sedang iseng.
+
+Pak Tumijan terjatuh dengan gaya yang sama sekali tidak elegan, tidak artistik, dan jelas tidak direncanakan. Ia jatuh telungkup, tepat di depan stan sambal Bu Sulasmi, menyebabkan beberapa botol sambal tumpah dan aromanya yang menusuk hidung langsung menyebar. Hening sejenak. Lalu, tawa meledak. Bukan tawa mengejek, tapi tawa geli yang tulus melihat absurditas situasi itu.
+
+Pak Tumijan bangkit perlahan, wajah dan kemejanya sedikit berlumuran sambal. Anehnya, ia tidak merasa malu. Ia justru merasa lega. Kejatuhan yang benar-benar tak terduga dan konyol itu terasa lebih nyata daripada semua 'tersandung terkontrol' yang telah ia coba lakukan. Ia menatap kerumunan, lalu ke arah Bu Sulasmi yang menatapnya dengan campuran antara khawatir dan geli.
+
+Tiba-tiba, Profesor Kribo berteriak, "Eureka! Itu dia! Kombinasi antara ketidaksengajaan absolut, baut misterius, dan aerosol capsaicin terkonsentrasi! Ini adalah Puncak Efisiensi Pembakaran Lemak! Pak Tumijan juaranya!"
+
+## Bab VI: Epilog Goyang yang Menetap
+
+Pak Tumijan memang dinobatkan sebagai Duta Tersandung pertama Kota Gerobak Goyang, meskipun ia menerima gelar itu dengan senyum kecut. Festival itu menjadi sukses besar, meskipun jumlah klaim asuransi akibat keseleo melonjak drastis minggu berikutnya.
+
+Namun, seperti semua tren aneh di Kota Gerobak Goyang, demam tersandung perlahan memudar. Mungkin karena terlalu banyak memar, atau mungkin karena Profesor Kribo mengalihkan perhatiannya pada penemuan baru: "Mesin Pembuat Awan Pribadi Rasa Rendang". Warga kota perlahan kembali berjalan dengan cara yang lebih normal, meskipun trotoar tetap saja berbahaya.
+
+Pak Tumijan berhasil mempertahankan sebagian besar penurunan berat badannya, mungkin lebih karena stres menjadi duta atau efek jangka panjang dari sambal Bu Sulasmi daripada metode tersandung itu sendiri. Ia menyimpan sepatu 'Kulit Badak KW Super'-nya sebagai kenang-kenangan, tapi lebih sering memakai sandal jepit yang lebih stabil. Ia masih menyukai opor ayam, tapi kini dengan porsi yang sedikit lebih bijak.
+
+Kota Gerobak Goyang tetaplah kota yang sedikit miring, baik secara harfiah maupun kiasan. Ubin Pencerahan di depan toko Pak Sobirin menjadi objek wisata minor. Dan sesekali, jika Anda berjalan di sana pada malam yang tenang, Anda mungkin masih bisa melihat bayangan seseorang yang berjalan sedikit terhuyung, bukan karena ingin kurus, tapi karena memang begitulah cara gravitasi bekerja di kota itu: sedikit pilih kasih, sedikit absurd, dan selalu siap membuat Anda tersandung saat Anda paling tidak menduganya. Timbangan 'Akurat Tapi Jahat 3000' milik Pak Tumijan? Benda itu secara misterius rusak setelah insiden sambal di festival, dan Pak Tumijan memutuskan untuk tidak memperbaikinya. Beberapa misteri lebih baik dibiarkan tak terpecahkan.
+
+---
+
+**Illustration:** "A slightly overweight Indonesian man (Pak Tumijan) wearing slightly worn formal clothes and wobbly imitation leather shoes ('Kulit Badak KW Super' brand visible), caught mid-trip over a ridiculously uneven cobblestone pavement in a quirky town square. He has a look of surprised enlightenment. Around him, eccentric townspeople watch with mixed fascination and concern. In the background, a strange sign reads 'Zona Potensi Tersandung Produktif', and a stall sells extremely red chili paste labeled 'Sambal Keseimbangan Goyah'."

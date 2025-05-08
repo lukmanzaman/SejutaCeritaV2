@@ -1,0 +1,43 @@
+# Ritme Saku Sang Maestro Amatir
+
+## Aspirasi Harmonis Seorang Pria Tanpa Ritme
+
+Barnaby Gumpal memiliki jiwa seorang musisi. Sayangnya, jiwa itu terperangkap dalam tubuh seorang pria yang koordinasi tangan-matanya lebih cocok untuk menyusun laporan pajak daripada memainkan kunci C mayor dengan benar. Setiap upayanya untuk berinteraksi dengan instrumen musik berakhir dengan sesuatu yang lebih mirip suara kucing berkelahi di dalam tempat sampah logam yang ditabrak sepeda. Ia pernah mencoba belajar gitar, namun senar-senarnya seolah berkonspirasi untuk menghasilkan nada sumbang yang membuat anjing tetangga melolong sedih selama tiga hari. Piano? Tuts-tutsnya terasa licin dan menolak ditekan sesuai urutan yang logis. Bahkan triangle, instrumen yang secara teori hanya membutuhkan satu kali pukulan tepat, berhasil ia mainkan dengan ritme yang membuat metronom menangis frustrasi.
+
+Putus asa, namun masih memendam impian samar untuk suatu hari bisa memainkan lagu "Selamat Ulang Tahun" tanpa menyebabkan krisis diplomatik di pesta keluarga, Barnaby menemukan secercah harapan di halaman belakang sebuah majalah filateli bekas. Sebuah iklan kecil, terjepit di antara penawaran perangko langka dari negara yang sudah tidak ada dan panduan merajut penutup teko, menarik perhatiannya. Iklan itu berasal dari 'Konsorsium Nada Terpadu', sebuah nama yang terdengar begitu resmi sekaligus ambigu sehingga pasti bisa dipercaya. Mereka menawarkan "Solusi Sinkronisasi Saku Revolusioner" untuk penguasaan musik instan. "Garansi Harmoni atau Uang Kembali (dikurangi biaya administrasi, pemrosesan, kalibrasi ulang frekuensi, dan kontribusi sukarela untuk dana pensiun musisi tak dikenal)," begitu bunyi cetakan kecilnya. Tanpa pikir panjang, kecuali mungkin sedikit keraguan tentang kontribusi sukarela itu, Barnaby mendaftar.
+
+## Jam Saku Ajaib (Atau Mungkin Tidak)
+
+Seminggu kemudian, sebuah paket kecil tiba. Isinya bukan seperangkat alat musik mini atau buku panduan setebal kamus, melainkan sebuah jam saku kuningan yang tampak biasa saja. Tergores di bagian belakangnya adalah logo Konsorsium Nada Terpadu – sebuah garpu tala yang sedang berjabat tangan dengan diagram gelombang sinus. Tidak ada instruksi, hanya secarik kertas bertuliskan: "Sinkronisasi dimulai. Harap jaga jam ini tetap di saku Anda. Nikmati perjalanan harmonis Anda."
+
+Barnaby, sedikit kecewa karena tidak ada ledakan konfeti atau hologram instruktur musik pribadi, memasukkan jam itu ke saku rompinya. Malam itu, ia duduk di depan piano tua warisan bibinya yang tuli nada. Dengan hati-hati, ia menekan tuts C. Nada yang keluar masih sama kakunya seperti biasa. Namun, sesuatu yang aneh terjadi. Jam saku di rompinya berdetak sedikit lebih keras, tik-tik-TIK. Barnaby mencoba lagi, kali ini G. Tik-tok-tik-TOK. Rasanya seperti jam itu sedang mengomentari permainannya.
+
+Hari-hari berikutnya menjadi serangkaian eksperimen aneh. Saat Barnaby mencoba memainkan tangga nada, jam itu akan mengeluarkan bunyi ‘deng’ halus setiap kali ia salah nada. Jika temponya terlalu cepat, detaknya menjadi panik; jika terlalu lambat, detaknya melambat hingga nyaris berhenti, seolah-olah bosan. Yang lebih mengganggu, jam itu mulai mengembangkan preferensi. Ketika Barnaby mencoba memainkan lagu pop ceria, jam itu bergetar pelan, seolah tidak setuju. Tapi ketika ia, karena frustrasi, membanting tuts piano secara acak dalam pola minor yang menyedihkan, jam itu berdenting lembut, sebuah suara yang Barnaby tafsirkan sebagai persetujuan. "Jadi kau suka yang muram, ya?" gumam Barnaby pada sakunya. Jam itu hanya berdetak mantap.
+
+## Birokrasi Nada dan Misteri Ukuran Sepatu
+
+Kehidupan Barnaby mulai diatur oleh jam saku itu. Langkah kakinya tanpa sadar mengikuti irama detaknya. Cara bicaranya menjadi lebih terukur, seolah-olah ia sedang membacakan metronom. Rekan kerjanya di kantor akuntan mulai menatapnya aneh, terutama ketika ia tanpa sadar mengetuk-ngetukkan jari di mejanya mengikuti pola ritmik yang kompleks saat sedang menghitung depresiasi aset.
+
+Merasa butuh 'bantuan' lebih lanjut, Barnaby mencoba menghubungi Konsorsium Nada Terpadu. Pengalaman itu sendiri adalah sebuah simfoni birokrasi yang disonan. Panggilan teleponnya dijawab oleh sistem suara otomatis yang memintanya menekan '1' untuk pertanyaan tentang sinkronisasi mayor, '2' untuk sinkronisasi minor, '3' jika ia merasa 'biru' secara musikal, dan '4' untuk berbicara dengan departemen 'Resolusi Disonansi'. Setelah menavigasi labirin pilihan yang tampaknya dirancang oleh komposer avant-garde yang sedang mabuk, ia akhirnya terhubung ke formulir daring.
+
+Formulir itu meminta informasi standar: nama, alamat, nomor referensi jam saku. Lalu pertanyaannya menjadi aneh. "Pada skala 1 sampai 10, seberapa sering Anda merasa frustrasi saat mencoba mengikat tali sepatu?", "Apa ukuran sepatu Anda (metrik Eropa)?", "Apakah Anda lebih menyukai suara hujan di atap seng atau dengungan lemari es tua?". Barnaby mengisi semuanya dengan bingung, bertanya-tanya bagaimana ukuran sepatunya bisa memengaruhi kemampuannya memainkan klarinet. Ia tidak pernah mendapat balasan.
+
+## Konsorsium Pengumpul Kegagalan
+
+Frustrasi Barnaby mencapai puncaknya saat jam saku itu mulai memproyeksikan grafik kecil di udara – hanya terlihat olehnya – menunjukkan tingkat 'ketidakharmonisan emosional'-nya setiap kali ia gagal memainkan akord sederhana. Grafik itu biasanya melonjak tajam. Suatu malam, saat grafik itu mencapai rekor tertinggi setelah upaya bencana memainkan 'Twinkle Twinkle Little Star', jam saku itu berdengung keras dan memproyeksikan pesan singkat: "Data Disonansi Terkirim. Terima kasih atas partisipasi Anda dalam Proyek Ketenangan Batin Nasional."
+
+Proyek Ketenangan Batin Nasional? Barnaby tidak pernah mendaftar untuk itu. Dengan firasat buruk, ia melakukan riset mendalam (membaca halaman ketiga hasil pencarian Google). Ternyata, Konsorsium Nada Terpadu adalah divisi samaran dari Departemen Studi Perilaku Subliminal dan Pemasaran Teh Herbal Pemerintah. Mereka tidak tertarik mengajar musik. Mereka mempelajari frustrasi. Jam saku itu adalah alat pengumpul data biometrik canggih yang mengukur tingkat stres, kekecewaan, dan kemarahan laten melalui perubahan detak jantung, konduktivitas kulit, dan mungkin (meskipun tidak terbukti) frekuensi kedipan mata saat seseorang gagal total dalam suatu usaha. Tujuan mereka? Mengembangkan kampanye pemasaran yang lebih efektif untuk produk teh penenang terbaru mereka, 'Serenitea™', yang ironisnya, sedang diskon di supermarket lokal. Ukuran sepatu? Mungkin hanya untuk memastikan mereka mengirim kupon diskon dengan ukuran amplop yang pas. 'Bantuan' belajar musik hanyalah umpan.
+
+## Simfoni Pembalasan yang Sumbang
+
+Barnaby merasa tertipu, marah, dan sedikit konyol. Ia telah menjadi tikus laboratorium dalam eksperimen psikologis berskala besar yang menyamar sebagai kursus musik. Tapi kemudian, sebuah ide muncul. Jika Konsorsium menginginkan data disonansi, ia akan memberikannya.
+
+Malam itu, Barnaby tidak mencoba memainkan musik. Ia menciptakan anti-musik. Ia membanting piano dengan kepalan tangan, meniup harmonika dengan sengaja sumbang, memukul panci dapur dengan sendok kayu sambil menyanyikan lagu alfabet secara terbalik. Jam saku di rompinya menjadi gila. Detaknya tak menentu, bergetar hebat, dan memproyeksikan grafik yang melesat keluar layar imajinernya. Lampu kecil di jam itu berkedip merah panik. Barnaby terus melakukannya selama satu jam penuh, sebuah pertunjukan kebisingan yang akan membuat komposer paling eksperimental pun meringis.
+
+Keesokan harinya, situs web Konsorsium Nada Terpadu tidak bisa diakses. Telepon mereka hanya mengeluarkan suara statis yang aneh. Rumor mengatakan sistem pengumpulan data mereka mengalami 'keruntuhan harmonik katastrofik' karena lonjakan data disonansi yang tidak terduga dari satu subjek. Barnaby tidak pernah tahu pasti, tapi ia merasa puas.
+
+Ia tidak pernah belajar memainkan "Selamat Ulang Tahun" dengan benar. Tapi ia telah menggubah simfoni pembalasannya sendiri. Ia mengeluarkan jam saku itu dari rompinya dan dengan hati-hati meletakkannya di tempat sampah daur ulang khusus baterai dan ambisi yang gagal. Mungkin ia akan mencoba melukis. Setidaknya cat tidak berdetak menghakimi.
+
+---
+
+**Illustration:** "A frantic-looking man in a slightly disheveled suit (Barnaby Gumpal) is simultaneously banging on a piano with his fists, blowing discordantly into a harmonica, and hitting a cooking pot with a wooden spoon, while a small brass pocket watch levitates erratically nearby, emitting sparks and projecting a wildly fluctuating, nonsensical graph into the air. The background shows a messy living room with sheet music scattered everywhere."

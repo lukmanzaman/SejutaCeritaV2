@@ -1,0 +1,41 @@
+# Enam Senar Penuh Penyesalan
+
+## Peringatan yang (Seharusnya) Tak Pernah Diabaikan
+
+Izinkan saya memulai dengan sebuah peringatan keras, sebuah nasihat yang lahir bukan dari kebijaksanaan finansial konvensional, melainkan dari pengalaman pahit dan observasi yang, terus terang saja, cukup mengganggu. Jangan pernah, dalam kondisi apa pun, tergoda untuk "berinvestasi" pada gitar. Saya tahu apa yang Anda pikirkan: "Tapi kan keren? Bisa main lagu api unggun? Siapa tahu jadi bintang rock?" Lupakan semua itu. Gitar bukanlah alat musik; ia adalah portal menuju serangkaian kesialan kecil yang terakumulasi menjadi bencana skala pribadi. Ini bukan soal depresiasi nilai jual kembali, oh tidak, masalahnya jauh lebih fundamental dan, terus terang, lebih aneh.
+
+Mari kita jujur. Ketika seseorang berkata "investasi gitar", mereka biasanya membayangkan dua skenario: satu, membeli gitar vintage langka yang harganya akan meroket seperti properti di tepi pantai sebelum tsunami; dua, membeli gitar murah untuk belajar, yang entah bagaimana akan mengubah mereka dari pegawai kantoran biasa menjadi idola panggung dalam enam bulan. Keduanya adalah delusi berbahaya yang disebarkan oleh lobi gitaris internasional (yang saya curigai bermarkas di sebuah bunker rahasia di bawah toko musik loak di pinggiran kota).
+
+## Anatomi Sebuah Kesalahan Finansial Bersenar Enam
+
+Kerugian pertama dan paling jelas adalah, tentu saja, uang. Tapi bukan hanya harga gitar itu sendiri. Oh, tidak. Gitar adalah organisme parasit finansial. Begitu ia masuk ke rumah Anda, ia mulai menuntut teman-teman. Pertama, Anda butuh tas gitar, karena membawanya telanjang (gitarnya, bukan Anda) itu tidak sopan dan rawan tergores. Lalu Anda butuh stand gitar, karena menyandarkannya di dinding itu "merusak neck," kata sebuah forum daring yang isinya orang-orang yang tampaknya punya terlalu banyak waktu luang.
+
+Kemudian datanglah tsunami aksesori: pick gitar (Anda akan kehilangan 90% dalam minggu pertama, mungkin dimakan oleh dimensi saku celana), strap (yang harus sesuai dengan warna baju panggung impian Anda, meskipun panggung terdekat adalah ruang tamu), tuner elektronik (karena telinga manusia modern sudah rusak oleh dering notifikasi ponsel), kabel (yang harus terbuat dari emas murni yang ditambang oleh biksu Tibet di bawah sinar bulan purnama, jika Anda percaya ulasan di majalah gitar), dan tentu saja, ampli. Jangan lupakan ampli. Benda kotak berisik yang mampu membuat tetangga Anda mempertimbangkan untuk pindah ke kutub utara.
+
+Semua ini, tentu saja, sebelum Anda menyadari bahwa senar gitar perlu diganti secara berkala, seolah-olah mereka sengaja dirancang untuk putus tepat sebelum bagian solo lagu favorit Anda. Biaya senar ini, jika diakumulasikan selama setahun, bisa cukup untuk membeli seekor hamster yang sangat bahagia, atau setidaknya persediaan kopi instan selama sebulan.
+
+## Ngengat Pemakan Senar, Kucing Kritikus, dan Fenomena Temporal Aneh
+
+Namun, kerugian finansial hanyalah puncak gunung es yang aneh dan sedikit sumbang. Masalah sebenarnya dimulai ketika efek gitar mulai merembes ke realitas di sekitarnya. Saya pernah mengenal seorang pria, sebut saja namanya Dono, yang membeli sebuah gitar akustik maple indah dengan harapan bisa memikat hati rekan kerjanya. Apa yang terjadi? Gitar itu, entah bagaimana, menarik spesies ngengat yang belum terklasifikasi yang hanya memakan senar berbahan nikel murni buatan tahun 1970-an. Dono menghabiskan lebih banyak waktu berburu ngengat eksotis di malam hari daripada berlatih "Wonderwall". Rekan kerjanya tetap tidak terkesan, mungkin karena Dono selalu terlihat lelah dan sedikit berbau kamper.
+
+Lalu ada efeknya pada fauna lokal. Kucing tetangga saya, seekor makhluk gemuk berbulu oranye bernama Garfield (nama yang sangat tidak orisinal, saya tahu), biasanya adalah hewan yang paling apatis di alam semesta. Tapi begitu saya (dulu, di masa kelam saya) mulai memetik nada pertama dari sebuah lagu balada rock murahan, Garfield akan muncul di jendela, menatap saya dengan tatapan penuh penghakiman yang hanya bisa disaingi oleh seorang kritikus musik profesional yang baru saja dipaksa mendengarkan album death metal polka. Kadang-kadang dia bahkan mendesis. Saya yakin dia diam-diam menulis ulasan pedas di blog kucing rahasianya.
+
+Dan jangan lupakan distorsi temporal. Ini belum terbukti secara ilmiah, tentu saja, karena para ilmuwan terlalu sibuk meneliti hal-hal sepele seperti lubang hitam atau obat kanker. Tapi saya bersumpah, setiap kali seseorang mulai strumming gitar di sebuah ruangan, waktu bagi orang lain di ruangan itu akan melambat secara drastis. Rapat yang seharusnya 30 menit terasa seperti tiga jam jika ada kolega yang membawa gitar "untuk mencairkan suasana". Antrean di supermarket akan berhenti total jika kasir di sebelah tiba-tiba memutuskan untuk menyanyikan lagu tentang harga tomat. Gitar adalah anomali kronologis.
+
+## Jebakan Komunitas dan Kultus Pedal Efek
+
+Jika Anda berhasil selamat dari ngengat, kucing penghakiman, dan jebakan waktu, Anda masih harus menghadapi bahaya terbesar: komunitas gitaris. Masuklah ke forum gitar daring mana pun, dan Anda akan tersedot ke dalam pusaran perdebatan sengit tentang hal-hal yang 99,999% populasi dunia tidak pedulikan dan tidak bisa bedakan. Apakah tone wood benar-benar mempengaruhi suara gitar listrik solid? (Jawabannya: mungkin, tapi hanya jika Anda adalah kelelawar dengan pendengaran super). Kabel mana yang memberikan "kehangatan analog" paling otentik? (Jawabannya: yang paling mahal, tentu saja). Berapa banyak pedal efek yang dibutuhkan seseorang sebelum mereka secara resmi dianggap "gila"? (Jawabannya: N+1, di mana N adalah jumlah pedal yang sudah Anda miliki).
+
+Anda akan menghabiskan waktu berjam-jam menonton video YouTube tentang orang-orang membandingkan dua overdrive yang terdengar identik, membaca artikel tentang "legenda senar hilang Jimi Hendrix", dan berdebat dengan orang asing di internet tentang apakah relic'ing (membuat gitar baru terlihat tua dan rusak) itu seni atau penipuan. Produktivitas Anda akan anjlok. Lingkaran sosial Anda akan menyempit menjadi orang-orang yang bisa mengidentifikasi model pickup hanya dari dengungan samar di latar belakang rekaman bootleg.
+
+## Kembali ke Awal: Jalan Keluar yang Mungkin?
+
+Jadi, inilah kebenarannya. Investasi gitar tidak merugikan karena nilai instrumennya turun. Ia merugikan karena ia menggerogoti jiwa, waktu, dompet, dan kewarasan Anda secara perlahan tapi pasti, seperti melodi blues yang dimainkan dengan sangat, sangat lambat. Ia menjanjikan ketenaran dan kekerenan, tetapi hanya memberikan tumpukan aksesori tak berguna, tatapan menghakimi dari hewan peliharaan, dan kemampuan untuk berbicara selama berjam-jam tentang sustain.
+
+Teman saya, si Dono tadi? Dia akhirnya menjual gitarnya (ke kolektor ngengat, anehnya) dan beralih ke… triangle. Dia bilang hidupnya jauh lebih tenang sekarang. Tidak ada senar yang putus, tidak ada perdebatan tone, hanya dentingan logam sederhana yang membahagiakan.
+
+Saya sendiri? Setelah insiden Garfield dan hampir bangkrut karena membeli strap kulit ular palsu, saya menemukan kedamaian dalam instrumen yang jauh lebih stabil dan tidak terlalu menuntut: ukulele. Kecil, ceria, tidak menarik perhatian ngengat, dan yang terpenting, komunitasnya jauh lebih santai. Mereka lebih sibuk menyanyikan lagu-lagu tentang pantai daripada berdebat soal action senar. Mungkin inilah jalan keluar yang sesungguhnya. Atau mungkin ini hanyalah delusi saya berikutnya. Hanya waktu (yang semoga tidak terdistorsi) yang akan menjawabnya. Tapi satu hal yang pasti: jauhi gitar. Hidup Anda mungkin bergantung padanya.
+
+---
+
+**Illustration:** "A man sitting cross-legged on the floor, looking utterly defeated, surrounded by a chaotic mess of guitar accessories: tangled cables resembling spaghetti, dozens of colorful picks scattered like confetti, several guitar straps hanging limply, and a small, smug-looking orange cat wearing tiny critic glasses perched atop a ridiculously oversized amplifier, while a single giant moth with musical notes on its wings flutters near the dusty, neglected guitar leaning against the wall. The style should be cartoonish and slightly surreal, reminiscent of quirky British humor illustrations."

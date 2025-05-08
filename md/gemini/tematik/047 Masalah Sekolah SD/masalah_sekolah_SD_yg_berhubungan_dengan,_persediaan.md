@@ -1,0 +1,51 @@
+# Misteri Penghapus Beraroma Kecap Asin
+
+## Departemen Logistik dan Ketidakpastian Fundamental
+
+Sekolah Dasar Negeri Entah Berantah 7 bukanlah tempat yang terkenal karena prestasi akademiknya, keindahan arsitekturnya, atau bahkan lokasinya yang strategis (terjepit di antara pabrik kerupuk udang dan tempat pembuangan akhir ban bekas). Namun, ia memiliki satu keunikan yang membuatnya, jika bukan terkenal, setidaknya menjadi bahan pembicaraan bisik-bisik di kalangan komunitas penggemar logistik sekolah yang sangat, sangat terbatas: sistem persediaannya yang mendekati sebuah lelucon kosmik yang dirancang oleh birokrat yang sedang bosan.
+
+Masalah utamanya bukanlah kekurangan persediaan. Oh, tidak. Masalahnya jauh lebih... eksentrik. Ambil contoh penghapus. Sekolah ini tidak pernah kekurangan penghapus. Malah, penghapus datang dalam jumlah yang membingungkan dan dalam variasi yang menentang akal sehat. Pernah ada kiriman seribu penghapus berbentuk tapir Malaya yang secara misterius meninggalkan noda samar berbentuk tapir Malaya setiap kali digunakan. Minggu berikutnya, datang penghapus yang bersinar redup dalam gelap dan mengeluarkan aroma samar kecap asin. Yang terbaru adalah penghapus yang, alih-alih menghapus, justru menggandakan kesalahan tulisan dengan presisi yang mengerikan.
+
+Kepala Sekolah, Bapak Bramantyo Purnawarman, seorang pria yang percaya bahwa alam semesta beroperasi sesuai dengan Formulir Pengajuan Anggaran Tahunan (Revisi 12B), bersikeras bahwa ini semua adalah akibat dari ketidakdisiplinan dalam pengisian Formulir Permintaan Barang Habis Pakai (Kode ATK-P-003). "Prosedur, Ibu Ratmi, prosedur!" gelegarnya dalam rapat staf mingguan, sambil mengacungkan salinan memo internal tentang penggunaan penjepit kertas standar ISO 9001. "Jika setiap permintaan diisi dengan benar, dengan tinta biru, bukan hitam, dan diajukan sebelum bulan purnama ketiga setiap triwulan, saya jamin kita akan mendapatkan penghapus normal!"
+
+Ibu Ratmi, Kepala Urusan Tata Usaha merangkap Bendahara merangkap Penanggung Jawab Koperasi Sekolah merangkap Korban Utama Sistem Persediaan, hanya bisa mengangguk pasrah. Ia menghabiskan sebagian besar jam kerjanya bergulat dengan Formulir Permintaan Lintas Departemen Sub-Bagian Alat Tulis (Form F-77-Omega), yang membutuhkan tiga tanda tangan basah, materai, sidik jari telunjuk kiri, dan sampel tulisan tangan pemohon untuk memastikan keaslian niat meminta selusin pensil 2B. Ironisnya, formulir ini sering kembali dengan catatan "Kurang Lampiran Surat Pernyataan Kebutuhan Mendesak Berdasarkan Analisis SWOT Kuadran Tiga", yang ditandatangani oleh seseorang yang namanya tidak pernah ia dengar.
+
+## Teori Konspirasi Stapler dan Pengamatan Cermat
+
+Di tengah kekacauan logistik ini, hiduplah seorang siswi kelas tiga bernama Agnes. Agnes adalah tipe anak yang memperhatikan hal-hal kecil yang dilewatkan orang dewasa yang terlalu sibuk mengisi formulir atau mengkhawatirkan standar ISO penjepit kertas. Ia memperhatikan bahwa kapur tulis baru di kelasnya cenderung menulis kalimat-kalimat pasif-agresif di papan tulis saat tidak ada yang melihat ("Apakah benar ini cara terbaik memanfaatkan waktu kita?"). Ia mencatat bahwa kertas HVS di ruang guru memiliki kecenderungan aneh untuk melipat dirinya menjadi bentuk-bentuk origami yang menyerupai serangga bersayap saat ditinggal sendirian. Dan ia adalah satu-satunya yang menyadari bahwa semua persediaan aneh ini—penghapus tapir, kapur sarkastik, kertas origami agresif—memiliki logo kecil yang sama di sudutnya: gambar roda gigi yang tersenyum miring.
+
+Sementara itu, kecurigaan umum mulai mengarah pada Pak Joko, sang penjaga sekolah. Pak Joko adalah sosok pendiam yang menghabiskan waktunya menyapu koridor dengan efisiensi yang nyaris tanpa suara dan memperbaiki keran bocor dengan gumaman misterius. Namun, belakangan ini ia terlihat berperilaku aneh. Beberapa guru melaporkan melihatnya menyelipkan penjepit kertas dalam jumlah besar ke dalam sakunya. Seorang siswa mengaku memergokinya sedang menyusun menara rumit dari gulungan tisu toilet di gudang belakang. Teori pun berkembang: Pak Joko diam-diam menimbun persediaan sekolah untuk tujuan yang tidak diketahui. Mungkin ia sedang membangun replika Candi Borobudur dari staples dan lem kayu? Atau mungkin ia adalah agen rahasia dari pabrik kerupuk udang sebelah yang mencoba menyabotase sekolah dengan persediaan absurd?
+
+Kepala Sekolah Bramantyo segera membentuk "Komite Investigasi Ad Hoc Penyalahgunaan Aset Sekolah Non-Permanen", yang tugas pertamanya adalah merancang formulir laporan kecurigaan (Form KIAH-PASNP-001).
+
+## Pneumatik, Nostalgia, dan Nubuat Origami
+
+Agnes, yang merasa teori tentang Pak Joko terlalu... biasa untuk sekolah seaneh ini, memutuskan melakukan penyelidikannya sendiri. Berbekal senter mainan dan sebungkus permen jahe untuk keberanian, ia mengikuti Pak Joko sepulang sekolah suatu sore. Ia tidak menemukan gudang rahasia penuh persediaan curian. Sebaliknya, ia menemukan Pak Joko di ruang bawah tanah yang berdebu, di depan jaringan pipa logam rumit yang tampak seperti usus mekanis raksasa. Pak Joko, dengan obeng di satu tangan dan sekaleng pelumas di tangan lain, sedang telaten mengencangkan sambungan pipa-pipa itu.
+
+Itu adalah sistem tabung pneumatik tua sekolah, sebuah peninggalan ambisius dari tahun 1970-an yang dirancang untuk mengirimkan dokumen dan persediaan kecil antar ruangan dengan desisan udara bertekanan. Sistem itu sudah lama dianggap mati, digantikan oleh email dan formulir berlapis-lapis yang jauh lebih "modern" (baca: lambat dan membingungkan).
+
+Keesokan harinya, Bu Ratmi, dalam puncak keputusasaannya setelah Formulir Permintaan Penghapus Normal (Versi Darurat 4.1 Alpha) miliknya ditolak karena "penggunaan koma yang ambigu pada paragraf ketiga", secara impulsif memasukkan formulir tersebut ke dalam slot tabung pneumatik tua yang kebetulan ada di mejanya. Ia tidak mengharapkan apa-apa, hanya pelampiasan frustrasi sesaat.
+
+Namun, beberapa jam kemudian, sebuah kapsul meluncur keluar dari ujung pipa di ruang Tata Usaha dengan desisan lembut. Di dalamnya, bukan hanya formulir yang kembali (kali ini dengan stempel "DISETUJUI OLEH UNIT SINTESIS"), tetapi juga selusin penghapus. Penghapus yang tampak... normal. Hampir. Bentuknya memang standar, warnanya putih biasa, tapi baunya samar-samar seperti roti panggang mentega.
+
+Agnes, yang kebetulan sedang mengantarkan surat izin sakit temannya, melihat logo roda gigi tersenyum di kotak penghapus itu. Ia menyambungkan titik-titik: Pak Joko tidak mencuri, ia merawat sistem tabung tua itu. Dan sistem itu, entah bagaimana, masih aktif.
+
+Penjelasan muncul perlahan, seperti tinta tak terlihat yang dipanaskan. Sistem tabung pneumatik itu tidak terhubung ke gudang pusat atau departemen logistik mana pun. Ia terhubung ke "Unit Sintesis Materi Edukasi Eksperimental" (USMEE), sebuah proyek pemerintah yang terlupakan di sub-basement kedua sekolah. Dibangun dengan optimisme teknologi tahun 70-an, USMEE dirancang untuk "mensintesis" alat tulis sesuai permintaan yang dimasukkan melalui tabung. Masalahnya, teknologi sintesisnya agak... temperamental, dan perangkat lunak pengenal permintaannya cenderung menginterpretasikan formulir birokrasi yang kaku dengan cara yang sangat literal dan kreatif. Penghapus beraroma kecap asin? Mungkin formulir permintaannya menyebutkan "kebutuhan mendesak seperti kecap pada nasi goreng". Kertas origami agresif? Mungkin formulir menyinggung tentang "melipatgandakan efisiensi".
+
+Pak Joko, satu-satunya yang ingat cara kerja sistem tua itu (kakeknya adalah salah satu teknisi yang memasangnya), telah mencoba menjaga pipa-pipa tetap berfungsi, berharap suatu hari bisa mengkalibrasi ulang USMEE, atau setidaknya membuatnya berhenti memproduksi penghapus berbentuk hewan punah. Sistem "modern" yang dibanggakan Kepala Sekolah Bramantyo? Itu hanya loop email tak berujung yang tidak terhubung ke mana pun.
+
+## Menuju Normalitas yang Relatif
+
+Agnes dan Bu Ratmi, kini bersekutu dalam pemahaman diam-diam, tidak memberi tahu Kepala Sekolah. Mereka tahu itu hanya akan menghasilkan pembentukan komite baru dan serangkaian formulir yang lebih rumit. Sebaliknya, mereka mulai bereksperimen. Dengan bantuan Pak Joko (yang ternyata fasih dalam bahasa pemrograman berbasis FORTRAN IV yang digunakan USMEE), mereka belajar cara menyusun permintaan yang cukup spesifik untuk mengakali logika aneh mesin itu.
+
+"Mohon disintesis," tulis Bu Ratmi dalam formulir baru yang dirancangnya (Form Permintaan Khusus USMEE-Beta), "dua puluh (20) buah pensil, berbahan dasar kayu dan grafit, standar kekerasan HB, non-bioluminescent, tidak mampu memberikan saran karir yang tidak diminta, panjang standar 18cm."
+
+Hasilnya tidak selalu sempurna (kadang pensilnya masih berbau samar vanili atau ujungnya sedikit terlalu runcing), tetapi jauh lebih baik daripada sebelumnya. Sekolah mulai menerima persediaan yang 80% normal.
+
+Kepala Sekolah Bramantyo Purnawarman, sama sekali tidak menyadari keberadaan USMEE atau heroiknya trio penjaga sekolah-tata usaha-siswi kelas tiga, dengan bangga mengumumkan dalam rapat staf bahwa kebijakannya tentang "Optimalisasi Pengisian Formulir Sesuai Arahan Memo 7C/Sub-Lampiran IV" telah terbukti berhasil mengembalikan kewarasan pada sistem persediaan. Ia bahkan mulai menyusun draf untuk memo baru tentang standarisasi aroma penghapus.
+
+Di sudut ruangan, Pak Joko mengedipkan mata pada Agnes, yang diam-diam menyimpan sepotong kapur tulis yang baru datang. Kapur itu, alih-alih menulis kalimat sarkastik, kini hanya menggambar bunga aster kecil saat tidak ada yang melihat. Itu adalah kemajuan.
+
+---
+
+**Illustration:** "An absurdly complex network of pneumatic tubes crisscrossing a dusty school basement, converging on a large, humming 1970s-style computer console labeled 'USMEE' with blinking lights. A weary-looking school janitor (Pak Joko) is carefully oiling a tube joint, while a small, determined girl (Agnes) shines a flashlight beam onto the console screen displaying archaic code. Nearby, a slightly frazzled office clerk (Bu Ratmi) cautiously inserts a form into one of the tubes. Scattered around are bizarre school supplies: erasers shaped like confused badgers, aggressively folded origami cranes made of lined paper, and a box of pencils faintly glowing."

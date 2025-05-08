@@ -1,0 +1,56 @@
+# Benda Tajam Penyebab Zaman Batu Baru
+
+## Sebuah Catatan Kaki Tentang Keruntuhan yang Rapi
+
+Sejarah, seperti yang sering diajarkan oleh guru-guru yang kelelahan dan dibayar rendah, cenderung berulang. Namun, kadang-kadang, sejarah memutuskan untuk tidak hanya mengulang, tetapi juga melakukan improvisasi yang sangat buruk, seperti seorang komedian gagal yang mencoba materi baru di depan penonton yang sudah siap melempar tomat busuk. Keruntuhan Neo-Veridia adalah salah satu contoh improvisasi sejarah yang paling spektakuler dan, terus terang, agak memalukan. Dan semuanya, menurut catatan-catatan compang-camping yang berhasil saya selamatkan dari Departemen Rekonstruksi Kebenaran (yang ironisnya runtuh lebih dulu), dimulai karena sebilah pisau. Bukan pedang legendaris, bukan belati bertuah, hanya pisau dapur biasa dengan gagang plastik berwarna oranye cerah yang menjengkelkan.
+
+Neo-Veridia, pada puncaknya, adalah sebuah simfoni efisiensi. Kota yang dirancang oleh komite yang terdiri dari insinyur, perencana kota, dan, entah mengapa, seorang ahli feng shui kuantum. Segalanya berjalan otomatis. Pintu terbuka sebelum Anda menyadari ingin masuk, kopi terseduh dengan tingkat kafein yang disesuaikan dengan data biometrik pagi Anda, bahkan perdebatan politik diselesaikan oleh algoritma yang selalu menghasilkan kesimpulan "semua pihak benar dalam beberapa hal, mari kita lanjutkan saja". Kehidupan begitu mulus hingga kata "usaha" hampir punah dari kamus lokal, digantikan oleh "optimalisasi pasif". Memotong roti? Ada Mesin Pengiris Roti Presisi Seri 7 yang menggunakan laser tipis untuk menghasilkan irisan setebal mikron. Mengupas apel? Robot Pengupas Buah DELUXE-9000 melakukannya dengan keanggunan balerina mekanik. Manusia Neo-Veridia telah mencapai puncak evolusi: menjadi penonton pasif dalam kehidupan mereka sendiri.
+
+Lalu, pada suatu Selasa pagi yang biasa-biasa saja (semua hari Selasa memang biasa-biasa saja di Neo-Veridia), benda itu muncul. Tergeletak dengan santainya di atas kepala perunggu Patung Bapak Pendiri Agung, Barnaby Grumbles (yang ironisnya meninggal karena tersedak roti yang diiris terlalu tipis oleh prototipe Mesin Pengiris Roti Presisi Seri 1). Benda itu berkilauan di bawah cahaya matahari buatan yang selalu disetel pada tingkat "ceria namun tidak menyilaukan". Sebuah... pisau. Bilah logam tipis, gagang plastik oranye. Sederhana. Primitif. Dan benar-benar membingungkan.
+
+## Kepanikan Halus dan Komite yang Tidak Berguna
+
+Penemuan pisau itu tidak memicu kerusuhan. Neo-Veridia terlalu teratur untuk hal-hal serampangan seperti kerusuhan. Sebaliknya, ia memicu gelombang kebingungan yang sopan namun mendalam. Orang-orang berhenti di depan patung, menatap pisau itu dengan ekspresi wajah yang sama seperti saat mencoba memahami puisi modern atau formulir pajak.
+
+"Apa itu?" tanya seorang warga bernama Elara kepada robot pembersih jalan yang kebetulan lewat.  
+"Objek tak dikenal, terbuat dari logam feromagnetik dan polimer berbasis hidrokarbon. Kemungkinan fungsi: tidak terdefinisi dalam database saya. Menyarankan untuk mengabaikannya dan melanjutkan optimalisasi pasif hari Anda," jawab robot itu dengan suara monoton yang menenangkan.
+
+Tapi mengabaikannya sulit. Pisau itu menjadi sensasi media sosial (yang dikelola oleh algoritma, tentu saja). Tagar #BendaTajamMisterius dan #ApaItuDiKepalaBarnaby menjadi trending. Para "pakar" bermunculan seperti jamur di musim hujan digital. Profesor Quentin Quibble dari Universitas Studi Tidak Relevan berteori bahwa itu adalah artefak dari "Peradaban Pra-Otomatisasi" yang digunakan untuk ritual pengorbanan sayuran. Seorang influencer gaya hidup, Nebula Starlight, mengklaim itu adalah alat penyelarasan cakra terbaru yang harus dimiliki semua orang. Pemerintah, dalam kebijaksanaannya yang tak terbatas (dan terprogram), membentuk Komite Khusus Investigasi Fungsi Benda Tajam Oranye (KKIFBTO).
+
+KKIFBTO adalah puncak birokrasi Neo-Veridia. Mereka mengadakan rapat mingguan di ruang konferensi holografik, menghasilkan ratusan halaman laporan yang tidak mengatakan apa-apa dengan sangat fasih, dan menghabiskan anggaran yang cukup untuk membangun koloni di bulan hanya untuk memesan croissant virtual dan kopi sintetik. Teori mereka tentang pisau itu semakin liar: alat musik tiup? Perangkat komunikasi antarspesies purba? Jimat keberuntungan untuk mencegah hujan asam lokal? (Perlu dicatat, Neo-Veridia memiliki kubah iklim, jadi hujan asam secara teknis tidak mungkin terjadi, tetapi KKIFBTO tidak ingin mengambil risiko).
+
+Sementara itu, kekacauan halus mulai menyebar. Terinspirasi oleh pisau itu, beberapa warga mencoba melakukan hal-hal "manual". Seorang pria mencoba membuka kaleng sup otomatisnya dengan pisau mentega (karena pisau dapur dianggap terlalu berbahaya oleh sistem keamanan rumahnya) dan berakhir dengan jari terkilir dan dapur penuh saus tomat. Seorang wanita mencoba memotong rumput sintetis di tamannya dengan gunting kuku, menghasilkan pola botak yang aneh dan panggilan dari Asosiasi Keindahan Lingkungan Terprogram. Sistem otomatis kota, yang dirancang untuk kesempurnaan, mulai goyah menghadapi input manusia yang tidak terduga dan canggung ini. Lampu lalu lintas mulai menampilkan puisi haiku alih-alih sinyal berhenti, mesin penjual minuman otomatis mengeluarkan kaus kaki bekas, dan sistem pengiriman drone mulai mengantarkan paket ke awan kumulus terdekat.
+
+Sebagai seorang arsiparis rendahan (yang tugas utamanya adalah memastikan file digital tidak merasa kesepian), saya diam-diam mengamati kegilaan ini. Saya mencatat detail-detail kecil yang diabaikan KKIFBTO. Misalnya, ada noda samar kecokelatan di ujung gagang oranye itu. Mungkin saus apel? Atau karat? Atau darah musuh kuno? Teori terakhir ini, terus terang, lebih menarik.
+
+## Plot Twist Berwarna Oranye dan Turis yang Ceroboh
+
+Kebingungan mencapai puncaknya ketika Dr. Aris Thorne, kepala KKIFBTO yang ambisius (dan agak putus asa karena belum menemukan jawaban yang bisa meningkatkan popularitasnya), memutuskan untuk "menguji potensi energetik" pisau tersebut. Dia membawanya ke Pusat Kendali Utama Kota, sebuah ruangan penuh layar berkedip dan kabel warna-warni yang tampak seperti usus robot raksasa.
+
+Di tengah ruangan itu ada sebuah slot darurat, dilabeli "MASUKKAN ALAT PEMUTUS DARURAT SIRKUIT UTAMA DI SINI JIKA TERJADI KEGAGALAN KASKADE YANG TIDAK TERHINDARKAN". Di sebelahnya, ada gambar holografik dari alat pemutus darurat tersebut: sebuah benda berbentuk aneh dengan gagang... berwarna oranye terang. Persis seperti pisau itu.
+
+"Aha!" seru Dr. Thorne, matanya berbinar karena kemungkinan mendapatkan promosi (atau setidaknya meme viral). "Ini pasti fungsinya! Benda ini adalah kunci cadangan kuno!"
+
+Dan di sinilah segalanya menjadi sangat, sangat salah.
+
+Apa yang Dr. Thorne dan seluruh Neo-Veridia tidak tahu adalah bahwa pisau itu sebenarnya milik seorang turis bernama Bob, berasal dari desa agraris terpencil di Lembah Kentang (mereka masih menggunakan cangkul sungguhan di sana, bayangkan!). Bob mengunjungi Neo-Veridia, merasa kagum sekaligus sedikit mual dengan semua otomatisasi itu. Saat berfoto selfie di depan patung Barnaby Grumbles, dia menggunakan pisaunya untuk memotong apel yang dibawanya dari rumah. Karena ceroboh (dan mungkin sedikit terganggu oleh drone pengantar pizza yang terbang terlalu rendah), dia tidak sengaja meninggalkan pisaunya di kepala patung.
+
+Namun, bukan itu bagian terburuknya. Bagian terburuknya melibatkan petugas kebersihan tingkat rendah bernama Stan, yang bertugas membersihkan area sekitar patung setiap Selasa. Stan, yang diam-diam membenci pekerjaannya dan merasa tidak dihargai, melihat pisau oranye itu. Beberapa hari sebelumnya, saat membersihkan kantor Walikota, dia melihat benda oranye lain yang tampak serupa – Alat Pemutus Darurat Sirkuit Utama yang asli – tergeletak di meja kopi Walikota (Walikota menggunakannya sebagai pemberat kertas karena menganggapnya "estetis secara retro").
+
+Dalam momen impulsif yang didorong oleh kebosanan dan keinginan untuk sedikit memberontak, Stan menukar kedua benda oranye itu. Dia membawa pulang Alat Pemutus Darurat asli, mengira itu hanya suvenir kantor yang aneh, dan meletakkan pisau dapur Bob di meja Walikota. Namun, sebelum dia sempat mengembalikan Alat Pemutus itu ke tempatnya, pisau dapur Bob sudah ditemukan di patung, memicu seluruh kekacauan ini. Alat Pemutus asli? Terakhir terlihat di saku Bob saat dia naik bus kembali ke Lembah Kentang, mungkin digunakan untuk mengorek kotoran dari bawah kukunya.
+
+Jadi, ketika Dr. Thorne dengan penuh percaya diri memasukkan pisau dapur Bob ke dalam slot darurat, yang terjadi adalah... tidak ada. Itu hanya sepotong logam dan plastik. Namun, pada saat yang hampir bersamaan, karena kepanikan massal dan input kacau dari warga yang mencoba "mandiri", sistem otomatisasi kota benar-benar mengalami "kegagalan kaskade yang tidak terhindarkan". Dan alat yang dibutuhkan untuk meresetnya? Sedang dalam perjalanan menuju Lembah Kentang, mungkin akan segera digunakan untuk memotong keju atau mengganjal pintu kandang ayam.
+
+## Zaman Batu Baru dan Pesona Gagang Oranye
+
+Lampu padam. Layar menjadi gelap. Robot-robot berhenti bergerak. Keheningan yang tidak wajar menyelimuti Neo-Veridia, hanya diselingi oleh suara samar orang-orang yang bertanya, "Apakah ada yang punya korek api?" atau "Bagaimana cara membuka pintu geser ini secara manual?".
+
+Keruntuhan itu tidak dramatis dengan ledakan atau invasi alien. Itu adalah keruntuhan yang tenang, membingungkan, dan sangat, sangat merepotkan. Dalam beberapa minggu, Neo-Veridia berubah. Gedung pencakar langit yang ramping menjadi monumen bisu bagi teknologi yang hilang. Taman-taman otomatis yang indah ditumbuhi rumput liar sungguhan. Orang-orang, yang terpaksa keluar dari kepompong kenyamanan mereka, mulai belajar kembali hal-hal dasar: cara membuat api tanpa aplikasi, cara menanam sesuatu yang bisa dimakan (kebanyakan menghasilkan tanaman hias yang tidak bergizi), dan, akhirnya, fungsi sebenarnya dari pisau (ternyata sangat berguna untuk memotong tali jemuran darurat dan mengupas ubi liar).
+
+Mereka menyebut era baru ini "Zaman Batu Baru Berhias Krom". Sebuah era di mana manusia hidup di antara reruntuhan teknologi canggih yang tidak bisa mereka pahami atau perbaiki, menggunakan gagang pintu laser sebagai palu dan tablet holografik sebagai tatakan gelas.
+
+Dan saya? Saya masih di sini, di reruntuhan perpustakaan, mencoba menyusun kepingan sejarah yang absurd ini. Saya berhasil menemukan sepotong kecil gagang oranye dari Pisau Penyebab Keruntuhan itu. Saya menyimpannya di kotak beludru kecil. Bukan sebagai pengingat akan kebodohan manusia atau kerapuhan peradaban. Tapi sebagai pengingat bahwa warna oranye terang, dalam konteks yang salah, bisa menjadi hal paling berbahaya di alam semesta. Atau setidaknya, paling merepotkan.
+
+---
+
+**Illustration:** "A group of confused-looking people in futuristic but now slightly tattered clothing gathered around a sleek, defunct robotic dog. One person is trying to pry open the robot's battery panel using a ridiculously large, bright orange kitchen knife, while another attempts to start a fire by rubbing two holographic tablets together. In the background, a once-gleaming skyscraper has vines growing on it. The overall mood is comically bleak and absurd."

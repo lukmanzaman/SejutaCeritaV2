@@ -1,0 +1,45 @@
+# Manual Perforasi Mayat Berjalan
+
+## Instrumen Pilihan Sang Kolektor
+
+Barnaby Bumble bukanlah tipe pria yang akan Anda curigai mampu bertahan lebih dari lima menit dalam skenario apokaliptik. Kegemarannya lebih condong pada merawat koleksi perangko bertema jamur dan menyusun daftar pro-kontra untuk setiap jenis pupuk kompos yang tersedia di pasaran. Namun, ada satu hal yang membedakan Barnaby dari rata-rata penggemar filateli jamur: garasinya. Garasi Barnaby adalah kuil bagi perkakas bertenaga bensin, sebuah simfoni krom dan baja yang berbau samar oli dan ambisi yang tak terucapkan. Bintang utama koleksinya, yang ia poles setiap Sabtu pagi dengan kain mikrofiber khusus, adalah bor tanah "EarthEater 5000". Mesin ini bukan bor tanah biasa; ia lebih mirip mesin pengebor minyak skala kecil yang menyamar sebagai alat berkebun, lengkap dengan knalpot yang menggelegar dan kapasitas untuk menggali lubang yang cukup besar untuk menelan seekor sapi kecil (meskipun Barnaby belum pernah mencobanya, sebagian besar karena kurangnya sapi kecil di halaman belakang rumahnya).
+
+Obsesi Barnaby pada EarthEater 5000 mencapai tingkat baru ketika ia menemukan sebuah buku panduan di bagian 'Obral & Aneh' toko buku lokal: "Menggali Jalan Menuju Keselamatan: Bor Tanah sebagai Senjata Utama Anti-Mayat Hidup". Ditulis oleh seorang yang menyebut dirinya Dr. Quentin Quibble—gelar doktornya, menurut catatan kaki kecil, berasal dari Universitas Korespondensi Online Kepulauan Pitcairn jurusan 'Studi Apokaliptik Terapan'—buku ini menjanjikan solusi revolusioner untuk masalah yang, sejujurnya, belum pernah terpikirkan oleh Barnaby sebelumnya.
+
+## Teori Getaran dan Perangkap Strategis
+
+Menurut Dr. Quibble (yang fotonya di sampul belakang tampak seperti seseorang yang baru saja kalah taruhan mengenai potongan rambut), kunci untuk mengalahkan gerombolan mayat hidup bukanlah senjata api atau pukulan benda tumpul, melainkan frekuensi getaran spesifik yang dihasilkan oleh bor tanah bertenaga tinggi. "Sistem saraf rudimenter dari Homo zombicus," tulis Dr. Quibble dengan keyakinan yang hanya bisa dimiliki oleh seseorang yang belum pernah bertemu zombie sungguhan, "sangat rentan terhadap resonansi harmonik sub-sonik yang dipancarkan oleh mesin bor tanah dua-tak berkualitas. Getaran ini mengacaukan sisa-sisa naluri navigasi mereka, menyebabkan disorientasi spasial akut, dan dalam beberapa kasus, keinginan mendadak untuk duduk dan memikirkan kembali pilihan hidup (atau pasca-hidup) mereka."
+
+Panduan itu juga menyarankan penggunaan bor tanah untuk menciptakan "Jaringan Perangkap Defensif Strategis". Ini pada dasarnya berarti menggali banyak lubang di halaman Anda dan berharap para zombie cukup ceroboh untuk jatuh ke dalamnya. Ada diagram rumit yang menunjukkan pola optimal penggalian lubang, menyerupai sesuatu antara papan permainan ular tangga dan diagram strategi sepak bola yang sangat membingungkan. Bab terakhir, "Modifikasi Tempur Tingkat Lanjut", menyarankan pemasangan bilah pemotong rumput bekas ke poros bor dan menggunakan kaleng semprotan pelumas WD-40 sebagai 'agen penenang psikologis jarak dekat'. Barnaby, dengan semangat seorang insinyur amatir yang baru menemukan tujuan hidup, segera memesan komponen tambahan secara online.
+
+## Kedatangan Tamu Tak Diundang (Yang Agak Lamban)
+
+Ironisnya, kiamat zombie datang bukan dengan ledakan atau jeritan mengerikan, tetapi lebih seperti kebocoran pipa yang lambat dan agak bau. Penyebabnya, menurut rumor yang beredar (yang disebarkan oleh seorang pensiunan pustakawan yang terlalu banyak membaca blog konspirasi), adalah batch selai kacang organik yang terkontaminasi jamur eksperimental dari laboratorium pertanian lokal. Akibatnya, sebagian populasi kota kecil tempat Barnaby tinggal mulai menunjukkan gejala klasik: kulit pucat, jalan terseok-seok, erangan monoton, dan ketertarikan yang tidak wajar pada otak (meskipun, sejujurnya, mereka tampak terlalu lesu untuk benar-benar mengejar siapa pun).
+
+Ketika gerombolan pertama—lebih tepatnya, kelompok kecil yang berjalan lambat—muncul di ujung jalan rumah Barnaby, ia merasa siap. EarthEater 5000 telah dimodifikasi sesuai spesifikasi Dr. Quibble (bilah pemotong rumput terpasang agak miring, tapi Barnaby yakin itu menambah 'efek acak yang membingungkan'). Ia menarik tuas starter dengan gaya seorang pahlawan film laga yang bersiap menghadapi naga. Mesin itu meraung hidup, suaranya memecah keheningan pagi yang sebelumnya hanya diisi oleh erangan zombie yang sayup-sayup dan kicauan burung pipit yang tampak tidak terpengaruh.
+
+## Implementasi Lapangan yang Kurang Memuaskan
+
+Efeknya... tidak persis seperti yang dijelaskan Dr. Quibble. Para zombie memang berhenti. Beberapa bahkan menoleh ke arah Barnaby dengan ekspresi yang bisa diartikan sebagai 'sedikit terganggu'. Tapi tidak ada disorientasi spasial akut. Tidak ada keinginan mendadak untuk merenung. Mereka hanya tampak kesal karena kebisingan itu mengganggu acara jalan pagi kolektif mereka yang tenang.
+
+Barnaby, sedikit kecewa, memutuskan untuk mencoba strategi Perangkap Defensif. Ia mulai mengebor lubang di halaman rumputnya yang terawat sempurna. EarthEater 5000 melahap tanah dengan rakus, menyemburkan gumpalan bumi ke segala arah. Para zombie, alih-alih jatuh ke dalam lubang, hanya melangkahinya dengan hati-hati, seolah-olah itu adalah genangan air yang tidak ingin mereka injak dengan sepatu (atau sisa-sisa sepatu) mereka.
+
+Frustrasi, Barnaby beralih ke 'aksi defensif jarak dekat'. Ia mengarahkan bor yang berputar ke arah zombie terdekat. Bilah pemotong rumput tambahan segera menyangkut di pagar tanaman mawar milik tetangganya, Nyonya Higgins, menciptakan hujan kelopak merah muda yang dramatis namun sama sekali tidak efektif. Dalam kepanikannya, Barnaby menekan tombol semprotan WD-40 yang terpasang di stang bor. Minyak itu menyemprot deras, bukan ke arah zombie, tetapi ke bawah, ke rumput di bawah kakinya. Detik berikutnya, Barnaby melakukan gerakan akrobatik tak disengaja yang berakhir dengan pendaratan keras di punggungnya, sementara EarthEater 5000 terus berputar tak terkendali beberapa meter jauhnya.
+
+## Penemuan Bau yang Tidak Terduga
+
+Di tengah kebingungan dan rasa sakit di pinggulnya, Barnaby menyadari sesuatu. EarthEater 5000, dalam putaran tak terkendalinya sebelum akhirnya mati kehabisan bensin, telah mengebor jauh lebih dalam dari yang ia niatkan di satu titik halaman. Dan dari lubang itu, tercium bau aneh yang samar namun menusuk. Bau gas alam. Ternyata, di bawah halaman rumput Barnaby yang sempurna, terbentang pipa gas tua era 1970-an yang tidak pernah tercatat dalam peta utilitas kota.
+
+Dan inilah momen pencerahan yang sesungguhnya. Para zombie, yang sebelumnya hanya tampak sedikit terganggu oleh suara bising, kini mulai menunjukkan reaksi yang jauh lebih jelas. Mereka mengernyitkan hidung (atau apa pun yang tersisa dari hidung mereka). Beberapa mulai terbatuk-batuk dengan cara yang aneh dan serak. Dan kemudian, satu per satu, mereka berbalik dan mulai berjalan menjauh dari rumah Barnaby, kembali ke arah mereka datang, dengan kecepatan yang sedikit lebih cepat dari sebelumnya.
+
+## Pahlawan Kebetulan dan Manual yang Direvisi
+
+Ternyata, Homo zombicus versi selai kacang ini memiliki kelemahan yang sangat spesifik dan sama sekali tidak terdokumentasi: mereka membenci bau gas metana. Mungkin itu mengingatkan mereka pada sesuatu yang tidak menyenangkan dari kehidupan sebelumnya, atau mungkin sistem penciuman mereka yang membusuk menjadi terlalu sensitif. Apa pun alasannya, halaman rumah Barnaby yang kini berbau seperti kompor gas bocor raksasa telah menjadi zona larangan zombie yang paling efektif di seluruh kota.
+
+Barnaby Bumble, pria yang hanya ingin melindungi rumahnya dengan bor tanah raksasa, secara tidak sengaja telah menyelamatkan lingkungannya. Ia dielu-elukan sebagai pahlawan, "Sang Pembasmi Mayat Berjalan dengan Bor". Nyonya Higgins bahkan memaafkannya karena telah memangkas mawar kesayangannya secara tidak sengaja.
+
+Berita tentang 'metode pengusiran gas' Barnaby sampai ke telinga Dr. Quentin Quibble, yang tanpa ragu sedikit pun, segera menerbitkan edisi revisi dari manualnya. Edisi baru ini menampilkan bab tambahan berjudul: "Sinergi Petrokemis Tak Terduga: Memanfaatkan Kebocoran Infrastruktur untuk Pengendalian Massa Mayat Hidup Secara Pasif-Agresif". Barnaby menyimpan EarthEater 5000-nya, kini dengan sedikit penyok dan bau gas permanen, kalau-kalau ia perlu menangani invasi siput atau masalah pipa ledeng yang sangat membandel di masa depan. Kadang-kadang, solusi paling absurd adalah yang paling efektif, terutama jika melibatkan perkakas bertenaga besar dan sedikit keberuntungan yang bau.
+
+---
+
+**Illustration:** "A bewildered middle-aged man in slightly oil-stained gardening clothes, standing amidst a messy lawn with randomly dug holes, holding a ridiculously large, smoking earth auger ('EarthEater 5000' visible). In the background, a small group of bored-looking, slow-moving zombies are casually walking away, holding their noses in disgust as faint green wavy lines representing gas fumes rise from one of the holes."

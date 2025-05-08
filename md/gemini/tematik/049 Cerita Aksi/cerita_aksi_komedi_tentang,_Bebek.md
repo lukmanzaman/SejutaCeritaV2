@@ -1,0 +1,47 @@
+# Unggas Itu Harus Dihentikan
+
+## Mengenai Ancaman Berbulu dan Dedikasi yang Berlebihan
+
+Bambang Susetyo bukanlah sekadar penjaga taman. Setidaknya, bukan begitu ia melihat dirinya sendiri. Di kartu namanya (yang ia cetak sendiri dengan biaya pribadi menggunakan font Papyrus karena menurutnya tampak 'berwibawa dan sedikit misterius'), tertulis "Koordinator Keamanan Lanskap dan Ekosistem Lokal, Tingkat III". Rekan-rekannya, yang jumlahnya menyusut menjadi satu orang paruh baya bernama Wawan yang lebih tertarik pada teka-teki silang daripada ancaman ekologis, memanggilnya "Bang Bambang". Para pengunjung taman memanggilnya "Pak Penjaga". Seekor bebek tertentu, yang kini menjadi fokus utama eksistensi Bambang, tidak memanggilnya apa-apa, yang menurut Bambang justru sangat mencurigakan.
+
+Taman Kota Sejahtera, tempat Bambang mengabdikan sebagian besar jam bangunnya, adalah sebuah oase hijau yang terjepit di antara gedung arsip pemerintah yang terkenal karena efisiensinya yang mendekati kecepatan lempeng tektonik dan sebuah pusat perbelanjaan yang menjual barang-barang yang tidak benar-benar dibutuhkan orang dengan harga yang membuat mereka mempertanyakan pilihan hidup. Taman ini memiliki kolam, beberapa bangku yang catnya mulai mengelupas, dan populasi unggas air yang umumnya berperilaku sewajarnya unggas air: mengapung, meminta makan, dan sesekali terlibat dalam perselisihan teritorial yang singkat namun sengit.
+
+Semua berjalan normal—atau senormal mungkin di dunia yang mengizinkan keberadaan gedung arsip semacam itu—hingga munculnya Kwek. Kwek bukanlah nama resminya. Bambang yang memberinya nama itu dalam catatannya (Buku Catatan Operasional Khusus Unggas Mencurigakan, jilid pertama). Kwek tampak seperti bebek biasa, mungkin sedikit lebih gempal dari rata-rata, dengan kilatan mata yang menurut Bambang menunjukkan "intelejensia licik yang tidak wajar untuk spesies Anas platyrhynchos domesticus".
+
+Masalah dimulai ketika Kwek mulai menunjukkan ketertarikan yang tidak sehat pada tutup botol soda berwarna biru. Bukan merah, bukan hijau, hanya biru. Awalnya Bambang menganggapnya sebagai keanehan unggas biasa. Mungkin bebek itu sedang dalam fase biru. Namun, frekuensi dan ketepatan Kwek dalam 'mengakuisisi' tutup botol biru mulai mengkhawatirkan Bambang. Bebek itu akan muncul entah dari mana, menyambar tutup botol biru yang baru saja jatuh dari tangan seorang anak kecil atau tergeletak di dekat tempat sampah, lalu menghilang secepat kilat ke balik semak azalea yang terlalu lebat.
+
+"Ini bukan sekadar koleksi," gumam Bambang pada suatu sore, sambil mengamati Kwek dari balik batang pohon beringin menggunakan teropong tua peninggalan ayahnya (yang dulu menggunakannya untuk mengamati burung, bukan untuk operasi pengintaian kontra-unggas). "Ini terorganisir. Ini… operasional." Wawan, yang duduk di bangku terdekat sambil mengisi TTS, hanya mendengus. "Mungkin dia mau bikin kerajinan tangan, Bang," katanya tanpa mengangkat kepala. Bambang mendengus jijik. Kerajinan tangan. Betapa naifnya.
+
+## Operasi Tutup Botol Biru dan Angsa yang Dicerca
+
+Bambang memutuskan untuk meningkatkan pengawasannya. Ia mulai memetakan pergerakan Kwek, mencatat waktu dan lokasi 'akuisisi' tutup botol biru. Polanya acak, tidak dapat diprediksi. Ini semakin meyakinkan Bambang bahwa ia sedang berhadapan dengan agen unggas yang sangat terlatih. Ia bahkan mulai mencurigai Herman, seekor angsa jantan besar pemarah yang terkenal suka mendesis pada siapa saja yang berani menatap matanya lebih dari dua detik.
+
+"Mungkinkah Herman dalangnya?" Bambang bertanya pada dirinya sendiri, sambil membuat diagram hubungan yang rumit di buku catatannya, menghubungkan Kwek dan Herman dengan garis putus-putus berlabel "Aliansi Antar-Spesies?". "Angsa itu punya motif. Dia benci ketertiban. Dia benci kebahagiaan. Dia benci tutup botol non-biru!" Logika ini terdengar sempurna di kepala Bambang.
+
+Ia mencoba beberapa taktik pengalihan. Ia menyebarkan tutup botol merah dan hijau di area yang sering dilalui Kwek. Bebek itu mengabaikannya sama sekali. Ia mencoba memasang tanda kecil bertuliskan "Dilarang Mengambil Tutup Botol Biru Tanpa Izin Tertulis dari Koordinator Keamanan Lanskap" (lagi-lagi dicetak dengan font Papyrus). Kwek tampaknya menggunakan tanda itu sebagai tempat berteduh dari gerimis.
+
+Frustrasi, Bambang memutuskan untuk melakukan konfrontasi langsung. Berbekal jaring penangkap kupu-kupu ukuran besar (yang dipinjamnya dari departemen biologi universitas terdekat dengan alasan "riset mendesak mengenai lepidoptera nokturnal perkotaan") dan peluit bebek supersonik (warisan dari penjaga taman sebelumnya yang mengklaim bisa menenangkan bebek paling histeris sekalipun, meski lebih sering membuat anjing di sekitar taman melolong), Bambang menyusun rencana penyergapan.
+
+Penyergapan itu berlangsung spektakuler, dalam artian benar-benar gagal total. Bambang menunggu Kwek di dekat tempat sampah favoritnya. Saat bebek itu muncul dan dengan gesit menyambar tutup botol biru yang baru saja dibuang seorang remaja, Bambang melompat keluar dari balik semak-semak sambil berteriak, "Berhenti atas nama ketertiban taman!"
+
+Kwek, yang tampaknya sama sekali tidak terkesan, hanya menoleh sejenak, lalu berlari—atau lebih tepatnya, berjalan cepat dengan gaya bebek yang khas—ke arah kolam. Bambang mengejar, jaringnya tersangkut dahan, peluitnya terlepas dari genggamannya dan jatuh ke tanah. Kwek melompat ke kolam dengan anggun, meninggalkan Bambang yang terengah-engah di tepi air. Herman si Angsa, yang kebetulan sedang berada di dekat situ, mendesis keras pada Bambang, seolah mengejek kegagalannya. "Aku tahu kau terlibat, Herman!" teriak Bambang pada angsa itu, yang hanya membalas dengan desisan lebih keras.
+
+## Wahyu di Balik Patung Pahlawan Lokal yang Terlupakan
+
+Kalah tapi tidak menyerah, Bambang memutuskan untuk mengikuti Kwek dari jarak jauh. Ia melihat bebek itu berenang ke sisi lain kolam, keluar dari air, dan berjalan menuju area taman yang jarang dikunjungi, tempat berdirinya patung perunggu Profesor Anomalius Sastrodimulyo, seorang ahli botani lokal abad ke-19 yang terkenal karena menemukan spesies jamur yang bisa menyala dalam gelap jika dinyanyikan lagu keroncong tertentu. Patung itu sendiri sedikit miring dan ditutupi lumut, nasib yang menyedihkan bagi penemu jamur keroncong.
+
+Kwek berjalan lurus ke belakang patung itu. Bambang, dengan hati-hati mengendap-endap, mengikuti. Di sana, di bagian dasar patung yang tersembunyi dari pandangan umum, terdapat sebuah panel logam kecil yang sedikit terbuka. Dari celah panel itu terdengar suara tetesan air yang ritmis. Dan di sekitar celah itu, tertata rapi dalam pola yang aneh namun presisi, adalah koleksi tutup botol biru milik Kwek.
+
+Bambang mendekat, kebingungan. Ia mengintip ke dalam celah. Di dalamnya ada mekanisme pompa air tua yang jelas sudah tidak berfungsi. Salah satu pipanya retak dan meneteskan air terus-menerus. Tutup-tutup botol biru itu... Kwek menggunakannya untuk menyumbat tetesan air! Entah bagaimana, kelenturan dan ukuran tutup botol biru dari merek soda tertentu itu pas sekali untuk memperlambat kebocoran pipa pompa air tua yang terlupakan di balik patung pahlawan lokal yang juga terlupakan.
+
+Tiba-tiba, peluit bebek supersonik yang tadi terjatuh, rupanya tertendang oleh Bambang saat mengejar Kwek, menggelinding dan berhenti tepat di kakinya. Merasa putus asa dan sedikit konyol, Bambang mengambil peluit itu dan meniupnya sekuat tenaga. Alih-alih menenangkan bebek, peluit itu mengeluarkan bunyi melengking yang aneh, yang beresonansi dengan logam tua patung. Dan kemudian, sesuatu yang luar biasa terjadi. Pompa air tua di balik panel itu berderak, bergetar hebat, lalu menyemburkan air mancur kecil dari pipa yang bocor sebelum akhirnya mati total dengan bunyi klonk yang menyedihkan.
+
+Kwek, yang sedang sibuk mengatur ulang salah satu tutup botolnya, menoleh ke arah Bambang dengan pandangan yang bisa diartikan sebagai "Kau lihat apa yang kau lakukan?".
+
+Bambang berdiri terpaku. Teori konspirasinya hancur berkeping-keping. Tidak ada spionase unggas. Tidak ada aliansi jahat dengan Herman si Angsa. Yang ada hanyalah seekor bebek yang, karena alasan yang hanya diketahui oleh logika unggas, merasa bertanggung jawab untuk memperbaiki infrastruktur taman yang terbengkalai menggunakan tutup botol biru.
+
+Laporan yang ditulis Bambang malam itu adalah sebuah karya sastra birokrasi. Ia menyebutkan adanya "anomali struktural minor pada instalasi hidrolik bersejarah" dan "intervensi tak terduga oleh fauna lokal" yang "memerlukan evaluasi teknis lebih lanjut". Tidak ada kata 'bebek' atau 'tutup botol biru' di dalamnya. Font Papyrus terasa kurang tepat malam itu, tapi ia tetap menggunakannya. Bagaimanapun, konsistensi itu penting, bahkan dalam menghadapi absurditas mutlak. Kwek, sementara itu, mungkin sudah mencari sumber daya alternatif untuk misi pemeliharaannya. Mungkin sedotan plastik ungu. Bambang bergidik membayangkannya.
+
+---
+
+**Illustration:** "A slightly overweight park attendant in an ill-fitting uniform (labeled 'Koordinator Keamanan Lanskap') peering suspiciously through oversized binoculars from behind a bush at a very ordinary-looking duck meticulously arranging blue plastic bottle caps around a leaky pipe at the base of a moss-covered, slightly tilted statue of a stern-looking old man in 19th-century clothes. In the background, a grumpy swan glares menacingly. The style should be comical and slightly surreal."

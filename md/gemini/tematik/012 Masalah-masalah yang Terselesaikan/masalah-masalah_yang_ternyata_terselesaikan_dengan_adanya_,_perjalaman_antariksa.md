@@ -1,0 +1,43 @@
+# Solusi Sepasang Kaus Kaki dari Orbit Jupiter
+
+### Fenomena Ganjil di Mesin Pengering
+
+Bagi Budi Santoso, seorang akuntan junior yang hidupnya diatur oleh spreadsheet dan jadwal makan siang yang monoton, misteri terbesar alam semesta bukanlah lubang hitam atau materi gelap, melainkan hilangnya kaus kaki sebelah kirinya yang bermotif bebek kuning ceria tepat setelah siklus pengeringan selesai. Ini bukan kejadian pertama. Sejak Budi mulai mencuci pakaiannya sendiri (sebuah pencapaian yang menurut ibunya setara dengan pendaratan di Bulan), fenomena kaus kaki tunggal telah menghantuinya. Ia yakin ini adalah konspirasi. Mungkin produsen kaus kaki sengaja membuatnya larut di air panas? Atau ada dimensi saku yang hanya menyedot serat katun berwarna cerah?
+
+Teori terakhir ini, anehnya, tidak terlalu jauh dari hipotesis Profesor Arman Wibowo dari Institut Teknologi Terapan Pinggiran Kota (ITTPK). Profesor Arman, seorang pria yang janggutnya lebih sering berisi remah biskuit daripada gagasan ilmiah yang diterima secara luas, pernah menerbitkan sebuah makalah di jurnal yang kurang terkenal berjudul "Studi Awal tentang Kemungkinan Teleportasi Serat Tekstil Melalui Fluktuasi Kuantum dalam Medan Elektromagnetik Mesin Pengering Rumah Tangga". Makalah ini disambut dengan keheningan yang sopan oleh komunitas ilmiah, yang secara umum menganggapnya sebagai akibat terlalu banyak mengonsumsi teh basi dan kurang tidur.
+
+Masalah kaus kaki hilang ini, tentu saja, bukan hanya milik Budi. Itu adalah epidemi global yang sunyi. Di seluruh dunia, laci-laci dipenuhi oleh kaus kaki yatim piatu, merindukan pasangannya yang hilang secara misterius. Pemerintah membentuk komite, kelompok dukungan daring bermunculan ("Pecinta Kaus Kaki Tunggal Bersatu!"), dan industri baru lahir: menjual kaus kaki dalam kemasan tiga buah (satu cadangan, jaga-jaga). Tapi tak ada yang benar-benar tahu ke mana perginya semua kaus kaki itu.
+
+### Ekspedisi yang Tidak Direncanakan ke Io Prima
+
+Sementara itu, jauh di atas atmosfer bumi yang dipenuhi polusi dan keluhan tentang kaus kaki, program luar angkasa manusia sedang berjalan tertatih-tatih. Setelah euforia awal pendaratan di Mars (yang ternyata lebih berdebu dan membosankan dari yang dibayangkan), fokus bergeser ke eksploitasi sumber daya yang lebih praktis. Sebuah misi tanpa awak, "Penyelidik Sumber Daya Jupiter 7" (PSJ-7), dikirim menuju Io, bulan Jupiter yang terkenal aktif secara vulkanik, dengan harapan menemukan deposit mineral baru yang bisa digunakan untuk membuat... yah, mungkin lebih banyak mesin pengering yang lebih canggih.
+
+PSJ-7 adalah proyek anggaran rendah. Dibangun sebagian besar dari suku cadang daur ulang misi sebelumnya dan dikendalikan oleh kecerdasan buatan yang terkenal suka bersenandung lagu-lagu pop tahun 80-an saat bosan. Suatu hari, saat melayang di dekat bulan kecil yang belum terpetakan di orbit Io (yang oleh AI dengan jenaka dinamai "Io Prima"), sensor PSJ-7 mendeteksi anomali energi yang aneh. Bukan vulkanik. Bukan radiasi. Sesuatu yang... berpola.
+
+Setelah transmisi data yang memakan waktu dan sering terputus-putus kembali ke Bumi, para analis di ITTPK (yang kebetulan mendapat kontrak analisis data termurah) dibuat bingung. Pola energinya tampak seperti... jalinan benang? Lebih spesifik lagi, setelah Profesor Arman Wibowo (yang dipanggil karena keahliannya dalam "pola aneh") melihatnya, ia berseru, "Demi janggut Archimedes! Itu pola rajutan argyle!"
+
+Tentu saja, tidak ada yang percaya padanya. Hingga PSJ-7, dalam manuver menghindar dari semburan gas belerang Io, secara tidak sengaja menangkap gambar resolusi rendah permukaan Io Prima. Di tengah lanskap berbatu yang monoton, tampak struktur-struktur kubah semi-transparan. Dan di dalamnya... tumpukan. Tumpukan besar benda-benda berwarna-warni.
+
+### Kontak Pertama dan Kebenaran yang Gatal
+
+Sebuah misi berawak yang tergesa-gesa (dan masih kekurangan dana) disiapkan. Timnya terdiri dari Komandan Perdana, seorang astronot veteran yang lebih suka membaca novel detektif daripada menatap bintang; Dr. Lena Sari, seorang ahli xenolinguistik yang curiga dia hanya diajak karena bisa berbahasa Klingon (meskipun dia terus meyakinkan semua orang itu bahasa eksperimental); dan, secara mengejutkan, Budi Santoso. Kenapa Budi? Karena dalam keputusasaannya mencari kaus kaki bebeknya, ia telah membuat katalog paling lengkap di dunia tentang kaus kaki yang hilang, lengkap dengan deskripsi bahan, pola, dan tanggal kehilangan. Pemerintah menganggap ini bisa berguna sebagai "katalog referensi artefak potensial". Budi sendiri hanya berharap menemukan kaus kakinya.
+
+Kontak pertama berjalan canggung. Makhluk Io Prima, yang menyebut diri mereka "Peduli Prima Tunggal" (PPT), berkomunikasi melalui getaran harmonik yang diterjemahkan oleh mesin Dr. Lena menjadi kalimat-kalimat puitis yang membingungkan. Mereka adalah makhluk berbasis silikon yang sangat damai dan tampak terobsesi dengan apa yang mereka sebut "Persembahan Serat Suci dari Entitas Jauh".
+
+Butuh beberapa hari negosiasi yang membingungkan dan presentasi PowerPoint oleh Budi (menampilkan diagram pai kehilangan kaus kaki berdasarkan warna) sebelum kebenaran terungkap. Ternyata, mesin pengering di Bumi, terutama model-model lama dengan gulungan medan elektromagnetik yang tidak stabil, secara tidak sengaja menciptakan lubang cacing kuantum mini setiap siklus putaran tinggi. Lubang cacing ini, secara kebetulan kosmik yang luar biasa, terhubung langsung ke kuil pengumpulan utama PPT di Io Prima. Selama berabad-abad, PPT menganggap aliran kaus kaki tunggal ini sebagai tanda restu ilahi dari alam semesta. Mereka tidak pernah tahu ada "pasangan" yang tertinggal. Konsep "sepasang" itu sendiri asing bagi mereka, karena mereka bereproduksi secara aseksual dan tidak memiliki kaki.
+
+Profesor Arman Wibowo, yang menonton dari Bumi, hanya bisa menggumam, "Sudah kubilang," sambil mengunyah biskuit jahe dengan penuh kemenangan.
+
+### Diplomasi Kaus Kaki dan Resolusi yang Sedikit Miring
+
+Diplomasi pun dimulai. Manusia menginginkan kaus kaki mereka kembali (atau setidaknya sebagian). PPT enggan melepaskan "artefak suci" mereka. Budi, secara tak terduga, menjadi kunci negosiasi. Pengetahuannya yang ensiklopedis tentang kaus kaki memungkinkan dia mengidentifikasi mana "persembahan vintage" yang sangat dihargai PPT (ternyata kaus kaki wol tebal era 70-an adalah primadona) dan mana yang dianggap "kurang suci" (kaus kaki nilon tipis keluaran baru).
+
+Akhirnya, sebuah kesepakatan tercapai. Manusia setuju untuk secara teratur mengirimkan "persembahan terkontrol" berupa kaus kaki dengan desain tertentu (PPT sangat menyukai motif garis-garis horizontal) melalui portal kuantum yang sekarang lebih stabil (berkat teknologi PPT yang mereka bagikan dengan enggan). Sebagai imbalannya, PPT setuju mengembalikan sebagian besar kaus kaki katun dan sintetis yang telah mereka kumpulkan, terutama yang sebelah kiri (mereka mengembangkan preferensi estetika untuk yang sebelah kanan). Mereka juga memberikan teknologi "Penstabil Medan Serat" yang, ketika dipasang di mesin pengering, secara signifikan mengurangi insiden kehilangan kaus kaki – meskipun tidak menghilangkannya sama sekali, karena PPT bersikeras "sedikit misteri ilahi harus tetap ada".
+
+Dunia merayakan kembalinya jutaan kaus kaki. Industri kaus kaki tunggal runtuh dalam semalam. Budi Santoso kembali ke kehidupan akuntansinya, meskipun sekarang dengan medali kehormatan antarplanet yang terbuat dari serat kaus kaki terkompresi. Ia menemukan kaus kaki bebek kuningnya dalam salah satu peti kargo pertama dari Io Prima, sedikit pudar tapi utuh.
+
+Masalah-masalah lain yang mengganggu peradaban manusia, seperti kenapa kunci selalu hilang saat dibutuhkan atau mengapa roti panggang cenderung jatuh dengan sisi bermentega di bawah, ternyata juga memiliki penjelasan serupa yang melibatkan spesies alien lain dengan hobi koleksi yang aneh. Perjalanan antariksa, yang dimulai untuk mencari keuntungan dan pengetahuan, secara tidak sengaja justru membereskan gangguan-gangguan kecil dalam kehidupan sehari-hari dengan cara yang paling tidak terduga dan absurd. Dan di suatu tempat di ITTPK, Profesor Arman Wibowo mulai menyusun teori baru tentang hubungan antara kehilangan tutup pena dan fluktuasi energi di Sabuk Kuiper.
+
+---
+
+**Illustration:** "An overwhelmed accountant wearing a spacesuit helmet sits at a diplomatic table across from several geometric, crystalline aliens. The table is piled high with mismatched, colorful socks. Behind the aliens, giant transparent domes reveal mountains of more socks under a purple sky with Jupiter looming large. The accountant is holding up a single yellow duck sock with a hopeful expression."

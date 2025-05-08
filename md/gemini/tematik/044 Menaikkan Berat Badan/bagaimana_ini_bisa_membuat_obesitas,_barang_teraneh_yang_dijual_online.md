@@ -1,0 +1,49 @@
+# Perangkat Pengurai Selai dan Pinggang yang Melebar
+
+## Epidemi Pembengkakan di Puddleton
+
+Kota Puddleton-on-the-Wold biasanya hanya terkenal karena dua hal: festival tahunan lobak raksasa yang secara konsisten mengecewakan dan fakta bahwa jaringan selulernya tampaknya beroperasi berdasarkan fase bulan (dan sering kali tidak sama sekali). Namun, belakangan ini, Puddleton menjadi pusat perhatian karena fenomena yang jauh lebih membingungkan dan, terus terang, lebih melar: epidemi obesitas mendadak yang melanda warganya seperti diskon besar-besaran di toko keju. Dalam hitungan minggu, lingkar pinggang rata-rata penduduk membengkak dengan kecepatan yang biasanya hanya terlihat pada balon udara panas yang terlalu bersemangat atau politisi yang baru saja memenangkan pemilu.
+
+Di tengah kebingungan kolektif dan meningkatnya permintaan akan celana elastis, muncullah Mortimer Plum. Mortimer adalah Inspektur Kebersihan Makanan kota, sebuah posisi yang biasanya melibatkan perdebatan sengit tentang tanggal kedaluwarsa susu atau misteri asal-usul bulu aneh yang ditemukan dalam sosis sarapan lokal. Namun, Mortimer memiliki ambisi terpendam untuk menjadi detektif swasta, dan epidemi obesitas ini terasa seperti kasus besar pertamanya, sebuah kesempatan untuk menukar topi jaring sanitasi dengan fedora imajiner dan kaca pembesar sungguhan (yang ia beli secara online dari toko bernama "Alat Investigasi Amatir Murah Meriah").
+
+Teori beredar liar. Apakah ini sabotase dari kota tetangga, Upper Fickling, yang iri dengan supremasi lobak Puddleton? Apakah sumber air terkontaminasi dengan krim kental? Atau, seperti yang dicurigai oleh beberapa penduduk yang lebih paranoid, apakah ini ulah alien yang mencoba membiakkan manusia untuk dijadikan ternak antargalaksi? Mortimer, bagaimanapun, memiliki kecurigaan yang lebih spesifik, yang berpusat pada satu item yang tampaknya muncul di hampir setiap rumah tangga yang terkena dampak: Pemecah Kebuntuan Toples Selai Otomatis Bertenaga Ambisi.
+
+## Alat Ajaib atau Mesin Penggemuk?
+
+Pemecah Kebuntuan Toples Selai Otomatis Bertenaga Ambisi, atau PKTSOBA sebagaimana tidak ada seorang pun yang pernah menyebutnya karena terlalu panjang, adalah perangkat terbaru yang sedang tren, dibeli secara eksklusif dari toko online misterius bernama "Keperluan Tak Terduga Reginald". Toko ini juga menjual barang-barang seperti "Penghangat Kaki Bertenaga Kentang", "Alarm Pintu yang Memainkan Monolog Shakespeare Saat Dibuka", dan "Kit Menanam Pohon Bonsai Instan (Hasil Bervariasi)".
+
+PKTSOBA sendiri tampak seperti persilangan aneh antara teko teh perak dan landak laut logam. Manual penggunaannya, yang dicetak pada kertas yang terasa mencurigakan seperti daun selada kering, menjelaskan bahwa alat ini bekerja dengan "menyerap energi ambisius dari lingkungan sekitar" untuk menghasilkan torsi yang cukup kuat guna membuka tutup toples selai yang paling membandel sekalipun. Pengguna disarankan untuk meletakkan perangkat di dekat seseorang yang sedang merencanakan pengambilalihan perusahaan, menulis novel epik, atau sekadar sangat berambisi untuk menghabiskan sekotak biskuit sebelum makan malam.
+
+Mortimer mewawancarai beberapa warga yang baru saja membengkak. Nyonya Higginsbottom, yang kini memerlukan bantuan dua tetangga dan katrol kecil untuk bangkit dari kursi berlengannya, adalah salah satu pengguna setia. "Oh, alat itu luar biasa, Mortimer," serunya, sambil mengipasi dirinya dengan tutup kotak cokelat kosong. "Memang butuh waktu agak lama untuk 'mengumpulkan ambisi', katanya. Kadang saya harus menunggu sambil memikirkan betapa ambisiusnya saya ingin taman saya memenangkan kontes 'Taman Paling Rapi Se-Puddleton' tahun ini. Tapi begitu berhasil, klik! Toples selai aprikot saya terbuka semudah membuka amplop tagihan."
+
+Korelasi itu tampak jelas: semua orang yang gemuk punya PKTSOBA. Mortimer hampir saja menelepon surat kabar lokal (yang hanya terbit dua minggu sekali dan sebagian besar berisi iklan hilang-ditemukan kucing) untuk mengumumkan penemuannya. Mungkin "gelombang ambisi" frekuensi rendah yang dipancarkan alat itu, pikirnya dengan semangat detektif pemula, secara tidak sengaja merangsang bagian otak yang bertanggung jawab atas keinginan tak terkendali untuk makan donat berlapis gula. Kasus ditutup! Hampir.
+
+## Misteri Remah-Remah dan Reginald yang Sulit Dipahami
+
+Namun, sesuatu mengganjal di benak Mortimer, selain potongan terakhir roti panggang mentega yang ia makan untuk sarapan. Saat mengunjungi rumah-rumah pengguna PKTSOBA, dia memperhatikan detail kecil yang konsisten: remah-remah berwarna cokelat keemasan yang aneh, sering ditemukan berserakan di dekat tempat alat itu biasanya diletakkan. Remah-remah itu tidak terlihat seperti remah roti, biskuit, atau bahkan serpihan dari furnitur tua yang mulai lapuk. Baunya samar-samar seperti... yah, seperti sesuatu yang sangat enak yang tidak bisa Anda ingat persis apa.
+
+Sementara itu, mencoba menghubungi sang penjual, Reginald, terbukti lebih sulit daripada mencoba mengajari kucing kuantum fisika. Situs web "Keperluan Tak Terduga Reginald" hanya memiliki formulir kontak yang menanyakan nama, alamat email, dan, yang paling penting, "Tolong nilai tingkat ambisi Anda saat ini pada skala 1 (sedang ingin tidur siang) hingga 10 (berencana menaklukkan dunia sebelum jam minum teh)." Mortimer mencoba mengisi formulir dengan berbagai tingkat ambisi, mulai dari "3 - Mungkin akan menyortir kaus kaki nanti" hingga "8 - Bertekad menemukan kaus kaki yang hilang itu", tetapi tidak pernah mendapat balasan.
+
+Frustrasi, Mortimer mengumpulkan beberapa sampel remah misterius itu dan membawanya ke satu-satunya orang yang ia kenal memiliki akses ke mikroskop: sepupunya, Brenda, yang bekerja paruh waktu di laboratorium pengujian kualitas keju lokal. Brenda biasanya menganalisis tingkat kematangan Stilton atau mencari bakteri berbahaya dalam Cheddar, tapi dia setuju untuk melihat remah-remah itu di sela-sela pekerjaannya, terutama setelah Mortimer menyogoknya dengan sebongkah Wensleydale edisi terbatas.
+
+## Kebenaran yang Renyah dan Mengejutkan
+
+Hasilnya datang beberapa hari kemudian, melalui pesan teks yang ditulis dengan gaya khas Brenda yang penuh singkatan dan emoji keju: "Morty, remah u bkn remah biasa! 🔬 Ini Mycellium Adiposa Gluttonosa, jmur langka. Super enak tp kalori = 1 loyang lasagna/gram! 😱🧀 Jgn dimakan! LOL 😉"
+
+Mortimer tertegun. Jamur? Bukan gelombang ambisi? Dia mengingat kembali manual pengguna PKTSOBA yang aneh itu, yang terbuat dari bahan seperti daun selada kering. Dia mengingat Nyonya Higginsbottom yang menunggu alatnya "mengumpulkan ambisi". Apa yang dilakukan orang saat menunggu? Mereka mungkin... ngemil?
+
+Sebuah teori baru yang mengerikan namun masuk akal mulai terbentuk di benaknya. Bagaimana jika... bagaimana jika bukan alat itu yang menyebabkan obesitas, melainkan kemasannya? Bagaimana jika "daun selada kering" itu sebenarnya adalah jamur Mycellium Adiposa Gluttonosa yang sangat adiktif dan berkalori tinggi, yang digunakan Reginald sebagai bahan kemasan ramah lingkungan yang murah? Orang-orang, sambil menunggu PKTSOBA mereka yang lamban bekerja, tanpa sadar menggerogoti kemasan lezat itu seperti keripik paling menggoda di alam semesta.
+
+Dengan gemetar karena campuran kengerian dan kegembiraan karena akhirnya memecahkan kasus, Mortimer kembali ke formulir kontak Reginald. Kali ini, dia mengisi tingkat ambisinya sebagai "10+++ Sangat Berambisi Mengungkap Kebenaran Tentang Kemasan Jamur Pembawa Malapetaka Anda (dan Mungkin Mencicipi Sedikit Lagi Demi Ilmu Pengetahuan)".
+
+Ajaibnya, balasan datang dalam beberapa menit. Email itu singkat dan agak panik: "Ya ampun! Jamur itu? Pemasok saya di [nama lokasi eksotis yang tidak bisa diucapkan] bilang itu hanya 'bahan pengemas organik super-murah yang bisa dimakan ulat'. Saya tidak tahu itu bisa dimakan manusia! Apalagi membuat mereka... membesar! Akan segera ganti kemasan. Mungkin kembali ke styrofoam? Maaf atas ketidaknyamanannya. Sebagai permintaan maaf, voucher diskon 10% untuk pembelian 'Penggaruk Punggung Robotik Bertenaga Surya' berikutnya?"
+
+## Setelah Kegemparan Selai
+
+Wabah obesitas di Puddleton-on-the-Wold perlahan mereda setelah berita tentang kemasan jamur tersebar (dicetak di edisi khusus surat kabar lokal, tepat di bawah iklan kucing hilang yang baru). Warga dengan enggan membuang sisa kemasan PKTSOBA mereka, meskipun beberapa dilaporkan mencoba menanamnya di kebun belakang dengan harapan panen. Mortimer Plum tidak menjadi detektif swasta terkenal, tetapi dia mendapatkan rasa hormat baru dari warga kota dan bonus kecil dari dewan kota (yang segera ia habiskan untuk membeli kaca pembesar yang lebih baik).
+
+Kehidupan kembali normal di Puddleton, atau senormal mungkin di kota yang jaringan selulernya masih bergantung pada konstelasi bintang yang tepat. Toples selai kembali menjadi musuh bebuyutan di dapur, tetapi setidaknya lingkar pinggang penduduk tidak lagi menyerupai orbit planet kecil. Dan semua orang belajar satu pelajaran berharga: jangan pernah meremehkan bahaya laten yang tersembunyi dalam kemasan barang paling aneh yang Anda beli secara online, terutama jika kemasan itu terasa mencurigakan seperti camilan paling lezat yang pernah Anda bayangkan.
+
+---
+
+**Illustration:** "A slightly overweight, bewildered man in a food inspector uniform (Mortimer Plum) stares suspiciously at a bizarre silver contraption resembling a metallic sea urchin teapot (the PKTSOBA) sitting on a kitchen counter next to an open jar of jam. Scattered around the device are golden-brown, tempting-looking crumbs resembling gourmet crisps, which are actually pieces of the Mycellium Adiposa Gluttonosa packaging. In the background, a very large, cheerful woman (Mrs. Higginsbottom) is happily munching on a piece of this 'packaging' while looking ambitious. The style should be whimsical, slightly absurd, and reminiscent of a quirky British comedy."

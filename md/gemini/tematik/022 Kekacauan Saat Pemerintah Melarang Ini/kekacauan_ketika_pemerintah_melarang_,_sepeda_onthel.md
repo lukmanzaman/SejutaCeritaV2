@@ -1,0 +1,45 @@
+# Goncangan Pedal Terakhir
+
+## Dekrit yang Menggelindingkan Kewarasan
+
+Di Republik Astaga Naga, sebuah negara yang lebih terkenal karena koleksi perangko bergambar varietas singkong langka daripada stabilitas politiknya, birokrasi bukanlah sekadar sistem pemerintahan. Ia adalah sebuah bentuk seni, labirin eksistensial yang dirancang dengan cermat untuk memastikan tidak ada yang benar-benar selesai tepat waktu, atau bahkan selesai sama sekali. Puncak dari mahakarya administratif ini adalah Departemen Urusan Hal-Hal Yang Seharusnya Tidak Diurus, atau disingkat dengan penuh ironi, DUHH YSTD. Dan bintang yang sedang naik daun di departemen ini adalah Bapak Sigit Pranoto, seorang pria yang keyakinannya pada kekuatan formulir berlipat tiga hanya bisa disaingi oleh ketidakmampuannya memahami konsep akal sehat.
+
+Pagi itu, Republik Astaga Naga terbangun oleh sebuah pengumuman yang mengguncang fondasi peradaban mereka—atau setidaknya, fondasi para penggemar kendaraan roda dua bertenaga dengkul. Melalui siaran radio pemerintah yang suaranya serak seperti amplas menggosok triplek, Bapak Sigit, dengan nada datar yang biasa digunakan untuk membacakan daftar belanjaan atau perintah eksekusi, mengumumkan: Pelarangan Total Sepeda Onthel. Segera. Tanpa kecuali.
+
+Alasannya? Di sinilah kejeniusan birokrasi DUHH YSTD bersinar. Bukan karena alasan keamanan lalu lintas yang membosankan atau polusi visual yang bisa diperdebatkan. Oh, tidak. Menurut riset mendalam (yang melibatkan tiga sore minum teh dan mengamati semut berjalan di dinding), ditemukan bahwa "Getaran frekuensi rendah yang dihasilkan oleh putaran roda sepeda onthel klasik secara kumulatif mengganggu medan harmonis Ibukota, berpotensi menyebabkan keretakan subtil pada struktur realitas dan meningkatkan risiko warga secara spontan melupakan cara mengikat tali sepatu." Pernyataan ini diikuti dengan jeda dramatis yang mungkin dimaksudkan untuk membiarkan kedalaman ilmiahnya meresap, tetapi lebih terdengar seperti penyiar radionya tersedak kuaci.
+
+Reaksi publik berkisar dari ketidakpercayaan total ("Mereka pasti bercanda, kan? Mungkin ini bagian dari kampanye pariwisata baru?") hingga kepanikan ringan ("Jual onthelku! Cepat! Sebelum medan harmonis retak dan aku lupa cara memakai celana!"). Di Warung Kopi Pak Bejo, pusat gosip dan filsafat jalanan, teori-teori bermekaran lebih cepat daripada jamur di musim hujan. Ada yang bilang ini konspirasi produsen skuter listrik. Yang lain yakin ini adalah langkah pertama menuju pelarangan berjalan kaki ("Getaran langkah kaki juga bisa mengganggu, tahu!"). Pak Bejo sendiri hanya mengangkat bahu, menuangkan kopi lebih kental, dan bergumam, "Selama mereka tidak melarang kopi, dunia masih bisa diselamatkan."
+
+## Roda Protes yang Berputar Lambat
+
+Kabar pelarangan ini menghantam komunitas sepeda onthel seperti ban kempes di jalan menanjak. Mbah Karto, sesepuh Klub Onthel Tak Kenal Lelah (KOTAK LELAH), seorang pria yang janggutnya lebih panjang dari sejarah beberapa negara kecil, merasakan kemarahan yang membara di dadanya—perasaan yang biasanya hanya muncul ketika seseorang menyebut sepeda lipat sebagai "evolusi".
+
+"Ini penghinaan!" seru Mbah Karto dalam rapat darurat KOTAK LELAH, yang diadakan di bawah pohon beringin tua yang konon pernah menjadi tempat parkir onthel seorang pahlawan nasional (atau mungkin hanya tukang pos, sejarah agak kabur). "Mereka melarang sejarah! Mereka melarang angin di rambut! Mereka melarang suara 'kring-kring' yang menenangkan jiwa!"
+
+Protes pun direncanakan. Tapi ini Republik Astaga Naga, di mana protes konvensional dianggap kurang imajinatif. KOTAK LELAH memutuskan untuk melakukan "Aksi Dorong Onthel Nasional". Ratusan penggemar onthel berkumpul, bukan untuk mengendarai sepeda mereka, tetapi untuk mendorongnya pelan-pelan melintasi jalan-jalan utama, menciptakan kemacetan paling sopan dan lambat dalam sejarah bangsa. Mereka juga mengadakan upacara pemakaman simbolis untuk sebuah bel sepeda berkarat, lengkap dengan pidato duka cita tentang "kehilangan suara kejujuran di tengah hiruk pikuk modernitas".
+
+Pemerintah, dalam kebijaksanaannya yang tak terbatas, merespons dengan membentuk "Satuan Tugas Penertiban Getaran Roda Onthel" (SATGAS PEGERON). Anggota SATGAS PEGERON, yang direkrut dari divisi arsip dan katering DUHH YSTD, tampak lebih bingung daripada warga yang mereka coba tertibkan. Mereka dibekali formulir baru—"Formulir Pernyataan Tidak Sengaja Menimbulkan Getaran Onthel"—dan meteran aneh yang berkedip-kedip tanpa alasan jelas. Patroli mereka lebih sering berakhir dengan diskusi filosofis tentang sifat getaran daripada penangkapan aktual. "Apakah mendorong sepeda juga menghasilkan getaran terlarang?" tanya seorang anggota SATGAS kepada rekannya, yang hanya bisa menggaruk kepalanya yang tidak gatal.
+
+Sementara itu, di Warung Kopi Pak Bejo, teori konspirasi semakin liar. Ada yang bersumpah melihat Bapak Sigit Pranoto diam-diam mengendarai sepeda roda tiga di malam hari. Ada yang yakin pelarangan ini adalah kode rahasia untuk invasi alien yang alergi terhadap logam tua.
+
+## Ban Bocor Kebenaran
+
+Kekacauan terus bergulir seperti roda tanpa tujuan. Hingga suatu sore, sebuah memo internal DUHH YSTD secara tidak sengaja terkirim ke milis publik pecinta resep masakan ikan gabus. Memo itu, yang seharusnya ditujukan kepada Kepala Bagian Pengadaan Lakban, berisi catatan kaki kecil di halaman 17, di antara instruksi tentang spesifikasi perekat dan jadwal pembersihan filter AC. Catatan itu berbunyi: "PS: Harap percepat implementasi Pelarangan Onthel (Proyek 'Trauma Ibu Negara'). Kebutuhan mendesak untuk menenangkan fobia masa kecil beliau pasca insiden terjatuh dari Boncengan Onthel Merek Merpati tahun 1978."
+
+Dan begitu saja, tabir absurditas tersingkap, digantikan oleh lapisan absurditas yang lebih pekat dan pribadi. Bukan getaran metafisik. Bukan konspirasi industri. Bukan invasi alien. Tapi fobia masa kecil seorang pejabat tinggi yang dipicu oleh sepeda Merpati sialan dari empat dekade lalu.
+
+Kebenaran ini menyebar lebih cepat dari gosip di arisan. Reaksi publik kini bercampur antara tawa histeris dan kemarahan yang lebih fokus. Orang-orang tidak lagi takut pada keretakan realitas, tapi pada kemungkinan kebijakan negara di masa depan akan ditentukan oleh alergi bulu kucing atau ketidaksukaan pada warna kuning telur setengah matang.
+
+SATGAS PEGERON menjadi semakin tidak relevan. Beberapa anggotanya terlihat ikut mendorong onthel bersama KOTAK LELAH, sambil mengisi formulir pernyataan tidak sengaja dengan alasan "simpati traumatis". Bapak Sigit Pranoto mencoba mengadakan konferensi pers untuk menjelaskan bahwa "fobia pribadi dan kebijakan publik adalah dua hal terpisah yang kebetulan memiliki korelasi temporal dan kausalitas yang menarik", tetapi kalimatnya tenggelam dalam suara tawa dan teriakan "Merpati! Merpati!".
+
+## Kayuhan Menuju Entah Berantah
+
+Akhir dari kisah pelarangan sepeda onthel di Republik Astaga Naga sama membingungkannya dengan awalnya. Seminggu setelah memo bocor, pemerintah tiba-tiba mencabut pelarangan tersebut. Alasan resminya? Sebuah studi baru (kali ini melibatkan pengamatan pola terbang capung di taman kota) menemukan bahwa getaran sepeda onthel justru "sangat bermanfaat untuk merangsang pertumbuhan ekonomi mikro di sektor penjualan baut dan mur." Tidak ada yang menyebut-nyebut tentang fobia Ibu Negara atau sepeda Merpati.
+
+Kehidupan di Republik Astaga Naga perlahan kembali normal—atau setidaknya, kembali ke tingkat absurditas yang biasa mereka jalani. Mbah Karto dan KOTAK LELAH merayakannya dengan bersepeda keliling kota, meskipun beberapa anggotanya kini sedikit trauma setiap kali melihat burung merpati. Bapak Sigit Pranoto, secara mengejutkan, dipromosikan menjadi Kepala Departemen Urusan Hal-Hal Yang Lebih Baik Tidak Dibahas Sama Sekali. Formulir-formulir pelarangan onthel kini menjadi barang koleksi langka.
+
+Di Warung Kopi Pak Bejo, topik pembicaraan beralih ke isu baru: rencana pemerintah untuk mengganti semua lampu lalu lintas dengan sistem kode morse berbasis kedipan mata. Pak Bejo hanya menuang kopi lebih banyak, tersenyum tipis, dan berpikir bahwa setidaknya, selama kopi masih mengalir, absurditas masih bisa dinikmati dengan sedikit kafein. Roda zaman mungkin sempat berhenti, tapi roda kegilaan di Republik Astaga Naga akan terus berputar, entah menuju ke mana.
+
+---
+
+**Illustration:** "A surreal scene in a slightly dilapidated city square: dozens of people solemnly pushing old-fashioned bicycles (onthel) very slowly, creating a traffic jam of pedestrians. In the foreground, a few confused-looking officials in ill-fitting uniforms (SATGAS PEGERON) are trying to measure the 'vibrations' coming from a bicycle wheel using bizarre, blinking gadgets that look like repurposed kitchen utensils. In the background, a large, ornate government building has a small, barely visible crack running down its facade, labeled 'Harmonic Field Integrity - Slightly Compromised'. The overall mood is serious yet utterly ridiculous."

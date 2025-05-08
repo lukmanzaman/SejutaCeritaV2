@@ -1,0 +1,51 @@
+# Nastar Yang Mengguncang Ruang Waktu Sedikit
+
+## Awal Mula Obsesi yang Agak Lengket
+
+Semua berawal dari sebuah pamflet. Bukan pamflet biasa yang menawarkan diskon sedot lemak atau seminar menjadi kaya dalam semalam dengan menjual sabun herbal. Pamflet ini, dicetak di atas kertas yang terasa seperti campuran karton daur ulang dan harapan yang pupus, mengumumkan kedatangan Nastar Neutrino Edisi Kolektor Terbatas dari toko "Kue Bahagia Abadi". Toko ini, terselip di antara bengkel tambal ban dan warung tegal yang meragukan kehigienisannya, biasanya hanya menjual kue lapis legit standar dan bolu kukus yang warnanya terlalu cerah untuk dianggap alami.
+
+Namun, Nastar Neutrino ini berbeda. Menurut pamflet yang ditulis dengan gaya bahasa campuran antara buku resep kuno dan manual perakitan furnitur Swedia, kue ini dibuat menggunakan "resep warisan leluhur yang ditemukan kembali setelah insiden tumpahnya tinta cumi pada diagram string theory". Hanya ada 42 toples yang akan dibuat, jumlah yang ganjilnya terasa signifikan entah kenapa. Dan yang paling penting bagi saya, Budi Prakoso, seorang pria yang kesehariannya dihabiskan mengarsip dokumen di departemen yang bahkan namanya sering salah dieja oleh departemen lain, adalah potensi kue ini untuk mengesankan Ibu Ratna. Calon mertua saya. Seorang wanita yang standar kebahagiaannya setara dengan menemukan spesies baru anggrek langka di halaman belakang rumahnya sendiri.
+
+"Ini bukan sekadar nastar, Budi," kata pamflet itu dengan nada menggurui. "Ini adalah pengalaman transendental dalam bentuk bulatan keemasan berisi selai nanas yang difermentasi menggunakan metode bisikan kosmik." Saya tidak tahu apa artinya bisikan kosmik, tapi kedengarannya mahal dan eksklusif. Persis seperti yang disukai Ibu Ratna. Maka, misi pun dimulai. Misi mendapatkan Nastar Neutrino, apa pun taruhannya, bahkan jika itu berarti mengorbankan jatah cuti tahunan dan kewarasan saya yang sudah tipis.
+
+## Antrean Menuju Entah Berantah
+
+Tiba di depan "Kue Bahagia Abadi" tiga hari sebelum tanggal peluncuran resmi adalah keputusan yang saya anggap brilian pada awalnya. Ternyata, saya adalah orang ke-37 dalam antrean. Antrean itu sendiri sudah merupakan ekosistem yang aneh. Ada seorang pria paruh baya berjas necis yang membawa kursi lipat berlapis beludru dan termos berisi teh Earl Grey organik. Ada sekelompok ibu-ibu sosialita yang tampaknya sedang berkompetisi siapa yang membawa tas tangan paling mahal sambil membahas resep rendang tanpa santan. Ada seorang pemuda kurus dengan kacamata tebal yang terus-menerus mencatat sesuatu di buku catatan kecil, sesekali bergumam tentang "fluktuasi probabilitas kuantum dalam kepadatan antrean".
+
+Yang mengatur kekacauan ini adalah Mimin, keponakan Pak Arya Wiguna, pemilik toko yang misterius itu. Mimin, seorang gadis dengan energi setara pembangkit listrik tenaga nuklir mini, menerapkan sistem antrean yang tampaknya didesain oleh seseorang yang baru saja membaca buku tentang teori chaos sambil minum kopi terlalu banyak. Nomor antrean ditulis di punggung tangan menggunakan spidol permanen yang (katanya) tintanya dicampur sari bunga telang langka, dan setiap beberapa jam, Mimin akan mengumumkan "pergeseran realitas antrean", yang artinya semua orang harus bertukar posisi berdasarkan urutan zodiak bulan lahir dibagi dengan jumlah huruf vokal di nama panggilan masa kecil mereka. Ini, katanya, untuk "menjaga keseimbangan energi toroidal di sekitar toko". Kebanyakan dari kami hanya pasrah.
+
+Hari-hari berlalu dalam kabut kebosanan yang diselingi drama kecil. Pria berjas necis mengeluh tentang kualitas udara Jakarta yang merusak aroma tehnya. Ibu-ibu sosialita terlibat perdebatan sengit tentang apakah nanas Palembang atau Subang yang lebih cocok untuk nastar 'level ini'. Pemuda kutu buku mencoba menjelaskan kepada saya mengapa kemungkinan saya mendapatkan toples nomor 42 secara matematis mendekati nol, tapi tidak sepenuhnya nol, yang entah kenapa malah membuatnya lebih menyebalkan. Saya sendiri bertahan dengan bekal roti tawar dan tekad baja yang mulai terasa seperti timah lembek.
+
+## Brosur Berbisik dan Penampakan Singkat
+
+Pada H-1, Mimin membagikan brosur resmi Nastar Neutrino. Brosur ini lebih aneh dari pamflet awalnya. Dicetak dengan tinta emas di atas kertas hitam pekat, isinya lebih mirip mantra daripada daftar bahan. Disebutkan bahwa selai nanasnya "dimatangkan di bawah konstelasi Orion selama tiga siklus bulan purnama" dan adonannya "diuleni mengikuti irama detak jantung paus biru yang sedang bermigrasi". Rasanya dideskripsikan sebagai "ledakan supernova di mulut Anda, diikuti oleh keheningan lembut kehampaan kosmik yang menenangkan, dengan aftertaste sedikit mirip kenangan masa kecil yang terlupakan".
+
+Yang paling menarik perhatian saya adalah bagian kecil di bawah berjudul "Potensi Efek Samping Minor (Sangat Jarang Terjadi, Mungkin)". Isinya antara lain: sensasi geli sesaat di ujung jari kaki kiri, kecenderungan tiba-tiba ingin bersenandung lagu daerah yang tidak dikenal, kilasan déjà vu tentang makan siang hari Selasa minggu lalu, atau keinginan mendadak untuk merapikan laci kaus kaki. Saya menganggapnya sebagai bagian dari gimmick pemasaran yang absurd. Betapa naifnya saya.
+
+Sore itu, sosok legendaris Pak Arya Wiguna muncul sekejap di jendela toko. Pria tua dengan rambut putih acak-acakan dan mata yang seolah melihat menembus lapisan realitas (atau mungkin hanya rabun dekat), dia hanya bergumam, "Keseimbangan... selai nanas adalah kunci keseimbangan..." sebelum menghilang kembali ke dalam kegelapan toko. Komentarnya sama sekali tidak membantu, tapi menambah aura misteri yang membuat antrean semakin tegang.
+
+## Pertarungan Terakhir (Secara Metaforis)
+
+Hari-H. Pintu toko akhirnya dibuka. Mimin, dengan efisiensi seorang jenderal perang yang mengatur pembagian ransum, mulai memanggil nomor antrean. Prosesnya lambat dan menyiksa. Setiap orang yang keluar membawa toples kaca berisi bulatan-bulatan emas itu disambut dengan tatapan iri dan dengki dari kami yang masih menunggu.
+
+Ketika giliran saya hampir tiba, hanya tersisa satu toples. Dan di depan saya, berdiri pria berjas necis yang ternyata adalah kolektor barang antik terkenal, Tuan Hartono, yang mengoleksi segala sesuatu mulai dari perangko era Hindia Belanda hingga (rupanya) kue edisi terbatas yang absurd. Dia menatap toples terakhir itu dengan intensitas seorang pemburu yang mengincar mangsa langka.
+
+"Nomor 37!" seru Mimin. Itu saya. Tapi Tuan Hartono, dengan kelicikan yang tak terduga, tiba-tiba mengklaim bahwa spidol di tangannya menunjukkan angka 36 yang sedikit pudar. Terjadilah perdebatan sengit tentang validitas spidol, teori pudar akibat sinar UV, dan apakah Mimin seharusnya menggunakan sistem nomor digital saja. Untuk sesaat, saya membayangkan adegan kejar-kejaran dramatis memperebutkan toples itu, melompati tumpukan kardus kosong dan berguling di lantai toko yang berdebu. Kenyataannya, kami hanya berdiri kaku sambil berargumen dengan suara tertahan, sementara Mimin memeriksa ulang catatannya yang ditulis di kertas tisu bekas.
+
+Akhirnya, setelah konsultasi singkat dengan entah siapa di dalam toko melalui walkie-talkie mainan, Mimin memutuskan sayalah yang berhak. Tuan Hartono mendengus kesal, merapikan jasnya, dan pergi sambil bergumam tentang "ketidakadilan fundamental alam semesta dan pasar kue kering". Saya, dengan tangan gemetar, menerima toples terakhir Nastar Neutrino. Rasanya seperti memenangkan lotre yang hadiahnya adalah sesuatu yang sangat aneh.
+
+## Aftertaste yang Tak Terduga
+
+Malam itu, di ruang tamu Ibu Ratna yang didekorasi dengan standar museum seni kontemporer, saya mempersembahkan Nastar Neutrino dengan bangga. Ibu Ratna mengangkat alisnya, tertarik. Toples dibuka. Aroma yang menguar... biasa saja. Sedikit wangi mentega, sedikit wangi nanas. Tidak ada ledakan supernova atau bisikan kosmik.
+
+Kami mencicipinya. Rasanya enak, tentu saja. Menteganya terasa berkualitas, nanasnya pas manis asamnya. Tapi tidak ada yang transendental. Saya mulai merasa seperti idiot terbesar di galaksi Bima Sakti bagian Jakarta Selatan.
+
+Lalu, hal-hal aneh mulai terjadi. Ibu Ratna tiba-tiba terdiam, matanya menerawang. "Aneh," gumamnya, "Saya baru saja teringat persis bagaimana rasanya es potong rasa kopyor yang saya makan di depan bioskop Cikini tahun 1978. Padahal saya sudah lupa." Dia tersenyum tipis, senyum tulus pertama yang pernah saya lihat darinya.
+
+Di sudut lain kota, menurut kabar burung yang beredar cepat di grup WhatsApp para pengantre, Tuan Hartono tiba-tiba mulai berbicara dalam campuran Bahasa Indonesia dan sesuatu yang terdengar seperti Bahasa Sansekerta Kuno setelah menggigit nastar (yang entah bagaimana berhasil dia dapatkan dari sumber lain). Pemuda kutu buku melaporkan mengalami sensasi seluruh tabel periodik unsur muncul di benaknya selama sepersekian detik. Pria yang berharap sembuh dari kebotakan merasakan kulit kepalanya geli hebat selama lima menit penuh. Efek samping minor itu nyata. Kue itu tidak mengubah rasa, tapi menyenggol sedikit realitas personal pemakannya, membangkitkan koneksi acak yang terlupakan. 'Beresonansi dengan frekuensi jiwa' ternyata bukan kiasan.
+
+Keesokan paginya, toko "Kue Bahagia Abadi" lenyap. Di tempatnya hanya ada plang kayu kecil bertuliskan: "Pindah Sementara ke Frekuensi Rasa Berikutnya. Mohon Maaf Atas Ketidaknyamanannya." Saya ditinggalkan dengan toples kosong, calon mertua yang sekarang sering melamun sambil tersenyum misterius, dan kesadaran bahwa hal paling biasa seperti kue nastar pun bisa jadi pintu menuju absurditas jika Anda cukup nekat untuk mengantre tiga hari. Mungkin kewarasan memang sedikit overrated.
+
+---
+
+**Illustration:** "A chaotic queue of eccentric people (a man in a suit with a velvet folding chair, socialite ladies with expensive handbags, a nerdy young man with glasses) waiting impatiently in front of a small, slightly dilapidated Indonesian cake shop called 'Kue Bahagia Abadi'. A hyperactive young woman (Mimin) is using a toy walkie-talkie to manage the queue. In the foreground, a man (Budi) looks exhausted but determined, clutching a pamphlet for 'Nastar Neutrino'. The overall mood is humorous absurdity mixed with urban Indonesian setting."

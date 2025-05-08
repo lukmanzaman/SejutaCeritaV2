@@ -1,0 +1,43 @@
+# Menonton Rapat Sampai Ketagihan
+
+### Ketika Gedung Lebih Menarik dari Sinetron
+
+Di Kota Angin Mamiri, sebuah kota yang udaranya lebih banyak mengandung debu konstruksi daripada oksigen murni, terjadi sebuah fenomena yang membuat para sosiolog garuk-garuk kepala dan produser televisi mempertimbangkan karir alternatif sebagai peternak lele. Televisi, kotak ajaib yang selama berdekade-dekade telah sukses membuat jutaan orang terpaku pada sofa sambil mengunyah keripik singkong, tiba-tiba kehilangan pesonanya. Penggantinya? Sesuatu yang jauh lebih megah, lebih membingungkan, dan secara signifikan lebih banyak tiang benderanya: Balai Kota.
+
+Ya, Anda tidak salah baca. Balai Kota. Bangunan persegi panjang berwarna krem pucat dengan arsitektur yang tampaknya terinspirasi dari kotak sepatu bekas itu, entah bagaimana, telah menjadi pusat hiburan terpanas di kota. Orang-orang tidak lagi berdebat tentang akhir cerita sinetron terbaru atau siapa yang akan memenangkan kontes menyanyi dangdut. Diskusi di warung kopi kini berkisar pada apakah Pak Sekretaris Daerah akan memakai kemeja batik lengan panjang atau pendek hari ini, atau apakah sesi pembahasan anggaran drainase akan menampilkan plot twist mengejutkan seperti tahun lalu (ketika salah satu anggota dewan tidak sengaja menumpahkan kopi ke proposal setebal 500 halaman).
+
+### Bintang Baru Lahir dari Debu Arsip
+
+Semuanya dimulai secara perlahan, hampir tak kentara. Awalnya hanya beberapa pensiunan yang bosan berjalan pagi dan memutuskan untuk duduk-duduk di taman depan Balai Kota, sekadar menikmati pemandangan pegawai negeri sipil (PNS) yang bergegas masuk sambil menenteng map plastik. Lalu, entah siapa yang memulai, muncul desas-desus bahwa rapat-rapat di dalam gedung itu "lumayan seru".
+
+Pak Purnomo Plongah-Plongoh, seorang warga RT 05 yang kesehariannya dihabiskan untuk mengomentari harga cabai dan mengkritik gaya rambut presenter berita pagi, awalnya skeptis. "Nonton orang rapat? Lebih seru nonton cat tembok mengering," gerutunya pada istrinya, sambil tetap menyetel televisi yang menampilkan iklan obat kuat berulang-ulang.
+
+Namun, tekanan sosial adalah kekuatan dahsyat. Ketika tetangga sebelahnya, Pak Bejo (bukan reporter), mulai bercerita dengan antusias tentang "debat sengit soal retribusi parkir" yang dia 'tonton' dari balik pagar Balai Kota, rasa penasaran Pak Purnomo mulai terusik. Akhirnya, dia menyerah. Suatu Selasa pagi, dia ikut nongkrong di taman.
+
+Dan di sanalah keajaiban (atau mungkin kewarasan kolektif yang tergelincir) terjadi. Pak Purnomo mendapati dirinya terpaku. Bukan pada argumen alot di ruang sidang (yang suaranya bahkan nyaris tak terdengar), tapi pada sosok Ibu Laksmi Linglung, Kepala Bagian Tata Usaha. Wanita paruh baya berkacamata tebal itu, dengan gerakan tangan yang presisi namun sedikit gemetar, sedang menyusun tumpukan berkas di mejanya yang terlihat dari jendela lantai dua. Bagi Pak Purnomo dan kerumunan yang kini mulai menebal, adegan itu adalah puncak ketegangan dramatis. "Lihat! Dia hampir menjatuhkan map merah itu!" bisik seseorang di sebelahnya, napasnya tertahan. Tepuk tangan riuh rendah terdengar ketika Ibu Laksmi berhasil menyelamatkan map tersebut. Ibu Laksmi, tanpa menyadari dirinya telah menjadi bintang, hanya mengernyit bingung melihat kerumunan di bawah sebelum kembali bekerja.
+
+Tak lama kemudian, 'Fans Club Ibu Laksmi Linglung' (FCLL) terbentuk. Mereka bahkan punya yel-yel sendiri ("Laksmi! Laksmi! Arsip Rapi!"). Pedagang asongan pun tak mau ketinggalan. Muncul menu-menu baru seperti "Kacang Rebus Rapat Paripurna", "Es Teh Manis Sidang Komisi B", dan yang paling laris, "Cireng Isi Debat Anggaran".
+
+### Rating Tinggi, Kewarasan Rendah
+
+Walikota Jatmiko Jumawa awalnya mengira popularitas mendadak Balai Kota adalah buah dari kinerjanya yang (menurutnya) gemilang. Beliau mulai sering berpidato di balkon, melambaikan tangan pada 'penggemar'-nya, bahkan sempat mempertimbangkan merilis lini merchandise berupa miniatur gedung Balai Kota. Namun, kebingungan mulai merayap ketika ajudannya melaporkan bahwa rating tertinggi 'siaran' Balai Kota terjadi bukan saat pidato beliau, melainkan saat petugas kebersihan, Pak Slamet Sapujagat, melakukan atraksi menyapu daun kering membentuk pola spiral sempurna di halaman depan.
+
+Stasiun TV lokal, Angin Mamiri TV (AMTV), berada di ambang kebangkrutan. Reporter andalan mereka, Mas Bejo Bingung (kebetulan namanya mirip tetangga Pak Purnomo, dunia memang sempit atau mungkin penulisnya kehabisan ide nama), ditugaskan meliput fenomena aneh ini. Hasil liputannya justru menambah kebingungan. Dalam siaran langsung, Mas Bejo dengan wajah tegang melaporkan, "Pemirsa, saat ini suasana di depan Balai Kota sangat mencekam. Terlihat... ya... terlihat petugas keamanan sedang minum kopi. Sungguh sebuah pemandangan yang sarat makna!" Pemimpin redaksi AMTV hanya bisa memijat pelipisnya.
+
+Teori-teori liar mulai bermunculan di grup-grup WhatsApp warga. Ada yang bilang gedung Balai Kota memancarkan gelombang hipnotis. Ada yang curiga ini proyek rahasia Badan Intelijen Nasional untuk menguji tingkat kebosanan masyarakat. Pak Purnomo, yang kini menjadi anggota kehormatan FCLL, mencoba melakukan 'investigasi mandiri' dengan duduk bersila menghadap dinding Balai Kota selama enam jam, berharap mendapat 'pencerahan'. Hasilnya hanya kram kaki dan tatapan iba dari Pak Slamet Sapujagat.
+
+### Misteri Frekuensi Wi-Fi dan Cat Tembok Psikotropika
+
+Puncak kegilaan terjadi saat 'Grand Final Rapat Evaluasi Kinerja Triwulan Ketiga'. Kerumunan membludak. Jalanan macet total. Orang-orang membawa tikar, rantang makanan, bahkan ada yang membawa teropong binokular. Mereka menantikan 'episode puncak' dengan antusiasme yang biasanya hanya diperuntukkan bagi pertandingan final sepak bola atau diskon besar-besaran di mal.
+
+Lalu, tiba-tiba, semuanya berakhir. Secepat ia dimulai, secepat itu pula pesona Balai Kota memudar. Kerumunan bubar begitu saja minggu depannya. Orang-orang kembali ke depan televisi mereka, mengomentari sinetron dan harga cabai seolah tidak pernah terjadi apa-apa. Pak Purnomo kembali menjadi kritikus gaya rambut presenter. Ibu Laksmi kembali menjadi Kepala Bagian Tata Usaha biasa, sedikit heran kenapa orang-orang tidak lagi menatapnya saat menyusun berkas.
+
+Apa yang sebenarnya terjadi? Tidak ada yang tahu pasti. Namun, beberapa minggu setelah 'fenomena' mereda, sebuah memo internal dari bagian IT Balai Kota bocor ke publik (melalui grup WhatsApp, tentu saja). Memo itu ditujukan kepada Ujang Uplek, teknisi IT junior. Isinya: "Tolong kembalikan setelan frekuensi router Wi-Fi utama ke mode standar. Mode 'Stimulasi Visual Hiper-Fokus pada Hal Monoton' yang Anda aktifkan secara tidak sengaja saat mencoba memperbaiki koneksi internet di ruang Walikota ternyata memiliki efek samping yang... tidak terduga pada persepsi kolektif dalam radius 500 meter. Dan tolong jangan bereksperimen lagi dengan tombol-tombol yang ada label 'Jangan Disentuh Kecuali Anda Tahu Apa yang Anda Lakukan'."
+
+Ada juga teori lain yang melibatkan renovasi kecil beberapa bulan sebelumnya. Konon, cat tembok baru yang digunakan di lobi utama, merek "Cerah Ceria Selalu", mengandung senyawa volatil tak dikenal yang jika terhirup dalam konsentrasi tertentu di bawah paparan lampu neon kantor selama lebih dari tiga jam, dapat menyebabkan halusinasi ringan berupa ketertarikan akut pada birokrasi. Tentu saja, perusahaan cat tersebut menyangkal keras tuduhan ini, sambil buru-buru menarik produk batch tersebut dari pasaran dengan alasan "peningkatan formula".
+
+Kota Angin Mamiri pun kembali normal, atau senormal kota yang pernah menganggap rapat evaluasi kinerja sebagai tontonan prime time. Televisi kembali berkuasa, iklan obat kuat kembali bergema. Namun, kadang-kadang, jika Anda perhatikan baik-baik, Anda masih bisa melihat Pak Purnomo melirik penuh kerinduan ke arah Balai Kota, mungkin bertanya-tanya kapan 'musim kedua' akan dimulai. Atau mungkin dia hanya sedang memikirkan harga cabai. Siapa yang tahu?
+
+---
+
+**Illustration:** "A slightly surreal wide-angle shot of an Indonesian city square packed with a diverse crowd (families with picnic mats, street vendors selling snacks, office workers) all intently staring, some with binoculars, not at a stage, but at a very dull, beige, multi-story government building (Balai Kota). One lone janitor sweeping leaves in front of the building looks bewildered by the attention. In the foreground, a TV news reporter with a microphone looks utterly confused, reporting on a security guard drinking coffee as if it's breaking news. Add a small, almost hidden detail: a Wi-Fi router antenna on the building's roof emitting faint, comical-looking 'hypnotic' waves."

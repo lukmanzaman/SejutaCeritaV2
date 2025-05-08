@@ -1,0 +1,41 @@
+# Urusan Remeh Picu Kemarahan Antarnegara
+
+## Bab Satu: Di Mana Sebuah Kertas Bisa Mengubah Segalanya (Jika Diingat)
+
+Di jantung Kedepotian, sebuah negara yang lebih terkenal karena obsesinya pada prosedur administrasi yang rumit daripada pencapaian diplomatiknya, hiduplah seorang pria bernama Agus Purnama. Agus bukanlah diplomat ulung, bukan pula mata-mata cerdik. Dia adalah Staf Urusan Korespondensi dan Perlengkapan Minor di Kedutaan Besar Kedepotian untuk Glutenland, sebuah negara tetangga yang warganya terkenal sangat tepat waktu dan mudah tersinggung oleh hal-hal yang dianggap "tidak efisien"—sebuah konsep yang bagi Agus terasa sama asingnya dengan ide melipat kaus kaki sebelum dimasukkan ke laci.
+
+Tugas utama Agus belakangan ini, di antara tugas-tugas lain seperti memastikan stapler di kantor selalu terisi dan mengganti kalender dinding (yang biasanya terlambat tiga bulan), adalah memproses formulir aplikasi ekspor untuk "Bubuk Kegembiraan Semu". Ini adalah bumbu tradisional Kedepotian yang legendaris, konon mampu membuat pemakainya merasakan kebahagiaan sesaat yang intens, diikuti oleh kebingungan ringan tentang mengapa mereka tiba-tiba ingin menyusun ulang koleksi perangko berdasarkan warna. Glutenland telah meminta pasokan besar bumbu ini untuk Festival Persahabatan Antarbangsa tahunan mereka, sebuah acara yang sangat mereka banggakan, terutama karena selalu dimulai tepat pukul 14:00 GMT+7, tanpa toleransi satu detik pun.
+
+Formulir aplikasi tersebut, yang terdiri dari 47 halaman dan memerlukan tanda tangan basah di setiap halaman ganjil serta cap jempol kaki kiri di halaman terakhir (sebuah tradisi birokrasi Kedepotian yang asal-usulnya telah lama hilang dalam arsip yang juga belum sempat dirapikan), telah mendarat di meja Agus sebulan yang lalu. Agus, sebagai penganut setia filosofi "mengapa melakukan hari ini jika besok kemungkinan besar akan sama sibuknya?", meletakkan formulir itu di tumpukan "Akan Segera Dikerjakan", sebuah tumpukan kertas yang tingginya kini menyaingi menara jam mini di alun-alun kota dan dicurigai memiliki medan gravitasinya sendiri.
+
+## Bab Dua: Tentang Pentingnya Menumpuk Kertas di Sudut yang Tepat dan Konsekuensinya
+
+Hari Festival Persahabatan Antarbangsa di Glutenland tiba. Pukul 14:00 GMT+7, acara dimulai dengan presisi militer. Paduan suara anak-anak menyanyikan lagu kebangsaan Glutenland dengan nada datar yang sempurna. Pidato pembukaan dibacakan tanpa emosi yang tidak perlu. Lalu tibalah saat yang ditunggu-tunggu: demonstrasi memasak hidangan nasional Glutenland, Sup Konkret Dingin, yang akan disempurnakan dengan taburan Bubuk Kegembiraan Semu dari Kedepotian sebagai simbol harmoni antarbudaya.
+
+Namun, bumbu itu tidak ada. Koki Glutenland, seorang pria bernama Herr Pünktlich yang ketelitiannya legendaris (ia pernah memecat asistennya karena memotong wortel dengan sudut 89 derajat, bukan 90), berdiri kaku di depan panci supnya yang dingin. Keheningan yang canggung menyelimuti alun-alun. Penonton mulai berbisik. Duta Besar Glutenland untuk Kedepotian, Madam Isabella von Glutenberg, seorang wanita dengan tatapan sedingin es di Laut Utara dan hidung yang mampu mendeteksi ketidakberesan birokrasi dari jarak lima kilometer, tampak menggerutu.
+
+Berita menyebar lebih cepat daripada gosip di ruang fotokopi kantor. Glutenland menganggap ketiadaan bumbu itu sebagai penghinaan yang disengaja, sebuah tamparan diplomatik yang dilancarkan dengan rempah-rempah tak kasat mata. Mereka segera menarik duta besar mereka dari Kedepotian dan membekukan semua impor selai nanas Kedepotian, pukulan telak bagi ekonomi negara yang sangat bergantung pada ekspor selai tersebut. Media internasional meliputnya sebagai "Krisis Bumbu Kecil" atau "Insiden Sup Dingin". Hubungan kedua negara memasuki zaman es miniatur.
+
+Di Kedutaan Besar Kedepotian di Glutenland, suasana panik melanda seperti wabah cegukan massal. Duta Besar Bolivar Mangkunegoro, seorang pria flamboyan yang lebih tertarik pada koleksi dasi kupu-kupunya daripada detail administrasi, menuntut penjelasan. "Bagaimana ini bisa terjadi?" gemuruhnya, sambil merapikan dasi kupu-kupu bermotif flamingo miliknya. "Apakah ini sabotase? Konspirasi produsen selai negara lain? Serangan psikologis menggunakan sup?"
+
+Investigasi internal diluncurkan dengan kecepatan siput yang sedang merenung. Berbagai teori liar bermunculan. Ada yang menduga keterlibatan agen rahasia dari negara ketiga yang iri dengan popularitas Bubuk Kegembiraan Semu. Ada yang menyalahkan fluktuasi medan magnet bumi yang mungkin mengganggu sistem pengiriman antarnegara. Tak seorang pun, tentu saja, berpikir untuk memeriksa tumpukan "Akan Segera Dikerjakan" di meja Agus Purnama. Agus sendiri, ketika ditanya, hanya bergumam sesuatu tentang "masalah teknis pada sistem pneumatik pengiriman formulir antar departemen" – sebuah sistem yang bahkan tidak ada – sebelum dengan cepat menawarkan diri untuk membuat kopi bagi semua orang.
+
+## Bab Tiga: Diplomasi Hidung dan Akhir dari Segalanya (atau Mungkin Hanya Permulaan dari Sesuatu yang Lain)
+
+Situasi memanas ketika Madam Isabella von Glutenberg memutuskan untuk melakukan inspeksi mendadak ke Kedutaan Besar Kedepotian. Dengan langkah tegas yang membuat ubin lantai bergetar ketakutan, ia menyapu pandangannya ke seluruh penjuru kantor, hidungnya yang tajam berkedut-kedut seolah sedang mengendus kebenaran. Ia melewati meja demi meja, mengabaikan penjelasan berbelit-belit dari para staf yang gugup.
+
+Lalu, ia berhenti di depan meja Agus. Tumpukan "Akan Segera Dikerjakan" berdiri tegak, menantang hukum fisika dan kerapian. Madam von Glutenberg membungkuk sedikit, hidungnya hanya beberapa senti dari tumpukan itu. Keheningan menyelimuti ruangan, hanya terdengar suara dengungan samar dari mesin fotokopi yang mungkin juga sedang menunda pekerjaannya.
+
+"Ah," desah Madam von Glutenberg pelan, matanya menyipit. "Saya menciumnya. Aroma khas... prokrastinasi." Lalu, lebih keras, "Dan... sedikit aroma... Bubuk Kegembiraan Semu!"
+
+Semua mata tertuju pada Agus, yang wajahnya kini memucat seperti kertas formulir yang belum diisi. Dengan tangan gemetar, Madam von Glutenberg menarik selembar kertas dari puncak tumpukan. Itu adalah Formulir Aplikasi Ekspor Bubuk Kegembiraan Semu, halaman pertama, masih kosong kecuali bekas lingkaran kopi samar di sudut kanan atas.
+
+Agus akhirnya mengaku. Tidak ada konspirasi, tidak ada sabotase, hanya sebuah kasus klasik penundaan pekerjaan yang epik. Ia berniat mengerjakannya "nanti", tapi "nanti" entah bagaimana terus bergeser hingga melampaui batas waktu, kalender, dan akhirnya, kesabaran sebuah negara.
+
+Madam von Glutenberg menatap Agus, lalu ke formulir, lalu kembali ke Agus. Ekspresinya adalah campuran antara kemarahan membara dan kebingungan total. Gagasan bahwa krisis diplomatik antarnegara, pembekuan impor selai, dan potensi perang dagang miniatur disebabkan oleh seorang staf rendahan yang lupa mengisi formulir, terasa begitu absurd hingga hampir... lucu? Tidak, tidak lucu sama sekali bagi Glutenland, tapi jelas sangat, sangat Kedepotian.
+
+Insiden itu akhirnya mereda, meskipun hubungan kedua negara tetap dingin seperti Sup Konkret Glutenland tanpa bumbu. Impor selai nanas dilanjutkan dengan syarat pemeriksaan kualitas yang melibatkan tiga lapis birokrasi tambahan. Agus Purnama dipindahkan ke Departemen Arsip Nasional yang Terlupakan, sebuah tempat di mana menunda pekerjaan selama beberapa dekade dianggap sebagai bagian dari deskripsi pekerjaan. Di sana, dikelilingi oleh dokumen-dokumen yang juga menunggu "nanti", Agus merasa cukup nyaman, meskipun ia masih sering bertanya-tanya apakah ia sudah mematikan mesin kopi di kantor lamanya. Mungkin besok ia akan memeriksanya. Atau lusa.
+
+---
+
+**Illustration:** "A comically stressed office worker named Agus Purnama buried under a towering, precarious pile of documents labeled 'Akan Segera Dikerjakan' (Will Be Done Soon) in a cluttered embassy office. Around his desk, tiny toy soldiers representing Glutenland face off against miniature jars of pineapple jam representing Kedepotian, while a stern-looking diplomat woman with an enormous nose sniffs suspiciously at the pile of papers. The overall style is whimsical and slightly chaotic, in the vein of absurdist bureaucratic humor."

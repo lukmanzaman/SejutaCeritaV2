@@ -1,0 +1,45 @@
+# Polemik Polen Permanen
+
+## Kota yang Terlalu Wangi Untuk Kebaikan Sendiri
+
+Petunia Pura bukanlah kota biasa. Oh, tentu, ia punya alun-alun, kantor pos yang catnya mengelupas di sudut yang sama selama dua puluh tahun, dan populasi kucing liar yang tampaknya memiliki sistem intelijen terorganisir. Namun, yang membedakan Petunia Pura dari, katakanlah, Klaten atau Timbuktu, adalah obsesinya yang nyaris patologis terhadap Kompetisi Merangkai Bunga Agung Tahunan. Kompetisi ini bukan sekadar acara; ia adalah poros di mana seluruh eksistensi kota berputar. Kalender diukur dalam "hari menjelang penjurian", ekonomi lokal berfluktuasi berdasarkan harga kelopak mawar impor, dan status sosial seseorang bisa naik atau turun drastis tergantung pada simetri karangan bunga lili mereka.
+
+Di tengah hiruk-pikuk floral ini hiduplah Barnaby Grumblesole, Kepala Arsiparis Kota. Barnaby adalah anomali berjalan di Petunia Pura. Sementara tetangganya akan pingsan karena kegembiraan melihat kuncup anggrek langka mekar, Barnaby justru akan pingsan karena serangan alergi yang dahsyat. Baginya, bunga bukanlah simbol keindahan atau cinta; mereka adalah pabrik mikroskopis penghasil senjata biologis pribadi yang dirancang khusus untuk menyiksa sinusnya. Setiap pagi, dia memulai hari dengan ritual bersin epik yang bisa membangunkan orang mati tiga blok jauhnya, diikuti dengan konsumsi antihistamin dalam dosis yang akan membuat kuda nil terkapar. Jadi, bisa dimaklumi jika Barnaby diam-diam mendambakan kiamat bunga.
+
+## Awal Mula Kekeringan Kelopak
+
+Dan suatu hari, doanya yang tak terucapkan (karena terlalu sibuk menahan bersin) tampaknya terkabul. Dimulai dengan desas-desus di kedai kopi lokal ("Apakah mawar Nyonya Pratiwi terlihat agak pucat pagi ini?") dan dengan cepat meningkat menjadi kepanikan skala penuh. Laporan mengalir dari seluruh penjuru kota: bunga-bunga menghilang. Bukan dicuri, bukan layu – mereka просто tidak ada. Kebun-kebun yang kemarin penuh warna kini hanya menampilkan tanah cokelat yang membosankan. Toko-toko bunga menatap rak-rak kosong dengan ekspresi ngeri yang biasanya hanya terlihat pada orang yang baru saja menyadari dompetnya tertinggal di bus antarkota.
+
+Di Balai Kota, Walikota Bumblington (nama aslinya terlalu panjang dan sulit diucapkan, jadi semua orang memanggilnya begitu) segera membentuk "Komite Ad Hoc Penyelamatan Petal dan Penanggulangan Krisis Polen" atau KAHPPKP, karena birokrasi menyukai akronim yang lebih panjang dari masalah itu sendiri. Komite ini, tentu saja, segera terjebak dalam perdebatan sengit mengenai warna map yang paling sesuai untuk notulen rapat darurat pertama mereka.
+
+Sementara itu, Barnaby Grumblesole mengalami sesuatu yang belum pernah ia rasakan sebelumnya: kelegaan sinus. Udara terasa... bersih. Anehnya bersih. Dia bisa menarik napas dalam-dalam tanpa memicu rentetan ledakan di rongga hidungnya. Dia berjalan melewati kebun-kebun yang kini gundul dengan senyum tipis, hampir merasa kasihan pada warga kota yang berlarian panik seperti ayam tanpa kepala (atau dalam kasus ini, seperti lebah tanpa bunga).
+
+## Kekacauan Kreatif dan Konspirasi Kumbang
+
+Kepanikan warga Petunia Pura, seperti halnya kreativitas mereka dalam merangkai bunga, tidak mengenal batas. Dengan kompetisi yang semakin dekat dan tidak ada bunga yang terlihat, mereka mulai berimprovisasi. Jalanan dipenuhi orang-orang yang membawa 'buket' alternatif: karangan yang terbuat dari sendok sup antik, rangkaian artistik dari kaus kaki bergaris, bahkan sebuah patung abstrak yang seluruhnya terbuat dari formulir pajak tahun lalu (yang ini, anehnya, memenangkan hadiah tidak resmi untuk "Ekspresi Paling Jujur tentang Keputusasaan").
+
+Teori konspirasi berkembang lebih cepat daripada jamur di musim hujan. Ada yang menyalahkan alien vegetarian yang bosan dengan selada kosmik. Yang lain menunjuk jari pada kutukan arwah perangkai bunga legendaris yang didiskualifikasi pada tahun 1978 karena menggunakan lem super pada anyelirnya. Teori paling populer, yang didukung oleh KAHPPKP (karena lebih mudah daripada bekerja), adalah sabotase oleh kota tetangga, Geranium Gulita, yang selalu iri dengan supremasi floral Petunia Pura. Sebuah satuan tugas bahkan dibentuk untuk mengintai perbatasan kota, mencari penyelundup krisan ilegal.
+
+Barnaby, di tengah kebebasan bernapasnya, mulai memperhatikan hal-hal aneh. Lebah-lebah kota, yang biasanya sibuk berdengung dari bunga ke bunga, kini tampak bingung dan depresi. Mereka mulai mengerumuni benda-benda berwarna cerah secara acak – topi lalu lintas, gaun Nyonya Pratiwi yang mencolok, bahkan dasi kupu-kupu Walikota Bumblington. Lebih aneh lagi, hilangnya aroma bunga yang biasanya menyelimuti kota digantikan oleh bau lain yang samar tapi persisten: bau ozon dan sedikit bau seperti kaus kaki basah. Udara yang 'bersih' ini ternyata memiliki efek samping. Orang-orang melaporkan sakit kepala ringan, mimpi aneh tentang pot terakota, dan dorongan yang tak dapat dijelaskan untuk menyirami karpet mereka.
+
+## Petunjuk Tersembunyi di Antara Debu Arsip
+
+Di arsipnya yang tenang dan (akhirnya) bebas serbuk sari, Barnaby sedang melakukan tugas rutinnya: mengkategorikan ulang dokumen-dokumen lama yang tidak seorang pun pedulikan. Saat memindahkan setumpuk laporan pestisida dari tahun 1990-an (yang labelnya bertuliskan "Pembasmi Hama Super Efektif: Dijamin Tidak Akan Membuat Bunga Anda Malu"), dia menemukan sebuah memo kecil terselip di dalamnya. Memo itu dari Departemen Pertanian Aneh Kota, sebuah departemen yang sudah lama bubar setelah insiden lobak raksasa tahun 2003.
+
+Memo itu, yang ditulis dengan tulisan tangan yang hampir tidak terbaca, berbicara tentang efek samping tak terduga dari formula pestisida eksperimental bernama "Flora-Flourish 5000". Alih-alih hanya membunuh hama, formula itu tampaknya berinteraksi dengan jaringan komunikasi kimiawi tanaman (sesuatu yang menurut memo itu "murni teoretis, tapi mungkin juga tidak"). Efek samping yang tercantum adalah: "Peningkatan rasa malu kolektif pada kelopak", "Kecenderungan untuk menarik diri dari perhatian publik", dan, yang paling mengkhawatirkan, "Potensi dormansi massal sebagai bentuk protes diam".
+
+Barnaby menatap memo itu, lalu ke jendela di mana dia bisa melihat anggota KAHPPKP sedang mencoba menginterogasi seekor kumbang dengan pengeras suara. Sebuah gagasan absurd, mustahil, namun sangat Petunia Pura mulai terbentuk di benaknya. Mungkinkah pestisida lama ini, yang mungkin secara tidak sengaja bocor dari arsip atau digunakan kembali oleh tukang kebun yang terlalu hemat, telah menyebabkan bunga-bunga itu... mogok? Bukan menghilang, tapi secara kolektif memutuskan untuk tidak terlihat, seperti sekelompok remaja pemalu di pesta dansa?
+
+## Kembalinya Kelopak dan Kerinduan Akan Bersin
+
+Dengan enggan, Barnaby (setelah menelan dua tablet antihistamin lagi, hanya untuk berjaga-jaga) membawa temuannya ke Walikota Bumblington. Butuh waktu berjam-jam, beberapa diagram yang digambar tangan di serbet, dan ancaman tersirat untuk menerbitkan catatan pengeluaran pribadi walikota, sebelum KAHPPKP akhirnya setuju untuk menghentikan penggunaan semua pestisida (termasuk semprotan nyamuk biasa) dan sebagai gantinya menyanyikan lagu-lagu permintaan maaf yang menenangkan ke kebun-kebun kota.
+
+Ajaibnya, atau mungkin secara logis jika Anda menerima premis bunga yang bisa merasa malu, itu berhasil. Perlahan, malu-malu, kuncup-kuncup mulai muncul kembali. Warna-warna mulai merayap kembali ke lanskap kota. Aroma samar parfum bunga kembali mengalahkan bau ozon dan kaus kaki basah. Lebah-lebah berdengung gembira, kembali ke pekerjaan mereka yang sah.
+
+Kompetisi Merangkai Bunga Agung tahun itu dibatalkan – diganti dengan "Hari Apresiasi Bunga Tanpa Penjurian", di mana warga hanya duduk diam di taman, menghirup aroma, dan sesekali meminta maaf kepada semak mawar terdekat. Orang-orang menyadari, dengan cara yang samar dan tidak nyaman, bahwa mereka merindukan bunga-bunga itu bukan hanya sebagai alat kompetisi. Mereka merindukan warnanya yang cerah di hari yang mendung, aromanya yang menenangkan setelah pertengkaran rumah tangga, bahkan ketidaknyamanan sesekali karena menginjak duri. Mereka baru benar-benar menghargainya ketika ia hampir hilang selamanya.
+
+Dan Barnaby Grumblesole? Dia berdiri di balkon kantornya, menghirup udara yang kini kembali dipenuhi serbuk sari. Dan untuk pertama kalinya dalam hidupnya, ketika bersin pertama yang dahsyat itu meledak, ada sedikit, sangat sedikit, rasa rindu dalam suaranya. Atau mungkin itu hanya efek samping dari terlalu lama menghirup udara bersih. Sulit untuk memastikannya.
+
+---
+
+**Illustration:** "A comical scene in the town square of Petunia Pura during the flower crisis. Panicked townspeople are presenting absurd 'bouquets' made of mismatched socks, kitchen utensils, and rolled-up tax forms to bewildered judges from the 'Petal Crisis Committee'. Confused bees are trying to pollinate a brightly colored traffic cone nearby, while Barnaby Grumblesole watches from a distance with a clear nose and a mixed expression of relief and unease."

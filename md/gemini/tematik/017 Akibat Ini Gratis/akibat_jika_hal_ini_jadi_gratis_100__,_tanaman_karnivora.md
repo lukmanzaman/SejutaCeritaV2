@@ -1,0 +1,33 @@
+# Lalat Langka Berkat Flora CumaCuma
+
+## Promosi yang Terlalu Bagus untuk Ditolak
+
+Semuanya dimulai pada suatu Selasa pagi yang tidak mencolok, jenis Selasa yang biasanya hanya berfungsi sebagai pengisi waktu antara Senin yang menyebalkan dan Rabu yang menjanjikan pertengahan minggu. Hari itu, Bernard Pringgodigdo, seorang pria yang hobinya mengumpulkan label botol saus sambal berdasarkan tingkat kepedasan (skala subjektif ciptaannya sendiri), menemukan sebuah paket kardus berwarna hijau lumut di depan pintunya. Tidak ada alamat pengirim, hanya stiker besar bertuliskan: "SELAMAT! Anda Penerima Flora Pemangsa Gratis Angkatan Pertama! Nikmati Dunia Bebas Serangga!"
+
+Di dalamnya, meringkuk seekor Venus Flytrap kecil yang tampak agak malu-malu, daun penangkapnya setengah tertutup seolah sedang menguap. Bernard, yang selama ini menganggap lalat buah di dapurnya sebagai musuh bebuyutan pribadi, merasa ini adalah takdir. Gratis? Tanaman pemakan serangga? Ini seperti memenangkan lotre tanpa perlu membeli tiket, atau menemukan kaus kaki yang hilang tepat saat kau membutuhkannya.
+
+Ternyata, Bernard tidak sendirian. Seluruh kompleks perumahan "Griya Asri Tentram Sejahtera Sekali" (nama yang ironis mengingat tingkat gosip antarwarganya) menerima paket serupa. Ada yang dapat Kantong Semar mungil, yang lain Drosera berkilauan embun palsu. Dalam sekejap, demam tanaman karnivora melanda. Ibu-ibu arisan bertukar tips memberi makan lalat agar gemuk, bapak-bapak kompleks berkompetisi siapa yang tanamannya punya "mulut" paling besar. Dunia tampak lebih cerah, lebih bersih, dan yang terpenting, nyaris tanpa dengungan serangga yang mengganggu.
+
+## Ketika Gratis Menjadi Mahal
+
+Masalah pertama muncul kira-kira seminggu kemudian. Pak RT, yang Kantong Semarnya tumbuh dengan kecepatan mencurigakan, melaporkan kehilangan kucing Anggora kesayangannya, Si Manis. Tentu saja, tidak ada yang berani menuduh si Kantong Semar secara langsung – tanaman itu tampak begitu polos, bergoyang lembut ditiup angin sepoi-sepoi – tetapi tatapan kosong tanaman itu saat ditanya keberadaan Si Manis terasa... janggal.
+
+Kemudian, laporan-laporan lain mulai berdatangan. Tukang pos mengeluh ujung jarinya sering terasa lengket secara misterius setelah mengantar surat ke rumah nomor 7 (pemilik Drosera raksasa). Anak-anak kecil dilarang bermain di taman karena beberapa Venus Flytrap liar hasil biji yang terbawa angin mulai menunjukkan ketertarikan pada jari-jari kaki yang mungil. Populasi lalat, nyamuk, dan bahkan kupu-kupu yang dulunya dianggap hama, kini menurun drastis hingga nyaris nol.
+
+Bernard sendiri mulai merasa ada yang tidak beres ketika Flytrap-nya, yang ia beri nama "Jaws" (karena kreativitas bukanlah keahlian Bernard), menolak memakan lalat rumah biasa. Jaws hanya mau ngemil jenis ngengat tertentu yang hanya keluar pada malam bulan purnama dan beraroma seperti lavender basi. Mencari makanan untuk Jaws menjadi pekerjaan paruh waktu yang menyita lebih banyak energi daripada pekerjaan penuh waktunya sebagai auditor data entri formulir pajak daerah.
+
+Pemerintah, yang awalnya memuji inisiatif "Flora Gratis" sebagai solusi ekologis brilian (dan cara menghemat anggaran pengendalian hama), mulai panik. Mereka membentuk "Komite Penanggulangan Ekses Flora Karnivora Gratis" (KPEFKG), yang rapat pertamanya membahas desain logo komite dan pemilihan warna map resmi selama enam jam. Hasil nyata pertama dari komite ini adalah formulir setebal 48 halaman berjudul "Formulir Registrasi dan Pernyataan Tanggung Jawab Kepemilikan Flora Karnivora Hasil Distribusi Gratis" (FRPTKFKHDG), yang wajib diisi oleh setiap pemilik tanaman, lengkap dengan denah rumah, ukuran lingkar pot, dan esai 500 kata tentang "Hubungan Emosional Saya Dengan Tanaman Pemangsa Saya".
+
+## Eskalasi Hijau yang Lengket
+
+Situasi memburuk. Tanaman-tanaman itu, tanpa predator alami dan dengan pasokan makanan (awalnya) melimpah, mulai tumbuh ke ukuran yang tidak wajar. Kantong Semar Pak RT kini bisa menelan bola voli. Drosera di rumah nomor 7 mulai menjulurkan tentakel lengketnya ke halaman tetangga, mencuri jemuran dan sesekali menangkap burung gereja yang lengah. Venus Flytrap liar di taman berevolusi menjadi varian baru yang perangkapnya sebesar piring makan dan mengeluarkan suara kertakan gigi yang mengerikan saat lapar.
+
+Lebih parah lagi, terjadi penyerbukan silang. Muncul hibrida-hibrida aneh: Venus Flytrap dengan kantung seperti Kantong Semar di batangnya (dijuluki "Venus Kantong"), Drosera yang bisa menjepit seperti Flytrap ("Drosera Jepit"), dan yang paling mengerikan, Kantong Semar yang daunnya lengket seperti Drosera dan memiliki perangkap jepit di mulut kantungnya ("Monster Hijau Lengket Berjepit" – penamaannya makin tidak kreatif).
+
+KPEFKG merespons dengan mengeluarkan peraturan baru: setiap tanaman karnivora wajib dipasangi microchip dan didaftarkan ulang menggunakan formulir FRPTKFKHDG versi 2.0 (kali ini 62 halaman, dengan tambahan bagian tentang preferensi pupuk organik). Mereka juga melarang pemberian makan tanaman dengan serangga impor tanpa "Sertifikat Kelayakan Pakan Serangga Internasional" (SKPSI). Mendapatkan SKPSI melibatkan proses birokrasi yang membuat pengurusan paspor terasa seperti membeli permen.
+
+Bernard, yang Jaws-nya kini sudah sebesar anjing kecil dan mulai melirik curiga pada koleksi botol saus sambalnya, merasa putus asa. Dunia yang dijanjikan bebas serangga kini menjadi dunia yang dikuasai tanaman pemangsa pilih-pilih makanan dengan regulasi pemerintah yang lebih rumit dari diagram sirkuit pesawat ulang-alik. Lalat dan nyamuk kini menjadi makhluk langka yang diburu kolektor dan dijual di pasar gelap dengan harga fantastis. Ironisnya, beberapa warga mulai secara diam-diam beternak lalat di ruang bawah tanah mereka hanya untuk memenuhi selera makan tanaman kesayangan yang semakin rewel. Gratis ternyata datang dengan harga yang sangat, sangat merepotkan. Selasa pagi yang cerah itu terasa seperti kenangan dari dimensi lain yang jauh lebih sederhana.
+
+---
+
+**Illustration:** "A suburban neighbourhood overrun by comically oversized carnivorous plants. A giant Venus Flytrap with sharp teeth is snapping playfully at a terrified postman trying to deliver mail. A huge pitcher plant looms over a house like a chimney, while sticky sundew tentacles reach out from a garden, snagging a garden gnome and a string of laundry. In the foreground, a man (Bernard) looks exasperated while trying to feed a specific, rare moth to a smaller, very picky Venus Flytrap sitting on his windowsill next to a collection of hot sauce bottles. The overall tone should be absurdly chaotic yet brightly coloured, in a satirical cartoon style."

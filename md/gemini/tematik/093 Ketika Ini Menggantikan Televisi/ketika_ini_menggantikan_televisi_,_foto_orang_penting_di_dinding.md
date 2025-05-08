@@ -1,0 +1,43 @@
+# Potret Penghilang Penat Nasional
+
+## Sebuah Revolusi Visual di Ruang Tamu
+
+Di sudut paling terlupakan dari peta, terjepit di antara hamparan sawah yang lebih tertarik pada siklus bulan daripada tren global, terletak kota kecil bernama Klatenlor. Klatenlor, hingga baru-baru ini, adalah tempat di mana perubahan terjadi sepelan pergerakan lempeng tektonik, atau mungkin lebih lambat. Namun, beberapa bulan terakhir, sebuah revolusi senyap – atau lebih tepatnya, revolusi visual yang membingungkan – telah melanda setiap ruang tamu. Televisi, kotak ajaib yang selama ini menjadi pusat gravitasional keluarga setelah makan malam, secara resmi dan agak membingungkan, telah digantikan. Bukan oleh teknologi yang lebih canggih, bukan oleh hologram interaktif, melainkan oleh sesuatu yang jauh lebih... statis: foto-foto orang penting.
+
+Pak Bejo, seorang pria yang menghabiskan tiga puluh tahun hidupnya memastikan formulir-formulir di kantor kecamatan terisi dengan benar sebelum pensiun ke kehidupan yang tenang bersama tanaman bonsai dan acara kuis malam, adalah salah satu korban pertama dari kebijakan ini. Suatu pagi, petugas kota, dengan semangat yang biasanya hanya terlihat saat pembagian sembako gratis, datang dan mengganti televisi tabung kesayangannya dengan sebuah bingkai berukir norak berisi foto Bapak Bupati Sastro Digdoyo. Foto itu menampilkan sang Bupati tersenyum – senyum yang sepertinya dipinjam dari manekin toko pakaian – sambil menunjuk ke arah grafik pertumbuhan ekonomi yang tampak mencurigakan mirip gambar spageti acak-acakan.
+
+"Ini demi Peningkatan Moral dan Keteladanan Visual Nasional, Pak," kata petugas itu dengan nada yang menyiratkan bahwa menatap foto Bupati setara dengan menelan vitamin dosis tinggi. Inisiatif ini, buah pikiran Bupati Sastro sendiri, didasarkan pada teori pribadinya yang belum teruji secara ilmiah: bahwa kontemplasi terus-menerus terhadap wajah pemimpin akan menginspirasi warga untuk bekerja lebih keras, membayar pajak tepat waktu, dan mungkin berhenti mengeluh soal jalanan berlubang.
+
+## Seni Menatap yang Hilang
+
+Malam pertama tanpa televisi terasa seperti kehilangan anggota tubuh. Pak Bejo duduk di sofa tuanya, menatap foto Bupati Sastro dengan intensitas yang biasanya ia simpan untuk babak final acara kuis. Ia mencoba mencari hiburan. Mungkin ada makna tersembunyi di lipatan jas Bupati? Atau pesan subliminal di kilau matanya yang sedikit juling? Setelah dua puluh menit, satu-satunya hal yang ia temukan adalah rasa kantuk yang luar biasa dan kesadaran bahwa grafik pertumbuhan ekonomi itu benar-benar tidak masuk akal.
+
+Kehidupan di Klatenlor berubah. Percakapan di warung kopi tidak lagi tentang plot sinetron terbaru, melainkan debat sengit mengenai apakah Pak Lurah lebih fotogenik dari depan atau samping. Ibu-ibu arisan mulai mengadakan sesi "Analisis Ekspresi Wajah Ibu Camat" sebagai pengganti nonton bareng drama Korea. Pasar gelap pun bermunculan. Bukan narkoba atau senjata, tapi sesuatu yang jauh lebih didambakan di Klatenlor: kaset video berisi rekaman acara televisi lama dan proyektor mini ilegal yang bisa diselundupkan dari kota sebelah.
+
+Pak Bejo, seorang birokrat tulen yang seumur hidupnya patuh pada peraturan (bahkan peraturan yang paling tidak masuk akal sekalipun), awalnya mencoba bertahan. Ia mencoba 'menonton' foto Pak RT, lalu foto Kepala Dinas Pertamanan (yang fotonya diambil saat beliau sedang terkejut karena disengat lebah, memberikan sedikit elemen drama). Namun, kerinduannya pada suara tawa kalengan sitkom dan teriakan "GOL!" dari komentator sepak bola semakin tak tertahankan. Jiwanya meronta meminta gambar bergerak.
+
+## Penemuan Arkeologis di Laci Meja
+
+Suatu sore, saat sedang merapikan laci meja kerjanya yang penuh dengan artefak birokrasi masa lalu – klip kertas berkarat, stempel kedaluwarsa, dan memo-memo tak terbaca – tangan Pak Bejo menyentuh sebuah benda asing. Sebuah kotak kecil berdebu. Dengan jantung berdebar, ia mengeluarkannya. Itu adalah proyektor mini merek "Sorot Jaya", peninggalan dari era 80-an ketika teknologi dianggap canggih jika bisa memproyeksikan gambar buram seukuran kartu pos ke dinding. Sebuah ide gila, sebuah percikan pemberontakan, mulai terbentuk di benak Pak Bejo yang biasanya tertib.
+
+Malam itu, didorong oleh kombinasi putus asa dan dosis kafein yang tidak disarankan untuk usianya, Pak Bejo memutuskan untuk melakukan tindakan subversif. Ia akan 'meng-upgrade' foto Bupati Sastro. Dengan tangan gemetar, ia memasang proyektor "Sorot Jaya" di atas lemari buku, mengarahkannya tepat ke wajah sang Bupati yang tersenyum kaku di dalam bingkai. Ia memasukkan satu-satunya kaset video yang ia temukan bersama proyektor itu – sebuah kaset Betamax tua berlabel "Hajatan Desa Sukamaju 1987".
+
+Ia menekan tombol 'play'. Cahaya redup keluar dari lensa proyektor, membentuk sebuah persegi di atas foto Bupati. Dan kemudian, gambar muncul. Bukan sinetron. Bukan acara kuis. Melainkan rekaman video buram berwarna sepia. Di layar darurat itu, tampak seorang pemuda kurus dengan rambut gondrong dan kemeja bunga-bunga yang terlalu ketat, sedang menyanyikan lagu dangdut dengan suara yang membuat kucing-kucing di radius satu kilometer melolong pilu. Pemuda itu bergoyang dengan antusiasme yang mengkhawatirkan, sebuah goyangan yang tampaknya merupakan perpaduan antara kejang-kejang dan upaya meniru gerakan mesin cuci rusak. Pemuda itu... tidak salah lagi... adalah Bupati Sastro Digdoyo di masa mudanya yang penuh semangat (dan kekurangan bakat musik).
+
+## Momen Kebenaran yang Bergoyang
+
+Tepat pada saat Bupati Sastro versi muda di layar sedang mencapai klimaks goyangannya yang paling energetik, pintu depan rumah Pak Bejo diketuk dengan keras. Dengan panik, Pak Bejo mencoba mematikan proyektor, tetapi tombolnya macet – sebuah fitur klasik teknologi 80-an. Pintu terbuka, dan masuklah Ajudan Pribadi Bupati, seorang pria kaku bernama Slamet yang wajahnya selalu tampak seperti baru saja menelan penggaris. Ia datang untuk inspeksi mendadak "Program Tatap Wajah Teladan".
+
+Slamet berhenti di ambang pintu, matanya terpaku pada pemandangan di depannya: foto resmi Bupati Sastro yang agung, namun di atas wajahnya yang tersenyum kaku, terpampang proyeksi video buram sang Bupati versi muda yang sedang bergoyang dangdut dengan ekspresi ekstasi yang membingungkan. Keheningan yang canggung menyelimuti ruangan, hanya dipecah oleh suara serak Bupati Sastro dari kaset Betamax yang menyanyikan lirik tentang cinta dan kehilangan dompet.
+
+Slamet membuka mulut, menutupnya lagi. Otaknya yang biasanya terstruktur rapi seperti lemari arsip, kini mengalami korsleting hebat. Di satu sisi, ada pelanggaran jelas: Pak Bejo menggunakan perangkat proyeksi ilegal. Di sisi lain, konten yang diproyeksikan adalah... atasannya sendiri. Melaporkan ini bisa dianggap sebagai tindakan tidak loyal. Tidak melaporkannya berarti membiarkan citra Bupati tercoreng oleh goyangan masa lalunya.
+
+## Epilog: Kembalinya Kotak Ajaib
+
+Keesokan harinya, sebuah dekrit mendadak dikeluarkan oleh Kantor Bupati. Kebijakan "Program Tatap Wajah Teladan" dicabut dengan segera, digantikan oleh program baru yang lebih ambigu: "Gerakan Menghayati Nilai-Nilai Luhur Melalui Media Pilihan Warga". Terjemahan bebasnya: televisi boleh kembali. Alasan resmi pencabutan kebijakan lama adalah untuk "memberikan fleksibilitas interpretasi artistik," sebuah frasa birokratis yang indah untuk mengatakan "Bupati tidak ingin video dangdutnya viral".
+
+Pak Bejo, tanpa sengaja, telah menjadi pahlawan pembebasan visual Klatenlor. Malam itu, ia kembali duduk di depan televisi tabungnya yang setia, menonton acara kuis favoritnya dengan senyum puas. Namun, sesekali, matanya melirik ke dinding kosong tempat foto Bupati Sastro pernah tergantung. Ia belajar sesuatu yang penting: bahwa kadang-kadang, cara terbaik untuk menghargai hiburan sederhana adalah dengan dipaksa menatap foto pejabat selama beberapa bulan. Dan bahwa setiap pemimpin, betapapun kakunya mereka sekarang, mungkin memiliki masa lalu yang penuh goyangan dangdut memalukan yang tersimpan di suatu kaset Betamax tua.
+
+---
+
+**Illustration:** "A humorous scene in a dimly lit Indonesian living room. An old, boxy projector sits precariously atop a bookshelf, projecting a blurry, sepia-toned video of a young man with wild hair and a loud shirt dancing awkwardly (implied dangdut moves). The projection is aimed directly onto a large, formal portrait of a stern-looking, older official (the same man, clearly) hanging on the wall. A stiff-looking aide in uniform stands frozen in the doorway, mouth agape, utterly bewildered by the sight. The old man resident (Pak Bejo) is trying desperately and failing to switch off the ancient projector."

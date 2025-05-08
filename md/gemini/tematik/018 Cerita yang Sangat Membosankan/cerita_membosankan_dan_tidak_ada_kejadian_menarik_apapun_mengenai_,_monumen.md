@@ -1,0 +1,41 @@
+# Tugu Peringatan Ketidakacuhan Universal
+
+## Sebuah Ode untuk Ketiadaan
+
+Di jantung kota—yang terkenal bukan karena sejarahnya yang gemilang atau arsitekturnya yang memukau, melainkan karena efisiensi sistem drainasenya yang medioker—berdirilah sebuah monumen. Bukan sembarang monumen, tentu saja. Ini adalah Monumen Peringatan Ketiadaan Peristiwa Signifikan Selama Rentang Waktu Tertentu, atau yang oleh penduduk setempat (yang jumlahnya bisa dihitung dengan jari satu tangan dan mungkin beberapa jari kaki jika sedang senggang) disebut sebagai "Batu Besar Itu".
+
+Secara fisik, monumen ini adalah sebuah pencapaian dalam seni minimalisme yang tidak disengaja. Bayangkan sebuah balok beton persegi panjang, berwarna abu-abu seperti langit di hari paling muram atau kaus kaki yang sudah terlalu sering dicuci. Tingginya mungkin sekitar tiga meter, cukup untuk membuat orang dewasa merasa sedikit kerdil, tapi tidak cukup tinggi untuk benar-benar menginspirasi kekaguman atau vertigo. Tidak ada ukiran, tidak ada relief pahlawan berkuda, tidak ada kutipan inspiratif yang dipahat dengan megah. Hanya ada satu plakat logam kecil di dasarnya, yang tulisannya sudah nyaris pudar dimakan cuaca dan ketidakpedulian. Jika Anda menyipitkan mata dan mendekat dengan sudut yang tepat saat matahari bersinar (sebuah peristiwa yang, di kota ini, juga tidak bisa dibilang sering terjadi), Anda mungkin bisa membaca samar-samar: "Untuk Mengingat... Sesuatu. Mungkin."
+
+Monumen ini berdiri dengan canggung di tengah sebuah taman kecil yang tampaknya didesain oleh komite yang tidak pernah saling bicara. Ada bangku taman yang menghadap ke arah yang salah, petak bunga yang ditanami rumput liar secara eksklusif, dan tempat sampah yang selalu penuh justru di hari ketika petugas kebersihan libur. Sungguh sebuah latar yang sempurna untuk sebuah monumen yang merayakan ketiadaan.
+
+## Mengapa Burung Merpati Memilih Pohon Lain
+
+Orang-orang kadang-kadang datang ke taman ini. Bukan untuk melihat monumen, tentu saja. Mereka datang untuk makan siang bekal dengan tergesa-gesa, untuk menghindari pertemuan canggung di kantor, atau sekadar mencari tempat untuk duduk dan merenungkan keputusan hidup yang meragukan. Beberapa turis yang malang, yang mungkin salah membaca peta atau mengikuti saran dari blog perjalanan yang ditulis oleh AI yang sedang error, kadang-kadang berhenti di depan Batu Besar Itu.
+
+Ritualnya selalu sama. Mereka akan mendekat, membaca (atau mencoba membaca) plakat pudar itu, mengangkat alis sedikit, lalu mengeluarkan ponsel. Satu foto cepat, mungkin selfie dengan ekspresi yang berusaha keras tampak tertarik, lalu mereka akan bergegas pergi, seolah takut kebosanan monumen itu menular.
+
+Saya pernah menghabiskan sore yang sangat tidak produktif mengamati interaksi ini. Ada satu keluarga yang berdebat apakah monumen itu seni modern atau hanya sisa konstruksi yang lupa dibersihkan. Ada sepasang kekasih yang bertengkar pelan di kakinya, mungkin karena salah satu dari mereka menganggap kencan di depan monumen ini adalah ide yang romantis. Yang paling menarik (dan 'menarik' di sini digunakan dalam konteks yang sangat relatif) adalah pengamatan saya terhadap fauna lokal. Burung-burung dara, makhluk yang biasanya tidak pilih-pilih tempat hinggap, secara konsisten menghindari puncak monumen ini. Saya punya beberapa teori: mungkin sudut kemiringannya tidak ergonomis untuk cakar mereka, mungkin energi metafisik kebosanannya terlalu kuat, atau mungkin mereka hanya punya selera yang lebih baik. Pohon Ginkgo Biloba di seberang jalan, dengan daun-daunnya yang anggun dan potensi menjatuhkan buah berbau busuk, jelas menawarkan daya tarik yang lebih kompleks.
+
+Di salah satu sisi monumen, ada noda gelap yang misterius. Selama berminggu-minggu, saya membangun teori konspirasi rumit tentang asal-usulnya. Apakah itu sisa ritual kuno yang terlupakan? Tanda dari pendaratan alien yang sangat tidak spektakuler? Ternyata, menurut Pak Bejo, penjaga taman yang filosofis (dalam artian dia sering bicara sendiri tentang makna pupuk kompos), itu hanyalah bekas tumpahan kopi dari seorang pegawai kantor yang tersandung tahun lalu. Sebuah misteri yang berakhir antiklimaks, sangat sesuai dengan karakter monumen ini.
+
+## Insiden Non-Insiden di Kaki Tugu
+
+Anda mungkin berpikir, dengan objek semembosankan ini, pasti ada upaya untuk membuatnya sedikit lebih... ada. Dan Anda benar. Pernah ada rapat dewan kota yang secara khusus membahas "Optimalisasi Daya Tarik Estetika dan Naratif Monumen Peringatan Ketiadaan Peristiwa Signifikan". Setelah berjam-jam perdebatan sengit tentang font plakat baru dan kemungkinan menambahkan lampu sorot (yang kemudian dibatalkan karena anggaran terbatas dan kekhawatiran akan menarik ngengat), keputusan akhirnya adalah: mengecat ulang monumen itu. Dengan warna abu-abu yang sama persis. Sebuah kemenangan birokrasi atas akal sehat.
+
+Pernah juga seorang anak kecil, didorong oleh kebosanan murni dan kelebihan gula, mencoba memanjat monumen itu. Dia berhasil mencapai ketinggian sekitar setengah meter sebelum menyadari bahwa permukaan betonnya tidak menawarkan pegangan apa pun dan, yang lebih penting, tidak ada kepuasan sama sekali dalam menaklukkannya. Dia turun kembali dengan ekspresi kecewa yang mendalam, seolah baru saja menyadari sifat monoton dari alam semesta. Itu mungkin adalah peristiwa paling dramatis yang pernah terjadi di sekitar monumen ini, dan itu pun berakhir dengan sangat datar.
+
+## Upaya Heroik Menuju Kejemuan yang Lebih Seru
+
+Suatu ketika, seorang seniman konseptual lokal yang flamboyan (rambut ungu, kacamata tanpa lensa) memutuskan bahwa monumen ini adalah kanvas sempurna untuk pernyataannya tentang kekosongan urban. Dia meletakkan sebuah kursi lipat merah terang tepat di depan monumen, menghadap ke arahnya, dan menamainya instalasi seni "Dialog Hening dengan Ketiadaan". Selama seminggu, kursi itu berdiri di sana. Orang-orang melewatinya. Beberapa mengira itu sampah. Yang lain bertanya-tanya apakah ada acara menunggu gratis. Tidak ada dialog, hening, maupun ketiadaan yang terasa berbeda. Akhirnya, kursi itu hilang, kemungkinan besar diambil oleh seseorang yang memang butuh kursi. Sang seniman menyatakan instalasinya "selesai secara organik".
+
+Adapula seorang pemandu wisata baru yang sangat antusias, namanya Budi (nama yang sungguh mencerminkan semangat rata-rata). Budi mencoba memasukkan monumen ini ke dalam tur jalankakinya. Dia akan berdiri di depannya, berdehem, dan memulai narasinya dengan penuh semangat, "Dan di sinilah, Bapak-bapak, Ibu-ibu, berdiri tegak... sebuah monumen! Dibangun pada tahun... yah, sekitar waktu itu... oleh... seseorang... untuk memperingati... yah, Anda lihat sendiri plakatnya." Biasanya pada titik ini, para turis sudah mulai memeriksa ponsel mereka atau mengagumi pola paving blok di bawah kaki mereka. Upaya Budi yang heroik untuk menyuntikkan drama ke dalam narasi kebosanan selalu gagal dengan indah.
+
+## Kesimpulan yang Datar, Seperti Monumennya
+
+Jadi, apa gunanya Batu Besar Itu? Apakah ia simbol dari ketidakpedulian modern? Kritik terhadap obsesi kita pada peringatan? Atau hanya seonggok beton yang seseorang lupa pindahkan? Mungkin semuanya, atau mungkin tidak sama sekali.
+
+Yang pasti, monumen ini berdiri di sana, hari demi hari, dalam keagungan ketiadaannya. Ia tidak meminta perhatian, tidak menawarkan inspirasi, tidak menyimpan rahasia kelam. Ia hanya ada, membosankan, abu-abu, dan sedikit miring. Dan dalam dunia yang sering kali terlalu bising, terlalu penuh peristiwa, terlalu menuntut untuk diperhatikan, mungkin ada semacam kedamaian aneh dalam sesuatu yang begitu gigih dalam ketidakmenarikannya. Atau mungkin saya hanya terlalu banyak menghabiskan waktu di taman ini dan perlu mencari hobi baru. Mungkin merajut. Atau mengamati cat mengering. Kedengarannya lebih seru.
+
+---
+
+**Illustration:** "A comically boring grey rectangular monument standing slightly tilted in a poorly maintained park. Pigeons are actively avoiding landing on it, preferring a nearby trash can overflowing with mundane garbage. A single tourist is taking a selfie with the monument, forcing a painfully uninterested smile. The plaque on the monument is smudged and unreadable. The overall atmosphere is one of profound, almost aggressively dull apathy, rendered in a whimsical, slightly absurd cartoon style."

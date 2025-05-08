@@ -1,0 +1,41 @@
+# Mesin Sortir Kaus Kaki Bertenaga Umbi Langka
+
+## Sebuah Pengantar yang Sama Sekali Tidak Perlu
+
+Dunia ini dipenuhi masalah-masalah mendesak: kelaparan global, perubahan iklim, pertanyaan abadi mengapa selalu kaus kaki kiri yang menghilang di mesin cuci. Namun, bagi Bartholomew "Barty" Bumble, seorang pria yang definisinya tentang "inovasi" sering kali melibatkan penggunaan lem tembak dalam jumlah yang mengkhawatirkan dan interpretasi hukum fisika yang sangat liberal, masalah terbesar umat manusia adalah ketidakefisienan penyortiran kaus kaki pasca-cuci. Di sinilah, di dalam gudang kebunnya yang lebih mirip museum kegagalan mekanis daripada bengkel, sebuah revolusi sedang digodok. Sebuah revolusi yang berbau tanah lembap dan, yah, sedikit ambisius.
+
+"Lihatlah!" Barty mengumumkan kepada seekor laba-laba yang tampak bosan di sudut langit-langit, satu-satunya penonton tetapnya. "Prototipe AromaSort 5000! Ini akan mengubah segalanya!" Di atas meja kerjanya yang reyot tergeletak sebuah konstruksi yang membingungkan, terdiri dari bagian-bagian sepeda bekas, corong gramofon tua, beberapa kaleng biskuit kosong, dan, sebagai jantung penggeraknya, sesuatu yang tampak seperti bongkahan tanah keriput yang sangat mahal: sebuah jamur truffle hitam asli Perigord. "Kuncinya," Barty berbisik konspiratif kepada laba-laba itu, "adalah memanfaatkan tanda tangan olfaktori unik truffle untuk menciptakan medan kuantum penyortir!" Laba-laba itu tidak bergerak, mungkin sedang merenungkan kerumitan jaringnya atau sekadar tertidur.
+
+## Perburuan Komponen Esensial dan Sedikit Keju
+
+Merakit AromaSort 5000 bukanlah tugas yang bisa dianggap enteng, terutama karena sebagian besar komponennya tidak tersedia di toko perkakas standar—atau toko mana pun, dalam hal ini. Truffle itu sendiri, misalnya, diperoleh melalui sistem barter yang rumit melibatkan tiga cangkir teh antik dengan motif bunga yang sedikit pudar, janji samar untuk menjaga siput pemenang penghargaan milik tetangga selama akhir pekan (sebuah tugas yang berakhir dengan bencana kecil melibatkan selada dan pelarian siput yang tak terduga), dan sejumlah uang tunai yang Barty lebih suka tidak pikirkan.
+
+Komponen krusial lainnya termasuk: pompa sepeda model lama (untuk "mengatur tekanan aroma"), tepatnya tujuh belas penjepit kertas merek 'StapleMate Ultra-Grip' (merek lain, menurut Barty, memiliki "resonansi feromagnetik yang salah"), corong gramofon (sebagai "emitor gelombang sonik-olfaktori"), dan sebuah dinamo engkol tangan yang dirakit dari kaleng biskuit bekas dan motor mainan yang dibongkar. Ada juga sepotong keju Gorgonzola yang tergeletak di sudut meja kerja. Barty bersikeras itu adalah bagian integral dari "matriks penyeimbang bio-organik," meskipun kecurigaan kuat menyatakan bahwa itu hanyalah sisa makan siangnya yang terlupakan. Keju itu memancarkan aroma yang bersaing sengit dengan truffle, menciptakan apa yang Barty sebut sebagai "simfoni bau yang kompleks dan perlu."
+
+## Merangkai Keajaiban dengan Lem dan Harapan
+
+Proses perakitan, seperti yang dijelaskan dalam catatan Barty yang ditulis tangan dengan krayon di belakang amplop bekas, adalah sebuah mahakarya kekacauan terorganisir. "Pertama," tulisnya, "pusatkan truffle di dalam 'Ruang Resonansi Aroma Utama'—alias, kaleng biskuit yang paling tidak penyok. Pastikan menghadap utara magnetis, atau setidaknya ke arah pintu gudang." Langkah selanjutnya melibatkan penyambungan pompa sepeda ke kaleng melalui selang karet yang bocor, yang ditambal dengan plester perekat bergambar kartun.
+
+Corong gramofon diposisikan di ujung lain konstruksi, diarahkan ke tumpukan kaus kaki kotor yang menunggu untuk disortir. "Ini penting," Barty menjelaskan dalam narasinya sendiri yang bergumam, "untuk menyelaraskan frekuensi alfa truffle dengan medan energi kuantum inheren dari serat katun." Bagaimana tepatnya ini dicapai melibatkan putaran engkol dinamo kaleng biskuit dengan kecepatan yang sangat spesifik (antara "agak cepat" dan "terlalu cepat hingga engkolnya lepas") sambil menyenandungkan lagu tema serial TV fiksi ilmiah tahun 70-an. Tujuh belas penjepit kertas itu, tampaknya, berfungsi sebagai "konduktor sub-eterik" yang harus dijepitkan secara strategis di sepanjang selang karet, meskipun posisi persisnya tampaknya berubah setiap kali Barty melihatnya.
+
+Keju Gorgonzola? Itu diletakkan dengan hati-hati di atas pompa sepeda. "Untuk stabilitas," Barty mengklaim dengan yakin.
+
+## Ketika Aroma Bertemu Katastrofi Tekstil
+
+Akhirnya, saat yang ditunggu-tunggu tiba. Dengan penuh hormat, Barty mengambil segenggam kaus kaki—campuran warna, ukuran, dan tingkat kekakuan yang meragukan—dan memasukkannya ke dalam lubang penerima (yang mencurigakan mirip mulut kaleng biskuit kedua). Ia menarik napas dalam-dalam, memutar engkol dinamo dengan semangat seorang konduktor orkestra yang sedikit gila, dan mulai memompa pompa sepeda dengan ritme yang tidak menentu.
+
+AromaSort 5000 mulai bergetar. Awalnya pelan, lalu semakin kencang. Corong gramofon mengeluarkan suara dengungan rendah yang tidak menyenangkan. Truffle di dalam kalengnya tampak berdenyut sedikit (meskipun itu mungkin hanya efek getaran meja). Gudang itu dipenuhi campuran aroma tanah yang kaya dari truffle, bau tajam dari Gorgonzola, dan bau samar keputusasaan yang selalu ada di sekitar proyek Barty.
+
+Kemudian, terjadilah. Bukan penyortiran kaus kaki yang rapi menjadi pasangan-pasangan serasi. Sebaliknya, mesin itu mengeluarkan kepulan asap berwarna abu-abu beraroma jamur, diikuti oleh suara 'plok' yang keras. Satu kaus kaki berwarna hijau neon melesat keluar dari corong gramofon seperti proyektil, membentur dinding seberang gudang dengan kekuatan yang mengejutkan, dan jatuh terkulai ke lantai. Mesin itu kemudian terbatuk sekali lagi, mengeluarkan beberapa penjepit kertas, dan terdiam, kecuali suara mendesis samar dari selang karet yang bocor.
+
+Barty menatap mahakaryanya yang sekarang berasap. Laba-laba di sudut tampak mengangkat satu kakinya, seolah memberi hormat atas bencana itu. Setelah hening sejenak, Barty bertepuk tangan perlahan. "Luar biasa!" serunya. "Fase pertama berhasil! Jelas sekali mesin ini mampu mengidentifikasi dan... ehm... mengekstrak kaus kaki dengan potensi kinetik tertinggi. Hanya perlu sedikit kalibrasi ulang pada vektor peluncuran." Ia mengambil kaus kaki hijau yang malang itu. "Lihat? Terisolasi dengan sempurna. Ini adalah penyortiran kuantum, bukan sekadar mencocokkan warna!"
+
+## Refleksi Pasca-Ledakan dan Rencana Masa Depan
+
+Membersihkan kekacauan—yang sebagian besar melibatkan menyeka jelaga beraroma truffle dari perkakasnya dan mencoba memasang kembali engkol dinamo—Barty merenungkan "kesuksesan" proyeknya. "Mungkin," ia bermonolog kepada keju Gorgonzola (yang sekarang sedikit meleleh karena panas mesin), "truffle ini berasal dari musim panen yang sedikit kurang optimal untuk aplikasi penyortiran kaus kaki berkecepatan tinggi. Mungkin memerlukan truffle dengan latar belakang geologis yang berbeda."
+
+Ia mengabaikan fakta bahwa kaus kaki lainnya tetap tidak tersortir, teronggok menyedihkan di dekat mesin yang sekarang diam. AromaSort 5000, menurut penilaian ahlinya, adalah sebuah terobosan. Sedikit penyesuaian di sana-sini, mungkin penambahan komponen dari pemanggang roti tua yang ditemukannya di tempat sampah, dan versi 5.1 akan siap mengguncang dunia (atau setidaknya, gudangnya). Rencana berikutnya sudah terbentuk di benaknya: sebuah perangkat yang dapat memprediksi cuaca menggunakan pola kelembapan pada roti panggang. Itu pasti akan berhasil. Kali ini pasti.
+
+---
+
+**Illustration:** "A cluttered garden shed interior. In the center, a bizarre contraption made of bicycle parts, tin cans, a gramophone horn, and duct tape sputters mushroom-scented smoke. A single, expensive-looking black truffle sits precariously in a tin can chamber. A lone green sock is stuck to the opposite wall, having clearly been launched from the machine. A man in slightly singed overalls (Barty Bumble) beams proudly at the smoking mess, holding a bent paperclip. A wedge of pungent Gorgonzola cheese sits melting slightly on part of the machine. A bored-looking spider watches from a web in the corner. The overall mood is chaotic, absurdly technical, and hilariously failed."

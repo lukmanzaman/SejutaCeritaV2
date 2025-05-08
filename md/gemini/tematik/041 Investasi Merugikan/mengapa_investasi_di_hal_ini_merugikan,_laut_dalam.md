@@ -1,0 +1,37 @@
+# Manual Menyelam Menuju Kebangkrutan Finansial
+
+### Bab Satu: Di Mana Sebuah Brosur Mengilap Menjanjikan Kebahagiaan dari Lumpur
+
+Reginald Pumble bukanlah tipe pria yang Anda harapkan akan menjadi pionir dalam eksplorasi samudra terdalam. Kegiatannya sehari-hari lebih sering melibatkan pergulatan sengit dengan mesin pembuat kopi kantor yang temperamental dan upaya putus asa untuk memahami mengapa dasi kupu-kupunya selalu miring ke kiri, seolah-olah memiliki pendapat politiknya sendiri. Namun, suatu Selasa pagi yang lembap, sebuah brosur berwarna biru kehijauan yang mencurigakan mendarat di mejanya dengan bunyi 'plop' yang penuh arti. Brosur itu berasal dari entitas yang menyebut dirinya "Abyssal Assets Accumulators (AAA)", sebuah nama yang terdengar seperti gabungan antara klub penyelam amatir dan lembaga pemeringkat kredit yang terlalu optimis.
+
+Brosur itu, yang dicetak di atas kertas yang terasa seperti kulit ikan pari yang dilembabkan, menjanjikan sesuatu yang luar biasa: investasi dalam ekstraksi "Sedimen Euforia". Menurut teks yang ditulis dengan font yang tampak bergetar karena kegembiraan (atau mungkin karena mesin cetaknya rusak), sedimen langka yang hanya ditemukan di Palung Mariana bagian paling tidak nyaman ini, memiliki kemampuan ajaib untuk menginduksi perasaan bahagia murni, setara dengan menemukan kaus kaki yang hilang selama setahun atau berhasil merakit perabot IKEA tanpa sisa satu baut pun. Reginald, yang kebahagiaan terbesarnya minggu itu adalah menemukan bahwa roti lapisnya tidak basi, langsung terpikat. Ini, pikirnya, adalah tiketnya keluar dari dunia dasi miring dan kopi pahit.
+
+### Bab Dua: Pertemuan dengan Seorang Visioner (dan Kapal Selam Bertenaga Hamster)
+
+Didorong oleh visi sedimen ajaib dan kemungkinan membeli dasi kupu-kupu yang lebih kooperatif, Reginald menghadiri seminar investasi AAA yang diadakan di ruang serbaguna sebuah hotel yang tampaknya terakhir direnovasi pada zaman ketika warna oranye alpukat dianggap sebagai puncak kecanggihan desain interior. Pembicaranya adalah Archibald Chumley, CEO dan Pendiri AAA, seorang pria dengan kumis yang begitu lebat hingga tampak seperti tupai yang sedang tidur siang di wajahnya, dan antusiasme yang bisa membuat minuman berkarbonasi terasa datar.
+
+Archibald, dengan bantuan proyektor slide yang mengeluarkan bunyi mengerang seperti paus terdampar setiap kali berganti gambar, memaparkan visinya. "Laut dalam," ia menggelegar, menunjuk gambar buram yang mungkin adalah gurita atau tumpukan ban bekas, "adalah El Dorado berikutnya! Dan Sedimen Euforia adalah emasnya! Emas yang membuat Anda... merasa emas!"
+
+Ia kemudian menjelaskan teknologi revolusioner mereka: armada kapal selam mini bernama "DeepDippers", yang, menurut diagram yang sangat disederhanakan, ditenagai oleh "reaktor bio-organik mini". Reginald kemudian mengetahui bahwa "reaktor bio-organik mini" adalah istilah korporat yang sangat berbunga-bunga untuk serangkaian roda hamster yang sangat besar, diawaki oleh hamster hasil rekayasa genetika yang diberi makan wortel berenergi tinggi. "Ramah lingkungan!" seru Archibald. "Dan hamster-hamster ini sangat termotivasi!" (Motivasi mereka, rupanya, adalah wortel raksasa yang digantung tepat di luar jangkauan). Keraguan kecil mulai muncul di benak Reginald, seperti gelembung udara di pipa ledeng tua, tetapi Archibald dengan cepat menepisnya dengan janji keuntungan astronomis dan grafik batang yang melesat ke atas seperti roket yang sangat bersemangat.
+
+### Bab Tiga: Realitas yang Agak Basah dan Berbau Amis
+
+Sebagai bagian dari "paket investor premium" (yang menghabiskan sebagian besar tabungan pensiun Reginald dan koleksi perangko langka bergambar burung dodo), ia diundang untuk menyaksikan operasi penambangan melalui "tautan video langsung definisi ultra-tinggi". Gambar yang muncul di layar besar di markas AAA (yang mencurigakan mirip garasi yang dicat ulang) memang definisi tinggi, tetapi juga sangat... biru. Dan gelap. Sesekali, sesuatu yang tampak seperti ikan dengan lampu senter di kepalanya melintas, diikuti oleh lengan robotik DeepDipper yang bergerak dengan kecepatan glasial, mencoba menyendok segumpal lumpur.
+
+"Lihat efisiensinya!" seru Archibald, menunjuk ke layar di mana lengan robot baru saja menjatuhkan gumpalan lumpur yang susah payah diambilnya. "Kita hampir... hampir mendapatkannya!" Tiba-tiba, seekor gurita raksasa dengan ekspresi bosan muncul di layar, merebut sendok robotik itu, dan menggunakannya untuk menggaruk tentakelnya. "Ah, Greg," kata Archibald dengan nada datar. "Dia... bagian dari tim kontrol kualitas lokal. Sangat teliti." Reginald mulai merasa bahwa mungkin ada beberapa detail kecil yang diabaikan dalam brosur mengilap itu.
+
+### Bab Empat: Dividen yang Tertunda dan Gurita Birokrat
+
+Bulan-bulan berlalu. Janji dividen pertama dari penjualan Sedimen Euforia terus tertunda. Alasan Archibald bervariasi dari "masalah pasang surut yang tidak terduga" hingga "hamster sedang mogok kerja menuntut kondisi roda yang lebih baik" dan "Greg si gurita menuntut formulir persetujuan lingkungan rangkap tiga sebelum mengizinkan penambangan lebih lanjut". Reginald juga mulai menerima email aneh dari AAA, seperti pembaruan tentang "kemajuan signifikan dalam negosiasi hak penambangan dengan Konfederasi Kepiting Pertapa Palung Mariana" dan permintaan dana tambahan untuk "pelumas tentakel anti-karat untuk Greg".
+
+Kecurigaan Reginald mencapai puncaknya ketika ia membaca artikel berita kecil tentang penangkapan seorang pria yang cocok dengan deskripsi Archibald Chumley karena mencoba menjual lumpur taman biasa yang dicampur glitter kepada seorang kolektor mineral kaya raya, mengklaimnya sebagai "Debu Bintang Terkompresi".
+
+### Bab Lima: Epilog Lumpur dan Pelajaran yang Mahal
+
+Reginald akhirnya menerima paket terakhir dari AAA. Bukan cek dividen, melainkan sebuah stoples kecil berisi lumpur berwarna cokelat kusam dengan beberapa bintik berkilauan. Ada catatan tulisan tangan yang tergesa-gesa dari Archibald: "Ini dia Sedimen Euforia batch pertama! Sedikit kurang poten dari yang diharapkan, mungkin perlu dihirup lebih dalam. Maaf harus pergi, ada urusan mendesak di negara tanpa perjanjian ekstradisi. Salam hangat, Arch."
+
+Reginald menatap stoples lumpur itu. Ia tidak merasa euforia. Ia merasa seperti seseorang yang baru saja mencoba berinvestasi di jembatan Brooklyn versi bawah laut. Ia menghela napas panjang, mengambil dasi kupu-kupunya yang masih miring, dan mulai mencari lowongan pekerjaan. Mungkin ada peluang di industri kopi, setidaknya ia sudah familiar dengan mesin yang temperamental. Laut dalam, ia menyimpulkan, mungkin memang penuh keajaiban, tetapi dompetnya jelas lebih aman di daratan yang kering dan membosankan. Dan mungkin, hanya mungkin, kebahagiaan sejati bukanlah berasal dari sedimen langka, tetapi dari kemampuan untuk menertawakan kebodohan diri sendiri saat memegang stoples lumpur berglitter. Atau setidaknya, itulah yang ia coba yakinkan pada dirinya sendiri.
+
+---
+
+**Illustration:** "A slightly panicked man, Reginald Pumble, wearing a crooked bow tie inside a tiny, cramped, leaking mini-submarine. He's holding a jar of muddy glitter. Outside the porthole, a giant octopus wearing a small bowler hat is tapping insistently on the glass with one tentacle, holding a clipboard with forms in another. The background is dark blue deep-sea water with bizarre, bioluminescent fish swimming by. The overall style should be whimsical and absurdly detailed cartoon."

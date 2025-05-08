@@ -1,0 +1,41 @@
+# Zaman Gigi Tumpul
+
+## Keruntuhan yang Agak Kikuk
+
+Peradaban Megapolitanus Prime, yang pernah begitu bangga dengan Menara Aspirasi Setinggi Langitnya (yang sebenarnya hanya setinggi rata-rata pohon kelapa dewasa, tapi namanya terdengar lebih megah) dan sistem transportasi tabung pneumatik super cepatnya (yang lebih sering melontarkan penumpangnya ke taman kota terdekat daripada ke tujuan), kini tampak seperti sisa pesta ulang tahun yang sangat buruk. Gedung-gedung tinggi yang dulu berkilauan kini lebih mirip tusuk sate raksasa yang ditinggalkan terlalu lama di panggangan, miring dengan sudut yang mengkhawatirkan. Jalanan lebar yang dirancang untuk mobil terbang otonom kini dikuasai oleh gerombolan kambing yang sangat teritorial dan pedagang kaki lima yang menjual "obat mujarab penumbuh optimisme" (yang komposisinya mencurigakan mirip air gula).
+
+Penyebab keruntuhan besar-besaran ini menjadi topik perdebatan sengit di kedai-kedai kopi yang kini menggunakan tungku kayu bakar dan cangkir dari batok kelapa. Teori-teori berkisar dari yang masuk akal (kegagalan sistematis infrastruktur akibat pemeliharaan yang buruk) hingga yang spektakuler (serangan alien tak kasat mata yang alergi terhadap logam krom) dan yang benar-benar membosankan (inflasi hiperbolik yang disebabkan oleh kebijakan moneter yang terlalu antusias terhadap pencetakan uang bergambar hamster).
+
+Namun, di tengah hiruk-pikuk spekulasi ini, muncullah Barnaby Bumble, seorang pria yang deskripsi pekerjaannya paling akurat adalah "pengamat hal-hal yang biasanya diabaikan". Barnaby, dengan kacamatanya yang selalu melorot dan jaket tweed yang tampaknya memiliki zona waktu sendiri, punya teori lain. Teori yang begitu sederhana, begitu... biasa, sehingga semua orang menganggapnya gila. "Ini semua salah gergaji," katanya pada siapa saja yang mau (atau tidak mau) mendengarkan, sambil menunjuk tumpukan puing yang dulunya adalah balai kota.
+
+## Pencarian Kebenaran di Tumpukan Serbuk Kayu
+
+Tentu saja, tidak ada yang percaya pada Barnaby. Profesor Agni Perdana, Kepala Departemen Studi Keruntuhan Spektakuler di Universitas Reruntuhan Setempat (sebelumnya Universitas Teknologi Unggul), sering menggunakan teori Barnaby sebagai contoh "pemikiran reduksionis yang menggelikan" dalam kuliah-kuliahnya yang kini diadakan di bawah tenda bocor. "Saudara Bumble," kata Profesor Perdana dengan nada merendahkan yang dipoles sempurna selama bertahun-tahun di dunia akademis, "Menyalahkan alat pertukangan sederhana atas keruntuhan sosio-teknologi kompleks adalah seperti menyalahkan sendok karena Anda kelebihan berat badan."
+
+Tapi Barnaby tidak tergoyahkan. Dia menghabiskan hari-harinya menggali arsip-arsip yang lembab (dan sering kali dihuni oleh keluarga tikus yang sangat terorganisir), mencari bukti. Dia menemukan catatan pengiriman dalam jumlah absurd untuk satu model gergaji tertentu – "Gergaji Serbaguna Ultrasonik 'Potong Segalanya' Mark VII" – yang mendominasi pasar sekitar lima puluh tahun sebelum keruntuhan dimulai. Dia juga menemukan laporan-laporan aneh tentang bangunan yang tiba-tiba "mengendur", jembatan yang "kehilangan kekuatannya", dan keluhan massal tentang "sekrup yang terus-menerus lepas sendiri".
+
+Sementara itu, Brenda, mantan insinyur kepala proyek Jembatan Gantung Anti-Gravitasi (yang ironisnya runtuh pertama kali), kini menjadi pengrajin sendok kayu yang sangat diminati. "Dulu aku membangun struktur yang menentang fisika," katanya datar kepada Barnaby sambil mengamplas gagang sendok dengan hati-hati. "Sekarang, aku memastikan sendok ini tidak akan menusuk gusi orang. Prioritas berubah. Tapi ya, aku ingat gergaji itu. Semua orang memilikinya. Berisik sekali, getarannya bisa membuat gigimu rontok."
+
+Profesor Perdana, tentu saja, punya penjelasan lain untuk fenomena "pengenduran struktural". "Itu jelas akibat fluktuasi medan magnet bumi yang tidak terduga, dikombinasikan dengan kelelahan material kronis dan, kemungkinan besar, efek psikologis massa yang menyebabkan persepsi kolektif tentang ketidakstabilan," jelasnya dalam sebuah seminar darurat yang dihadiri tiga orang dan seekor ayam. Barnaby hanya mendengus.
+
+## Gigi Tajam Kebenaran yang Menyakitkan
+
+Titik baliknya datang ketika Barnaby berhasil menemukan satu-satunya cetak biru asli Gergaji 'Potong Segalanya' Mark VII yang masih utuh, terselip di dalam buku resep masakan vegan yang sangat tidak populer. Di bagian catatan kaki, ditulis dengan pensil dan hampir tidak terbaca, ada peringatan dari seorang insinyur junior yang jelas-jelas ketakutan: "Peringatan: Frekuensi resonansi ultrasonik prototipe Tipe-B tampaknya memiliki efek samping tak terduga pada ikatan molekuler longgar dalam radius 5 meter, terutama pada logam berbasis besi dan polimer perekat tertentu. Berpotensi menyebabkan 'pelonggaran struktural' jangka panjang. Disarankan peninjauan ulang sebelum produksi massal. PS: Tolong jangan pecat saya."
+
+Ternyata, perusahaan manufaktur yang ambisius itu, dalam upaya menciptakan gergaji "paling efisien di alam semesta", secara tidak sengaja merancang mesin yang tidak hanya memotong kayu, logam, dan plastik, tetapi juga secara perlahan tapi pasti melonggarkan setiap baut, mur, sekrup, paku keling, dan bahkan beberapa jenis lem super kuat di sekitarnya. Getaran ultrasonik frekuensi tingginya bekerja seperti jutaan kunci pas kecil tak terlihat yang tanpa henti mengendurkan segala sesuatu yang menyatukan peradaban. Efeknya kumulatif. Selama puluhan tahun, jutaan gergaji Mark VII berdengung di seluruh negeri, di rumah, pabrik, dan lokasi konstruksi, tanpa henti menggerogoti fondasi masyarakat dari dalam. Mereka benar-benar "memotong segalanya", termasuk kohesi struktural peradaban itu sendiri.
+
+Barnaby, dengan gemetar karena kegembiraan dan sedikit ketakutan akan diburu oleh lobi industri gergaji (yang mungkin kini hanya bersenjatakan kapak tumpul), mempresentasikan temuannya di alun-alun utama, berdiri di atas peti sabun bekas. Awalnya, kerumunan hanya mencibir. Profesor Perdana bahkan menyiapkan sanggahan ilmiah yang melibatkan lubang cacing mini dan teori dawai.
+
+Namun, tepat ketika Profesor Perdana hendak memulai argumennya, podium darurat tempatnya berdiri – yang disatukan dengan beberapa baut sisa dan banyak doa – tiba-tiba ambruk dengan suara 'krak-gedubrak' yang sangat tidak ilmiah. Profesor itu jatuh terduduk di tumpukan serbuk gergaji, kacamatanya pecah sebelah. Keheningan melanda kerumunan. Kemudian, seseorang di belakang berteriak, "Podiumnya pakai baut Mark VII!"
+
+Pandangan orang-orang beralih ke Barnaby, yang hanya bisa mengangkat bahu. Kebenaran yang absurd itu akhirnya meresap. Mereka tidak dihancurkan oleh perang nuklir, alien, atau ekonomi. Mereka dihancurkan oleh alat pertukangan yang terlalu efisien.
+
+## Membangun Kembali, Satu Sekrup Sekaligus (Dengan Kunci Pas Manual)
+
+Tidak ada perayaan kemenangan bagi Barnaby. Hanya penerimaan yang masam dan kolektif atas betapa konyolnya situasi mereka. Profesor Perdana, setelah dibantu berdiri, mengumumkan bahwa ia akan menulis makalah tentang "Dampak Tak Terduga Resonansi Ultrasonik pada Stabilitas Struktural Podium Kayu Pinus". Brenda hanya menggelengkan kepala dan kembali mengukir sendok. "Setidaknya kayu tidak punya baut," gumamnya.
+
+Peradaban Megapolitanus Prime kini menghadapi tugas monumental untuk membangun kembali. Kali ini, dengan penekanan kuat pada teknologi pengencang yang lebih andal, seperti pasak kayu, tali ijuk, dan mungkin lem super yang benar-benar super. Gergaji Mark VII dilarang keras, dan kepemilikannya dapat dihukum dengan kewajiban merakit perabotan IKEA tanpa instruksi. Zaman Gigi Tumpul telah berakhir, digantikan oleh Zaman Kunci Pas yang Melelahkan. Dan di suatu tempat, Barnaby Bumble mungkin sedang menyelidiki potensi bahaya tersembunyi dari peniti.
+
+---
+
+**Illustration:** "A comical scene depicting the collapse of civilization due to faulty chainsaws: A half-collapsed skyscraper leans precariously, goats graze on a highway overpass, and in the foreground, Professor Agni Perdana sits indignantly amidst the wreckage of his wooden podium, his glasses askew, while Barnaby Bumble shrugs sheepishly holding a dusty blueprint labeled 'Mark VII Chainsaw - Cuts Everything! (Literally)'. Brenda the spoon-carver is in the background, unimpressed, carving a spoon."

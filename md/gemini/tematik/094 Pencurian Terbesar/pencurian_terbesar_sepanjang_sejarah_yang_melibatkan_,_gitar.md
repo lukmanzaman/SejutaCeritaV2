@@ -1,0 +1,49 @@
+# Senar Putus Nada Hilang
+
+### Sebuah Pengakuan dari Kolektor Eksentrik
+
+Nama saya Barnaby Buttercup, tapi panggil saja Barni. Sebagian orang mengenal saya sebagai kolektor barang-barang yang—mari kita katakan saja—memiliki cerita unik. Ada yang bilang saya eksentrik, ada yang bilang saya hanya butuh hobi baru selain mengumpulkan tutup botol soda dari dekade yang berbeda. Tapi saya di sini bukan untuk membahas reputasi saya yang agak ternoda oleh insiden ‘toples acar meledak’ tahun lalu. Saya di sini untuk meluruskan sejarah. Anda mungkin pernah dengar tentang pencurian Permata Mahkota, atau pembobolan Fort Knox yang legendaris (yang ternyata hanya mitos yang disebarkan oleh produsen sereal untuk menaikkan penjualan edisi terbatas mereka). Lupakan semua itu. Pencurian terbesar sepanjang sejarah, pencurian yang paling membingungkan, paling absurd, dan paling… sunyi, melibatkan sebuah gitar. Ya, gitar akustik butut bernama "Serenada Senja".
+
+### Museum Tempat Kegagalan Dipajang
+
+Cerita ini bermula di Kota Serabut, sebuah metropolis yang lebih terkenal karena jaringan kabelnya yang semrawut daripada arsitekturnya. Di jantung kota ini, terjepit di antara toko ban bekas dan warung soto yang buka 24 jam nonstop (meski kokinya sering tertidur di panci kuah), berdirilah Museum Kegagalan Terbesar. Bukan, museum ini tidak memamerkan kegagalan cinta pertama Anda atau resolusi tahun baru yang hanya bertahan seminggu. Museum ini didedikasikan untuk artefak-artefak yang gagal mencapai potensi mereka, atau yang keberadaannya saja sudah merupakan sebuah ironi kosmik.
+
+Di sanalah Gitar Serenada Senja dipamerkan. Gitar ini dulunya milik Pak Slamet Gendang, seorang musisi jalanan legendaris di Kota Serabut, bukan karena bakat musiknya (yang sejujurnya biasa saja), tapi karena kemampuannya yang luar biasa untuk terus bermain meskipun senarnya putus tiga atau penontonnya hanya seekor kucing liar yang sedang tidur. Gitar itu sendiri tampak menyedihkan: kayunya tergores, beberapa bagian direkatkan dengan selotip hitam, dan baunya samar-samar seperti petai bakar. Kenapa dipamerkan? Nah, itulah bagian dari ‘kegagalan’ itu. Gitar itu seharusnya menjadi prototipe revolusioner yang bisa menghasilkan suara orkestra penuh hanya dengan satu petikan, tapi gagal total dan malah menghasilkan suara yang mirip bebek terjepit pintu.
+
+### Teori Konspirasi dan Profesor yang Mudah Panik
+
+Tentu saja, ketika sesuatu yang tampak tidak berharga dipamerkan di museum (sekalipun itu Museum Kegagalan), teori konspirasi mulai bermunculan seperti jamur di musim hujan (atau seperti politisi saat musim pemilu). Ada yang bilang di dalam badan gitar itu tersimpan peta menuju pabrik kerupuk legendaris yang resepnya hilang. Ada lagi yang berspekulasi bahwa kayunya berasal dari Pohon Kehidupan yang tumbuh di halaman belakang rumah Nyi Roro Kidul (yang tentu saja dibantah keras oleh juru bicara Istana Laut Selatan). Yang paling gila? Seorang blogger anonim mengklaim senarnya terbuat dari serat janggut Eyang Semar yang dicuri saat beliau sedang tidur siang. Semua ini, tentu saja, omong kosong belaka. Sampah informasi, kalau boleh saya jujur.
+
+Di tengah hiruk-pikuk spekulasi ini, muncullah Profesor Alistair Finch, seorang sejarawan spesialis artefak musik dari Universitas Lokal Serabut (ULS). Profesor Finch adalah tipe orang yang menganggap dasi kupu-kupu adalah puncak gaya busana dan bisa panik jika susunan bukunya bergeser satu milimeter. Beliau memberikan kuliah umum yang panjangnya minta ampun tentang sejarah Serenada Senja, lengkap dengan slide presentasi berisi diagram serat kayu dan analisis frekuensi suara bebek terjepit pintu. Kuliahnya begitu membosankan hingga beberapa penonton dilaporkan mengalami mati suri ringan. Intinya, kata Profesor Finch dengan nada datar, gitar itu tidak istimewa sama sekali. Hanya sebuah gitar tua yang gagal. Titik.
+
+Sementara itu, desas-desus tentang pencuri bayangan bernama "Si Melodi Sunyi" mulai beredar. Konon, pencuri ini hanya mengincar barang-barang yang berhubungan dengan suara atau musik, dan operasinya selalu hening tanpa jejak. Ini, tentu saja, membuat suasana semakin tegang, seperti menunggu giliran di kantor pajak.
+
+### Keheningan yang Memekakkan Telinga
+
+Lalu, terjadilah. Suatu pagi, petugas museum menemukan etalase Gitar Serenada Senja kosong melompong. Tidak ada kaca pecah, tidak ada alarm berbunyi, sensor laser masih menyala hijau, bahkan robot kecoa penjaga masih berpatroli dengan riang gembira (sejauh robot kecoa bisa dibilang riang). Gitar itu lenyap begitu saja, seperti janji manis sebelum pemilu.
+
+Kota Serabut gempar. Profesor Finch hampir pingsan karena tekanan darahnya melonjak drastis saat mengetahui artefak ‘tidak penting’ miliknya hilang. Polisi kebingungan. Media menggoreng berita ini lebih panas dari tahu bulat dadakan. Dan di sinilah saya, Barni Buttercup, harus mengakui sedikit ketidakjujuran naratif saya sebelumnya.
+
+Anda lihat, ada satu detail kecil tentang Gitar Serenada Senja yang selalu diabaikan, detail yang bahkan Pak Slamet Gendang sendiri keluhkan saat masih hidup. Gitar itu, entah bagaimana, memiliki keanehan akustik yang luar biasa. Pak Slamet sering menggerutu bahwa gitarnya "berisik banget kalau lagi nggak dimainin, kayak ada suara nggak ada suaranya." Terdengar gila, bukan? Tapi itulah kuncinya.
+
+Saat senar G (G untuk Gendang, mungkin?) dipetik dengan kombinasi tekanan jari dan sudut petikan yang sangat spesifik (sesuatu yang hanya bisa ditemukan secara tidak sengaja oleh musisi jalanan yang kurang berbakat seperti Pak Slamet), gitar itu tidak menghasilkan suara. Sebaliknya, ia menghasilkan ketiadaan suara. Sebuah gelembung keheningan absolut dalam radius sekitar lima meter. Bukan sekadar sunyi, tapi vakum suara. Jika Anda berteriak di dalam gelembung itu, pita suara Anda akan bergetar, tapi tidak ada gelombang suara yang bisa merambat. Aneh? Tentu saja. Tapi di Kota Serabut, hal aneh adalah sarapan pagi.
+
+Dan siapa yang membutuhkan keheningan absolut lebih dari siapapun di kota ini? Bukan Si Melodi Sunyi yang misterius itu. Bukan kolektor gila seperti saya. Bukan pula Profesor Finch (meskipun mungkin dia akan menikmatinya). Pelakunya adalah… sekelompok pustakawan dari Perpustakaan Sentral Kota Serabut.
+
+Ya, Anda tidak salah baca. Pustakawan. Dipimpin oleh Ibu Ratna Bukuwati, kepala seksi referensi yang terkenal dengan tatapan tajamnya jika ada yang berani melipat halaman buku, mereka sudah muak. Perpustakaan mereka, yang seharusnya menjadi Oase Ketenangan, terletak persis di sebelah lokasi proyek pembangunan gedung pencakar langit baru yang beroperasi 24/7. Suara bor, palu, teriakan mandor, dan lagu dangdut dari radio pekerja bangunan telah mendorong mereka ke tepi kewarasan. Mereka sudah mencoba segalanya: penyumbat telinga, headphone peredam bising, bahkan sesi meditasi bersama biksu keliling. Tidak ada yang berhasil.
+
+Hingga suatu hari, salah satu pustakawan magang (yang kebetulan keponakan Ibu Ratna dan seorang teknisi audio amatir yang gagal) membaca artikel lama tentang keluhan Pak Slamet Gendang mengenai gitarnya yang ‘berisik tapi nggak ada suaranya’. Sebuah ide gila tercetus. Mereka menyewa si keponakan untuk ‘meminjam’ gitar itu dari museum, bukan dengan membobol, tapi dengan mengeksploitasi celah dalam sistem pemeliharaan robot kecoa (ternyata robot-robot itu perlu di-charge setiap jam 3 pagi, meninggalkan jendela waktu 5 menit tanpa pengawasan).
+
+### Epilog yang Sunyi (dan Agak Ambruk)
+
+Pencurian ini disebut "terbesar" bukan karena nilai gitarnya, tapi karena tingkat absurditas motifnya dan fakta bahwa mereka mencuri ketiadaan. Mereka berhasil membawa gitar itu ke perpustakaan dan mendemonstrasikan kekuatannya. Keheningan yang tercipta begitu sempurna, begitu indah… hingga Ibu Ratna, dalam kegembiraannya, mencoba memetik senar G itu sendiri untuk merasakannya.
+
+Sayangnya, beliau salah teknik. Alih-alih keheningan, petikannya malah menghasilkan resonansi frekuensi rendah yang aneh, yang secara spesifik menggetarkan baut-baut penyangga rak buku di seksi Filsafat Timur. Dalam keheningan total yang tiba-tiba pecah oleh suara KRAAAKKK... BRUKKK!, seluruh rak buku berisi koleksi Upanishad dan Sutra ambruk menimpa meja baca terdekat. Tidak ada yang terluka (kecuali harga diri Ibu Ratna), tapi kekacauan itu cukup untuk menarik perhatian petugas keamanan.
+
+Para pustakawan pun tertangkap basah, bukan karena mencuri, tapi karena menyebabkan kerusakan properti perpustakaan dalam upaya menciptakan kedamaian. Sungguh ironis. Profesor Finch, setelah pulih dari syoknya, langsung menulis makalah setebal—Anda tebak—500 halaman berjudul "Analisis Risiko Struktural Rak Buku Akibat Anomali Akustik Negatif: Studi Kasus Perpustakaan Sentral Kota Serabut".
+
+Gitar Serenada Senja dikembalikan ke Museum Kegagalan Terbesar, kini dengan plakat peringatan baru: "Berpotensi Menyebabkan Keheningan Mendadak dan/atau Keruntuhan Struktural. Dilarang Keras Memetik Senar G." Dan itulah, saudara-saudara, kisah pencurian terbesar sepanjang sejarah. Bukan tentang permata atau emas, tapi tentang perjuangan putus asa sekelompok pustakawan demi sedikit ketenangan, menggunakan gitar butut yang bisa menghapus suara dari alam semesta. Kadang, hal paling berharga memang bukan apa yang ada, tapi apa yang tidak ada. Seperti akal sehat dalam cerita ini.
+
+---
+
+**Illustration:** "A group of librarians in stereotypical glasses and cardigans looking utterly panicked, huddled around an old, beat-up acoustic guitar placed precariously on a library table. Behind them, a massive bookshelf has collapsed spectacularly, spilling books everywhere, all happening in an exaggeratedly silent bubble depicted with wavy 'no sound' lines, contrasting with the chaotic scene inside the bubble. One librarian is holding a single guitar string that has snapped."

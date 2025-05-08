@@ -1,0 +1,39 @@
+# Polemik Piktogram Pendidikan
+
+## Sebuah Pengantar yang Tak Perlu Tapi Wajib
+
+Laporan ini disusun oleh saya, Budi Santoso, Kepala Sub-Bagian Analisis Fenomena Pendidikan Tak Terduga (KSBAFPTT) di bawah naungan Departemen Pendidikan Kurikulum Absurditas (DPKA). DPKA, bagi Anda yang mungkin kurang beruntung belum mengetahuinya, adalah lembaga pemerintah yang berfungsi utama memastikan bahwa kurikulum sekolah tidak terlalu mudah dipahami, sehingga memberikan ruang bagi interpretasi kreatif—atau, seperti yang sering terjadi, kebingungan massal. Tugas terbaru saya membawa saya ke SMA Negeri 1 Harapan Semu, sebuah institusi yang namanya belakangan ini lebih sering diasosiasikan dengan harapan yang benar-benar semu daripada prestasi akademis. Masalahnya? Yah, secara sederhana, para siswanya tampaknya kehilangan kemampuan untuk memahami apapun yang lebih kompleks dari instruksi perakitan furnitur Swedia. Dan bahkan itu pun kadang perlu dibantu gambar.
+
+## Gejala Awal dan Kambing Hitam yang Nyaman
+
+Semuanya dimulai sekitar dua semester lalu. Nilai ujian, yang sebelumnya sudah tidak terlalu membanggakan, mulai terjun bebas seperti harga saham perusahaan penjual mesin faks. Siswa-siswa yang dulunya cerewet kini berkomunikasi dengan gumaman, anggukan samar, dan sesekali, kedipan mata yang intensitasnya sulit diartikan. Para guru, makhluk-makhluk sabar yang biasanya hanya bisa dipatahkan semangatnya oleh rapat staf tak berujung, mulai menunjukkan tanda-tanda keputusasaan akut.
+
+Tentu saja, berbagai teori segera bermunculan, seperti jamur di roti tawar yang terlupakan. Awalnya, semua menyalahkan "metode pengajaran yang usang," kambing hitam favorit dalam dunia pendidikan sejak zaman batu tulis. Kemudian, jari telunjuk beralih ke "kurangnya dana," argumen klasik yang selalu berhasil memancing anggukan simpatik meski jarang menyelesaikan masalah. Ada pula teori yang lebih eksotis, melibatkan kualitas udara di kantin sekolah yang diduga mengandung gas pelupa ringan, atau bahkan pengaruh medan magnet aneh dari tiang pemancar telepon seluler di seberang jalan. Ini semua, tentu saja, adalah pengalihan isu yang nyaman, seperti meletakkan pot kaktus untuk menutupi noda kopi di taplak meja mahal.
+
+## Investigasi di Sarang Keheningan
+
+Saya tiba di SMA Negeri 1 Harapan Semu dengan bekal optimisme birokratis dan sebuah map berisi formulir kosong. Wawancara pertama saya adalah dengan Ibu Ratna, guru Bahasa Indonesia veteran yang matanya kini memancarkan kekosongan yang biasanya hanya ditemukan di pusat galaksi atau di wajah orang yang baru saja mencoba memahami tagihan pajak. Ketika saya bertanya tentang penurunan kemampuan analisis sastra siswa, beliau hanya menatap kosong ke luar jendela selama tiga menit penuh, lalu menggumamkan sesuatu yang terdengar seperti "puisi... titik dua... kurung tutup," sebelum akhirnya mengangkat bahu dengan lesu. 🤷‍♀️
+
+Para siswa lebih parah lagi. Mencoba memancing percakapan tentang sejarah Perang Diponegoro hanya menghasilkan serangkaian ekspresi wajah yang berubah-ubah—mulai dari kening berkerut 🤔, mata melotot 😳, hingga akhirnya senyum tipis yang dipaksakan 😊, seolah-olah mereka baru saja diberi tahu lelucon yang tidak mereka mengerti tapi merasa wajib tertawa. Komunikasi verbal mereka terbatas pada "Hmm," "Oh," "Oke," dan sesekali "Entah."
+
+Kepala Sekolah, Bapak Wibawa, seorang pria tambun dengan dasi kupu-kupu permanen dan senyum yang tampak seperti hasil pelatihan layanan pelanggan tingkat lanjut, mencoba menjelaskan situasinya. Beliau membentangkan sebuah diagram alir di mejanya. Diagram itu dimulai dengan kotak sederhana bertuliskan "Siswa Masuk," tetapi dengan cepat bercabang menjadi jaringan panah, lingkaran, dan simbol-simbol abstrak yang tampaknya tidak berhubungan, menyerupai peta sistem kereta bawah tanah Tokyo yang digambar oleh seseorang yang sedang mabuk perjalanan. Setelah dua puluh menit penjelasan yang melibatkan istilah-istilah seperti "sinergi pedagogis visual" dan "optimalisasi afektif ikonografis," saya hanya satu langkah lebih dekat pada pemahaman: yaitu bahwa Bapak Wibawa sendiri tidak tahu apa yang sedang terjadi.
+
+## Penemuan yang Mengubah Segalanya (Secara Piktografis)
+
+Titik terang—atau mungkin lebih tepatnya, titik kuning tersenyum—muncul ketika saya, secara tidak sengaja, menemukan sebuah folder berdebu di ruang arsip DPKA yang bertanda "Proyek 😉: RAHASIA SEKALI, JANGAN DIBUKA KECUALI ANDA BENAR-BENAR BOSAN." Rasa ingin tahu birokratis saya mengalahkan rasa takut akan potensi pekerjaan tambahan.
+
+Isinya adalah serangkaian memo internal dari beberapa tahun sebelumnya. Memo-memo ini, ditulis dalam bahasa korporat yang begitu halus hingga nyaris transparan, menguraikan sebuah inisiatif revolusioner: "Implementasi Komunikasi Visual Ekspresif Terpadu." Tujuannya, kata memo itu, adalah untuk "meningkatkan keterlibatan emosional siswa" dan membuat pembelajaran "lebih intuitif dan menyenangkan di era digital" dengan cara mendorong penggunaan... ya, Anda sudah menebaknya... emoji dan emoticon dalam materi pengajaran.
+
+Instruksinya samar: "Guru didorong untuk secara bertahap mengintegrasikan elemen visual ekspresif yang relevan secara kontekstual untuk menyederhanakan konsep kompleks dan membangun jembatan emosional." Masalahnya, kata "secara bertahap," "relevan," dan "menyederhanakan" tampaknya memiliki definisi yang sangat fleksibel di lapangan. Beberapa guru yang terlalu bersemangat (atau mungkin hanya lelah menjelaskan hal yang sama berulang kali) menerjemahkan ini sebagai lampu hijau untuk mengganti seluruh paragraf penjelasan, persamaan matematis, dan bahkan dialog tokoh sejarah dengan barisan emoji.
+
+Pelajaran Sejarah Peradaban Kuno menjadi rangkaian 🏛️➡️🌋➡️💀. Fisika Kuantum disederhanakan menjadi ⚛️❓🤯. Diskusi tentang dampak perubahan iklim direduksi menjadi 🏭💨➡️🌍🔥➡️😥. Dan pelajaran Biologi Reproduksi... yah, mari kita tidak membahas kombinasi 🍆🍑💦 yang muncul di beberapa catatan siswa. Nuansa hilang. Logika runtuh. Konteks menguap. Yang tersisa hanyalah interpretasi literal dari gambar-gambar kecil berwarna cerah.
+
+## Kesimpulan yang (Semoga) Bisa Dipahami Tanpa Gambar
+
+Jadi, inilah kesimpulan resmi saya (yang akan saya bungkus dengan bahasa birokratis yang lebih aman dalam laporan sebenarnya): Kegagalan pendidikan di SMA Negeri 1 Harapan Semu bukanlah disebabkan oleh metode usang, dana kurang, atau gas kantin. Itu adalah hasil tak terduga dari sebuah inisiatif yang bermaksud baik namun dieksekusi dengan antusiasme yang salah arah. Para siswa tidak menjadi bodoh; mereka hanya... ter-emoji-fikasi. Mereka kini beroperasi pada tingkat pemahaman piktografis murni.
+
+DPKA, tentu saja, sekarang sedang sibuk merancang "Program De-Emoji-fikasi Nasional" (Kode Proyek: 🤔➡️✅), yang melibatkan lokakarya "Mengembalikan Makna Kata" untuk guru dan sesi "Terapi Konsep Abstrak" untuk siswa. Hasilnya? Masih harus dilihat. Atau mungkin, masih harus di-emoji-kan. Untuk saat ini, lorong-lorong SMA Negeri 1 Harapan Semu tetap hening, hanya dipecah oleh sesekali bunyi klik notifikasi ponsel dan gumaman siswa yang mencoba memutuskan apakah nilai C- lebih cocok diekspresikan dengan 😐 atau 😟. Pendidikan mungkin belum berakhir, tapi ia jelas sedang mengalami fase visual yang sangat, sangat aneh. 👍❓
+
+---
+
+**Illustration:** "A classroom scene in the style of a slightly absurd cartoon. A teacher with a look of utter confusion points at a blackboard filled entirely with random emojis (👑⚔️➡️💀😢, ➕➖➗✖️=❓🤔, 📖❤️💔😭👍). Students sit at desks, not looking at the teacher, but staring intently at their smartphones which display large, single emojis reflecting their bewildered or indifferent state (🤷‍♂️, 🤔, 😊). One student in the foreground is attempting to draw a complex emoji sequence in the air with their finger. The overall atmosphere is one of quiet, colorful chaos and profound misunderstanding."

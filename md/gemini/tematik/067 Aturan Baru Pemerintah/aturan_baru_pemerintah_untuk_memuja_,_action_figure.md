@@ -1,0 +1,52 @@
+# Dekrit Miniatur Dan Kepanikan Nasional Skala Sedang
+
+## Peraturan Yang Membuat Alis Terangkat (Dan Tidak Turun Lagi)
+
+Dunia, atau setidaknya bagian dunia yang dihuni oleh Archibald Plint dan tetangganya yang suka meminjam pemotong rumput tanpa bertanya, dikejutkan oleh sebuah pengumuman pemerintah yang begitu mendadak dan aneh sehingga banyak yang mengira itu adalah lelucon April Mop yang terlambat tujuh bulan. Pengumuman tersebut, yang disampaikan melalui siaran televisi darurat yang menginterupsi acara memasak populer tentang cara membuat puding ubi jalar terlihat menarik, menyatakan bahwa mulai pukul nol-nol dini hari, setiap warga negara diwajibkan untuk melakukan tindakan "Pemujaan Figuratif Harian" terhadap sebuah action figure yang ditentukan pemerintah.
+
+Alasan di balik peraturan baru yang, terus terang saja, agak sinting ini tidak dijelaskan secara gamblang. Hanya ada pernyataan samar tentang "meningkatkan kohesi sosial melalui apresiasi kolektif terhadap representasi heroik mini" dan "menyelaraskan frekuensi kebahagiaan nasional". Kebanyakan orang, seperti Archibald, hanya menatap layar televisi dengan mulut sedikit terbuka, mencoba memproses apakah mereka baru saja mendengar instruksi untuk menyembah mainan plastik atau apakah puding ubi jalar tadi mengandung jamur halusinogen.
+
+Archibald Plint adalah pria yang hidupnya diatur oleh rutinitas yang membosankan namun menenangkan: sarapan sereal gandum utuh tepat pukul 07:15, berangkat kerja (sebagai penilai risiko untuk perusahaan yang mengasuransikan koleksi sendok antik) pukul 08:03, dan kembali ke rumah untuk menonton dokumenter tentang pola migrasi bekicot pukul 19:45. Gagasan untuk memasukkan "pemujaan figuratif" ke dalam jadwalnya terasa seperti mencoba memasukkan seekor badak ke dalam kotak sarung tangan.
+
+## Logistik Pemujaan dan Munculnya Jenderal Pustakawan
+
+Beberapa hari kemudian, paket-paket mulai berdatangan. Setiap rumah tangga menerima satu action figure acak, dipilih melalui sistem lotere birokrasi yang melibatkan tiga komputer mainframe, seekor hamster bernama Nigel, dan seorang pegawai magang yang kebingungan. Archibald mendapatkan figur yang agak tidak biasa: Jenderal Pustakawan Perang Dunia II, lengkap dengan kacamata baca tebal, seragam yang disetrika rapi, dan aksesoris berupa miniatur rak buku kayu ek yang tingginya tidak lebih dari ibu jari Archibald. Rak buku ini tampak sangat detail, meskipun Archibald tidak bisa melihat judul buku-buku mini di dalamnya. Aneh, pikirnya, aksesoris macam apa ini untuk seorang jenderal? Bukankah seharusnya senapan atau granat?
+
+Instruksi yang menyertainya (dicetak pada kertas tipis berwarna krem dengan font yang sulit dibaca) menjelaskan bahwa pemujaan harus dilakukan setidaknya lima belas menit setiap hari, melibatkan "kontemplasi mendalam" pada figur tersebut dan "penghormatan verbal" yang tidak ditentukan secara spesifik. Kegagalan untuk mematuhi akan dikenakan denda yang setara dengan biaya langganan televisi kabel selama setahun, atau, dalam kasus pelanggaran berulang, wajib mengikuti seminar tentang "Pentingnya Miniatur dalam Skema Besar Kehidupan" yang diselenggarakan oleh Departemen Harmonisasi Objek Kecil (sebuah departemen yang baru saja dibentuk minggu lalu).
+
+Archibald, yang lebih suka membayar denda daripada melakukan sesuatu yang tidak logis, awalnya berniat mengabaikan Jenderal Pustakawan itu. Namun, tetangganya, Brenda Gasket, seorang wanita dengan antusiasme yang mengkhawatirkan terhadap segala sesuatu yang diperintahkan pemerintah, sudah terlihat membangun altar kecil di halaman depan rumahnya untuk action figure astronot kucing yang diterimanya. Brenda bahkan menyanyikan lagu-lagu pujian ciptaannya sendiri, yang nadanya mirip lagu iklan deterjen. Tekanan sosial, bahkan dalam bentuk pemujaan mainan, adalah kekuatan yang dahsyat.
+
+Maka, setiap pagi setelah sarapan sereal, Archibald dengan enggan duduk di depan Jenderal Pustakawan dan rak buku mininya. Dia mencoba "kontemplasi mendalam", yang sebagian besar terdiri dari bertanya-tanya mengapa sang jenderal membutuhkan rak buku di medan perang. Dia mencoba "penghormatan verbal", yang biasanya berupa gumaman seperti, "Yah... Anda terlihat cukup... berpendidikan, Jenderal," atau, "Rak buku yang bagus. Kayunya solid." Dia merasa konyol, tapi setidaknya dia tidak didenda. Rak buku mini itu, terutama, membuatnya kesal. Detail yang tidak perlu.
+
+## Teori Konspirasi dan Pasar Gelap Figur
+
+Sementara itu, negara terpecah. Ada yang patuh seperti Brenda, ada yang apatis seperti Archibald, dan ada pula yang memberontak secara diam-diam, menyembunyikan figur mereka di loteng atau menggunakannya sebagai ganjal pintu. Teori konspirasi merebak lebih cepat daripada jamur di kamar mandi yang lembap.
+
+Beberapa orang yakin ini adalah skema besar industri mainan untuk menghabiskan stok lama. Yang lain menduga ini adalah bentuk kontrol pikiran massal, di mana figur-figur itu memancarkan gelombang subsonik yang membuat orang lebih patuh (atau lebih ingin membeli sereal gandum utuh). Ada juga teori yang melibatkan alien kadal yang menyamar sebagai birokrat, yang rupanya memiliki ketertarikan aneh pada plastik cetakan. Sebuah pasar gelap muncul untuk action figure langka, dengan beberapa orang rela menukar mobil mereka untuk mendapatkan figur "Ninja Akuntan Edisi Terbatas" yang konon memiliki kekuatan untuk menyeimbangkan buku kas hanya dengan kehadirannya.
+
+Petugas Penegak Pemujaan Figuratif (PPPF), yang seragamnya berwarna beige membosankan dan dilengkapi lencana berbentuk action figure emas, mulai berpatroli. Mereka membawa "Detektor Kekhusyukan Portabel" (yang mencurigakan mirip pengukur kelembaban taman) dan buku catatan tebal untuk mencatat pelanggaran. Archibald pernah hampir kena masalah ketika seorang petugas bernama Snerdley menangkapnya sedang membersihkan debu dari rak buku mini Jenderal Pustakawan, bukannya "memujanya".
+
+"Membersihkan adalah bentuk penghormatan tersendiri, bukan?" Archibald berargumen, merasa sangat tidak nyaman.  
+"Formulir 12-C, sub-bagian 4, paragraf 7 menyatakan bahwa 'aktivitas pembersihan tidak dapat disubstitusikan untuk kontemplasi aktif'," jawab Snerdley datar, sambil mengetuk-ngetuk Detektor Kekhusyukan. "Tingkat kekhusyukan Anda hanya 3.7. Minimal 6.5."
+
+Archibald menghela napas dan kembali bergumam tentang betapa rapinya lipatan celana sang jenderal.
+
+## Pengungkapan Yang Lebih Aneh Dari Fiksi
+
+Kebenaran, seperti yang sering terjadi dalam urusan birokrasi yang tidak masuk akal, ternyata jauh lebih aneh dan jauh lebih membosankan daripada teori konspirasi mana pun. Kebenaran itu terungkap bukan melalui investigasi heroik, tetapi karena memo internal yang salah kirim dan berakhir di meja seorang jurnalis magang yang sedang mencari topik untuk artikel "Keanehan Pekan Ini".
+
+Ternyata, beberapa bulan sebelumnya, sistem komputer utama yang mengatur infrastruktur energi nasional—sebuah mesin kolosal bernama "Penghitung Mahabesar 3000" yang menempati tiga lantai di bawah Gedung Parlemen—mulai mengalami ketidakstabilan frekuensi yang aneh. Para insinyur terbaik dipanggil, tetapi tidak ada yang bisa menemukan penyebab atau solusinya. Sistem itu terus-menerus berada di ambang kehancuran total, yang akan melumpuhkan seluruh negeri (dan yang lebih penting, menghentikan siaran acara memasak puding ubi jalar).
+
+Dalam keputusasaan, seorang insinyur junior bernama Kevin, yang juga seorang penggemar berat fisika teoretis dan kebetulan baru saja membaca artikel tentang resonansi simpatetik pada skala kuantum, mengajukan hipotesis gila. Dia berteori bahwa getaran frekuensi rendah yang dihasilkan oleh gumaman kolektif dalam jumlah besar—seperti gumaman orang yang sedang melakukan aktivitas membosankan namun terstruktur—secara teoretis dapat menstabilkan osilasi aneh Penghitung Mahabesar 3000.
+
+Masalahnya, bagaimana membuat jutaan orang bergumam secara serempak tentang sesuatu yang membosankan setiap hari? Solusinya datang dari komite antardepartemen yang terkenal karena menghasilkan ide-ide brilian yang tidak praktis. Setelah menolak gagasan seperti "Hari Mengagumi Cat Dinding Nasional" dan "Kewajiban Membaca Buku Telepon Kuno", mereka memutuskan pada action figure. Itu adalah objek yang cukup netral, bisa diproduksi massal, dan kegiatan "memujanya" secara alami akan menghasilkan jenis gumaman frekuensi rendah yang dibutuhkan Kevin.
+
+Dan rak buku mini Jenderal Pustakawan milik Archibald? Itu bukan sekadar aksesoris. Ternyata, figur Jenderal Pustakawan adalah salah satu dari batch prototipe awal yang secara tidak sengaja dilengkapi dengan chip resonator mikro yang dirancang Kevin untuk mengukur efektivitas gumaman. Rak buku itu hanyalah kamuflase untuk menyembunyikan chip tersebut. Gumaman Archibald yang datar dan penuh keengganan, dikombinasikan dengan chip di rak buku itu, ternyata menghasilkan "frekuensi emas" yang paling efektif dalam menenangkan Penghitung Mahabesar 3000. Archibald Plint, tanpa disadarinya, adalah pahlawan tanpa tanda jasa penyelamat infrastruktur energi nasional.
+
+Ketika kebenaran ini bocor, reaksi publik beragam. Ada yang marah karena dibohongi, ada yang lega karena ini bukan konspirasi alien kadal, dan ada pula yang, seperti Archibald, hanya merasa sangat, sangat lelah. Pemerintah, dalam upaya pengendalian kerusakan yang canggung, dengan cepat mengganti nama peraturan menjadi "Program Stabilisasi Infrastruktur Melalui Kontemplasi Objek Mini" dan menawarkan diskon pajak kecil bagi mereka yang figuranya terbukti sangat efektif (seperti Jenderal Pustakawan Archibald).
+
+Archibald terus melakukan ritual paginya, meskipun sekarang dengan kesadaran baru yang aneh. Dia menatap Jenderal Pustakawan, lalu ke rak buku mininya, dan bergumam, "Jadi, semua ini demi menjaga lampu tetap menyala, ya? Baiklah kalau begitu." Hidupnya tetap membosankan, tetapi setidaknya sekarang kebosanannya memiliki tujuan nasional yang samar dan sangat absurd.
+
+---
+
+**Illustration:** "A dull, beige-uniformed government official awkwardly aiming a ridiculously oversized 'Reverence Detector' (looking like a cross between a hairdryer and a metal detector) at a bewildered man in pajamas who is reluctantly mumbling at a tiny action figure of a librarian general standing next to an even tinier bookshelf on his kitchen table. The room is mundane, breakfast cereal visible. The scene should feel bureaucratic, slightly pathetic, and deeply absurd."

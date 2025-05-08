@@ -1,0 +1,63 @@
+# Pasal Goyang Dombret Dalam Arsip Berdebu
+
+## Sebuah Penemuan yang Mengguncang Rak Dokumen
+
+Di kedalaman perut gedung Arsip Nasional Republik Absurdistan cabang Suka Ribet, di sebuah ruangan yang penerangannya seoptimistis harapan pensiunan PNS golongan II/a untuk naik haji tahun depan, duduklah Bambang Pustakawan. Bambang bukanlah pustakawan biasa; dia adalah Spesialis Pengarsipan Dokumen Tingkat Kerumitan Rendah hingga Sedang, sebuah jabatan yang terdengar jauh lebih penting daripada kenyataannya, yaitu menjejalkan kertas-kertas ke dalam map berwarna krem pudar. Hidupnya berputar pada siklus abadi: datang pagi, menyeduh kopi instan rasa "mungkin-kopi-mungkin-bukan", mengurutkan dokumen berdasarkan abjad subjek yang bahkan penciptanya sudah lupa, lalu pulang sore dengan perasaan hampa yang familiar.
+
+Suatu Selasa yang sama membosankannya dengan Selasa-Selasa sebelumnya, takdir (atau mungkin hanya kecerobohan petugas kebersihan yang salah meletakkan tumpukan) mempertemukan Bambang dengan anomali. Saat sedang berjuang memasukkan bundel tebal berjudul "UU No. 17 Tahun 1958 tentang Standarisasi Ukuran Mutlak Lubang Kancing Baju Dinas Harian Pejabat Eselon IV ke Atas", selembar kertas berwarna kuning telur asin yang mencurigakan menyembul keluar. Kertas itu jelas bukan bagian dari UU Kancing. Font-nya berbeda, jenis kertasnya terasa lebih... gembira.
+
+Dengan jantung berdebar sedikit lebih cepat dari biasanya (sekitar 65 denyut per menit, naik dari 62), Bambang menarik keluar lembaran itu. Di bagian atas tertera judul yang membingungkan: "Pasal 42 Ayat J Bis: Regulasi Tambahan Tentang Penyelenggaraan Karnaval Rakyat dan Sejenisnya Demi Ketertiban Umum dan Kegembiraan Sporadis". Bambang mengerutkan kening. Karnaval? Di antara aturan kancing baju? Ini seperti menemukan resep gulai kambing di dalam manual perbaikan mesin tik.
+
+Isi pasal itu sendiri adalah mahakarya legislasi absurd: "Menimbang dan Mengingat: Bahwa keriangan adalah hak segala bangsa (dan warga negara), dan bahwa gorengan adalah pilar penting penopang kebahagiaan komunal, maka ditetapkan: Setiap penyelenggaraan acara keramaian bersifat karnaval, pasar malam, atau perayaan serupa yang menyajikan atau memperdagangkan lebih dari 3 (tiga) jenis kudapan berbasis adonan digoreng rendam (deep-fried), wajib hukumnya untuk menampilkan sebuah atraksi puncak yang melibatkan partisipasi aktif seekor hewan berkaki empat dari keluarga Camelidae, dengan preferensi kuat diberikan kepada spesies Lama glama (selanjutnya disebut Llama), yang menunjukkan kapabilitas musikal melalui alat tiup tradisional nusantara (contoh: seruling, suling, saluang, atau sejenisnya), dengan durasi minimal menghasilkan tiga bar melodi dalam tangga nada mayor yang dapat dikenali oleh setidaknya satu orang awam yang tidak tuli nada."
+
+Bambang membaca ulang. Tiga kali. Gorengan? Llama? Seruling? Ini pasti kesalahan. Kesalahan besar yang bisa mengacaukan sistem pengarsipan yang sudah susah payah dia jaga kerapiannya. Dia memeriksa indeks resmi UU No. 17/1958. Tidak ada. Dia memeriksa indeks semua UU yang berkaitan dengan kebudayaan, pariwisata, bahkan peternakan. Nihil. Pasal ini seperti hantu legislatif, ada tapi tidak terdaftar. Kepanikan level rendah mulai menjalari pembuluh darahnya. Ini tidak rapi. Ini sangat tidak rapi.
+
+## Geger Birokrasi dan Seruling Llama
+
+Laporan Bambang disambut dengan tatapan kosong oleh atasannya, Pak Sutikno, yang saat itu sedang fokus pada dilema eksistensial apakah biskuit kelapa lebih cocok dicelupkan ke teh melati atau teh hitam. "Pasal Llama? Kamu yakin tidak salah baca, Bambang? Mungkin itu lampiran resep masakan istri saya?" Namun, setelah Bambang menunjukkan bukti fisik berupa kertas kuning telur asin itu, Pak Sutikno mulai berkeringat dingin. Ini bisa jadi masalah. Masalah yang mungkin mengganggu jadwal minum teh sorenya.
+
+Berita tentang Pasal Llama menyebar seperti gosip terbaru di grup WhatsApp ibu-ibu kompleks. Dalam waktu singkat, Kementerian Kebudayaan dan Pariwisata Absurditas (KKPA) gempar. Rapat darurat digelar. Memo internal beterbangan. Staf ahli hukum bolak-balik membuka kitab undang-undang setebal bantal, mencari celah atau penjelasan, tapi pasal itu tetap berdiri kokoh dalam keanehannya.
+
+Akhirnya, mereka memutuskan untuk memanggil otoritas tertinggi dalam hal interpretasi segala sesuatu yang membingungkan: Profesor Doktor Insinyur Adipati Wiratama, M.Sc., Ph.D., Esq., (Gelar tambahan sedang dalam proses). PDI AW, seorang pria dengan kacamata setebal dasar botol kecap dan jenggot yang tampaknya memiliki kehidupan sendiri, tiba di kantor KKPA dengan aura maha tahu.
+
+Setelah mengamati kertas kuning itu selama lima belas menit melalui tiga jenis lensa pembesar berbeda, PDI AW memulai ceramahnya. Selama dua jam berikutnya, dia mengupas tuntas sejarah evolusi Camelidae di Andes, pengaruh tekanan udara dataran tinggi terhadap kapasitas paru-paru llama, resonansi gelombang suara pada bambu pilihan, hingga analisis semiotika hubungan antara gorengan dan kebahagiaan kolektif dalam masyarakat agraris-industrial. Kesimpulannya, yang disampaikan di antara batuk-batuk kering dan seruputan air putih dari gelas pribadinya, adalah: "Pasal ini, saudara-saudara, secara filologis, ontologis, dan de facto, adalah sah. Absurd memang, tapi sah secara hukum. Harus ditegakkan demi supremasi regulasi!"
+
+KKPA, meskipun tidak ada yang benar-benar paham apa yang PDI AW katakan, merasa lega karena ada "pakar" yang mendukung. Edaran darurat pun segera disusun dan dikirimkan ke seluruh penjuru negeri, menginstruksikan semua penyelenggara karnaval untuk segera mematuhi Pasal 42 Ayat J Bis, atau menghadapi sanksi yang... yah, belum ditentukan sanksinya apa, tapi pasti ada.
+
+## Jubaedah Jaya Melawan Regulasi Aneh
+
+Di sudut kota yang lain, di tengah lapangan becek bekas hajatan kampung, Jubaedah Karnavalia sedang berteriak-teriak pada operator komidi putar yang memasang lampu neon warna ungu tepat di atas wahana lempar gelang berhadiah sabun colek. Jubaedah adalah wanita tangguh pemilik "Karnaval Keliling Jubaedah Jaya", sebuah institusi hiburan rakyat yang telah bertahan melewati tiga pergantian rezim dan lima krisis moneter berkat prinsip bisnisnya yang sederhana: "Yang penting musiknya kencang, lampunya kelap-kelip, dan kalau ada yang muntah habis naik Kora-Kora, cepat dibersihkan."
+
+Seorang kurir bermotor dengan helm kebesaran menyerahkan amplop coklat dari KKPA. Jubaedah membukanya sambil mengawasi pemasangan tenda penjual kerak telor. Membaca isi edaran tentang Pasal Llama, dia terbahak. "Hahaha! Si Bejo ini ada-ada saja akalnya mau menjatuhkan saya," gumamnya, merujuk pada saingan abadinya, pemilik "Sirkus Maut Pak Bejo". Dia melipat surat itu dan menjadikannya ganjalan meja reyot tempat kasir tiketnya.
+
+Namun, beberapa hari kemudian, dua petugas KKPA berseragam khaki yang tampak gugup (dan jelas takut pada tatapan tajam Jubaedah) datang melakukan inspeksi mendadak. "Ibu Jubaedah," kata petugas yang lebih senior, sambil menyeka keringat di dahi, "kami perlu memverifikasi kepatuhan Ibu terhadap Pasal 42 Ayat J Bis. Kami hitung, ada tahu isi, bakwan, pisang goreng, cireng, dan tempe mendoan. Itu lima jenis gorengan, Bu. Mana llama berserulingnya?"
+
+Jubaedah melongo. Jadi ini bukan lelucon? Dia melihat ke arah lima gerobak gorengannya yang mengepulkan asap harum. Lalu dia melihat ke arah petugas yang gemetaran. Lalu kembali ke gorengannya. Lima jenis. Dia butuh llama. Yang bisa main seruling. Di tengah lapangan becek ini. Dunia sudah gila.
+
+## Operasi Mencari Llama Musikal dan Sedikit Kekacauan
+
+Panik, Jubaedah memulai misi paling absurd dalam karirnya: mencari llama musikal. Pertama, dia mencoba melatih kambing bandot milik Pak RT dengan seruling plastik hadiah ciki. Hasilnya: kambing itu hanya mengembik lebih keras dan memakan ujung serulingnya. Kedua, dia menyewa pemain suling profesional dan menyuruhnya bersembunyi di balik seekor keledai yang dipinjam dari pasar hewan, berharap petugas tidak jeli. Hasilnya: keledai itu menendang si pemain suling hingga pingsan saat nada Do tinggi ditiupkan. Ketiga, dia mencoba menawarkan pasokan gorengan gratis seumur hidup kepada petugas inspeksi. Hampir berhasil, sampai petugas yang lebih muda teringat pelatihan anti-gratifikasi yang baru diikutinya minggu lalu.
+
+Sementara itu, Bambang Pustakawan, sebagai "penemu" pasal keramat itu, dengan enggan ditugaskan oleh Pak Sutikno untuk melakukan "pengawasan lapangan" di Karnaval Jubaedah Jaya. Bagi Bambang, ini adalah neraka duniawi. Keramaian, suara bising, bau keringat campur minyak goreng, dan yang terburuk: banyak hewan. Bambang memiliki alergi parah terhadap hampir semua jenis bulu hewan berkaki empat. Matanya mulai berair, hidungnya gatal, dan dia mulai bersin-bersin tak terkendali. Kehadirannya lebih mirip pasien flu berat yang tersesat daripada pengawas birokrasi.
+
+Untuk menambah kekacauan, PDI AW juga muncul di karnaval, membawa clipboard dan stopwatch, mengklaim sedang melakukan "studi etnografi partisipatoris mengenai implementasi regulasi unik di ranah hiburan populer". Dia langsung memberikan ceramah dadakan kepada kerumunan yang sedang antri naik Ontang-Anting, menjelaskan teori chaos dan bagaimana seekor llama berseruling di Cikampek secara teoritis dapat mempengaruhi pola migrasi kupu-kupu Monarch di Meksiko. Tidak ada yang mengerti, tapi karena dia memakai banyak gelar, orang-orang mengangguk saja.
+
+## Resolusi yang Agak Mengecewakan (Tapi Lucu)
+
+Di ambang keputusasaan, tepat sebelum batas waktu inspeksi terakhir, Jubaedah mendapat ilham dari cucunya yang sedang bermain boneka. Dia berlari ke toko mainan grosir dan membeli boneka llama terbesar yang dia temukan, seukuran asli, dengan bulu sintetis yang tampak meyakinkan dari jarak lima meter (atau jika mata Anda berair karena alergi). Dengan bantuan teknisi sound system panggung dangdutnya, dia memasang tape recorder kecil yang disembunyikan di dalam mulut boneka itu. Rekaman suara seruling sunda yang merdu tapi sedikit cempreng siap diputar dengan satu tombol.
+
+Saat tim inspeksi – terdiri dari dua petugas KKPA yang sudah lelah, PDI AW yang masih berteori, dan Bambang yang kini bersin setiap sepuluh detik – tiba di depan "panggung utama" (sebuah panggung kayu reyot di sebelah Tong Setan), Jubaedah dengan bangga memberi isyarat. Operator sound system menekan tombol.
+
+Sreeekkk... Ngiuuung... tut tut tuuuut... Suara seruling (yang agak cempreng) mengalun dari mulut sang llama boneka.
+
+Tepat pada saat itu, Bambang mengeluarkan bersin terkuatnya hari itu, sebuah ledakan yang membuat kacamatanya melorot. PDI AW sedang asyik menjelaskan konsep entropi kepada penjual es teh jumbo, sama sekali tidak memperhatikan si llama. Dua petugas KKPA, yang hanya ingin segera menyelesaikan tugas dan pulang, saling pandang, mengangguk cepat.
+
+"Baik, Bu Jubaedah," kata petugas senior, buru-buru mencentang formulirnya. "Secara... eh... teknis... ada hewan berkaki empat... ada suara alat tiup... tiga bar mayor... ya, sepertinya sudah sesuai. Laporan selesai."
+
+Mereka bergegas pergi sebelum Jubaedah sempat menawarkan gorengan lagi. Jubaedah tersenyum penuh kemenangan. PDI AW mulai mencatat observasi untuk makalah berikutnya: "Analisis Psiko-Akustik dan Potensi Disrupsi Pasar oleh Llama Artifisial dalam Ekosistem Karnaval Pinggiran". Bambang, sambil mengelap hidungnya yang meler, kembali ke kantor arsip, merasa tugas negara telah diemban, meskipun dia sedikit heran kenapa bulu boneka sintetis bisa memicu alergi separah itu.
+
+Karnaval Jubaedah Jaya terus berputar. Lima jenis gorengan tetap mengepulkan asapnya. Dan di kedalaman Arsip Nasional, Pasal 42 Ayat J Bis kembali terselip di antara tumpukan kertas lain, diam-diam menunggu korban birokrasi berikutnya, mungkin seratus tahun lagi, mungkin besok pagi. Siapa tahu? Di Republik Absurdistan, apa pun bisa terjadi, terutama jika melibatkan gorengan dan llama.
+
+---
+
+**Illustration:** "A chaotic carnival scene at night. In the center, a slightly cross-eyed, life-sized stuffed llama doll stands awkwardly on a rickety wooden stage. A hidden tape recorder in its mouth emits musical notes symbols. In front of the stage, a woman carnival owner (Jubaedah) beams proudly. To the side, a stuffy bureaucrat (Bambang) is having a massive sneezing fit, handkerchief covering his face, eyes watering profusely. Another academic-looking man with thick glasses (PDI AW) is enthusiastically explaining a complex diagram about sound waves to a bewildered cotton candy vendor. Two nervous officials in khaki uniforms are hastily checking off a form, eager to leave. The background is filled with blurry flashing lights from rides and food stalls selling various fried snacks."

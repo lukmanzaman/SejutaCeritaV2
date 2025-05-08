@@ -1,0 +1,51 @@
+# Manifesto Martabak Melawan Misteri Mebel
+
+## Kota yang Lebih Akrab dengan Lubang daripada Sapaan
+
+Kleponville adalah jenis kota kecil yang peta wisatanya lebih banyak menampilkan gambar tanda tanya daripada tempat menarik. Bukan karena misterius secara glamor, tapi lebih karena tidak ada yang benar-benar yakin apa yang sebenarnya ada di sana selain kantor pos yang selalu kehabisan perangko dan patung pendiri kota yang separuh wajahnya hilang dimakan cuaca (atau mungkin, seperti dugaan beberapa warga, dicuri oleh sindikat pematung jalanan yang kekurangan bahan baku). Belakangan ini, Kleponville menghadapi dua krisis yang, meski berbeda skala, sama-sama mengganggu rutinitas minum teh sore warganya.
+
+Pertama, adalah invasi Coleoptera Lignum Vorax Kleponvillensis, atau yang lebih dikenal warga sebagai Kumbang Penggerek Furnitur Super Menyebalkan (KPFSM). Serangga ini bukan kumbang biasa. Ukurannya sedikit lebih besar dari jempol kaki orang dewasa yang sedang bengkak, memiliki rahang yang mampu mengunyah kayu jati seolah-olah itu kerupuk udang, dan yang paling menjengkelkan, benar-benar kebal terhadap semprotan serangga merek apa pun, termasuk yang iklannya menampilkan dinosaurus kabur ketakutan. Akibatnya, perabotan kayu di seluruh Kleponville mulai menyerupai keju Swiss, penuh lubang-lubang artistik yang tidak diinginkan. Para ahli entomologi dari universitas terdekat hanya bisa menggelengkan kepala, menerbitkan jurnal ilmiah setebal kamus tentang "Pola Lubang Unik KPFSM", dan menyarankan warga untuk beralih ke furnitur berbahan plastik atau logam, sebuah saran yang disambut dengan dengusan kolektif.
+
+Masalah kedua, yang secara statistik lebih senyap namun tak kalah meresahkan, adalah Krisis Komunikasi Total. Entah dipicu oleh radiasi ponsel yang berlebihan, kualitas sinyal Wi-Fi yang buruk, atau sekadar kebosanan kolektif, warga Kleponville nyaris berhenti berbicara satu sama lain secara langsung. Komunikasi berlangsung melalui aplikasi pesan instan, grup WhatsApp yang notifikasinya mengalahkan suara sirine ambulans, dan memo-memo samar yang ditempel di tempat-tempat acak menggunakan selotip motif bunga matahari. Rapat warga membahas solusi masalah kumbang berakhir ricuh bukan karena perdebatan sengit, melainkan karena semua orang terlalu sibuk mengetik balasan di grup "INFO KUMBANG KLEPONVILLE (NO HOAX PLS)" sambil sesekali mengangguk tanpa melihat lawan bicara. Keheningan kota hanya pecah oleh bunyi notifikasi ponsel dan suara kriuk-kriuk halus dari dalam lemari pakaian.
+
+## Insiden Kue Tart dan Eskalasi Kuliner yang Tak Terhindarkan
+
+Semua dimulai di perayaan ulang tahun Pak Lurah yang ke-53, sebuah acara yang dirancang untuk meningkatkan moral warga (dan mungkin, secara diam-diam, untuk menghabiskan anggaran desa sebelum akhir tahun fiskal). Puncak acara adalah pemotongan kue tart raksasa berbentuk Balai Desa Kleponville (lengkap dengan detail jendela yang retak). Saat Pak Lurah, dengan senyum lebar dan pisau kue berkilauan, hendak melakukan potongan pertama, terjadi insiden kecil yang mengubah sejarah Kleponville selamanya.
+
+Seorang bocah bernama Dodo, yang kadar gulanya sudah melampaui batas aman setelah menenggak tiga gelas es sirup, secara tidak sengaja menyenggol lengan Bu Parmi yang sedang membawa sepiring besar kue lapis legit. Kue lapis itu terbang, melayang sejenak di udara seperti UFO persegi, sebelum mendarat telak di wajah Pak Bejo, ketua RT 03, yang kebetulan sedang menjelaskan teori konspirasinya tentang KPFSM yang sebenarnya adalah drone mata-mata pemerintah.
+
+Pak Bejo, yang mengira ini adalah serangan terencana dari faksi politik lawan (yang sebenarnya tidak ada di Kleponville), secara refleks menyambar semangkuk gado-gado dan melemparkannya ke arah kerumunan. Dalam hitungan detik, suasana pesta berubah menjadi medan perang kuliner. Seseorang berteriak, "Serangan onde-onde dari sektor selatan!" disusul rentetan lemparan bola-bola wijen mematikan. Nasi tumpeng yang tadinya berdiri megah kini menjadi amunisi darurat. Sate ayam (tanpa tusuk, syukurlah ada yang masih waras) beterbangan seperti rudal jarak pendek. Perang Makanan Besar Kleponville telah dimulai.
+
+## Simfoni Sisa Makanan dan Manuver Onde-Onde
+
+Apa yang terjadi selanjutnya akan dicatat dalam sejarah Kleponville (jika ada yang ingat untuk menuliskannya di antara membalas pesan WhatsApp) sebagai "Hari Kekacauan Lengket". Jalanan utama kota berubah menjadi lautan saus kacang, ranjau darat berupa bakwan jagung, dan barikade darurat dari tumpukan kerupuk kulit. Warga yang tadinya bisu seribu bahasa kini saling meneriakkan instruksi taktis kuliner. "Awas, Bu RT! Serangan lemper dari jam dua belas!" teriak seorang pemuda sambil berlindung di balik gerobak siomay terbalik.
+
+Nenek Parmi, yang kursi goyang kesayangannya sudah setengah dimakan KPFSM, secara mengejutkan menjadi salah satu kombatan paling efektif. Menggunakan kursinya sebagai perisai bergerak, beliau melancarkan serangan balasan berupa dodol garut yang memiliki daya rekat luar biasa, melumpuhkan lawan-lawannya di tempat. Pak Lurah mencoba menenangkan massa dengan pidato tentang pentingnya persatuan dan kesatuan sambil menghindari lemparan es cendol, tetapi suaranya tenggelam dalam riuh rendah dentuman lontong sayur yang menghantam tembok.
+
+Narator yang bijak mungkin akan berkomentar di sini tentang bagaimana situasi ekstrem dapat memunculkan sisi terliar dari sifat manusia, atau bagaimana makanan, yang seharusnya menyatukan, justru menjadi senjata. Tapi narator cerita ini hanya bisa mencatat bahwa aroma campuran soto ayam, rendang, dan martabak manis yang melayang di udara sungguh membingungkan indra penciuman. Fokus utama semua orang adalah kekacauan itu sendiri, sebuah karnaval absurditas yang tak seorang pun tahu kapan atau bagaimana akan berakhir.
+
+## Kumbang Gourmet dan Epifani di Tengah Kekacauan
+
+Di tengah hiruk-pikuk perang makanan, ketika semua orang sibuk mempertahankan posisi atau mencari amunisi tambahan (seperti sisa pecel lele semalam), seorang anak kecil bernama Intan, yang lebih tertarik mengamati serangga daripada melempar makanan, memperhatikan sesuatu yang aneh. Di sela-sela pertempuran, di antara genangan kuah opor dan remah-remah rengginang, tampak kerumunan kecil yang tidak biasa. Itu adalah KPFSM.
+
+Puluhan, bahkan ratusan, kumbang penggerek furnitur super menyebalkan itu tidak lagi berada di dalam rumah, menggerogoti kaki meja atau bingkai jendela. Mereka berkumpul di jalanan, berpesta pora pada sisa-sisa makanan yang berceceran. Seekor kumbang terlihat asyik mengunyah sisa martabak manis, yang lain tampak menikmati lumuran bumbu sate di aspal. Dengan kata lain, hama paling ditakuti di Kleponville ternyata memiliki sweet tooth dan lebih memilih glasir donat daripada kayu mahoni.
+
+Intan menunjuk penemuan ini kepada ibunya, yang awalnya mengira itu hanya halusinasi akibat terlalu banyak menghirup aroma terasi. Namun, perlahan tapi pasti, kabar menyebar di antara para kombatan. Perang mulai mereda saat warga satu per satu menyadari fenomena aneh ini. Kumbang-kumbang itu, musuh bersama mereka, kini sibuk menyantap sisa-sisa perang mereka sendiri. Kekacauan perang makanan, secara tidak sengaja, telah menyediakan prasmanan raksasa yang mengalihkan perhatian para kumbang dari furnitur kesayangan mereka.
+
+## Operasi Sapu Bersih dan Kembalinya Kata-Kata
+
+Ketika lemparan terakhir berupa tahu gejrot mendarat tanpa menimbulkan balasan, keheningan yang canggung menyelimuti Kleponville. Warga memandang sekeliling pada kekacauan yang mereka ciptakan: jalanan lengket, dinding berlumuran saus, dan aroma yang membingungkan. Di tengah semua itu, KPFSM masih asyik berpesta.
+
+Sadar bahwa membiarkan sisa makanan membusuk akan menimbulkan masalah baru (seperti invasi lalat seukuran burung dara), warga Kleponville, untuk pertama kalinya dalam berbulan-bulan, mulai berbicara satu sama lain tanpa perantara layar ponsel. "Pak Bejo, bisa tolong ambilkan selang air itu?" pinta Bu Parmi. "Hati-hati, Bu Lurah, ada ranjau nagasari di dekat kaki Anda," peringat seorang warga.
+
+Proses pembersihan besar-besaran dimulai. Ember, kain pel, sikat, dan kata-kata yang telah lama hilang kembali digunakan. Mereka bekerja bahu-membahu, menggosok noda rendang dari trotoar, menyekop tumpukan sisa nasi uduk, dan sesekali tertawa canggung mengingat absurditas hari itu. Komunikasi yang macet perlahan mencair, didorong oleh kebutuhan praktis untuk membersihkan kekacauan bersama. Grup WhatsApp masih ramai, tetapi kali ini isinya koordinasi pembagian tugas bersih-bersih, bukan lagi meme kumbang atau keluhan anonim.
+
+## Kesimpulan yang Agak Lengket Tapi Memuaskan
+
+Kleponville tidak langsung berubah menjadi kota teladan. Masih ada selotip bunga matahari di tiang listrik, dan kantor pos mungkin masih akan kehabisan perangko besok. Tetapi, dua masalah besar mereka telah teratasi dengan cara yang paling tidak terduga. KPFSM, setelah menemukan surga kuliner di jalanan, tampaknya kehilangan minat pada furnitur kayu dan mulai mengembangkan preferensi rasa yang lebih kompleks (ada laporan mereka terlihat pilih-pilih antara sisa martabak keju atau cokelat). Dan yang terpenting, warga Kleponville kembali berbicara. Mungkin belum fasih, mungkin masih sedikit canggung, tetapi setidaknya mereka tidak lagi membutuhkan emoji untuk menyampaikan maksud.
+
+Semua berkat perang makanan yang kacau, tidak disengaja, dan agak menjijikkan. Ini adalah pengingat yang aneh bahwa terkadang, solusi untuk masalah yang paling rumit tidak datang dari rencana matang atau teknologi canggih, melainkan dari lemparan kue lapis yang salah sasaran dan daya tarik universal martabak manis, bahkan bagi kumbang penggerek furnitur super menyebalkan sekalipun.
+
+---
+
+**Illustration:** "A chaotic street scene in a small town square, littered with colorful food splatters (rice, noodles, sauces). In the foreground, several oversized, grumpy-looking beetles resembling giant woodlice are happily munching on scattered pieces of Indonesian snacks like onde-onde and martabak. In the background, townspeople in slightly food-stained clothes are awkwardly starting to talk to each other while holding cleaning supplies, looking bewildered but relieved. The overall tone is absurdly cheerful chaos."

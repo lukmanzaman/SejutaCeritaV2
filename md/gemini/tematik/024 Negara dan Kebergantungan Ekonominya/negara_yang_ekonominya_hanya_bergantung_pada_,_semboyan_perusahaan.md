@@ -1,0 +1,51 @@
+# Kredo Komersial Kedaulatan Konstitusional
+
+## Departemen Dimana Kata Menjadi Mata Uang (Secara Harfiah, Mungkin)
+
+Republik Sloganistan adalah negara yang unik. Bukan karena pemandangannya yang spektakuler (sebagian besar terdiri dari gedung perkantoran berwarna krem dan beberapa taman yang rumputnya dipotong dengan presisi geometris yang mencurigakan), bukan pula karena kulinernya yang eksotis (makanan nasionalnya adalah biskuit tawar berlogo sponsor). Keunikan Sloganistan terletak pada fondasi ekonominya: semboyan perusahaan. Ya, Anda tidak salah baca. Seluruh Produk Domestik Bruto negara ini, neraca perdagangannya, bahkan mungkin harga diri nasionalnya, bergantung sepenuhnya pada kemampuannya merangkai kata-kata menarik yang bisa ditempel di akhir iklan televisi atau dicetak tebal di brosur.
+
+Di jantung mesin ekonomi yang aneh ini berdenyutlah Kementerian Slogan Nasional (KSN), sebuah bangunan monolitik yang arsitekturnya tampak seperti persilangan antara kuil Yunani kuno dan gudang IKEA. Di sinilah Budi Pegawai-Tetap menghabiskan sebagian besar jam bangunnya. Budi adalah seorang Pengrajin Kata Tingkat Tiga, posisi yang terdengar jauh lebih megah daripada kenyataannya, yang sebagian besar melibatkan tugas mengisi formulir permintaan slogan rangkap tujuh dan memastikan mesin kopi di pantry divisi tidak kehabisan gula rendah kalori.
+
+Hari itu, suasana di KSN lebih muram dari biasanya. Bahkan gumaman mesin faksimili terdengar seperti erangan putus asa. Sloganistan sedang dilanda resesi sloganik. Semboyan-semboyan andalan mereka seperti "XYZ Corp: Karena... Kenapa Tidak?" atau "Produk ABC: Setidaknya Tidak Beracun" mulai kehilangan daya pikat di pasar global. Perusahaan multinasional kini lebih menyukai slogan hasil algoritma kuantum atau yang dibisikkan oleh influencer yang sedang viral karena tersandung karpet merah.
+
+## Proyek Ambisius dan Bisikan di Balik Arsip
+
+Krisis ini memuncak ketika Presiden Sloganistan, Jenderal (Purn.) Retoriko Ambisius – seorang pria yang gaya rambutnya menentang gravitasi dan keyakinan dirinya menentang logika – mengumumkan "Proyek Megaslogan Alpha." Ini bukan sekadar proyek, ini adalah panggilan nasional. Tujuannya: menciptakan satu semboyan pamungkas, sebuah Mahakarya Verbal yang tidak hanya akan menyelamatkan ekonomi, tetapi juga mungkin bisa digunakan untuk menenangkan bayi rewel atau mengusir hama dari ladang (efek samping yang belum teruji, tapi sangat diharapkan).
+
+"Rekan-rekan Pengrajin Kata!" gemuruh suara Presiden Retoriko dari layar raksasa di aula KSN. "Saatnya kita tunjukkan pada dunia bahwa Sloganistan adalah... adalah... yah, pokoknya kita tunjukkan sesuatu yang hebat! Dengan Megaslogan Alpha, kita akan... kita akan... mencapai sesuatu yang signifikan!" Pidatonya disambut tepuk tangan yang terdengar lebih seperti kewajiban daripada antusiasme.
+
+Sementara seluruh KSN sibuk mengikuti rapat koordinasi tanpa akhir tentang font apa yang paling "megah" untuk Megaslogan Alpha, Budi, dalam upayanya menghindari rapat tersebut dengan alasan mencari staples (alasan klasik), secara tidak sengaja tersesat ke bagian arsip bawah tanah. Tempat itu berbau debu, kertas tua, dan ambisi yang terlupakan. Di sanalah ia bertemu Pak Tua Pelupa tapi Ingat Detail Aneh, kepala arsiparis yang lebih sering mengira Budi adalah tukang ledeng yang datang untuk memperbaiki pipa imajiner.
+
+Di antara tumpukan dokumen bertuliskan "Slogan Gagal Total (Jangan Dibuka Lagi)" dan "Ide Brilian yang Ternyata Tidak Begitu Brilian Setelah Makan Siang," Budi menemukan sebuah map lusuh bertanda "SANGAT RAHASIA - Mungkin." Di dalamnya, terdapat catatan-catatan samar tentang "Semboyan Asli," sebuah frasa legendaris yang konon menjadi batu pertama pembangunan Sloganistan. Catatan itu menyebutkan kekuatan persuasifnya yang luar biasa, kemampuannya untuk "meyakinkan siapa saja tentang apa saja," sebelum akhirnya hilang secara misterius beberapa dekade lalu, bersama dengan Menteri Slogan pertama yang hobi mengoleksi perangko langka dan alibi yang meragukan.
+
+Penemuan ini menggelitik rasa ingin tahu Budi, sebuah sensasi yang jarang ia rasakan sejak terakhir kali ia mencoba mencari tahu mengapa donat di kantin selalu memiliki lubang yang ukurannya tidak konsisten. Ia mulai menyelidiki, dibantu (atau lebih sering direcoki) oleh Pak Tua Pelupa yang ingat persis warna kaus kaki Menteri Slogan pertama pada hari ia menghilang (biru dengan motif bebek kecil), tetapi lupa di mana ia meletakkan kunci ruang arsip lima menit yang lalu.
+
+Sementara itu, di lantai atas, Wakil Menteri Slogan, Ibu Lirih Berbisik – seorang wanita yang gerak-geriknya sehalus asap dan suaranya nyaris tak terdengar, seolah ia takut membangunkan debu di ruangan – tampak sangat mendukung Proyek Megaslogan Alpha. Ia terlihat sibuk mengawasi para Pengrajin Kata, memberikan masukan-masukan samar seperti, "Mungkin coba tambahkan sedikit... esensi?" atau "Kurang... resonansi eksponensial." Banyak yang curiga ia punya agenda tersembunyi, mungkin ingin menjual formula rahasia pembuatan slogan medioker Sloganistan ke negara tetangga, Republik Jingle Iklan yang Agak Norak. Kecurigaan ini, tentu saja, adalah umpan palsu yang sempurna.
+
+## Kebenaran yang Tercetak dan Krisis Identitas Nasional
+
+Penyelidikan Budi membawanya menyusuri jejak petunjuk yang absurd: sebuah catatan kaki di manual mesin tik tua, pesan tersembunyi dalam lirik lagu mars perusahaan pembuat penjepit kertas, dan kesaksian samar dari seorang petugas kebersihan yang bersumpah pernah melihat Menteri Slogan pertama berbicara dengan sebuah pot tanaman ficus. Akhirnya, semua petunjuk mengarah ke sebuah ruangan tersembunyi di balik rak buku palsu di kantor Presiden Retoriko sendiri.
+
+Dengan jantung berdebar (mungkin karena naik tangga terlalu cepat), Budi membuka pintu rahasia itu. Di dalamnya, bukan gulungan perkamen berisi kata-kata sakti yang ia harapkan. Bukan pula tumpukan emas batangan berlogo sponsor. Yang ada hanyalah sebuah mesin tua berdebu, tampak seperti persilangan antara mesin cetak koran era Victoria dan alat pemanggang roti industri. Di sisinya, terdapat sebuah plakat kecil bertuliskan: "Mesin Pencetak Kebahagiaan Finansial - Model Asli."
+
+Saat itulah kepingan puzzle yang aneh mulai menyatu di benak Budi, membentuk gambaran yang jauh lebih aneh dari yang pernah ia bayangkan. "Semboyan Asli" bukanlah sebuah kalimat. Itu adalah kode aktivasi untuk mesin ini. Dan mesin ini tidak mencetak slogan. Ia mencetak uang. Mata uang asing. Dolar, Euro, Yen, dalam kualitas yang begitu sempurna hingga nyaris tidak bisa dibedakan dari aslinya.
+
+Seluruh ekonomi Sloganistan, seluruh kebanggaan nasionalnya akan "industri slogan," ternyata hanyalah sebuah fasad raksasa, sebuah pengalihan perhatian yang dirancang dengan sangat rumit untuk menutupi operasi pemalsuan uang terbesar dalam sejarah (yang tidak diketahui siapa pun). Penjualan slogan yang lesu itu nyata, tetapi tidak pernah menjadi tulang punggung ekonomi. Tulang punggungnya adalah mesin tua berdebu ini.
+
+Proyek Megaslogan Alpha? Bukan upaya menciptakan slogan super, melainkan upaya putus asa Presiden Retoriko untuk secara tidak sengaja "menemukan" kembali kode aktivasi yang hilang (kemungkinan besar dilupakan oleh pendiri negara setelah terlalu banyak minum kopi). Ibu Lirih Berbisik? Ia tahu tentang mesin itu sepanjang waktu, dan rencananya adalah mengambil alih kendali mesin itu untuk mendanai ambisinya sendiri yang tidak jelas, mungkin untuk membeli pulau pribadi atau memonopoli pasar pita perekat global.
+
+## Resolusi yang Meragukan dan Masa Depan yang Tidak Jelas
+
+Tiba-tiba, pintu ruangan itu terbuka. Presiden Retoriko dan Ibu Lirih Berbisik masuk, wajah mereka menunjukkan campuran antara keterkejutan (melihat Budi) dan keserakahan (melihat mesin). Terjadilah konfrontasi yang paling antiklimaks dalam sejarah konfrontasi. Tidak ada tembak-menembak atau kejar-kejaran dramatis. Hanya perdebatan sengit tentang siapa yang berhak menekan tombol mana, diselingi argumen tentang interpretasi pasal-pasal dalam buku manual mesin yang sudah lapuk.
+
+"Ini aset nasional!" seru Presiden Retoriko, mencoba tampak berwibawa sambil menyeka keringat di dahinya.  
+"Aset yang pengelolaannya jelas membutuhkan sentuhan yang lebih... halus," bisik Ibu Lirih, matanya berkilat menatap deretan tuas dan tombol.  
+Budi berdiri di tengah, memegang satu-satunya salinan catatan berisi sebagian kode aktivasi yang berhasil ia temukan. Ia dihadapkan pada pilihan: mengungkap kebenaran dan memicu kehancuran ekonomi (dan mungkin identitas) negaranya, atau membiarkan sandiwara ini terus berjalan.
+
+Apa yang terjadi selanjutnya agak kabur. Ada yang bilang Budi secara tidak sengaja menjatuhkan catatan itu ke dalam mekanisme mesin, menyebabkannya mengeluarkan suara mendesis aneh sebelum mati total. Ada juga yang berbisik bahwa ia berhasil mengaktifkannya, dan Sloganistan kini diam-diam menjadi negara terkaya di dunia, meskipun warganya masih mengeluh tentang kualitas biskuit nasional. Versi lain menyebutkan Budi hanya mengangkat bahu, berjalan keluar ruangan, dan memutuskan untuk mengambil cuti panjang untuk belajar merajut.
+
+Nasib Sloganistan tetap menjadi teka-teki. Mungkin mereka menemukan sumber pendapatan baru yang lebih aneh lagi, seperti mengekspor keheningan canggung atau menjadi konsultan ahli dalam seni menunda-nunda pekerjaan. Yang pasti, di suatu tempat di gedung KSN, formulir permintaan slogan rangkap tujuh masih harus diisi, dan mesin kopi masih sering kehabisan gula. Karena sejatinya, serumit atau seabsurd apapun sebuah sistem, birokrasi akan selalu menemukan jalannya.
+
+---
+
+**Illustration:** "A bewildered office worker in a drab suit (Budi) standing in a dusty secret room between a pompous general with gravity-defying hair (President Retoriko) and a shadowy woman whispering conspiratorially (Ibu Lirih). They are all staring in confusion at a ludicrously large, ancient printing press that looks like a cross between a Victorian steam engine and a giant toaster, labeled 'Financial Happiness Printer - Original Model'. Instead of slogans, stacks of perfectly counterfeited US dollars are haphazardly spilling out of it. The general is holding a megaphone, the whispering woman holds a feather duster menacingly, and Budi holds a single, torn piece of paper with question marks written on it."

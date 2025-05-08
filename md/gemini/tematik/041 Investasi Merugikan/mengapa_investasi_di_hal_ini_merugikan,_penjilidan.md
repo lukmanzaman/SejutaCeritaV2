@@ -1,0 +1,41 @@
+# Petaka Finansial Akibat Sampul dan Perekat
+
+## Sebuah Renungan di Tepi Cangkir Teh Melati yang Hampir Dingin
+
+Investasi, kata orang bijak yang mungkin tidak pernah benar-benar berinvestasi dalam apa pun selain koleksi prangko bergambar capung langka, adalah tentang melihat potensi di mana orang lain hanya melihat tumpukan kertas atau, dalam kasus spesifik yang menghantui dompet dan kewarasan saya, tumpukan kertas yang perlu disatukan dengan lem dan sampul. Ah, penjilidan. Sebuah kata yang terdengar begitu kokoh, begitu menjanjikan keteraturan di dunia yang semakin digital dan serampangan. Siapa sangka kegiatan yang tampak mulia—memberi buku rumah yang layak—bisa berubah menjadi lubang hitam finansial yang menyedot harapan, mimpi, dan sisa saldo rekening saya dengan kecepatan yang bahkan akan membuat malu lubang hitam sungguhan?
+
+Saya, Broto Nugroho, seorang pria paruh baya dengan kecenderungan optimisme yang naif dan kepercayaan berlebih pada grafik batang berwarna cerah, memutuskan untuk terjun ke dunia penjilidan buku. Bukan sekadar penjilidan fotokopi skripsi mahasiswa tingkat akhir yang panik, oh bukan. Visi saya lebih agung: penjilidan custom untuk para bibliofil, edisi terbatas, restorasi manuskrip kuno (atau setidaknya buku resep nenek yang sudah lapuk). Kedengarannya seperti ceruk pasar yang solid, bukan? Di era di mana semua serba virtual, sentuhan fisik sebuah buku yang terjilid rapi seharusnya menjadi kemewahan yang dicari. Setidaknya, itulah yang dikatakan oleh Profesor Adiwignyo Sastraprawira, seorang konsultan bisnis merangkap ahli filsafat kertas yang saya temui di seminar "Zen dan Seni Melipat Kuitansi Pajak".
+
+## Konsultasi yang Membuka Mata (ke Arah yang Salah)
+
+Profesor Adiwignyo, dengan kacamatanya yang melorot dan kebiasaan mengetuk-ngetuk meja dengan jari telunjuk seolah sedang mengirimkan kode morse rahasia kepada alam semesta, menjelaskan teorinya dengan penuh semangat. "Pak Broto," katanya, suaranya bergetar oleh antusiasme (atau mungkin karena terlalu banyak minum kopi luwak fermentasi ganda), "Penjilidan bukan sekadar merekatkan kertas! Ini adalah tentang harmonisasi frekuensi resonansi selulosa! Anda harus memilih lem yang tidak hanya kuat secara fisik, tetapi juga selaras secara energetik dengan konten buku!"
+
+Saat itu, saya seharusnya curiga. Alarm di kepala saya, yang biasanya berbunyi nyaring bahkan ketika saya salah memilih jenis sambal untuk nasi goreng, entah kenapa bungkam. Mungkin terhipnotis oleh istilah "energetik" atau prospek keuntungan yang digambarkan Profesor Adiwignyo dalam bentuk diagram pai yang tampak sangat lezat. Beliau merekomendasikan formula lem khusus, "Lem Semesta Batin", yang konon dibuat dari getah pohon langka yang hanya tumbuh di lereng gunung mistis saat bulan purnama sejajar dengan konstelasi Ursa Minor, dicampur dengan ekstrak... yah, saya tidak terlalu paham bagian campurannya, terlalu banyak istilah botani esoteris. Harganya? Jangan ditanya. Cukup untuk membeli pulau kecil di antah berantah, mungkin.
+
+Saya juga merekrut tim penjilid yang direkomendasikan oleh Profesor Adiwignyo, "Skuad Presisi Mikroskopik". Mereka adalah sekumpulan individu yang dedikasinya pada detail sungguh mengagumkan, sekaligus mengkhawatirkan. Mereka bisa menghabiskan tiga hari hanya untuk memastikan sudut lipatan halaman sampul depan presisi 89,999 derajat, menggunakan jangka sorong digital dan mikroskop elektron. Masalahnya, mereka sering lupa bahwa buku yang sedang mereka kerjakan adalah novel detektif, bukan manual perakitan satelit.
+
+## Gejala Aneh Mulai Bermunculan
+
+Bisnis dimulai. Pesanan pertama datang: restorasi koleksi puisi cinta Chairil Anwar milik seorang janda kaya raya. Skuad Presisi Mikroskopik bekerja siang malam. Hasilnya? Jahitan benangnya sempurna, setiap milimeter spasinya identik. Sudut sampulnya lebih tajam dari kritik sastra paling pedas. Tapi ada yang aneh. Saat buku itu dikembalikan, sang janda menelepon sambil terisak. Bukan karena terharu oleh puisi, tapi karena setiap kali dia membuka buku itu, dia merasa dorongan tak tertahankan untuk merajut syal berwarna jingga neon. Rupanya, "energi" lem itu sedikit melenceng dari "harmonisasi" yang dijanjikan.
+
+Kasus lain menyusul. Sebuah buku masak resep Nusantara yang dijilid ulang menyebabkan pemiliknya tiba-tiba fasih berbahasa Swahili dialek pesisir. Ensiklopedia sejarah dunia membuat pembacanya yakin bahwa Napoleon Bonaparte sebenarnya adalah seekor wombat yang sangat ambisius. Dan yang terparah, buku panduan meditasi yang baru dijilid membuat orang yang membacanya menjadi sangat, sangat mudah marah, terutama pada lalat buah.
+
+Keluhan pelanggan menumpuk lebih cepat daripada tumpukan kertas yang menunggu dijilid. Pendapatan merosot. Biaya operasional, terutama untuk membeli "Lem Semesta Batin" yang harganya naik setiap kali ada gerhana matahari parsial, melambung tinggi. Saya mencoba berdiskusi dengan Skuad Presisi Mikroskopik, tetapi mereka terlalu sibuk mengkalibrasi ulang mesin potong kertas mereka agar bisa memotong dengan toleransi kesalahan setipis rambut amoeba.
+
+## Pukulan Terakhir: Birokrasi Absurd dan Ngengat Misterius
+
+Di tengah kekacauan itu, datanglah pukulan terakhir. Seorang pria berjas safari warna khaki yang memperkenalkan diri sebagai Bapak Sanusi dari "Badan Pengawas Standar Kelenturan Kertas Nasional" (sebuah badan yang saya yakin baru dibentuk lima menit sebelum dia datang) muncul di bengkel saya. Dia membawa setumpuk formulir dan sebuah alat pengukur aneh yang tampak seperti kombinasi antara penggaris busur dan alat pembuat wafel.
+
+"Pak Broto," katanya dengan nada datar, "Berdasarkan audit acak menggunakan Algoritma Prediksi Kelesuan Sampul versi 7.3b, kami menemukan bahwa tingkat kelenturan rata-rata sampul keras Anda 0,002% di bawah standar nasional yang baru direvisi kemarin sore. Ada denda."
+
+Dendanya? Cukup untuk membiayai ekspedisi pencarian kota Atlantis. Saat saya sedang limbung memikirkan cara membayar denda sambil menenangkan pelanggan yang kini hanya bisa berkomunikasi menggunakan siulan burung kenari, kebenaran yang sesungguhnya terungkap. Bukan karena Profesor Adiwignyo, bukan karena Skuad Presisi, bukan pula karena Bapak Sanusi dan standar kelenturannya.
+
+Salah satu anggota Skuad Presisi, sebut saja namanya Bejo, yang bertugas mengaplikasikan "Lem Semesta Batin", secara tidak sengaja menumpahkan sebotol kecil cairan pemikat serangga eksperimental (dia punya hobi sampingan entomologi amatir) ke dalam tong besar lem tersebut beberapa bulan lalu. Dia pikir tidak akan ada efeknya. Dia salah besar.
+
+Campuran antara lem "energetik" dan cairan pemikat itu ternyata menghasilkan senyawa volatil yang baunya, meskipun tidak terdeteksi hidung manusia, merupakan afrodisiak paling kuat di dunia bagi spesies ngengat buku yang sangat langka dan cerdas: Tinea Paginarum Raptus. Ngengat ini tidak memakan kertas. Oh, tidak. Mereka jauh lebih canggih. Mereka mencuri halaman-halaman spesifik dari buku—biasanya halaman berisi plot twist penting, resep rahasia, atau akhir cerita—untuk ditenun menjadi struktur sarang komunal mereka yang arsitekturnya menyerupai replika miniatur Perpustakaan Alexandria, tersembunyi di dalam sistem ventilasi gedung.
+
+Jadi, investasi saya di penjilidan merugi bukan karena pasar lesu, manajemen buruk, atau kompetisi. Saya merugi karena secara tidak sengaja mendanai proyek konstruksi arsitektural terbesar dalam sejarah per-ngengat-an menggunakan halaman-halaman curian dari buku-buku pelanggan saya, yang semuanya dipicu oleh lem mistis dan kecerobohan seorang entomologis amatir. Sekarang, jika Anda permisi, saya harus memutuskan apakah akan beralih bisnis menjadi pemandu wisata sarang ngengat atau mencoba menjual sisa-sisa buku tanpa akhir cerita ini sebagai "seni konseptual". Mungkin Profesor Adiwignyo punya ide.
+
+---
+
+**Illustration:** "A frantic, middle-aged man in an apron (Broto) stares in horror at a book with half its pages missing, while tiny, sophisticated-looking moths wearing minuscule construction hats fly out from the book's spine, carrying rolled-up pieces of paper towards a complex, Alexandria-library-shaped nest built inside a cutaway view of an air vent. In the background, another worker meticulously measures the corner of a book cover with a giant, overly complex caliper device, oblivious to the chaos."

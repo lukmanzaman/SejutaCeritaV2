@@ -1,0 +1,43 @@
+# Memo Hantu Lantai Tujuh
+
+### Di Mana Kertas Lebih Menakutkan dari Kematian
+
+Gedung Kementerian Bersama bukanlah tempat yang dirancang untuk kegembiraan. Arsitekturnya, perpaduan gaya Brutalisme Soviet yang depresi dan efisiensi ruang ala kandang ayam petelur modern, seolah sengaja dirancang untuk menyedot jiwa siapa saja yang melangkah masuk. Di dalamnya, bersemayamlah beberapa entitas birokrasi yang keberadaannya seringkali lebih merupakan produk sampingan rapat anggaran daripada kebutuhan nyata negara. Dua di antaranya, Kementerian Pengembangan Hal-Hal Sepele (KPHTS) dan Kementerian Koordinasi Urusan Kurang Penting (KKUKP), menghuni lantai yang sama, sebuah fakta geografis yang telah melahirkan tingkat permusuhan yang biasanya hanya ditemukan di antara spesies jamur lendir yang bersaing memperebutkan sepotong roti basi terakhir di alam semesta.
+
+Pemicu perseteruan abadi ini, ironisnya, adalah sesuatu yang sangat penting bagi kelangsungan hidup pegawai negeri: ruang kantor. Lebih spesifik lagi, Sayap Barat Lantai Tujuh. Area ini, menurut legenda urban internal, diberkahi dengan tiga keajaiban: jendela yang menghadap langsung ke tempat parkir VIP (sehingga bisa memantau siapa yang pulang duluan), AC sentral yang hembusannya konsisten di angka 23.5 derajat Celcius (tidak terlalu dingin untuk membuat jari kaku, tidak terlalu panas untuk membuat otak meleleh), dan yang paling sakral, mesin fotokopi merek "Takernah Rusak 5000" yang legendaris.
+
+Saat ini, kedua kementerian berbagi lantai tujuh bagaikan dua anjing galak yang dipaksa berbagi satu tulang—dengan tulang tersebut adalah akses ke mesin fotokopi. Namun, rumor beredar bahwa restrukturisasi anggaran berikutnya akan memaksa salah satu kementerian pindah ke lantai basement, tempat di mana sinyal ponsel lenyap dan satu-satunya teman adalah kecoa seukuran kepalan tangan. Perebutan Sayap Barat Lantai Tujuh pun menjadi perang dingin dengan manuver-manuver halus yang melibatkan sabotase tinta printer, penjadwalan rapat mendadak di jam makan siang, dan penyebaran gosip tentang kebiasaan aneh kepala bagian lawan (seperti dugaan bahwa Pak Purnomo dari KPHTS mengoleksi tutup botol soda bekas).
+
+### Teror di Koridor Berkarpet Merah Pudar
+
+Semuanya dimulai pada suatu Selasa pagi yang kelabu, hari di mana bahkan kopi terasa lebih pahit dari biasanya. Dimas Nugraha, seorang staf junior dari divisi "Pengarsipan Kliping Koran Tidak Relevan" di KKUKP, sedang dalam misi penting mengambil formulir cuti rangkap tiga dari ruang arsip ketika ia melihatnya. Sosok pucat pasi, mengenakan seragam kementerian yang kusut, melayang sekitar sepuluh sentimeter di atas karpet merah pudar di ujung koridor Sayap Timur. Sosok itu tidak bersuara, hanya menatap kosong ke arah mesin dispenser air yang kebetulan sedang rusak.
+
+Dimas, yang reaksi pertamanya adalah mengecek apakah ia salah minum obat maag, hanya bisa mematung. Sosok itu kemudian perlahan memudar, meninggalkan aroma samar kapur barus dan keputusasaan birokratis. Berita menyebar lebih cepat dari memo revisi anggaran. Lantai Tujuh berhantu! Tentu saja, KPHTS segera menuduh KKUKP menyebarkan hoaks untuk menakut-nakuti staf mereka agar pindah. Sebaliknya, KKUKP menduga KPHTS sengaja menciptakan "hantu" (mungkin menggunakan proyektor atau semacamnya) sebagai taktik kotor.
+
+Kejadian aneh pun susul-menyusul. Dokumen-dokumen penting di meja Bu Ratna Paramita, Kepala Bagian Perencanaan Strategis (yang strateginya kebanyakan adalah bagaimana mengalahkan KPHTS) di KKUKP, tiba-tiba berpindah tempat setiap malam, seringkali berakhir di dalam tempat sampah daur ulang dengan catatan kecil bertuliskan "Kurang Strategis". Di sisi lain, komputer Pak Purnomo Adiwinata dari KPHTS mulai mengeluarkan suara-suara aneh seperti ringkihan kuda sekarat setiap kali ia mencoba membuka spreadsheet anggaran. Lift barang, yang biasanya hanya digunakan untuk mengangkut tumpukan formulir setinggi manusia, kini seringkali berhenti sendiri di Lantai Tujuh pada tengah malam, pintunya terbuka perlahan ke koridor yang gelap gulita, seolah menawarkan tumpangan ke alam baka (atau setidaknya ke gudang arsip).
+
+### Senjata Makan Tuan dan Selai Kacang
+
+Ketegangan mencapai puncaknya saat rapat koordinasi antar-kementerian tentang "Optimalisasi Penggunaan Stapler Berkelanjutan". Rapat diadakan di ruang pertemuan utama Lantai Tujuh, tepat di perbatasan wilayah kekuasaan kedua kementerian. Di tengah presentasi PowerPoint membosankan dari KPHTS tentang efisiensi sudut kemiringan saat menjepret kertas, lampu tiba-tiba padam. Kegelapan total menyelimuti ruangan, disusul suara tawa melengking yang mengerikan, yang anehnya terdengar sangat mirip dengan suara Pak Bejo, petugas kebersihan senior, saat berhasil memenangkan tebak skor pertandingan sepak bola.
+
+Ketika lampu darurat menyala beberapa detik kemudian, semua peserta rapat mendapati diri mereka tertutup semacam bubuk putih halus yang berbau seperti bedak bayi kadaluwarsa. Di tengah ruangan, sebuah proyektor tua milik divisi IT KKUKP teronggok di lantai, lensanya masih panas, mengarah ke langit-langit. Di sebelahnya, tergeletak sebuah remot kontrol dengan tombol "Efek Suara Horor #3: Tawa Setan" yang macet.
+
+Penyelidikan internal (yang dipimpin oleh satu-satunya entitas netral di gedung itu, Komisi Pengawas Kebersihan Toilet) akhirnya mengungkap kebenaran yang jauh lebih absurd daripada hantu manapun. "Sosok pucat" yang dilihat Dimas adalah Bambang, pegawai KPHTS bagian "Analisis Dampak Warna Map Terhadap Produktivitas", yang menderita insomnia parah akibat sabotase kopi (seseorang mengganti kopinya dengan versi decaf) dan sering berkeliaran di koridor pada dini hari dengan tatapan kosong.
+
+Dokumen Bu Ratna yang berpindah tempat? Itu ulah Pak Bejo, petugas kebersihan, yang diam-diam dibayar oleh seorang staf KPHTS dengan voucher pijat refleksi untuk "merapikan" meja Bu Ratna setiap malam—definisi "merapikan" yang ternyata sangat subyektif. Suara ringkihan kuda di komputer Pak Purnomo? Hasil karya seorang hacker magang dari KKUKP yang mencoba memasang screensaver kuda poni tapi salah mengunduh file audio dari situs penggemar kuda rodeo.
+
+Bubuk putih di ruang rapat? Tepung terigu dari dapur pantry yang tidak sengaja tersenggol saat teknisi IT KKUKP panik mencoba mematikan proyektor yang korslet setelah mereka gagal mengetes sistem augmented reality untuk maskot kementerian baru (seekor bekantan berkacamata yang bisa menari Jaipong). Tawa melengking? Memang suara Pak Bejo yang sedang mendengarkan siaran ulang pertandingan bola di radionya saat membersihkan lorong sebelah.
+
+Dan lift barang yang berhenti sendiri? Panel kontrolnya ditemukan lengket oleh sesuatu yang diidentifikasi laboratorium forensik (yang biasanya menguji keaslian tanda tangan pada nota dinas) sebagai selai kacang kualitas rendah. Pelakunya tidak pernah ditemukan, tetapi kecurigaan mengarah pada semua orang dan tidak seorang pun secara bersamaan.
+
+### Akhir dari Sebuah Era (atau Sekadar Pindah Lantai)
+
+Skandal "Hantu Tepung Terigu" dan "Selai Kacang Lift Barang" ini cukup memalukan bagi kedua kementerian. Untuk sementara waktu, perang dingin mereda, digantikan oleh suasana canggung seperti dua orang yang baru saja ketahuan saling mencuri makan siang dari kulkas bersama.
+
+Akhirnya, pimpinan tertinggi Gedung Kementerian Bersama, dalam kebijaksanaannya yang tak terbatas (atau mungkin karena sudah lelah mendengar keluhan), memutuskan solusi brilian: Sayap Barat Lantai Tujuh akan dialokasikan untuk divisi baru yang netral, yaitu Pusat Studi Kelayakan Warna Dinding Koridor. KPHTS dan KKUKP tetap berada di lantai yang sama, berbagi mesin fotokopi yang sama, namun kini dengan musuh bersama yang baru: divisi studi kelayakan warna dinding yang entah bagaimana selalu mendapatkan anggaran lebih besar.
+
+Persaingan memang tidak pernah mati di gedung itu. Ia hanya bermutasi, seperti virus flu birokrasi yang kebal terhadap segala jenis vaksin rasionalitas. Dan di suatu tempat di Lantai Tujuh, mesin fotokopi "Takernah Rusak 5000" terus berdengung, menjadi saksi bisu kegilaan yang tak pernah berakhir, siap mencetak rangkap tiga dari memo absurd berikutnya.
+
+---
+
+**Illustration:** "A dimly lit, drab office corridor inside a brutalist government building. Panicked civil servants in ill-fitting suits scatter in comical fear from a malfunctioning, sparking overhead projector casting a blurry, slightly terrifying image of a tapir wearing glasses onto the ceiling. Flour dust hangs in the air. In the foreground, an elderly janitor obliviously mops the floor, wearing headphones and chuckling to himself, while a half-eaten jar of peanut butter sits conspicuously near the elevator buttons."

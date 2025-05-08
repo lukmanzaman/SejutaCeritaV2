@@ -1,0 +1,45 @@
+# Kerikil Di Tangki Bensin Anda
+
+## Sebuah Penemuan yang (Secara Harfiah) Membekukan Lalu Lintas
+
+Di kota Parung Panjang Selatan—yang namanya sendiri merupakan sebuah kontradiksi geografis yang membingungkan, karena letaknya justru di utara Parung Panjang Utara dan sama sekali tidak panjang—terjadi sebuah revolusi. Bukan revolusi politik yang melibatkan teriakan slogan dan spanduk yang salah eja, melainkan revolusi bahan bakar. Penemunya adalah Ir. Dadang Kurniadi, seorang pria paruh baya yang menghabiskan sebagian besar hidupnya merancang saluran irigasi yang membosankan dan jembatan penyeberangan yang bahkan lebih membosankan lagi, sampai suatu sore yang menentukan.
+
+Sore itu, dalam upaya putus asa menciptakan formula semen anti-retak untuk proyek trotoar alun-alun kota (yang retaknya sudah seperti peta jaringan sungai Amazon), Dadang secara tidak sengaja menumpahkan adukan eksperimentalnya ke dalam mesin pemotong rumput tuanya yang sedang terbatuk-batuk. Alih-alih macet total seperti yang diduga akal sehat, mesin itu meraung hidup dengan kekuatan sepuluh kuda nil yang sedang berlomba lari, mengeluarkan asap seputih awan kumulonimbus dan meninggalkan jejak kerikil halus di halaman belakang rumahnya. Dadang, setelah pulih dari keterkejutan dan membersihkan kacamata dari debu semen, menyadari satu hal: dia baru saja menemukan Bahan Bakar Masa Depan™. Atau setidaknya, bahan bakar yang sangat, sangat aneh.
+
+Berita menyebar lebih cepat dari gosip terbaru tentang kepala desa yang diduga memelihara tapir albino. Dalam semalam, "Beton Cair Super Dadang" (nama yang kurang menjual, tapi Dadang bersikeras) menjadi buah bibir. Orang-orang tidak lagi mengantri di SPBU, melainkan di toko material bangunan. Harga semen melonjak, membuat para kontraktor meratap dan para spekulan bahan bangunan tersenyum licik.
+
+## Euforia Berbahan Dasar Silika
+
+Warga Parung Panjang Selatan menyambut inovasi ini dengan antusiasme yang biasanya hanya diperuntukkan bagi diskon minyak goreng atau konser dangdut gratis. Mobil-mobil pick-up tua, motor bebek modifikasi, bahkan traktor tangan yang biasanya hanya menggaruk sawah, kini berbondong-bondong mengisi tangki mereka dengan campuran semen, pasir, dan air yang—menurut klaim Dadang yang semakin percaya diri—"lebih efisien dari pertamax turbo, lebih ramah lingkungan dari sepeda."
+
+Tentu saja, ada beberapa masalah kecil di awal. Pertama, asapnya. Oh, asapnya. Bukan asap hitam atau putih biasa, melainkan kepulan debu abu-abu pekat yang memiliki kecenderungan aneh untuk... mengeras. Dalam beberapa hari, jalanan utama kota dihiasi dengan patung-patung abstrak yang terbentuk dari asap kendaraan yang membeku di udara, menciptakan pemandangan yang sureal sekaligus menyulitkan manuver truk sampah.
+
+Kedua, efek pada mesin. Kendaraan memang berjalan lebih kencang, itu tak terbantahkan. Namun, suara mesinnya berubah. Dari deruman halus menjadi geraman serak, seolah-olah piston dan silindernya sedang menggerutu karena harus mencerna material yang lebih cocok untuk pondasi rumah daripada ruang bakar. Beberapa pemilik melaporkan mobil mereka menjadi "agak keras kepala" atau "terasa lebih berat", seolah-olah mesinnya sedang mempertimbangkan untuk pensiun dini dan menjadi monumen saja.
+
+Santi Widiastuti, wartawan satu-satunya koran lokal "Suara Parung Panjang Selatan" (yang oplahnya lebih kecil dari jumlah penduduk gang buntu di ujung kota), meliput fenomena ini dengan semangat membara. Judul-judul beritanya semakin bombastis: "ERA MINYAK BERAKHIR! BETON ADALAH RAJA!", "DADANG KURNIADI: TESLA DARI PARUNG PANJANG SELATAN?", dan favorit pribadinya, "KENDARAAN ANDA KINI BISA MEMBANGUN JALANNYA SENDIRI!". Fakta bahwa jalanan justru semakin tidak bisa dilalui karena patung asap semen tampaknya luput dari perhatiannya.
+
+Sementara itu, di kantor Dinas Perhubungan, Kebersihan, dan Pertamanan (sebuah kombinasi tugas yang hanya masuk akal di Parung Panjang Selatan), Kepala Dinas, Bapak Drs. H. Bambang Sugondo, M.Si, MBA, PhD (honoris causa dari universitas yang alamatnya tidak bisa dilacak), sedang mengalami migrain struktural. Bagaimana cara mengatur emisi gas buang yang bisa membangun pagar? Perlukah SIM khusus untuk mengemudikan kendaraan yang secara teknis juga merupakan mesin pengaduk semen berjalan? Pertanyaan-pertanyaan ini membuatnya terjaga di malam hari, ditemani secangkir kopi pahit dan setumpuk formulir peraturan yang kini terasa sama usangnya dengan ponsel Nokia 3310.
+
+## Retakan dalam Revolusi
+
+Euforia mulai memudar seiring menumpuknya masalah. Patung-patung asap kini bukan hanya menghiasi jalan utama, tapi juga menyumbat selokan, menutupi rambu lalu lintas, dan secara tidak sengaja mengabadikan seekor kucing yang sedang sial melintas dalam pose berlari yang kaku. Sumber daya utama—semen dan pasir—mulai langka. Orang-orang nekat membongkar pagar tetangga, menggali trotoar di malam hari, bahkan ada desas-desus tentang sindikat pencurian pasir sungai yang kini beroperasi dengan brutalitas kartel narkoba.
+
+Pasar gelap "Beton Oplosan Super Hemat" menjamur. Campurannya bervariasi, mulai dari tanah liat hingga serbuk gergaji, menghasilkan performa yang tidak konsisten dan efek samping yang lebih aneh lagi. Sebuah motor dilaporkan mogok dan mengeluarkan jamur dari knalpotnya setelah diisi beton oplosan merek "Kilat Jaya Semen".
+
+Di tengah kekacauan itu, Ir. Dadang Kurniadi, sang penemu, menikmati status selebriti lokalnya dengan canggung. Dia diundang ke peresmian gapura, acara sunatan massal, bahkan menjadi juri lomba makan kerupuk (meskipun dia tidak yakin apa hubungannya dengan penemuannya). Namun, jauh di lubuk hatinya, keraguan mulai muncul. Dia mengingat kembali sore penemuan itu. Ada satu bahan lagi yang dia tambahkan ke adukan eksperimentalnya, sesuatu yang dia beli murah dari toko bahan kimia tua di gang sempit dekat pasar ikan. Sebotol bubuk putih berlabel "Pengikat Universal X-1000 - Jauhkan dari Logam Panas & Akal Sehat". Dia mengabaikan label itu waktu itu, menganggapnya sebagai lelucon kimiawan eksentrik. Mungkinkah bubuk itu...? (Ini adalah contoh klasik dari apa yang para filsuf sebut sebagai "Oh, sial" momen).
+
+Klimaks terjadi saat perayaan Hari Jadi Kota Parung Panjang Selatan. Puncak acara adalah parade kendaraan hias yang kini semuanya berbahan bakar Beton Cair Super Dadang. Idenya bagus di atas kertas. Praktiknya? Sebuah bencana semen monumental. Saat parade mencapai alun-alun, kombinasi panas mesin, getaran musik dangdut dari sound system truk, dan mungkin kutukan dari arwah para pekerja trotoar, memicu reaksi berantai. Asap membeku lebih cepat, lebih tebal. Dalam hitungan menit, seluruh alun-alun berubah menjadi diorama raksasa yang menggambarkan kepanikan massal dalam balutan semen abu-abu. Walikota, yang sedang melambai dari atas mobil hias berbentuk durian raksasa, kini terperangkap abadi dengan senyum kaku di wajahnya.
+
+Santi Widiastuti, tentu saja, menuliskannya sebagai "Instalasi Seni Spontan Terbesar dalam Sejarah Parung Panjang Selatan".
+
+## Kembali ke Dasar (dan Aspal)
+
+Dalam kepanikan pasca-parade-semen, Dadang akhirnya memberanikan diri memeriksa sisa bubuk "Pengikat Universal X-1000". Dengan tangan gemetar, dia membaca ulang label kecil di belakang botol: "PERINGATAN: Bereaksi hebat dengan logam panas di atas 80°C, menghasilkan energi kinetik tinggi dan residu silikat padat. TIDAK untuk bahan bakar. Serius. Kami tidak bercanda. Anda akan menyesal."
+
+Ternyata, beton itu sendiri tidak terbakar. Ia hanya medium. Bubuk misterius itulah biang keroknya, bereaksi dengan panas mesin untuk menciptakan ledakan energi mikro yang mendorong piston, sambil melepaskan produk sampingan yang sangat efisien dalam mengubah udara menjadi patung. Beton hanya membuat campuran itu cukup kental untuk tidak langsung menguap atau meledak hebat. Penemuan Dadang bukanlah bahan bakar revolusioner, melainkan cara yang sangat tidak efisien dan berbahaya untuk membuat mesin berjalan sekaligus memproduksi karya seni jalanan yang tidak diinginkan.
+
+Parung Panjang Selatan perlahan kembali normal, meskipun 'normal' kini mencakup tim khusus pemecah patung semen dan larangan keras membawa adukan beton ke dekat kendaraan bermotor. Ir. Dadang Kurniadi, setelah meminta maaf secara terbuka (yang diliput Santi dengan judul "Sang Jenius Mengakui Kerendahan Hati"), banting setir membuka usaha "Solusi Cepat Kerak Semen Kurniadi". Usahanya cukup sukses, mengingat jumlah kerak semen yang harus dibersihkan di kota itu. Alun-alun kota kini memiliki monumen permanen: sisa-sisa mobil hias durian raksasa yang terlalu sulit dihancurkan, sebagai pengingat abadi akan ambisi, kebodohan, dan daya rekat semen yang luar biasa.
+
+---
+
+**Illustration:** "A chaotic town square frozen in time by grey, hardened cement smoke billowing from various absurd vehicles (a tractor, a modified motorcycle, a giant durian-shaped parade float). People are stuck mid-panic, including a mayor waving rigidly from the durian float. The style is comical, slightly absurd, with a vintage cartoon feel."

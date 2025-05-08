@@ -1,0 +1,49 @@
+# Riak Tak Terduga dari Dasar Samudra
+
+### Ketika Surat Lebih Basah dari Amplopnya
+
+Budi Prawiro menjalani hidupnya dengan keteraturan yang membuat jadwal kereta api terlihat seperti pesta dadakan yang liar. Sebagai akuntan junior di firma "Hitung Mundur & Rekan", hari-harinya dihabiskan untuk memastikan bahwa angka-angka di sisi kiri sama persis dengan angka-angka di sisi kanan, sebuah simetri yang menenangkan jiwanya yang mendambakan kepastian. Kepastian adalah selimut hangat Budi di dunia yang penuh variabel acak seperti rasa baru keripik kentang atau tren mode terbaru yang melibatkan celana kargo dengan terlalu banyak kantong.
+
+Maka, bisa dibayangkan keterkejutan Budi ketika suatu Selasa pagi yang cerah dan membosankan, sebuah surat tiba. Bukan surat biasa berisi tagihan atau penawaran kartu kredit dengan bunga mencekik. Surat ini datang dalam amplop tebal berwarna biru laut pudar, disegel dengan lilin yang berbentuk seperti gurita kecil yang tampak kesal, dan dialamatkan kepadanya dengan tulisan tangan yang elegan namun sedikit miring, seolah-olah ditulis di atas kapal yang sedang oleng. Pengirimnya: Firma Hukum Maritim Internasional "Salomon, Gurita & Rekan". Nama yang terdengar lebih cocok untuk restoran seafood daripada lembaga hukum.
+
+Surat itu, yang ditulis dalam bahasa hukum yang begitu berbelit-belit hingga Budi curiga pengacaranya dibayar per koma, pada intinya menyatakan bahwa Paman Buyut Ketiga dari Sisi Sepupu Nenek yang Hampir Terlupakan, Kapten Barnabas "Nemo" Wirasubrata (tidak ada hubungan dengan kapten fiksi terkenal, hanya kebetulan nama yang membuat keluarga sedikit malu), telah berpulang ke locker Davy Jones, atau setidaknya ke alam baka versi pelaut. Dan yang lebih penting, Kapten Nemo meninggalkan warisan untuk Budi. Bukan kapal pesiar, bukan peti harta karun, bukan pula pulau tropis pribadi. Warisannya adalah: sebuah Terumbu Karang. Lengkap. Utuh. Beserta segala biota yang melekat padanya, termasuk, kemungkinan besar, beberapa jenis kepiting yang pemarah.
+
+### Birokrasi Bawah Laut dan Kegelisahan Darat
+
+Pikiran Budi langsung berputar seperti pusaran air di bak mandi. Mewarisi terumbu karang? Apa artinya itu? Apakah dia sekarang pemilik sah dari sekumpulan polip karang dan ikan badut? Apakah dia harus membayar Pajak Bumi dan Bangunan Bawah Air? Apakah ada sertifikat kepemilikan terumbu? Dan yang paling penting, di mana letaknya? Surat itu hanya menyertakan serangkaian koordinat yang, setelah Budi cek di aplikasi peta ponselnya (yang sempat hang sebentar, mungkin karena permintaan yang aneh), menunjuk ke suatu titik di tengah lautan yang luasnya membuat kantor akuntansinya terasa seperti lemari sapu. Area itu, menurut beberapa forum daring yang meragukan, dikenal sebagai "Persegi Panjang Pasifik yang Cenderung Membuat Kompas Berputar Tak Menentu".
+
+Pertemuan dengan perwakilan "Salomon, Gurita & Rekan" tidak banyak membantu. Bapak Hiu namanya, seorang pria tambun dengan senyum permanen yang memperlihatkan gigi lebih banyak dari yang dianggap wajar secara biologis. "Ah, Tuan Prawiro," sapanya, suaranya seperti kerikil yang digerus ombak. "Selamat atas warisan unik Anda! Sebuah ekosistem yang berfungsi penuh! Tanggung jawab yang luar biasa!"
+
+"Tanggung jawab?" tanya Budi, merasa sedikit mual. "Tanggung jawab apa?"
+
+"Oh, standar saja," jawab Bapak Hiu sambil mengibaskan tangannya yang bersirip... eh, berjari besar. "Memastikan kelestariannya, menjaga dari pengeboman ikan ilegal, mungkin sesekali membersihkan sampah plastik yang terbawa arus... Anda tahu, hal-hal kecil." Bapak Hiu kemudian menyodorkan setumpuk dokumen setebal kamus, berisi klausul-klausul seperti "Kewajiban Pewaris untuk Mencegah Pemutihan Karang Akibat Perubahan Iklim Global" dan "Larangan Memindahkan Anemon Laut Tanpa Izin Tertulis dari Neptunus (atau perwakilan resminya)". Budi mulai curiga warisan ini lebih mirip pekerjaan rumah abadi daripada hadiah.
+
+Keluarga Budi bereaksi dengan campuran antara kebingungan dan antusiasme yang salah arah. Ibunya khawatir Budi akan mencoba snorkeling di sana dan terseret arus ke Atlantis. Ayahnya, setelah gagasan awal tentang pasar gelap biota laut (yang langsung ditepis oleh tatapan tajam istrinya), menyarankan agar Budi menyewakannya sebagai lokasi syuting film dokumenter alam. Adiknya, seorang influencer media sosial yang bercita-cita tinggi, sudah membayangkan konten "My Private Coral Reef Tour!" dengan tagar #Blessed #OceanLife #WarisanAntiMainstream.
+
+Di tengah kebingungan ini, muncul Dr. Karina Plankton, seorang wanita energik yang memperkenalkan diri sebagai "Konsultan Ekosistem Terumbu Independen". Dia menawarkan "paket pemantauan jarak jauh" menggunakan "teknologi drone bawah air canggih" (yang tampak mencurigakan seperti mainan kapal selam remote control) dengan biaya bulanan yang cukup untuk membeli akuarium air laut ukuran sedang setiap minggu. Budi mencium bau amis, dan kali ini bukan dari laut. Mungkinkah warisan ini hanyalah kedok untuk sesuatu yang lain? Harta karun terpendam? Skema pencucian uang Paman Nemo yang rumit melibatkan ikan kakatua?
+
+### Penemuan di Persegi Panjang yang Membingungkan
+
+Didorong oleh rasa penasaran yang mengalahkan rasa takut tenggelam (dan keinginan untuk membuktikan bahwa Dr. Plankton adalah penipu), Budi memutuskan untuk melihat sendiri warisannya. Setelah menabung gaji tiga bulan dan menjual koleksi perangko masa kecilnya yang ternyata tidak berharga, dia menyewa sebuah perahu nelayan reyot bernama "Harapan Tipis". Kaptennya, Pak Sobirin, seorang pria tua yang lebih banyak menghabiskan waktu untuk meramal cuaca dari pola awan daripada melihat peta, setuju mengantarnya ke koordinat misterius itu dengan bayaran tambahan berupa sekardus mi instan rasa kari ayam.
+
+Perjalanan itu sendiri adalah sebuah petualangan absurd. Mereka dihadang oleh sekawanan lumba-lumba yang sepertinya sedang melakukan protes terorganisir (mungkin menuntut kuota ikan yang lebih adil), hampir menabrak gunung es mini yang tersesat dari Antartika (atau mungkin hanya bongkahan styrofoam raksasa), dan Pak Sobirin bersikeras bahwa mereka diikuti oleh Kraken (yang ternyata hanya bayangan awan gelap).
+
+Akhirnya, setelah berminggu-minggu di laut (atau mungkin hanya tiga hari, waktu terasa relatif ketika satu-satunya hiburan adalah menghitung ombak), mereka tiba di koordinat yang dituju. GPS berbunyi bip dengan nada finalitas. Budi menahan napas, membayangkan terumbu karang megah berwarna-warni, ikan tropis yang menari-nari, mungkin putri duyung yang sedang minum teh.
+
+Yang dia lihat hanyalah hamparan laut biru yang tenang dan tak berujung. Dan... sebuah pelampung oranye kusam yang bergoyang lembut ditiup angin. Pelampung itu tampak tua, teritip menempel di sisinya seperti dekorasi yang tidak diinginkan. Di pelampung itu, terpasang sebuah plakat logam kecil yang sudah agak berkarat. Dengan jantung berdebar (karena harapan atau mabuk laut, dia tidak yakin), Budi meminta Pak Sobirin mendekat. Tulisannya terbaca:
+
+“SELAMAT, ANAK MUDA! ANDA SECARA RESMI MEWARISI TANGGUNG JAWAB MORAL UNTUK TIDAK MERUSAK APA PUN DI SEKITAR SINI. JAGA BAIK-BAIK KETIDAKBERADAAN INI. SALAM HANGAT (DAN SEDIKIT BASAH), PAMAN BUYUT NEMO (YANG ITU, YANG SUKA LAUT).”
+
+### Makna di Balik Kekosongan
+
+Tidak ada terumbu karang fisik. Tidak ada ikan badut. Tidak ada harta karun. Yang ada hanyalah laut lepas dan sebuah pelampung dengan pesan aneh. Warisan itu bukanlah properti, melainkan sebuah konsep. Sebuah lelucon kosmik? Atau sebuah metafora yang terlalu dalam untuk dipahami oleh seorang akuntan?
+
+Bapak Hiu, ketika dihubungi via telepon satelit yang sinyalnya putus-nyambung, tertawa terbahak-bahak (suaranya seperti anjing laut batuk). "Ah, ya! Bagian terbaiknya! Paman Anda adalah seorang pecinta lingkungan yang eksentrik. Dia muak dengan keserakahan manusia. Jadi, dia 'mewariskan' area laut yang masih perawan ini, menggunakan celah hukum maritim kuno, untuk memastikan setidaknya satu anggota keluarganya 'memiliki' tanggung jawab menjaganya, meskipun secara teknis tidak ada yang bisa dimiliki di laut lepas. Firma kami didanai oleh yayasan rahasianya untuk memastikan 'warisan tak terlihat' seperti ini terus berjalan. Anggap saja ini sebagai amal yang sangat, sangat membingungkan."
+
+Budi duduk di geladak "Harapan Tipis", menatap pelampung oranye itu. Dia tidak marah. Dia tidak kecewa. Dia hanya... bingung dengan cara yang anehnya memuaskan. Dia tidak kaya, tapi dia punya cerita yang jauh lebih baik daripada sekadar mewarisi deposito atau saham. Dia adalah penjaga resmi dari 'ketiadaan' di tengah Persegi Panjang Pasifik yang Agak Membingungkan.
+
+Kembali ke daratan, Budi melanjutkan hidupnya sebagai akuntan. Tapi ada yang berubah. Dia memulai blog berjudul "Catatan Harian Penjaga Terumbu Karang Tak Kasatmata", yang isinya sebagian besar keluhan tentang birokrasi laut dan tips menghindari penawaran 'pemantauan jarak jauh'. Anehnya, blog itu populer. Orang-orang menyumbang recehan untuk 'dana pelestarian pelampung'. Budi Prawiro, sang akuntan, kini juga seorang filantropis kelautan paling absurd di dunia. Dan setiap kali ada pesta kantor, dia punya jawaban paling keren ketika ditanya apa yang baru: "Oh, tidak banyak. Hanya mengurus terumbu karang warisan saya. Yah, semacam. Ini rumit." Hidupnya mungkin masih penuh angka, tapi sekarang ada sedikit riak tak terduga di permukaannya yang tenang.
+
+---
+
+**Illustration:** "A bewildered accountant in a slightly-too-small life vest stands on a tiny, rusty fishing boat named 'Harapan Tipis' in the middle of a vast, empty blue ocean. He's staring quizzically at a single, old orange buoy floating nearby, which has a small, weathered metal plaque on it. The captain, an old man with a weather-beaten face, is asleep at the helm, snoring peacefully. The overall mood is comically underwhelming and absurdly vast."

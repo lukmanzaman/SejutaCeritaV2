@@ -1,0 +1,47 @@
+# Harmoni Manis Beraroma Kacau
+
+### Mimpi Basah Sang Juru Arsip
+
+Budi Santoso menghabiskan sebagian besar hidupnya di antara tumpukan kertas yang berbau seperti debu purba dan keputusasaan birokrasi. Sebagai Staf Sub-Bagian Pengarsipan Dokumen Non-Esensial di Dinas Pertamanan dan Pemakaman (iya, dua hal itu digabung demi efisiensi anggaran yang legendaris), puncaknya Budi adalah menemukan kembali formulir cuti tahun 1987 milik seorang pegawai yang sudah pensiun dua dekade lalu. Namun, jauh di dalam lubuk hatinya yang tertimbun map coklat, Budi memendam impian liar: menjadi seorang virtuoso keyboard, seorang maestro synthesizer yang mampu membuat jari-jemarinya menari di atas tuts seperti belalang sembah yang sedang disko.
+
+Sayangnya, realitas sering kali lebih mirip nota dinas daripada konser rock. Upaya otodidaknya berakhir tragis. Keyboard Casio pinjaman dari keponakannya lebih sering mengeluarkan bunyi "meong" elektronik yang menyedihkan daripada melodi megah. Buku panduan "Keyboard untuk Pemula Total dalam 3 Hari (atau Mungkin 3 Dekade)" hanya membuatnya pusing dengan diagram akord yang tampak seperti denah pelarian dari penjara dengan keamanan maksimum. Rekan kerjanya, Ibu Puryanti dari bagian Tata Usaha, pernah berkomentar dengan kebaikan hati yang menusuk, "Main musik itu bagus, Dik Budi, tapi mungkin lebih cocok kalau pakai segitiga saja? Lebih… minimalis."
+
+Lingkungan kerjanya pun tak membantu. Kantor Dinas Pertamanan dan Pemakaman adalah sebuah monumen kemuraman arsitektural tahun 70-an, dengan dinding bercat krem kusam, lampu neon yang berkedip-kedip seolah mengirim pesan SOS dalam kode Morse, dan jam dinding yang detaknya terdengar seperti hitungan mundur menuju akhir pekan yang masih terasa sejauh galaksi Andromeda.
+
+### Penemuan Ajaib di Gang Senggol
+
+Suatu sore yang gerah dan sama sekali tidak istimewa, saat Budi sedang dalam perjalanan pulang sambil merenungi nasib tuts keyboardnya yang malang, kakinya secara tidak sengaja (atau mungkin didorong oleh takdir yang punya selera humor aneh) membawanya ke sebuah gang sempit yang terjepit di antara toko fotokopi dan warung pecel lele. Di sana, terselip sebuah kios mungil dengan papan nama yang ditulis tangan seadanya: "Manisan Melodi - Tingkatkan Bakat Anda dengan Satu Kunyahan!"
+
+Penasaran bercampur skeptis (proporsi 30:70, seperti komposisi kopi instan favoritnya), Budi mendekat. Di balik etalase kaca yang sedikit buram, berjajar toples-toples berisi permen berwarna-warni dengan label nama yang lebih aneh dari mimpi demam: 'Senin Pagi Cerah', 'Hujan Gerimis di Atap Seng', 'Debat Kusir Tengah Malam', 'Antrian Toilet Umum', dan yang paling menarik perhatiannya, 'Kesepian di Hari Libur'.
+
+Penjualnya adalah seorang pria paruh baya dengan kacamata tebal dan senyum yang tampak permanen, seolah dipasang dengan baut. "Selamat datang, Tuan Pencari Harmoni!" sapanya dengan nada yang terlalu antusias untuk ukuran sebuah kios di gang senggol. "Ingin membuka potensi musikal terpendam? Cobalah 'Synesthesia Sweets' kami! Satu permen, satu skill!"
+
+Menurut penjelasan si penjual (yang terdengar seperti campuran antara brosur MLM dan dialog film fiksi ilmiah anggaran rendah), permen-permen ini diformulasikan secara khusus untuk merangsang bagian otak yang bertanggung jawab atas persepsi sensorik dan kreativitas musik. Setiap rasa, klaimnya, akan mengaktifkan kemampuan musikal spesifik, tergantung pada 'profil neuro-aromatik' unik permen tersebut. Ini terdengar sangat canggih dan, sejujurnya, sangat tidak masuk akal. Tapi Budi, yang sudah di titik putus asa musikal, memutuskan untuk mempertaruhkan uang makan siangnya. Dia membeli tiga rasa: 'Senin Pagi Cerah' (karena terdengar optimis), 'Hujan Gerimis di Atap Seng' (karena terdengar puitis), dan 'Kesepian di Hari Libur' (karena… yah, karena penasaran saja).
+
+### Eksperimen Rasa dan Nada
+
+Malam itu, di apartemennya yang sempit, Budi menatap keyboard Casio-nya dengan harapan baru. Dia membuka bungkus permen 'Senin Pagi Cerah'. Warnanya kuning menyilaukan dan rasanya… aneh. Seperti campuran jeruk keprok, deterjen lemon, dan semangat palsu yang dipaksakan. Begitu permen itu lumer di mulutnya, sensasi aneh menjalari ujung jarinya. Dia meletakkan jari di atas tuts, dan tanpa berpikir, jemarinya memainkan jingle iklan pasta gigi terkenal dengan sempurna, lengkap dengan aransemen minor opsional yang bahkan tidak ada di versi aslinya. Dia mencoba memainkan lagu lain, tapi tidak bisa. Hanya jingle itu. Lagi dan lagi. Rupanya, 'Senin Pagi Cerah' hanya memberinya bakat spesifik untuk jingle pasta gigi. Berguna? Mungkin jika dia ingin melamar kerja di departemen marketing perusahaan pasta gigi.
+
+Keesokan harinya, langit mendung dan gerimis mulai turun. Ini kesempatan emas! Budi membuka permen 'Hujan Gerimis di Atap Seng'. Warnanya biru kelabu dan rasanya seperti ozon, tanah basah, dan sedikit kesedihan nostalgia. Efeknya kali ini lebih dramatis. Saat tetesan air hujan mengetuk-ngetuk jendela apartemennya, Budi merasa aliran melodi jazz blues yang kompleks mengalir begitu saja dari otaknya ke jari-jarinya. Dia memainkan improvisasi yang rumit, penuh dengan akord disonan yang entah bagaimana terdengar pas, seolah-olah jiwanya telah dirasuki arwah Miles Davis yang sedang bosan. Namun, begitu hujan reda, kemampuannya lenyap seketika. Dia kembali menjadi Budi si juru arsip yang hanya bisa menghasilkan bunyi "meong" dari keyboardnya. Efek samping tambahan: setiap kali mendengar suara klakson mobil, dia melihat kilatan warna ungu di sudut matanya.
+
+### Bencana di Departemen Pengarsipan
+
+Merasa sedikit lebih percaya diri (atau mungkin hanya mabuk gula aneh), Budi memutuskan membawa keyboard Casio-nya ke kantor. Rencananya adalah, saat istirahat makan siang, dia akan diam-diam memainkan beberapa nada (jika kebetulan hujan atau ada iklan pasta gigi di radio kantor) untuk mengesankan Ibu Puryanti.
+
+Namun, rencana jarang berjalan mulus di dunia nyata, terutama jika melibatkan permen ajaib rasa abstrak. Saat jam makan siang tiba, Budi merasa gugup. Tangannya gemetar saat membuka bekal nasi kotak. Tanpa sadar, untuk menenangkan diri, dia merogoh saku dan mengunyah permen terakhir: 'Kesepian di Hari Libur'. Warnanya putih pucat dan rasanya… hampa. Seperti udara di ruangan kosong, debu di rak buku tua, dan keheningan setelah telepon ditutup.
+
+Dia duduk di depan keyboardnya, berniat memainkan jingle pasta gigi sebagai pemanasan. Tapi yang keluar bukanlah nada ceria pembersih gigi. Yang mengalir adalah melodi yang begitu menyayat hati, penuh kerinduan dan keputusasaan yang mendalam, seolah-olah Chopin baru saja mengalami patah hati hebat setelah ditolak pinjaman bank. Nada-nadanya merambat pelan di udara kantor yang pengap.
+
+Reaksi yang terjadi sungguh di luar dugaan. Pak Hardiman, kepala bagian yang terkenal bermuka datar seperti tembok, tiba-tiba terisak pelan di mejanya. Ibu Puryanti mulai menangis tersedu-sedu sambil memeluk tumpukan map. Sekretaris direksi, Mbak Laras, yang biasanya ceria, kini meraung-raung seperti kehilangan kucing kesayangan. Dalam lima menit, seluruh lantai Departemen Pengarsipan Dokumen Non-Esensial berubah menjadi adegan melodrama massal. Air mata mengalir deras, tisu ludes, dan suara isak tangis bersaing dengan detak jam dinding yang kini terdengar semakin menyedihkan. Budi sendiri merasa ingin menangis, tapi lebih karena panik melihat kekacauan yang disebabkan oleh permainan keyboardnya.
+
+### Realitas yang Sedikit Lengket
+
+Kekacauan itu baru mereda setelah Pak Hardiman, dengan mata bengkak, menyalahkan sistem ventilasi yang "mungkin menyebarkan gas penyebab kesedihan" dan memerintahkan semua orang untuk mengambil cuti setengah hari. Budi buru-buru menyembunyikan keyboard dan sisa bungkus permen 'Kesepian di Hari Libur' di bawah tumpukan dokumen Rencana Strategis Lima Tahunan yang tak pernah dibaca siapa pun.
+
+Penasaran dengan sumber bencana ini, Budi kembali ke gang senggol. Kios 'Manisan Melodi' masih ada, tapi penjualnya berbeda. Kali ini seorang pemuda berwajah cemas yang mengaku sebagai mahasiswa desain produk tingkat akhir. "Oh, permen 'Synesthesia Sweets' itu?" katanya gugup. "Itu… eh… proyek tugas akhir saya, Pak. Eksperimen rasa. Saya cuma disuruh jaga kios sama dosen pembimbing. Efek sampingnya… belum sepenuhnya teruji. Brosurnya itu saya karang sendiri biar keren." Rupanya, penjual pertama yang misterius itu hanyalah dosen pembimbingnya yang numpang lewat. Tidak ada konspirasi musik global, tidak ada teknologi neuro-aromatik canggih. Hanya permen aneh buatan mahasiswa magang.
+
+Budi pulang dengan perasaan campur aduk antara lega dan kecewa. Bakat instan itu ternyata lebih merepotkan daripada membanggakan. Lantai kantor mungkin masih sedikit lengket karena genangan air mata massal kemarin. Dia menatap keyboard Casio-nya. Mungkin, pikirnya, tidak ada jalan pintas menuju kehebatan musik. Mungkin dia memang harus belajar dari buku panduan membosankan itu, satu akord menyedihkan pada satu waktu. Atau mungkin dia memang lebih cocok dengan instrumen segitiga. Setidaknya, kecil kemungkinannya segitiga bisa menyebabkan tangisan massal di kantor. Siapa tahu?
+
+---
+
+**Illustration:** "A bewildered office worker wearing headphones, sitting at a dusty keyboard in a drab office cubicle, while rainbow-colored musical notes made of sticky candy float around his head. His colleagues in the background are dramatically weeping into their paperwork, and a lone, weirdly flavored candy wrapper labeled 'Loneliness on a Holiday' lies on the floor."

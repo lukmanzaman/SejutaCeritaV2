@@ -1,0 +1,45 @@
+# Neoprene Nostalgia di Tanah Gersang
+
+## Pagi yang Anehnya Lengket Tanpa Alasan Jelas
+
+Barnaby Puddlewick terbangun bukan karena alarm jam bekernya yang selalu berbunyi tiga menit lebih lambat dari waktu sebenarnya (sebuah fitur yang ia anggap sebagai bentuk pemberontakan kecil terhadap tirani ketepatan waktu), melainkan karena suara riuh rendah yang anehnya terdengar seperti kepanikan massal yang sedang berusaha keras untuk tetap sopan. Ini agak tidak biasa, mengingat Barnaby tinggal di Kerontonkering, sebuah kota yang namanya diciptakan oleh seorang pendiri yang jelas-jelas kehabisan ide dan hanya melihat ke luar jendela saat itu. Kerontonkering terkenal karena tiga hal: tingkat kekeringannya yang ekstrem, festival tahunannya yang membingungkan, dan populasi yang secara umum menganggap antusiasme berlebihan sebagai gejala penyakit menular.
+
+Namun, pagi itu berbeda. Barnaby menyeret dirinya keluar dari tempat tidur (sebuah proses yang melibatkan negosiasi alot dengan selimutnya) dan melihat keluar jendela. Jalanan dipenuhi warga yang tampak gelisah, saling berbisik dengan wajah pucat pasi. Beberapa orang terlihat panik memeriksa lemari pakaian mereka di teras depan, yang lain mondar-mandir sambil menelepon entah siapa dengan ekspresi putus asa. Penyebab kegemparan universal ini, seperti yang segera Barnaby ketahui dari teriakan tetangganya, Pak Suminar (seorang pria yang hobi mengoleksi debu dalam toples berlabel), adalah sesuatu yang begitu absurd sehingga Barnaby harus memeriksa kalender untuk memastikan dia tidak tertidur selama berbulan-bulan dan terbangun pada tanggal 1 April.
+
+Semua baju selam di Kerontonkering, bahkan mungkin di seluruh dunia (meskipun konsep "seluruh dunia" bagi warga Kerontonkering seringkali tidak melampaui batas kabupaten tetangga), telah lenyap. Hilang begitu saja. Menguap. Raib. Menjadi bagian dari ketiadaan entah bagaimana caranya.
+
+Reaksi pertama Barnaby adalah menguap. Reaksi keduanya adalah bertanya-tanya mengapa ada orang di kota yang letaknya 500 kilometer dari garis pantai terdekat dan memiliki curah hujan tahunan yang bisa ditampung dalam sebuah cangkir teh, merasa perlu untuk panik karena kehilangan pakaian yang dirancang untuk menahan tekanan air laut dalam. Bukankah ini seharusnya menjadi berita baik? Lebih banyak ruang di lemari?
+
+## Komite Tanggap Darurat Kehilangan Karet Sintetis
+
+Tentu saja, pemerintah kota tidak bisa tinggal diam menghadapi krisis eksistensial—maaf, krisis material—sebesar ini. Dalam waktu kurang dari satu jam (rekor kecepatan birokrasi di Kerontonkering, biasanya mereka butuh tiga hari kerja hanya untuk memutuskan jenis kertas apa yang akan digunakan untuk rapat), dibentuklah Komite Penanganan Darurat Absennya Baju Selam Serbaguna (KPADABSS). Rapat perdana mereka diadakan di balai kota, yang pendingin udaranya sudah rusak selama enam tahun terakhir, menambah suasana tegang dan lengket.
+
+Rapat itu sendiri adalah sebuah mahakarya kekacauan yang terorganisir. Ada perdebatan sengit tentang apakah hilangnya baju selam ini merupakan tindakan terorisme akuatik, invasi alien dengan fetisisme neoprene, atau sekadar lelucon yang sangat, sangat tidak lucu dari kota tetangga, Lembah Lembab (yang ironisnya juga cukup kering). Seorang anggota komite, Ibu Pratiwi, yang sebelumnya bekerja di departemen arsip dan kini merasa kualifikasi utamanya adalah kemampuan menyusun map berdasarkan warna, mengusulkan pembentukan sub-komite untuk menyelidiki dampak psikologis jangka panjang dari tidak bisa lagi merasakan sensasi karet menempel di kulit saat suhu udara mencapai 40 derajat Celsius. Usulannya diterima dengan suara bulat, kemungkinan besar karena semua orang terlalu kepanasan untuk berdebat.
+
+Teori konspirasi merebak lebih cepat daripada jamur di musim hujan (sebuah perumpamaan yang sangat tidak relevan di Kerontonkering). Ada yang menyalahkan burung unta mutan, ada yang menuding sindikat pencuri pakaian renang internasional, dan ada pula yang curiga pada Pak Suminar karena koleksi debunya dianggap mencurigakan. Barnaby, yang kebetulan lewat balai kota dalam perjalanannya membeli roti tawar (satu-satunya jenis roti yang tersedia di toko kelontong lokal), tanpa sengaja menjadi pusat perhatian. Sikapnya yang tenang dan tampak tidak peduli di tengah kepanikan massal membuatnya langsung dicurigai sebagai dalang di balik semua ini, atau setidaknya seseorang yang tahu lebih banyak daripada yang dia katakan. Dia diinterogasi selama dua puluh menit oleh seorang petugas keamanan yang lebih tertarik pada merek sepatunya daripada alibinya.
+
+## Mengapa Gurun Merindukan Lautan Buatan
+
+Di sinilah segalanya menjadi semakin aneh, bahkan menurut standar Kerontonkering. Mengapa, oh mengapa, penduduk kota gurun ini begitu terpukul oleh hilangnya baju selam? Jawabannya terletak pada tradisi paling absurd di kota itu: Festival Guyuran Imajinasi Tahunan.
+
+Setiap tahun, pada hari terpanas di musim kemarau, seluruh warga Kerontonkering akan berkumpul di alun-alun kota yang berdebu. Mereka semua, tanpa kecuali, akan mengenakan baju selam kebanggaan mereka—berbagai model, warna, dan tingkat keketatan. Lalu, di bawah komando walikota (yang akan meniup peluit berbentuk ikan buntal), petugas pemadam kebakaran akan menyalakan satu-satunya hidran fungsional di kota dan menyemprotkan air (yang didaur ulang dari sistem irigasi kaktus) ke arah kerumunan. Selama beberapa jam, warga akan berpura-pura berada di pantai tropis, berteriak kegirangan saat disemprot, mencoba berselancar di atas debu, dan membangun istana pasir imajiner.
+
+Baju selam, dalam konteks ini, memiliki fungsi ganda yang krusial. Pertama, ia melindungi kulit dari sengatan matahari yang ganas dan semprotan air yang tekanannya kadang tidak terduga. Kedua, dan yang lebih penting, sensasi ketat dan sedikit gerah dari neoprene memberikan ilusi psikologis bahwa mereka benar-benar sedang "basah-basahan" dan "bermain air", meskipun kenyataannya mereka hanya berdiri di tengah lapangan kering sambil disemprot air keruh.
+
+Itulah mengapa kehilangan baju selam terasa begitu menyakitkan. Bukan tentang menyelam. Ini tentang hilangnya satu-satunya katarsis kolektif mereka, satu-satunya momen di mana mereka bisa melupakan sejenak bahwa mereka tinggal di tempat di mana tanaman pun harus berjuang keras hanya untuk sekadar ada. Mereka merindukan aroma karet yang khas, suara ritsleting yang ditarik, dan perasaan anehnya menyatu dengan kerumunan dalam balutan pakaian yang sama sekali tidak cocok dengan lingkungan. Mereka menyesali saat-saat mereka mengeluh kepanasan di dalam baju selam itu, tidak menyadari betapa berharganya ketidaknyamanan tersebut.
+
+## Solusi Goni dan Gatal Kolektif
+
+Di tengah ratapan nasional atas hilangnya neoprene, Barnaby Puddlewick, yang masih sedikit kesal karena interogasi sepatunya, tanpa sengaja memberikan solusi. Saat ditanya oleh seorang wartawan lokal (yang merangkap sebagai pengantar pizza) tentang perasaannya mengenai krisis ini, Barnaby hanya bergumam, "Baju selam itu kan tidak nyaman. Gerah, lengket. Kenapa tidak pakai karung goni saja? Sama-sama bikin gatal."
+
+Entah bagaimana, gumaman apatis ini sampai ke telinga KPADABSS. Dalam kondisi putus asa dan dehidrasi ringan, ide ini terdengar seperti sebuah pencerahan. Karung goni! Murah, tersedia banyak (gudang gandum tua di pinggir kota punya stok berlimpah), dan yang terpenting, bukan baju selam yang hilang! Keputusan pun dibuat. Festival Guyuran Imajinasi tahun ini akan tetap berjalan, dengan karung goni sebagai pengganti resmi baju selam.
+
+Hasilnya bisa ditebak. Festival tahun itu dikenang sebagai "Musibah Goni Raya". Alun-alun dipenuhi warga yang terbungkus karung goni, terlihat seperti sekumpulan kentang raksasa yang sedang melakukan protes bisu. Saat air disemprotkan, karung goni menyerap air dengan cepat, menjadi berat dan sangat tidak nyaman. Serat-serat kasarnya mengiritasi kulit, menyebabkan gatal-gatal massal yang epik. Serpihan goni menyumbat nosel selang pemadam kebakaran setelah lima menit, mengakhiri "guyuran" lebih awal.
+
+Malam itu, seluruh Kerontonkering menggaruk. Mereka menggaruk sambil merenung. Mereka akhirnya benar-benar mengerti apa yang telah hilang. Bukan sekadar pakaian karet, tapi sebuah simbol. Sebuah tradisi absurd yang, entah bagaimana, membuat kehidupan di gurun sedikit lebih tertahankan. Mereka sungguh-sungguh merindukan baju selam mereka, dengan segala ketidaknyamanannya.
+
+Barnaby Puddlewick? Dia sudah di rumah, dengan tenang menyortir koleksi perangko kaktusnya, sama sekali tidak menyadari bahwa gumamannya telah menyebabkan bencana dermatologis skala kota. Baginya, itu hanyalah hari Selasa yang lain di Kerontonkering.
+
+---
+
+**Illustration:** "A chaotic town square in a desert landscape, filled with people awkwardly wearing burlap sacks instead of wetsuits, looking extremely itchy and miserable while a single fire hose weakly sprays muddy water. One person in the foreground, Barnaby, looks utterly bored and is examining a postage stamp, oblivious to the surrounding itchy chaos. The style should be cartoonish and absurd, reminiscent of Douglas Adams' book covers."

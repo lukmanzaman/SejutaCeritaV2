@@ -1,0 +1,47 @@
+# Institut Kegagalan Berderajat Celcius
+
+## Pengantar ke Ketidakbecusan Terstruktur
+
+Institut Pendidikan Unggul Paramitha, sebuah nama yang terdengar begitu megah hingga hampir menipu siapa pun yang tidak sengaja melirik plang namanya yang sedikit miring dan berkarat di bagian bawah. Institut ini, konon katanya, didirikan dengan tujuan mulia untuk mencetak generasi penerus bangsa yang… yah, setidaknya bisa membedakan mana pintu masuk dan mana jendela darurat. Namun, belakangan ini, reputasi institut merosot lebih cepat daripada harga saham perusahaan penjual topi jerami di musim hujan. Dan penyebabnya? Ah, di situlah letak misteri yang lebih kusut dari kabel earphone yang baru dikeluarkan dari saku.
+
+Perkenalkan Agus Purnomo, seorang pria paruh baya dengan kumis yang tampaknya memiliki rencana hidupnya sendiri, dan jabatan resmi yang tertera di kartu namanya (yang ia cetak sendiri dengan printer rumahan) adalah "Konsultan Dinamika Lingkungan Belajar". Kenyataannya, Agus lebih sering terlihat membawa pel, memperbaiki keran bocor, atau sekadar berdiri termenung di koridor, menatap satu titik spesifik di dinding seolah sedang bernegosiasi dengan molekul debu. Agus-lah narator kita dalam kekacauan ini, dan percayalah, perspektifnya tentang realitas sama stabilnya dengan menara kartu di tengah gempa bumi.
+
+"Semua ini salah teknologi," gumam Agus pada suatu Selasa pagi yang cerah namun penuh firasat buruk, sambil mengencangkan baut pada kaki kursi guru yang goyah. "Terlalu canggih, terlalu sensitif. Manusia belum siap."
+
+## Termometer Biang Kerok dan Teori Konspirasi Lainnya
+
+Yang dimaksud Agus dengan "teknologi" adalah sistem termometer digital terbaru yang dipasang di seluruh penjuru institut beberapa bulan lalu. Bukan sembarang termometer, menurut Agus. Ini adalah Termometer Sensitivitas Kuantum seri TX-9000 (nama ini juga karangan Agus, aslinya hanya termostat AC biasa merek "Dingin Maksimal"). Agus bersikeras bahwa alat ini tidak hanya mengukur suhu ruangan, tetapi juga "tingkat antusiasme siswa dalam satuan micro-kelvin", "ambang kesabaran guru dalam skala Richter-emosi", dan bahkan "potensi kebosanan laten yang mengendap di udara".
+
+"Lihat saja layarnya!" seru Agus, menunjuk sebuah panel kecil di dinding kelas Biologi yang menampilkan angka '24°C' dan ikon kipas angin. "Itu bukan sekadar angka! Itu kode! 24 itu jelas menunjukkan 'Tingkat Atensi Menurun Drastis', dan ikon kipas itu… itu peringatan 'Sirkulasi Ide Kreatif Tersumbat'!"
+
+Menurut teori Agus yang rumit dan melibatkan diagram alir yang ia gambar di belakang kalender bekas, termometer inilah biang keladi dari semua masalah. Setiap kali suhu "tidak ideal" menurut standar algoritma misterius TX-9000 (yang mungkin hanya berarti pendingin ruangan perlu diservis), layar akan menampilkan pesan-pesan samar seperti "Zona Kenyamanan Berlebihan Terdeteksi" atau "Ancaman Kantuk Stadium Awal". Akibatnya, para guru menjadi paranoid, takut dianggap tidak becus oleh mesin, sementara para siswa merasa seperti spesimen laboratorium yang suhu tubuh dan semangat belajarnya terus-menerus dipantau. Hasilnya? Proses belajar mengajar menjadi seefektif mencoba mengajari kucing bermain catur.
+
+Tentu saja, tidak semua orang sepakat dengan teori termometer Agus. Pak Bejo, kepala petugas kebersihan yang bijaksana dan lebih percaya pada sapu ijuk daripada sensor digital, hanya tertawa terbahak-bahak. "Itu cuma pengatur AC, Gus! Kemarin rusak karena ada cicak masuk," katanya. Bu Siti, penjaga kantin yang legendaris dengan bakwan jagungnya yang bisa digunakan sebagai pemberat kertas, juga skeptis. "Yang bikin anak-anak malas itu karena kantin kurang gorengan, bukan karena termometer," ujarnya yakin.
+
+Namun, Agus tak tergoyahkan. Ia bahkan mulai mencurigai adanya konspirasi yang lebih besar. Mengapa tiba-tiba semua kapur tulis di sekolah berubah warna menjadi pink neon? Siapa yang meletakkan patung bebek karet baru di meja kepala sekolah setiap pagi? Agus yakin ini adalah pesan tersembunyi, mungkin dari produsen termometer yang ingin mengacaukan sistem pendidikan global. Ini jelas merupakan umpan palsu yang sempurna untuk mengalihkan perhatian dari masalah sebenarnya, pikir Agus, tanpa menyadari bahwa dialah yang sedang terpancing.
+
+Berbekal obeng multifungsi dan panduan "Hacking untuk Pemula" yang ia unduh dari forum internet yang meragukan, Agus mencoba "mengkalibrasi ulang" sistem termometer. Hasilnya bisa ditebak: sistem alarm kebakaran berbunyi tanpa alasan, menyanyikan lagu dangdut koplo versi chipmunk; lampu koridor berkedip-kedip mengikuti irama detak jantung Agus (yang saat itu cukup kencang karena panik); dan entah bagaimana, mesin penjual minuman otomatis mulai mengeluarkan kaus kaki bekas alih-alih soda.
+
+## Penyingkapan Absurditas Tingkat Institut
+
+Di tengah kekacauan yang semakin menjadi-jadi, muncullah Wati Susanti, seorang wanita muda bersemangat dengan kacamata tebal dan notes yang selalu siap sedia. Ia memperkenalkan dirinya sebagai "Jurnalis Investigasi Independen", meskipun sebagian besar portofolionya terdiri dari artikel tentang resep kue lumpur dan teori konspirasi kucing oren di majalah lokal yang oplahnya tak lebih banyak dari jumlah jari di kedua tangannya.
+
+Wati, yang mencium adanya "skandal pendidikan abad ini", awalnya tertarik dengan teori termometer Agus. Ia mewawancarai Agus panjang lebar, mencatat setiap detail fantastis tentang "frekuensi resonansi kebosanan" dan "algoritma pendeteksi kemalasan". Namun, semakin dalam ia menggali, semakin banyak kejanggalan yang ia temukan. Spesifikasi teknis TX-9000 yang diberikan Agus ternyata cocok dengan deskripsi pengering rambut model lama. Log aktivitas sistem hanya menunjukkan kapan AC dinyalakan dan dimatikan.
+
+Penyelidikan Wati membawanya ke arsip institut yang berdebu dan terlupakan, tempat ia menemukan dokumen yang mengungkapkan kebenaran yang jauh lebih absurd daripada teori termometer mana pun. Ternyata, beberapa tahun lalu, institut ini menjadi kelinci percobaan untuk sebuah metode pengajaran revolusioner (baca: gagal total) yang disebut "Pedagogi Kuantum Holistik". Teori ini, yang dicetuskan oleh seorang profesor eksentrik yang kemudian menghilang secara misterius (kemungkinan besar tersesat di perpustakaan universitasnya sendiri), didasarkan pada prinsip fisika kuantum yang disalahpahami secara spektakuler. Intinya: potensi belajar siswa akan "runtuh" menjadi kenyataan biasa-biasa saja jika "diamati" terlalu intens oleh guru.
+
+Oleh karena itu, para guru di Institut Paramitha diinstruksikan untuk… yah, tidak terlalu memperhatikan siswa mereka. Mereka didorong untuk mengajar sambil menatap langit-langit, memberikan tugas tanpa memeriksanya, dan menghindari kontak mata langsung agar tidak "mengganggu medan potensi kuantum" para siswa. Hasilnya? Sebuah lingkungan di mana ketidaktahuan berkembang biak lebih cepat dari jamur di musim hujan, dan satu-satunya hal yang kuantum adalah jumlah siswa yang benar-benar bingung.
+
+Lalu, bagaimana dengan Agus dan obsesinya pada termometer? Terungkap bahwa Agus dulunya adalah salah satu pendukung paling vokal dari Pedagogi Kuantum. Ketika metode itu jelas-jelas gagal, egonya yang rapuh tidak bisa menerima kenyataan. Secara tidak sadar, ia membutuhkan kambing hitam, sebuah penjelasan sederhana untuk kegagalan kompleks. Dan termometer digital baru yang mengilap itu adalah target yang sempurna. Obsesinya adalah mekanisme pertahanan diri yang rumit, sebuah cara untuk menghindari mengakui bahwa ia pernah percaya pada ide sebodoh itu.
+
+Adapun misteri lainnya? Kapur pink dibeli karena Pak Bejo salah membaca kode pesanan. Bebek karet di meja kepala sekolah? Itu hobi baru Pak Kepala Sekolah untuk mengurangi stres setelah menyadari betapa kacaunya institut yang ia pimpin. Semua hanyalah kebetulan dan kesalahpahaman biasa yang diperparah oleh imajinasi Agus yang terlalu aktif.
+
+## Epilog Ketidakpedulian Universal
+
+Wati Susanti menulis artikel investigasinya yang mengungkap skandal Pedagogi Kuantum dengan penuh semangat. Artikel itu diterbitkan di halaman depan majalah lokal tempat ia bekerja. Namun, dampaknya nol besar. Ternyata, pada edisi yang sama, terjadi kesalahan cetak besar-besaran: resep kue lumpur tercampur dengan kolom ramalan bintang, dan iklan obat kuat muncul di bagian opini pendidikan. Tidak ada yang menganggap serius artikel Wati di tengah kekacauan editorial tersebut.
+
+Institut Pendidikan Unggul Paramitha terus berjalan seperti biasa, atau lebih tepatnya, terus gagal seperti biasa. Para guru masih mengajar dengan setengah hati (meskipun sekarang alasannya lebih karena kebiasaan daripada teori kuantum), para siswa tetap bingung, dan Agus Purnomo masih berdiri di koridor, menatap termometer dengan tatapan penuh curiga, yakin bahwa suatu hari ia akan membongkar konspirasi mesin pengatur suhu itu. Pendidikan gagal bukan karena termometer, bukan pula karena teori kuantum yang gila, tetapi karena kombinasi sempurna antara ide buruk, keengganan untuk mengakui kesalahan, dan ketidakpedulian universal yang nyaman. Dan mungkin, kekurangan gorengan di kantin juga berperan.
+
+---
+
+**Illustration:** "A frantic, middle-aged janitor with a wild mustache, wearing a self-made 'Learning Environment Dynamics Consultant' badge, attempting to 'hack' a standard wall thermostat using a giant wrench and a rubber chicken, while pink chalk dust rains down and rubber ducks inexplicably float in the air around him inside a dilapidated school hallway. The thermostat screen displays nonsensical symbols and a low battery icon."

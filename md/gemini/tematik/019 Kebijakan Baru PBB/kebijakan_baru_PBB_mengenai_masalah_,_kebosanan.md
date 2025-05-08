@@ -1,0 +1,39 @@
+# Dekrit Anti Menguap Sedunia
+
+## Ketika Birokrasi Menemukan Musuh Baru
+
+Perserikatan Bangsa-Bangsa, sebuah entitas global yang sering kali disibukkan dengan hal-hal trivial seperti perdamaian dunia, kelaparan global, dan perdebatan sengit mengenai ukuran standar kursi lipat untuk konferensi internasional, secara mengejutkan mengalihkan perhatiannya pada ancaman yang jauh lebih subtil namun, menurut dokumen setebal 482 halaman yang baru saja dirilis (lengkap dengan diagram pai dan grafik batang yang membingungkan), jauh lebih merusak peradaban: Kebosanan Kronis Skala Pandemi (KKSP).
+
+Resolusi PBB nomor 7G/HL4.b-Psi (yang bunyinya lebih mirip kode Wi-Fi daripada kebijakan global) diadopsi setelah Komite Ad Hoc PBB untuk Evaluasi Tingkat Antusiasme Global (KAPE-TAG) melaporkan temuan yang mengkhawatirkan. Menurut laporan tersebut, yang membutuhkan waktu tiga tahun, anggaran setara PDB negara kecil, dan konsumsi kopi yang bisa mengisi danau Toba, tingkat kebosanan global telah mencapai titik kritis. "Jika tren ini berlanjut," ujar Dr. Araminta Pumble, ketua KAPE-TAG, dalam konferensi pers yang dihadiri oleh tiga jurnalis (dua di antaranya tampak tertidur), "kita berisiko menghadapi penurunan drastis dalam inovasi, partisipasi sosial, dan, yang paling penting, kemauan kolektif untuk berpura-pura tertarik pada presentasi PowerPoint."
+
+Kebijakan baru ini, yang secara resmi dinamai "Mandat Global untuk Stimulasi Proaktif dan Eradikasi Kemonotonan" (disingkat MGSPEK, karena PBB menyukai akronim yang sulit diucapkan), bertujuan untuk memberantas kebosanan dari muka Bumi. Atau setidaknya, menguranginya ke tingkat yang dapat diterima secara statistik, apa pun artinya itu.
+
+## Implementasi yang Menarik (Secara Teoretis)
+
+Implementasi MGSPEK tentu saja tidak sederhana. Pertama, PBB membentuk badan baru: Otoritas Pemantauan Tingkat Keterlibatan (OPTeK). Tugas pertama OPTeK adalah mengembangkan "Skala Kebosanan Internasional Pumble-Quirk" (dinamai menurut Dr. Pumble dan wakilnya, Profesor Quentin Quirk, seorang akademisi yang menghabiskan dua dekade meneliti pola kedipan mata pada orang yang menunggu lift). Skala ini berkisar dari 1 (tertarik secara euforia, setara dengan menemukan kaus kaki yang hilang setelah setahun) hingga 10 (kebosanan katatonik, biasanya hanya tercapai saat terjebak dalam rapat pembahasan anggaran).
+
+Setiap warga negara di negara anggota PBB diwajibkan menginstal aplikasi "MoodMonitor™" di ponsel mereka. Aplikasi ini, menggunakan algoritma canggih yang menganalisis pola ketukan jari di layar, frekuensi helaan napas yang terdeteksi mikrofon, dan (ini bagian yang sedikit kontroversial) pemindaian pupil mata melalui kamera depan, akan memberikan skor kebosanan real-time. Siapa pun yang skornya bertahan di atas 7 selama lebih dari lima belas menit akan menerima notifikasi "Peringatan Kemonotonan Tingkat Oranye" dan saran aktivitas, seperti "Coba jongkok berdiri sepuluh kali" atau "Pikirkan tentang kapibara yang memakai topi". Jika skor mencapai 9, Pasukan Intervensi Stimulasi Cepat (PISC) – tim yang terdiri dari badut terlatih, musisi jalanan, dan motivator antusias – akan dikirim ke lokasi individu tersebut.
+
+Di Jenewa, markas besar OPTeK, sebuah ruangan besar dipenuhi layar monitor yang menampilkan peta dunia dengan titik-titik berwarna. "Hijau berarti terlibat, kuning berarti waspada, merah berarti... yah, merah berarti seseorang mungkin akan segera mulai menyusun surat wasiat hanya karena tidak ada hal lain yang lebih baik untuk dilakukan," jelas Barnaby Cufflink, Kepala Operasi Lapangan OPTeK, sambil menunjuk sebuah titik merah yang berkedip-kedip di atas sebuah kota kecil di pedalaman Inggris. "Ah, itu mungkin Nigel. Dia sedang mengantre di kantor pos. Selalu merah setiap Selasa jam sebelas."
+
+## Reaksi Publik yang Beragam (dan Aneh)
+
+Reaksi publik terhadap MGSPEK bervariasi. Di beberapa negara, kebijakan ini disambut dengan antusiasme yang dipaksakan. Parade "Anti-Bosanation" digelar, menampilkan orang-orang yang berbaris sambil tersenyum lebar secara tidak wajar dan melambai-lambaikan poster bertuliskan slogan seperti "Katakan Tidak pada Menguap!" dan "Hidup Terlalu Singkat untuk Menjadi Datar!".
+
+Namun, di tempat lain, muncul perlawanan. Sebuah gerakan bawah tanah bernama "Aliansi Pembela Hak untuk Merasa Biasa Saja" (APHRMBS) mulai terbentuk. Anggotanya berkomunikasi melalui pesan-pesan samar yang disembunyikan dalam ulasan buku di internet dan bertemu di tempat-tempat yang dijamin membosankan, seperti seminar tentang sejarah perpajakan atau pameran koleksi tutup botol.
+
+Agnes Pettlewood, seorang pustakawan paruh baya yang menemukan kedamaian dalam kesunyian dan aroma buku tua, menjadi ikon perlawanan tanpa sengaja. Aplikasi MoodMonitor™ miliknya terus-menerus mengirimkan peringatan, dan rumahnya sudah tiga kali didatangi oleh PISC. Kunjungan terakhir melibatkan seorang pria berpakaian seperti pisang raksasa yang mencoba mengajaknya bermain tebak kata. "Saya hanya ingin membaca dalam damai," keluh Agnes kepada seorang reporter (yang diam-diam mematikan MoodMonitor™ miliknya). "Apakah itu terlalu berlebihan untuk diminta? Dunia ini sudah cukup bising tanpa perlu ada intervensi stimulasi paksa."
+
+Di sisi lain, beberapa orang justru menemukan cara untuk mengeksploitasi sistem. Pasar gelap "Konten Pembosan Digital" berkembang pesat, menawarkan rekaman suara orang membaca buku telepon, video berjam-jam tentang cat yang mengering, dan bahkan simulasi rapat dewan kota. Tujuannya? Untuk menipu MoodMonitor™ agar berpikir penggunanya sangat bosan, sehingga mereka bisa mendapatkan 'libur stimulasi' atau bahkan kunjungan PISC yang bisa dijadikan konten media sosial viral.
+
+## Sebuah Twist yang Tidak Terlalu Mengejutkan
+
+Kekacauan mencapai puncaknya ketika sebuah memo internal OPTeK bocor ke publik. Memo tersebut, yang ditulis oleh seorang pegawai magang yang tampaknya sangat bosan, mengungkapkan bahwa algoritma MoodMonitor™ sebenarnya tidak serumit yang diklaim. Faktanya, sebagian besar analisis didasarkan pada... jumlah kata "hmm" dan "yah" yang terdeteksi oleh mikrofon ponsel. Semakin sering seseorang bergumam tidak jelas, semakin tinggi skor kebosanannya.
+
+Lebih buruk lagi, terungkap bahwa pendanaan awal untuk MGSPEK berasal dari sebuah perusahaan multinasional besar yang memproduksi minuman energi dan permen karet berkafein tinggi. Kebijakan PBB ini, yang tampak seperti upaya mulia untuk meningkatkan kesejahteraan global, ternyata hanyalah strategi pemasaran yang sangat, sangat rumit.
+
+Dr. Pumble dan Profesor Quirk menghilang secara misterius, diduga sedang berlibur panjang di sebuah pulau terpencil yang tidak memiliki koneksi internet (dan, ironisnya, mungkin sangat membosankan). PBB, dalam upaya menyelamatkan muka, dengan cepat membentuk komite baru: Gugus Tugas Evaluasi Dampak Kebijakan Stimulasi Berlebihan (GATEDKSB). Laporan pertama mereka dijadwalkan rilis dalam lima tahun. Sementara itu, warga dunia dibiarkan merenungkan ironi bahwa upaya global untuk memerangi kebosanan justru menghasilkan tingkat kebingungan, frustrasi, dan drama birokrasi yang jauh lebih menarik daripada kebosanan itu sendiri. Nigel di kantor pos Inggris, bagaimanapun, dilaporkan masih berwarna merah di peta OPTeK. Beberapa hal memang tidak pernah berubah.
+
+---
+
+**Illustration:** "A chaotic scene inside a UN committee room: bureaucrats in suits looking utterly bored, slumped over a long table covered in ridiculously complex charts labeled 'Global Yawn Index' and 'Monotony Mitigation Metrics'. In the center, a lone, overly enthusiastic official in a brightly colored vest (part of the 'Rapid Stimulation Intervention Squad') tries to juggle rubber chickens, while a digital map on the wall shows flashing red dots indicating 'Severe Boredom Hotspots' over seemingly random locations like a post office queue and a DMV."

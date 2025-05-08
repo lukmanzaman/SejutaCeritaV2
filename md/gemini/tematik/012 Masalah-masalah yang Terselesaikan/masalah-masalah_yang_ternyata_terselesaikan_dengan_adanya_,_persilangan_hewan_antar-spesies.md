@@ -1,0 +1,47 @@
+# Fauna Fantastis Penyelesaian Fatalitas Faktual
+
+## Kota yang Dirundung Kemumetan Kronis
+
+Mumetville bukanlah tempat yang akan Anda temukan di brosur pariwisata mana pun, kecuali mungkin di bagian "Tempat yang Sebaiknya Dihindari Jika Anda Menghargai Kewarasan Anda". Kota ini memiliki reputasi unik karena menderita serangkaian masalah yang begitu spesifik dan persisten sehingga membuat para konsultan manajemen perkotaan paling berpengalaman pun hanya bisa menggelengkan kepala, bergumam tentang perlunya liburan panjang, dan kemudian mengirim tagihan yang keterlaluan.
+
+Salah satu masalah paling ikonik adalah "Insiden Siput Aspal Tahunan". Setiap musim semi, tanpa bisa dijelaskan oleh hukum biologi mana pun yang dikenal manusia waras, koloni siput berukuran tidak wajar akan muncul dari sistem drainase kota dan mulai menggerogoti aspal jalanan. Mereka tidak cepat, tentu saja – kecepatan mereka membuat proses pengeringan cat tampak seperti adegan kejar-kejaran mobil beroktan tinggi – tetapi jumlah mereka yang masif dan nafsu makan mereka yang tak terpuaskan terhadap bitumen secara perlahan tapi pasti mengubah infrastruktur Mumetville menjadi semacam keju Swiss berlendir.
+
+Upaya penanggulangan berkisar dari yang konvensional (taburan garam dalam jumlah industrial) hingga yang benar-benar putus asa (mempekerjakan seorang motivator untuk mencoba meyakinkan siput-siput itu tentang manfaat diet rendah karbohidrat). Semuanya gagal total. Garam hanya membuat siput-siput itu sedikit lebih asin saat tak sengaja terinjak, dan motivator tersebut berakhir dengan krisis kepercayaan diri setelah sesi ceramahnya hanya dihadiri oleh seekor siput yang tampaknya tertidur (atau mungkin hanya mencerna aspal dengan lambat).
+
+Masalah lain termasuk gerombolan merpati pos yang secara kolektif menderita amnesia jangka pendek parah, menyebabkan surat-surat penting (seperti tagihan pajak atau undangan pernikahan yang terlambat) berakhir di tempat-tempat aneh seperti dalam sarang burung unta di kebun binatang lokal atau, pada satu kesempatan yang sangat membingungkan, di dalam topi uskup agung saat misa Minggu. Lalu ada parade bebek harian yang entah bagaimana selalu berhasil memilih jam sibuk untuk menyeberang jalan utama kota, menyebabkan kemacetan yang membuat simpul tali sepatu yang paling rumit pun terlihat sederhana.
+
+## Sang Ilmuwan dan Ide Liarnya
+
+Di tengah kekacauan yang terorganisir ini hiduplah Dr. Ignatius "Iggy" Wiryawan, seorang pria yang memandang hukum alam lebih sebagai "saran yang sopan" daripada aturan yang mengikat. Dr. Iggy menghabiskan hari-harinya di laboratoriumnya yang berantakan di pinggir kota, sebuah bangunan yang tampak seperti gudang pupuk yang mengalami krisis identitas arsitektural. Spesialisasinya? Persilangan hewan antar-spesies. Sebuah bidang yang oleh sebagian besar komunitas ilmiah dianggap berada di antara "sangat tidak etis" dan "benar-benar gila".
+
+"Omong kosong!" seru Dr. Iggy pada siapa saja (biasanya kucing liar yang kebetulan lewat) yang mempertanyakan pekerjaannya. "Alam melakukan persilangan sepanjang waktu! Lihatlah liger! Atau mule! Saya hanya... mempercepat prosesnya. Dengan sedikit bantuan laser dan banyak kafein."
+
+Hasil eksperimen awalnya, harus diakui, kurang mengesankan. Ada Hamster-Burung Beo (Ham beo) yang bisa meniru suara decitan roda hamster dengan sempurna tapi tidak bisa terbang. Ada pula Ikan Mas-Kelelawar (Imlawar) yang mampu melakukan ekolokasi di dalam akuariumnya sendiri, sebuah kemampuan yang sama sekali tidak berguna kecuali untuk menemukan pelet makanan yang jatuh ke dasar dengan presisi yang mengganggu. Kreasi-kreasi ini lebih sering menjadi bahan lelucon di kedai kopi lokal daripada solusi praktis untuk masalah Mumetville.
+
+Salah satu ciptaannya yang paling aneh, dan awalnya dianggap sebagai kegagalan total, adalah persilangan antara seekor merpati balap yang sangat cepat dan seekor ular pohon hijau yang terkenal karena tatapan hipnosisnya yang lembut. Hasilnya adalah Meraplar: makhluk sepanjang satu meter dengan bulu merpati, kepala merpati, tetapi tubuh yang melata seperti ular dan sepasang mata kecil yang berputar-putar dengan cara yang membuat orang merasa sedikit mual dan sangat ingin menyerahkan dompet mereka. Meraplar tidak bisa terbang lurus – kombinasi aerodinamika burung dan gerakan melata ular membuatnya terbang dalam pola spiral yang membingungkan – dan lebih sering berakhir tersangkut di kabel listrik daripada mencapai tujuannya. Dr. Iggy menganggapnya sebagai contoh bagus mengapa beberapa ide sebaiknya tetap menjadi ide.
+
+## Ketika Absurditas Menjadi Solusi
+
+Musim semi tiba lagi di Mumetville, dan bersamaan dengan mekarnya bunga-bunga liar yang alergenik, datanglah invasi siput aspal yang tak terhindarkan. Jalanan utama kota sekali lagi berubah menjadi medan pertempuran lambat antara warga yang frustrasi dan moluska yang lapar. Walikota, dalam keputusasaan, mengumumkan "Hari Berburu Siput Nasional" dengan hadiah utama berupa voucher makan gratis di restoran cepat saji lokal (yang ironisnya, terancam bangkrut karena pelanggannya tidak bisa mencapai lokasi akibat jalanan yang rusak).
+
+Dr. Iggy, yang laboratoriumnya kebetulan berada di jalur migrasi siput, merasa terganggu oleh suara kertakan monoton dari ribuan mulut kecil yang mengunyah aspal di luar jendelanya. Dalam momen keisengan murni yang dipicu oleh kurang tidur dan terlalu banyak minuman energi rasa buah naga, dia memutuskan untuk melepaskan Meraplar ke kerumunan siput. "Mungkin setidaknya bisa menakut-nakuti mereka," gumamnya, tanpa harapan besar.
+
+Apa yang terjadi selanjutnya mengubah nasib Mumetville selamanya. Meraplar, yang mendarat dengan kikuk di tengah-tengah koloni siput, secara naluriah menatap makhluk-makhluk berlendir itu dengan mata hipnosisnya. Efeknya instan dan menakjubkan. Alih-alih terus menggerogoti jalanan, ribuan siput itu berhenti serentak. Kemudian, dalam sinkronisasi yang mengerikan, mereka mulai bergerak perlahan menuju trotoar dan dengan tekun membersihkan lumut dan kotoran yang menumpuk di sana. Tatapan Meraplar, yang tidak efektif pada mamalia atau burung, ternyata merupakan alat pengendali pikiran yang sempurna untuk gastropoda pemakan aspal!
+
+Berita menyebar seperti api (atau lebih tepatnya, seperti lendir siput yang menyebar perlahan). Tiba-tiba, Dr. Iggy bukan lagi ilmuwan gila di pinggir kota, melainkan pahlawan lokal. Pemerintah kota segera memesan armada Meraplar untuk "menggembalakan" siput-siput itu agar melakukan pekerjaan pembersihan kota. Jalanan Mumetville mungkin masih berlubang, tetapi trotoarnya menjadi yang terbersih di negara ini.
+
+Terinspirasi oleh kesuksesan yang tidak disengaja ini, Dr. Iggy meninjau kembali "kegagalan"-nya yang lain. Masalah merpati pos pelupa? Dia menyilangkan merpati dengan Gajah (Gajahpati), menghasilkan burung raksasa yang mungkin lambat, tetapi memiliki ingatan yang fenomenal dan belalai kecil yang berguna untuk membawa paket ekstra besar. Surat-surat kini selalu sampai tujuan, meskipun kadang-kadang disertai dengan jejak kaki raksasa di halaman depan rumah.
+
+Kemacetan bebek? Dr. Iggy menciptakan Bebek-Belalang (Belang), bebek yang bisa melompat setinggi tiga meter di udara. Parade bebek harian kini menjadi tontonan akrobatik yang membingungkan, dengan bebek-bebek melompati mobil dan kadang-kadang salah mendarat di dalam convertible yang atapnya terbuka. Kemacetan berkurang, meskipun klaim asuransi untuk "kerusakan akibat unggas melompat" melonjak drastis.
+
+## Era Baru Keanehan yang Efisien
+
+Mumetville tidak pernah menjadi kota yang "normal", tetapi setidaknya sekarang menjadi kota yang aneh dan berfungsi. Masalah-masalah uniknya telah dijawab dengan solusi biologis yang lebih unik lagi. Siput membersihkan trotoar di bawah pengawasan Meraplar, Gajahpati mengantarkan surat dengan efisiensi yang mengesankan (jika sedikit merusak taman), dan Belang melompati lalu lintas dengan gaya yang membingungkan.
+
+Dr. Iggy dianugerahi "Kunci Kota" (yang segera dia coba silangkan dengan seekor kecoa, dengan hasil yang tidak perlu dibahas lebih lanjut) dan laboratoriumnya mendapat dana penelitian yang cukup untuk membeli mesin kopi baru yang canggih. Tentu saja, solusi baru ini menciptakan serangkaian masalah baru yang sama anehnya. Bagaimana cara membuang kotoran Gajahpati yang berukuran mini-van? Apa yang terjadi jika Belang mulai menuntut upah lompatan? Dan siapa yang akan mengawasi Meraplar agar tidak mulai menghipnotis warga untuk menyerahkan pajak mereka dua kali?
+
+Tapi itulah Mumetville. Sebuah kota yang terus-menerus tersandung dari satu masalah absurd ke solusi yang lebih absurd lagi, membuktikan bahwa terkadang, jawaban untuk masalah paling rumit tidak ditemukan dalam logika atau akal sehat, tetapi dalam keberanian untuk bertanya, "Bagaimana jika kita menyilangkan hewan ini dengan hewan itu?"
+
+---
+
+**Illustration:** "A comical scene in Mumetville: a long, pigeon-headed snake-like creature (Meraplar) with hypnotic swirling eyes is staring intently at a massive crowd of giant snails, which are diligently scrubbing the sidewalk with their shells instead of eating the asphalt road next to them. In the background, a giant pigeon with tiny elephant ears and a small trunk (Gajahpati) is carefully delivering a large package, while several ducks with oversized grasshopper legs (Belang) are leaping high over stalled cars in traffic. The style should be whimsical and slightly chaotic, reminiscent of cartoon absurdity."

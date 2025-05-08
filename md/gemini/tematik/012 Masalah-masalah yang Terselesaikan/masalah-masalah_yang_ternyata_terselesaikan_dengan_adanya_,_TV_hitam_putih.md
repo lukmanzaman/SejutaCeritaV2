@@ -1,0 +1,45 @@
+# Resolusi Akhir Layar Kelabu
+
+## Episentrum Masalah yang Anehnya Spesifik
+
+Kelurahan Kembang Kertas, sebuah tempat yang namanya terdengar jauh lebih ceria daripada kenyataannya, sedang dilanda serangkaian kemalangan yang membingungkan bahkan standar kemalangan kelurahan pada umumnya. Pertama, datanglah wabah kebosanan kolosal. Bukan sekadar rasa jenuh menunggu jam makan siang, melainkan kebosanan tingkat akut yang membuat warganya kehilangan minat pada apa pun selain menatap intensitas pola retakan di dinding atau merenungkan makna filosofis dari serat karpet. Produktivitas merosot drastis; bahkan gosip antar tetangga menjadi monoton dan kehilangan daya tariknya.
+
+Kedua, muncul invasi flamingo plastik berwarna pink menyala. Setiap pagi, tanpa gagal, satu atau dua unggas artifisial ini akan muncul tertancap dengan misterius di halaman depan rumah-rumah tertentu. Tidak ada yang tahu siapa pelakunya, atau mengapa mereka memilih flamingo sebagai senjata teror psikologis ringan. Kepala polisi setempat, Pak Hardiman, yang biasanya lebih sibuk menangani kasus kucing hilang atau sengketa batas jemuran, hanya bisa menggaruk kepalanya yang mulai menipis, bergumam tentang kemungkinan adanya "kultus unggas sintetis".
+
+Ketiga, dan mungkin yang paling sengit, adalah Perang Warna Pagar Balai Desa. Dua faksi utama kelurahan – Klub Apresiasi Warna Primer (KAPWP) yang militan dan Serikat Pecinta Nuansa Sekunder (SPNS) yang sama keras kepalanya – terlibat dalam debat kusir berkepanjangan mengenai warna ideal untuk pagar balai desa yang sudah reyot. KAPWP bersikeras pada kombinasi merah-kuning-biru yang patriotik, sementara SPNS memperjuangkan harmoni hijau-ungu-oranye yang dianggap lebih artistik. Pertemuan mediasi selalu berakhir dengan saling lempar sampel cat dan tuduhan "buta warna estetika".
+
+Seolah belum cukup, bencana keempat melanda: semua perangkat berlayar sentuh berwarna di Kelurahan Kembang Kertas mendadak mengalami malfungsi kolektif. Ponsel pintar hanya menampilkan layar pelangi statis, tablet membeku saat membuka galeri foto, bahkan mesin kasir digital di warung Bu Parmi hanya mengeluarkan struk dengan kode-kode aneh berwarna magenta. Kehidupan modern lumpuh seketika.
+
+## Sang Penjaga Tabung Katoda
+
+Di tengah kekacauan ini, hiduplah Barnabas Budiarjo, seorang pensiunan petugas arsip yang dunianya seolah berhenti berputar di tahun 1978. Satu-satunya konsesi Barnabas terhadap modernitas adalah keberadaan sebuah televisi hitam putih 14 inci merek "Pancawarna" – sebuah ironi nama yang sering ia abaikan. TV tua itu, dengan antena dalamnya yang kadang perlu diganjal buku telepon (benda purbakala lain di rumahnya), adalah jendela Barnabas menuju dunia luar, atau lebih tepatnya, dunia luar versi siaran ulang. Tetangga menganggapnya eksentrik, relik zaman batu yang menolak kemajuan warna dan resolusi tinggi.
+
+Sementara kelurahan memanggil para ahli – psikolog spesialis kebosanan eksistensial, ahli ornitologi plastik, mediator konflik warna bersertifikat, dan teknisi gawai berjenggot lebat – Barnabas tetap tenang di rumahnya, menikmati acara kuis jadul yang dipandu oleh presenter dengan rambut mengembang dan setelan kotak-kotak. Para ahli datang dan pergi, menawarkan teori-teori canggih tentang disonansi kognitif kolektif, anomali medan elektromagnetik lokal, dan kemungkinan sabotase oleh produsen cat tembok rival. Semuanya gagal. Flamingo terus bermunculan, warga makin bosan, perang warna memanas, dan ponsel tetap menjadi batu bata berwarna-warni yang mahal.
+
+## Kebetulan yang Tidak Kebetulan
+
+Suatu sore yang gerah, diadakanlah rapat darurat kelurahan di lapangan voli yang terletak persis di sebelah rumah Barnabas. Suasana tegang. Perwakilan KAPWP dan SPNS duduk berjauhan, saling melotot. Warga yang lain tampak lesu, beberapa bahkan tertidur sambil berdiri. Pak Lurah mencoba membacakan agenda rapat, tapi suaranya tenggelam oleh dengung kolektif ketidakpedulian.
+
+Di rumahnya, Barnabas sedang asyik menonton episode klasik "Dapur Nusantara Tempo Doeloe". Karena pendengarannya sudah sedikit berkurang, volume TV "Pancawarna" disetel cukup keras. Begitu kerasnya hingga suara koki legendaris yang sedang mendemonstrasikan cara membuat Semur Jengkol Tanpa Bau itu terdengar jelas sampai ke lapangan voli.
+
+Dan terjadilah keajaiban kecil yang absurd.
+
+Perlahan, dengung ketidakpedulian di lapangan voli mereda. Warga yang tadinya menatap kosong, kini menoleh ke arah sumber suara. Ekspresi bosan mereka sedikit mengendur. Beberapa bahkan tanpa sadar mulai mengangguk-angguk mengikuti irama musik latar acara masak tersebut. Di sudut lapangan, ketua KAPWP dan ketua SPNS, yang tadinya siap beradu argumen tentang pigmen, kini sama-sama terpaku, seolah baru pertama kali menyadari eksistensi konsep "abu-abu".
+
+Lebih aneh lagi, keesokan paginya, tidak ada satu pun flamingo plastik yang muncul. Sama sekali. Beberapa hari kemudian, seorang remaja tanggung dengan wajah penuh jerawat mengaku kepada Pak Hardiman. Ternyata, ia dan teman-temannya lah pelaku prank flamingo itu. Mereka melakukannya karena bosan setengah mati, dan idenya muncul setelah menonton film komedi absurd tahun 70-an – yang kebetulan mereka tonton di TV hitam putih milik kakek si remaja. Mendengar suara acara masak dari rumah Barnabas rupanya membangkitkan rasa bersalah (atau mungkin hanya mengingatkan mereka ada hal lain yang bisa ditonton).
+
+Perang Warna Pagar pun berakhir dengan gencatan senjata yang membingungkan. Setelah tanpa sengaja "terpapar" dunia monokrom dari TV Barnabas selama rapat darurat, kedua kubu sepakat bahwa meributkan warna itu... melelahkan. Mereka memutuskan untuk mengecat pagar dengan warna abu-abu netral, sebuah kompromi yang tidak memuaskan siapa pun secara spesifik, tapi diterima oleh semua orang.
+
+Dan perangkat layar sentuh? Seorang teknisi muda yang kebetulan lewat dan mendengar suara TV Barnabas mendapat ilham. Ia menyadari bahwa menara 5G baru di kelurahan memancarkan gelombang mikro pada frekuensi yang anehnya mengganggu kristal cair pada layar berwarna modern. TV tabung katoda hitam putih milik Barnabas, dengan teknologinya yang "primitif", sama sekali kebal terhadap gangguan tersebut. Solusinya? Memasang filter frekuensi sederhana di menara. Dalam sekejap, ponsel kembali berfungsi, tablet kembali menampilkan foto liburan, dan mesin kasir Bu Parmi berhenti mencetak puisi abstrak berwarna magenta.
+
+## Efek Samping yang Menenangkan
+
+Barnabas Budiarjo, sang penyendiri kuno, mendadak menjadi pahlawan lokal. Namun, misteri sesungguhnya baru terungkap ketika seorang sejarawan amatir iseng meneliti asal-usul TV "Pancawarna" milik Barnabas. Ternyata, TV itu bukan sekadar produk massal biasa. Ia adalah salah satu dari sedikit prototipe yang selamat dari proyek rahasia pemerintah era Orde Baru yang diberi nama sandi "Operasi Tenang Sentosa". Tujuannya adalah menciptakan perangkat yang bisa memancarkan gelombang subsonik frekuensi rendah melalui emisi tabung katoda monokrom, yang secara teori dapat menenangkan agitasi massa dan mengurangi agresivitas. Proyek itu gagal total karena dianggap tidak efektif dan biayanya mahal – atau setidaknya, itulah cerita resminya. TV prototipe itu seharusnya dimusnahkan, tapi entah bagaimana satu unit berakhir di pasar loak tempat Barnabas menemukannya puluhan tahun kemudian.
+
+Efek "menenangkan" yang dirasakan warga Kelurahan Kembang Kertas bukanlah sugesti semata. Itu adalah efek samping yang tidak disengaja dari teknologi usang yang dirancang untuk tujuan yang sama sekali berbeda. Wabah kebosanan mereda bukan karena Semur Jengkol, tapi karena paparan gelombang frekuensi rendah. Perselisihan warna berakhir bukan karena pencerahan filosofis, tapi karena gelombang yang sama meredam tingkat agresivitas. Bahkan mungkin flamingo plastik berhenti muncul karena para remaja pelaku prank juga ikut "tenang" tanpa sadar.
+
+Kelurahan Kembang Kertas akhirnya kembali normal, meskipun sedikit lebih abu-abu dari sebelumnya – secara metaforis, tentu saja. Mereka mencoba mereplikasi TV "Pancawarna", tapi para insinyur modern hanya menggelengkan kepala, menyebut teknologi tabung katoda "tidak efisien" dan "berbahaya". Akhirnya, mereka menyerah dan memutuskan untuk mengadakan festival tahunan "Hari Raya Monokrom", di mana semua warga mengenakan pakaian hitam, putih, dan abu-abu, berkumpul di lapangan voli, dan menonton siaran ulang acara jadul di TV keramat milik Barnabas Budiarjo. Apakah kedamaian itu akan bertahan? Siapa yang tahu. Tapi setidaknya, untuk saat ini, tidak ada lagi flamingo plastik yang mengganggu tidur mereka.
+
+---
+
+**Illustration:** "A quirky, slightly surreal cartoon drawing of a lone, old-fashioned black-and-white television set sitting proudly on a small hill overlooking a village. The TV screen shows a simple grey smiley face. Below, tiny villagers dressed in grey are peacefully going about their day, ignoring colorful, malfunctioning smartphones scattered on the ground. In the distance, a single pink plastic flamingo statue looks dejected and forgotten. The sky is a uniform, flat grey."

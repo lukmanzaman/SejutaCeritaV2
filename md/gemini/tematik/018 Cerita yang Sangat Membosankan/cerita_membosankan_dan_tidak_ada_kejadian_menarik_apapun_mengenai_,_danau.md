@@ -1,0 +1,37 @@
+# Manual Pengoperasian Kebosanan Tepi Danau
+
+## Sebuah Pengantar yang Sama Sekali Tidak Perlu
+
+Danau Situ Nyaris adalah sebuah anomali geografis. Bukan karena bentuknya yang aneh (bentuknya seperti amuba yang menyerah pada kehidupan), bukan pula karena kedalamannya yang misterius (dasarnya mungkin hanya sedalam ember bekas cat), tetapi karena tingkat ketidakmenarikannya yang absolut dan konsisten. Danau ini adalah monumen hidup untuk kata "biasa saja". Airnya tidak pernah biru jernih atau hijau zamrud; ia memilih warna coklat keruh yang pragmatis, warna yang berkata, "Ya, saya air, lalu kenapa?"
+
+Tidak ada legenda monster danau di Situ Nyaris. Pernah ada upaya dari dinas pariwisata lokal untuk menyebarkan rumor tentang seekor ikan gabus raksasa bernama "Gabusaurus", tapi rumor itu gagal total karena satu-satunya saksi mata, Pak Sobirin, penjual es cincau keliling, tertidur saat seharusnya melihat penampakan pertama. Ikan gabus yang sebenarnya di danau itu pun terkenal pemalas dan cenderung menghindari sorotan. Mereka lebih suka bersembunyi di bawah lumpur, mungkin sedang merenungkan betapa tidak menariknya eksistensi mereka.
+
+Bebek-bebek yang berenang di danau ini pun tampaknya telah menandatangani semacam perjanjian non-agresi terhadap segala bentuk kehebohan. Mereka berenang dalam formasi yang membosankan, mengeluarkan suara "kwek" yang monoton dan dapat diprediksi, dan sesekali menyelam hanya untuk muncul kembali dengan ekspresi yang sama datarnya. Upaya seorang mahasiswa ornitologi untuk merekam "pola komunikasi kompleks" bebek Situ Nyaris berakhir dengan kesimpulan bahwa mereka mungkin hanya sedang mendiskusikan jadwal tidur siang.
+
+## Aktivitas (Atau Ketiadaan Aktivitas) di Sekitar Danau
+
+Di tepi danau, terdapat sebuah taman kecil yang dilengkapi dengan bangku-bangku. Bangku-bangku ini menghadap ke danau, seolah-olah dirancang khusus untuk memfasilitasi kontemplasi mendalam tentang ketiadaan. Orang-orang yang duduk di sini jarang berbicara. Mereka hanya menatap permukaan air yang tenang, mungkin berharap terjadi sesuatu—riak air yang tidak biasa, perahu yang terbalik, invasi alien skala kecil—tetapi harapan mereka selalu pupus oleh realitas danau yang keras kepala dalam kebosanannya.
+
+Satu-satunya "atraksi" reguler adalah Pak Bejo, seorang pensiunan pegawai kantor pos yang menghabiskan sore harinya dengan memancing. Pak Bejo adalah perwujudan kesabaran, atau mungkin hanya seseorang yang kehabisan ide untuk mengisi waktu luangnya. Selama dua puluh tahun terakhir, hasil tangkapan terbesarnya adalah seekor ikan mujair seukuran telapak tangan bayi, yang ia lepaskan kembali karena merasa kasihan (atau mungkin karena ikan itu terlihat sama bosannya dengan dia).
+
+"Tidak ada yang menarik hari ini, Nak," katanya setiap sore kepada siapa saja yang kebetulan lewat, bahkan jika pada hari itu sebuah meteorit kecil seukuran bola boling jatuh tanpa suara ke tengah danau lima menit sebelumnya. Pak Bejo memiliki kemampuan luar biasa untuk tidak memperhatikan hal-hal yang secara teknis bisa dianggap menarik. Baginya, jika tidak melibatkan perangko langka atau formulir pensiun yang rumit, itu tidak layak diperhatikan. Pernah suatu kali ia mengeluh kailnya tersangkut sesuatu yang berat. Setelah berjuang setengah jam, yang tersangkut ternyata adalah sebuah mesin tik tua merek Remington. "Ah, sampah lagi," gumamnya sambil melemparnya kembali ke air, sama sekali tidak terganggu oleh pertanyaan mengapa ada mesin tik di dasar danau.
+
+## Upaya Sia-sia Menghadirkan Kehebohan
+
+Pemerintah daerah, dalam keputusasaan mereka untuk meningkatkan pariwisata (atau setidaknya membuat danau ini muncul di peta sebagai sesuatu selain "genangan air agak besar"), pernah mencoba menyelenggarakan "Festival Situ Nyaris Meriah". Acara ini dijanjikan akan penuh dengan "kejutan dan kegembiraan". Kenyataannya, acara puncaknya adalah lomba memandangi permukaan danau paling lama tanpa berkedip, dan sebuah kompetisi menebak jumlah pasti kerikil dalam sebuah toples kaca besar. Pemenang lomba pandang-memandang didiskualifikasi karena tertidur dengan mata terbuka, sementara kompetisi kerikil dibatalkan karena panitia lupa menghitung jumlah kerikilnya.
+
+Upaya lain melibatkan pemasangan papan informasi besar berjudul "Fakta Menarik Tentang Situ Nyaris". Papan itu sebagian besar kosong, kecuali satu poin kecil di sudut bawah yang berbunyi: "1. Air di danau ini basah." Setelah beberapa minggu, seseorang menambahkan grafiti di bawahnya: "Terima kasih infonya, sangat membantu." Papan itu kemudian dicuri, mungkin oleh seseorang yang sangat membutuhkan permukaan datar untuk tujuan yang tidak diketahui, atau mungkin oleh papan itu sendiri yang sudah tidak tahan dengan kehampaan informasinya.
+
+Bahkan upaya alam untuk membuat Situ Nyaris sedikit lebih dramatis selalu gagal. Badai petir hanya menghasilkan gerimis sopan. Angin kencang hanya menciptakan riak-riak kecil yang ragu-ragu. Suatu kali, terjadi gerhana matahari total, tetapi tepat di atas Situ Nyaris, awan tebal berkumpul secara misterius, menghalangi seluruh pemandangan. Seolah-olah alam semesta sendiri setuju bahwa danau ini tidak pantas menyaksikan peristiwa kosmik yang menarik.
+
+## Fenomena yang (Tidak) Patut Dicatat
+
+Tentu saja, jika Anda benar-benar memaksa diri untuk mencari, ada beberapa keanehan minor. Misalnya, setiap Selasa ketiga pukul 14:07, sebuah gelembung udara tunggal yang cukup besar akan muncul di koordinat yang sama persis di tengah danau, meletus tanpa suara, lalu semuanya kembali normal. Tidak ada yang tahu mengapa. Survei seismik tidak menunjukkan aktivitas gas metana. Teori konspirasi lokal menyebutkan itu adalah portal mini ke dimensi lain yang hanya cukup besar untuk satu molekul udara bosan, tapi teori ini tidak populer karena terlalu menarik.
+
+Lalu ada fenomena "warna air berubah". Sesekali, biasanya saat tidak ada orang yang melihat, sebagian kecil air danau akan berubah warna menjadi ungu lavender selama beberapa detik sebelum kembali normal. Seorang ahli kimia yang didatangkan untuk menyelidiki hanya bisa mengangkat bahu dan berkata, "Mungkin ada yang menumpahkan sirup anggur?" Penjelasan ini diterima secara luas karena lebih membosankan daripada hipotesis alga mutan atau kebocoran zat kimia misterius.
+
+Namun, semua ini hanyalah gangguan kecil dalam permadani kebosanan Situ Nyaris yang luas. Danau ini tetap menjadi dirinya sendiri: sebuah badan air yang gigih menolak untuk menjadi menarik. Ia adalah tempat yang sempurna jika Anda ingin melarikan diri dari drama kehidupan, atau jika Anda hanya ingin tempat yang tenang untuk melupakan bahwa Anda pernah memiliki ambisi. Situ Nyaris akan menyambut Anda dengan ketenangannya yang tak tergoyahkan, membisikkan pesan abadi: "Tidak apa-apa untuk tidak terjadi apa-apa." Dan sejujurnya, dalam dunia yang seringkali terlalu heboh ini, mungkin itu adalah hal yang paling menarik dari semuanya. Atau mungkin juga tidak. Siapa yang peduli?
+
+---
+
+**Illustration:** "A comically mundane brown lake under a grey sky. In the foreground, an old man fishes patiently from a small wooden pier, ignoring a vintage Remington typewriter hooked on his line. In the middle of the lake, a single, large air bubble is bursting silently. A nearby signpost titled 'Fakta Menarik' is mostly blank except for the text 'Air di danau ini basah.' Style should be whimsical, slightly cartoonish, capturing profound boredom with a hint of underlying absurdity."

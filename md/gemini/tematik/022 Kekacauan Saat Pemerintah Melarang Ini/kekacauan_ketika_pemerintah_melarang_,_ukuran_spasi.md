@@ -1,0 +1,49 @@
+# Era Pengetikan Tunggal yang Tak Terhindarkan
+
+## Dekrit yang Mengguncang Fondasi Tipografi
+
+Semuanya dimulai pada hari Selasa. Selasa memang seringkali menjadi biang keladi berbagai ketidaknyamanan berskala sedang hingga besar; mulai dari rapat pagi yang membosankan hingga keputusan pemerintah yang, terus terang saja, terdengar seperti ide yang muncul setelah terlalu banyak mengonsumsi kopi basi dan donat tiga hari. Hari Selasa itu, Departemen Keteraturan Huruf dan Tata Letak Nasional (disingkat DeKHUTLN, sebuah akronim yang butuh tiga kali percobaan untuk diucapkan dengan benar oleh menterinya sendiri saat pelantikan) mengumumkan Peraturan Nomor 7/KHUTLN/IX/TAHUN_BERJALAN. Isinya? Pelarangan total penggunaan spasi ganda setelah tanda titik dalam semua bentuk komunikasi tertulis resmi dan tidak resmi di wilayah kedaulatan negara.
+
+Reaksi pertama publik adalah kebingungan kolektif. Orang-orang saling menatap di halte bus, mengangkat alis di kedai kopi, dan mengirim pesan singkat yang—ironisnya—masih menggunakan spasi ganda karena kebiasaan, bertanya-tanya, "Apa?" atau "Maksudnya?" atau variasi lainnya yang pada intinya mempertanyakan kewarasan kolektif para pembuat kebijakan.
+
+Pemerintah, melalui juru bicara DeKHUTLN yang tampak lelah bernama Pak Agung Purnomo (yang rambutnya terlihat seperti menyerah pada gravitasi beberapa tahun lalu), mencoba menjelaskan. "Langkah ini," katanya dalam konferensi pers yang disiarkan langsung di saluran televisi pemerintah (yang ratingnya biasanya kalah oleh siaran ulang pertandingan catur antar kelurahan), "diambil demi efisiensi penggunaan ruang digital dan fisik, penghematan tinta skala nasional, dan yang terpenting, menciptakan keseragaman estetika tipografi yang membanggakan sebagai bangsa." Ia berhenti sejenak, tampak mencari kata-kata yang tepat, lalu menambahkan, "Dan juga... lebih rapi."
+
+Tentu saja, penjelasan ini tidak memuaskan siapa pun. Efisiensi? Berapa banyak ruang digital yang benar-benar dihemat oleh satu spasi? Penghematan tinta? Apakah negara sedang di ambang krisis kartrid printer nasional? Keseragaman estetika? Sejak kapan pemerintah peduli pada font Times New Roman ukuran 12 seseorang terlihat "membanggakan"?
+
+## Kehidupan di Bawah Bayang-Bayang Spasi Tunggal
+
+Bagi Budi Santoso, seorang Korektor Naskah Senior Tingkat II-B di Kementerian Penerangan Informasi Publik (sering disingkat Kemen PIP, yang selalu membuatnya teringat suara klakson sepeda), peraturan baru ini adalah mimpi buruk yang menjadi kenyataan. Pekerjaannya, yang sebelumnya relatif tenang—hanya memeriksa ejaan, tata bahasa, dan sesekali memastikan tidak ada kalimat yang secara tidak sengaja memprediksi kiamat—kini berubah menjadi medan perang melawan spasi ekstra.
+
+Kantornya dibanjiri memo internal (yang ironisnya, beberapa edisi awal masih mengandung spasi ganda ilegal) yang memerintahkan "Pembersihan Spasi Ganda Total" pada semua dokumen arsip digital dan fisik. Ini berarti Budi dan rekan-rekannya harus menyisir jutaan halaman—laporan tahunan, pidato menteri, transkrip rapat, bahkan resep kue jahe favorit istri Pak Menteri yang entah bagaimana masuk ke arsip negara—untuk menghapus setiap spasi kedua setelah titik.
+
+"Ini gila," keluh Budi pada rekan kerjanya, Siti Halimah, sambil menatap layar komputernya dengan mata merah. "Kemarin aku menghabiskan tiga jam hanya untuk membersihkan laporan investigasi tentang dugaan korupsi pengadaan peniti kantor tahun 1987. Tiga jam! Dan aku bahkan tidak yakin apakah peniti itu benar-benar ada!"
+
+Siti, yang sedang mencoba memperbaiki keyboard-nya setelah tombol spasinya macet karena terlalu sering ditekan tunggal, hanya mendengus. "Setidaknya pekerjaanmu jelas, Bud. Aku harus mengajar ulang sistem AI pengenal suara kita untuk tidak menambahkan spasi ganda secara otomatis. Kemarin dia bersikeras bahwa 'Selamat. Pagi.' adalah cara yang benar untuk menyapa."
+
+Kekacauan tidak terbatas di kantor pemerintahan. Para penulis novel mengeluh bahwa dialog mereka kehilangan ritme. Programmer menemukan bahwa beberapa baris kode lama yang secara tidak sengaja menggunakan spasi ganda sebagai pemisah kini menyebabkan error sistemik yang aneh—lift di gedung parlemen mulai memainkan lagu dangdut koplo, dan sistem lampu lalu lintas di ibu kota memutuskan bahwa warna hijau adalah opsional. Muncul pasar gelap untuk keyboard model lama yang masih "memahami" spasi ganda, dijual dengan harga selangit di forum-forum internet yang remang-remang.
+
+Bahkan muncul kelompok perlawanan bawah tanah: "Front Pembebasan Spasi Ganda" (FPSG), yang anggotanya berkomunikasi melalui pesan sandi yang disisipkan dalam ulasan produk deterjen online, dan melakukan aksi protes kecil-kecilan seperti menempel stiker "SPASI GANDA ADALAH HAK ASASI TIPOGRAFI!" di mesin fotokopi kantor.
+
+Pemerintah merespons dengan membentuk unit baru: "Satuan Tugas Penegakan Kerapian Tipografi" atau "Satgas RAPI". Anggotanya, yang direkrut dari mantan petugas parkir dan pustakawan yang terlalu bersemangat, berpatroli di kantor-kantor dengan alat canggih bernama "Spasi-Detektor 5001" (versi 3000 ternyata sering salah mendeteksi koma sebagai spasi ilegal). Mereka berhak memeriksa dokumen apa pun, kapan pun, dan memberikan denda di tempat bagi pelanggar spasi ganda. Suasana di banyak tempat kerja menjadi tegang; orang-orang mulai mengetik dengan sangat hati-hati, seolah-olah setiap tekanan pada tombol spasi bisa memicu alarm.
+
+## Alasan Sebenarnya yang Lebih Absurd
+
+Bulan-bulan berlalu. Negara secara perlahan, meskipun enggan, mulai beradaptasi dengan tirani spasi tunggal. Namun, pertanyaan mendasar tetap menggantung: mengapa? Mengapa pemerintah begitu ngotot dengan aturan sepele ini? Teori konspirasi bermunculan: apakah ini pengalihan isu dari skandal lain? Apakah ini eksperimen sosial skala besar? Apakah alien kadal reptilian yang menyamar sebagai birokrat memiliki preferensi tipografi yang aneh?
+
+Kebenaran, seperti seringkali terjadi dalam urusan birokrasi yang membingungkan, jauh lebih personal dan, terus terang, lebih konyol. Seorang jurnalis investigasi yang gigih (dan mungkin sedikit kurang kerjaan) bernama Rahmat Hidayat, setelah berbulan-bulan menggali arsip pribadi (dan tempat sampah) Menteri DeKHUTLN, Herman Widjojo, menemukan jawabannya.
+
+Dalam sebuah artikel yang diterbitkan di blog pribadinya (karena tidak ada media arus utama yang berani menyentuhnya), Rahmat mengungkap bahwa Menteri Herman memiliki trauma mendalam terkait spasi ganda. Saat berusia delapan tahun, Herman kecil sedang bermain di ruang kerja ayahnya, seorang profesor linguistik yang sedang menyelesaikan tesis doktoralnya tentang "Pengaruh Jeda Antar Kata pada Persepsi Makna dalam Puisi Surealis Abad ke-20". Tesis setebal 800 halaman itu, tentu saja, dicetak dengan spasi ganda yang rapi. Herman kecil, dalam upayanya menangkap marmut peliharaannya yang bernama Profesor Gigglepaws, tersandung tumpukan tesis tersebut, jatuh menimpa toples selai kacang yang terbuka, dan berakhir dengan wajah penuh selai tepat ketika teman-teman sekelasnya datang untuk pesta ulang tahunnya. Insiden "Selai Kacang dan Marmut" itu menjadi legenda memalukan di masa kecilnya.
+
+Sejak saat itu, Herman Widjojo mengembangkan kebencian irasional terhadap spasi ganda. Baginya, spasi ganda bukan sekadar pemisah antar kalimat; itu adalah simbol kekacauan, penghinaan, dan marmut yang licin. Ketika ia akhirnya mencapai posisi kekuasaan, salah satu agenda tersembunyinya adalah membalas dendam pada musuh bebuyutannya: spasi kedua setelah titik. Alasan efisiensi, estetika, dan penghematan tinta hanyalah kedok yang dibuat oleh stafnya yang kebingungan untuk menutupi obsesi pribadi sang menteri.
+
+## Hidup Harus Terus Berjalan, Satu Spasi Sekaligus
+
+Pengungkapan Rahmat menimbulkan kehebohan sesaat. Ada tawa tertahan di ruang rapat, meme marmut dan selai kacang beredar di grup WhatsApp, dan FPSG menyatakan kemenangan moral. Namun, anehnya, tidak ada yang berubah. Peraturan Nomor 7/KHUTLN/IX/TAHUN_BERJALAN sudah terlanjur tertanam dalam sistem. Mencabutnya akan membutuhkan lebih banyak rapat, memo, komite, dan studi kelayakan daripada yang bersedia dilakukan oleh siapa pun di pemerintahan. Birokrasi, sekali bergerak, memiliki inersia seperti truk gandeng yang meluncur menuruni bukit tanpa rem.
+
+Jadi, larangan itu tetap berlaku. Orang-orang terus mengetik dengan spasi tunggal. Budi Santoso akhirnya menemukan script makro ilegal yang bisa menghapus spasi ganda secara otomatis, yang ia jalankan diam-diam saat tidak ada anggota Satgas RAPI yang melihat. Siti Halimah berhasil "mendidik" AI-nya, meskipun sesekali AI itu masih memberontak dan mengetik puisi haiku tentang keindahan jeda ganda.
+
+Generasi baru tumbuh tanpa pernah mengenal nikmatnya ruang lega setelah titik. Bagi mereka, spasi tunggal adalah norma, sama alaminya seperti bernapas atau mengeluh tentang lalu lintas. Kehidupan, dalam segala keabsurdannya, terus berjalan—satu spasi, dan hanya satu spasi, pada satu waktu. Dan di suatu tempat, di kantornya yang megah, Menteri Herman Widjojo tersenyum puas setiap kali menandatangani dokumen yang rapi dan tertib, bebas dari hantu selai kacang dan marmut masa lalunya. Setidaknya, itulah yang ia yakini.
+
+---
+
+**Illustration:** "A chaotic government office scene. In the foreground, a nervous office worker (Budi Santoso) is frantically hitting the backspace key on an old computer, sweat dripping down his forehead. Behind him, two overly serious 'Typography Police' officers in ill-fitting uniforms are scanning a document with a ridiculously oversized 'Space-Detector 5001' device that looks like a hairdryer combined with a metal detector. Papers are flying, coffee mugs are spilled, and in the background, visible through a window, tiny figures are sticking 'Double Space is a Right!' stickers on a public statue. The overall mood is bureaucratic panic mixed with utter absurdity."

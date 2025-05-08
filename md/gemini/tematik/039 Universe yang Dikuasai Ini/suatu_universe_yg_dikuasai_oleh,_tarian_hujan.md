@@ -1,0 +1,107 @@
+# Balada Kaki Langit yang Lembap
+
+Di Kepulauan Irama Tiris, sebuah gugusan pulau yang bentuknya jika dilihat dari atas menyerupai percikan air yang membeku sesaat sebelum jatuh, kehidupan berputar bukan pada poros ekonomi atau politik biasa, melainkan pada ritme tarian hujan. Konon, sejak Titik Air Pertama memutuskan untuk bergoyang daripada sekadar jatuh, seluruh realitas diatur oleh koreografi yang mampu memanggil awan, merayu gerimis, atau bahkan menantang badai sekalipun. Setiap aspek kehidupan, mulai dari panen ubi rambat awan hingga jadwal keberangkatan kapal antar-pulau yang terbuat dari lumut laut yang dipadatkan, ditentukan oleh ketepatan hentakan kaki dan keluwesan pinggang para penari terpilih.
+
+## ## Desa Ambruk Diguyur Berkah Tak Terduga
+
+Di Pulau Gerimis Gedebuk, salah satu pulau terpencil yang terkenal dengan hasil panen singkong hujannya yang berukuran ganjil, hiduplah seorang pemuda bernama Guntur Gemulai. Nama yang ironis, mengingat Guntur lebih sering tersandung kakinya sendiri daripada menghasilkan guntur, dan gerakannya lebih mirip daun kering tertiup angin daripada gemulai. Namun, hasratnya pada seni tarian hujan tak tertandingi. Ia menghabiskan waktu luangnya menirukan gerakan para maestro dari siaran langsung Festival Awan Bergulung di televisi tabung desa yang seringkali gambarnya bersemut—semutnya pun kadang ikut menari.
+
+Suatu sore, saat festival desa tahunan "Syukuran Tetesan Pertama" sedang berlangsung, Guntur didorong oleh teman-temannya untuk ikut serta dalam lomba tari spontan. Biasanya, acara ini hanya diisi oleh penari-penari gaek yang gerakannya sudah bisa ditebak—putaran lambat untuk memanggil embun, hentakan cepat untuk mengusir angin kering. Guntur, dengan lutut gemetar dan keringat dingin sebesar biji jagung (yang ironisnya juga butuh hujan untuk tumbuh), melangkah ke tengah lingkaran tanah basah yang berfungsi sebagai panggung.
+
+Musik tradisional yang terbuat dari kombinasi suara katak pohon yang disetel nadanya dan gesekan bambu berair mulai mengalun. Guntur panik. Ia lupa semua langkah dasar yang dipelajarinya. Dalam keputusasaan, ia mulai bergerak asal-asalan—sedikit lompatan aneh di sini, putaran canggung di sana, diselingi gerakan menggaruk kepala yang ternyata tampak seperti bagian dari koreografi yang sangat avant-garde. Puncaknya adalah ketika ia tersandung akar singkong hujan yang mencuat, membuatnya melakukan gerakan jungkir balik tak disengaja yang berakhir dengan pose aneh: satu kaki lurus ke atas, satu tangan menunjuk ke langit, sementara wajahnya menempel di tanah becek.
+
+Penonton terdiam sesaat, mengira Guntur pingsan atau sedang melakukan meditasi tanah yang mendalam. Namun, keajaiban terjadi. Tepat di atas desa mereka, awan kelabu tipis yang biasanya hanya lewat, tiba-tiba menebal. Bukan hujan deras atau badai yang datang, melainkan gerimis halus yang terasa hangat dan berkilauan seperti debu emas cair. Tanaman di sekitar panggung seketika tumbuh lebih subur, bunga-bunga liar bermekaran dalam warna-warna neon yang belum pernah terlihat, dan beberapa warga melaporkan dompet mereka yang tadinya kosong mendadak terisi beberapa keping Koin Embun, mata uang lokal. Itu adalah "Gerimis Kemakmuran Lokal," sebuah fenomena yang hanya tertulis dalam legenda-legenda tua.
+
+Guntur, yang akhirnya berhasil bangkit dengan wajah penuh lumpur dan kebingungan, tidak menyadari bahwa gerakan absurdnya barusan telah membangkitkan sesuatu yang kuat. Ia hanya tahu bahwa lumpur itu rasanya tidak enak. Desa bersorak, bukan karena keindahan tariannya, tetapi karena hasilnya yang tak terduga. Nama Guntur Gemulai mendadak menjadi buah bibir, bukan lagi sebagai bahan olok-olok, tetapi sebagai misteri meteorologis yang berjalan.
+
+## ## Kementerian Koreografi Meteorologi Mengendus Keanehan
+
+Berita tentang Gerimis Kemakmuran Lokal di Pulau Gerimis Gedebuk yang dipicu oleh penari tak dikenal dengan gaya aneh menyebar lebih cepat dari jamur di musim hujan. Berita itu akhirnya sampai ke telinga para pejabat di Awan Menggumpal Metropolis, ibu kota Kepulauan Irama Tiris. Secara spesifik, berita itu mendarat di meja mahoni basah milik Minister Basah Kuyup, kepala Kementerian Koreografi Meteorologi (disingkat KKM, atau kadang diejek sebagai "Klub Kaki Menggigil").
+
+Minister Basah Kuyup adalah personifikasi dari presisi dan prediktabilitas. Rambutnya selalu licin disisir ke belakang seolah baru saja terkena badai teratur, dan setelannya selalu berwarna abu-abu awan mendung yang disetrika dengan uap tekanan tinggi. Baginya, tarian hujan adalah ilmu pasti, bukan seni improvisasi. Setiap gerakan harus terukur, setiap ritme harus sesuai standar operasional prosedur (SOP) presipitasi yang telah disahkan oleh Dewan Tetesan Agung. Adanya penari liar yang bisa seenaknya menciptakan fenomena cuaca positif tanpa sertifikasi adalah sebuah anomali yang mengganggu keteraturan alam semesta versinya.
+
+"Sebuah... jungkir balik?" Minister Basah Kuyup bertanya dengan nada tak percaya kepada asistennya, Rinai Resah, seorang pria kurus yang selalu membawa payung meskipun berada di dalam ruangan ber-AC (Air Comberan). "Dan itu menghasilkan gerimis kemakmuran? Ini tidak masuk akal. Gerimis Kemakmuran membutuhkan setidaknya 48 langkah presisi dalam formasi 'Spiral Keberuntungan' yang hanya boleh dilakukan oleh penari tingkat Pluvio-Magister bersertifikat!"
+
+"Data dari satelit cuaca tari kami mengkonfirmasi adanya anomali hidrologis positif di lokasi tersebut, Minister," jawab Rinai Resah sambil menyeka kacamatanya yang berembun entah kenapa. "Pola energinya... tidak sesuai dengan katalog gerakan resmi manapun. Sangat... sporadis. Seperti... kode program yang ditulis oleh seekor bebek."
+
+Minister Basah Kuyup mengetuk-ngetukkan jarinya di atas laporan cuaca yang dicetak di atas daun talas tahan air. "Ini berbahaya. Ketidakstabilan koreografis dapat menyebabkan ketidakseimbangan atmosferik. Kita tidak bisa membiarkan penari amatir bermain-main dengan pola hujan seenaknya. Bagaimana jika dia secara tidak sengaja menari Tarian Kekeringan Total atau, lebih buruk lagi, Tarian Hujan Es Sebesar Kelapa?"
+
+"Menurut laporan agen lapangan kita, namanya Guntur Gemulai, Minister. Tampaknya dia sendiri tidak tahu bagaimana dia melakukannya," tambah Rinai.
+
+"Tidak tahu? Justru itu yang lebih berbahaya!" seru Minister Basah Kuyup, berdiri tegak. "Ketidaktahuan adalah embun bagi kekacauan. Kita harus mengundangnya ke Metropolis. Kita perlu menganalisis gerakannya, mengkatalognya, dan jika perlu... menstandarkannya. Atau melarangnya sama sekali demi keamanan hidrologis bersama. Siapkan tim penjemput. Pastikan mereka membawa sepatu bot anti-kejutan ritmis."
+
+Sementara itu, di panggung tari lain di Metropolis, seorang penari flamboyan bernama Kilat Lincah sedang memukau penonton dengan "Tarian Halilintar Membelah Malam"-nya. Gerakannya eksplosif, penuh lompatan tinggi dan putaran secepat kilat, menghasilkan percikan-percikan listrik statis di udara yang membuat rambut penonton berdiri. Kilat Lincah adalah bintang KKM, penari favorit Minister Basah Kuyup karena presisinya yang nyaris robotik, meskipun dibalut kostum gemerlap yang lebih mirip bola disko daripada awan badai. Ketika mendengar kabar tentang Guntur, seringai tipis muncul di wajahnya. Kompetisi baru selalu menarik, terutama jika ia bisa menghancurkannya dengan keanggunan yang terukur.
+
+## ## Perjalanan Menuju Metropolis dan Pertemuan dengan Embun Sepuh
+
+Undangan resmi dari KKM datang dalam bentuk gulungan perkamen yang terbuat dari kulit awan Cirrus yang diawetkan, diantarkan oleh dua petugas berwajah datar yang mengenakan jas hujan transparan. Guntur, yang masih belum sepenuhnya pulih dari keterkejutan akan ketenarannya yang mendadak (dan rasa lumpur di mulutnya), merasa campuran antara takut dan tersanjung. Pergi ke Awan Menggumpal Metropolis adalah impian setiap penari desa, meskipun ia tidak yakin apakah ia pantas disebut penari.
+
+Perjalanan ke Metropolis dilakukan menggunakan Kapal Feri Embun Pagi, sebuah kapal besar berbentuk katak raksasa yang bergerak melintasi lautan dengan dorongan semburan air berirama yang dihasilkan oleh mesin tari mini di ruang mesin. Guntur menghabiskan sebagian besar perjalanannya dengan mabuk laut dan mencoba mempraktikkan beberapa gerakan tari dasar di dek kapal yang licin, yang seringkali berakhir dengan ia tergelincir dan hampir tercebur ke laut (yang konon merespon dengan ombak tawa kecil).
+
+Merasa putus asa dengan ketidakmampuannya mengulang gerakan 'keberuntungan' itu, Guntur teringat cerita lama tentang seorang maestro tari legendaris yang mengasingkan diri, Embun Sepuh. Dikatakan bahwa Embun Sepuh tinggal di sebuah gua tersembunyi di Pulau Karang Berbisik, sebuah pulau kecil yang terkenal karena formasi batunya yang mengeluarkan suara desisan aneh saat angin laut bertiup. Dengan sisa Koin Embun yang didapatnya dari efek gerimis kemakmuran, Guntur menyewa perahu lesung kecil untuk singgah sebentar di pulau itu sebelum melanjutkan ke Metropolis.
+
+Menemukan gua Embun Sepuh tidak mudah. Pintu masuknya tersembunyi di balik air terjun garam yang alirannya bisa dihentikan sementara dengan melakukan tiga ketukan ritmis tertentu pada batu di dekatnya (Guntur butuh dua jam dan bantuan seekor kepiting pemalu untuk mengetahuinya). Di dalam gua yang lembap dan diterangi oleh lumut berpendar, Guntur menemukan seorang wanita tua dengan rambut putih panjang tergerai seperti kabut pagi, sedang duduk bersila di atas batu datar, mengamati tetesan air yang jatuh dari stalaktit ke sebuah mangkuk batu dengan konsentrasi penuh.
+
+"Kau mencari irama yang hilang, Nak?" tanya Embun Sepuh tanpa menoleh, suaranya serak seperti kerikil yang digerus air.
+
+Guntur terkejut. "Bagaimana Nenek tahu?"
+
+"Setiap langkah kaki yang ragu meninggalkan jejak getaran di udara," jawab Embun Sepuh, akhirnya menoleh. Matanya jernih seperti mata air pegunungan. "Kau membawa gema dari tarian yang tidak kau mengerti. Tarian yang lahir dari kepanikan dan kebetulan, bukan dari hati."
+
+Guntur menceritakan kisahnya, tentang festival desa, gerakan jungkir baliknya yang aneh, gerimis kemakmuran, dan undangan dari KKM. Ia mengaku tidak tahu bagaimana mengulanginya dan merasa seperti penipu.
+
+Embun Sepuh tersenyum tipis. "KKM hanya peduli pada apa yang kau lakukan, bukan mengapa kau melakukannya. Mereka ingin mengukur badai dengan penggaris. Tapi tarian hujan sejati, Nak, bukan sekadar langkah dan putaran. Itu adalah percakapan dengan langit. Kau tidak bisa memalsukan percakapan."
+
+Selama beberapa jam berikutnya, Embun Sepuh tidak mengajari Guntur langkah-langkah tari baru. Sebaliknya, ia menyuruh Guntur untuk mendengarkan. Mendengarkan ritme tetesan air di gua, desahan angin di mulut gua, gemuruh ombak di kejauhan. Ia menyuruh Guntur merasakan tekstur batu basah di bawah kakinya, kelembapan udara di kulitnya.
+
+"Langit tidak meminta kesempurnaan teknis," kata Embun Sepuh. "Ia meminta kejujuran. Gerakanmu di festival itu... mungkin itu adalah ekspresi paling jujur dari dirimu saat itu: panik, bingung, tapi putus asa ingin terhubung. Langit merespon kejujuran itu."
+
+Kemudian, Embun Sepuh menunjukkan satu gerakan sederhana yang ia sebut "Goyangan Keran Bocor". Gerakannya hanya berupa pergeseran berat badan dari satu kaki ke kaki lain dengan sedikit goyangan pinggul yang hampir tak terlihat, disertai bunyi 'tes... tes... tes...' lembut dari mulut. "Ini latihan dasar untuk merasakan aliran energi air dalam diri," jelasnya. "Tidak spektakuler, tidak ada di buku panduan KKM. Tapi ini adalah fondasi."
+
+Guntur mencoba menirukannya. Awalnya terasa konyol dan tidak berguna. Tapi perlahan, ia mulai merasakan sesuatu—semacam kesadaran halus akan kelembapan laten di udara sekitarnya. Sebelum Guntur pamit untuk melanjutkan perjalanannya, Embun Sepuh memberinya sebuah kerikil kecil yang halus. "Simpan ini. Jika kau merasa kehilangan ritmemu, genggamlah. Ingatlah suara tetesan air di gua ini."
+
+## ## Intrik di Metropolis dan Selop Benih Awan
+
+Awan Menggumpal Metropolis adalah pemandangan yang luar biasa sekaligus membingungkan bagi Guntur. Gedung-gedung pencakar langitnya terbuat dari awan padat yang warnanya berubah-ubah sesuai dengan mood cuaca kota. Jalanannya dialiri kanal-kanal kecil berisi air murni yang digunakan sebagai jalur transportasi gondola berbentuk daun teratai. Di mana-mana terdengar musik ritmis—dari pengeras suara publik yang menyiarkan prakiraan cuaca dalam bentuk lagu pop-dance, hingga ketukan kaki para pejalan kaki yang sepertinya secara naluriah bergerak mengikuti irama tertentu.
+
+Guntur langsung dibawa ke markas KKM, sebuah bangunan megah berbentuk kumulonimbus raksasa. Minister Basah Kuyup menyambutnya dengan senyum kaku yang tidak mencapai matanya. "Ah, Tuan Gemulai. Sang fenomena dari Gerimis Gedebuk. Kami sangat... tertarik dengan metode Anda."
+
+Selama beberapa hari berikutnya, Guntur menjalani serangkaian tes dan analisis yang absurd. Ia diminta menari di dalam ruang bertekanan, di atas platform bergetar, sambil dipasangi sensor-sensor aneh yang lebih mirip alat penyiksa abad pertengahan. Para ilmuwan KKM (dengan gelar seperti Ahli Hidro-Kinetik Terapan dan Spesialis Resonansi Pluvial) mencatat setiap kedutan otot dan perubahan pola gelombang otaknya, mencoba merekayasa ulang "formula" gerimis kemakmuran. Hasilnya nihil. Setiap kali Guntur mencoba menari dengan sengaja, yang keluar hanyalah gerakan kaku atau hujan asam ringan yang membuat para ilmuwan panik menutupi peralatan mahal mereka.
+
+Sementara itu, Kilat Lincah mengamati Guntur dengan campuran cemooh dan rasa ingin tahu. Ia mulai menyebarkan rumor bahwa Guntur adalah penipu yang menggunakan semacam alat pengubah cuaca ilegal yang disembunyikan di sepatunya. Rumor ini berkembang menjadi legenda urban tentang "Selop Benih Awan"—sepasang alas kaki mitologis yang konon bisa memberikan kekuatan tarian hujan tak terbatas kepada pemakainya.
+
+"Aku dengar selop itu terbuat dari kulit halilintar jinak dan solnya dari embun beku abadi," bisik seorang penari junior kepada yang lain di kantin KKM, sambil menyeruput jus awan.
+
+"Katanya tersembunyi di Kuil Angin Muson, dijaga oleh pendeta-pendeta yang menari tanpa henti," tambah yang lain.
+
+Kilat Lincah, yang kebetulan duduk di dekat situ dan berpura-pura fokus pada salad rumput lautnya, menyeringai. Kekuatan tak terbatas? Itu terdengar menarik. Meskipun ia ragu Guntur yang kikuk itu memiliki benda sehebat itu, legenda Selop Benih Awan cukup menggoda untuk diselidiki. Jika ia bisa mendapatkannya sebelum KTT Muson Agung (Grand Monsoon Summit) yang akan datang, ia bisa mengukuhkan posisinya sebagai penari terhebat sepanjang masa.
+
+Guntur, yang tidak menyadari intrik yang berkembang di sekitarnya, semakin frustrasi. Ia merasa seperti spesimen di laboratorium. Satu-satunya hal yang memberinya sedikit ketenangan adalah latihan "Goyangan Keran Bocor" yang diajarkan Embun Sepuh, yang ia lakukan diam-diam di kamarnya setiap malam. Gerakan sederhana itu entah bagaimana membantunya merasa terhubung kembali dengan sesuatu yang lebih mendasar daripada analisis KKM yang steril. Ia juga mulai memperhatikan bahwa setiap kali ia melakukan goyangan itu, tanaman hias di jendela kamarnya tampak sedikit lebih hijau.
+
+## ## Puncak KTT Muson Agung dan Gerimis yang Merata
+
+KTT Muson Agung adalah acara tahunan paling penting di Kepulauan Irama Tiris. Diadakan di Amfiteater Langit Terbuka yang luas, para penari terbaik dari seluruh penjuru kepulauan berkumpul untuk menampilkan tarian terhebat mereka. Tarian kolektif ini akan menentukan pola cuaca umum untuk satu tahun ke depan—apakah akan menjadi tahun yang subur dengan hujan teratur, tahun kering yang menantang, atau tahun badai yang penuh gejolak. Minister Basah Kuyup selalu berusaha memastikan hasilnya adalah "stabilitas yang dapat diprediksi," yang biasanya berarti hujan gerimis terjadwal tiga kali seminggu dan tidak ada kejutan cuaca ekstrem.
+
+Tahun ini, ketegangan terasa lebih tinggi. Anomali Guntur dan rumor Selop Benih Awan telah menciptakan suasana ketidakpastian. Kilat Lincah, yang gagal menemukan selop legendaris tersebut setelah pencarian sia-sia ke beberapa kuil angin (yang ternyata isinya hanya biksu-biksu yang suka bermain layang-layang), memutuskan untuk bertaruh pada kekuatannya sendiri. Ia akan menampilkan "Tarian Orkestra Badai Petir Pribadi," sebuah karya baru yang dirancangnya untuk memamerkan virtuositas teknisnya secara maksimal.
+
+Minister Basah Kuyup membuka acara dengan tarian "Formasi Awan Stratus Stabil," sebuah koreografi yang sangat presisi namun membosankan, melibatkan ratusan penari KKM yang bergerak serempak seperti mesin. Langit merespon dengan lapisan awan abu-abu datar yang menjanjikan cuaca yang monoton.
+
+Kemudian giliran Kilat Lincah. Ia melompat ke panggung dengan kostum perak menyilaukan, gerakannya cepat, tajam, dan penuh ledakan energi. Petir-petir kecil menyambar di ujung jarinya, angin kencang berputar di sekelilingnya. Penonton terkesima oleh pertunjukan itu, namun langit tampak ragu. Awan gelap berkumpul, tetapi tidak menghasilkan hujan yang koheren, hanya beberapa sambaran kilat acak dan embusan angin tak menentu. Tarian itu spektakuler, tapi kosong—hanya pameran kekuatan tanpa tujuan yang jelas.
+
+Akhirnya, tiba giliran Guntur. Ia naik ke panggung dengan gugup, masih merasa seperti penipu. Minister Basah Kuyup menatapnya dengan tajam, berharap ia gagal total atau setidaknya menghasilkan gerimis standar yang bisa dikendalikan. Guntur mencoba memulai dengan beberapa langkah yang diajarkan KKM, tapi kakinya terasa kaku dan pikirannya kosong. Penonton mulai berbisik.
+
+Dalam kepanikannya, Guntur tanpa sadar menggenggam kerikil pemberian Embun Sepuh di sakunya. Ia teringat suara tetesan air di gua, pesan tentang kejujuran, dan latihan "Goyangan Keran Bocor." Perlahan, ia mengabaikan ekspektasi penonton dan KKM. Ia mulai dengan goyangan sederhana itu, 'tes... tes... tes...' Hampir tak terlihat, hampir tak terdengar.
+
+Beberapa penonton tertawa kecil. Minister Basah Kuyup mengernyit. Kilat Lincah menyeringai mengejek. Tapi Guntur terus melakukannya, membiarkan ritme internalnya mengambil alih. Ia mulai merasakan kelembapan di udara, detak jantung bumi di bawah kakinya. Gerakannya mulai mengalir, bukan meniru tarian orang lain, tapi mengekspresikan perasaannya sendiri—kebingungannya, kerinduannya akan rumah, harapan sederhananya akan hujan yang baik. Ia memasukkan beberapa gerakan kikuk dari festival desa, bukan karena sengaja, tapi karena itulah bagian dari dirinya. Ia bahkan melakukan sedikit jungkir balik (kali ini lebih terkontrol), bukan untuk pamer, tapi karena rasanya tepat saat itu.
+
+Dan langit merespon. Bukan dengan badai dramatis atau gerimis emas, tapi dengan sesuatu yang jauh lebih indah: "Gerimis Berkah Merata." Hujan yang sangat halus, sejuk, dan menyegarkan mulai turun tidak hanya di amfiteater, tapi di seluruh penjuru Kepulauan Irama Tiris secara bersamaan. Hujan yang terasa tepat, tidak terlalu banyak, tidak terlalu sedikit. Hujan yang membawa kelegaan dan harapan. Tanaman minum dengan puas, sungai mengalir tenang, dan senyum tulus muncul di wajah orang-orang dari Metropolis hingga ke desa-desa terpencil.
+
+Minister Basah Kuyup ternganga. Ini di luar semua grafik dan prediksinya. Kilat Lincah berhenti menyeringai, terpaku oleh keindahan sederhana dari fenomena itu. Guntur sendiri berdiri di tengah panggung, basah kuyup oleh gerimis yang ia ciptakan, merasakan kedamaian yang belum pernah ia rasakan sebelumnya. Ia tidak membutuhkan Selop Benih Awan atau persetujuan KKM. Ia hanya perlu menari dengan jujur.
+
+KTT Muson Agung berakhir dengan nada yang tak terduga. Era dominasi tarian presisi KKM mulai goyah. Minister Basah Kuyup, meskipun enggan, terpaksa mengakui bahwa ada variabel dalam persamaan cuaca yang tidak bisa diukur—variabel kejujuran ritmis. Kurikulum KKM direvisi untuk memasukkan modul "Improvisasi Intuitif Tingkat Dasar." Kilat Lincah, setelah sedikit merenung, membuka sekolah tari sendiri yang fokus pada "Pose Dramatis dan Percikan Api Statis untuk Pemula."
+
+Guntur Gemulai kembali ke Pulau Gerimis Gedebuk, bukan sebagai pahlawan besar atau pemimpin baru, tapi sebagai Guntur Gemulai yang sama, hanya sedikit lebih percaya diri dan jauh lebih basah. Ia tidak lagi mencoba meniru orang lain atau mengulang kesuksesan masa lalu. Ia hanya menari. Kadang-kadang tariannya hanya membuat daun-daun bergoyang sedikit, kadang-kadang menghasilkan pelangi mini di atas kebun singkongnya. Dan sesekali, tanpa alasan yang jelas, sebuah awan kecil akan mengikutinya pulang, memberikan naungan pribadi atau gerimis kecil yang hanya cukup untuk menyirami pot bunga favoritnya. Di Kepulauan Irama Tiris, mereka mulai memahami bahwa tarian hujan terbaik bukanlah yang paling rumit atau paling kuat, tetapi yang paling tulus. Dan terkadang, kejujuran itu datang dalam bentuk jungkir balik yang tak disengaja.
+
+---
+
+**Illustration:** "A young man with slightly awkward posture (Guntur Gemulai) stands in the middle of a simple, wet earth stage in a village setting. He's mid-dance, performing an odd, almost accidental-looking pose (one leg up, one hand pointing skyward, slight grimace of effort). Above him, shimmering, golden, warm drizzle falls from a single, unnaturally thick cloud, making tiny plants around the stage instantly bloom in neon colors. Villagers in the background look astonished, some holding empty wallets now magically containing glowing coins."

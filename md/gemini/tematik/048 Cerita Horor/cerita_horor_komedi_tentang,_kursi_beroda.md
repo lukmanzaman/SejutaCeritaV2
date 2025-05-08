@@ -1,0 +1,69 @@
+# Manuver Malam Kursi Roda Pembangkang
+
+## Perkenalan yang Tidak Diinginkan dengan Logam Beroda
+
+Barnaby Kuncoro bukanlah tipe orang yang secara aktif memburu ketidaknyamanan hidup. Namun, ketidaknyamanan hidup, dengan efisiensi yang patut ditiru oleh sistem pengiriman paket mana pun, tampaknya memiliki kemampuan bawaan untuk melacak koordinat keberadaannya. Terutama setelah jam menunjukkan waktu di mana orang-orang beradab seharusnya sudah terlelap, di tengah koridor-koridor Rumah Sakit Umum "Harapan Nyerempet" yang diterangi lampu neon berdengung dan menebarkan aroma unik perpaduan antara pemutih klorin dan ambisi yang kandas. Posisi Barnaby sebagai ksatria pel malam memberinya tiket eksklusif ke pertunjukan sisi lain rumah sakit: kesunyian yang begitu pekat hingga kau bisa mengirisnya dengan spatula, lampu yang berkedip-kedip seolah mengirimkan pesan kode Morse tentang tagihan listrik yang membengkak, dan, belakangan ini, sebuah kursi roda spesifik yang tampaknya memiliki jiwa pemberontak.
+
+Ini bukan sembarang kursi roda yang bisa kau abaikan seperti pamflet asuransi jiwa. Ini adalah spesimen unggul dari keluarga Kursi Roda Model Standar Seri 7, sub-varian B yang terhormat, lengkap dengan nomor identifikasi unik yang terukir—agak miring, seolah-olah pengukirnya sedang bersin—di bawah sandaran tangan kiri: #007B. Kursi Roda 7B, begitu Barnaby menjulukinya dalam monolog internalnya yang semakin sering diinterupsi oleh kecemasan, mengembangkan hobi yang meresahkan: mangkir dari lokasi parkirnya yang semestinya. Awalnya, Barnaby, dalam optimisme naifnya, menyalahkan kelalaian kolektif staf perawat yang kurang tidur atau pasien pelupa yang mungkin mengira kursi roda itu bisa diparkir paralel. Namun, setelah memergokinya tiga malam berturut-turut di ujung Koridor C (sebuah area yang reputasinya sedikit tercoreng karena pernah menjadi lokasi syuting iklan sirup obat batuk yang secara spektakuler gagal menarik minat pasar), terparkir menghadap tembok seolah sedang terlibat dalam kontemplasi mendalam mengenai makna keberadaan roda, kecurigaan Barnaby mulai mengeras seperti bubur instan yang dibiarkan terlalu lama.
+
+"Mungkin salah satu rodanya agak seret," gumamnya pada gagang pelnya, yang tetap diam membisu, tidak menawarkan dukungan moral apa pun. Ia mencoba mendorongnya sebagai pembuktian hipotesis. Roda-rodanya berputar dengan kelembutan sutra, nyaris tanpa suara, sebuah demonstrasi kelancaran mekanis yang terasa seperti ejekan halus terhadap usahanya mencari penjelasan duniawi.
+
+## Eskalasi Kehadiran yang Menggelinding
+
+Memasuki minggu berikutnya, Kursi Roda 7B tampaknya memutuskan untuk meningkatkan level permainannya dari sekadar anomali spasial menjadi penguntit pasif-agresif. Barnaby menemukannya menunggu dengan sabar di depan pintu lift, seolah siap menawarkan tumpangan ke lantai mana saja asalkan bukan ke bagian administrasi. Di malam lain, ia terparkir anggun di samping mesin penjual otomatis minuman, posisinya strategis tepat di bawah slot penerima koin, seolah sedang menimbang-nimbang antara memilih kopi hitam pahit atau cokelat panas manis yang berlebihan. Insiden yang akhirnya membuat bulu kuduk Barnaby berdiri (sesuatu yang biasanya hanya terjadi saat ia tidak sengaja melihat tagihan kartu kreditnya) adalah ketika ia menemukannya bersembunyi di dalam bilik toilet staf paling ujung. Pintunya dibiarkan sedikit terbuka, menciptakan kesan mengintip yang sangat tidak pantas untuk sebuah alat bantu mobilitas.
+
+"Cukup sudah cukup!" desis Barnaby pada bayangannya sendiri di cermin toilet yang memiliki koleksi noda misteriusnya sendiri. "Kursi roda tidak seharusnya punya preferensi tempat nongkrong!"
+
+Dengan keberanian yang dipicu oleh setengah batang cokelat kedaluwarsa, ia memutuskan untuk mengadukan fenomena menggelinding yang mengganggu ini kepada figur otoritas tertinggi yang tersedia pada pukul tiga dini hari: Ibu Susi Kafein Tinggi. Ibu Susi adalah perawat senior legendaris yang komposisi tubuhnya, menurut rumor yang beredar di kalangan staf malam, terdiri dari 80% kafein murni, 15% sarkasme tajam, dan 5% pengetahuan medis aktual.
+
+"Kursi roda yang bergerak sendiri, Pak Barnaby?" ulang Ibu Susi, nadanya datar seperti elektrokardiogram pasien yang sudah menyerah. Ia meniup uap dari cangkir kopinya yang ukurannya bisa menampung sup untuk keluarga kecil. "Sudah coba konsultasi ke bagian psikiatri? Atau mungkin sekadar mengurangi minuman energi merek 'Petir Menyambar' itu? Saya dengar salah satu efek sampingnya adalah kecenderungan untuk melihat konspirasi di pola lantai linoleum."
+
+Barnaby bersikeras bahwa ini bukan produk sampingan dari minuman berkafein tinggi (yang sebenarnya bermerek 'Gelombang Nuklir Rasa Leci'), melainkan hasil observasi berulang yang dingin, metodis, dan sangat meresahkan. Ibu Susi mengangguk dengan kecepatan glasial. "Begitu ya. Kalau begitu, coba isi Formulir Laporan Aktivitas Paranormal Peralatan Medis nomor P-666/Z. Formulirnya ada di arsip basement, di belakang lemari besi berisi resep rahasia sup ayam rumah sakit." Barnaby tahu formulir itu hanyalah mitos urban rumah sakit. Itu adalah cara Ibu Susi yang sangat tidak subtil untuk menyuruhnya enyah dan kembali membersihkan tumpahan misterius di lantai tiga.
+
+Upaya konsultasi berikutnya adalah Bambang Teori Konspirasi, penjaga keamanan malam yang pos jaganya lebih menyerupai sarang seorang detektif swasta paranoid, lengkap dengan papan gabus penuh guntingan koran yang dihubungkan benang merah dan diagram alir yang melibatkan alien reptilian dan perusahaan produsen tisu toilet.
+
+"Kursi roda 7B?" mata Bambang melebar penuh pemahaman gelap. "Jelas sekali, Barnaby! Itu pasti kerjaan Divisi Pengendali Pikiran Publik! Mereka menggunakan kursi roda sebagai kamuflase untuk antena pemancar gelombang subliminal. Kursi roda itu mungkin sedang memetakan rute pelarian optimal jika terjadi invasi... atau lebih buruk lagi, sedang mencoba menanamkan keinginan tak tertahankan untuk membeli asuransi tambahan di benak para pasien!"
+
+Barnaby memutuskan bahwa berurusan dengan potensi kursi roda berhantu terasa jauh lebih aman daripada terlibat lebih jauh dalam jejaring konspirasi Bambang.
+
+## Jebakan untuk Benda Beroda Empat
+
+Dipersenjatai keputusasaan murni dan pengetahuan praktis yang didapat dari menonton ulang serial TV detektif tahun 80-an, Barnaby menyusun rencana. Malam itu, dengan hati-hati ia 'meminjam' beberapa meter benang pancing super kuat dari ruang rehabilitasi (yang anehnya memiliki koleksi alat pancing lengkap) dan satu gulungan selotip perekat ganda super lengket dari gudang logistik. Strateginya, meskipun terdengar konyol jika diucapkan keras-keras, terasa seperti puncak kecerdasan taktis baginya: membangun sistem peringatan dini berbiaya rendah di sepanjang Koridor C.
+
+Ia merentangkan benang-benang pancing itu melintang di berbagai ketinggian, masing-masing terhubung ke formasi artistik kaleng soda kosong yang ia kumpulkan dari tempat sampah ruang istirahat dokter. Logikanya sederhana: jika Kursi Roda 7B yang penuh teka-teki itu mencoba melintasi koridor terkutuk itu lagi, ia pasti akan menyenggol benang, memicu rentetan bunyi kaleng jatuh yang merdu, dan Barnaby—yang sudah siaga di balik benteng pertahanan berupa troli pembersih berisi senjata kimia rumah tangga—akan muncul dan menuntut jawaban.
+
+Penantian itu adalah sebuah simfoni ketegangan. Setiap derit pipa tua, setiap desah angin melalui ventilasi, setiap suara langkah kaki perawat di kejauhan, terdengar seperti putaran roda yang mengancam. Akhirnya, sekitar pukul 03:17 pagi—sebuah jam yang secara statistik signifikan untuk penampakan aneh dan keputusan hidup yang buruk—suara itu terdengar. Bukan derit logam yang dingin, tapi lebih seperti... dengkuran ritmis yang aneh, diikuti oleh suara roda berputar yang nyaris tak terdengar di atas lantai vinil.
+
+Tring! Klang! Dong!
+
+Perangkapnya berhasil! Orkestra kaleng kosong memainkan nada kemenangannya. Barnaby meluncur keluar dari persembunyiannya seperti atlet luge yang kehilangan kendali, lampu senter menyala di satu tangan, tongkat pel terangkat tinggi di tangan lain, siap menghadapi entitas spektral atau mekanis apa pun yang berani mengusik ketenangan malamnya.
+
+Sorot lampu senternya jatuh tepat pada Kursi Roda 7B, yang kini berhenti dengan canggung di tengah jalinan benang pancing. Dan yang duduk dengan anggun di atas bantalan vinilnya, tampak sama sekali tidak terganggu oleh keributan itu, adalah... seekor kucing. Seekor kucing belang oranye gemuk dengan ekspresi wajah yang memancarkan kebosanan kosmik, seolah acara tidur siangnya yang sangat krusial baru saja diganggu oleh kehebohan yang tidak perlu. Ia mulai menjilati salah satu kakinya dengan sikap acuh tak acuh yang menghina.
+
+"Hanya... seekor kucing?" gumam Barnaby, tongkat pelnya merosot dari genggamannya. Seluruh bangunan teori hantunya runtuh menjadi puing-puing logika yang memalukan. Ia telah diteror selama berminggu-minggu oleh seekor hewan peliharaan berbulu yang jelas memiliki terlalu banyak waktu luang dan akses tak terbatas ke peralatan rumah sakit. Seekor kucing yang, entah bagaimana, telah menguasai seni mengemudikan kursi roda.
+
+## Kebenaran yang Lebih Aneh dari Fiksi Kucing
+
+"Ah, Newton! Kau lagi, dasar perusuh berbulu!" Sebuah suara riang memecah keheningan yang canggung. Dari bayang-bayang ujung koridor muncul seorang pria berkacamata tebal dengan jas lab putih salju yang tampak tidak pada tempatnya di lingkungan rumah sakit yang sedikit kumuh itu. Dia mendekat sambil tertawa kecil. "Mohon maafkan kelakuannya, Tuan...? Newton ini memiliki rasa ingin tahu sebesar lubang hitam mini dan kecenderungan alami untuk 'meminjam' sarana transportasi yang tidak terkunci."
+
+Pria itu memperkenalkan dirinya sebagai Dr. Arman Sintetis, kepala Departemen Riset Neuro-Logistik Terapan—sebuah departemen yang keberadaannya sama misteriusnya dengan alasan mengapa mesin kopi di lantai dua selalu kehabisan gula.
+
+"Jadi... ini semua karena ulah kucing?" tanya Barnaby, campuran antara lega dan rasa malu yang mendalam mulai menjalari tulang punggungnya.
+
+"Oh, jauh lebih menarik dari itu!" seru Dr. Arman, matanya berbinar dengan antusiasme seorang ilmuwan gila yang baru saja berhasil menyilangkan hamster dengan pemanggang roti. "Newton bukan sekadar kucing biasa! Dia adalah Unit Pemrosesan Bio-Algoritmik untuk prototipe terbaru kami: Kursi Roda Otonom dengan Navigasi Insting Felin! Kami menemukan bahwa otak kucing, dengan fokusnya yang luar biasa pada makanan, tidur siang, dan mengejar titik laser, secara signifikan lebih efisien dalam kalkulasi rute spontan daripada AI berbasis silikon yang paling canggih sekalipun. Plus, biaya operasionalnya hanya beberapa kaleng tuna sehari!"
+
+Barnaby menatap kosong pada kucing itu, yang kini sedang asyik mencoba melepaskan seutas benang pancing dari kumisnya, lalu pada Dr. Arman, lalu kembali pada kucing itu. Realitas situasinya terasa lebih absurd daripada plot film fiksi ilmiah anggaran rendah. Kursi Roda 7B bukanlah kendaraan hantu atau alat konspirasi, melainkan platform uji coba teknologi avant-garde yang dikemudikan oleh seekor kucing yang mungkin memiliki gelar PhD kehormatan dalam bidang logistik.
+
+Dr. Arman melanjutkan penjelasannya tentang masa depan cerah di mana kursi roda dapat secara mandiri mengantar pasien ke kantin berdasarkan deteksi aroma samar kentang goreng atau mengarahkan diri ke jendela dengan paparan sinar matahari optimal berdasarkan algoritma kenyamanan kucing. Barnaby hanya bisa mengangguk, kapasitas otaknya untuk menerima hal absurd mencapai batas maksimal.
+
+"Tentu saja, sifat proyek ini sangat, sangat rahasia," tambah Dr. Arman, menepuk pundak Barnaby dengan ramah namun tegas. "Kami akan sangat menghargai kebijaksanaan Anda dalam hal ini. Anggap saja ini sebagai kontribusi kecil Anda pada kemajuan ilmu pengetahuan... dan mungkin juga sebagai cara menghindari mengisi Formulir Kerahasiaan Proyek Super Rahasia setebal 300 halaman. Sebagai tanda terima kasih atas kerja sama Anda dan potensi gangguan tidur ringan yang mungkin Anda alami, bagaimana dengan akses tak terbatas seumur hidup ke mesin kopi premium kami yang baru di ruang staf riset? Mesin itu bisa membuat busa susu berbentuk persamaan Schrödinger."
+
+Barnaby menimbang pilihannya: mengungkap skandal teknologi aneh yang melibatkan kucing dan kursi roda, atau mengamankan pasokan kafein berkualitas tinggi tanpa batas. Di ekosistem unik Rumah Sakit Harapan Nyerempet, prioritasnya sangat jelas.
+
+"Saya tidak melihat apa-apa malam ini," kata Barnaby dengan suara mantap, "selain seekor kucing yang tampaknya sedikit tersesat dan mungkin membutuhkan belaian."
+
+Kursi Roda 7B dan pilot berbulunya, Newton, menghilang dari sirkulasi umum malam itu, kemungkinan besar dipindahkan ke laboratorium bawah tanah yang lebih aman. Penggantinya, Kursi Roda 8C, hadir dengan masalah yang jauh lebih familiar dan membosankan: salah satu rodanya memiliki kecenderungan kronis untuk menarik ke arah kiri, membuat navigasi lurus menjadi tantangan tersendiri. Barnaby menemukan kenyamanan aneh dalam menghadapi masalah mekanis yang bisa diprediksi. Dan kopi gratis dari Dr. Arman? Rasanya surgawi, meskipun bentuk busa susunya lebih sering menyerupai Rorschach test yang membingungkan daripada persamaan fisika kuantum.
+
+---
+
+**Illustration:** "A wide-eyed, slightly disheveled night janitor (Barnaby) in a dimly lit hospital corridor, staring in disbelief. In front of him is a standard wheelchair (number 7B) entangled in a makeshift trap of fishing line and empty soda cans. Sitting smugly in the wheelchair is a fat orange tabby cat wearing a ridiculously small, high-tech visor with blinking lights. Behind them, a cheerful scientist in a pristine lab coat (Dr. Arman) is enthusiastically gesturing towards the cat-piloted wheelchair. The overall mood is comedic horror with a touch of absurd technology."

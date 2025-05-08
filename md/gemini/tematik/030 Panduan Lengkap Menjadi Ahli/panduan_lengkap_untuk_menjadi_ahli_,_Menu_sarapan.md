@@ -1,0 +1,39 @@
+# Sertifikasi Santap Pagi Tingkat Paripurna
+
+## Sebuah Obsesi Pagi yang Agak Berlebihan
+
+Barnaby Pringgodigdo bukanlah orang yang mudah terobsesi. Ia menjalani hidupnya dengan tingkat keteraturan yang membosankan, di mana puncak kegembiraannya adalah menemukan sepasang kaus kaki yang serasi tanpa perlu menggeledah laci selama lebih dari tiga menit. Namun, segalanya berubah pada suatu Selasa pagi yang mendung, ketika ia secara tidak sengaja menemukan sebuah brosur mengilap terselip di antara tagihan listrik dan pamflet diskon pizza. Brosur itu berasal dari Badan Akreditasi Kuliner Subuh Internasional (BAKSI), sebuah entitas yang namanya terdengar begitu penting sekaligus samar-samar mengancam. Judul brosur itu sederhana namun menggoda: "Panduan Lengkap Menjadi Ahli Menu Sarapan: Raih Tingkat Omega Sekarang!"
+
+Barnaby, yang sarapan paginya biasanya terdiri dari roti tawar yang tingkat kematangannya ditentukan oleh seberapa lama ia lupa mengeluarkannya dari pemanggang, tiba-tiba merasa terpanggil. Bukan sekadar panggilan untuk sarapan yang lebih baik, tetapi panggilan menuju... sesuatu yang lebih besar. Sesuatu yang melibatkan sertifikasi, akreditasi, dan kemungkinan besar, formulir dalam rangkap tiga. Brosur itu menjanjikan pemahaman mendalam tentang "paradigma kerenyahan sereal", "dialektika selai kacang dan jeli", serta "implikasi filosofis telur setengah matang dalam masyarakat pasca-industri". Barnaby tidak tahu apa arti sebagian besar kata-kata itu, tapi ia yakin itu sangat penting.
+
+## Menapaki Jalur Birokrasi Gastronomi
+
+Langkah pertama, menurut panduan setebal 800 halaman yang ia pesan secara online (dan tiba tiga minggu kemudian diantar oleh kurir yang tampak sangat lelah), adalah mengisi Formulir Aplikasi Niat Sarapan Awal (F-ANSA-01a). Formulir ini menanyakan hal-hal mendasar seperti nama, alamat, dan apakah ia memiliki preferensi terhadap bentuk geometris tertentu saat menyajikan sosis (lingkaran, elips, atau "bentuk bebas artistik" adalah pilihan yang tersedia). Ada juga esai singkat yang wajib diisi mengenai "Pengalaman Transendental Pertama Anda dengan Roti Panggang". Barnaby menghabiskan akhir pekannya merenungkan momen ketika roti panggangnya jatuh dengan sisi bermentega menghadap ke bawah, bertanya-tanya apakah itu bisa dianggap transendental atau hanya sial.
+
+Setelah mengirimkan F-ANSA-01a beserta tiga pas foto terbaru (satu tersenyum, satu serius, satu meniru ekspresi telur rebus yang ragu-ragu), Barnaby menerima balasan sebulan kemudian. Bukan persetujuan, melainkan undangan untuk menghadiri Seminar Wajib Pengantar Filsafat Sereal Tingkat Dasar (SWPFS-TD). Seminar ini diadakan di sebuah gedung perkantoran anonim di pinggir kota, di ruangan tanpa jendela yang diterangi lampu neon yang berkedip-kedip dengan ritme yang tampaknya dirancang untuk memicu migrain ringan.
+
+Pembicaranya, seorang pria bernama Profesor Alistair Grimble (yang gelar "Profesor"-nya, menurut catatan kaki kecil di brosur seminar, dianugerahkan oleh dirinya sendiri), berbicara selama empat jam tanpa henti tentang bagaimana bentuk dan tekstur sereal sarapan mempengaruhi alam bawah sadar kolektif dan, entah bagaimana, pergerakan pasar saham global. Barnaby tidak mengerti sepatah kata pun, tetapi ia mencatat dengan rajin, terutama ketika Profesor Grimble menyebutkan bahwa sereal berbentuk bintang cenderung berkorelasi dengan optimisme pasar jangka pendek, sebuah fakta yang menurut Barnaby bisa berguna suatu hari nanti.
+
+## Ujian Kerenyahan dan Teka-teki Telur
+
+Tahap selanjutnya adalah serangkaian ujian praktik yang dirancang untuk menguji "Intuisi Sarapan Inheren" kandidat. Ujian pertama adalah "Identifikasi Tingkat Kematangan Roti Panggang Melalui Analisis Audio Spektral". Barnaby duduk di sebuah bilik kedap suara, mengenakan headphone canggih, sementara seorang teknisi berjas lab putih (yang tampak curiga seperti petugas kebersihan gedung) menjatuhkan berbagai macam roti panggang ke lantai dari ketinggian yang bervariasi. Tugas Barnaby adalah menentukan tingkat kerenyahan (dari "Lembek Menyerah" hingga "Renyah Agresif") hanya berdasarkan suara "krak" yang dihasilkan. Ia gagal total, salah mengira suara roti gandum utuh yang agak gosong sebagai suara biskuit marie yang patah hati.
+
+Ujian kedua lebih sulit: "Penilaian Psikologis Telur Setengah Matang". Di hadapannya diletakkan tiga butir telur setengah matang yang identik. Menggunakan hanya insting dan "resonansi empatik", ia harus menentukan telur mana yang "merasa puas dengan tingkat kematangannya", mana yang "diam-diam berharap direbus lebih lama", dan mana yang "sedang merenungkan kehampaan eksist... oh maaf, maksud saya, kehampaan cangkangnya". Barnaby menatap ketiga telur itu begitu lama hingga ia mulai melihat pola-pola aneh di permukaan cangkangnya, yang mungkin saja peta konstelasi yang belum ditemukan atau hanya sisa kotoran ayam. Lagi-lagi, ia gagal. Penguji memberitahunya bahwa telur yang ia pilih sebagai "puas" sebenarnya sedang mengalami "krisis identitas minor".
+
+## Penemuan yang Tidak Disengaja (dan Sedikit Lembap)
+
+Frustrasi dan hampir menyerah, Barnaby kembali mempelajari panduan 800 halaman itu, mencari petunjuk yang terlewat. Di halaman 742, di bagian apendiks berjudul "Prosedur Kebersihan Peralatan Sarapan Non-Standar", ia menemukan sebuah catatan kaki yang sangat kecil, dicetak dengan tinta yang hampir sewarna dengan kertas. Catatan itu berbunyi: "Untuk hasil optimal, pastikan semua formulir BAKSI diajukan dalam kondisi sedikit lembap, idealnya setara dengan embun pagi di dataran tinggi Skotlandia pada hari Selasa ketiga bulan April."
+
+Barnaby mengerutkan kening. Ini konyol. Ini tidak masuk akal. Ini... persis seperti jenis logika bengkok yang mungkin dihargai oleh organisasi seperti BAKSI. Dengan semangat baru (dan sebotol semprotan air), Barnaby mencetak ulang semua formulirnya, menyemprotnya dengan hati-hati hingga mencapai tingkat kelembapan yang ia perkirakan mirip embun Skotlandia (ia belum pernah ke Skotlandia, jadi ia hanya membayangkannya), dan mengirimkannya kembali.
+
+Seminggu kemudian, sebuah paket tiba. Isinya bukan surat penolakan atau undangan ujian lagi, melainkan sebuah lencana kecil berbentuk sendok teh perak dan sertifikat berbingkai emas yang menyatakan bahwa Barnaby Pringgodigdo telah berhasil mencapai "Tingkat Keahlian Sarapan Kompeten - Peringkat Gamma". Bukan Omega yang ia impikan, tapi hei, ini kemajuan!
+
+## Epilog yang Agak Mengecewakan
+
+Barnaby tidak pernah mencapai Tingkat Omega. Ia kemudian mengetahui dari seorang mantan karyawan BAKSI (yang ia temui secara kebetulan di antrean toilet bioskop) bahwa Tingkat Omega sebenarnya tidak ada. Itu hanyalah mitos yang diciptakan untuk menjaga agar orang-orang terus membeli panduan dan menghadiri seminar. Tingkat tertinggi yang bisa dicapai adalah Delta, yang hanya diberikan kepada mereka yang bisa membuktikan secara matematis mengapa selai stroberi lebih unggul secara moral daripada selai jeruk.
+
+Meskipun sedikit kecewa, Barnaby tetap bangga dengan lencana Gamma-nya. Ia menyematkannya di piyama setiap pagi saat membuat sarapan. Roti tawarnya mungkin masih sering gosong, dan telurnya mungkin masih mengalami krisis identitas, tetapi sekarang, setidaknya, ia melakukannya dengan otoritas bersertifikat. Dan terkadang, saat tidak ada yang melihat, ia akan menyemprotkan sedikit air ke roti panggangnya sebelum memakannya. Hanya untuk menjaga standar.
+
+---
+
+**Illustration:** "A man in slightly-too-small pajamas (Barnaby) proudly wearing a tiny silver teaspoon-shaped badge, standing in a normal kitchen. He is intensely focused on spraying a single slice of toast with a small water bottle, mimicking a serious scientific experiment. On the counter nearby sits the ridiculously thick 'Breakfast Expert Guidebook' and a framed certificate titled 'Gamma Competence'."

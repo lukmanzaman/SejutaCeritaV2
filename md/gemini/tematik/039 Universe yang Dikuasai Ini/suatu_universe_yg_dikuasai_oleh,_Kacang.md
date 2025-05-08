@@ -1,0 +1,41 @@
+# Kronik Krisis Kriuk Kosmik
+
+## Awal Mula Kegilaan Leguminosa
+
+Di sudut alam semesta yang secara statistik tidak signifikan, namun sangat penting bagi penghuninya yang sebagian besar tidak menyadari fakta statistik tersebut, terdapat sebuah planet bernama Terra Firma Nux. Nama ini, yang secara longgar diterjemahkan dari bahasa birokrasi lokal sebagai "Tanah Padat yang Penuh Kacang", sebenarnya cukup akurat. Kehidupan di Terra Firma Nux, dalam segala aspeknya yang membingungkan dan sering kali lengket, berputar sepenuhnya mengelilingi kacang. Bukan sebagai metafora filosofis tentang potensi kecil yang tumbuh besar, tetapi secara harfiah. Kacang adalah mata uang, bahan bangunan utama (rumah dari selai kacang yang diperkuat adalah tren terbaru), sumber energi (reaktor fisi kacang menghasilkan listrik yang berbau samar seperti kacang panggang), dan tentu saja, makanan pokok.
+
+Barnaby Lentilworth, seorang pria dengan kecenderungan alami untuk berbaur dengan latar belakang berwarna krem, bekerja sebagai Asisten Junior Petugas Klasifikasi Tingkat Tiga di Kementerian Klasifikasi Legum dan Biji-bijian Serupa (sering disingkat KKLBBS, atau "Kikilब्स" oleh mereka yang kurang ajar). Pekerjaannya melibatkan tugas-tugas monumental seperti memastikan bahwa kacang tanah dikategorikan terpisah dari kacang pohon (sebuah perdebatan teologis yang telah menyebabkan setidaknya dua perang saudara kecil) dan memverifikasi cap kedaluwarsa pada setiap kantong kacang mete yang melintasi perbatasan distrik. Hidupnya, seperti kebanyakan orang di Terra Firma Nux, adalah simfoni monoton dari bunyi kertak dan aroma panggang samar.
+
+## Munculnya Anomali Non-Polong
+
+Semuanya berubah pada suatu Selasa pagi yang sangat biasa, begitu biasa sehingga Barnaby hampir lupa memakainya. Sebuah laporan mendarat di mejanya (yang terbuat dari papan partikel kacang kedelai) dengan stempel "URGENTISSIMO" berwarna merah menyala – sebuah tingkat urgensi yang biasanya hanya digunakan untuk kasus kontaminasi jamur pada kacang Brazil atau penampakan legendaris Kacang Pistachio Emas. Laporan itu, yang ditulis dengan jargon birokrasi yang begitu padat hingga hampir bisa dikunyah, merinci penemuan "Entitas Leguminosa Tak Teridentifikasi" (ELTT) di Sektor 7G, sebuah area yang terkenal karena produksi kacang kapri berkualitas medioker dan kecenderungannya mengalami hujan asam rasa cuka.
+
+Kepanikan, seperti selai kacang yang tumpah di karpet bulu, menyebar dengan cepat di lorong-lorong KKLBBS. ELTT ini tidak cocok dengan diagram klasifikasi mana pun. Bentuknya bulat sempurna, keras seperti batu kecil, dan yang paling meresahkan, sama sekali tidak berbau seperti kacang apa pun. Beberapa teori liar mulai bermunculan: Apakah ini invasi alien berbentuk kacang? Mutasi spontan akibat paparan radiasi dari reaktor fisi kacang yang bocor? Atau, seperti yang disarankan oleh Kepala Departemen Konspirasi Kacang Polong, sebuah plot licik dari sindikat penyelundup biji bunga matahari?
+
+Barnaby, secara tidak sengaja karena dia kebetulan sedang mengambil penjepit kertas di dekat ruang rapat utama, ditugaskan untuk menyelidiki. Ini adalah promosi paling tidak disengaja dalam sejarah KKLBBS, setara dengan memenangkan lotre karena tiket Anda tertiup angin ke mesin pemenang. Berbekal kaca pembesar standar kementerian (dengan noda selai kacang di lensanya), satu kantong kacang almond sebagai bekal darurat, dan rasa takut yang mendalam akan hal-hal yang tidak diketahui (dan tidak berbau seperti kacang), Barnaby berangkat menuju Sektor 7G.
+
+## Investigasi yang Agak Lengket
+
+Sektor 7G ternyata lebih buruk dari yang dibayangkan. Udara terasa asam, dan tanahnya lengket secara misterius. Penduduk setempat, sekelompok petani kacang kapri yang tampak curiga dan terus-menerus mengunyah, memberikan kesaksian yang saling bertentangan. Beberapa mengklaim melihat cahaya aneh di langit malam sebelum ELTT muncul. Yang lain bersumpah ELTT itu jatuh dari truk pengangkut pupuk kandang fermentasi (sebuah industri penting lainnya). Seorang wanita tua yang gigih bersikeras bahwa ELTT itu adalah jelmaan dari arwah suaminya yang tersedak kacang kenari tahun lalu.
+
+Barnaby, dengan menggunakan metode investigasi yang dipelajarinya dari manual KKLBBS Bab 12 ("Teknik Interogasi Saksi Mata yang Tidak Kooperatif Menggunakan Umpan Kacang Pilihan"), berhasil mengumpulkan beberapa sampel ELTT. Benda-benda itu memang aneh. Keras, halus, dan sama sekali tidak menarik bagi indra penciuman atau perasa (Barnaby mencobanya sedikit saat tidak ada yang melihat, sebuah tindakan yang segera disesalinya).
+
+Kembali ke laboratorium KKLBBS (yang dilengkapi dengan spektrometer massa bertenaga selai kacang dan mikroskop elektron yang lensanya harus dibersihkan dari remah-remah setiap jam), Barnaby dan tim ilmuwan kacang terkemuka (dipimpin oleh Profesor Almonius Walnut, seorang pria yang janggutnya selalu tersangkut remah kacang) melakukan serangkaian tes. Hasilnya mengejutkan dan, terus terang, agak memalukan.
+
+## Kebenaran yang Keras dan Tidak Bisa Dikunyah
+
+Setelah berminggu-minggu analisis intensif, simulasi komputer yang rumit (yang terus-menerus crash karena terlalu banyak variabel "kekacangan"), dan perdebatan sengit tentang apakah ELTT lebih dekat kekerabatannya dengan kacang bogor atau kacang merah, Profesor Walnut akhirnya mengumumkan penemuannya dalam konferensi pers darurat yang disiarkan ke seluruh planet melalui Jaringan Televisi Kacang Nasional (JKTN).
+
+"Saudara-saudara sesama penikmat legum," Profesor Walnut memulai, suaranya bergetar karena emosi (atau mungkin karena alergi kacang ringan yang ironis), "Setelah penyelidikan mendalam... kami sampai pada kesimpulan yang tak terhindarkan. Entitas Leguminosa Tak Teridentifikasi... sebenarnya... adalah kerikil."
+
+Hening. Anda bisa mendengar suara kulit ari kacang jatuh di seluruh auditorium. Kerikil? Bukan kacang mutan? Bukan senjata biologis dari faksi anti-kacang? Hanya batu kecil biasa?
+
+Ternyata, sebuah truk pengangkut kerikil untuk proyek pembangunan jalan raya (yang, tentu saja, jalan rayanya dilapisi aspal campuran kulit kacang) mengalami kecelakaan kecil di dekat Sektor 7G. Beberapa muatannya tumpah dan, karena bentuknya yang agak bulat dan ukurannya yang mirip kacang, secara keliru masuk ke dalam sistem distribusi dan pemantauan KKLBBS yang sangat canggih namun jelas memiliki titik buta seukuran batu kerikil. Seluruh kepanikan, teori konspirasi, dan nyaris perang saudara kecil itu disebabkan oleh beberapa batu yang salah tempat.
+
+Narator cerita ini (yang mungkin atau mungkin tidak memiliki kemiripan yang mencurigakan dengan Barnaby Lentilworth beberapa dekade kemudian, setelah terlalu lama menghirup debu arsip dan mengembangkan obsesi aneh pada pola pada cangkang kacang macadamia) harus mengakui bahwa ingatannya tentang detail pasti krisis ini agak kabur. Apakah benar Profesor Walnut yang mengumumkannya, atau Petugas Humas Kacang Tanah? Dan apakah kerikil itu benar-benar dari truk yang kecelakaan, atau sengaja diletakkan di sana oleh seorang anak iseng? Detailnya, seperti kacang yang terlalu lama dipanggang, menjadi agak gosong di tepinya. Namun, inti ceritanya tetap: terkadang, di alam semesta yang terobsesi dengan satu hal, hal yang paling menakutkan adalah sesuatu yang sama sekali bukan hal itu.
+
+Kehidupan di Terra Firma Nux perlahan kembali normal, atau setidaknya versi normal yang melibatkan perdebatan sengit tentang klasifikasi kerikil dalam sistem leguminosa. Barnaby Lentilworth kembali ke mejanya, sekarang dengan sedikit lebih banyak rasa hormat (atau mungkin kasihan) dari rekan-rekannya. Krisis Kerikil Hebat menjadi catatan kaki dalam sejarah planet yang kaya akan kacang, pengingat yang canggung bahwa bahkan dalam kekacauan kosmik, penjelasan paling sederhana (dan paling membosankan) sering kali benar. Dan bahwa Anda mungkin harus memeriksa muatan truk sebelum panik.
+
+---
+
+**Illustration:** "A bewildered man in a slightly-too-small beige suit (Barnaby Lentilworth), wearing glasses smudged with peanut butter, nervously presenting a small, ordinary pebble on a velvet cushion to a panel of stern-looking officials whose heads are shaped like various nuts (peanut, walnut, almond). The setting is a drab, bureaucratic office filled with filing cabinets overflowing with peanuts. The overall mood is absurdly serious."

@@ -1,0 +1,35 @@
+# Lokomotif Lemak Laju
+
+## Sebuah Misteri Metabolisme di Atas Rel
+
+Perjalanan menggunakan Kereta Api Ekspres "Pelipur Lara" rute Jakarta-Surabaya via jalur selatan selalu menjanjikan dua hal: pemandangan sawah yang monotonnya bisa menyaingi rapat anggaran tahunan, dan penambahan berat badan misterius yang membuat timbangan di rumah seolah berkonspirasi melawan Anda. Bukan sekadar satu-dua ons akibat kalap menyantap nasi goreng gerbong restorasi, oh tidak. Ini adalah fenomena peningkatan lingkar pinggang berskala industrial yang membuat para ahli gizi garuk-garuk kepala dan produsen celana karet tersenyum lebar.
+
+Banyak teori beredar. Ada yang menyalahkan ventilasi gerbong yang konon menyirkulasikan spora jamur peningkat nafsu makan. Ada pula yang menuding getaran lokomotif CC 206 yang, menurut seorang ahli fisika amatir di forum daring perkeretaapian, beresonansi sempurna dengan frekuensi sel lemak manusia, membuatnya mengembang seperti adonan roti. Teori paling populer, tentu saja, adalah kualitas makanan di gerbong restorasi yang kadar minyak dan MSG-nya bisa membuat koki jalanan paling legendaris pun angkat topi (dan mungkin sedikit mual). Namun, semua teori itu salah. Atau setidaknya, tidak sepenuhnya benar. Kebenarannya jauh lebih absurd dan, seperti kebanyakan hal di dunia ini, melibatkan birokrasi.
+
+## Departemen Pembengkakan Pinggang
+
+Semua bermula dari sebuah komite kecil nan ambisius di dalam Departemen Koordinasi Kenyamanan Perjalanan (DKKP), sebuah badan semi-pemerintah yang tugas utamanya adalah memastikan bahwa perjalanan Anda cukup nyaman sehingga Anda tidak terlalu vokal mengeluh, tetapi tidak terlalu nyaman sehingga Anda berharap perjalanannya lebih lama. Komite ini, yang diketuai oleh Ibu Puspita Ningrum – seorang wanita yang memiliki keyakinan teguh pada kekuatan warna krem dan musik lift – diberi mandat mulia: mengurangi tingkat keluhan penumpang di rute terpadat, Jakarta-Surabaya PP.
+
+Setelah berbulan-bulan melakukan riset yang melibatkan survei kepuasan dengan pertanyaan membingungkan dan analisis mendalam terhadap pola dengkuran penumpang, Komite Kenyamanan (demikian mereka menyebut diri dengan bangga) sampai pada kesimpulan revolusioner: keluhan tidak berasal dari keterlambatan (yang dianggap sebagai "fitur tak terhindarkan dari dinamika transportasi massal"), melainkan dari kegelisahan penumpang selama menunggu. Solusinya? Menciptakan lingkungan yang begitu menenangkan, begitu damai, sehingga penumpang akan merasa rileks dan... sedikit mengantuk.
+
+Maka dimulailah Proyek Serenitas Bergerak. Kursi-kursi dilapisi kain beludru berwarna beige menenangkan (kode warna: #F5F5DC, dipilih setelah perdebatan sengit selama tiga minggu). Sistem pencahayaan diatur agar berpendar lembut, meniru cahaya senja abadi. Dan yang paling krusial, sistem pengeras suara menyiarkan alunan musik instrumental yang dirancang khusus oleh seorang komposer avant-garde spesialis "nada penurun laju metabolisme". Tujuannya? Membuat penumpang merasa nyaman, tenang, dan sama sekali tidak termotivasi untuk melakukan apa pun, termasuk mengeluh.
+
+## Simfoni Kalori dan Kontrak Katering
+
+Masalahnya, efek samping dari Proyek Serenitas Bergerak ini tidak terduga. Lingkungan super nyaman itu ternyata tidak hanya menekan keinginan mengeluh, tapi juga memicu rasa lapar laten yang aneh. Bukan lapar perut keroncongan biasa, melainkan hasrat mendalam akan sesuatu yang manis, berlemak, dan secara umum menghibur jiwa – jenis makanan yang biasanya Anda hindari kecuali sedang patah hati atau baru saja menonton berita pajak.
+
+Di sinilah bagian kedua dari malapetaka metabolisme ini masuk: kontrak katering. Akibat serangkaian lobi tingkat tinggi dan sebuah kesalahpahaman fatal mengenai definisi "makanan ringan tahan lama", satu-satunya perusahaan yang memenangkan tender penyediaan makanan dan minuman untuk Ekspres Pelipur Lara adalah PT. Cemal Cemil Abadi. Perusahaan ini, yang sebelumnya spesialis memasok ransum darurat untuk ekspedisi kutub yang gagal, hanya memiliki satu jenis produk: biskuit mentega dengan lapisan karamel ekstra tebal, keripik kentang dengan rasa "keju tiga lapis", dan minuman soda berwarna neon yang kandungan gulanya bisa membuat gigi Anda ngilu hanya dengan membacanya.
+
+Kombinasi maut pun tercipta. Penumpang yang terhipnotis oleh lingkungan super nyaman dan musik pelan-tapi-pasti-menurunkan-metabolisme mendapati diri mereka secara kompulsif membeli dan mengonsumsi produk-produk PT. Cemal Cemil Abadi. Mas Bowo, pramugara troli makanan yang wajahnya memancarkan kepasrahan filosofis, hanya bisa mendorong gerobaknya menyusuri lorong, menyaksikan penumpang demi penumpang menyerah pada panggilan biskuit karamel seolah itu adalah sirene mitologi Yunani versi rendah gula.
+
+Pak Dibyo, seorang akuntan paruh baya yang rutin menggunakan Pelipur Lara untuk perjalanan dinasnya, adalah salah satu korban. Ia bahkan membuat grafik Excel rumit yang melacak korelasi antara durasi perjalanan (termasuk keterlambatan yang "tak terhindarkan") dan penambahan berat badannya. "Ini anomali statistik!" keluhnya pada suatu perjalanan, sambil tanpa sadar membuka bungkus keripik kentang rasa keju lapis ketiga. "Secara termodinamika, ini tidak masuk akal. Kecuali jika... kereta ini sendiri adalah katalisator kalori!" Ia tidak tahu betapa dekatnya ia dengan kebenaran yang absurd itu.
+
+## Epilog yang Mengembang
+
+Hingga hari ini, Ekspres Pelipur Lara terus beroperasi, melaju melintasi Jawa dengan keanggunan seekor gajah yang baru saja menyantap prasmanan. Ibu Puspita dan Komite Kenyamanan menerima penghargaan internal atas "penurunan signifikan dalam insiden keluhan penumpang", tanpa pernah menyadari efek samping berskala epidemiologis dari skema warna krem mereka. PT. Cemal Cemil Abadi terus meraup untung, bahkan berencana meluncurkan varian baru: "Wafer Cokelat Isi Krim Keju Ekstra Lemak".
+
+Dan para penumpang? Mereka terus naik, terus merasa nyaman, terus mengantuk, dan terus bertanya-tanya mengapa celana mereka terasa lebih sempit setiap kali turun di stasiun tujuan. Mereka menyalahkan diri sendiri, menyalahkan metabolisme yang menua, menyalahkan liburan yang terlalu memanjakan. Mereka tidak pernah tahu bahwa musuh sebenarnya bukanlah nasi goreng restorasi, melainkan kombinasi fatal dari ambisi birokratis, musik lift yang berbahaya, dan biskuit mentega yang terlalu menggoda. Perjalanan dengan Pelipur Lara adalah pengingat halus bahwa terkadang, jalan menuju kenyamanan dilapisi dengan karamel dan konsekuensi yang tidak terduga pada lingkar pinggang.
+
+---
+
+**Illustration:** "A slightly overweight, bewildered accountant in a beige train carriage, staring wide-eyed at a complex Excel graph on his laptop showing exponential weight gain, while absentmindedly stuffing a giant, triple-layered cheese crisp into his mouth. Outside the window, serene rice paddies blur past. The train carriage interior is oppressively beige and dimly lit. A snack trolley pushed by a bored-looking attendant is visible down the aisle, overflowing with brightly coloured, unhealthy snacks."

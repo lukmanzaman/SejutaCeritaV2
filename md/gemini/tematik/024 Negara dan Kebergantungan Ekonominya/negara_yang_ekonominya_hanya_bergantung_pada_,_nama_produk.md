@@ -1,0 +1,41 @@
+# Fonetik Fatamorgana Finansial
+
+## Di Mana Nama Adalah Segalanya Kecuali Murah
+
+Republik Otonom Kata-Kata, atau ROK bagi mereka yang menghargai efisiensi suku kata (sebuah konsep yang, ironisnya, tidak terlalu populer di ROK), adalah sebuah negara yang unik. Bukan karena pemandangannya yang spektakuler—yang terdiri dari pegunungan yang terlalu curam untuk didaki dengan nyaman dan laut yang kadar garamnya membuat berenang lebih mirip proses pengasinan pribadi—tetapi karena fondasi ekonominya. Ekonomi ROK tidak bergantung pada minyak, pariwisata (meskipun mereka mencoba), manufaktur, atau bahkan jasa keuangan yang membosankan. Ekonomi ROK seratus persen, mutlak, dan tanpa keraguan sedikit pun, bergantung pada satu kata: "Glomp".
+
+Bukan produk bernama Glomp. Oh, tidak. Mengenai keberadaan produk Glomp yang sebenarnya, penduduk ROK memiliki sikap ambivalen yang sopan. Mungkin ada, mungkin tidak. Siapa peduli? Yang penting adalah nama "Glomp". ROK memegang hak eksklusif, turun-temurun, dan dijaga dengan ketat atas penggunaan kata "Glomp" dalam konteks komersial apa pun di seluruh planet Bumi dan, berdasarkan klausul tambahan yang agak optimis, "wilayah tata surya yang mungkin dihuni di masa depan". Setiap tahun, perusahaan dari seluruh dunia membayar lisensi yang jumlahnya cukup untuk mendanai seluruh anggaran nasional ROK, termasuk departemen yang tugas utamanya tampaknya hanya memastikan bahwa teh di kantor pemerintahan selalu hangat.
+
+Barnaby Puttering, Menteri Urusan Nominal—sebuah jabatan yang di ROK setara dengan menjadi bintang rock sekaligus akuntan pajak—sedang berada di tengah-tengah negosiasi lisensi tahunan. Ini adalah ritual yang melibatkan banyak teh chamomile, biskuit jahe yang agak keras, dan keheningan canggung yang bisa dipotong dengan pisau mentega tumpul. Perwakilan dari "MegahCorp Global Internasional" (sebuah perusahaan yang namanya menyarankan kurangnya imajinasi yang monumental) hanya mengangguk sopan sementara Barnaby menjelaskan, untuk keseribu kalinya, bahwa lisensi tersebut tidak mencakup penggunaan "Glomp" sebagai kata seru atau dalam lirik lagu pop.
+
+## Kedatangan Seorang Pengganggu Alfabet
+
+Ketentraman nominal ini hancur berkeping-keping dengan kedatangan Chadwick "Chad" McSterling. Chad adalah tipe pria yang setelan jasnya lebih mahal dari PDB beberapa negara kecil dan senyumnya tampak dirancang oleh tim pemasaran yang agresif. Dia mewakili "Entitas Bisnis Apex Dinamis Global" (jelas ada tren penamaan di dunia korporat) dan dia tidak datang untuk menegosiasikan lisensi. Dia datang untuk membeli.
+
+"Kami ingin 'Glomp'," kata Chad, membanting telapak tangannya di atas meja mahoni Barnaby yang rapuh, menyebabkan cangkir teh bergetar mengancam. "Seluruhnya. Eksklusif. Selamanya. Kami punya angka di sini," dia menyodorkan sebuah tablet yang menampilkan angka dengan begitu banyak nol sehingga Barnaby merasa perlu memeriksa resep kacamatanya.
+
+Berita tawaran Chad menyebar lebih cepat daripada gosip di kedai kopi lokal (yang juga merupakan satu-satunya kedai kopi di ROK). Negara itu terbelah. Memiliki uang sebanyak itu bisa berarti jalan raya baru, rumah sakit dengan lebih dari satu dokter jaga, mungkin bahkan mesin pembuat teh otomatis untuk setiap departemen pemerintah. Tetapi menjual "Glomp"? Itu tak terbayangkan. Itu seperti menjual udara, atau gravitasi, atau hak untuk mengeluh tentang cuaca.
+
+Agnes Periwinkle, Kepala Linguis di Observatorium Ortografi Nasional—seorang wanita yang bisa mendeteksi pergeseran vokal minor dari jarak lima puluh meter—adalah penentang paling vokal. "Jual 'Glomp'?" serunya dalam rapat kabinet darurat, suaranya bergetar karena kemarahan fonetik. "Apakah Anda sadar akan potensi penyimpangan pengucapan? Bagaimana jika mereka mulai mengucapkannya dengan 'o' yang lebih bulat? Atau, Tuhan melarang, menambahkan 'p' senyap di akhir? Ini akan menjadi bencana identitas nasional!"
+
+Perdebatan berkecamuk. Apa artinya "memiliki" sebuah kata? Bisakah sebuah nama dibeli dan dijual seperti sepotong properti? Sementara itu, sektor pariwisata ROK, yang sebagian besar terdiri dari Museum Pelafalan Nasional (tempat artefak utamanya adalah rekaman suara Perdana Menteri pertama yang mengucapkan "Glomp" dengan benar) mengalami kepanikan massal. Tanpa status quo "Glomp", apa gunanya museum itu? Turis mungkin akan berhenti datang untuk menatap pajangan osiloskop yang menunjukkan bentuk gelombang kata tersebut.
+
+## Rahasia di Dasar Teko
+
+Situasi mencapai puncaknya dalam sesi parlemen yang luar biasa panas. Argumen beterbangan seperti nyamuk di malam musim panas. Saat itulah, seorang arsiparis junior yang pemalu, yang bertugas menyeduh teh untuk para anggota parlemen, secara tidak sengaja menemukan sebuah dokumen kuno yang tergulung rapi dan digunakan untuk menyumbat cerat teko perak peninggalan era pendirian ROK.
+
+Dokumen itu, yang ditulis dalam dialek ROK Kuno yang hampir punah (beruntung Agnes Periwinkle juga menguasai dialek itu karena hobi akhir pekannya yang aneh), mengungkapkan kebenaran yang mengejutkan. Ternyata, nilai sesungguhnya dari "Glomp" bukanlah biaya lisensinya, atau bahkan nilai intrinsiknya sebagai sebuah kata (yang, jujur saja, agak terbatas). Nilainya berasal dari sebuah perjanjian internasional yang sangat aneh, ditandatangani berabad-abad lalu antara ROK dan sebuah konsorsium rahasia yang terdiri dari para filantropis super kaya yang eksentrik.
+
+Perjanjian tersebut menyatakan bahwa negara mana pun yang memegang hak eksklusif atas "kata lima huruf paling memuaskan secara fonetis yang dimulai dengan huruf 'G', sebagaimana ditentukan oleh panel biksu pertapa yang bersidang sekali setiap seratus tahun" akan menerima subsidi tahunan yang sangat besar, bebas pajak, dan dirahasiakan. Para filantropis ini percaya bahwa harmoni fonetik adalah kunci perdamaian dunia, dan bersedia membayar mahal untuk itu. "Glomp" telah dinyatakan sebagai pemenang 78 tahun yang lalu dalam sidang terakhir para biksu (yang dilaporkan sangat khusyuk dan melibatkan banyak teh herbal). Sidang berikutnya baru akan berlangsung 22 tahun lagi.
+
+Menjual hak eksklusif atas "Glomp" berarti kehilangan subsidi raksasa ini, yang ternyata merupakan tulang punggung sebenarnya dari ekonomi ROK. Biaya lisensi yang dibanggakan Barnaby hanyalah fasad, cara untuk menjaga agar nama itu tetap "aktif" dan secara teknis membuktikan kepemilikan ROK kepada para biksu (yang berkomunikasi hanya melalui telegram samar setahun sekali). Museum Pelafalan? Itu hanyalah pengalih perhatian yang bagus, didanai oleh sebagian kecil uang subsidi untuk memberikan ilusi aktivitas ekonomi yang lebih konvensional.
+
+## Kembali ke Normalitas Nominal
+
+Chad McSterling, setelah diberitahu tentang seluk-beluk perjanjian biksu fonetik, hanya bisa menatap kosong. Wajahnya menunjukkan campuran kebingungan, kejijikan, dan keinginan mendadak untuk berada di tempat lain—di mana saja—selain di negara yang ekonominya bergantung pada pendapat sekelompok pertapa tentang suara huruf 'G'. Tawarannya ditolak dengan sopan namun tegas.
+
+Dengan krisis yang berhasil dihindari, ROK kembali ke ritme normalnya yang tenang dan sedikit lembap. Barnaby Puttering kembali ke kantornya, merasa lega bisa kembali berurusan dengan negosiasi lisensi tahunan yang melibatkan teh dan keheningan. Agnes Periwinkle segera mulai mengerjakan pembaruan "Panduan Pelafalan Resmi Glomp" (Volume XVIII, Edisi Revisi Minor). Dan di suatu tempat yang terpencil, panel biksu pertapa terus bermeditasi, menunggu saatnya tiba untuk sekali lagi merenungkan keindahan fonetis kata-kata yang dimulai dengan huruf 'G', sama sekali tidak menyadari kekacauan birokrasi yang hampir mereka sebabkan. Ekonomi ROK aman, setidaknya untuk 22 tahun ke depan, ditopang oleh kekuatan tak terlihat dari sebuah kata yang terdengar agak lucu saat diucapkan keras-keras. Glomp.
+
+---
+
+**Illustration:** "A slightly bewildered man in an expensive suit (Chad McSterling) stands amidst a chaotic parliamentary session in a slightly damp, old-fashioned room. Parliament members are arguing vehemently, waving papers. In the foreground, a shy junior archivist pulls a rolled-up ancient parchment from the spout of a large, ornate silver teapot, looking surprised. On the wall hangs a large, overly scientific chart displaying the soundwave of the word 'Glomp'."

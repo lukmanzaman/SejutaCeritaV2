@@ -1,0 +1,37 @@
+# Konsekuensi Kosmik Kantin Antarplanet
+
+## Momen Pencerahan yang Terlambat
+
+Seandainya saja mesin waktu benar-benar ada, dan bukan hanya subjek spekulatif dalam seminar-seminar fisika teoretis yang dihadiri oleh orang-orang yang jelas punya terlalu banyak waktu luang, Dr. Bambang Purnomo akan menggunakannya bukan untuk menyaksikan pembangunan piramida atau mencegah Perang Dunia Ketiga. Tidak, prioritas utamanya adalah kembali ke suatu sore gerah di bulan Agustus sepuluh tahun lalu, mencekik dirinya sendiri versi muda yang naif, dan membisikkan dengan putus asa, "Pilih topik lain, Bodoh! Apa saja! Analisis pola migrasi bekicot di musim hujan! Pengaruh warna cat tembok terhadap produktivitas kerja lebah madu! Pokoknya jangan yang itu!"
+
+Yang 'itu', tentu saja, adalah mahakarya akademis yang kini menghantui setiap langkahnya: disertasinya yang berjudul “Analisis Komparatif Protokol Antrian Kantin di Stasiun Luar Angkasa Berawak vs Terminal Bus Antar Kota: Sebuah Studi Kasus Mengenai Efisiensi Distribusi Nutrisi dan Manajemen Kemarahan Pelanggan”. Sebuah judul yang, diakui Bambang dalam momen-momen kejujuran yang langka (biasanya setelah gelas ketiga es teh manis), terdengar seperti sesuatu yang dihasilkan oleh generator kalimat acak yang sedang mabuk berat.
+
+Penyesalan Bambang bukanlah penyesalan akademis biasa. Bukan sekadar merasa topiknya kurang relevan atau metodologinya bisa lebih baik. Oh, tidak. Penyesalan Bambang bersifat visceral, menusuk, dan seringkali muncul dalam bentuk mimpi buruk di mana ia terjebak dalam antrian tak berujung menuju toilet stasiun luar angkasa, sementara alien berbentuk brokoli raksasa terus memotong jalannya sambil mengutip Bab 4 disertasinya.
+
+## Kesalahpahaman Universal
+
+Masalah utamanya adalah, orang-orang salah paham. Ketika mereka mendengar "disertasi tentang perjalanan antariksa", imajinasi mereka langsung melayang ke arah roket megah, nebula berwarna-warni, dan kontak pertama dengan peradaban asing yang bijaksana. Mereka membayangkan Dr. Bambang sebagai sosok heroik yang memetakan lubang cacing atau merancang mesin warp. Kenyataannya, puncak "petualangan antariksa" Bambang adalah menghabiskan tiga tahun menganalisis rekaman CCTV buram dari kantin Stasiun Luar Angkasa Internasional (yang ironisnya memiliki kualitas lebih buruk daripada kamera keamanan toko kelontong di sudut jalan) dan mewawancarai (via email yang seringkali dijawab tiga bulan kemudian) para astronot mengenai preferensi mereka terhadap saus tomat kemasan vs saus sambal botolan di kondisi gravitasi mikro.
+
+"Jadi, Dok," tanya seorang wartawan lokal dengan antusiasme berlebihan saat peluncuran buku kumpulan abstrak disertasi fakultas (sebuah acara yang tingkat kegembiraannya setara dengan menunggu cat kering), "apakah benar alien lebih suka sistem antrian nomor, atau mereka lebih ke tipe 'siapa cepat dia dapat'?"
+
+Bambang hanya bisa tersenyum kaku, membayangkan bagaimana menjelaskan bahwa satu-satunya "alien" yang relevan dengan penelitiannya adalah sistem birokrasi NASA yang kadang terasa lebih asing dan tak terpahami daripada makhluk dari Proxima Centauri. Disertasinya, pada intinya, adalah tentang bagaimana manusia, bahkan ketika melayang ratusan kilometer di atas Bumi, tetap saja akan bertengkar hebat jika seseorang mencoba menyerobot antrian makan siang. Sebuah kesimpulan yang, sejujurnya, bisa didapat dengan menghabiskan lima menit di kantin kampus mana pun.
+
+## Senjata Makan Tuan Bernama Diagram 7B
+
+Puncak penyesalan Bambang termanifestasi dalam bentuk Diagram 7B. Tersembunyi di lampiran disertasinya, di antara tabel data tentang kecepatan rata-rata konsumsi sandwich dan grafik frekuensi keluhan tentang kopi dingin, terdapat sebuah diagram yang menggambarkan formasi antrian optimal yang ia sebut "Formasi Belut Melingkar Dinamis". Itu adalah sebuah konsep teoretis, dirancang untuk kondisi hipotetis di mana lorong stasiun luar angkasa berbentuk aneh dan ada kebutuhan mendesak untuk mendistribusikan puding cokelat secara efisien. Bambang sendiri hampir lupa pernah membuatnya.
+
+Hampir. Sampai suatu hari, kepala bagian administrasi universitas, Bapak Sudiro – seorang pria yang menganggap efisiensi birokrasi sebagai bentuk seni tertinggi – secara tidak sengaja menemukan salinan disertasi Bambang saat mencari penahan pintu darurat. Terpesona oleh kerumitan Diagram 7B (meskipun tidak mengerti sama sekali apa maksudnya), Pak Sudiro memutuskan bahwa ini adalah solusi revolusioner untuk masalah abadi: antrian pendaftaran ulang mahasiswa yang selalu kacau balau.
+
+Maka, tanpa berkonsultasi dengan Bambang (karena, menurut Pak Sudiro, "ahli harus percaya pada karyanya"), Diagram 7B: Formasi Belut Melingkar Dinamis diterapkan secara paksa di aula registrasi. Hasilnya? Kekacauan total. Mahasiswa berputar-putar tanpa tujuan seperti partikel subatomik dalam akselerator yang rusak. Beberapa membentuk lingkaran konsentris yang aneh, yang lain terjebak dalam spiral tak berujung menuju meja informasi yang kosong. Ada laporan tentang mahasiswa yang memulai kultus kecil di salah satu sudut belokan formasi, menyembah mesin fotokopi sebagai dewa efisiensi. Itu adalah pemandangan yang akan membuat M.C. Escher merasa pusing.
+
+Berita tentang "Kekacauan Registrasi Belut Melingkar" menyebar cepat. Dan entah bagaimana, semua orang tahu itu adalah ide Dr. Bambang Purnomo, sang "ahli antrian luar angkasa". Reputasinya, yang sebelumnya hanya sedikit aneh, kini menjadi legendaris karena alasan yang salah. Ia bukan lagi sekadar akademisi dengan topik disertasi ganjil; ia adalah arsitek kekacauan birokrasi, pria yang mencoba menerapkan logika kantin orbital pada mahasiswa baru yang kebingungan.
+
+## Epilog yang Tidak Memuaskan
+
+Sejak insiden Diagram 7B, hidup Dr. Bambang Purnomo dipenuhi ironi pahit. Ia diundang menjadi pembicara utama di konferensi manajemen antrian (yang acaranya, tentu saja, dimulai terlambat karena masalah penjadwalan). Ia menerima email dari perusahaan pengembang taman hiburan yang ingin mengadaptasi "Formasi Belut Melingkar" untuk wahana rumah hantu mereka. Bahkan ada tawaran (yang ia tolak mentah-mentah) untuk menulis kolom mingguan di majalah parenting tentang "Mengelola Antrian Anak-Anak di Waktu Sarapan: Pelajaran dari Kosmos".
+
+Penyesalannya kini lengkap. Disertasinya tentang antrian kantin di luar angkasa tidak hanya sia-sia secara akademis, tetapi juga secara aktif telah menciptakan lebih banyak kekacauan di Bumi daripada yang pernah coba dipecahkannya di orbit. Duduk di kantornya yang sempit, dikelilingi tumpukan data tentang preferensi saus tomat astronot, Dr. Bambang Purnomo hanya bisa menatap langit-langit dan bertanya-tanya apakah di suatu tempat di galaksi lain, ada peradaban maju yang menertawakan absurditas penelitiannya. Kemungkinan besar, jawabannya adalah ya. Dan mereka mungkin juga sedang mengantri untuk makan siang.
+
+---
+
+**Illustration:** "A chaotic university registration hall where students are forced into a bizarre, spiraling queue formation resembling a tangled eel, following floor markings labeled 'Diagram 7B: Formasi Belut Melingkar Dinamis'. Some students look confused, others resigned, one small group is meditating near a photocopier altar. In the background, a flustered academic, Dr. Bambang Purnomo, facepalms dramatically while holding a ridiculously complex diagram of the queue. The style should be humorous, slightly exaggerated, capturing bureaucratic absurdity."

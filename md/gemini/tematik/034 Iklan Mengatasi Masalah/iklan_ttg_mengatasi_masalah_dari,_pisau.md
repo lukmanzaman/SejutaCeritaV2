@@ -1,0 +1,49 @@
+# Benda Tajam Solusi Tumpul
+
+## Kegelisahan Sub-Optimal di Kota Gempita
+
+Kota Gempita Riuh Rendah Tapi Sebenarnya Sepi memiliki masalah. Bukan masalah biasa seperti lubang di jalan yang bisa menelan truk kecil atau jadwal kereta yang lebih bersifat sugestif daripada informatif. Bukan. Masalah kali ini jauh lebih halus, lebih meresap, dan, sejujurnya, lebih membingungkan. Orang-orang mulai merasa ada yang salah dengan cara mereka berinteraksi dengan dunia fisik, terutama di area dapur. Istilah teknis yang dilempar oleh satu-satunya kolumnis gaya hidup di koran lokal (yang juga merangkap sebagai kritikus makanan dan peramal cuaca) adalah "Sindrom Ketidakmampuan Mengiris Presisi" atau SKMP.
+
+Gejalanya bervariasi. Ada yang mengeluh roti tawarnya selalu miring saat dipotong, seolah roti itu sengaja menghindar. Ada yang melaporkan tomat ceri mereka secara aktif melawan mata pisau, berguling-guling dengan kelincahan yang mencurigakan. Bahkan ada kasus ekstrem di mana seorang pria mengklaim bawang bombaynya menangis sebelum diiris, mungkin karena antisipasi terhadap eksekusi yang tidak kompeten. Pemerintah kota, yang diwakili oleh Komite Penanggulangan Isu-Isu Samar (KPIS), mengadakan rapat darurat selama tiga minggu yang hasilnya adalah memo setebal 80 halaman yang menyimpulkan bahwa "terdapat indikasi penurunan efisiensi pemotongan rata-rata per kapita, namun diperlukan studi lebih lanjut dan mungkin pembentukan sub-komite baru."
+
+Di tengah kekacauan halus ini, hiduplah Barnaby Buttercup. Barnaby adalah pegawai tingkat staf di Departemen Pengarsipan Keluhan Konsumen Divisi Produk Tajam, sebuah posisi yang terdengar penting tapi sebenarnya hanya melibatkan pemindahan tumpukan formulir dari satu meja ke meja lain sambil sesekali menggumamkan kata "diproses". Barnaby adalah pria yang hidup dalam kondisi kegelisahan permanen tingkat rendah, diperparah oleh fobia spesifik terhadap benda yang memiliki potensi memotong tapi gagal melakukannya dengan baik. Baginya, pisau tumpul adalah penghinaan terhadap hukum fisika. Namun, ironisnya, dia juga takut pada pisau yang terlalu tajam. Keseimbangan adalah konsep yang sulit dipahami Barnaby.
+
+## Pesona Iklan Berkilau dan Tekanan Tetangga
+
+Kemudian, datanglah iklan itu. Muncul serentak di televisi, radio, papan reklame holografik (yang sering salah menampilkan iklan deterjen), dan bahkan dicetak di dasar cangkir kopi sekali pakai. Iklan untuk "Pisau Serbaguna Pro™ Anti-Masalah 3000". Iklan itu tidak menjual pisau; ia menjual solusi untuk masalah yang tidak seorang pun yakin apa sebenarnya, tapi semua orang merasa mengalaminya.
+
+Dengan suara narator yang dalam dan menenangkan (seperti suara bapak-bapak yang baru saja memenangkan lotre tapi berusaha tetap rendah hati), iklan itu menampilkan montase orang-orang yang tampak putus asa menghadapi sepotong mentimun atau sekerat keju. Lalu, bam! Pisau Serbaguna Pro™ muncul, berkilauan seperti artefak alien. Adegan berikutnya adalah orang-orang yang sama, kini tersenyum lebar sambil mengiris udara tipis dengan presisi bedah, sementara latar belakang dipenuhi grafik pseudo-saintifik tentang "Teknologi Pemotongan Kuantum Adaptif" dan "Bilah Ionik Pengurang Gesekan". Testimonial datang dari individu-individu dengan tatapan mata agak kosong tapi senyum terpaku, seperti Nyonya Puspita dari Blok C yang menyatakan, "Sejak saya pakai Pisau Serbaguna Pro™, hidup saya... lebih teriris. Ya, teriris dengan baik."
+
+Barnaby awalnya skeptis. Otak kecilnya yang penuh arsip berteriak bahwa ini omong kosong marketing. Tapi tekanan sosial adalah kekuatan dahsyat di Kota Gempita. Tetangganya, Nyonya Presto, seorang wanita yang menganggap kompetisi tidak resmi dalam segala hal (mulai dari kebersihan jendela hingga kecepatan mengeringkan jemuran) sebagai tujuan hidup, sudah memamerkan tiga set Pisau Serbaguna Pro™. "Oh, Barnaby, sayang sekali Anda masih berjuang dengan teknologi pemotongan abad pertengahan," katanya suatu pagi dengan nada kasihan yang dibuat-buat, sambil dengan santai mengiris atom debu di pagar pembatas mereka.
+
+Itulah puncaknya. Didorong oleh campuran rasa iri, ketakutan akan ketertinggalan teknologi dapur, dan bisikan iklan yang kini menghantuinya bahkan dalam mimpi (semalam dia bermimpi dikejar oleh segerombolan wortel bersenjatakan pisau tumpul), Barnaby menyerah. Dia menguras tabungan daruratnya (yang awalnya dialokasikan untuk "kursus bertahan hidup dari serangan burung camar agresif") dan membeli Pisau Serbaguna Pro™ Anti-Masalah 3000.
+
+## Keajaiban (dan Kecanggungan) Pemotongan Kuantum
+
+Awalnya, pisau itu adalah wahyu. Roti tawar terpotong lurus seperti digambar penggaris. Tomat menyerah tanpa perlawanan. Bahkan bungkus biskuit yang terkenal bandel bisa dibuka dengan satu irisan halus nan memuaskan. Barnaby merasa seperti dewa dapur, seorang maestro pemotongan. Masalah SKMP yang menghantui Kota Gempita seolah sirna dari hidupnya. Dia mulai mencari-cari alasan untuk menggunakan pisaunya: mengupas apel dengan satu gerakan spiral tak terputus, membentuk wortel menjadi patung-patung kecil yang rumit (kebanyakan berbentuk formulir keluhan), bahkan mencoba mencukur kumis tipisnya dengan pisau itu (keputusan yang langsung disesalinya).
+
+Namun, seperti semua solusi instan yang diiklankan dengan terlalu bersemangat, ada efek sampingnya. Efek samping yang aneh dan sedikit mengganggu. Barnaby menyadari dia menjadi terlalu efisien, terlalu presisi. Saat mengikat tali sepatu, dia secara tidak sengaja memotong ujungnya dengan presisi mikroskopis karena jarinya terlalu dekat dengan simpul saat ditarik. Saat mencoba memisahkan halaman buku yang menempel, dia malah mengiris lurus sampai ke bab terakhir.
+
+Fenomena ini tidak hanya menimpa Barnaby. Kota Gempita berubah. Orang-orang mulai memotong pembicaraan secara harfiah di tengah kalimat. Para penjahit secara tidak sengaja memotong pola kain menjadi confetti. Bahkan musisi jalanan mulai memainkan melodi yang terpotong-potong dengan jeda presisi sepersekian detik. Efisiensi kuantum telah merajalela, menciptakan masyarakat yang sangat rapi tapi sangat, sangat canggung. Interaksi sosial menjadi seperti menavigasi ladang ranjau yang terbuat dari ujung-ujung tajam metaforis.
+
+## Mengiris Kebenaran (atau Setidaknya Hampir)
+
+Barnaby mulai panik. Ini bukan solusi yang dijanjikan iklan. Ini adalah jenis masalah baru yang jauh lebih mengkhawatirkan. Apakah "masalah" yang seharusnya diatasi oleh Pisau Serbaguna Pro™ sebenarnya bukan ketidakmampuan memotong, melainkan sesuatu yang lebih dalam? Mungkinkah itu ketidakmampuan manusia untuk menerima ketidaksempurnaan kecil dalam hidup? Mungkinkah pisau itu hanyalah plester super tajam untuk luka eksistensial kolektif? Pikiran-pikiran ini terlalu filosofis untuk Barnaby, yang biasanya hanya memikirkan urutan abjad formulir keluhan.
+
+Dengan tekad baru yang dipicu oleh kepanikan (sumber motivasi utamanya), Barnaby memutuskan untuk menyelidiki. Penyelidikannya sebagian besar melibatkan mondar-mandir di apartemennya, memeriksa kembali brosur Pisau Serbaguna Pro™ dengan kaca pembesar (yang ironisnya membuatnya tidak bisa fokus), dan mencoba menelepon hotline layanan pelanggan (yang hanya memainkan musik lift selama 45 menit sebelum sambungan terputus).
+
+Akhirnya, sebuah petunjuk muncul dari tempat yang tak terduga: formulir keluhan lama yang dia arsipkan setahun lalu. Formulir itu berasal dari divisi R&D perusahaan mainan anak-anak yang mengeluhkan "kampanye bisik-bisik misterius" yang membuat anak-anak tiba-tiba takut pada boneka beruang yang tidak dipotong dengan sempurna. Pengirimnya? Sebuah perusahaan konsultan bernama "Solusi Instan Global Megah". Nama yang sama tertera dalam cetakan super kecil di bagian bawah iklan Pisau Serbaguna Pro™.
+
+## Lingkaran Setan Plester dan Arsip Baru
+
+Sebuah bola lampu imajiner (yang mungkin juga akan teriris jika terlalu dekat dengan Barnaby) menyala di atas kepalanya. Mungkinkah... mungkinkah "masalah" SKMP itu sengaja diciptakan? Dibuat melalui rumor, artikel palsu, dan sugesti halus, hanya agar Solusi Instan Global Megah bisa menjual pisau mereka? Iklan itu bukan solusi; iklan itu adalah babak akhir dari masalah yang mereka rancang sendiri!
+
+Dengan sisa keberaniannya, Barnaby mendatangi toko tempat dia membeli pisaunya, berniat mengembalikannya dan menuntut penjelasan (atau setidaknya formulir keluhan yang sangat panjang). Namun, toko itu sudah tidak ada. Berganti menjadi gerai baru yang berkilauan dengan logo yang sama: Solusi Instan Global Megah. Dan produk andalan mereka? "Plester Anti-Potong Akibat Efisiensi Berlebih™ - Kini dengan Teknologi Penyerapan Trauma Tepi Tajam!"
+
+Seorang manajer yang tersenyum terlalu lebar (gigi depannya tampak mencurigakan lurus dan tajam) mendekati Barnaby. "Ah, Tuan Buttercup! Kami dengar Anda punya pengalaman dengan produk tajam. Kebetulan sekali, kami sedang membuka departemen baru: Pengarsipan Keluhan Konsumen Divisi Produk Tumpul Pelindung. Apakah Anda tertarik?"
+
+Dan begitulah, Barnaby Buttercup kembali ke habitat alaminya: sebuah meja, tumpukan formulir, dan perasaan gelisah tingkat rendah yang akrab. Hanya saja kali ini, dia mengarsipkan keluhan tentang plester yang terlalu lengket atau kurang mampu menumpulkan efek samping dari pisau yang seharusnya tidak pernah dia beli. Siklus berlanjut, serapi irisan Pisau Serbaguna Pro™, dan sama sekali tidak menyelesaikan apa pun.
+
+---
+
+**Illustration:** "A frantic-looking man in an office setting, Barnaby Buttercup, surrounded by teetering piles of complaint forms. He's nervously holding a ridiculously shiny, futuristic kitchen knife (Pisau Serbaguna Pro™) that has accidentally sliced his tie perfectly in half. In the background, a poster advertises the knife with absurd pseudo-scientific diagrams and a tagline 'Mengiris Masalah Anda Menjadi Ketiadaan!'. The overall mood is chaotic, bureaucratic, and slightly absurd."

@@ -1,0 +1,43 @@
+# Revolusi Rasa di Rumah Duka
+
+## Peristiwa yang Seharusnya Tak Saling Sentuh
+
+Ada hukum tak tertulis di alam semesta, atau setidaknya di kompleks perumahan Griya Asri Permai III, bahwa urusan pemakaman dan eksperimen minuman energi rasa buah naga campur petai sebaiknya tidak dicampuradukkan. Keduanya menempati ujung spektrum yang berbeda: yang satu khidmat, penuh isak tangis tertahan dan aroma bunga melati; yang satu lagi penuh letupan antusiasme, potensi ledakan tabung reaksi, dan aroma yang... yah, menantang. Namun, pada hari Selasa yang mendungnya tampak ragu-ragu itu, kedua dunia ini bertabrakan dengan keanggunan seekor badak yang mencoba bermain balet di atas pecahan kaca. Tabrakan ini berpusat di Rumah Duka Ceria Abadi dan melibatkan mendiang Pak Harjono serta warisan terakhirnya: sebotol cairan berwarna ungu mencolok yang diberi label tulisan tangan "Ramuan Senyum Semesta v.7.3 - Beta".
+
+Budi Santoso, keponakan jauh dari istri almarhum yang bahkan tidak yakin apakah ia harus memanggilnya "Om" atau "Pakde", berdiri canggung di sudut ruangan. Ia hadir lebih karena dorongan ibunya ("Kasihan Tante Lastri, Bud. Sekali-kali tunjukkan batang hidungmu!") daripada rasa duka yang mendalam. Sejujurnya, ingatan Budi tentang Pak Harjono terbatas pada tiga hal: kegemarannya memakai kaus kaki belang sebelah, obsesinya pada teori konspirasi reptilian yang menguasai asosiasi pedagang pasar, dan bau aneh yang sering tercium dari garasi rumahnya—bau yang kini Budi sadari mirip campuran antara buah durian matang dan cairan pembersih toilet.
+
+## Suasana yang Agak Keluar Jalur
+
+Rumah Duka Ceria Abadi sendiri sudah merupakan sebuah anomali. Didirikan oleh seorang mantan motivator yang merasa industri kesedihan kurang sentuhan branding positif, tempat ini mencoba keras untuk tidak terlalu muram. Dindingnya dicat warna pastel lembut, alunan musik latarnya bukan instrumental sedih melainkan kompilasi smooth jazz Kenny G, dan brosurnya bahkan menawarkan paket "Perpisahan Penuh Inspirasi" dengan opsi doorprize berupa voucher belanja.
+
+Namun, hari ini, suasana terasa lebih ganjil dari biasanya. Para pelayat, alih-alih berbisik sedih atau menyeka air mata, tampak... bersemangat secara tidak wajar. Ada kelompok kecil di dekat peti jenazah yang sedang terlibat debat sengit tentang apakah flamingo bisa dianggap sebagai unggas atau hanya sekadar dekorasi taman yang terlalu banyak gaya. Di sudut lain, beberapa ibu-ibu yang seharusnya meratap malah cekikikan sambil membandingkan resep rendang. Bahkan Tante Lastri, sang janda, terlihat tenang luar biasa, sesekali tersenyum simpul ke arah foto almarhum seolah baru saja diberi tahu lelucon yang sangat bagus.
+
+Budi awalnya mengira ini hanyalah cara keluarga Harjono yang unik dalam menghadapi kedukaan. Mungkin mereka penganut aliran filsafat "tertawalah di hadapan maut" atau semacamnya. Namun, kecurigaannya mulai terusik ketika ia melihat Joko, putra sulung almarhum yang biasanya sinis dan pragmatis, berkeliling dengan nampan berisi gelas-gelas kecil berisi cairan ungu terang. Joko menawarkannya kepada para pelayat dengan senyum lebar yang agak kaku, menyebutnya "minuman penyegar khas keluarga".
+
+"Silakan, Om Budi," kata Joko ketika menghampiri Budi. "Racikan spesial almarhum Papa. Katanya bisa bikin suasana hati lebih... cerah."
+
+Budi menatap cairan ungu itu dengan waspada. Warnanya mengingatkan pada obat batuk anak-anak, tapi aromanya—campuran samar antara lavender, jahe, dan sesuatu yang tak teridentifikasi mirip kaus kaki basah—membuat alarm internalnya berbunyi nyaring. "Eh, terima kasih, Joko. Saya lagi nggak haus," tolak Budi halus.
+
+Joko hanya mengangkat bahu. "Rugi lho, Om. Ini batch terakhir yang Papa sempurnakan sebelum... yah, sebelum beliau memutuskan untuk mengeksplorasi dimensi lain." Ia kemudian berlalu, menawarkan minuman itu ke sekumpulan bapak-bapak yang langsung menyambutnya dengan antusias. Lima menit kemudian, kelompok bapak-bapak itu terdengar sedang mencoba menyanyikan lagu kebangsaan secara acapella dengan aransemen reggae.
+
+## Petunjuk Tersembunyi di Balik Senyuman
+
+Semakin lama Budi mengamati, semakin jelas polanya. Mereka yang meminum cairan ungu itu mulai menunjukkan perilaku aneh. Tingkat keanehannya bervariasi: dari sekadar senyum-senyum sendiri tanpa alasan, hingga mencoba menjelaskan teori relativitas Einstein menggunakan perumpamaan sambal terasi, sampai seorang kakek tua yang tiba-tiba merasa terpanggil untuk melakukan gerakan breakdance di depan peti jenazah (untungnya berhasil dicegah oleh satpam rumah duka yang sigap, yang sepertinya sudah sering menghadapi situasi tak terduga di tempat itu).
+
+Budi mulai mengumpulkan potongan-potongan informasi. Ia ingat cerita Tante Lastri beberapa bulan lalu tentang Pak Harjono yang menghabiskan dana pensiunnya untuk membeli peralatan laboratorium bekas dan bahan-bahan kimia aneh dari internet. Ia ingat Joko pernah mengeluh bahwa ayahnya lebih sibuk "menciptakan kebahagiaan dalam botol" daripada memperbaiki genteng bocor. Dan ia ingat bau aneh dari garasi itu.
+
+Sebuah detail kecil yang Budi abaikan sebelumnya tiba-tiba menjadi penting. Di meja dekat pintu masuk, di antara buku tamu dan kotak sumbangan, ada setumpuk brosur kecil berwarna ungu cerah. Budi mengambil satu. Judulnya: "Rasakan Bedanya! Ramuan Senyum Semesta - Solusi Alami untuk Hari yang Lebih Ceria (Peringatan: Efek samping mungkin termasuk tawa tak terkendali, keinginan mendadak untuk memanjat pohon, dan apresiasi berlebihan terhadap pola keramik lantai. Konsultasikan dengan ahli jika Anda memiliki riwayat alergi terhadap kebahagiaan ekstrem)." Di bagian bawah, tercetak logo kecil: "Joko Jaya Minuman - Segera Hadir di Toko Terdekat Anda!".
+
+Astaga, batin Budi. Ini bukan sekadar acara pemakaman yang aneh. Ini adalah focus group discussion yang menyamar! Pak Harjono tidak hanya meninggal; ia meninggal saat menguji coba produknya sendiri. Dan keluarganya, dalam sebuah logika yang hanya bisa dipahami oleh mereka (atau mungkin oleh siapa saja yang sudah menenggak Ramuan Senyum Semesta), memutuskan bahwa cara terbaik untuk menghormati warisannya adalah dengan melakukan uji pasar massal di acara pemakamannya sendiri. Hal yang sebenarnya tidak berhubungan—duka cita dan peluncuran produk minuman—telah dijalin menjadi satu kesatuan yang absurd oleh ambisi anumerta seorang penemu eksentrik dan pragmatisme putranya yang oportunis.
+
+## Pelarian dari Euforia
+
+Situasi semakin tak terkendali. Kelompok debat flamingo kini telah beralih topik ke kemungkinan adanya peradaban maju di dasar Palung Mariana. Ibu-ibu yang tadi cekikikan sekarang sedang mencoba membentuk paduan suara spontan, menyanyikan lagu anak-anak "Balonku Ada Lima" dengan harmoni yang... inovatif. Tante Lastri tampak sedang memberikan ceramah mendalam kepada pot tanaman tentang makna kehidupan.
+
+Budi merasa sudah cukup. Ia harus keluar sebelum ia ikut terbawa arus euforia ungu ini, atau sebelum Joko menawarinya posisi sebagai brand ambassador. Dengan gerakan sepelan mungkin, menyelinap di antara pelayat yang sedang berdebat apakah awan bisa dimakan dan seorang pria yang mencoba berkomunikasi dengan AC, Budi berhasil mencapai pintu keluar.
+
+Di luar, udara terasa normal, mendung masih menggantung dengan sopan, dan tidak ada aroma kaus kaki basah. Budi menarik napas dalam-dalam. Ia menoleh ke belakang, ke Rumah Duka Ceria Abadi, di mana di balik jendela terdengar ledakan tawa kolektif yang agak histeris. Ia menggelengkan kepala, takjub sekaligus ngeri. Entah bagaimana, Pak Harjono, bahkan setelah tiada, berhasil membuat acara pemakamannya menjadi sesuatu yang benar-benar tak terlupakan, meskipun mungkin bukan karena alasan yang ia inginkan. Setidaknya, Budi berpikir, minuman itu tampaknya memang berhasil membuat orang "ceria". Pertanyaannya, apakah itu hal yang baik, terutama di sebuah rumah duka? Ia memutuskan untuk tidak memikirkannya lebih lanjut dan berjalan cepat menjauh, berharap tidak ada efek samping Ramuan Senyum Semesta yang menular lewat udara.
+
+---
+
+**Illustration:** "A slightly chaotic funeral parlor scene inside 'Rumah Duka Ceria Abadi'. Pastel walls, Kenny G playing softly. Mourners, instead of crying, are exhibiting bizarrely cheerful behavior: one group debates flamingos near the coffin, ladies giggle hysterically, an old man attempts breakdancing, while the pragmatic son offers small glasses of bright purple liquid ('Ramuan Senyum Semesta') from a tray. The main character, Budi, looks utterly bewildered and horrified in a corner, clutching a ridiculous marketing brochure for the drink. The overall mood is absurdly upbeat despite the funereal setting."

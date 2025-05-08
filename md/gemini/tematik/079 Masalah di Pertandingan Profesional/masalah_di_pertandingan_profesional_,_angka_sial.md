@@ -1,0 +1,47 @@
+# Frekuensi Fatalitas Lintasan Tiga Belas
+
+## Arena Kegemilangan dan Kegelisahan Gundu
+
+Liga Balap Kelereng Profesional (LBKP) bukanlah sekadar permainan anak-anak yang dibawa ke tingkat absurditas berlebihan; ia adalah bentuk absurditas berlebihan yang kebetulan melibatkan kelereng, lintasan licin sepanjang dua puluh meter, dan orang-orang dewasa yang seharusnya punya kegiatan lebih baik. Final Kejuaraan Dunia tahun ini diselenggarakan di "The Marbleous Dome", sebuah struktur yang tampak seperti mangkuk sereal raksasa yang terbalik dan dilapisi kromium, sebuah monumen arsitektur yang didedikasikan untuk olahraga yang bahkan para pesertanya sendiri kadang ragu mengapa mereka melakukannya.
+
+Di tengah arena yang dipenuhi penonton yang menahan napas (sebagian karena ketegangan, sebagian karena sistem ventilasi Dome yang terkenal payah), duduklah Bartholomew "Barty" Bumble, Kepala Departemen Kepatuhan Protokol dan Pencegahan Penyimpangan Lintasan LBKP. Barty adalah pria yang hidup untuk formulir rangkap tiga dan klip kertas berukuran standar. Kekacauan adalah musuh bebuyutannya, yang sayangnya, adalah elemen intrinsik dalam balap kelereng profesional.
+
+Hari ini, kekacauan memiliki nama: Reginald Piffle. Piffle, sang juara bertahan, peraih tiga kali piala "Gundu Emas", sedang mengalami hari terburuk dalam karirnya. Kelereng andalannya, "Si Kilat Ungu Berbintik", terus-menerus melenceng dari lintasan nomor 13, jalur yang secara statistik (dan menurut legenda urban LBKP) paling sering menyebabkan kegagalan spektakuler.
+
+"Ini kutukan! Kutukan jalur tiga belas!" seru Piffle kepada siapa saja yang mau (atau terpaksa) mendengarkan, sambil mengelap keringat di dahinya dengan saputangan sutra bermotif kelereng. "Saya merasakannya! Energi negatif! Mungkin ada hantu mantan juara yang kalah di sini!"
+
+Barty menghela napas panjang, suara yang mirip ban kempes perlahan. "Tuan Piffle," katanya dengan nada datar yang dilatih bertahun-tahun untuk menyembunyikan kepanikan internal, "regulasi LBKP pasal 47, sub-pasal 12b, ayat 3, secara eksplisit menyatakan bahwa entitas supernatural tidak diakui sebagai faktor yang mempengaruhi hasil pertandingan. Mohon lanjutkan perlombaan."
+
+## Investigasi yang Licin dan Spekulasi Liar
+
+Namun, kelereng Piffle tetap liar. Ia melompat, berputar tak menentu, dan bahkan pada satu kesempatan, hampir mengenai kepala Madam Esmeralda Quibble, Presiden LBKP seumur hidup, yang duduk di tribun VIP sambil mengipasi diri dengan program acara berlapis emas. Madam Quibble, seorang wanita yang gayanya adalah perpaduan antara bangsawan era Victoria dan lampu disko, mulai tampak khawatir. Bukan karena keselamatan kepalanya, tapi karena potensi kerusakan citra liga. "Barty," desisnya melalui interkom yang terhubung langsung ke telinga Barty, "atur ini. Kekalahan Piffle karena 'angka sial' tidak bagus untuk publisitas. Cari alasan teknis. Salahkan gravitasi lokal atau semacamnya."
+
+Barty, yang kini terjepit antara regulasi, juara yang histeris, dan presiden yang menuntut solusi instan (dan sebaiknya ilmiah palsu), memutuskan untuk melakukan satu-satunya hal yang ia kuasai: investigasi berbasis formulir. Ia memeriksa lintasan 13 dengan kaca pembesar, meteran laser, dan alat pendeteksi kemiringan super-sensitif yang ia pinjam (tanpa izin) dari departemen geologi universitas terdekat. Hasilnya nihil. Lintasan itu sempurna, mungkin terlalu sempurna.
+
+Sementara itu, teori konspirasi menyebar di antara penonton lebih cepat dari gosip di ruang istirahat kantor. Ada yang bilang rival Piffle menyabotase lintasannya dengan magnet tak terlihat. Ada yang bersumpah melihat seekor tupai mengenakan jaket kecil berlari melintasi jalur tepat sebelum Piffle meluncurkan kelerengnya. Yang paling populer, tentu saja, adalah teori kutukan jalur 13, yang kini diperkuat oleh fakta bahwa tiga juara sebelumnya juga kehilangan gelar mereka saat bertanding di jalur tersebut. Barty menemukan arsip insiden-insiden ini, catatan-catatan samar tentang "anomali tak terjelaskan" dan "gangguan lintasan misterius". Ini adalah umpan palsu yang sempurna, mengarahkan semua orang pada kesimpulan supernatural atau setidaknya sangat sial.
+
+Namun, ada satu hal kecil yang terus mengganggu Barty, sesuatu yang tidak tercatat dalam formulir mana pun. Sebuah suara dengung. Suara bernada sangat tinggi, nyaris tak terdengar, yang sepertinya muncul hanya ketika Piffle bersiap di garis start jalur 13. Barty mengabaikannya pada awalnya, menganggapnya sebagai suara AC Dome yang memang terkenal aneh atau mungkin efek samping dari terlalu banyak minum kopi murah kantor.
+
+## Kabel Tersandung dan Kebenaran yang Bising
+
+Putaran final semakin dekat. Piffle semakin putus asa. Madam Quibble semakin tidak sabar. Barty semakin tertekan. Dalam upayanya untuk menenangkan Piffle dengan menawarkan selembar formulir keluhan resmi (Formulir K-13: Keluhan Terkait Potensi Kutukan Lintasan), Barty tersandung kakinya sendiri. Dalam gerakan refleks yang kikuk, ia tanpa sengaja menendang sebuah kotak logam hitam kecil yang tersembunyi di bawah kursi komentator dekat jalur 13. Ada bunyi klik lembut, dan suara dengung samar itu tiba-tiba lenyap.
+
+Pada saat yang hampir bersamaan, Piffle, dalam upaya terakhir yang penuh kepasrahan, meluncurkan "Si Kilat Ungu Berbintik" sekali lagi di jalur 13. Kali ini, kelereng itu melaju lurus, cepat, dan akurat, seolah-olah semua hukum fisika yang sebelumnya mogok kerja kini memutuskan untuk kembali bertugas. Kelereng itu melesat melewati garis finis, memecahkan rekor kecepatan lintasan.
+
+Penonton terdiam, lalu bersorak. Piffle menatap kelerengnya, lalu ke tangannya, lalu ke langit-langit Dome, seolah mencari jawaban ilahi. Madam Quibble tersenyum lebar, citra liga terselamatkan. Barty menatap kotak logam yang baru saja ditendangnya.
+
+Kotak itu ternyata adalah unit mikrofon ultra-sensitif eksperimental, baru dipasang pagi itu oleh Trevor Sludge, teknisi audio junior LBKP yang sangat antusias tapi agak kurang kompeten. Instruksi yang diberikan kepadanya (melalui memo yang ditulis tangan dengan buruk oleh atasannya yang sedang berlibur) adalah untuk "menangkap esensi sonik kelereng". Trevor, yang menafsirkan ini secara harfiah, mengatur mikrofon untuk menangkap frekuensi tertinggi yang mungkin, berharap bisa merekam "bisikan aerodinamis" saat kelereng melaju.
+
+Sayangnya, frekuensi ultra-tinggi yang dihasilkan mikrofon tersebut, meskipun tidak terdengar oleh sebagian besar telinga manusia, memiliki efek samping yang aneh pada konsentrasi Reginald Piffle. Getaran sonik halus itu cukup untuk mengganggu fokusnya yang memang rapuh, membuatnya merasa gelisah dan menyebabkan tangannya sedikit gemetar saat meluncurkan kelereng – cukup untuk mengirim "Si Kilat Ungu Berbintik" ke petualangan di luar lintasan. Jalur 13 tidak sial; ia hanya kebetulan menjadi lokasi terdekat dengan eksperimen audio Trevor yang gagal total. Semua sejarah "kutukan" jalur itu kemungkinan besar disebabkan oleh insiden teknis serupa yang tidak pernah terdiagnosis.
+
+## Epilog Birokratis dan Gema Frekuensi
+
+Trevor Sludge mendapat teguran keras (tapi tidak dipecat, karena Madam Quibble memutuskan bahwa cerita "gangguan frekuensi sonik misterius" terdengar lebih canggih daripada "angka sial"). Reginald Piffle, setelah dijelaskan penyebab sebenarnya, melalui lima tahap kesedihan dalam lima menit: penyangkalan ("Tidak mungkin! Pasti kutukan!"), kemarahan ("Teknisi bodoh! Akan kuadukan kau!"), tawar-menawar ("Bisakah kita ulang saja pertandingannya?"), depresi ("Karirku hancur oleh suara berdengung..."), dan akhirnya penerimaan yang enggan ("Baiklah, setidaknya bukan hantu").
+
+Pertandingan tidak diulang. Piffle didiskualifikasi karena menyebabkan penundaan berlebihan akibat keluhan supernaturalnya. Gelar juara jatuh ke tangan peringkat kedua, seorang remaja bernama Penelope Plinkett yang menghabiskan sebagian besar pertandingan merajut syal.
+
+Barty Bumble kembali ke kantornya dan menghabiskan tiga minggu berikutnya menyusun laporan setebal 412 halaman berjudul "Analisis Komprehensif tentang Dampak Interferensi Frekuensi Audio Ultra-Tinggi terhadap Kinerja Atlet Balap Kelereng Profesional: Studi Kasus Jalur 13 dan Implikasinya terhadap Kalibrasi Peralatan di Masa Depan". Laporan itu, setelah dicetak rangkap lima, disimpan dalam lemari arsip berlabel "Mendesak Tapi Tidak Penting", dan tidak pernah dilihat lagi oleh siapa pun. Kehidupan di LBKP kembali normal, atau setidaknya, senormal mungkin untuk sebuah liga yang didedikasikan untuk meluncurkan bola kaca kecil di selokan yang dimuliakan. Dan di suatu tempat di The Marbleous Dome, mungkin masih ada mikrofon lain yang tidak terkalibrasi dengan benar, menunggu korban berikutnya.
+
+---
+
+**Illustration:** "A panoramic view inside a ridiculously grandiose chrome dome arena, focusing on a polished marble racing track (track number 13 clearly visible). A panicked-looking man in a sparkly jumpsuit (Reginald Piffle) watches his purple speckled marble veer wildly off course. In the foreground, a flustered official in an ill-fitting suit (Barty Bumble) has just tripped over a small black box with wires, looking bewildered. Nearby, an eccentric woman in Victorian-disco attire (Madam Quibble) fans herself dramatically. In the background, a clueless young technician (Trevor Sludge) wearing oversized headphones fiddles with complex audio equipment, oblivious to the chaos. The overall mood is high-tech absurdity mixed with slapstick panic."

@@ -1,0 +1,52 @@
+# Saga Sepetak Tanah Basah
+
+## Fajar Kebosanan Universal
+
+Barnabas Sutedjo adalah seorang pria yang memiliki hubungan yang sangat intim dengan konsep kebosanan. Bukan sekadar kenalan sepintas lalu, melainkan sebuah persahabatan mendalam yang terjalin melalui ribuan pagi yang identik di Desa Ngantuk Jaya. Nama desa itu sendiri, Ngantuk Jaya, adalah sebuah ironi kosmik yang hanya bisa dipahami oleh penduduknya; satu-satunya 'kejayaan' yang pernah mereka capai adalah memenangkan lomba desa terbersih tingkat kecamatan pada tahun 1987, sebuah prestasi yang masih sering dibicarakan seolah-olah baru terjadi kemarin sore, terutama karena tidak ada hal lain yang lebih menarik untuk dibicarakan.
+
+Pagi itu, seperti 14.600 pagi sebelumnya (Barnabas pernah iseng menghitungnya saat menunggu hujan reda, yang ternyata tidak jadi turun), dimulai dengan ritual yang sama persis. Bangun tidur pada pukul 4.17 pagi—bukan karena alarm, tapi karena ayam jago tetangga memiliki jadwal internal yang lebih presisi daripada jam atom—diikuti dengan menyeruput kopi yang rasanya lebih mirip air bekas cucian kaus kaki daripada minuman penyemangat. Lalu, mengenakan celana komprang yang sama (atau setidaknya model yang sama, karena yang asli mungkin sudah terurai menjadi atom penyusunnya beberapa dekade lalu) dan topi caping yang lebih banyak lubangnya daripada keju Swiss. Tujuannya? Sawah. Sebuah petak tanah basah yang, menurut Barnabas, adalah episentrum kebosanan di alam semesta teramati.
+
+## Lumpur Lumpur dan Lebih Banyak Lumpur
+
+Langkah pertama dalam simfoni kemonomotonan harian adalah mencangkul. Ah, mencangkul. Sebuah aktivitas yang melibatkan pengangkatan alat berat dari logam dan kayu, mengayunkannya dengan gaya yang tidak elegan, lalu menghantamkannya ke bumi seolah-olah bumi telah melakukan kesalahan pribadi padamu. Hasilnya? Tanah yang tergembur dan punggung yang pegal. Barnabas melakukannya dengan efisiensi robotik, setiap ayunan adalah salinan karbon dari ayunan sebelumnya. Tidak ada ruang untuk improvisasi, tidak ada tempat untuk gaya artistik. Hanya cangkul, tanah, dan desahan panjang yang samar-samar terdengar seperti "kenapa saya?".
+
+Setelah tanah cukup 'disiksa', giliran air. Mengairi sawah adalah seni menunggu air mengalir dari satu titik ke titik lain dengan kecepatan yang membuat siput terlihat seperti pembalap Formula 1. Barnabas berdiri di tepi saluran irigasi, mengamati aliran air cokelat keruh yang membawa serta daun-daun kering, ranting kecil, dan sesekali sampah plastik misterius yang entah berasal dari peradaban mana. Di seberang sawah, kerbau milik Pak Bejo, tetangganya, tampak sedang melakukan sesuatu yang aneh. Kerbau itu berdiri dengan satu kaki belakang terangkat, kepala menunduk dalam, mirip pose yoga 'Anjing Menghadap ke Bawah' jika anjing tersebut adalah mamalia besar berkulit abu-abu dengan tanduk. Barnabas hanya mendengus. "Kerbau kurang kerjaan," gumamnya, "Pasti peregangan biasa. Atau mungkin masuk angin."
+
+Tak lama kemudian, Pak Bejo sendiri muncul, wajahnya sama datarnya dengan sawah yang baru diratakan. "Pagi yang... sama saja ya, Bas," sapanya, nadanya menyiratkan bahwa 'sama saja' adalah kondisi alamiah alam semesta.  
+"Seperti biasa, Jo," jawab Barnabas. "Tidak ada yang baru di bawah matahari yang sama membosankannya ini."  
+Percakapan mereka dengan cepat meluncur ke jalur yang sudah sering dilalui: keluhan tentang harga pupuk, cuaca yang tidak bisa ditebak (padahal selalu bisa ditebak: panas atau hujan, tidak ada pilihan ketiga yang menarik), dan tentu saja, teori konspirasi terbaru Pak Bejo. "Kau tahu, Bas," bisik Pak Bejo, matanya melirik ke kiri dan kanan seolah-olah dinding pematang sawah punya telinga, "Aku curiga pupuk urea bersubsidi itu sengaja dicampur zat penenang. Biar kita petani ini nggak banyak protes, cuma bisa ngantuk dan pasrah."  
+Barnabas hanya mengangguk. Bukan karena setuju, tapi karena membantah membutuhkan energi yang menurutnya lebih baik disimpan untuk mengangkat cangkul lagi nanti.
+
+## Operasi Penanaman Bibit yang Sia-sia
+
+Tahap berikutnya adalah menanam bibit padi. Ini adalah pekerjaan yang membutuhkan ketelitian, kesabaran, dan kemampuan untuk mengabaikan rasa sakit di pinggang yang mulai menjerit. Satu per satu, bibit hijau muda itu ditancapkan ke dalam lumpur dengan jarak yang (seharusnya) presisi. Barnabas melakukannya sambil membayangkan dirinya adalah Sisifus versi tropis, bedanya batunya diganti bibit padi dan hukumannya bukan mendorong batu ke atas bukit selamanya, melainkan membungkuk di sawah selamanya.
+
+Di atas kepalanya, sekawanan burung pipit berkumpul di sebatang pohon randu. Mereka bercicit-cuit dengan intensitas yang tidak biasa. Jika didengarkan dengan seksama (sesuatu yang Barnabas tidak pernah lakukan karena menganggap suara burung pipit sama menariknya dengan mendengarkan radio rusak), cicitan itu terdengar seperti perdebatan sengit. Satu kelompok tampaknya mengadvokasi bahwa lumpur di sawah Barnabas memiliki tekstur yang terlalu kasar tahun ini, sementara kelompok lain berargumen bahwa masalahnya bukan tekstur, melainkan kandungan pH yang sedikit terlalu basa. Sebuah komite kecil tampaknya sedang dibentuk untuk menyelidiki lebih lanjut. Barnabas hanya melirik sekilas. "Burung berisik," komentarnya dalam hati. "Kenapa mereka tidak cari tempat lain untuk bergosip?" Dia lalu kembali fokus pada lumpur di tangannya, merenungkan klasifikasi internalnya sendiri: ada Lumpur Tipe A (terlalu lengket), Lumpur Tipe B (terlalu encer), dan Lumpur Tipe C (membosankan standar). Lumpur hari ini jelas Tipe C.
+
+## Interupsi Birokratis yang Tidak Perlu
+
+Menjelang tengah hari, saat matahari berada tepat di atas kepala dan membuat topi caping terasa seperti oven mini, sebuah interupsi datang dalam bentuk sesosok pria berkemeja safari warna khaki yang agak pudar, membawa clipboard dan ekspresi wajah seseorang yang baru saja kalah taruhan. Dia memperkenalkan diri sebagai petugas dari "Badan Pusat Statistik Divisi Survei Pertanian Non-Esensial".  
+"Selamat siang, Bapak Petani," sapanya dengan nada datar yang menyiratkan dia juga lebih suka berada di tempat lain. "Saya hanya perlu mengajukan beberapa pertanyaan rutin untuk pendataan."  
+Barnabas menghela napas. Birokrasi. Satu lagi elemen kebosanan universal.  
+Pertanyaan dimulai dengan cukup normal: luas sawah, jenis padi, perkiraan panen. Tapi kemudian menjadi semakin aneh.  
+"Apakah padi Bapak memiliki preferensi terhadap genre musik tertentu? Dangdut? Keroncong? Atau mungkin Death Metal?"  
+Barnabas mengerutkan kening. "Padi ya padi. Tidak punya telinga."  
+"Dicatat: tidak ada preferensi musik yang jelas," gumam si petugas sambil menulis di clipboardnya. "Pertanyaan berikutnya: pada skala 1 sampai 10, seberapa besar kemungkinan sawah ini secara spontan akan mengembangkan kesadaran dan memutuskan untuk pindah ke perkotaan?"  
+"Nol," jawab Barnabas singkat.  
+"Baik. Terakhir, apakah Bapak pernah mengamati fenomena meteorologi yang tidak biasa di sekitar properti ini? Misalnya, awan berbentuk peralatan dapur atau hujan ikan teri?"  
+Barnabas berpikir sejenak. "Tidak ada yang aneh. Paling hanya awan yang kadang bentuknya agak mirip teko setiap jam tiga sore di atas sawah saya itu," katanya acuh tak acuh.  
+"Awan teko jam tiga sore," si petugas mencatat dengan serius. "Baik, terima kasih atas kerja samanya, Bapak Petani." Lalu dia pergi, meninggalkan Barnabas yang semakin yakin bahwa dunia ini dipenuhi orang-orang yang pekerjaannya tidak lebih menarik dari menanam padi. Tepat pukul tiga sore, sebuah awan berbentuk teko porselen klasik, lengkap dengan pegangan dan corongnya, melayang anggun tepat di atas petak sawah Barnabas. Dia hanya meliriknya sekilas. "Kebetulan yang membosankan," pikirnya.
+
+## Puncak Ketiadaan Makna
+
+Sore harinya dihabiskan Barnabas dengan duduk di pematang sawah, melakukan aktivitas favoritnya: menunggu. Menunggu padi tumbuh, menunggu waktu berlalu, menunggu sesuatu—apa saja—yang bisa memecah monoton. Tentu saja, tidak ada yang terjadi. Dia mengamati barisan semut yang bergerak melintasi tanah kering di dekat kakinya. Mereka berbaris dengan disiplin militer, membawa remah-remah entah apa ke sarang mereka. "Bahkan semut pun terlihat bosan," pikir Barnabas. "Pasti mereka juga menganggap rute ini sudah terlalu sering dilewati." Dia melirik genangan air kecil di dekatnya. Untuk sesaat, pantulan langit di permukaan air itu tampak aneh, warnanya bukan biru biasa tapi lebih keunguan dengan dua matahari kecil. Barnabas mengucek matanya. "Pasti cuma ilusi optik. Terlalu lelah," putusnya. Dia merasa sangat puas. Hari ini adalah contoh sempurna dari sebuah hari yang sama sekali tidak terganggu oleh peristiwa menarik apa pun.
+
+## Senja yang Sama Saja
+
+Ketika matahari mulai tenggelam, mewarnai langit dengan gradasi oranye dan ungu yang—harus diakui Barnabas dengan enggan—agak sedikit cantik (tapi tetap saja terjadi setiap hari, jadi poin kebosanannya tetap tinggi), dia bangkit untuk pulang. Dia melewati sawah Pak Bejo lagi. Si kerbau kini duduk bersila dengan tenang, matanya terpejam, tampak seperti sedang bermeditasi atau mungkin hanya tidur dalam posisi yang tidak lazim. Barnabas tidak peduli.
+
+Dia sampai di rumah, membersihkan diri dari lumpur dan kelelahan, lalu makan malam dengan menu yang sama seperti tiga hari terakhir. Hari ini telah berlalu persis seperti yang dia harapkan: tanpa kejutan, tanpa drama, tanpa hal-hal yang perlu diingat. "Sukses," gumamnya pada dirinya sendiri sebelum terlelap. "Besok pasti akan sama membosankannya. Dan lusa. Dan seterusnya. Hidup memang seharusnya bisa diprediksi seperti ini." Di luar jendela, di langit malam yang cerah, sebuah piring terbang kecil melayang tanpa suara, memindai sawah Barnabas dengan sinar hijau lembut, sebelum akhirnya melesat pergi tanpa jejak. Tapi tentu saja, Barnabas sudah tertidur pulas.
+
+---
+
+**Illustration:** "A wide, muddy rice paddy field under a slightly overcast sky. In the middle distance, a large water buffalo is awkwardly attempting a yoga pose (downward-facing dog), looking utterly confused. Nearby, a small committee of sparrows are perched on a branch, seemingly in a heated debate, complete with tiny, hastily drawn charts about mud quality. In the foreground, a farmer (Barnabas) is planting rice seedlings with a look of profound boredom, completely oblivious to the absurdities around him. The overall style should be whimsical and slightly satirical, capturing mundane boredom amidst hidden weirdness."

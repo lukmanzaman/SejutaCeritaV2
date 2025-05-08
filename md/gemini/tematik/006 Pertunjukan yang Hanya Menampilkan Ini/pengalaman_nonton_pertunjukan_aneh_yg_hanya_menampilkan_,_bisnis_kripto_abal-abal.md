@@ -1,0 +1,45 @@
+# Pertunjukan Koin Nihilis Paling Menguntungkan
+
+## Prolog Sebuah Gudang dan Harapan Semu
+
+Budi Santoso menatap pintu gudang karatan itu dengan perasaan campur aduk antara penasaran intelektual dan firasat buruk yang biasanya ia rasakan sebelum rapat evaluasi kinerja tahunan. Rekan kerjanya, Rendra—seorang pria yang gaya rambutnya berubah setiap minggu dan menganggap kopi luwak sebagai minuman mainstream—telah mengoceh tanpa henti tentang acara "fenomenal" ini. "Ini bukan sekadar pertunjukan, Bud," katanya dengan nada konspiratorial di pantry kantor kemarin, sambil menyesap teh kombucha buatannya sendiri yang berbau seperti kaus kaki basah yang difermentasi. "Ini adalah pengalaman. Meditasi kolektif tentang ketiadaan, diekspresikan melalui... yah, kau harus lihat sendiri. Plus, ada peluang investasi menarik setelahnya."
+
+Peluang investasi. Dua kata itu selalu membuat alarm internal Budi berbunyi nyaring, setara dengan suara truk sampah mundur di pagi buta. Tapi Rendra berhasil membungkusnya dengan jargon seni avant-garde dan potensi "disrupsi paradigma finansial". Jadi, di sinilah Budi sekarang, di depan "Ruang Hampa Makna", sebuah nama yang terdengar seperti diciptakan oleh filsuf depresi yang baru belajar marketing. Udara di sekitar gudang berbau debu industri dan, anehnya, sedikit aroma vanila murahan. Sekelompok orang berkumpul di dekat pintu, mayoritas mengenakan pakaian serba hitam, beberapa dengan kacamata berbingkai tebal tanpa lensa, yang lain tampak sengaja terlihat bosan sebagai bentuk pernyataan artistik. Budi, dengan kemeja batik lengan pendeknya, merasa seperti seekor flamingo yang tersesat di pemakaman penguin.
+
+## Babak Pertama Cahaya Redup dan Dengungan Monoton
+
+Bagian dalam gudang ternyata lebih... kosong dari yang Budi bayangkan. Dinding bata ekspos, lantai beton dingin, dan di tengah ruangan, satu-satunya sumber cahaya adalah lampu sorot tunggal yang tergantung rendah, menyorot lingkaran debu di lantai dengan intensitas dramatis yang terasa sia-sia. Tidak ada panggung, tidak ada kursi (kecuali beberapa bangku kayu reyot di pinggir), dan jelas tidak ada tanda-tanda pertunjukan akan segera dimulai. Penonton berdiri atau duduk bersila di lantai, beberapa memejamkan mata seolah sedang mencapai pencerahan, yang lain menatap lingkaran cahaya itu dengan kekhusyukan yang biasanya hanya diperuntukkan bagi layar ponsel saat diskon besar-besaran.
+
+Tepat pukul delapan malam, lampu gudang utama padam total, menyisakan hanya lampu sorot redup di tengah. Keheningan yang canggung menyelimuti ruangan, hanya dipecah oleh batuk tertahan dan suara perut keroncongan seseorang di sudut. Lalu, sebuah suara mulai terdengar. Bukan musik, bukan dialog, tapi dengungan monoton bernada rendah, seperti suara lemari es tua yang sedang mempertimbangkan untuk pensiun dini. Dengungan itu terus berlanjut. Dan berlanjut. Lima menit. Sepuluh menit. Budi mulai gelisah. Apakah ini bagian dari pertunjukan? Apakah ada aktor tak terlihat di lingkaran cahaya itu? Atau apakah ini hanya masalah teknis sound system yang disalahartikan sebagai seni?
+
+Ia melirik Rendra, yang berdiri di sebelahnya dengan mata terpejam dan senyum tipis di bibirnya. "Luar biasa," bisik Rendra tanpa membuka mata. "Kau bisa merasakan getaran ketiadaannya, kan?" Budi hanya bisa merasakan getaran ponselnya di saku, notifikasi dari grup WhatsApp keluarga yang membahas resep rendang terbaru.
+
+Dua puluh menit berlalu. Dengungan masih sama. Lingkaran cahaya masih sama. Budi mulai curiga pertunjukan ini sebenarnya adalah tes kesabaran yang sangat rumit, mungkin disponsori oleh perusahaan asuransi jiwa. Ia mencoba mencari "makna mendalam". Mungkin dengungan itu melambangkan kebisingan eksistensial kehidupan modern? Mungkin lingkaran cahaya itu adalah metafora keterpusatan diri di alam semesta yang acuh tak acuh? Atau mungkin penyelenggara hanya lupa mematikan genset cadangan?
+
+## Interlude Seorang Pria Berjas dan Koin Digital Antah Berantah
+
+Tepat ketika Budi hampir menyerah dan memutuskan bahwa makna hidup mungkin terletak pada semangkuk mi instan hangat di rumah, dengungan berhenti mendadak. Lampu sorot padam. Kegelapan total menyelimuti ruangan selama beberapa detik yang terasa seperti keabadian, sebelum lampu gudang utama kembali menyala terang, menyilaukan semua orang. Di tengah ruangan, di tempat lingkaran cahaya tadi berada, kini berdiri seorang pria berjas klimis dengan senyum lebar yang tampak sedikit terlalu dipaksakan, seperti stiker di buah impor.
+
+"Selamat malam, para pencari makna!" sapanya dengan suara bariton yang bergema. "Saya harap Anda semua menikmati eksplorasi kekosongan barusan. Sebuah pengingat bahwa dalam ketiadaan, terkandung potensi tak terbatas." Penonton bertepuk tangan sopan, meskipun beberapa tampak bingung apakah pertunjukan sudah selesai atau ini bagian darinya.
+
+"Seni," lanjut pria itu, berjalan mondar-mandir, "adalah tentang melihat melampaui yang terlihat. Sama seperti peluang finansial terbesar di era kita!" Ah, ini dia, pikir Budi. Bagian "investasi menarik" yang Rendra sebutkan.
+
+Pria berjas itu—yang memperkenalkan diri sebagai "Visioner Vincent"—mulai berbicara tentang bagaimana pertunjukan tadi adalah representasi sempurna dari konsep di balik mata uang kripto terbaru dan paling revolusioner: **NihilCoin**. "NihilCoin," katanya dengan antusiasme seorang penjual panci presto, "tidak didukung oleh emas, tidak didukung oleh aset fisik. Ia didukung oleh sesuatu yang jauh lebih fundamental: kekuatan konseptual dari ketiadaan itu sendiri! Nilainya tidak ditentukan oleh pasar, tapi oleh pemahaman kolektif kita tentang potensi tak terbatas yang terkandung dalam kehampaan!"
+
+Budi mengerutkan kening. Ini terdengar seperti omong kosong paling canggih yang pernah ia dengar. Tapi anehnya, beberapa orang di sekitarnya mengangguk-angguk setuju. Rendra menyikutnya. "Jenius, kan? Investasi di konsep! Ini masa depan, Bud!"
+
+Visioner Vincent memaparkan grafik-grafik membingungkan di layar proyektor yang entah muncul dari mana, menunjukkan potensi pertumbuhan NihilCoin yang melesat seperti roket mainan yang lepas kendali. Ia berbicara tentang blockchain kuantum, algoritma metafisik, dan smart contract berbasis zen. Semuanya terdengar sangat impresif, terutama jika kau tidak tahu apa arti sebenarnya dari kata-kata itu. "Untuk waktu terbatas," umum Vincent, "khusus untuk Anda, para penikmat seni konseptual malam ini, kami menawarkan paket perdana NihilCoin dengan bonus 50%!"
+
+## Babak Penutup Dompet Tipis dan Kesadaran yang Terlambat
+
+Budi terombang-ambing. Di satu sisi, otaknya yang logis berteriak bahwa ini adalah penipuan paling transparan sejak Pangeran Nigeria mulai mengirim email. Di sisi lain, ada tekanan sosial. Rendra sudah mengeluarkan ponselnya, siap mentransfer sejumlah uang yang mungkin setara dengan cicilan KPR-nya. Wanita berkacamata tanpa lensa di depannya berbisik pada temannya, "Ini pasti akan jadi 'the next big thing', seperti waktu kita melewatkan Bitcoin di awal."
+
+Apakah Budi akan ketinggalan lagi? Apakah ini kunci untuk menjadi bagian dari lingkaran elite yang mengerti? Apakah kemeja batik lengan pendeknya akan selamanya menjadi simbol ke-mainstream-annya? Dalam momen kelemahan yang didorong oleh campuran kebingungan artistik dan FOMO (Fear of Missing Out) finansial, Budi ikut mengeluarkan ponselnya. Ia mentransfer sejumlah uang yang tidak terlalu besar, tapi cukup untuk membuatnya menyesal jika harga beras naik minggu depan. Sebagai gantinya, ia menerima email konfirmasi kepemilikan sejumlah NihilCoin, lengkap dengan logo abstrak yang tampak seperti lubang hitam yang digambar oleh anak TK.
+
+Beberapa minggu kemudian, Budi mencoba memeriksa nilai NihilCoin-nya. Situs web resminya sudah tidak bisa diakses. Nomor kontak Visioner Vincent ternyata terhubung ke mesin penjawab otomatis sebuah toko pizza di antah berantah. Rendra, ketika ditanya, hanya mengangkat bahu. "Yah, seni memang tidak bisa diprediksi, Bud. Begitu juga investasi konseptual." Rambutnya kini berwarna hijau neon.
+
+Budi tidak kehilangan banyak uang, tapi ia mendapatkan sesuatu yang lebih berharga: sebuah cerita absurd untuk diceritakan, dan kesadaran bahwa terkadang, ketiadaan yang paling nyata bukanlah yang ada di panggung pertunjukan seni avant-garde, melainkan yang ada di dompet digital setelah berinvestasi pada konsep kehampaan. Setidaknya, ia kini punya alasan bagus untuk menolak ajakan Rendra berikutnya, apa pun itu. Mungkin ia akan kembali menikmati hal-hal sederhana, seperti mi instan hangat dan kepastian bahwa rendang itu benar-benar ada di piringnya.
+
+---
+
+**Illustration:** "A slightly bewildered man in a short-sleeved batik shirt standing awkwardly in a dimly lit, empty warehouse. In the center, a single spotlight illuminates a patch of dusty floor where a slick salesman in a suit is enthusiastically gesturing towards a projected graph showing a nonsensical upward arrow labeled 'NihilCoin'. Other audience members in black attire look either entranced or profoundly bored. The overall mood is surreal and darkly comedic."

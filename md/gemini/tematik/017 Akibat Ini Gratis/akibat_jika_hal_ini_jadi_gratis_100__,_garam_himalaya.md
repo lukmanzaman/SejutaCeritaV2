@@ -1,0 +1,41 @@
+# Kristal Merah Jambu Membawa Petaka Global
+
+## Sebelum Era Keasinan Massal
+
+Sebelum peristiwa yang kemudian dikenal sebagai "Gelombang Merah Jambu", garam Himalaya adalah komoditas yang diselimuti aura mistis dan label harga yang membuat dompet mengerut. Ia bukan sekadar natrium klorida; ia adalah pengalaman, sebuah perjalanan spiritual dalam bentuk kristal yang digali dari kedalaman pegunungan suci (atau setidaknya itulah yang dikatakan brosur dan para influencer gaya hidup sehat yang wajahnya lebih bersinar dari masa depan Anda). Orang-orang seperti Pak Tejo, seorang pegawai pajak tingkat menengah yang hidupnya didominasi oleh formulir dan tenggat waktu, rela menyisihkan sebagian gajinya demi sejumput garam berwarna kemerahan itu. Bukan karena ia percaya pada klaim kandungan 84 mineral ajaibnya (ia diam-diam curiga sebagian besar mineral itu adalah debu biasa), tetapi karena istrinya, Ibu Rumi, bersikeras bahwa garam itu adalah kunci menuju pencerahan pencernaan dan kedamaian rumah tangga. "Lihat warnanya, Mas," kata Bu Rumi suatu malam sambil menaburkan garam itu ke sup bayam dengan khidmat seolah sedang melakukan ritual kuno, "Merah jambu. Warna cinta. Warna chakra jantung. Jelas lebih baik dari garam dapur biasa yang warnanya membosankan seperti laporan auditmu." Pak Tejo hanya bisa mengangguk pasrah, bertanya-tanya apakah chakra jantungnya juga akan tercerahkan jika ia memakan cat tembok berwarna merah jambu.
+
+## Pengumuman yang Mengguncang Dunia (dan Meja Makan)
+
+Kemudian, pada suatu Selasa pagi yang tampak normal—burung-burung berkicau, lalu lintas macet seperti biasa, dan program berita pagi membahas skandal terbaru selebriti yang namanya sulit diucapkan—datanglah pengumuman itu. Bukan dari presiden, bukan dari PBB, tetapi dari entitas yang baru terbentuk dan agak membingungkan bernama "Konsorsium Kesejahteraan Global Berbasis Mineral" (KKGBM). Melalui siaran holografik tiga dimensi yang muncul tiba-tiba di atas gedung-gedung pencakar langit dan di layar televisi setiap rumah, sesosok pria berkumis tebal dengan jas berwarna magenta mengumumkan penemuan "Deposit Garam Himalaya Tak Terhingga" di bawah lapisan es Antartika. "Setelah perhitungan matang menggunakan superkomputer kuantum kami yang ditenagai oleh energi hamster," kata pria berkumis itu dengan senyum lebar, "Kami memutuskan bahwa demi kebahagiaan dan kesehatan umat manusia, mulai detik ini, Garam Himalaya adalah... GRATIS!"
+
+Hening sejenak. Kemudian, dunia meledak. Bukan ledakan nuklir, tetapi ledakan kolektif dari jutaan orang yang tiba-tiba menyadari potensi tak terbatas dari garam gratis. Pasar saham anjlok (terutama saham perusahaan garam biasa), lalu lintas internet macet karena orang mencari "cara mendapatkan garam himalaya gratis terdekat", dan di rumah Pak Tejo, Bu Rumi menjatuhkan panci sup bayamnya. "Gratis, Mas! Gratis!" pekiknya, matanya berbinar lebih terang dari lampu stadion. Pak Tejo, yang sedang mencoba memahami implikasi pajak dari garam gratis, hanya bisa bergumam, "Oh, bagus."
+
+## Efek Riak Merah Jambu
+
+Apa yang terjadi selanjutnya adalah studi kasus klasik tentang bagaimana sesuatu yang baik, jika diberikan secara berlebihan dan gratis, dapat menyebabkan kekacauan yang spektakuler. Efek pertama terasa di dapur. Orang-orang yang tadinya menggunakan garam Himalaya secukupnya, kini menaburkannya ke segala hal. Kopi pagi? Tambahkan sejumput garam Himalaya untuk "keseimbangan elektrolit". Sereal sarapan? Kenapa tidak? Es krim? "Sentuhan gurih yang mengejutkan!" klaim sebuah blog kuliner yang tiba-tiba populer. Pak Tejo mendapati sarapannya kini terasa seperti menjilat batu baterai berwarna merah jambu.
+
+Kemudian datanglah masalah logistik. Permintaan garam Himalaya gratis melonjak ribuan persen. Truk-truk raksasa bertuliskan "Garam Gratis Untuk Rakyat!" memenuhi jalanan, menyebabkan kemacetan terburuk dalam sejarah peradaban manusia. Pelabuhan-pelabuhan kewalahan. Gudang-gudang penuh sesak. Orang mulai menimbun garam di mana-mana: di garasi, di bawah tempat tidur, di bak mandi cadangan. Beberapa bahkan menggunakannya sebagai pengganti pasir di kotak pasir anak-anak mereka, dengan alasan "lebih higienis dan kaya mineral".
+
+Industri garam biasa runtuh dalam semalam. Petani garam di Madura dan pesisir lainnya meratap, memandangi gunungan garam putih mereka yang kini tak berharga. Ironisnya, pasar gelap untuk "garam dapur asli non-Himalaya" mulai muncul, dijual dengan harga fantastis kepada para purist kuliner dan orang-orang yang hanya ingin telur dadar mereka terasa seperti telur dadar, bukan seperti pengalaman spa kaki.
+
+Bu Wati, tetangga Pak Tejo yang merupakan influencer gaya hidup dengan 10 juta pengikut (sebagian besar diduga bot), menjadi ratu era baru ini. Ia mengunggah video setiap jam tentang kegunaan ajaib garam Himalaya gratis: "DIY Lulur Garam Himalaya Anti Penuaan!", "Meditasi dengan Bantal Garam Himalaya!", "Cara Membersihkan Toilet dengan Larutan Garam Himalaya Organik!". Puncaknya adalah ketika ia merekomendasikan mandi berendam air garam Himalaya tiga kali sehari untuk "detoksifikasi total". Rumah sakit mulai melaporkan peningkatan kasus dehidrasi parah dan kulit keriput seperti buah prune di kalangan pengikut Bu Wati.
+
+## Kebenaran yang Agak Asin
+
+Di tengah kegilaan ini, Profesor Aminuddin, seorang ahli geologi eksentrik yang kantornya dipenuhi batu-batuan aneh dan diagram struktur kristal yang rumit, mencoba menyuarakan keprihatinannya. "Ini bukan garam Himalaya!" serunya dalam sebuah konferensi pers yang dihadiri oleh tiga wartawan magang dan seekor kucing liar. "Analisis spektroskopi saya menunjukkan bahwa mineral dari Antartika ini memiliki struktur atom yang berbeda! Warnanya memang merah jambu, tapi itu karena kontaminasi mikroorganisme purba yang belum teridentifikasi! Kita tidak tahu efek jangka panjangnya!"
+
+Tentu saja, tidak ada yang mendengarkan Profesor Aminuddin. Kata "gratis" jauh lebih menarik daripada "kontaminasi mikroorganisme purba". KKGBM dengan cepat mengeluarkan pernyataan bahwa Profesor Aminuddin hanyalah "pencari sensasi" yang mungkin dibayar oleh lobi garam biasa yang putus asa.
+
+Namun, perlahan tapi pasti, orang-orang mulai merasakan ada yang aneh. Makanan yang digarami terasa sedikit... getir. Ada aftertaste yang samar-samar mengingatkan pada handuk basah yang terlupakan di tas gym. Beberapa orang melaporkan mimpi aneh tentang penguin yang bisa berbicara dengan aksen Skotlandia. Tapi hei, ini gratis! Siapa yang peduli dengan rasa getir atau mimpi penguin jika bisa menghemat beberapa ribu rupiah?
+
+## Warisan Merah Jambu
+
+Dunia tidak berakhir. Hanya menjadi lebih aneh dan lebih asin. Jalanan masih sering macet oleh truk garam gratis. Industri pariwisata Antartika meledak, dengan tur "Menyaksikan Penggalian Garam Suci". Bu Wati meluncurkan lini produk kecantikannya sendiri, "Pink Glow by Wati". Profesor Aminuddin akhirnya menyerah dan membuka toko batu akik, menjual "Kristal Keberuntungan Antartika Asli".
+
+Dan Pak Tejo? Setelah berbulan-bulan menimbun garam di garasinya hingga mobilnya harus parkir di jalan, ia menemukan kegunaan baru untuk kristal merah jambu itu. Dengan tekun, setiap sore sepulang kerja, ia mulai memahat. Beberapa minggu kemudian, sebuah patung setinggi dua meter berdiri megah di halaman depan rumahnya: replika Ibu Rumi yang sedang tersenyum, seluruhnya terbuat dari garam Himalaya (atau apa pun itu).
+
+"Setidaknya ini berguna," kata Pak Tejo kepada tetangganya yang melongo. "Dan kalau hujan, patungnya akan menangis. Sangat puitis, bukan?" Dunia mungkin telah berubah menjadi tempat yang absurd dan penuh garam merah jambu, tetapi setidaknya, Pak Tejo menemukan cara untuk membuatnya sedikit lebih artistik. Dan gratis, tentu saja.
+
+---
+
+**Illustration:** "A slightly bewildered middle-aged man in office attire meticulously chiseling a giant, lumpy, pink salt statue of his smiling wife in their suburban front yard. Next to him, a glamorous influencer type luxuriates in a bathtub overflowing with pink salt crystals placed inexplicably on the lawn. In the background, a massive traffic jam of identical pink salt delivery trucks stretches down the street under a holographic billboard announcing 'Himalayan Salt: Now 100% Free!' The overall mood is bright, chaotic, and absurdly mundane."

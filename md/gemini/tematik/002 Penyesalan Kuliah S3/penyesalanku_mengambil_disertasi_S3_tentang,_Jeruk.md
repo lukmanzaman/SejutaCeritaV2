@@ -1,0 +1,49 @@
+# Keputusan Asam Seorang Kandidat Doktor
+
+### Optimisme yang Terkelupas Sebelum Waktunya
+
+Semua ini dimulai dari sebuah kesalahpahaman fundamental tentang alam semesta dan tempat saya di dalamnya. Lebih spesifik lagi, kesalahpahaman tentang jeruk. Ya, jeruk. Buah bundar berwarna ceria yang sering berakhir diperas tanpa ampun demi segelas minuman pagi. Ketika saya, Budi Pranoto, seorang calon doktor yang naif di Universitas Negeri Entah Dimana (UNED), memilih "Analisis Komparatif Tingkat Keasaman Jeruk Sunkist vs. Jeruk Pontianak dalam Konteks Perubahan Iklim Lokal dan Pengaruhnya terhadap Mood Sarapan Pagi" sebagai topik disertasi, saya pikir saya telah menemukan jalan pintas menuju gelar. Topik yang aman, pikir saya. Topik yang tidak akan memicu perang dunia ketiga atau krisis identitas di kalangan akademisi. Betapa salahnya saya. Saya seharusnya tahu ada yang tidak beres ketika formulir pendaftaran topik saya memiliki kolom untuk "Potensi Ancaman Sitrus terhadap Keamanan Nasional".
+
+Departemen Botani Terapan dan Filsafat Citrus di UNED bukanlah tempat biasa. Gedungnya terjepit di antara Fakultas Teknik Nuklir cabang Pembongkaran Reaktor dan Fakultas Sastra Bandingan Puisi Tukang Parkir. Atmosfernya adalah perpaduan aneh antara bau tanah lembab, desinfektan laboratorium yang menusuk, dan aroma samar keputusasaan akademis. Di sinilah takdir mempertemukan saya dengan pembimbing saya, Profesor Agam Wibisono.
+
+### Sang Guru Lumut dan Murid Jeruknya
+
+Profesor Agam adalah legenda di departemen. Bukan karena penelitian jeruknya, oh bukan. Beliau adalah otoritas terkemuka dunia dalam bidang Studi Komparatif Pola Tidur Lumut di Dinding Utara Gedung Rektorat. Mengapa beliau membimbing disertasi jeruk? Pertanyaan bagus. Jawaban resminya adalah "rotasi beban kerja". Jawaban tidak resminya, yang beredar di antara mahasiswa pascasarjana yang kurang tidur, adalah karena beliau kalah taruhan dalam pertandingan catur antar-departemen melawan Kepala Departemen Citrus.
+
+"Ah, Budi," sapanya saat pertemuan pertama kami, matanya yang biasanya fokus pada spora mikroskopis kini menatap saya dengan tatapan yang sama, seolah saya adalah spesimen menarik yang baru saja merayap keluar dari cawan petri. "Jeruk, ya? Menarik. Pernahkah Anda mempertimbangkan ketahanan mereka terhadap kekeringan, dibandingkan, katakanlah, dengan Bryophyta di iklim mikro tembok kamar mandi?"
+
+Saya mencoba menjelaskan fokus penelitian saya pada keasaman dan mood sarapan. Profesor Agam mengangguk perlahan. "Mood... ya, ya. Lumut juga punya mood, Anda tahu. Sangat stoik. Tidak seperti jeruk yang... mencolok." Beliau kemudian menghabiskan dua puluh menit berikutnya menjelaskan bagaimana warna lumut bisa menjadi indikator tingkat polusi udara lokal, yang sama sekali tidak membantu disertasi saya tapi memberi saya wawasan mendalam tentang kehidupan emosional lumut kerak. Saya keluar dari ruangannya dengan perasaan bahwa jeruk saya mungkin tidak sepenting yang saya kira, setidaknya tidak dalam skema besar kosmos lumut.
+
+### Terjebak dalam Jaring Birokrasi dan Intrik Sitrus
+
+Masalah sebenarnya dimulai ketika saya mencoba mendapatkan sampel penelitian. Ternyata, mendapatkan izin untuk memetik tiga puluh buah jeruk Sunkist dan tiga puluh buah jeruk Pontianak dari kebun percobaan universitas memerlukan proses birokrasi yang lebih rumit daripada meluncurkan satelit. Saya butuh Formulir Permohonan Pengambilan Spesimen (FPP-JRK-01), Surat Pernyataan Tidak Akan Menyalahgunakan Asam Sitrat (SPTMAS-Rev.3), dan persetujuan tertulis dari Komite Etik Penggunaan Buah dalam Penelitian (KEPBP), yang anggotanya terdiri dari seorang ahli etika vegan, seorang perwakilan dari Serikat Petani Jeruk Lokal (yang curiga universitas mencuri resep pupuk rahasia mereka), dan Profesor Agam sendiri (yang selalu abstain karena merasa jeruk bukan lumut).
+
+Di tengah labirin birokrasi ini, saya menemukan adanya perang dingin terselubung di departemen antara faksi "Sunkist Supremacist" dan "Pontianak Puritan". Mereka saling menyabotase penelitian, menyembunyikan alat pengukur pH, dan menyebarkan gosip kejam tentang teknik perasan lawan. Saya terjebak di tengah-tengah, dituduh sebagai agen ganda oleh kedua belah pihak hanya karena saya meneliti keduanya. Satu-satunya sekutu saya adalah Marni, petugas laboratorium veteran yang tampak bosan secara permanen. "Mereka semua gila," katanya sambil mengaduk kopi instannya dengan pipet bekas. "Dulu ada mahasiswa S2 neliti durian. Dia berakhir mencoba mengawinkan Musang King dengan generator Van de Graaff. Jangan sampai kamu begitu, ya." Nasihat yang bijak, meskipun sedikit mengkhawatirkan.
+
+### Ketika Jeruk Memutuskan untuk Tidak Kooperatif (Secara Ilmiah)
+
+Lalu, data saya mulai bertingkah aneh. Tingkat keasaman jeruk Pontianak saya berfluktuasi liar tanpa alasan yang jelas. Satu hari pH-nya 2.8, besoknya 3.5, lusa kembali ke 2.9. Ini menentang semua hukum kimia buah yang saya pelajari (dan saya cukup yakin saya memperhatikan di kelas itu). Lebih aneh lagi, bintik-bintik alami pada kulit beberapa sampel jeruk Pontianak mulai tampak... terorganisir. Mungkin karena kurang tidur dan terlalu banyak kafein, tapi di bawah cahaya lampu laboratorium yang redup pukul tiga pagi, bintik-bintik itu tampak seperti... pesan? Pola yang berulang? Atau mungkin hanya imajinasi saya yang terlalu matang.
+
+Saya mulai mengembangkan teori-teori gila. Mungkin jeruk Pontianak memiliki semacam kesadaran kolektif tingkat rendah, berkomunikasi melalui fluktuasi asam sitrat. Mungkin mereka mencoba memperingatkan saya tentang sesuatu. Atau mungkin, seperti yang disarankan Marni dengan datar, "termometer pH-nya rusak." Saya memeriksa termometer itu. Tiga kali. Tidak rusak. Saya mulai merasa diawasi. Bukan oleh dosen atau mahasiswa lain, tapi oleh subjek penelitian saya sendiri. Jeruk-jeruk itu, berbaris rapi di rak pendingin, tampak menatap saya dengan kemarahan sitrus yang dingin.
+
+Satu detail kecil yang awalnya saya abaikan sebagai anomali adalah adanya senyawa volatil minor yang terdeteksi secara sporadis pada kulit jeruk Pontianak, yang tidak ada pada Sunkist. Profesor Agam, dalam salah satu momen langka ketika beliau tidak membahas lumut, hanya bergumam, "Ah, metabolit sekunder. Jeruk memang penuh kejutan. Seperti lumut." Tidak membantu sama sekali. Saya mencatatnya sebagai "noise data" dan melanjutkan. Sebuah kesalahan yang akan saya syukuri nanti.
+
+### Sidang Akhir yang Lebih Absurd dari Biasanya
+
+Hari sidang disertasi tiba seperti hari kiamat pribadi yang beraroma jeruk. Saya mempersiapkan diri untuk pembantaian akademis. Para penguji, tokoh-tokoh legendaris di dunia perjerukan (dan satu ahli statistik yang tampak tersesat), duduk dengan wajah serius. Profesor Agam duduk di sudut, tampak lebih tertarik pada pola jamur di langit-langit daripada presentasi saya.
+
+Saya memulai presentasi, tangan sedikit gemetar. Ketika saya sampai pada bagian data anomali jeruk Pontianak, saya menarik napas dalam-dalam, siap dihujani pertanyaan tajam. Tapi keanehan terjadi. Para penguji tampak... tenang. Sangat tenang. Mereka mengangguk-angguk pada grafik fluktuasi pH saya yang paling kacau. Profesor Hardjanto, yang terkenal paling kritis, hanya tersenyum lembut dan berkata, "Menarik sekali, Budi. Variabilitas alami memang menakjubkan."
+
+Di tengah kebingungan saya, saya teringat catatan kaki yang saya temukan secara tidak sengaja di jurnal botani tua dari tahun 1930-an saat begadang semalam suntuk. Catatan itu menyebutkan efek menenangkan dari uap ekstrak kulit varietas Citrus nobilis tertentu (nenek moyang liar jeruk Pontianak) pada tikus laboratorium yang stres. Senyawa volatil minor itu! Senyawa yang saya anggap "noise data"! Mungkinkah... mungkinkah jeruk-jeruk Pontianak di lab, dalam upaya terakhir untuk bertahan hidup (atau mungkin hanya karena bosan), telah melepaskan senyawa penenang itu ke udara ruang sidang melalui sistem ventilasi?
+
+Sidang berjalan lancar secara surealis. Pertanyaan-pertanyaan yang diajukan terasa lembut dan suportif. Bahkan ketika saya secara tidak sengaja menampilkan slide tentang teori konspirasi jeruk saya (tercampur karena kurang tidur), para penguji hanya tersenyum maklum. Komentar penutup Profesor Agam adalah puncak absurditas: "Disertasi ini," katanya dengan khidmat, "mengingatkan saya pada ketahanan lumut dalam menghadapi kondisi ekstrem. Keduanya, jeruk dan lumut, menunjukkan kepada kita... sesuatu. Saya yakin begitu. Selamat, Doktor Budi."
+
+### Kebebasan Pahit Tanpa Vitamin C
+
+Saya lulus. Dengan predikat "Sangat Memuaskan Secara Misterius". Saya seharusnya senang, tapi perasaan yang dominan adalah kebingungan dan sedikit rasa takut pada buah berwarna oranye. Apakah saya baru saja dibantu lulus oleh subjek penelitian saya sendiri? Apakah jeruk Pontianak memiliki agenda tersembunyi? Saya tidak ingin tahu.
+
+Saya meninggalkan dunia akademis dan segala kerumitan sitrusnya. Saya membakar semua salinan disertasi saya (setelah memastikan tidak ada jeruk di dekatnya). Kini, saya menemukan kedamaian sejati sebagai penjual es teh manis di depan gerbang UNED. Pelanggannya ramah, teh tidak pernah mencoba berkomunikasi melalui fluktuasi tanin, dan margin keuntungannya jauh lebih bisa diprediksi daripada pH jeruk. Sesekali, saya melirik pohon jeruk hias di taman rektorat, dan bergidik. Mereka tahu apa yang mereka lakukan. Saya yakin itu. Dan saya tidak mau terlibat lagi.
+
+---
+
+**Illustration:** "A stressed PhD student in a messy lab coat nervously presenting a complex chart about fluctuating orange acidity to a panel of overly calm, blissed-out professors, one of whom is dreamily staring at a patch of moss on the ceiling. Scattered oranges on the table seem to be subtly glowing with an unnerving aura. The style should be whimsical, slightly chaotic, and reminiscent of quirky science illustrations."

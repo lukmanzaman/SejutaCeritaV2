@@ -1,0 +1,41 @@
+# Regulasi Fiksal Frekuensi Kaus Kaki
+
+## Awal Mula Malapetaka Monokromatik
+
+Semuanya dimulai, seperti kebanyakan bencana peradaban skala besar, dengan sebuah memo internal yang ditulis dengan buruk dan niat baik yang salah arah. Departemen Optimalisasi Pendapatan dan Kebahagiaan Publik (DOPKP), sebuah badan yang namanya saja sudah cukup untuk membuat orang waras ingin mencabuti uban prematurnya, memutuskan bahwa sistem pajak yang ada terlalu… membosankan. Kurang dinamis. Kurang melibatkan partisipasi aktif warga dalam kontribusi fiskal mereka berdasarkan perasaan.
+
+Jadilah lahir Peraturan Pemerintah No. 734/IX-b revisi C tentang "Implementasi Pajak Berdasarkan Koefisien Kebahagiaan Terukur" (PBKKT). Ide dasarnya, yang terdengar brilian di ruang rapat ber-AC yang terlalu dingin dan dipenuhi orang-orang yang belum pernah merasakan kebahagiaan spontan sejak masa kanak-kanak, adalah: semakin bahagia Anda, semakin tinggi pajak Anda. Adil, bukan? Mereka yang diberkahi surplus sukacita harus berbagi dengan masyarakat.
+
+Masalahnya terletak pada bagaimana mengukur kebahagiaan. Para birokrat di DOPKP, setelah berminggu-minggu rapat alot yang melibatkan presentasi PowerPoint dengan terlalu banyak clip art tersenyum dan diagram alir yang menyerupai sirkuit elektronik yang korsleting, memutuskan sebuah metode revolusioner. Bukan survei, bukan pemindaian otak, bukan analisis media sosial. Metode yang dipilih, berdasarkan riset samar-samar dari tesis doktoral yang terlupakan tentang "Psiko-Akustik Tekstil dan Afeksi Emosional" karya Dr. Alistair Gump (yang kemudian diketahui lebih tertarik pada koleksi benang antik daripada kondisi manusia), adalah mengukur "Frekuensi Resonansi Kaus Kaki Kiri".
+
+Ya, Anda tidak salah baca. Logikanya, yang hanya masuk akal jika Anda sudah tiga hari kurang tidur dan kebanyakan minum kopi instan kantor, adalah bahwa getaran halus yang dipancarkan oleh kaus kaki kiri seseorang berkorelasi langsung dengan tingkat serotonin dan endorfin mereka. Semakin tinggi frekuensinya, semakin bahagia orang tersebut. Petugas pajak, yang kini disebut "Auditor Getaran Emosional", dibekali alat mirip garpu tala elektronik yang harus ditempelkan ke pergelangan kaki kiri warga setiap tanggal satu.
+
+## Efek Riak Gelombang Datar
+
+Konsekuensi pertama tidak terduga, tapi bisa ditebak jika ada yang berpikir lebih dari lima menit. Industri kaus kaki mengalami ledakan singkat, diikuti kehancuran total. Orang-orang bereksperimen dengan bahan: katun Mesir, wol merino, sutra, bahkan asbes (yang dengan cepat dilarang setelah insiden "kaki gatal massal"). Tujuannya? Mencari bahan kaus kaki yang beresonansi pada frekuensi serendah mungkin. Kaus kaki dengan pola murung, warna kelabu, dan jahitan yang sengaja dibuat tidak nyaman menjadi tren. Perusahaan "Kaus Kaki Bahagia" bangkrut dalam semalam.
+
+Kemudian, perilaku sosial berubah drastis. Tertawa terbahak-bahak di depan umum dianggap sebagai pamer kekayaan yang vulgar. Senyum sopan digantikan oleh kerutan dahi penuh konsentrasi fiskal. Pesta ulang tahun menjadi acara muram penuh bisik-bisik tentang strategi penurunan frekuensi kaus kaki. Komedian menjadi pengangguran massal; pekerjaan yang paling diminati adalah menjadi pembaca berita bencana atau pengulas film-film tragedi eksistensial Rumania.
+
+Arsitektur dan desain interior bergeser ke arah minimalisme depresif. Warna-warna cerah dianggap provokatif secara pajak. Taman-taman kota yang dulu penuh bunga warna-warni kini ditanami lumut dan jamur monokromatik. Musik populer didominasi oleh genre ambient dirge dan melancholic drone. Bahkan es krim rasa cokelat dianggap terlalu optimis; rasa baru yang populer adalah "Debu Beku" dan "Air Mata Tawar".
+
+Inovasi teknologi terhenti. Siapa yang mau menciptakan sesuatu yang membuat hidup lebih mudah atau menyenangkan jika itu berarti tagihan pajak yang lebih tinggi? Proyek-proyek ambisius seperti mobil terbang atau obat penyembuh kebotakan ditinggalkan demi penelitian mendalam tentang cara merajut kaus kaki yang secara akustik paling menyedihkan.
+
+## Penjelasan yang (Hampir) Tidak Masuk Akal
+
+Barnaby Quill, seorang pegawai rendahan di Divisi Formulasi Regulasi Lanjutan DOPKP, adalah orang yang bertanggung jawab atas klausul frekuensi kaus kaki. Dalam upaya putus asa untuk terdengar pintar dalam rapat evaluasi kinerjanya, dia salah mengutip tesis Dr. Gump. Tesis itu sebenarnya membahas bagaimana kebisingan latar dari pabrik tekstil (khususnya mesin rajut kaus kaki) memengaruhi mood pekerja, bukan getaran kaus kaki yang memprediksi kebahagiaan pemakainya. Kesalahan interpretasi inilah, diperparah oleh keinginan kolektif para birokrat untuk pulang cepat pada Jumat sore itu, yang meloloskan ide absurd tersebut menjadi hukum.
+
+Ketika kekacauan mulai terlihat jelas, Barnaby panik. Dia mencoba menarik kembali memo aslinya, tetapi memo itu sudah terkubur di bawah tumpukan formulir persetujuan rangkap tujuh dan stempel birokrasi yang tak terhitung jumlahnya. Dia sekarang hidup dalam persembunyian di sebuah gudang penyimpanan arsip yang ditinggalkan, bertahan hidup dengan makan kertas formulir pajak lama dan meratapi ironi bahwa satu-satunya kebahagiaan tersembunyi yang tersisa di dunia adalah miliknya, yang tidak terdeteksi oleh Auditor Getaran Emosional mana pun karena dia sudah tidak memakai kaus kaki kiri selama berbulan-bulan.
+
+Profesor Agnus Fimble, penerus spiritual Dr. Gump di bidang Psiko-Akustik Tekstil, mendadak menjadi selebriti yang paling dicari sekaligus dibenci. Dia diundang ke semua acara bincang-bincang (yang kini formatnya lebih mirip interogasi muram) untuk menjelaskan sains di balik frekuensi kaus kaki. Dia mencoba dengan sabar menjelaskan bahwa seluruh premis itu salah kaprah, bahwa getaran kaus kaki lebih dipengaruhi oleh deterjen yang digunakan atau kelembapan udara daripada kebahagiaan. Namun, penjelasannya dianggap sebagai upaya penggelapan pajak terselubung. Dia akhirnya menyerah dan mulai menerbitkan buku-buku self-help seperti "Menemukan Kedamaian dalam Frekuensi Rendah" dan "Meditasi Kaus Kaki untuk Ketenangan Fiskal".
+
+## Hari Penghitungan (yang Datar)
+
+Puncaknya datang pada Hari Audit Nasional Tahunan Pertama. Jalanan lengang, dipenuhi warga yang berjalan membungkuk, mengenakan pakaian kelabu, dan berusaha keras memikirkan hal-hal menyedihkan (jadwal pembayaran cicilan, akhir pekan yang hujan, fakta bahwa mereka harus membayar pajak berdasarkan kaus kaki). Para Auditor Getaran Emosional, dengan wajah sama datarnya dengan frekuensi yang mereka harapkan, menempelkan alat mereka ke pergelangan kaki warga.
+
+Hasilnya adalah bencana fiskal. Pendapatan pajak negara anjlok 98%. Ternyata, ketika seluruh populasi secara kolektif berusaha menjadi tidak bahagia, mereka berhasil. Pemerintah, yang mengandalkan pendapatan dari pajak kebahagiaan ini untuk mendanai segalanya mulai dari perbaikan jalan (yang kini penuh lubang murung) hingga gaji para Auditor Getaran Emosional itu sendiri, bangkrut seketika.
+
+Peradaban tidak runtuh dengan ledakan, tetapi dengan desahan kolektif yang panjang dan membosankan. Lampu-lampu padam bukan karena perang atau bencana alam, tetapi karena tidak ada yang mampu membayar tagihan listrik departemen kebahagiaan. Masyarakat kembali ke barter, menukar kaus kaki bekas yang sangat menyedihkan dengan kentang atau layanan merenung profesional. Era Kegelapan Baru telah dimulai, bukan karena kurangnya pengetahuan atau sumber daya, tetapi karena kebijakan pajak yang benar-benar, sungguh-sungguh, luar biasa bodoh. Di suatu tempat di gudang arsip, Barnaby Quill bersin, dan getarannya secara singkat menaikkan frekuensi debu di lantai – momen kebahagiaan singkat yang tak tercatat dan tak kena pajak di dunia yang telah melupakan cara tersenyum.
+
+---
+
+**Illustration:** "A long queue of grey-clad, utterly miserable people shuffling towards bored-looking tax auditors in drab uniforms. The auditors are holding bizarre tuning-fork-like devices to the left ankles of the citizens. The entire city background is depicted in monotonous shades of grey, with wilted, colorless flowers in window boxes and signs advertising 'Sad Socks - Lowest Frequencies Guaranteed!'. The overall mood is hilariously bleak and bureaucratic."

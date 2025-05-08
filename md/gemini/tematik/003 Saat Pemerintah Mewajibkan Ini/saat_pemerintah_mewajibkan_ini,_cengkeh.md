@@ -1,0 +1,53 @@
+# Aroma Wajib Nasional Atau Semacamnya
+
+## Dekrit Yang Menusuk Hidung
+
+Hari itu dimulai seperti hari Selasa biasa lainnya di Republik Persatuan Antah Berantah yang Agung dan (Kadang-kadang) Efisien, yang berarti dimulai dengan secangkir kopi suam-suam kuku dan kesadaran samar bahwa sesuatu yang penting mungkin telah terlewatkan kemarin. Bagi Barnabas Pusponegoro, seorang Arsiparis Tingkat Tiga di Dinas Pertamanan dan Pemakaman Umum (sebuah kombinasi departemen yang hanya masuk akal jika Anda tidak terlalu memikirkannya), Selasa ini terasa sedikit… lebih beraroma.
+
+Bukan aroma bunga dari taman kota yang baru direvitalisasi (proyek yang arsipnya kini memenuhi tiga lemari baja di ruangannya), bukan pula aroma tanah basah dari seksi pemakaman. Bukan. Ini adalah aroma yang menusuk, manis yang agresif, sejenis wangi yang biasanya Anda temukan di dalam stoples kue kering nenek atau, yang lebih mengganggu, di ruang praktik dokter gigi tertentu. Aroma cengkeh.
+
+Aroma itu berasal dari selembar kertas berwarna kuning pucat yang terselip di bawah pintu apartemennya yang sempit. Kertas itu, yang dicetak dengan font resmi yang tampak penting namun sedikit miring, mengumumkan Peraturan Pemerintah Nomor 42-Bis-Revisi-Final (Untuk Saat Ini): "Tentang Optimalisasi Lanskap Domestik dan Peningkatan Kesejahteraan Aromatik Nasional Melalui Budidaya dan Konsumsi Cengkeh Wajib."
+
+Intinya, setiap warga negara, tanpa kecuali (termasuk bayi yang baru lahir dan orang-orang yang alergi terhadap udara pagi), diwajibkan menanam setidaknya satu pohon cengkeh (Syzygium aromaticum, demikian kertas itu menjelaskan dengan sabar, seolah mengantisipasi kebingungan massal antara cengkeh dan, katakanlah, kembang sepatu) di pekarangan, balkon, atau pot terdekat. Selain itu, konsumsi minimal lima butir cengkeh utuh per hari juga dimandatkan, "untuk tujuan yang akan dijelaskan kemudian dalam memorandum terpisah yang saat ini sedang dalam proses pengetikan ulang karena kesalahan format."
+
+Barnabas membaca ulang peraturan itu tiga kali. Dia bukan penentang pemerintah. Dia membayar pajaknya tepat waktu (setelah tiga kali perpanjangan dan bantuan kalkulator tetangga), dan dia selalu memilah sampahnya sesuai dengan skema warna terbaru yang membingungkan dari Dinas Kebersihan. Tapi cengkeh? Dia membenci baunya. Itu mengingatkannya pada obat batuk masa kecil dan kunjungan ke rumah kerabat jauh yang perabotannya tampak dilapisi debu dan kenangan pahit.
+
+## Birokrasi Beraroma Tajam
+
+Keesokan harinya, Kantor Dinas Pertanian (yang entah bagaimana sekarang juga mengurusi distribusi bibit cengkeh nasional) diserbu oleh kerumunan warga yang tampak bingung dan sedikit mual. Antrean mengular keluar gedung, meliuk-liuk seperti ular piton birokratis yang kekenyangan formulir. Barnabas, setelah mengambil cuti setengah hari (yang proses pengajuannya melibatkan tiga formulir berbeda dan satu wawancara singkat tentang loyalitasnya pada tanaman pot), mendapati dirinya terjepit di antara seorang wanita paruh baya yang membawa termos berisi air rendaman cengkeh ("Untuk energi!" serunya ceria) dan seorang pria muda yang dengan gugup membolak-balik buku "101 Cara Memasak dengan Cengkeh Tanpa Merasa Seperti Tinggal di Pabrik Rokok Kretek."
+
+Untuk mendapatkan satu bibit cengkeh kecil yang tampak lesu, Barnabas harus mengisi Formulir A-38/Cengkeh/WJB. Formulir itu menanyakan hal-hal seperti: "Apakah Anda memiliki riwayat keluarga yang menunjukkan preferensi terhadap rempah-rempah lain?", "Sebutkan tiga kata sifat yang paling menggambarkan hubungan emosional Anda dengan cengkeh (jika 'tidak ada', jelaskan mengapa dalam esai 200 kata)", dan "Ukuran pot yang Anda rencanakan (dalam sentimeter kubik, toleransi kesalahan +/- 0,05%)". Barnabas mengisi sebagian besar kolom dengan tanda tanya dan harapan samar bahwa sistem komputer pemerintah akan sama bingungnya dengan dia.
+
+Pulang ke rumah, dia mendapati tetangganya, Ibu Laksmi – seorang wanita dengan energi setara pembangkit listrik tenaga nuklir mini dan kecenderungan untuk mengadopsi setiap tren baru dengan antusiasme berlebihan – sudah menanam lima pohon cengkeh di balkonnya yang mungil. Pot-pot itu berjejer rapi, masing-masing diberi label nama-nama filsuf Yunani kuno. "Ini Plato, Barnabas!" serunya riang sambil menunjuk pot terdekat. "Dia tampak paling bijaksana pagi ini. Saya pikir peraturan ini brilian! Udara di sekitar sini terasa lebih… bermakna, bukan?" Barnabas hanya bisa bergumam samar sambil cepat-cepat masuk ke apartemennya, berharap aroma cengkeh Plato tidak merembes melalui dinding.
+
+## Misteri Di Balik Kuncup Kering
+
+Hari-hari berikutnya dipenuhi dengan aroma cengkeh yang semakin pekat dan kebingungan yang semakin akut. Memorandum pemerintah yang dijanjikan tak kunjung tiba. Sebaliknya, rumor dan teori konspirasi menyebar lebih cepat daripada jamur di musim hujan.
+
+Sebuah artikel di koran lokal (yang biasanya lebih fokus pada berita kucing hilang dan lomba makan kerupuk tingkat RT) mengklaim bahwa lonjakan produksi cengkeh ini adalah bagian dari strategi rahasia untuk mendominasi pasar rempah-rempah global, menggeser dominasi vanila Madagaskar dan lada hitam Vietnam. "Kita akan menjadi OPEC-nya Cengkeh!" gembar-gembor seorang analis ekonomi yang dikutip dalam artikel tersebut, yang fotonya menunjukkan dia sedang memegang sebatang kayu manis.
+
+Lalu, sebuah siaran radio kesehatan larut malam (diasuh oleh seorang dokter yang suaranya terdengar seperti dia merekam dari dalam sumur) menyatakan bahwa konsumsi lima butir cengkeh sehari terbukti secara ilmiah (oleh satu studi yang belum dipublikasikan dan dilakukan pada tiga ekor tikus laboratorium yang tampak bosan) dapat menyembuhkan 'Sindrom Defisiensi Antusiasme Kronis' dan meningkatkan kemampuan mengingat di mana Anda meletakkan kunci motor.
+
+Forum gosip online pemerintah, 'BisikBirokrat.net', dipenuhi spekulasi yang lebih liar. Satu utas populer mengklaim bahwa gelombang aroma cengkeh yang terkonsentrasi dirancang untuk mengusir armada alien tak terlihat dari konstelasi Proxima Centauri yang, menurut seorang 'sumber internal anonim', sangat alergi terhadap eugenol, senyawa utama dalam cengkeh. Teori lain menyebutkan bahwa ini adalah syarat yang diajukan oleh peradaban bawah laut Atlantis yang baru-baru ini melakukan kontak (melalui sinyal sonar yang disalahartikan sebagai gangguan cuaca), yang ternyata sangat menyukai aroma cengkeh untuk ritual kesuburan plankton mereka.
+
+Barnabas, dalam upaya putus asanya mencari kejelasan, bahkan mencoba bertanya kepada petugas sensus cengkeh yang datang mendata pohon kecilnya. Petugas itu, seorang pemuda kurus dengan kacamata tebal dan lencana 'Inspektur Kepatuhan Cengkeh' yang terlalu besar, lebih tertarik pada koleksi perangko lama Barnabas daripada tanamannya. "Oh, cengkeh ini?" katanya sambil lalu, setelah menghabiskan sepuluh menit mengagumi perangko seri kupu-kupu langka Barnabas. "Saya dengar ini ada hubungannya dengan feng shui nasional. Atau mungkin program daur ulang kompos baru. Jujur saja, memo internalnya agak membingungkan."
+
+## Kebenaran Yang Terbakar Di Tempat Sampah
+
+Kebingungan mencapai puncaknya ketika pasar gelap 'cengkeh palsu' muncul. Ironisnya, cengkeh palsu ini terbuat dari serutan kayu manis yang diberi pewarna cokelat dan disemprot parfum aroma cengkeh murahan, dijual dengan harga lebih mahal daripada cengkeh asli karena kelangkaannya yang dibuat-buat. Sebuah kelompok kecil bernama 'Front Pembebasan Hidung Nasional' melakukan demo damai di depan gedung parlemen, membawa spanduk bertuliskan "Hidung Kami Bukan Milik Negara!" dan "Stop Polusi Aromatik!", sebelum akhirnya bubar karena hujan gerimis dan kehabisan slogan.
+
+Jawaban, atau setidaknya sesuatu yang menyerupai jawaban, datang secara tak terduga. Saat sedang merapikan tumpukan arsip lama di kantornya (tugas yang sama menariknya dengan mengamati cat mengering), Barnabas menemukan secarik kertas memo yang setengah terbakar di tempat sampah dekat meja Kepala Sub-Bagian Perencanaan Lanskap Imajinatif. Memo itu, yang jelas tidak seharusnya dibuang sembarangan, berisi transkrip percakapan antara dua pejabat tinggi, yang diidentifikasi hanya sebagai 'Agus P.' dan 'Bambang S.'.
+
+Agus P.: Jadi, sepakat ya? Kalau saya bisa buat seluruh negeri ini menanam dan makan cengkeh dalam sebulan, Anda traktir saya makan siang di kantin Koperasi Sejahtera selama setahun penuh.  
+Bambang S.: (Terdengar tawa skeptis) Cengkeh? Yang benar saja, Gus? Kenapa tidak sekalian suruh mereka pakai kaus kaki belang sebelah setiap hari Selasa? Tidak akan ada yang mau.  
+Agus P.: Justru itu intinya, Bambang! Ini ujian kepatuhan tertinggi. Kalau mereka mau menanam rempah bau ini hanya karena kita suruh, berarti kita bisa menyuruh mereka melakukan apa saja! Anggap saja ini studi kelayakan untuk… proyek-proyek masa depan.  
+Bambang S.: Baiklah, baiklah. Setahun makan siang gratis. Tapi kalau gagal, kamu yang harus membersihkan gudang arsip lama itu.  
+Agus P.: Siap! Peraturan Nomor 42-Bis sedang diketik. Saya tambahkan sedikit bumbu tentang kesehatan dan ekonomi biar lebih meyakinkan.
+
+Barnabas terduduk lemas di kursinya. Jadi, tidak ada strategi ekonomi global, tidak ada manfaat kesehatan ajaib, tidak ada alien alergi eugenol, bahkan tidak ada hubungannya dengan Atlantis. Hanya sebuah taruhan konyol antara dua pejabat yang mungkin sedang bosan, untuk membuktikan suatu poin absurd tentang kekuasaan dan kepatuhan, dengan hadiah utama berupa makan siang gratis.
+
+Malam itu, Barnabas menatap pohon cengkehnya yang tampak semakin merana di potnya. Udara malam dipenuhi aroma manis yang kini terasa getir. Dia tidak tahu harus merasa marah, geli, atau pasrah. Dia akhirnya memutuskan untuk menyeduh teh, menambahkan lima butir cengkeh wajib ke dalamnya. Rasanya… yah, persis seperti yang dia bayangkan. Tidak enak, tapi setidaknya dia patuh. Di balkon seberang, Ibu Laksmi terlihat sedang menyusun proposal untuk 'Festival Panen Cengkeh Perdana Tingkat Kompleks', lengkap dengan lomba merangkai bunga cengkeh dan kontes puisi bertema cengkeh. Hidup, tampaknya, terus berjalan, hanya saja kini dengan lapisan aroma yang lebih kuat dan sedikit lebih membingungkan.
+
+---
+
+**Illustration:** "A whimsical scene depicting a chaotic government office queue. Confused citizens are holding small, sad-looking clove saplings in pots, trying to fill out overly complicated forms (Form A-38/Clove/WJB). In the background, a neighbourly woman (Ibu Laksmi) proudly displays five flourishing clove trees on her tiny balcony, each pot labelled with a philosopher's name like 'Plato'. The overall style is quirky, detailed, and absurd, capturing a sense of bureaucratic comedy."

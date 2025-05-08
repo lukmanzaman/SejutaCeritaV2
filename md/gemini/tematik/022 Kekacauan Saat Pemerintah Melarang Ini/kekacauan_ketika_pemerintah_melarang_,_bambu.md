@@ -1,0 +1,43 @@
+# Rumpun Tanpa Bambu
+
+### Dekrit yang Mengguncang Dunia Pertukangan (dan Panda)
+
+Semuanya dimulai pada suatu Selasa pagi yang sangat biasa, hari yang biasanya hanya diisi dengan kemacetan lalu lintas yang heroik dan perdebatan sengit tentang rendang mana yang paling autentik. Namun, Selasa ini berbeda. Pemerintah, dalam kebijaksanaannya yang sering kali menyerupai lemparan dadu acak di ruang gelap, mengumumkan Larangan Total dan Absolut terhadap Bambu. Ya, bambu. Tanaman yang selama ini dikenal sebagai bahan pembuat tusuk sate, furnitur taman yang agak reyot, dan makanan pokok panda yang menggemaskan (walaupun keberadaan panda liar di negeri ini masih menjadi subjek perdebatan akademis yang sengit dan tidak perlu).
+
+Alasan resmi yang diberikan adalah "Ancaman Strategis Terhadap Stabilitas Nasional dan Pertumbuhan Miselium Jamur yang Tidak Diinginkan". Penjelasan ini, seperti kebanyakan penjelasan pemerintah, berhasil menjadi sangat spesifik sekaligus sangat tidak jelas pada saat yang bersamaan. Publik dibiarkan menggaruk-garuk kepala, bertanya-tanya bagaimana persisnya sebatang bambu bisa mengancam stabilitas nasional, kecuali mungkin jika digunakan untuk memukul seorang pejabat tinggi yang sedang tidur siang.
+
+Bambang Sutisna, seorang pria paruh baya yang hidupnya berputar di sekitar pembuatan seruling bambu dengan presisi nyaris obsesif, mendengar berita itu dari radio tetangganya yang volumenya selalu disetel seolah-olah sedang mencoba berkomunikasi dengan satelit Jupiter. Bambang tidak langsung panik. Dia adalah tipe orang yang reaksinya terhadap kiamat mungkin hanya mengangkat alis sedikit dan menyesap kopinya lebih lambat. Namun, ketika dia menyadari bahwa sumber penghasilan utamanya, bahan baku keseniannya, dan satu-satunya alasan dia bangun pagi dengan semangat kini ilegal, alisnya terangkat begitu tinggi hingga nyaris menyatu dengan garis rambutnya yang mulai mundur.
+
+### Kekacauan Serat Panjang dan Alternatif yang Meragukan
+
+Kepanikan, tidak seperti Bambang, menyebar lebih cepat daripada gosip di grup WhatsApp ibu-ibu kompleks. Pengrajin anyaman meratap di depan tumpukan bahan baku ilegal mereka. Kontraktor bangunan menatap kosong pada perancah bambu mereka yang kini setara dengan membawa granat tangan ke rapat dewan kota. Penjual lumpia kebingungan mencari pengganti sumpit bambu sekali pakai – makan lumpia dengan garpu terasa sangat tidak patriotik. Kebun binatang setempat melaporkan bahwa satu-satunya panda mereka, seekor makhluk melankolis bernama Budi, kini menolak makan apa pun dan hanya menatap dinding kandangnya dengan tatapan yang bisa diartikan sebagai "Saya sudah bilang, kan?".
+
+Di tengah kekacauan ini, pemerintah, dengan efisiensi yang mengejutkan (dan mencurigakan), memperkenalkan solusi: "Bambu Sintetis Super" (BSS) dan "Mentimun Hibrida Rekayasagenetika Unggul" (MHRU). BSS tampak seperti bambu, terasa agak seperti plastik murah, dan mengeluarkan bau samar seperti kaus kaki basah saat terkena sinar matahari langsung. MHRU, di sisi lain, adalah mentimun raksasa yang diklaim memiliki kekuatan struktural setara bambu petung.
+
+Dr. Agnes Puspita, Kepala Divisi Material Alternatif dan Hal-Hal Aneh Lainnya, tampil di televisi nasional untuk menjelaskan keunggulan produk-produk baru ini. Dengan senyum kaku dan mata yang berkedip sedikit terlalu cepat, dia memaparkan grafik-grafik rumit yang menunjukkan bagaimana MHRU dapat menahan beban hingga 500 kilogram (selama tidak hujan) dan bagaimana BSS seratus persen aman (kecuali jika Anda alergi terhadap polivinil klorida tingkat industri). Penjelasannya begitu meyakinkan, dalam artian membuat orang semakin yakin bahwa ada sesuatu yang sangat tidak beres. Narasi Dr. Agnes begitu penuh lubang sehingga bisa digunakan sebagai saringan teh raksasa.
+
+### Pasar Gelap yang Lembek dan Seruling Mentimun
+
+Tak butuh waktu lama bagi pasar gelap bambu untuk tumbuh subur, atau setidaknya mencoba tumbuh subur. Dipimpin oleh sosok misterius yang hanya dikenal sebagai "Pak Raden" (yang kecurigaan kuat mengarah pada pensiunan guru SD yang sama yang pernah memenangkan lomba menanam bambu hias tingkat RT), jaringan ini mencoba menyelundupkan bambu dari negara tetangga yang lebih permisif terhadap flora beruas. Masalahnya, bambu selundupan ini kualitasnya menyedihkan. Sebagian besar datang sudah berjamur, patah, atau dihuni oleh koloni semut yang sangat agresif.
+
+Bambang, setelah mencoba membuat seruling dari BSS (hasilnya adalah suara mirip kucing terjepit pintu) dan MHRU (mentimun itu mulai mengeluarkan getah lengket dan menarik lalat buah), merasa putus asa. Hidup tanpa membuat seruling baginya seperti hidup tanpa… yah, tanpa seruling. Suatu malam, didorong oleh keputusasaan dan tiga cangkir kopi terlalu banyak, dia nekat menghubungi nomor telepon Pak Raden yang tertulis di dinding toilet umum.
+
+Transaksi dilakukan di gang gelap di belakang pasar ikan, tempat yang baunya cukup untuk membuat ikan paus mempertimbangkan kembali pilihan hidupnya. Bambang menyerahkan sejumlah uang yang cukup untuk membeli sepeda motor bekas, dan menerima seikat bambu yang tampak mencurigakan. Sesampainya di rumah, dia menemukan bambu itu tidak hanya lembek tetapi juga mengeluarkan suara mendesis samar. Rupanya, Pak Raden telah mencoba "menyegarkan" bambu lamanya dengan menyemprotkan minuman bersoda.
+
+### Alasan Sebenarnya yang Jauh Lebih Konyol
+
+Sementara negara berjuang dengan kekurangan tusuk sate dan panda yang mogok makan, seorang jurnalis investigasi junior bernama Tio, yang biasanya ditugaskan meliput berita kucing hilang dan lomba makan kerupuk, secara tidak sengaja menemukan kebenaran. Bukan melalui peretasan data rahasia atau wawancara mendalam, tetapi karena salah mengirim email berisi meme kucing ke alamat email Menteri Pertanian, yang secara mengejutkan membalas dengan, "Tolong hentikan! Saya sedang stres berat. Semua ini gara-gara Ibu Negara alergi serbuk sari bambu sialan itu!"
+
+Ternyata, seluruh larangan nasional, kepanikan massal, pengenalan BSS dan MHRU yang aneh, pasar gelap yang lembek, dan penderitaan seekor panda bernama Budi, semuanya bermuara pada fakta bahwa Ibu Negara bersin hebat setiap kali berjalan melewati rumpun bambu di taman istana. Alasan "Ancaman Strategis Terhadap Stabilitas Nasional" hanyalah cara birokrasi mengatakan "Ibu Negara sedang tidak senang". Informasi baru ini mengubah segalanya. Kekacauan itu bukan tragedi nasional, melainkan lelucon kosmik berskala besar.
+
+### Era Mentimun Berkilau dan Akhir yang Aneh
+
+Ketika kebenaran (yang disaring melalui beberapa lapisan penyangkalan resmi dan memo internal yang bocor) akhirnya menyebar, reaksi publik bukanlah kemarahan, melainkan semacam kelelahan kolektif yang dibumbui tawa getir. Larangan itu dicabut secara diam-diam seminggu kemudian, bersamaan dengan pengumuman bahwa Ibu Negara telah menemukan hobi baru: mengoleksi perangko langka (yang untungnya tidak menimbulkan alergi).
+
+Dr. Agnes Puspita dipindahtugaskan ke Departemen Pengarsipan Dokumen Tidak Penting. BSS menghilang dari pasar, kemungkinan besar didaur ulang menjadi tatakan gelas atau mainan anjing yang tidak menarik. Namun, MHRU, mentimun super itu, secara mengejutkan menemukan tempatnya. Beberapa arsitek eksperimental mulai menggunakannya untuk membangun paviliun ramah lingkungan (yang harus dibongkar setiap musim hujan). Yang lebih aneh lagi, Bambang Sutisna, setelah kegagalannya dengan bambu bersoda, menemukan bahwa MHRU yang dikeringkan dengan benar menghasilkan suara seruling yang unik – nada melankolis yang aneh, seolah-olah alam semesta sendiri sedang mencoba menahan tawa. Dia menjadi terkenal di kalangan musik avant-garde sebagai "Maestro Mentimun".
+
+Pak Raden, melihat peluang baru, beralih dari bambu ilegal ke budidaya MHRU organik bersertifikat. Budi si panda, setelah diberi MHRU sebagai alternatif, mulai menunjukkan minat pada makanan lagi, meskipun dia sekarang memiliki kebiasaan aneh menatap mentimunnya selama berjam-jam sebelum memakannya, seolah sedang merenungkan pilihan hidup yang membawanya ke titik ini. Negeri itu perlahan kembali normal, atau setidaknya, versi normal baru yang sedikit lebih aneh dan berbau mentimun.
+
+---
+
+**Illustration:** "A slightly bewildered looking panda named Budi wearing a tiny chef's hat, skeptically poking a giant, genetically modified cucumber (MHRU) with a bamboo stick that looks suspiciously moldy. In the background, a man resembling Bambang Sutisna is awkwardly trying to play a flute made from another giant cucumber, while flies buzz around enthusiastically. The scene is chaotic yet oddly mundane, set in a slightly run-down zoo enclosure."

@@ -1,0 +1,51 @@
+# Monumen Granit Penghilang Jenuh
+
+## Catatan Resmi Kepala Dinas Kebosanan Publik
+
+Izinkan saya memulai catatan ini dengan pernyataan resmi, sebagaimana mestinya dilakukan oleh pejabat publik yang bertanggung jawab atas Divisi Pengelolaan Kebosanan dan Ornamen Kota Kembang Sepatu (DPKOKS), bahwa situasi saat ini sungguh di luar dugaan. Atau mungkin, justru sangat bisa diduga, tergantung pada seberapa pesimis Anda memandang kemampuan rata-rata spesies kita dalam menghargai sesuatu sebelum ia lenyap ditelan, katakanlah, program relokasi seniman eksentrik yang tidak terdokumentasi dengan baik.
+
+Subjek kita kali ini, tentu saja, adalah Ibu Gorgonita. Bukan nama sebenarnya, tentu saja. Nama aslinya, menurut arsip kependudukan yang entah kenapa disimpan di laci bawah berisi koleksi perangko kadaluwarsa, adalah sesuatu yang jauh lebih biasa, seperti... Siti atau mungkin Wulandari. Tapi publik, dengan kearifan kolektifnya yang kadang menyerempet kekejaman, menjulukinya Gorgonita. Alasannya? Karya seninya. Patung-patung batu hiper-realistis yang menghiasi (atau mencemari, tergantung siapa yang Anda tanya pada hari Selasa ganjil) Taman Pusat Kota Kembang Sepatu.
+
+Patung-patung itu... ah, bagaimana menjelaskannya secara birokratis? Mereka adalah "instalasi seni permanen berbahan dasar batuan beku dengan tingkat kemiripan objek asli yang melampaui standar estetika kenyamanan visual". Terjemahan bebasnya: patung-patung itu terlalu mirip aslinya sampai-sampai membuat bulu kuduk berdiri. Ada patung Pak RT sedang menguap lebar, lengkap dengan detail urat leher dan sisa remah roti di kumisnya. Ada patung anak kecil yang menangis karena balonnya pecah, air matanya tampak membeku di pipi batunya. Yang paling terkenal, patung seorang turis Jerman yang kebingungan mencari toilet umum, ekspresi putus asanya terpatri abadi dalam granit.
+
+Selama bertahun-tahun, keberadaan Ibu Gorgonita dan karya-karyanya adalah sumber keluhan utama warga Kota Kembang Sepatu. Surat pembaca di koran lokal (yang oplahnya tujuh eksemplar, termasuk yang dikirim ke kantor DPKOKS) selalu penuh dengan keluhan: "Patung-patung itu membuat anak saya takut ke taman!", "Saya hampir menawari patung Pak RT secangkir kopi kemarin pagi!", "Bisakah kita punya sesuatu yang lebih... ceria? Seperti air mancur berbentuk lumba-lumba?". Sebagai Kepala Dinas, saya tentu saja menanggapi keluhan ini dengan serius. Artinya, saya membuat komite khusus untuk mengkaji dampak psikologis patung batu terhadap produktivitas warga di jam kerja. Hasilnya tidak konklusif, sebagian besar karena anggota komite lebih sibuk memperdebatkan jenis biskuit yang paling cocok untuk rapat sore.
+
+## Kepergian yang Tak Terduga dan Kelegaan yang Dangkal
+
+Lalu, suatu pagi di hari Rabu (yang kebetulan genap), Ibu Gorgonita lenyap. Begitu saja. Studionya yang berantakan di ujung kota kosong, hanya menyisakan debu batu dan catatan samar bertuliskan "Pergi mencari inspirasi yang tidak terlalu sering mengeluh". Tidak ada alamat tujuan, tidak ada salam perpisahan. Hanya keheningan dan beberapa pahat yang tergeletak seolah baru saja digunakan.
+
+Awalnya, ada kelegaan kolektif yang nyaris bisa diraba di udara Kota Kembang Sepatu. Rasanya seperti beban berat terangkat dari pundak kota yang memang sudah bungkuk karena kebosanan kronis. Taman Pusat terasa lebih... lapang. Orang-orang mulai piknik lagi tanpa merasa diawasi oleh tatapan kosong patung batu. Anak-anak bermain tanpa takut tersandung patung nenek-nenek yang sedang merajut (lengkap dengan detail benang wolnya). DPKOKS bahkan sempat merencanakan penggantian patung-patung itu dengan instalasi seni modern: sebuah kubus logam besar berwarna oranye terang yang diberi judul "Refleksi Jiwa Urban".
+
+Saya pribadi, harus saya akui, merasa sedikit lega. Mengurus keluhan tentang patung yang terlalu mirip manusia adalah pekerjaan yang menguras energi, terutama ketika Anda harus menjelaskan kepada seorang ibu mengapa patung anaknya yang sedang ngambek tidak bisa 'dihilangkan saja'. Plus, saya punya sedikit trauma pribadi. Pernah suatu sore, saat mencoba mengambil jalan pintas melewati taman, saya bersumpah melihat patung Pak RT itu mengedipkan mata. Tentu saja itu hanya ilusi optik, atau mungkin efek samping dari kopi instan murahan kantor. Tentu saja.
+
+## Ketika Realitas (dan Burung Dara) Menggigit
+
+Namun, kelegaan itu hanya bertahan sekitar dua minggu, tiga hari, dan empat jam (saya menghitungnya, bagian dari tugas DPKOKS adalah mengukur tingkat kebosanan fluktuatif). Masalah pertama muncul dalam bentuk... kotoran burung. Ternyata, patung-patung hiper-realistis Ibu Gorgonita, dengan tatapan mereka yang mengintimidasi, adalah satu-satunya hal yang membuat populasi burung dara Kota Kembang Sepatu berpikir dua kali sebelum mendarat dan melakukan... yah, apa yang biasa dilakukan burung dara di taman kota. Tanpa tatapan batu yang menghakimi, taman dengan cepat berubah menjadi zona pendaratan bebas hambatan bagi unggas berbulu tersebut. Kubus oranye terang "Refleksi Jiwa Urban"? Burung-burung dara menganggapnya sebagai toilet umum premium.
+
+Masalah kedua lebih subtil. Pertunjukan teater amatir mingguan di panggung terbuka taman mulai terasa... aneh. Biasanya, para aktor tampil di depan 'penonton' patung batu yang setia dan tidak pernah mengkritik. Kehadiran mereka, meskipun diam, memberikan semacam latar belakang yang solid. Sekarang, dengan bangku-bangku yang sebagian besar kosong (karena warga asli lebih suka menonton sinetron di rumah), para aktor merasa tampil di kehampaan. "Rasanya seperti berteriak ke dalam kaleng biskuit kosong," keluh sutradara, seorang pensiunan guru sejarah yang dramatis. "Setidaknya patung Pak RT dulu kelihatan tertarik pada monolog saya tentang Revolusi Industri!"
+
+Lalu ada turis. Kota Kembang Sepatu tidak pernah menjadi tujuan wisata utama. Daya tarik utamanya adalah "tingkat kebosanan yang stabil dan dapat diprediksi". Tapi, entah bagaimana, patung-patung Ibu Gorgonita menarik jenis turis tertentu: penggemar seni aneh, mahasiswa psikologi yang mencari bahan skripsi tentang efek uncanny valley, dan orang-orang yang hanya ingin berfoto selfie dengan patung turis Jerman yang kebingungan itu (sebuah meta-lelucon yang entah kenapa populer di internet). Dengan hilangnya patung-patung itu, satu-satunya turis yang datang adalah mereka yang salah belok di jalan tol.
+
+## Penyesalan Kolektif dan Upaya Putus Asa
+
+Kota Kembang Sepatu mulai merasakan apa yang hilang. Keluhan tentang patung berganti menjadi nostalgia yang canggung. "Ingat tidak, waktu patung anak kecil menangis itu membuat kita merasa lebih baik tentang hari buruk kita?" kata seseorang di warung kopi. "Setidaknya taman dulu punya karakter," sahut yang lain, sambil mengusir seekor burung dara dari mejanya. Koran lokal sekarang penuh dengan surat pembaca berjudul "Kembalilah, Gorgonita!" atau "Kami Salah Menilai Seni Anda (dan Kemampuannya Mengusir Burung)!".
+
+DPKOKS, di bawah tekanan publik (dan lapisan kotoran burung yang semakin tebal di kubus oranye), mencoba mengambil tindakan. Kami menyewa seorang pematung lokal lain, Pak Bejo, yang spesialisasinya adalah patung semen berbentuk hewan ternak. Hasilnya? Taman sekarang dihiasi beberapa patung sapi dan ayam yang tampak sama bingungnya dengan warga. Seekor sapi semen bahkan dipasangi kacamata hitam oleh orang iseng, membuatnya terlihat seperti agen rahasia yang menyamar dengan buruk. Itu tidak membantu.
+
+Kepala dinas (yaitu saya) mulai merasa tertekan. Mungkin ini karma karena saya diam-diam senang Ibu Gorgonita pergi? Mungkin patung Pak RT benar-benar mengedipkan mata pada saya sebagai peringatan? Saya bahkan mulai mempertimbangkan untuk meluncurkan Operasi Pencarian Gorgonita Nasional (OPGN), meskipun saya tidak yakin departemen mana yang harus mendanainya. Departemen Seni? Departemen Orang Hilang? Atau mungkin Departemen Pengendalian Hama Burung?
+
+## Sebuah Kebenaran yang Lebih Aneh
+
+Puncaknya terjadi minggu lalu. Saat petugas kebersihan taman sedang membersihkan (atau mencoba membersihkan) area di sekitar bekas tempat patung turis Jerman berdiri, dia menemukan sesuatu yang aneh di bawah lapisan guano yang mengeras. Sebuah plakat kecil, terbuat dari batu yang sama dengan patung-patung itu, yang tampaknya terlewatkan selama ini. Tulisannya singkat dan membingungkan:
+
+"Eksperimen #237: Transformasi Otomatis Subjek Sadar menjadi Medium Batu Permanen. Status: Berhasil. Subjek: G. (Saya sendiri). Catatan: Ternyata sedikit gatal."
+
+Kami semua tercengang. Jadi, Ibu Gorgonita tidak pindah. Dia tidak pensiun. Dia... mengubah dirinya sendiri menjadi patung? Patung yang mana? Apakah dia salah satu patung yang sudah ada? Atau dia menjadi patung baru yang belum sempat dipajang? Kepala saya pening. Ini jauh di luar lingkup tugas DPKOKS. Ini mungkin masuk ranah Departemen Fenomena Tak Terjelaskan yang (setahu saya) belum dibentuk.
+
+Kini, warga Kota Kembang Sepatu tidak hanya merindukan patung-patung Ibu Gorgonita. Mereka merindukan Ibu Gorgonita sendiri, sang seniman eksentrik yang ternyata lebih eksentrik dari yang kami duga. Taman Pusat terasa kosong bukan hanya karena kurangnya patung batu, tetapi juga karena kurangnya misteri aneh yang dulu kami keluhkan. Kami baru sadar, mungkin, bahwa sedikit keanehan, sedikit ketidaknyamanan visual, adalah bumbu yang diperlukan agar kehidupan tidak menjadi kubus oranye raksasa yang membosankan dan penuh kotoran burung.
+
+DPKOKS sekarang sedang mempertimbangkan untuk mendirikan monumen peringatan bagi Ibu Gorgonita. Ironisnya, kami kesulitan memutuskan desainnya. Mungkin patung batu dirinya sedang memahat? Atau mungkin cukup plakat saja? Apa pun itu, satu hal yang pasti: kami tidak akan pernah lagi meremehkan kekuatan tatapan batu yang menghakimi. Atau kemampuan seorang seniman untuk menganggap serius ungkapan "menyatu dengan karya senimu".
+
+---
+
+**Illustration:** "A comically chaotic town square in Kota Kembang Sepatu, pigeons are roosting everywhere, especially on a large, bright orange metal cube sculpture titled 'Urban Soul Reflection'. Townspeople look dismayed and annoyed, one person tries shooing pigeons with a broom while another sadly looks at an empty pedestal where a statue used to be. In the background, a poorly made cement cow statue wears sunglasses."

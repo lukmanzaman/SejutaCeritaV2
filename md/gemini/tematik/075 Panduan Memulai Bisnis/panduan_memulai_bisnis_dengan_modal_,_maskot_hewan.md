@@ -1,0 +1,47 @@
+# Usaha Capybara Penentu Menu Pagi
+
+## Modal Nekat dan Mamalia Mengantuk
+
+Bernard Bumble bukanlah tipe orang yang akan Anda tuduh memiliki ide brilian. Sebagian besar idenya berkisar antara 'apakah saya sudah mematikan keran?' hingga 'warna kaus kaki apa yang paling tidak menyinggung untuk pemakaman orang yang tidak terlalu saya kenal?'. Namun, nasib, dalam kemurahan hatinya yang sering kali salah alamat, memutuskan untuk memberinya sedikit modal. Bukan warisan dari paman kaya raya atau kemenangan lotere yang dramatis, melainkan hasil dari penjualan koleksi perangko langka milik bibi buyutnya yang kelima dari pihak ibu sepupunya, yang menampilkan gambar-gambar capung yang secara anatomis tidak akurat. Jumlahnya tidak fantastis, tetapi cukup untuk memicu neuron ambisi Bernard yang selama ini tertidur lelap di bawah lapisan keraguan diri dan kecintaan pada acara televisi tentang renovasi gudang.
+
+"Sebuah bisnis!" seru Bernard pada suatu Selasa pagi yang sama sekali tidak istimewa, sambil menatap roti panggangnya seolah-olah itu adalah peta menuju El Dorado. "Aku akan memulai bisnis!"
+
+Pertanyaan berikutnya, tentu saja, adalah bisnis apa. Bernard menghabiskan tiga hari berikutnya dengan riset intensif, yang sebagian besar melibatkan pencarian Google seperti "ide bisnis mudah cepat kaya" dan "apakah alpukat masih tren". Akhirnya, terinspirasi oleh ketidakmampuannya sendiri untuk memutuskan antara sereal atau telur dadar pagi itu, ia mendapatkan pencerahan. "Konsultan Ketidakpastian Sarapan!" gumamnya dengan khidmat. Sebuah layanan revolusioner yang didedikasikan untuk membantu orang-orang yang dilanda keraguan eksistensial di depan lemari es setiap pagi. Dunia membutuhkannya. Atau setidaknya, Bernard membutuhkannya untuk menghabiskan uang bibi buyut kelimanya.
+
+Setiap bisnis modern yang serius, demikian pikir Bernard setelah membaca setengah artikel daring berjudul "10 Hal yang Dilakukan Startup Sukses Sebelum Jam 7 Pagi", membutuhkan maskot. Sesuatu yang ikonik, menarik, dan mewakili inti filosofi perusahaan. Setelah menolak kucing (terlalu umum), anjing (terlalu bersemangat), dan burung hantu (terlalu banyak menuntut lisensi hak intelektual dari berbagai sekolah sihir), pilihannya jatuh pada hewan yang paling mewujudkan esensi ketidakpastian dan ketenangan kontemplatif: Capybara.
+
+## Percival Sang Penenang Profesional
+
+Mencari Capybara untuk dijadikan maskot perusahaan ternyata lebih rumit daripada yang dibayangkan Bernard. Kebanyakan peternak menatapnya dengan pandangan curiga ketika ia menjelaskan bahwa hewan itu tidak akan digembalakan atau dijadikan sup, melainkan akan duduk di kantor dan "memancarkan aura ketidakpastian yang menguntungkan". Akhirnya, ia menemukan Percival di sebuah "Pusat Rehabilitasi Satwa Liar Eksotis yang Kurang Populer", terjepit di antara seekor tapir yang menderita krisis identitas dan tiga ekor tupai terbang yang menolak terbang karena takut ketinggian.
+
+Percival adalah perwujudan ketenangan. Atau mungkin kebosanan stadium akhir. Sulit dibedakan. Matanya yang kecil menatap dunia dengan ekspresi seseorang yang baru saja diberi tahu bahwa alam semesta akan berakhir dalam sepuluh menit, tetapi ia masih harus menunggu antrean di kantor pos. Bernard langsung jatuh cinta. "Dia sempurna!" serunya. "Lihatlah tingkat ketidakpeduliannya! Ini adalah lambang ketidakpastian sarapan!" Penjaga pusat rehabilitasi hanya mengangkat bahu dan meminta Bernard menandatangani formulir yang menyatakan bahwa ia tidak akan mencoba mengajari Percival bermain catur.
+
+Mendirikan kantor "Konsultan Ketidakpastian Sarapan" adalah langkah berikutnya. Bernard menyewa sebuah ruangan kecil di atas toko yang menjual исключительно aksesori untuk burung beo, yang berarti hari-harinya diiringi oleh simfoni konstan lonceng kecil dan teriakan "Polly mau kerupuk!". Percival, sang maskot, diberi sudut khusus dengan bantal besar dan kolam tiup kecil yang bocor secara berkala, menciptakan lanskap perkantoran yang lembap dan sedikit berbau jerami basah.
+
+Tugas pertama Percival sebagai maskot adalah tampil dalam brosur perusahaan. Sesi fotonya adalah bencana kecil. Percival menolak semua pose dinamis yang disarankan fotografer ("Bisakah dia terlihat sedikit... lebih bimbang?"). Ia hanya duduk. Kadang-kadang ia mengunyah kabel lampu. Akhirnya, foto terbaik yang didapat adalah gambar Percival yang setengah tertidur di samping tumpukan kertas, dengan ekspresi yang bisa diartikan sebagai "Apakah ini sudah selesai? Saya ada janji penting dengan genangan lumpur." Bernard mendeklarasikannya sebagai sebuah mahakarya branding.
+
+## Konsultasi Kebingungan dan Fenomena Hewan Pengerat
+
+Klien pertama "Konsultan Ketidakpastian Sarapan" adalah ibu Bernard sendiri, yang dibujuk dengan janji makan siang gratis. Sesi konsultasi berjalan canggung. Bernard mengeluarkan bagan rumit yang menghubungkan suasana hati pagi hari dengan pilihan sereal, sementara Percival mendengkur pelan di sudut. "Jadi," kata ibu Bernard ragu-ragu, "Apakah oatmeal lebih 'Senin' daripada roti gandum?" Bernard memberikan penjelasan panjang lebar tentang matriks karbohidrat dan psikologi warna mangkuk, yang sebagian besar ia karang di tempat. Percival menguap. Ibu Bernard akhirnya memutuskan untuk membuat kopi saja.
+
+Anehnya, meskipun bisnis konsultasi itu sendiri gagal menarik minat siapa pun di luar lingkaran keluarga dekat yang merasa kasihan, Percival mulai mendapatkan ketenaran lokal. Seseorang memposting fotonya sedang tidur di depan jendela kantor dengan tagar #CapybaraKantoran. Foto itu viral di kalangan komunitas pencinta hewan pengerat berukuran tidak wajar. Orang-orang mulai datang ke kantor bukan untuk konsultasi sarapan, melainkan hanya untuk melihat Percival. Mereka membawakannya wortel organik dan topi rajut kecil.
+
+Bernard, awalnya kesal karena maskotnya lebih populer daripada bisnisnya, segera melihat peluang. Ia mulai menjual merchandise: mug dengan wajah datar Percival, kaos bertuliskan "Tetap Tenang dan Kunyah Sesuatu", dan bahkan kalender dinding yang menampilkan dua belas foto Percival sedang... duduk. Merchandise itu laku keras. Modal dari bibi buyut kelima mulai tergantikan oleh keuntungan dari penjualan gambar kapibara yang tampak bosan.
+
+Namun, ada satu hal aneh yang mulai Bernard perhatikan. Setiap kali Percival memutuskan untuk tidur siang di dekat gambar makanan tertentu pada "Bagan Inspirasi Sarapan" (yang sekarang lebih berfungsi sebagai alas tidur kapibara), keesokan harinya, permintaan untuk makanan itu melonjak secara misterius di seluruh kota. Suatu hari Percival tidur di atas gambar wafel; keesokan harinya, semua kafe melaporkan kehabisan adonan wafel sebelum jam 9 pagi. Hari lain ia tidur di atas gambar bubur kacang hijau; tiba-tiba semua orang teringat betapa nikmatnya bubur kacang hijau di pagi hari.
+
+## Teori Konspirasi Sarapan Kapibara
+
+Bernard, yang otaknya biasanya bekerja secepat siput yang mendaki bukit berlumut, tiba-tiba merasa seperti detektif dalam novel misteri yang ditulis dengan buruk. Mungkinkah Percival bukan sekadar maskot? Mungkinkah ketidakpeduliannya yang legendaris menyembunyikan kemampuan prekognitif sarapan yang tak terduga? Apakah ia secara tidak sadar memanipulasi keinginan kolektif kota melalui tidur siangnya?
+
+"Konsultan Ketidakpastian Sarapan" secara diam-diam berganti fokus. Bernard berhenti mencoba menasihati orang. Sebaliknya, ia mulai mengamati pola tidur Percival dengan intensitas seorang pengamat burung yang menguntit spesies langka. Ia mencatat durasi tidur, posisi tidur, dan kedekatan dengan gambar makanan tertentu. Ia mencoba memengaruhi Percival dengan meletakkan gambar croissant di dekat bantalnya, berharap memicu tren pastry Prancis. Percival malah berjalan ke sudut lain dan tidur di atas tumpukan faktur pajak.
+
+Bisnis itu sekarang berjalan dalam kondisi absurditas yang menguntungkan. Bernard tidak lagi menjual konsultasi, tetapi ia menjual 'Prediksi Tren Sarapan Berbasis Kapibara' kepada beberapa kafe lokal yang cukup putus asa (atau cukup percaya pada hal aneh). Keakuratannya tidak bisa diandalkan – kadang-kadang Percival hanya tidur tanpa preferensi gambar yang jelas, menyebabkan kepanikan ringan di dapur-dapur kota – tetapi cukup sering benar untuk membuat bisnis tetap bertahan.
+
+Bernard tidak pernah sepenuhnya memahami bagaimana Percival melakukannya. Apakah itu feromon? Gelombang psikis? Atau hanya kebetulan statistik yang luar biasa? Ia tidak tahu, dan sejujurnya, ia tidak terlalu peduli selama aliran dana dari penjualan mug dan 'prediksi tidur siang' terus mengalir. Ia tetap memperkenalkan dirinya sebagai CEO "Konsultan Ketidakpastian Sarapan", meskipun bisnisnya sekarang lebih mirip "Observatorium Tidur Kapibara dengan Toko Souvenir".
+
+Pagi ini, Bernard menemukan Percival tertidur lelap tepat di atas gambar acar bawang bombay. Ia menelan ludah, meraih teleponnya, dan mulai menelepon klien-klien kafenya. "Peringatan merah," katanya dengan suara tegang. "Siapkan acar bawang. Saya ulangi, siapkan acar bawang dalam jumlah besar." Di sudut, Percival mendengkur, sama sekali tidak menyadari kekacauan kuliner yang akan segera ia timbulkan.
+
+---
+
+**Illustration:** "A slightly stressed man in a cheap suit (Bernard Bumble) nervously pointing at a large, utterly placid capybara (Percival) who is fast asleep on a messy chart filled with pictures of breakfast foods like waffles, cereal, and pickled onions. The office setting is cluttered and slightly damp, with parrot accessories visible in the background."

@@ -1,0 +1,47 @@
+# Perihal Paket Salah Alamat dan Orkestra Kebisingan Kota
+
+## Bab Satu Dimana Sebuah Tombol Ditekan dan Alam Semesta Sedikit Bergeser
+
+Barnaby Buttercup menatap layar komputernya dengan intensitas yang biasanya hanya diperuntukkan bagi final kejuaraan catur antar galaksi atau momen krusial saat memutuskan apakah sisa pizza semalam masih layak konsumsi. Jarinya melayang di atas tombol "Pesan Sekarang" seolah-olah itu adalah tombol peluncuran nuklir, atau lebih buruk lagi, tombol yang akan secara otomatis mendaftarkannya ke kursus menari Zumba selama setahun penuh. Barang yang dipesannya bukanlah barang biasa. Itu adalah "HarmoniSphere 3000", sebuah perangkat yang dijanjikan oleh deskripsi produk yang ditulis dalam campuran bahasa pemasaran hiperbolis dan jargon teknis yang membingungkan, untuk "menyelaraskan frekuensi sonik lingkungan Anda demi ketenangan jiwa kuantum." Apa artinya itu, Barnaby tidak tahu pasti, tapi kedengarannya canggih dan dia sangat membutuhkannya.
+
+Kehidupan di Apartemen Menara Anggrek C7, Blok Z, Sektor 9G bukanlah simfoni ketenangan. Itu lebih mirip konser free jazz yang dimainkan oleh sekawanan monyet bersenjatakan perkakas tukang bangunan. Di atasnya tinggal keluarga Sastro, yang tampaknya percaya bahwa lantai adalah instrumen perkusi raksasa yang harus dipukul secara ritmis dengan sepatu bot berat sepanjang hari. Di bawahnya, ada Bu Laksmi, seorang pensiunan guru opera yang kini mendedikasikan hidupnya untuk melatih koleksi kucing siamnya menyanyikan aria-aria Verdi dengan nada yang… yah, unik. Dan di luar jendela, simfoni klakson, deru mesin, dan teriakan pedagang kaki lima bersaing untuk mendapatkan supremasi desibel. HarmoniSphere 3000 adalah harapan terakhir Barnaby sebelum kewarasannya menyerah dan memutuskan untuk bermigrasi ke tubuh seekor kapibara yang lebih tenang.
+
+Proses pemesanan online itu sendiri adalah sebuah petualangan. Situs web penjual, "SolusiSunyiSemesta.co.biz.org.net", memiliki desain yang tampaknya terinspirasi oleh halaman Geocities tahun 1998 dan musik latar MIDI yang berulang tanpa henti. Ulasan pelanggannya pun beragam secara spektakuler. Satu bintang: "Alat ini membuat anjing saya berpikir dia adalah Napoleon." Lima bintang: "Sangat efektif! Sekarang saya tidak bisa mendengar suara istri saya sama sekali, yang mana… bagus?" Barnaby memutuskan untuk mengabaikan bendera merah yang berkibar begitu banyak hingga bisa digunakan sebagai layar kapal perang dan menekan tombol itu. Sebuah email konfirmasi muncul seketika, memberitahukan bahwa paketnya akan tiba dalam "rentang waktu antara 48 jam hingga tiga siklus bulan purnama, tergantung pada kondisi lalu lintas sub-eter." Klasik.
+
+## Bab Dua Dimana Suara Menjadi Entitas Misterius
+
+Beberapa hari kemudian, tepat ketika Barnaby mulai melupakan pesanannya dan menerima takdirnya sebagai martir kebisingan urban, suara itu dimulai. Bukan suara biasa dari tetangga atau jalanan. Ini berbeda. Sebuah dengungan bernada rendah yang konstan, seperti lemari es raksasa yang sedang merenungkan makna keberadaannya. Awalnya samar, hampir tak terdengar di antara hiruk-pikuk lainnya. Tapi perlahan, suara itu merayap masuk ke kesadaran Barnaby, menempel di gendang telinganya seperti permen karet yang lengket.
+
+"Apakah kau mendengarnya?" tanyanya pada tanaman hias kaktusnya, Cecil. Cecil, seperti biasa, tidak menjawab, yang Barnaby anggap sebagai persetujuan diam-diam.
+
+Sumber suara itu adalah misteri. Dia menempelkan telinganya ke dinding, mencoba menentukan apakah itu datang dari keluarga Sastro (mungkin mereka baru saja membeli mesin cuci bertenaga turbin jet?) atau Bu Laksmi (mungkinkah kucing-kucing itu sekarang bereksperimen dengan throat singing Mongolia?). Dia bahkan memberanikan diri mengetuk pintu Pak Purnomo di ujung lorong, seorang pensiunan insinyur aeronautika yang terkenal suka merakit perangkat aneh di balkonnya. Pak Purnomo, dengan kacamata tebal dan rambut yang menentang gravitasi, hanya mengangkat bahu. "Dengungan? Ah, mungkin hanya resonansi harmonik dari medan Tachyon lokal yang sedikit tidak stabil hari ini. Atau mungkin AC sentral butuh pelumas." Sangat membantu.
+
+Barnaby mulai mengembangkan teori konspirasi. Mungkinkah ini proyek rahasia pemerintah? Senjata sonik yang dirancang untuk membuat warga tetap patuh dan terlalu lelah untuk mempertanyakan kenaikan harga tahu? Atau mungkin alien sedang mencoba berkomunikasi melalui frekuensi subsonik, dan hanya telinganya yang cukup sensitif (atau cukup sial) untuk menangkapnya? Dia mulai mencatat waktu dan intensitas dengungan itu dalam sebuah buku catatan kecil, lengkap dengan grafik dan diagram panah yang rumit. Cecil si kaktus menatapnya dengan tatapan yang Barnaby interpretasikan sebagai campuran antara kasihan dan kebingungan.
+
+## Bab Tiga Kedatangan Paket yang Ditunggu dan Kebenaran yang Lebih Aneh dari Fiksi
+
+Tepat ketika Barnaby hampir yakin bahwa dengungan itu adalah pertanda awal kegilaan, bel pintunya berbunyi. Bukan bunyi bel biasa yang ceria, melainkan bunyi berdengung keras yang sepertinya sinkron dengan suara misterius yang menghantuinya. Di depan pintu berdiri seorang kurir yang tampak sama lelahnya dengan peradaban itu sendiri, memegang sebuah kotak kardus berwarna cokelat kusam yang memancarkan aura… sesuatu.
+
+"Paket untuk Barnaby Buttercup," gumam si kurir, menyerahkan perangkat tablet untuk ditandatangani. "Dari SolusiSunyiSemesta. Tanda tangan di sini, sini, dan paraf di bagian tentang pelepasan tanggung jawab atas efek samping temporal atau perubahan spesies hewan peliharaan."
+
+Barnaby menandatanganinya dengan tangan gemetar, separuh berharap paket itu akan meledak, separuh lagi berharap itu benar-benar akan membungkam dunia. Dia membawa kotak itu masuk. Anehnya, kotak itu terasa hangat dan sedikit bergetar. Dan dengungan itu? Semakin keras. Jauh lebih keras. Sekarang terdengar jelas seolah-olah ada trafo listrik raksasa yang sedang berpesta pora di ruang tamunya.
+
+Dengan hati-hati, dia membuka kotak itu. Tidak ada bantalan styrofoam atau bubble wrap. Hanya ada satu benda bulat, mengkilap, berwarna perak kusam seukuran bola bowling kecil, duduk dengan angkuh di tengah kotak. Itu adalah HarmoniSphere 3000. Dan benda itu berdengung. Sangat keras.
+
+Di bawah bola itu ada selembar kertas – instruksi manual. Ditulis dalam font Wingdings yang mustahil dibaca, dengan catatan kaki kecil di bagian bawah dalam bahasa Esperanto: "Peringatan: Untuk mencapai keselarasan sonik optimal, HarmoniSphere 3000 menghasilkan frekuensi pembatalan white noise aktif pada 180 desibel. Mungkin menyebabkan ketidaknyamanan ringan pada organisme berbasis karbon dan/atau keruntuhan struktural minor pada bangunan di sekitarnya. Jangan diletakkan di dekat hamster."
+
+Barnaby menatap bola perak yang berdengung itu. Lalu dia melihat ke sekeliling apartemennya yang bergetar. Dengungan itu bukan berasal dari tetangga, bukan konstruksi, bukan pemerintah, bukan alien. Itu berasal dari alat peredam bising yang baru saja dia beli. Ironi situasi ini begitu pekat hingga hampir bisa diiris dan disajikan dengan saus kebingungan.
+
+Dia mencoba mematikannya. Tidak ada tombol on/off. Instruksi manual (setelah diterjemahkan susah payah menggunakan aplikasi online yang meragukan) hanya menyarankan untuk "menyelaraskan niat Anda dengan matriks energi perangkat." Barnaby mencoba berkonsentrasi, memvisualisasikan keheningan, bahkan menyanyikan lagu nina bobo untuk bola metalik itu. Dengungannya malah semakin keras, membuat bingkai foto di dinding bergetar hebat. Cecil si kaktus tampak jelas-jelas tidak senang.
+
+Dalam kepanikan murni, Barnaby menyambar HarmoniSphere itu dan, tanpa berpikir panjang, melemparkannya keluar jendela. Terdengar bunyi gedebuk keras diikuti serangkaian teriakan terkejut dan bunyi klakson yang marah dari jalanan di bawah. Lalu, tiba-tiba, dengungan itu berhenti.
+
+Keheningan total menyelimuti apartemen. Begitu sunyi, Barnaby bisa mendengar detak jantungnya sendiri, suara napas Cecil (atau mungkin itu hanya imajinasinya?), dan dengungan samar dari lemari esnya yang kini terdengar seperti melodi surgawi. Dia berdiri di sana, tertegun. Kedamaian yang dia dambakan akhirnya tiba, dengan harga sebuah potensi tuntutan hukum dari pejalan kaki yang nyaris tertimpa bola logam misterius.
+
+Dia mengintip keluar jendela. Di bawah, kerumunan kecil telah berkumpul di sekitar HarmoniSphere yang kini tergeletak di trotoar, berasap sedikit. Anehnya, tidak ada yang tampak marah. Mereka semua malah tersenyum lebar, menatap bola itu dengan ekspresi damai yang aneh. Mungkin alat itu akhirnya berhasil menyelaraskan frekuensi mereka. Atau mungkin asapnya memiliki efek halusinogenik ringan. Dengan SolusiSunyiSemesta, siapa yang tahu?
+
+Barnaby menutup jendela. Keheningan itu indah, tapi juga… sedikit membosankan. Dia melirik komputernya. Mungkin dia harus memeriksa apakah SolusiSunyiSemesta menjual generator white noise yang benar-benar berfungsi. Atau mungkin alat pembuat kopi yang bisa meramal cuaca itu tidak terlalu buruk.
+
+---
+
+**Illustration:** "A man named Barnaby Buttercup, looking utterly frazzled in a cluttered apartment room, staring in horror at a small, humming, metallic sphere (the HarmoniSphere 3000) sitting inside an open cardboard box labeled 'SolusiSunyiSemesta'. Sound waves visibly vibrate the air around the sphere. Outside the window, faint outlines of chaotic city noise. His cactus, Cecil, sits on a nearby table wearing tiny earmuffs."

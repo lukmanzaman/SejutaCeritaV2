@@ -1,0 +1,37 @@
+# Spektrum Rejeki Nasional
+
+## Sebuah Inisiatif Pemerintah yang Basah
+
+Di kota Swirlborough, yang lebih dikenal karena pabrik kuasnya yang tutup secara spektakuler (melibatkan insiden ledakan bulu sintetis yang masih menjadi misteri lokal) daripada kontribusinya pada peradaban, sebuah fenomena baru tengah mencengkeram imajinasi kolektif warganya. Fenomena ini, yang datang dalam bentuk amplop coklat kusam berlogo pemerintah dan diumumkan melalui pengeras suara balai kota yang suaranya mirip bebek tersedak, adalah "Skema Peluang Kroma Nasional". Ini, sederhananya, adalah lotere. Tapi, karena ini adalah inisiatif pemerintah Swirlborough, kata "sederhana" harus didefinisikan ulang dalam skala kosmik kerumitan birokrasi yang absurd.
+
+Berbeda dengan lotere biasa yang mengandalkan bola-bola bernomor yang memantul membosankan dalam tabung plastik transparan, Skema Peluang Kroma Nasional menggunakan metode pengundian yang jauh lebih... artistik. Setiap Sabtu sore, tepat pukul 15:07 (karena alasan yang hilang dalam rapat komite berlarut-larut), seorang pegawai pemerintah berseragam kaku akan naik ke panggung di alun-alun kota, menghadap sebuah kanvas putih raksasa, dan dengan penuh khidmat, mulai melukis nomor pemenang menggunakan cat air. Bukan sembarang cat air, tentu saja, melainkan produk revolusioner bernama "Chameleon Chroma", yang menurut brosur promosi (yang dicetak dengan terburu-buru dan penuh salah ketik) mampu "menangkap esensi keberuntungan dalam pigmen cair".
+
+## Masalah Pigmentasi Keberuntungan
+
+Barnaby Featherstone, seorang pegawai junior di Departemen Urusan Tinta dan Pigmen (sebuah departemen yang keberadaannya sering dipertanyakan, bahkan oleh pegawainya sendiri), adalah salah satu individu yang kurang beruntung ditugaskan dalam operasional Skema Peluang Kroma ini. Pekerjaan utamanya adalah memastikan pasokan cat air Chameleon Chroma tidak pernah habis, sebuah tugas yang terbukti lebih sulit dari yang dibayangkan. Masalahnya, Chameleon Chroma memiliki sifat yang, bisa dibilang, temperamental. Warnanya cenderung berubah secara acak tergantung pada faktor-faktor seperti kelembaban udara, suhu ruangan, sudut pandang pengamat, dan, menurut rumor yang beredar di antara para petugas kebersihan balai kota, suasana hati Walikota Reginald Pumble.
+
+Pengundian pertama adalah bencana yang tertata rapi. Petugas yang bertugas, seorang pria bernama Horace Grumbles yang biasanya mengurus pengarsipan formulir pajak kadaluwarsa, dengan gugup mencelupkan kuas ke dalam palet Chameleon Chroma. Ia bermaksud melukis angka '7' dengan warna biru langit cerah. Namun, saat kuas menyentuh kanvas, warna biru itu tiba-tiba berubah menjadi hijau lumut keruh, lalu berkedip sejenak menjadi ungu terong sebelum akhirnya mengendap sebagai warna coklat lumpur yang meragukan. Kerumunan yang tadinya penuh harap kini dilanda kebingungan massal. Apakah nomornya 7? Apakah warnanya yang penting? Apakah coklat lumpur adalah kode rahasia untuk "coba lagi minggu depan"?
+
+Situasi ini melahirkan profesi baru yang tidak terduga di Swirlborough: Ahli Tafsir Warna Lotere. Yang paling terkenal adalah Agnes Periwinkle, seorang wanita paruh baya dengan kacamata tebal dan syal berwarna-warni yang mengklaim bisa "membaca aura keberuntungan" dari sapuan kuas pemerintah. Setiap Sabtu sore, setelah Horace selesai dengan ritual melukisnya yang semakin membingungkan, Agnes akan naik ke panggung kecil di sebelahnya, memicingkan mata ke arah kanvas, dan memberikan interpretasi yang panjang lebar dan seringkali kontradiktif.
+
+"Ah, lihat sapuan diagonal warna jingga pucat itu!" serunya suatu sore, menunjuk bercak yang lebih mirip tumpahan teh daripada angka. "Itu jelas melambangkan angka 5, tetapi dengan sedikit sentuhan magenta di tepinya, itu menandakan potensi keberuntungan ganda jika Anda lahir di bawah zodiak Pisces dan memiliki kucing bernama Mittens!" Kerumunan akan mencatat dengan panik, berharap menemukan secercah makna dalam analisisnya yang semakin abstrak.
+
+## Investigasi Berwarna Barnaby
+
+Barnaby, yang pada dasarnya adalah pria yang menyukai keteraturan dan teh hangat tepat pukul empat sore, merasa sangat terganggu oleh kekacauan ini. Ia mulai curiga bahwa ada sesuatu yang lebih dari sekadar cat air yang tidak stabil. Tugasnya untuk memesan ulang Chameleon Chroma membawanya ke gudang arsip Departemen Urusan Tinta dan Pigmen, sebuah tempat yang begitu terlupakan sehingga laba-laba di sana telah berevolusi menjadi makhluk yang bisa membaca formulir birokrasi.
+
+Di antara tumpukan dokumen berdebu tentang standar viskositas tinta pulpen dan regulasi warna spidol papan tulis, Barnaby menemukan sebuah memo internal yang janggal. Memo tersebut, tertanggal setahun sebelum peluncuran Skema Peluang Kroma, merinci pembelian darurat dalam jumlah astronomis cat air merek "Chameleon Chroma" oleh seorang pejabat yang kini telah pensiun ke sebuah pulau tropis tanpa alamat pengiriman kembali. Alasan pembelian: "Potensi Penggunaan Strategis dalam Kamuflase Perkotaan Skala Besar" – sebuah ide yang jelas-jelas gagal total ketika cat tersebut malah membuat dinding balai kota berubah warna setiap kali hujan.
+
+Sebuah bola lampu imajiner (mungkin ditenagai oleh energi kekesalan murni) menyala di atas kepala Barnaby. Skema Peluang Kroma Nasional bukanlah tentang memberikan harapan pada warga Swirlborough. Itu adalah cara Departemen yang putus asa untuk menyingkirkan ribuan liter cat air berkualitas buruk yang tidak sengaja mereka beli! Pengundian mingguan itu hanyalah kedok untuk menghabiskan stok cat sebelum tanggal kedaluwarsanya tiba dan mereka harus menjelaskan pemborosan anggaran yang memalukan.
+
+Barnaby menatap memo itu, lalu ke luar jendela di mana ia bisa melihat kerumunan warga yang masih berdebat sengit apakah bercak kuning kehijauan terbaru itu melambangkan angka 9 atau seekor ayam yang sedang merenung. Kebenaran itu begitu absurd, begitu khas birokrasi, sehingga hampir terasa puitis.
+
+## Resolusi yang Memudar
+
+Barnaby memutuskan untuk tidak melakukan apa-apa. Mengungkap kebenaran hanya akan menyebabkan kepanikan massal, rapat komite yang tak berkesudahan, dan kemungkinan besar ia akan dipindahkan ke Departemen Pengelolaan Sampah Kertas Kusut. Lagi pula, pikirnya sambil menyeruput tehnya yang sudah agak dingin, bukankah ilusi harapan yang diciptakan oleh cat air temperamental itu lebih baik daripada kenyataan pahit tentang kesalahan administrasi?
+
+Dan begitulah, setiap Sabtu sore di Swirlborough, Horace Grumbles terus melukis angka-angka yang berubah warna secara acak, Agnes Periwinkle terus memberikan interpretasi pseudo-mistisnya, dan warga kota terus membeli tiket lotere, berharap suatu hari nanti sapuan kuas keberuntungan akan memihak mereka. Barnaby Featherstone, dari mejanya yang aman di Departemen Urusan Tinta dan Pigmen, hanya bisa tersenyum tipis sambil memastikan pasokan Chameleon Chroma tetap lancar. Bagaimanapun, seseorang harus menjaga agar ilusi tetap berwarna-warni, bahkan jika warnanya terus berubah.
+
+---
+
+**Illustration:** "A crowd of bewildered townspeople in slightly old-fashioned clothes staring intently at a giant canvas splattered with random, shifting blobs of watercolor paint. On a small stage beside it, a woman wearing a flamboyant scarf and thick glasses gestures wildly at the canvas, while a stiff government official in a drab uniform looks on with quiet desperation. The overall mood is confusedly optimistic yet utterly absurd, rendered in a whimsical, slightly cartoonish style."
