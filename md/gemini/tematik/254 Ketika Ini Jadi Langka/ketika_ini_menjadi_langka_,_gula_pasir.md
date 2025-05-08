@@ -1,0 +1,61 @@
+# Kiamat Secangkir Kopi Pahit
+
+## Permulaan Bencana Manis
+
+Semua berawal, seperti kebanyakan bencana dalam sejarah peradaban yang terlalu nyaman, dengan sesuatu yang sangat sepele: secangkir kopi. Atau lebih tepatnya, ketiadaan sesuatu di dalam secangkir kopi. Hari itu, yang kemudian dikenal sebagai "Selasa Sepah", jutaan orang di seluruh kota metropolitan Astrakencana mendapati rutinitas pagi mereka terganggu oleh kenyataan pahit yang menusuk lidah. Gula pasir telah lenyap. Bukan sekadar sulit dicari, tapi benar-benar raib dari peredaran seolah diculik alien yang kebetulan punya gigi manis akut.
+
+Tentu saja, narator Anda ini—yang kebetulan memiliki ingatan fotografis sempurna, kecuali untuk detail-detail kecil seperti tanggal, nama, dan apakah kemarin saya sarapan roti atau ban serep—mungkin sedikit melebih-lebihkan. Sedikit. Tapi kepanikan yang melanda Astrakencana sungguh nyata, atau setidaknya terasa sangat nyata bagi mereka yang hidupnya bergantung pada dosis harian sukrosa. Harga madu meroket. Pemanis buatan menjadi komoditas terpanas sejak tulip di Belanda abad ke-17. Pasar gelap pemanis bermunculan di gang-gang gelap, di mana transaksi dilakukan dengan bisik-bisik dan kata sandi konyol seperti "Langit biru tanpa awan putih" atau "Ada semut di celana saya". Konon, ada yang rela menukar ginjalnya (bukan miliknya sendiri, tentu saja) demi sebungkus gula merah kualitas rendah. Sekali lagi, ini mungkin hanya rumor yang saya dengar di warung kopi tempat saya biasa menyeruput... yah, kopi pahit sialan itu.
+
+Di tengah kekacauan inilah, muncul sosok Barnabas Manise. Seorang pria paruh baya dengan kumis melintang yang tampaknya memiliki kehidupan sendiri dan kecenderungan untuk mengenakan jas hujan bahkan saat matahari bersinar terik. Dulu ia adalah maestro pembuat permen lolipop artisan, namun kebangkrutan akibat invasi permen jeli impor memaksanya banting setir menjadi detektif swasta. Spesialisasinya? Kasus-kasus aneh yang polisi anggap terlalu remeh atau terlalu lengket. Dan kasus kelangkaan gula ini, bagi Barnabas, adalah panggilan jiwa.
+
+"Ini bukan sekadar kelangkaan komoditas, Nak," katanya pada saya suatu sore, sambil memoles sendok teh perak antik kesayangannya dengan tatapan menerawang. Sendok itu adalah satu-satunya peninggalan berharga dari nenek buyutnya, seorang wanita legendaris yang konon bisa menenangkan badai hanya dengan secangkir teh manis buatannya. "Ini adalah serangan terhadap struktur fundamental masyarakat! Terhadap kebahagiaan itu sendiri!" Saya hanya mengangguk, sibuk mencoba mengingat apakah saya sudah mengunci pintu apartemen atau membiarkannya terbuka untuk para pencuri gula yang mungkin berkeliaran.
+
+## Jejak Kristal dan Ilmuwan Sintetis
+
+Klien pertama Barnabas adalah Nyonya Perpetua Lenting, seorang sosialita gaek yang kekayaannya hanya dilampaui oleh kecemasannya karena tidak bisa lagi mengadakan pesta teh mingguan legendarisnya. "Detektif Manise," desahnya dramatis, kipas bulu ungunya bergetar, "Anda harus menemukan gula itu! Resep scones warisan keluarga saya tidak akan sama tanpa taburan kristal surga itu! Ini tragedi!"
+
+Barnabas, dengan gaya khasnya, mengangguk serius. "Nyonya Lenting, saya jamin, tidak akan ada batu yang tidak terbalik, tidak ada toples yang tidak terintip, sampai dalang di balik krisis ini terungkap." Ia menerima bayaran muka berupa cek yang nominalnya bisa membeli pabrik gula kecil sebelum krisis, dan sebuah kotak berisi koleksi perangko langka milik mendiang suami Nyonya Lenting sebagai jaminan tambahan. "Untuk jaga-jaga," kata Nyonya Lenting, "Siapa tahu perangko bisa ditukar dengan gula di pasar gelap." Barnabas menyimpan kotak perangko itu di laci mejanya, di sebelah tumpukan kasus tak terpecahkan tentang kaus kaki yang hilang sebelah.
+
+Penyelidikan Barnabas membawanya ke lorong-lorong paling tidak manis di Astrakencana. Ia menyamar—dengan sangat buruk, harus saya akui—sebagai pecandu stevia putus asa, mencoba menyusup ke jaringan pasar gelap. Kata sandinya, "Kopi saya terasa seperti air cucian kaus kaki," ternyata cukup efektif, mungkin karena terlalu spesifik untuk jadi kebetulan. Ia bertemu informan bayangan di belakang pabrik roti tawar yang sudah bangkrut, mendapatkan petunjuk samar tentang sosok misterius yang dikenal sebagai "Si Pahit Lidah", yang diduga mengendalikan distribusi pemanis ilegal. Bukti yang didapat Barnabas sejauh ini hanyalah beberapa remah roti jahe basi dan sebotol sirup jagung oplosan yang baunya seperti kaus kaki basah.
+
+Sementara itu, di sudut lain kota, Profesor Albus Pangkreas, seorang ilmuwan jenius yang sedikit sinting (atau mungkin banyak sintingnya), bekerja tanpa lelah di laboratorium bawah tanahnya. Misinya: menciptakan pengganti gula sempurna dari bahan-bahan yang tidak terpikirkan. "Gula itu primitif!" gemanya di antara tabung reaksi yang bergolak. "Masa depan adalah Pangkreatin-X7! Disintesis dari lumut pilihan, debu sofa antik, dan sedikit esensi kaus kaki bekas!" Setiap beberapa jam, ledakan kecil beraroma aneh akan mengguncang lingkungannya, membuat tetangga mengira ada pabrik parfum gagal di dekat rumah mereka. Saya pernah mengunjunginya sekali, dan keluar dengan rambut sedikit keriting dan aroma samar brokoli panggang yang menempel selama tiga hari.
+
+Polisi, yang diwakili oleh Sersan Getir—seorang pria yang wajahnya tampak permanen seperti baru saja menggigit lemon—merasa frustrasi. "Kami punya perampokan bank, pencurian mobil, tapi prioritas utama Walikota adalah 'Operasi Manis Kembali'?!" gerutunya pada Barnabas saat mereka tak sengaja bertemu di tempat kejadian perkara terbaru: sebuah truk pengangkut madu palsu yang terbalik. "Ini konyol, Manise! Orang-orang berkelahi hanya karena sebotol sirup mapel!"
+
+"Justru itu intinya, Sersan," balas Barnabas, sambil kembali memoles sendok teh peraknya. "Ketika hal mendasar seperti rasa manis hilang, peradaban mulai retak." Sersan Getir hanya mendengus dan pergi mengurus laporan tentang pertengkaran sengit dua nenek memperebutkan saset terakhir pemanis buatan di supermarket.
+
+## Pengalihan Isu dan Sendok Teh Ajaib
+
+Semua petunjuk tampaknya mengarah pada konspirasi besar. Mungkin kartel pemanis buatan internasional yang sengaja menciptakan kelangkaan untuk mendongkrak penjualan produk mereka? Atau penyelundup gula dari negara tetangga yang operasinya begitu rapi hingga tak terdeteksi? Barnabas bahkan sempat mencurigai Nyonya Lenting sendiri—mungkinkah ini sandiwara rumit untuk menaikkan nilai koleksi perangko suaminya? Fokus semua orang terarah pada skenario-skenario rumit ini. Media dipenuhi spekulasi liar. Pemerintah membentuk gugus tugas khusus yang lebih banyak rapat daripada bertindak.
+
+Saya sendiri, sebagai narator yang (mengaku) objektif, juga sempat terbawa arus. Saya mulai melihat pola-pola mencurigakan di mana-mana. Apakah tatapan kasir minimarket itu terlalu datar saat mengatakan "Gula habis"? Apakah iklan pemanis rendah kalori itu menyiratkan sesuatu yang lebih jahat? Pikiran saya mulai terasa seperti adonan kue tanpa gula: hambar dan tidak mengembang.
+
+Namun, seperti yang sering terjadi dalam kasus-kasus paling absurd, jawabannya seringkali tersembunyi di tempat yang paling tidak terduga, seringkali melibatkan hewan pengerat dengan selera yang aneh.
+
+Terobosan datang bukan dari informan bayangan atau ledakan laboratorium, melainkan dari observasi Barnabas yang paling sederhana. Saat mengunjungi kembali Nyonya Lenting untuk melaporkan (kurangnya) kemajuan, ia memperhatikan seekor musang mondar-mandir dengan gugup di taman mewahnya. Musang itu tampak sangat terawat, dan matanya memancarkan kecerdasan yang tidak biasa untuk seekor hewan yang seharusnya sibuk mengobrak-abrik tempat sampah. Yang lebih aneh, musang itu tampak bersin setiap kali pelayan membawakan teh herbal (pemanis buatan, tentu saja) untuk Nyonya Lenting.
+
+Dan kemudian Barnabas melihatnya. Di dekat sarang si musang di bawah pohon beringin tua, terselip selembar kertas kecil yang familier. Itu adalah perangko langka bergambar Ratu Victoria terbalik, salah satu koleksi mendiang suami Nyonya Lenting. Koleksi yang seharusnya aman di laci meja Barnabas.
+
+"Tunggu sebentar..." gumam Barnabas, kumisnya berkedut. Ia mengeluarkan sendok teh perak antiknya. Di gagang sendok itu ada ukiran monogram kecil milik nenek buyutnya: 'EM'. Ia teringat sesuatu yang pernah diceritakan ayahnya: nenek buyutnya sangat menyayangi musang peliharaannya yang juga bernama Reginald, dan membuatkan kalung dengan liontin berbentuk sendok teh mini yang identik.
+
+Dengan firasat aneh, Barnabas mendekati sarang musang itu. Si musang, yang kita sebut saja Reginald II, tidak lari. Ia malah duduk tegak, menatap Barnabas dengan pandangan menantang. Barnabas berjongkok, menunjukkan sendok teh peraknya. Reginald II mengendus-endus sendok itu, lalu dengan gerakan cepat dan cekatan, menggunakan cakarnya untuk menunjuk ke sebuah peti kayu kecil yang tersembunyi di balik akar pohon. Peti itu terkunci.
+
+Barnabas mencoba memasukkan ujung gagang sendok teh peraknya ke lubang kunci peti. Klik. Peti itu terbuka. Di dalamnya, bukan emas atau permata, melainkan tumpukan rapi perangko-perangko paling langka dari koleksi Nyonya Lenting. Dan di sudut lain peti, ada catatan kecil yang ditulis dengan gaya cakar ayam yang surprisingly rapi:
+
+"Kepada Siapapun yang Menemukan Ini: Saya, Reginald II, muak dengan sirup jagung fruktosa tinggi dan pemanis buatan yang membuat saya bersin. Gula pasir asli adalah satu-satunya yang bisa saya tolerir (dalam jumlah kecil, tentu saja). Demi kesehatan saya dan kedamaian penciuman saya, saya 'meminjam' sementara pasokan gula kota ini dan menukarnya dengan benda-benda berkilau yang tampaknya sangat disukai manusia tua di rumah besar itu. Kembalikan gula, dan perangko ini akan aman. Salam Hormat, Reginald II (Musang dengan Standar Tinggi)."
+
+Di bawah peti, tersembunyi di balik tumpukan perangko, terdapat peta kasar menuju sebuah gudang tua di pinggir kota. Gudang Distribusi Gula Utama Astrakencana.
+
+## Epilog Manis (dan Sedikit Pahit)
+
+Jadi begitulah. Krisis gula yang melumpuhkan Astrakencana, yang memicu kepanikan massal (yang mungkin sedikit saya dramatisir), perang pemanis, dan teori konspirasi liar, ternyata disebabkan oleh seekor musang cerdas yang alergi fruktosa dan punya bakat barter yang luar biasa.
+
+Barnabas, dengan bantuan Sersan Getir yang awalnya skeptis tapi akhirnya hanya bisa menggelengkan kepala pasrah, berhasil "bernegosiasi" dengan Reginald II. Gula dikembalikan secara bertahap ke gudang (Reginald rupanya sangat terorganisir), dan sebagai gantinya, Nyonya Lenting (setelah pingsan sebentar saat tahu pelakunya) setuju untuk "menyumbangkan" sebagian kecil koleksi perangko suaminya kepada Reginald II sebagai "kompensasi atas ketidaknyamanan penciuman". Profesor Pangkreas, mendengar berita itu, memutuskan bahwa Pangkreatin-X7 buatannya mungkin terlalu canggih untuk dunia saat ini dan kembali fokus pada proyek lamanya: menciptakan selai kacang yang bisa menyanyi.
+
+Kehidupan di Astrakencana perlahan kembali normal. Kopi kembali manis, kue kembali mengembang, dan pasar gelap pemanis menghilang secepat kemunculannya. Barnabas Manise kembali ke kantornya, menyimpan sendok teh peraknya dengan senyum puas, siap menunggu kasus aneh berikutnya.
+
+Dan saya? Yah, saya akhirnya bisa menikmati es teh manis lagi. Meskipun, harus saya akui, ada sedikit rasa pahit yang tersisa. Bukan karena kurang gula, tapi karena kesadaran bahwa peradaban kita yang agung ini ternyata begitu rapuh, begitu mudah diguncang oleh hal sekecil kristal gula pasir... atau seekor musang yang pemilih soal pemanisnya. Tapi hei, setidaknya ceritanya jadi menarik, kan? Walaupun mungkin beberapa detailnya agak melenceng. Sedikit.
+
+---
+
+**Illustration:** "A well-dressed, intelligent-looking civet (musang) named Reginald II wearing a tiny collar negotiating sternly with a middle-aged detective in a trench coat (Barnabas Manise) inside an old, dusty warehouse filled with empty sugar sacks. The civet is pointing with a tiny paw towards a neat stack of rare postage stamps while Barnabas holds up an antique silver teaspoon as if sealing a deal. The scene should be absurdly serious yet humorous, cartoonish style, slightly noir lighting."

@@ -1,0 +1,59 @@
+# Gelaran Akbar Penutup Hidung
+
+## Pesta Pembukaan yang Sedikit Terlalu Steril
+
+Dunia mungkin mengenal Olimpiade sebagai ajang empat tahunan di mana atlet-atlet terbaik dari seluruh penjuru planet berkumpul untuk melempar benda berat, berlari sangat cepat tanpa alasan jelas, atau melompat ke dalam kotak pasir. Namun, di sudut semesta birokrasi yang sering terabaikan, tepatnya di bawah naungan Komite Olimpiade Masker Internasional (KOMI), ada gelaran yang jauh lebih... higienis. Selamat datang di Olimpiade Higienis Antar-Galaksi Cabang Bumi ke-7, sebuah perhelatan megah yang didedikasikan sepenuhnya untuk seni dan ilmu mengenakan penutup wajah.
+
+Pembukaannya, seperti yang bisa diduga, spektakuler dalam caranya sendiri. Stadion Serat Mikro Utama, sebuah keajaiban arsitektur yang dibangun menyerupai masker N95 raksasa, berkilauan di bawah sorotan lampu. Alih-alih api obor, acara puncaknya adalah penyalaan "Lampu UV-C Abadi" oleh atlet legendaris tahun lalu, Juara Bertahan Lomba Tiup Gelembung Sabun Antiseptik. Ribuan penonton—semuanya, tentu saja, mengenakan masker resmi acara dengan logo sponsor tercetak jelas—bersorak melalui lapisan kain mereka, menghasilkan suara gemuruh yang teredam dan agak sopan.
+
+Sponsor utama, Klinikita Maskindo Prima, sebuah perusahaan yang meroket dari produsen plester luka obskur menjadi konglomerat kesehatan global berkat "Insiden Ingus Massal Tahun Lalu", memastikan logo mereka ada di mana-mana. Mulai dari balon udara berbentuk botol hand sanitizer raksasa hingga seragam panitia yang warnanya mengingatkan pada cairan disinfektan industri. CEO-nya, Pak Probo Subroto, seorang pria dengan senyum seputih klorin dan tatapan mata yang bisa mensterilkan gagang pintu dari jarak sepuluh meter, melambai dari balkon VIP dengan antusiasme yang sedikit berlebihan. Di sebelahnya, Inspektur Jumanta, Kepala Divisi Inspeksi Keaslian Serat KOMI, tampak sibuk memeriksa jahitan masker Pak Probo menggunakan kaca pembesar perhiasan. Standar harus dijaga, bahkan untuk para petinggi.
+
+## Para Ksatria Karet dan Dewi Lipatan
+
+Di antara kerumunan atlet yang berbaris rapi, dua sosok menonjol karena alasan yang sangat berbeda. Pertama adalah Bambang Perkasa, yang pernah dikenal sebagai "Bambang Si Kaki Kilat" di cabang atletik konvensional sebelum karirnya tamat akibat insiden memalukan yang melibatkan seekor marmut, lem super, dan sepatu larinya. Kini, mencari penebusan di dunia yang lebih menghargai ketangkasan jari daripada kecepatan kaki, ia dijuluki "Bambang Si Karet Kendor", spesialis cabang Sinkronisasi Lepas-Pasang Masker Artistik. Reputasinya sedikit ternoda, tapi semangatnya membara seperti api unggun yang disemprot alkohol 70%.
+
+Lalu ada Wati Puspita, atau "Wati Wajah Wangi" begitu para penggemarnya (yang sebagian besar adalah bibi-bibi dari klub arisan kompleksnya) memanggilnya. Wati adalah anomali. Ia tidak punya latar belakang olahraga kompetitif. Keterampilannya dalam dunia permaskeran ditemukan secara tidak sengaja saat ia mencoba melipat masker bekas menjadi bentuk angsa untuk menghibur keponakannya yang sedang bosan. Ternyata, lipatannya begitu presisi dan inovatif sehingga seorang pencari bakat KOMI yang kebetulan sedang mengantri di warung pecel lele yang sama, langsung menawarinya kontrak profesional. Kini, ia adalah kuda hitam di cabang Masker Origami Estetis dan, secara mengejutkan, Balap Karung Tiga Masker.
+
+Wati memiliki satu senjata rahasia: sebuah masker kain berwarna perak pucat yang tampak tipis dan ringkih. Itu adalah hadiah dari bibinya yang eksentrik, seorang ahli entomologi amatir yang mengklaim kain itu ditenun dari sutra spesies ulat langka yang hanya makan debu komet. Namanya: Masker Sutra Ulat Komet. Kebanyakan orang menganggapnya gimmick murahan, tapi entah kenapa, masker itu terasa sangat nyaman dan, anehnya, selalu lolos inspeksi ketat Inspektur Jumanta, meski sang inspektur selalu mengerutkan kening lebih lama saat memeriksanya.
+
+## Keanehan di Lintasan dan Tribun
+
+Pertandingan pun dimulai, dan segera menjadi jelas bahwa ini bukanlah Olimpiade biasa Anda. Lari Estafet Ganti Masker, misalnya, lebih mirip kekacauan terkoordinasi di mana atlet harus berlari sambil melepas masker lama, mendisinfeksi tangan (waktu dihitung!), memakai masker baru, dan menyerahkan tongkat estafet (yang juga harus didisinfeksi) ke pelari berikutnya. Beberapa tim didiskualifikasi karena menggunakan hand sanitizer dengan kadar alkohol di bawah standar atau karena tali masker tersangkut di telinga lebih dari 1,5 detik (sesuai Regulasi KOMI Pasal 11 Ayat 3b).
+
+Di cabang Lempar Cakram Masker Basah (masker direndam dalam larutan salin steril selama tepat 60 detik sebelum dilempar), terjadi insiden ketika cakram masker seorang atlet dari tim Antartika membeku di udara dan jatuh menimpa papan skor digital, menyebabkan skor berubah menjadi simbol-simbol aneh yang menyerupai resep sup jamur.
+
+Sementara itu, Bambang Si Karet Kendor tampil memukau di Sinkronisasi Lepas-Pasang Masker. Gerakannya, yang oleh komentator disebut sebagai "perpaduan tragis antara balet dan kepanikan saat mencari kunci mobil", secara tak terduga membuatnya meraih skor tinggi. Juri memuji "ekspresi keputusasaan eksistensial yang otentik saat karet gagal mengait di telinga". Bambang hanya bisa mengangkat bahu, tidak yakin apakah itu pujian atau hinaan.
+
+Namun, di tengah semua keriuhan higienis ini, hal-hal aneh mulai terjadi. Sistem penilaian elektronik mulai menunjukkan anomali. Skor Wati dalam babak penyisihan Masker Origami selalu muncul sepersekian detik lebih cepat dari yang lain, dan selalu sedikit lebih tinggi dari perkiraan. Di cabang Lempar Cakram Masker Basah, hembusan angin aneh selalu muncul tepat saat atlet unggulan non-Klinikita Maskindo Prima akan melempar, membuat masker mereka berputar tak tentu arah.
+
+Inspektur Jumanta, dengan insting setajam jarum suntik, mulai curiga. Ia menemukan goresan mikroskopis pada beberapa tali masker milik atlet unggulan—goresan yang tampak disengaja. Di tribun VIP, Pak Probo Subroto terlihat semakin sering menerima panggilan di perangkat komunikasi aneh yang bentuknya seperti sabun batangan transparan, wajahnya tegang setiap kali melihat ke arah Wati yang sedang berkompetisi.
+
+## Final Penuh Serat dan Konspirasi
+
+Puncak acara adalah Final Balap Karung Tiga Masker. Ini adalah cabang yang paling brutal dan paling tidak masuk akal. Atlet harus melompat dalam karung goni (yang telah disterilkan dengan uap panas, tentu saja) sambil mengenakan tiga lapis masker berbeda: masker bedah di dalam, masker kain di tengah, dan masker N95 di luar. Tujuannya, menurut buku panduan KOMI, adalah untuk "mensimulasikan tantangan pernapasan dalam kondisi darurat higienis ekstrem sambil mempertahankan mobilitas tungkai bawah." Kebanyakan orang hanya menganggapnya cara yang bagus untuk membuat para atlet terlihat konyol.
+
+Wati, dengan Masker Sutra Ulat Komet-nya sebagai lapisan tengah (Inspektur Jumanta mengizinkannya setelah perdebatan panjang tentang klasifikasi serat komet), secara mengejutkan melaju di depan. Lompatannya lincah, napasnya (entah bagaimana) tampak teratur di balik tiga lapisan penutup. Bambang Si Karet Kendor tertinggal di belakang, sibuk mencoba memperbaiki posisi salah satu maskernya yang melorot.
+
+Saat Wati mendekati garis finis, sesuatu yang aneh terjadi. Masker Sutra Ulat Komet-nya mulai berpendar! Awalnya hanya cahaya perak samar, namun semakin lama semakin terang, memancarkan aura lembut yang membuat wajah Wati terlihat seperti sedang diterangi oleh kunang-kunang radioaktif.
+
+Di tribun VIP, Pak Probo Subroto tersentak. Senyum klorinnya lenyap, digantikan ekspresi panik murni. Ia membanting perangkat komunikasinya. Di sisi lain arena, Inspektur Jumanta, yang sedang memeriksa kelembapan karung goni cadangan, melihat cahaya itu. Matanya membelalak. "Regulasi 7, Subseksi B, Paragraf 12!" gumamnya, "Penutup Wajah Berpendar Tak Berizin!" Ia segera berlari ke arah Wati, kaca pembesarnya teracung seperti senjata.
+
+Kebenaran, seperti virus yang menyebar cepat, akhirnya terungkap. Ini bukan sekadar Olimpiade. Ini adalah uji coba lapangan terbesar Klinikita Maskindo Prima. Pak Probo, dalam ambisinya yang tak terbatas (dan sedikit gila), telah mengembangkan prototipe "Masker Pengendali Pikiran Halus"—sebuah perangkat yang bisa memancarkan sugesti subliminal tingkat rendah untuk meningkatkan fokus dan kepatuhan. Masker Sutra Ulat Komet milik Wati adalah prototipe yang disamarkan, diselundupkan ke dalam kompetisi melalui bibi Wati yang eksentrik (yang ternyata adalah kepala R&D rahasia Klinikita).
+
+Semua gangguan teknis, skor aneh, hembusan angin—itu semua adalah ulah tim Probo, upaya putus asa untuk memastikan Wati menang di setiap cabang yang diikutinya, untuk membuktikan keefektifan masker itu di bawah tekanan kompetisi global. Cahaya pendar itu? Efek samping tak terduga yang gagal mereka antisipasi dalam simulasi laboratorium.
+
+## Kesimpulan yang Agak Lembab
+
+Kekacauan pun pecah. Penonton terkesiap (suaranya masih teredam masker). Inspektur Jumanta, mengutip pasal demi pasal regulasi KOMI tentang serat non-standar dan emisi cahaya tak terduga, mencoba menyita masker Wati. Wati, yang benar-benar tidak tahu apa-apa selain fakta bahwa wajahnya tiba-tiba menjadi pusat perhatian dan agak hangat, menjadi gugup.
+
+Karena terganggu oleh cahaya maskernya sendiri dan Inspektur Jumanta yang melambai-lambaikan kaca pembesar, Wati tersandung karungnya sendiri beberapa meter sebelum garis finis. Ia jatuh tersungkur dengan gaya yang tidak elegan. Dan siapa yang melompat melewatinya, secara tidak sengaja, sambil melompat mundur karena ia pikir itu adalah teknik baru yang keren? Bambang Si Karet Kendor!
+
+Bambang dinyatakan sebagai juara Balap Karung Tiga Masker. Ia menerima medalinya dengan bingung, masih yakin kemenangan itu berkat strategi lompat mundurnya yang brilian. Wati, begitu maskernya berhenti bersinar setelah Inspektur Jumanta (dengan sangat hati-hati menggunakan penjepit steril) memutus benang kecil yang tampak mencurigakan di bagian dalamnya, hanya mengeluh bahwa pendaran tadi warnanya tidak cocok dengan warna karung goninya.
+
+Pak Probo mencoba melarikan diri di tengah kebingungan, tetapi nasib punya selera humor yang aneh. Ia terpeleset masker basah yang dibuang sembarangan dari kompetisi Lempar Cakram sebelumnya dan jatuh dengan bunyi gedebuk yang memuaskan. Ia tidak ditangkap oleh polisi, melainkan oleh unit internal KOMI yang lebih ditakuti: Divisi Pelanggaran Etika Serat. Tuduhannya: "Penggunaan serat non-terestrial tanpa formulir persetujuan rangkap tujuh" dan "Menyebabkan pendaran tak terjadwal yang dapat mengganggu estetika visual acara."
+
+Olimpiade Higienis berakhir dengan nada yang sedikit lembab dan membingungkan. Masker Pengendali Pikiran Halus disita dan diklasifikasikan di bawah kategori "Potensi Alergen Tak Diketahui dan/atau Kemampuan Mengubah Kehendak Bebas Tingkat Rendah". Dunia mungkin tidak pernah tahu seberapa dekat mereka dengan masa depan di mana semua orang secara halus dibujuk untuk membeli lebih banyak produk Klinikita Maskindo Prima. Yang jelas, pelajaran hari itu adalah: bahkan dalam upaya menjaga kebersihan, selalu ada ruang untuk ambisi gila, birokrasi berlebihan, dan seorang juara yang menang karena lawannya tersandung masker berpendar.
+
+---
+
+**Illustration:** "A chaotic scene at the finish line of a Sack Race. Wati, a young woman in a sack, is stumbling, her face mask glowing with a faint, silvery light. An old inspector, Jumanta, rushes towards her waving a magnifying glass like a weapon. In the background, another racer, Bambang, is hopping backwards across the finish line looking triumphant but confused. A panicked CEO, Probo Subroto, is visible in the stands, slipping on a discarded wet face mask amidst scattered N95s and surgical masks. The style is whimsical, slightly exaggerated, cartoonish absurd humor."

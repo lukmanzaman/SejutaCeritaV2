@@ -1,0 +1,59 @@
+# Proyek Kardus Pengetahuan Probo
+
+## Ambisi Kardiovaskular Edukatif
+
+Probo Sulinggih bukanlah orang yang mudah puas dengan status quo, terutama jika status quo tersebut melibatkan pengeluaran uang untuk sesuatu yang, menurut logikanya yang berkelok-kelok, bisa dibuat sendiri dengan sedikit (atau banyak) usaha dan bahan-bahan yang ditemukan di sekitar rumah. Obsesinya kali ini adalah sistem belajar flashcard. Bukan sembarang flashcard, tentu saja. Flashcard yang dijual di toko alat tulis dianggapnya sebagai puncak kemalasan intelektual dan penghamburan sumber daya alam yang menyedihkan. "Mengapa membeli kertas baru yang dipotong rapi," gerutunya pada pantulan dirinya di jendela dapur yang agak berminyak, "jika semesta raya telah menyediakan kardus bekas pizza dan roti tawar sisa sarapan?"
+
+Narator cerita ini, yang kebetulan memiliki pandangan agak bias terhadap kejeniusan eksentrik, merasa perlu menggarisbawahi bahwa Probo bukanlah sekadar pemalas yang mencari pembenaran. Oh, bukan. Probo adalah seorang visioner efisiensi domestik. Ia percaya bahwa proses menciptakan alat belajar sama pentingnya dengan proses belajar itu sendiri. Mungkin bahkan lebih penting. Apa gunanya menghafal nama-nama ibu kota negara bagian Mongolia Luar jika Anda tidak tahu cara mengoptimalkan tegangan karet gelang yang diambil dari ikat sayur kangkung? Pertanyaan retoris semacam inilah yang sering menghiasi monolog internal Probo, biasanya diiringi anggukan setuju dari Kopral Jono, burung beo peliharaannya yang repertoar vokalnya terbatas pada satu kata: "Efektif!".
+
+Probo memutuskan untuk membangun "Mesin Pembelajaran Otomatis Berbasis Roti Tawar" (MPABRT). Nama ini, menurutnya, terdengar cukup futuristik sekaligus membumi. Bahan utamanya adalah tiga kardus bekas piza ukuran keluarga, selusin tusuk sate yang sudah dibersihkan (setelah dipakai untuk sate ayam semalam), gulungan benang layangan sisa musim lalu, dua katrol plastik dari mainan mobil-mobilan keponakannya yang sudah rusak, dan tentu saja, roti tawar. Roti tawar ini, yang sudah melewati tanggal kedaluwarsa beberapa hari, dijemur Probo di bawah terik matahari samping tempat sampah, dengan tujuan membuatnya kaku dan, yah, lebih permanen. "Ramah lingkungan dan multiguna," jelas Probo pada Kopral Jono, "Jika gagal jadi kartu, setidaknya bisa jadi umpan tikus." Kopral Jono, dari sangkarnya, menyahut dengan antusias, "Efektif!". Probo mengangguk puas. Validasi dari ahli unggas selalu menenangkan.
+
+## Rekayasa Roti dan Dilema Hamster
+
+Proses konstruksi MPABRT berjalan dengan tingkat kerumitan yang hanya bisa dipahami oleh Probo sendiri (dan mungkin oleh semut-semut yang mulai tertarik pada aroma samar ragi basi dari roti jemuran). Kardus piza dipotong dan direkatkan membentuk semacam jalur peluncuran dan penampil. Tusuk sate difungsikan sebagai poros dan tuas. Benang layangan menghubungkan katrol-katrol dengan mekanisme pembalik roti yang ditenagai oleh... seekor hamster.
+
+Ya, seekor hamster bernama Profesor Gigit. Probo "meminjam" Profesor Gigit dari keponakannya dengan janji akan memberikan pengalaman kerja lapangan yang relevan di bidang teknik mesin skala mikro. Tugas Profesor Gigit sederhana: berlari di dalam roda modifikasi yang terhubung ke katrol, yang kemudian akan menarik benang, memutar tuas tusuk sate, dan membalik roti tawar yang sudah dituliskan pertanyaan di satu sisi dan jawaban di sisi lainnya. Sebuah konsep yang brilian di atas kertas (atau lebih tepatnya, di atas serbet kertas bekas warteg tempat Probo menggambar skemanya).
+
+Namun, realitas seringkali enggan bekerja sama dengan konsep brilian. Profesor Gigit ternyata lebih tertarik pada aspek kuliner proyek ini. Alih-alih berlari, ia lebih sering ditemukan sedang asyik menggerogoti karet gelang pengikat katrol atau mencoba mencicipi sudut roti tawar yang terdekat. "Kurang motivasi," gumam Probo sambil mencoba menyogok Profesor Gigit dengan biji kuaci. Profesor Gigit menerima kuaci itu, memakannya, lalu kembali menggerogoti karet gelang.
+
+Sementara itu, roti tawar jemuran mulai menunjukkan karakter uniknya sendiri. Beberapa potong mulai ditumbuhi jamur dengan pola yang, jika dilihat dari sudut tertentu setelah minum tiga cangkir kopi basi, tampak seperti peta konstelasi yang belum ditemukan. Probo, dalam semangat optimisme DIY-nya, memutuskan bahwa ini bukan masalah, melainkan fitur. "Pembelajaran visual-organik," catatnya dalam buku agenda kumalnya. Di pojok ruangan, Kopral Jono berteriak, "Efektif!". Kali ini terdengar sedikit ragu, seolah mempertanyakan kelayakan jamur sebagai media edukasi.
+
+Tetangga sebelah, Bu Parmi, seorang wanita yang kecurigaannya terhadap aktivitas Probo hanya bisa disaingi oleh kecintaannya pada sinetron Turki, mulai mengendus-endus udara di sekitar pagar pembatas. Bau samar ragi basi bercampur aroma kardus lembap dan, entah kenapa, sedikit bau hamster, mulai mengusik indra penciumannya.
+
+## Insiden Antena dan Investasi Lumut
+
+Suatu sore yang gerah, ketika Probo sedang berusaha menyetel ulang tegangan benang layangan (yang ternyata kusut dengan kabel charger ponselnya sendiri), ia tidak sengaja menyenggol sangkar Kopral Jono. Sangkar terbuka, dan Kopral Jono, yang tampaknya sudah bosan dengan pemandangan konstruksi roti tawar, mengambil kesempatan untuk terbang bebas.
+
+Burung beo itu tidak terbang jauh. Ia hanya hinggap di antena televisi reyot milik Bu Parmi, tepat di depan jendela ruang tamunya. Bu Parmi, yang sedang khusyuk menonton episode terbaru acara reality show berjudul "Cuan Kilat Tanpa Mikir", sedikit terganggu oleh kehadiran tamu tak diundang itu.
+
+"Hus! Hus! Pergi sana, burung aneh!" usir Bu Parmi.
+
+Kopral Jono, mungkin merasa tersinggung atau hanya ingin memamerkan kosakata andalannya, memiringkan kepala dan berteriak dengan jelas ke arah jendela: "EFEKTIF! EFEKTIF!"
+
+Kebetulan yang sangat, sangat tidak menguntungkan, pada saat yang bersamaan, presenter acara "Cuan Kilat Tanpa Mikir" di layar TV sedang berkoar-koar tentang peluang investasi terbaru yang "dijamin efektif" melipatgandakan uang dalam seminggu: Budidaya Lumut Emas Hibrida Super.
+
+Bagi Bu Parmi, yang otaknya sudah agak terbius oleh janji-janji keuntungan instan, teriakan burung beo dari antenanya terasa seperti sebuah konfirmasi ilahi. Sebuah tanda dari alam semesta (atau setidaknya dari burung beo tetangga) bahwa investasi lumut emas ini memang benar-benar efektif. Tanpa pikir panjang, Bu Parmi segera menghubungi nomor telepon yang tertera di layar TV dan mentransfer seluruh sisa uang pensiun suaminya ke rekening PT Lumut Makmur Jaya Sentosa Abadi Sejahtera.
+
+Narator cerita ini, yang kini mulai ragu dengan kejelian analisisnya sendiri, hanya bisa mencatat bahwa teriakan seekor burung beo bisa memiliki dampak finansial yang signifikan dalam ekosistem ekonomi mikro sebuah kompleks perumahan. Probo, yang masih sibuk mengurai benang layangan dari kabel charger, sama sekali tidak menyadari peran burung peliharaannya dalam drama finansial tetangganya.
+
+## Invasi Semut dan Intervensi Birokrasi
+
+Beberapa hari kemudian, MPABRT milik Probo mulai menunjukkan tanda-tanda kehidupan. Bukan dalam artian membalik roti tawar berisi soal ibu kota Mongolia Luar, melainkan dalam artian yang lebih harfiah. Jamur di atas roti tawar ternyata menarik perhatian koloni semut yang luar biasa terorganisir. Mereka tidak sekadar makan; mereka membangun. Struktur-struktur rumit dari remah roti dan serat kardus mulai terbentuk di atas permukaan "flashcard". Ada jembatan mini, terowongan, bahkan sesuatu yang mirip alun-alun kota. Profesor Gigit, yang telah berhasil kabur dari roda siksaannya, ditemukan sedang mendirikan markas di tumpukan roti tawar cadangan, tampaknya sedang bernegosiasi dengan delegasi semut.
+
+Probo, bukannya panik, malah terpukau. "Inilah wujud pembelajaran interdisipliner!" serunya gembira. "Teknik mesin, biologi mikro, arsitektur semut, dan manajemen hamster! Luar biasa!" Ia bahkan berhasil membuat mekanisme pembaliknya berfungsi sekali. Selembar roti tawar berjamur terbalik dengan sukses. Di baliknya, bukan jawaban kuis, melainkan peta detail tata ruang koloni semut yang baru saja ia amati. "Lihat? Langsung tercetak! Efektif!"
+
+Kopral Jono, yang sudah kembali ke sangkar setelah petualangannya di antena Bu Parmi (dan setelah meninggalkan beberapa "oleh-oleh" di jemuran Bu Parmi), hanya bisa memiringkan kepala. Kata "Efektif" sepertinya tersangkut di tenggorokannya.
+
+Kegembiraan Probo tidak berlangsung lama. Bel pintu rumahnya berbunyi nyaring. Di luar berdiri dua sosok berseragam. Yang satu dari Dinas Pembasmian Hama dan Vektor Penyakit, membawa tabung semprot besar. Yang satu lagi dari Otoritas Jasa Keuangan Abal-abal (atau semacamnya), membawa map tebal bertuliskan "Investigasi Skema Ponzi Lumut". Rupanya, tetangga lain telah melaporkan bau aneh dan aktivitas semut yang mencurigakan, sementara Bu Parmi, setelah menyadari uangnya lenyap bersama PT Lumut Makmur Jaya Sentosa Abadi Sejahtera, menunjuk Kopral Jono sebagai biang keladi dan Probo sebagai pemiliknya.
+
+Terjadilah adegan yang sulit digambarkan dengan kata-kata normal. Petugas hama mencoba memahami mengapa ada mesin aneh yang menggunakan roti berjamur sebagai komponen utama. Petugas investasi mencoba mewawancarai Probo tentang keterlibatan burung beonya dalam rekomendasi investasi ilegal. Probo, dengan antusiasme seorang ilmuwan gila, mencoba menjelaskan keunggulan MPABRT dan potensi koloni semut sebagai model studi perkotaan. Bu Parmi berdiri di ambang pintu, menangis sambil menunjuk-nunjuk Kopral Jono. Profesor Gigit dan pasukan semutnya memilih untuk tiarap di balik tumpukan roti.
+
+Di tengah kekacauan itu, Kopral Jono, mungkin merasa ini saat yang tepat untuk bersinar, terbang keluar sangkar lagi. Kali ini ia hinggap dengan anggun di atas kepala petugas investasi yang mulai pusing. Dengan timing yang sempurna, ia menatap mata petugas itu dan berteriak lantang: "EFEKTIF!"
+
+Entah karena terkejut, terhipnotis, atau sekadar lelah dengan absurditas hari itu, petugas investasi itu terdiam. Lalu ia tersenyum tipis. "Anda tahu," katanya pada Probo, mengabaikan Bu Parmi yang melongo, "Burung ini punya potensi. Timing-nya bagus. Kami sedang mencari maskot baru untuk kampanye anti-investasi bodong. Mungkin sebagai 'Konsultan Motivasi Unggas'? Bagaimana menurut Anda?"
+
+Probo Sulinggih tidak pernah berhasil menghafal ibu kota negara bagian Mongolia Luar menggunakan sistem flashcard roti tawarnya. Namun, ia merasa proyeknya telah mencapai tingkat kesuksesan yang tak terduga. MPABRT mungkin gagal sebagai alat belajar konvensional, tapi berhasil memfasilitasi dialog antar-spesies, menginspirasi (atau menghancurkan) keputusan finansial, menarik perhatian birokrasi, dan meluncurkan karier baru bagi seekor burung beo. Bagi Probo, ini jauh lebih efektif daripada sekadar menghafal fakta. Narator hanya bisa menghela napas, mencoret catatan sebelumnya tentang kejeniusan Probo, dan menggantinya dengan "Sumber Kekacauan yang Konsisten".
+
+---
+
+**Illustration:** "An absurdist cartoon illustration depicting Probo Sulinggih, a slightly disheveled man with overly enthusiastic eyes, standing next to a ridiculously complex contraption built from cardboard pizza boxes, tangled rubber bands, and bamboo skewers. Stale, slightly moldy slices of toast are slotted into the machine as 'flashcards'. Inside a makeshift hamster wheel connected by pulleys, a hamster named Professor Gigit nonchalantly gnaws on a rubber band instead of running. Perched atop the machine is a bright green parrot, Kopral Jono, shouting with a speech bubble saying 'Efektif!'. Tiny, industrious ants are visible constructing miniature bridges between mold patches on one of the toast slices. Nearby, a stern-looking pest control officer and a confused-looking financial investigator observe the scene with bewilderment. The overall mood is chaotic yet strangely optimistic, in a humorous, slightly surreal style."

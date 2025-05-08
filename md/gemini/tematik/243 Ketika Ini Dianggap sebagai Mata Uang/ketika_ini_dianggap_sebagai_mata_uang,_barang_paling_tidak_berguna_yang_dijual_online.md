@@ -1,0 +1,79 @@
+# Fluktuasi Pasar Debu Keyboard
+
+Agrapana Wiguna menatap mesin penjual otomatis kopi di lobi gedung kantornya dengan pandangan nanar. Bukan karena mesin itu tampak reyot, meskipun memang begitu adanya; panelnya diplester dengan selotip motif bebek kuning dan layarnya berkedip-kedip menampilkan pesan kesalahan dalam bahasa yang tampak seperti campuran Bahasa Sansekerta dan resep kue yang gagal. Masalahnya adalah harga. Secangkir kopi instan yang kualitasnya dipertanyakan, yang biasanya akan ia hindari seperti menghindari kerabat jauh yang selalu minta pinjam uang, kini berharga setara dengan tiga gulung benang jahit bekas warna hijau lumut, sepotong gabus dari botol anggur tahun yang tidak jelas (harus ada bekas gigitan tikus di satu sisi, itu penting), dan – yang paling membuatnya frustrasi – secuil plastik pembungkus permen rasa stroberi yang sudah agak lengket.
+
+"Benang jahit hijau lumut… tiga gulung?" gumam Agrapana pada dirinya sendiri, merogoh saku celananya yang terasa semakin tipis akhir-akhir ini, bukan karena kekurangan uang kertas konvensional (yang sudah lama jadi pajangan museum), tapi karena kekurangan barang-barang aneh yang kini berfungsi sebagai alat tukar. Ia mengeluarkan segenggam harta karunnya: dua gulung benang jahit (satu biru dongker, satu oranye pudar), sebuah kancing kemeja berbentuk bintang laut (agak tergores), dan kartu nama seorang akuntan bernama Purnomo Sidik, yang di baliknya tertera nomor telepon yang separuh terhapus dan gambar doodle seekor kapibara mengenakan topi fedora.
+
+"Sial," desahnya. "Inflasi benang jahit lagi."
+
+Mesin itu berdengung seolah mengejek. Ia tahu nasibnya. Tanpa kafein pagi, produktivitasnya akan setara dengan siput yang sedang meditasi. Ia harus mendapatkan kopi itu.
+
+## Asal Usul Kekacauan Moneter
+
+Semuanya dimulai sekitar setahun yang lalu, dalam peristiwa yang kini dikenal sebagai "Insiden Amnesia Fiskal Global" atau, oleh kalangan yang lebih puitis (dan kurang kerjaan), "Senjakala Angka di Atas Kertas". Tidak ada yang tahu pasti penyebabnya. Satu teori populer melibatkan suar matahari yang sangat spesifik yang hanya mempengaruhi bagian otak manusia yang bertanggung jawab untuk memahami nilai mata uang fiat. Teori lain menyalahkan konspirasi produsen dompet yang bosan dengan desain lipat standar dan menginginkan tantangan baru. Ada juga rumor tentang eksperimen psikologi massa yang lepas kendali, yang awalnya hanya bertujuan menguji apakah orang mau membayar lebih untuk roti jika penjualnya memakai topeng badut.
+
+Apapun penyebabnya, hasilnya sama: dalam semalam, konsep uang kertas dan koin menjadi tidak berarti. Orang-orang memandang lembaran Rupiah, Dollar, Euro dengan kebingungan yang sama seperti saat melihat instruksi perakitan furnitur Swedia. Angka-angka itu kehilangan maknanya, menjadi sekadar coretan tinta di atas kertas berwarna. Kepanikan melanda. Ekonomi global terhenti. Bursa saham menjadi arena lempar cakram menggunakan bundel uang tak berguna.
+
+Dalam kekacauan itulah, sebuah solusi radikal muncul dari sumber yang paling tidak terduga: Kementerian Pengembangan Konsep Absurd (sebuah kementerian baru yang dibentuk dalam kepanikan restrukturisasi kabinet pasca-Insiden). Menterinya, seorang mantan seniman performans bernama Gandring Surendra, yang terkenal karena karya instalasinya yang melibatkan 10.000 jepit jemuran dan seekor iguana hidup, mengusulkan sistem moneter baru berdasarkan "Nilai Intrinsik Ketidakbergunaan Terkurasi".
+
+Idenya, yang awalnya dianggap lelucon tapi kemudian diadopsi karena tidak ada ide lain yang lebih baik (atau lebih buruk, tergantung sudut pandang), adalah bahwa barang-barang yang secara universal dianggap tidak berguna, terutama yang sering ditemukan terlantar di laci meja, dasar tas, atau dijual dengan deskripsi "kondisi apa adanya, mungkin sedikit lengket" di pelosok terjauh internet, kini akan menjadi mata uang resmi. Lahirlah "Barang Tak Berguna Bersertifikat Keaslian" atau BTB-BK.
+
+Setiap negara bagian atau kota, seperti Metropoliskusut tempat Agrapana tinggal, memiliki Badan Sertifikasi Ketidakbergunaan Lokal (BSKL) yang bertugas memverifikasi dan menetapkan nilai tukar awal untuk setiap item. Prosesnya melibatkan panelis yang terdiri dari para ahli di bidang ketidakrelevanan, termasuk pensiunan pustakawan yang ahli dalam katalogisasi benda hilang, kurator museum benda sehari-hari yang gagal, dan beberapa orang yang dipilih secara acak dari jalanan yang diminta untuk menilai seberapa besar keinginan mereka untuk segera membuang barang tersebut. Semakin besar keinginan untuk membuangnya, semakin tinggi nilai potensialnya sebagai BTB-BK, dengan asumsi barang itu cukup langka dan aneh.
+
+Maka dimulailah era baru ekonomi. Harga barang dan jasa kini berfluktuasi liar berdasarkan tren media sosial, kelangkaan artifisial yang diciptakan oleh kolektor cerdik, dan kadang-kadang, hanya karena cuaca sedang mendung. Debu keyboard dari merek tertentu bisa menjadi sangat berharga suatu hari, hanya untuk anjlok nilainya keesokan harinya karena ditemukan mengandung alergen langka. Tutup botol soda edisi terbatas dari tahun 90-an bisa digunakan untuk membeli apartemen kecil, asalkan tidak penyok di bagian yang salah.
+
+## Sang Ekonom Eksentrik dan Kolektor Misterius
+
+Di tengah kekacauan ini, beberapa figur menonjol. Salah satunya adalah Profesor Algernon Piffle, Kepala Departemen Ekonomi Paradoksal di Universitas Metropoliskusut. Profesor Piffle adalah seorang pria berperawakan kecil dengan kacamata setebal dasar botol soda dan rambut yang tampaknya memiliki kehidupan sendiri, sering kali menentang gravitasi dalam bentuk yang membingungkan. Ia mendedikasikan hidupnya untuk mencoba memahami dan memodelkan ekonomi BTB-BK.
+
+"Ini adalah sistem yang paling murni, Wiguna!" seru Profesor Piffle suatu kali kepada Agrapana di kantin universitas, sambil dengan antusias menukar garpu plastiknya yang sedikit bengkok dengan tiga butir kacang polong kering milik Agrapana. "Ia menyingkirkan semua pretensi nilai guna! Ini adalah pasar yang digerakkan oleh sentimen murni, oleh whimsy kolektif! Algoritma saya hampir selesai, hanya perlu memperhitungkan variabel baru: pengaruh pola awan kumulonimbus terhadap keinginan orang untuk mengoleksi staples bekas."
+
+Sayangnya, algoritma Profesor Piffle selalu "hampir selesai". Setiap kali ia merasa telah menemukan pola, pasar akan melakukan sesuatu yang sama sekali tidak terduga, seperti nilai stiker buah pisang yang tiba-tiba meroket karena seorang selebriti terlihat menggunakannya sebagai penutup mata saat tidur. Teorinya tentang asal-usul Insiden Amnesia Fiskal juga berubah setiap minggu. Pernah ia bersikeras itu disebabkan oleh frekuensi rendah yang dipancarkan oleh pemanggang roti model tertentu buatan tahun 1987, lalu minggu berikutnya ia menyalahkan konspirasi global oleh asosiasi pengumpul perangko yang merasa terancam oleh email. Agrapana curiga, Profesor Piffle mungkin lebih bingung dari orang kebanyakan, hanya saja ia menyampaikannya dengan jargon akademis yang mengesankan.
+
+Figur penting lainnya adalah Wulandari 'Wulan' Sutopo, seorang wanita paruh baya yang misterius dan selalu tampil necis dengan busana vintage, lengkap dengan sarung tangan dan topi berhias jaring. Sebelum Insiden, ia hanyalah seorang kolektor barang antik biasa. Namun, entah bagaimana, ia memiliki intuisi luar biasa tentang BTB-BK mana yang akan menjadi berharga. Gudang-gudangnya yang tersebar di seluruh kota dikabarkan penuh dengan tumpukan barang-barang seperti pembuka surat tumpul, kaset kosong tanpa label, dan ribuan pasang kaus kaki yang kehilangan pasangannya. Ia dianggap sebagai "Bank Sentral" tidak resmi Metropoliskusut, mampu mempengaruhi pasar hanya dengan rumor tentang koleksi terbarunya. Banyak yang berbisik ia menimbun BTB-BK langka untuk memanipulasi harga, tapi tidak ada yang bisa membuktikannya.
+
+## Perjuangan Harian dan Klip Kertas Magenta
+
+Kembali ke mesin kopi. Agrapana menghela napas lagi. Ia harus kreatif. Ia mengeluarkan kartu nama Purnomo Sidik. Mungkin doodle kapibara itu punya nilai tersembunyi? Ia mencoba memasukkannya ke slot penerima BTB-BK. Mesin itu mengeluarkan suara dengungan protes yang lebih keras, lalu memuntahkan kartu itu kembali bersama semburan debu kecil.
+
+"Baiklah, Plan B," gumam Agrapana. Ia ingat pernah melihat tumpukan sampah di sudut lorong dekat toilet. Mungkin ada harta karun tersembunyi di sana? Dengan tekad seorang pemburu harta karun yang putus asa, ia menyelinap ke arah tumpukan itu.
+
+Di sana, di antara bungkus makanan kosong dan kertas bekas, ia menemukan sesuatu: sebuah klip kertas. Bukan sembarang klip kertas. Warnanya magenta pudar yang aneh, sedikit berkarat di salah satu ujungnya, dan bentuknya agak bengkok, seolah pernah digunakan untuk tujuan yang tidak semestinya, seperti membersihkan sela-sela keyboard atau, mungkin, sebagai tusuk gigi darurat. Agrapana pernah menemukan benda serupa di dasar laci mejanya beberapa bulan lalu saat bersih-bersih, dan hampir membuangnya kalau saja tidak terdistraksi oleh panggilan telepon dari agen asuransi yang gigih. Ia menyimpan klip kertas magenta pudar itu di tempat pensilnya, terlupakan begitu saja. Klip kertas yang ini tampak identik.
+
+"Hmm," pikirnya. "Mungkin ini bisa jadi tambahan?" Ia mengambil klip kertas itu, membersihkannya sedikit di celananya, dan kembali ke mesin kopi.
+
+Ia memasukkan dua gulung benang jahitnya, kancing bintang laut (mesin itu ragu sejenak, lalu menerimanya sebagai pengganti gabus botol anggur dengan nilai depresiasi 15%), dan kemudian, dengan sedikit harapan, ia memasukkan klip kertas magenta pudar itu.
+
+Mesin itu terdiam. Layarnya yang berkedip-kedip padam sejenak, lalu menyala kembali dengan warna hijau terang. Terdengar suara klik yang memuaskan, diikuti dengan suara gemericik air panas dan aroma kopi instan yang samar.
+
+"Berhasil!" seru Agrapana pelan, tidak percaya. Secangkir kopi kertas keluar dari dispenser. Ia meraihnya dengan penuh kemenangan. Entah bagaimana, klip kertas magenta pudar itu, ditambah barang-barang lainnya, setara dengan harga kopi hari ini. Aneh. Biasanya klip kertas biasa hampir tidak ada nilainya, kecuali mungkin yang terbuat dari emas murni atau pernah dimiliki oleh tokoh sejarah terkenal (dan bisa dibuktikan dengan sertifikat keaslian holografik dari BSKL).
+
+## Kepanikan di Pasar dan Terungkapnya Kebenaran
+
+Beberapa hari kemudian, Metropoliskusut dilanda kepanikan ekonomi yang belum pernah terjadi sebelumnya. Dimulai dengan rumor di forum daring para kolektor BTB-BK. Seseorang mengklaim bahwa sistem komputerisasi baru yang diam-diam dipasang oleh BSKL Pusat untuk "menstabilkan" nilai tukar (sebuah upaya birokrasi yang ceroboh dan kurang diuji) secara tidak sengaja hanya mengenali satu jenis BTB-BK sebagai "standar emas" baru.
+
+Rumor menyebar lebih cepat dari wabah flu di taman kanak-kanak. Nilai tutup botol anjlok. Harga debu keyboard edisi terbatas jatuh bebas. Karet gelang bekas pakai menjadi tidak lebih berharga dari udara (yang, ironisnya, beberapa orang mencoba mengemas dan menjualnya sebagai "Udara Vintage Era Pra-BTB-BK", tetapi gagal). Orang-orang panik. Mereka yang telah menimbun berton-ton bungkus permen kosong kini meratapi nasib mereka. Pasar BTB-BK di pusat kota berubah menjadi lautan manusia yang saling melempar barang tak berguna dengan marah dan putus asa.
+
+Di tengah kekacauan itu, Profesor Algernon Piffle mengadakan konferensi pers darurat di depan papan tulis yang penuh dengan rumus-rumus yang tampak lebih rumit dari sirkuit otak seekor cumi-cumi. "Saya sudah memprediksi ini!" serunya dengan napas terengah-engah, menunjuk sebuah diagram alir yang melibatkan gambar seekor kucing, simbol astrologi Pisces, dan persamaan diferensial parsial. "Fluktuasi kuantum dalam kesadaran kolektif, diperparah oleh siklus bintik matahari dan korelasi tak terduga antara harga staples bekas dan pola migrasi burung camar! Semuanya ada di sini!" Tidak ada yang mengerti apa yang ia bicarakan, tapi beberapa wartawan tetap mencatatnya dengan tekun.
+
+Sementara itu, Wulan Sutopo terlihat pucat pasi di balkon apartemen mewahnya, memandangi gudang-gudangnya yang kini berisi tumpukan sampah tak bernilai. Kekayaannya lenyap dalam semalam. Satu-satunya penghiburan kecil adalah kabar bahwa Bambang 'Si Bengkok' Sudrajat, seorang pemalsu BTB-BK yang terkenal licin, akhirnya tertangkap. Ia mencoba membanjiri pasar dengan klip kertas palsu, tetapi melakukan kesalahan fatal: warna magentanya terlalu cerah. Sistem komputerisasi BSKL yang super spesifik menolak semuanya.
+
+Dan apa standar emas baru itu? Barang tak berguna tunggal yang diakui oleh sistem ceroboh itu?
+
+Ya, Anda bisa menebaknya: Klip kertas bengkok berwarna magenta pudar yang sangat spesifik.
+
+Agrapana Wiguna mendengar berita itu di radio kantor sambil menyeruput kopi paginya (yang hari ini harganya hanya sepersepuluh klip kertas magenta pudar). Ia tersedak. Ia teringat klip kertas yang ia temukan di laci mejanya beberapa bulan lalu. Dengan tangan gemetar, ia membuka tempat pensilnya. Di sana, di antara pensil tumpul dan penghapus yang kotor, tergeletak harta karun itu. Satu klip kertas magenta pudar, sedikit berkarat, agak bengkok. Klip kertas yang sama yang ia temukan di tumpukan sampah beberapa hari lalu hanyalah kembarannya yang kurang beruntung.
+
+## Era Baru (Lagi)
+
+Agrapana menjadi kaya mendadak. Tidak sekaya Wulan Sutopo di masa jayanya, tapi cukup untuk hidup nyaman selama beberapa dekade, atau setidaknya sampai sistem moneter berubah lagi. Dengan kekayaan barunya, ia melakukan hal pertama yang terpikir oleh orang waras (dalam konteks dunia yang tidak waras): ia membeli pabrik tua yang dulu memproduksi klip kertas magenta pudar itu. Lalu, dalam tindakan katarsis pribadi, ia menutup pabrik itu selamanya. Ia tidak tahan melihat klip kertas lagi.
+
+Pemerintah Metropoliskusut, malu dengan kegagalan sistem komputerisasi BTB-BK, segera mengumumkan sistem moneter baru yang "lebih stabil dan manusiawi". Mulai minggu depan, nilai tukar akan didasarkan pada jumlah rata-rata kedipan mata per kapita per jam, diukur oleh sensor optik yang akan dipasang di seluruh kota (dan tentu saja, rentan terhadap peretasan dan manipulasi oleh orang-orang yang bisa menahan kedipan mata untuk waktu yang lama).
+
+Kekacauan baru pun dimulai. Profesor Algernon Piffle dengan antusias membuang semua penelitian BTB-BK-nya dan mulai merumuskan "Teori Besar Kedipan Mata dan Nilai Intrinsik Sikat Gigi Bekas". Wulan Sutopo, setelah pulih dari keterkejutannya, mengubah gudang-gudangnya menjadi "Museum Nasional Barang Tak Berguna Era BTB-BK", yang secara mengejutkan menarik banyak pengunjung bernostalgia.
+
+Dan Agrapana? Ia memutuskan untuk pensiun dini, pindah ke desa terpencil di mana satu-satunya mata uang yang berlaku adalah barter ayam dan hasil kebun. Ia bersumpah tidak akan pernah lagi menganggap remeh sepotong sampah acak yang mungkin ia temukan di dasar laci. Di dunia yang absurd, ketidakbergunaan bisa menjadi aset terbesar. Atau setidaknya, itulah yang ia katakan pada dirinya sendiri sambil dengan hati-hati menyimpan sebuah tutup pena tanpa tinta yang retak di sakunya. Siapa tahu?
+
+---
+
+**Illustration:** "An absurdly chaotic marketplace scene in a strange city called Metropoliskusut. People are frantically throwing random useless items at each other (like bottle caps, used rubber bands, single socks, dusty keyboard keys). In the center, a small, bewildered man named Agrapana Wiguna is clutching a single, faded magenta paperclip, looking stunned as if he just won the lottery, while around him the economic chaos unfolds. In the background, a dishevelled professor (Algernon Piffle) excitedly points at a complex, nonsensical diagram on a whiteboard featuring a cat and astrological symbols. The overall style is whimsical, slightly grimy, and comedic, reminiscent of Terry Gilliam's animations mixed with urban clutter."

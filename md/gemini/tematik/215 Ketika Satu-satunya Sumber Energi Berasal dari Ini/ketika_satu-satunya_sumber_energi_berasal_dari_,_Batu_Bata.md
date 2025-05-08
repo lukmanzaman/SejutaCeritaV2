@@ -1,0 +1,67 @@
+# Saga Keramik Kinetik Distrik Dua Belas
+
+## Dentuman Pagi dan Aroma Tanah Liat Hangat
+
+Kromo Wiguno memulai harinya seperti kebanyakan warga Distrik Dua Belas lainnya: dengan sebuah palu karet berbobot presisi dan seonggok batu bata merah kualitas standar pabrikan lokal, PT Bata Jaya Sentosa (Anak Perusahaan dari Konglomerat Semen & Sekutunya). Pukulan pertama pada bata, yang diletakkan hati-hati di atas tungku keramik berlogo "EnergiBata 3000", menghasilkan dentuman yang memuaskan dan gelombang energi hangat yang cukup untuk mendidihkan sepanci air untuk kopi paginya. Pukulan kedua, sedikit lebih keras, menyalakan lampu neon panjang di langit-langit dapur yang berdengung pelan, memancarkan cahaya kekuningan yang mengingatkan pada matahari terbit di atas tumpukan genteng.
+
+Ini adalah ritual pagi yang sakral, sebuah simfoni perkusi domestik yang menandai dimulainya hari di dunia di mana satu-satunya sumber energi yang dikenal, dipahami, dan (yang terpenting) disetujui oleh Biro Standarisasi Energi Keramik (BSEK) berasal dari pelepasan terkontrol energi kinetik yang tersimpan dalam struktur molekuler batu bata. Tentu saja, ada rumor liar tentang energi alternatif – bisik-bisik tentang potensi tersembunyi dalam batako, desas-desus gila tentang kekuatan laten genteng bekas, bahkan teori konspirasi yang melibatkan energi statis dari karpet wol – tetapi semua itu dianggap omong kosong oleh orang-orang waras seperti Kromo. Batu bata adalah jawabannya. Selalu batu bata.
+
+Kromo menyesap kopinya, rasa pahitnya beradu dengan aroma samar tanah liat hangat yang menguar dari tungku. Ia melirik tumpukan batu bata di sudut dapurnya. Persediaannya menipis. Pembelian terakhirnya terasa sedikit… aneh. Warnanya sedikit lebih pucat, dan ketika diketuk dengan buku jari (sebuah tes kualitas informal yang diwarisinya dari almarhum ayahnya, seorang pemukul bata profesional), bunyinya tidak segaring biasanya. Seperti ada sedikit nada sumbang, kalau batu bata bisa dianggap memiliki nada. Kromo mengabaikannya. Mungkin hanya variasi produksi. PT Bata Jaya Sentosa biasanya dapat diandalkan, meskipun layanan pelanggannya terkenal lambat dan formulir keluhannya memerlukan tiga jenis materai berbeda dan sidik jari dari dua saksi yang tidak memiliki hubungan darah.
+
+Di luar jendela, Kromo bisa mendengar dentuman ritmis dari rumah-rumah tetangga. Sinkronisasi yang tidak disengaja dari para pemukul bata pagi menciptakan semacam musik perkotaan yang aneh. Kecuali rumah Ibu Juminten di seberang jalan. Dentumannya selalu terdengar sedikit lebih panik, seolah-olah dia sedang mencoba memeras setiap joule terakhir dari bata paginya. Kromo menduga Ibu Juminten mungkin menggunakan teknik pukulan ganda yang dilarang oleh peraturan BSEK pasal 17 ayat 3b tentang "Efisiensi vs. Integritas Struktural Bata".
+
+"Pagi, Pak Kromo!" Suara melengking Ibu Juminten memecah lamunan Kromo. Wanita itu berdiri di pagar pembatas, tangannya bertolak pinggang, wajahnya masam seperti cuka kedaluwarsa. "Sudah dengar berita? Harga bata naik lagi! Katanya ada kelangkaan pasokan dari tambang!"
+
+Kromo menghela napas. Ini dia. Isu kelangkaan bata selalu muncul setiap beberapa bulan, biasanya diikuti oleh kenaikan harga yang tidak masuk akal dan pidato panjang lebar dari Profesor Agam Mulyono, Ph.B., Kepala BSEK, tentang pentingnya konservasi energi keramik dan bahaya pasar gelap bata impor ilegal (yang menurut rumor, terbuat dari adonan kue yang dikeraskan).
+
+## Eksperimen Ganjil dan Efek Samping Tak Terduga
+
+Rasa penasaran mengalahkan keengganan Kromo untuk menyimpang dari rutinitas. Siang itu, setelah menghabiskan tiga bata untuk menyetrika kemejanya (setrika uap bertenaga bata adalah kemewahan kecil yang dia banggakan), dia memutuskan untuk mencoba salah satu bata 'pucat' dari kiriman terakhir. Dia meletakkannya di tungku cadangan di garasi, sebuah model lama "BataGlow 500" yang biasanya hanya digunakan untuk menghangatkan kaleng cat saat musim hujan.
+
+Dia mengambil palu karet standarnya. Pukulan pertama. Tidak ada dentuman memuaskan. Hanya bunyi 'plok' yang teredam, seperti memukul sebongkah keju tua. Tapi anehnya, lampu indikator energi di BataGlow 500 langsung melonjak ke level maksimum, berkedip-kedip liar. Garasi mendadak terasa sangat hangat, hampir tropis. Kromo, yang hanya berharap mendapatkan sedikit energi untuk menyalakan radio tuanya, merasa sedikit khawatir.
+
+Dia mencoba memukul lagi, lebih pelan. Kali ini, terdengar suara mendesis pelan, dan percikan api kecil berwarna biru kehijauan melompat dari permukaan bata. Radionya, yang belum disentuh, tiba-tiba menyala sendiri, menyiarkan lagu keroncong lawas dengan volume penuh sebelum mati lagi dengan bunyi 'pop' yang menyedihkan.
+
+"Menarik," gumam Kromo pada dirinya sendiri, meskipun kata yang lebih tepat mungkin adalah 'mengkhawatirkan'. Dia memutuskan untuk meninggalkan bata aneh itu di tungku, mungkin energinya akan stabil dengan sendirinya. Sebuah keputusan yang, dalam retrospeksi, setara dengan meninggalkan seekor badger pemarah di toko porselen dengan harapan dia akan merapikan pajangan.
+
+Sementara itu, narasi resmi tentang kelangkaan bata semakin kencang. Profesor Agam Mulyono muncul di televisi lokal (yang tentu saja, ditenagai oleh generator bata komunal raksasa di pusat kota), wajahnya serius, latar belakangnya tumpukan bata standar yang tertata rapi. "Warga yang terhormat," katanya dengan nada datar yang dipelajari, "Situasi pasokan keramik energetik kita memang sedang mengalami tekanan. Ini adalah saatnya bagi kita semua untuk mengencangkan ikat pinggang… secara metaforis, tentu saja, dan menghemat penggunaan bata kita. Ingat, setiap pukulan berarti!" Dia kemudian mengumumkan serangkaian peraturan baru yang membingungkan, termasuk larangan menggunakan bata untuk tujuan 'rekreasi' (seperti memanaskan kolam renang tiup) dan pengenalan 'Jam Hemat Bata' antara pukul 2 hingga 4 sore, di mana semua aktivitas non-esensial berbasis bata harus dihentikan.
+
+Narator cerita ini, yang kebetulan memiliki akses terbatas ke catatan internal BSEK (jangan tanya bagaimana), dapat memberi tahu Anda bahwa 'kelangkaan' ini sedikit lebih rumit dari yang terlihat. Ada sesuatu yang disembunyikan, seperti remah roti di bawah karpet, atau dalam kasus ini, seperti motif tersembunyi di balik tumpukan formulir birokrasi. Tapi perhatian semua orang terfokus pada potensi kehabisan energi, bayangan mengerikan rumah-rumah yang dingin dan gelap, dan prospek harus makan sereal tanpa susu hangat.
+
+Di tengah kepanikan yang meningkat, Kromo mulai memperhatikan efek samping yang lebih aneh dari bata eksperimentalnya di garasi. Roti panggang yang dia buat pagi itu menggunakan energi sisa dari tungku garasi (dia terlalu malas mengambil bata baru) melayang sekitar dua sentimeter di atas piring selama beberapa detik sebelum jatuh kembali. Kucingnya, Si Belang, yang suka tidur di dekat garasi, bulunya mulai berpendar hijau redup di malam hari. Dan yang paling mengganggu, gagang pintu logam di seluruh rumahnya sekarang memberikan sengatan statis kecil setiap kali disentuh. Ibu Juminten, tentu saja, adalah orang pertama yang mengeluh, mengklaim sengatan statis dari pagar pembatas telah mengeriting rambutnya secara permanen.
+
+Di sudut lain kota, Dr. Pardi, seorang ilmuwan eksentrik yang dipecat dari BSEK karena teorinya yang dianggap sesat tentang 'potensi voltaik genteng terakota', terlihat semakin sering berkeliaran di sekitar tempat pembuangan bahan bangunan, mengumpulkan genteng-genteng pecah dengan kilatan manik di matanya. Dia bergumam tentang 'resonansi harmonik atap' dan 'konduktivitas glasir'. Kebanyakan orang mengabaikannya sebagai orang aneh yang tidak berbahaya.
+
+## Konfrontasi di Menara Bata dan Hujan Debu Berkilauan
+
+Situasi memuncak ketika Kromo menerima surat panggilan resmi dari BSEK, dicetak di atas kertas tebal berwarna terakota dengan stempel timbul logo palu dan bata. Dia dituduh melakukan 'Pelepasan Energi Keramik Tidak Sah yang Menyebabkan Anomali Elektromagnetik Lokal', sebuah pelanggaran yang hukumannya bisa berupa denda besar atau, lebih buruk lagi, pencabutan sementara Lisensi Pemukulan Bata Domestiknya.
+
+Dengan gugup, Kromo mendatangi Menara Bata BSEK, sebuah bangunan monolitik yang (ironisnya) tampak selalu kekurangan cahaya dan terasa dingin, meskipun seharusnya menjadi pusat energi kota. Kantor Profesor Agam Mulyono berada di lantai paling atas, sebuah ruangan luas yang didominasi oleh meja mahoni besar dan rak-rak berisi contoh-contoh batu bata dari berbagai era, masing-masing diberi label dengan cermat.
+
+"Ah, Tuan Wiguno," sapa Profesor Agam tanpa menoleh dari grafik rumit di layar komputernya. Grafik itu tampaknya menunjukkan penurunan tajam dalam 'Indeks Kepuasan Bata Publik'. "Kami mendeteksi lonjakan energi yang tidak biasa dari properti Anda. Bisa jelaskan?"
+
+Sebelum Kromo bisa merangkai kalimat pembelaan yang koheren, pintu kantor terbuka dan Ibu Juminten masuk tanpa diundang, diikuti oleh beberapa warga lain yang tampak kesal. "Profesor! Anda harus melakukan sesuatu tentang kelangkaan ini! Dan tentang sengatan listrik aneh di lingkungan kami!" seru Ibu Juminten.
+
+Profesor Agam menghela napas, tampak terganggu. "Kesabaran, Ibu-ibu, Bapak-bapak. Seperti yang sudah saya katakan, ini adalah masalah pasokan sementara. Tapi jangan khawatir, BSEK punya solusi!" Dia menekan tombol di mejanya, dan sebuah panel di dinding bergeser, memperlihatkan satu batu bata yang tampak sangat biasa, kecuali warnanya yang sedikit lebih cerah dan permukaannya yang berkilauan halus. "Memperkenalkan… BataMax! Generasi baru energi keramik! Lebih efisien, lebih tahan lama, dan segera tersedia dengan harga perkenalan yang… kompetitif."
+
+Kromo menyipitkan mata. Bata itu terlihat sangat mirip dengan bata 'pucat' miliknya. "Tunggu sebentar," kata Kromo, keberaniannya tiba-tiba muncul. "Bata itu… apakah itu berasal dari kiriman PT Bata Jaya Sentosa baru-baru ini?"
+
+Wajah Profesor Agam sedikit menegang. "Itu… detail teknis, Tuan Wiguno. Yang penting adalah solusi yang kami tawarkan."
+
+Saat itulah Dr. Pardi menerobos masuk, membawa sebuah genteng besar yang terhubung ke voltmeter dengan kabel-kabel berantakan. "Saya menemukannya!" seru Dr. Pardi. "Energi anomali ini bukan dari bata! Ini resonansi dari frekuensi atap yang tidak stabil! Teori saya benar!"
+
+Di tengah kekacauan itu, telepon di meja Profesor Agam berdering. Asistennya menjawab dengan gugup. "Profesor… ada laporan… sesuatu yang aneh terjadi di garasi Tuan Wiguno…"
+
+Di garasi Kromo, bata pucat di tungku BataGlow 500 mulai bergetar hebat. Suara mendesisnya semakin keras, dan percikan biru kehijauan menari-nari semakin liar. Lampu garasi berkedip-kedip seperti lampu strobo. Si Belang, yang kebetulan lewat, mengeong kaget saat bulunya bersinar terang seperti lampu neon hijau, lalu lari tunggang langgang.
+
+Kembali di kantor Profesor Agam, saat perdebatan sengit antara Profesor, Ibu Juminten, dan Dr. Pardi mencapai puncaknya, terdengar ledakan teredam dari kejauhan, diikuti oleh getaran ringan yang mengguncang Menara Bata. Semua orang terdiam.
+
+Beberapa saat kemudian, laporan mulai masuk. Tidak ada kerusakan besar. Tidak ada kebakaran. Hanya… hujan. Hujan debu bata halus berwarna biru kehijauan yang berkilauan turun di seluruh Distrik Dua Belas. Anehnya, debu itu terasa hangat saat disentuh, dan selama sekitar satu jam, semua perangkat bertenaga bata di distrik itu berfungsi dengan efisiensi luar biasa. Lampu-lampu bersinar lebih terang, pemanas air mendidih dalam hitungan detik, dan menurut beberapa laporan yang belum dikonfirmasi, beberapa orang tiba-tiba mendapati diri mereka hanya bisa berbicara dengan kalimat terbalik.
+
+Di tengah kebingungan pasca-ledakan-debu, terungkap bahwa 'BataMax' Profesor Agam sebenarnya hanyalah bata standar yang dicat ulang dan diberi sedikit lapisan pernis berkilau. 'Kelangkaan' itu adalah taktik pemasaran yang direkayasa untuk menciptakan permintaan. Profesor Agam mencoba menyalahkan semuanya pada 'elemen subversif penyebar energi alternatif', menunjuk ke arah Dr. Pardi, yang terlalu sibuk memeriksa debu berkilauan di jendela untuk memperhatikan.
+
+Kromo Wiguno, sang pemicu tak sengaja dari kekacauan keramik ini, hanya ingin pulang. Dia tidak peduli lagi tentang BataMax, teori genteng, atau bahkan sengatan statis. Dia hanya berharap debu aneh itu tidak merusak campuran mortar barunya yang sedang dia siapkan untuk memperbaiki tembok belakang rumahnya. Bagaimanapun, dalam dunia yang energinya berasal dari memukul benda padat dengan palu, prioritas harus tetap lurus. Dan bagi Kromo, prioritas utama adalah pondasi yang kokoh dan mortar yang tercampur sempurna. Narator ini, bagaimanapun, curiga bahwa bata 'pucat' itu (yang ternyata produk eksperimental gagal dari divisi R&D PT Bata Jaya Sentosa yang secara tidak sengaja tercampur dengan kiriman reguler) mungkin telah membuka pintu ke era energi baru yang jauh lebih aneh. Tapi itu cerita untuk hari lain, mungkin setelah debunya mengendap.
+
+---
+
+**Illustration:** "A middle-aged man in a slightly messy kitchen, looking utterly bewildered as a slice of toast floats horizontally a few inches above a plate. Next to him, a dimly glowing green cat watches with wide eyes. In the background, a ceramic furnace labeled 'EnergiBata 3000' emits a faint terracotta-colored glow. The style should be whimsical, slightly retro-futuristic, and capture a sense of everyday absurdity, reminiscent of quirky science fiction illustrations."

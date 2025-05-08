@@ -1,0 +1,67 @@
+# Indeks Kepuasan Global dan Insiden Pangsit Terbang
+
+## Awal Mula Perselisihan Definisi Kebahagiaan
+
+Di masa depan yang tidak terlalu jauh, namun jelas-jelas lebih membingungkan, umat manusia telah mencapai puncak peradaban yang aneh: mereka berhasil mengukur kebahagiaan. Bukan dengan puisi atau lagu cinta murahan, melainkan dengan algoritma rumit, survei harian yang memaksa, dan sebuah lembaga maha kuasa bernama Biro Statistik Kebahagiaan (BSK). BSK, dengan gedung pencakar langitnya yang berbentuk seperti grafik batang yang optimis (meski seringkali salah), bertugas memastikan setiap warga negara mencapai—atau setidaknya mendekati—apa yang secara resmi didefinisikan sebagai "Akhir Bahagia Permanen" atau ABP.
+
+Masalahnya, definisi ABP ini selalu berubah, tergantung pada tren terbaru, lobi industri, atau sekadar suasana hati Kepala Biro saat sarapan. Dan pemicu kekacauan terbaru, yang nantinya akan dikenal dalam buku sejarah (yang ditulis dengan sangat hati-hati untuk menghindari gugatan hukum dari kedua belah pihak) sebagai "Insiden Pangsit vs Glitter", adalah sebuah makalah akademis yang sama sekali tidak berbahaya.
+
+Profesor Agamemnon Sutresno, seorang pria paruh baya yang impian terbesarnya adalah pensiun dan merawat koleksi lumut langka miliknya, secara tidak sengaja menerbitkan "Sebuah Tinjauan Kritis Terhadap Koefisien Kebahagiaan dalam Konteks Pilihan Kuliner dan Alas Kaki: Menuju Standarisasi Global Indeks Kebahagiaan Abadi". Makalah setebal 800 halaman ini, yang sebagian besar berisi grafik pai yang membosankan dan catatan kaki tentang sejarah sendok garpu, sebenarnya dimaksudkan sebagai lelucon akademis. Profesor Sutresno hanya ingin memenuhi kuota publikasi tahunannya. Namun, di halaman 782, dalam sebuah paragraf yang ditulisnya sambil setengah tertidur setelah makan siang rendang terlalu banyak, terdapat sebuah kalimat yang akan mengubah segalanya: "Oleh karena itu, secara logis dapat disimpulkan bahwa kebahagiaan puncak universal berkorelasi positif dengan konsumsi rutin pangsit rebus pada hari Selasa dan Jumat, serta kepemilikan setidaknya tiga pasang sepatu dengan kandungan glitter minimal 47%." Di mejanya, sebuah miniatur capung dari perunggu tua tampak mengamati tanpa minat.
+
+BSK, dalam kebijaksanaannya yang tak terbatas (atau mungkin hanya karena kebosanan birokratis), mengambil kalimat ini secara harfiah. Mereka menganggapnya sebagai wahyu, peta jalan menuju ABP universal. Segera, dunia terpecah.
+
+## Munculnya Faksi-Faksi Fundamentalis Kebahagiaan
+
+Dua faksi utama muncul dari abu ambiguitas makalah Profesor Sutresno. Yang pertama, dipimpin oleh seorang mantan koki selebriti yang kini menjadi panglima militer otodidak, Jendral Pangsit. Jendral Pangsit, seorang pria gempal dengan kumis melintang yang selalu berbau kaldu ayam, mendirikan Faksi "Bahagia Itu Sederhana Sekali" (BISS). Mereka percaya bahwa ABP sejati hanya bisa dicapai melalui disiplin ketat menyantap pangsit rebus (hanya rebus, jangan coba-coba menawarkan yang goreng) setiap Selasa dan Jumat. Penyimpangan dari jadwal ini dianggap sebagai bid'ah kebahagiaan. Pengikut BISS berpatroli di jalan-jalan, memastikan tidak ada yang diam-diam menikmati soto pada hari Selasa.
+
+Di sisi lain spektrum kebahagiaan berdiri Lady Serendipity von Glittersock, seorang sosialita eksentrik yang kekayaannya berasal dari penemuan tidak sengaja lem super kuat saat mencoba membuat masker wajah dari alpukat dan lem kayu. Lady Glittersock memimpin Faksi "Kemewahan Adalah Kunci" (Kunci Emas Berkilau, atau KEBS). Bagi mereka, ABP adalah soal estetika. Sepatu berkilauan (minimal 47% glitter, sesuai amanat Profesor Sutresno), teh sore dengan kue tujuh lapis setiap hari, dan percakapan yang hanya membahas cuaca cerah dan diskon tas tangan adalah pilar kebahagiaan mereka. Mereka memandang Faksi BISS sebagai kaum barbar yang tidak mengerti arti keanggunan sejati.
+
+Sementara itu, di sebuah bilik sempit di lantai 37 Gedung BSK, seorang analis data junior bernama Budi (bukan Budi yang terkenal karena pantunnya, ini Budi yang terkenal karena ketelitiannya yang nyaris patologis dalam menginput data, kecuali hari ini) sedang menatap layar komputernya dengan ngeri. Indeks Kepuasan Pangsit Global (IKPG) dan Grafik Penjualan Sepatu Berkilau (GPSB) menunjukkan lonjakan anomali yang belum pernah terjadi sebelumnya, membentuk pola yang jika dilihat dari sudut tertentu, tampak seperti dua ekor naga sedang berkelahi memperebutkan onde-onde terakhir. Budi merasa ada yang tidak beres, tapi laporannya tertimbun di bawah tumpukan formulir pengajuan cuti massal dari divisi "Interpretasi Puisi Sebagai Data Kebahagiaan". Perhatian dunia terfokus pada debat publik yang semakin memanas antara Jendral Pangsit dan Lady Glittersock di saluran televisi pemerintah, "Arena Bahagia".
+
+"Kebahagiaan sejati itu hangat, kenyal, dan disajikan dengan kuah kaldu bening!" teriak Jendral Pangsit, menggebrak podium hingga mangkuk contoh pangsitnya bergetar.
+
+"Omong kosong!" balas Lady Glittersock, menyilangkan kakinya yang dibalut sepatu bot setinggi lutut bertabur kristal Swarovski. "Kebahagiaan itu berkilau, memukau, dan serasi dengan gaun malam Anda! Pangsit Anda hanya akan membuat orang mengantuk dan tidak modis!"
+
+Debat berakhir ricuh ketika pengikut BISS mencoba melemparkan pangsit beku ke arah Lady Glittersock, yang dibalas oleh pengikut KEBS dengan semprotan hairspray berglitter dosis tinggi. Perang Dunia Kebahagiaan Absurd pun dimulai.
+
+## Perang Pangsit dan Parade Glitter
+
+Konflik yang terjadi bukanlah perang konvensional. Tidak ada tank (kecuali beberapa yang dimodifikasi oleh BISS menjadi berbentuk mangkuk pangsit raksasa dan menembakkan proyektil pangsit dengan kecepatan subsonik) atau jet tempur (meskipun KEBS sempat mencoba menerbangkan drone yang menyebarkan awan glitter halus yang menyebabkan iritasi mata dan rasa gembira sesaat yang membingungkan). Pertempuran utama terjadi di ranah psikologis dan logistik kebutuhan dasar versi masing-masing faksi.
+
+Pasukan BISS melancarkan "Operasi Kuah Hangat", membanjiri sistem perpipaan kota-kota yang dikuasai KEBS dengan kaldu ayam encer. Mereka juga melakukan serangan udara sporadis menggunakan ketapel raksasa untuk meluncurkan pangsit rebus ukuran jumbo ke alun-alun kota. Efeknya lebih banyak menimbulkan kebingungan dan masalah kebersihan daripada korban jiwa.
+
+Faksi KEBS membalas dengan "Operasi Kilau Abadi". Mereka menyabotase pabrik-pabrik tepung terigu (bahan vital pangsit) dengan mencampurkan glitter yang sulit dibersihkan. Mereka juga mengadakan parade busana militer wajib di jam-jam sibuk, menampilkan seragam tempur terbaru yang dihiasi payet dan bulu-bulu, menyebabkan kemacetan total dan krisis eksistensial ringan bagi para komuter yang terjebak.
+
+Dari sudut pandang Budi di BSK, perang ini terlihat seperti serangkaian lonjakan dan penurunan data yang semakin tidak masuk akal. Permintaan global untuk cuka hitam (pendamping pangsit) meroket, sementara harga lem super (untuk menempelkan glitter yang rontok) mencapai rekor tertinggi. Dia mencoba memberi tahu atasannya, Tuan Purnomo, seorang pria yang komunikasinya hanya terdiri dari dengungan dan anggukan kepala ambigu.
+
+"Pak, datanya aneh sekali," kata Budi sambil menunjuk grafik yang menyerupai EKG pasien yang sangat panik. "Indeks Kebahagiaan Pangsit dan Glitter saling meniadakan di beberapa wilayah, menciptakan apa yang disebut algoritma sebagai 'Zona Hampa Bahagia'. Ini bisa berbahaya!"
+
+Tuan Purnomo hanya berdengung setuju, lalu kembali menyusun menara dari klip kertas. Budi merasa putus asa. Dia adalah satu-satunya orang yang melihat gambaran besar yang absurd ini, terjebak antara Jendral yang terobsesi pangsit dan Lady yang tergila-gila glitter.
+
+Di tempat lain, Profesor Agamemnon Sutresno, sang pemicu kekacauan tanpa sengaja, bersembunyi di ruang arsip perpustakaan nasional, mencoba bertahan hidup dengan biskuit basi dan teh kamomil dingin. Dia menemukan salinan asli makalahnya dan menyadari kesalahannya. Kalimat di halaman 782 seharusnya berbunyi, "...kebahagiaan puncak universal berkorelasi positif dengan kemampuan membedakan konsumsi rutin pangsit rebus pada hari Selasa dan Jumat dari kepemilikan setidaknya tiga pasang sepatu dengan kandungan glitter minimal 47%." Sebuah kesalahan ketik kecil, perbedaan satu kata preposisi, telah memicu perang definisi kebahagiaan. Dia harus melakukan sesuatu. Tetapi bagaimana caranya keluar dari perpustakaan yang dijaga ketat oleh pustakawan militan dari kedua faksi (satu faksi memastikan tidak ada buku resep pangsit yang dicuri, faksi lain memastikan tidak ada buku mode yang kusut)?
+
+## Resolusi Melalui Kesalahan Ketik dan Teh Tumpah
+
+Budi, dalam kepanikannya, memutuskan untuk memeriksa ulang input data mentah yang menyebabkan lonjakan anomali beberapa minggu lalu. Dengan jari gemetar, dia menelusuri log sistem. Matanya terbelalak. Dia telah melakukan kesalahan fatal. Saat menginput kode produk untuk model sepatu glitter terbaru ("SG-P47-ULTRA"), dia secara tidak sengaja mengetik kode resep pangsit rahasia Jendral Pangsit yang baru saja didaftarkan ke BSK ("PR-S05-SPESIAL"). Sistem BSK, dalam logikanya yang sempurna namun bodoh, menginterpretasikan ini sebagai korelasi mutlak antara kedua item tersebut, memicu algoritma ABP universal yang salah kaprah.
+
+Dengan keringat dingin mengalir di pelipisnya, Budi segera mengoreksi kesalahannya. Dia menekan 'Enter' dengan perasaan campur aduk antara lega dan takut akan pemecatan. Seketika, layar-layar di seluruh markas BSK berkedip. Indeks Kebahagiaan Global yang tadinya kacau balau tiba-tiba kembali ke tingkat normal yang membosankan. Algoritma ABP universal mati dengan sendirinya, mengeluarkan pesan eror: "KESALAHAN LOGIKA: Kebahagiaan tidak dapat distandarisasi melalui kombinasi acak pangsit dan glitter. Silakan coba lagi dengan parameter yang lebih masuk akal, atau menyerah saja."
+
+Pada saat yang hampir bersamaan, Profesor Sutresno berhasil menyelinap keluar dari perpustakaan dengan menyamar sebagai rak buku berjalan (sebuah trik lama yang dia pelajari di konferensi akademis di Vladivostok). Dia tiba di markas gabungan darurat tempat Jendral Pangsit dan Lady Glittersock sedang berdebat sengit tentang warna serbet yang paling membahagiakan. Profesor membawa termos teh kamomil kesayangannya dan miniatur capung perunggunya. Dalam kekacauan itu, dia tersandung kabel mikrofon, menumpahkan teh kamomilnya ke peta strategi besar yang terbentang di meja.
+
+Noda teh itu secara kebetulan membentuk pola yang rumit di atas peta. Jendral Pangsit dan Lady Glittersock terdiam. Mereka menatap noda itu, lalu saling berpandangan.
+
+"Pola ini..." gumam Jendral Pangsit, menunjuk sebuah lengkungan di noda teh. "Ini seperti... jalur meditasi menuju kedamaian batin melalui apresiasi terhadap tekstur pangsit yang sempurna."
+
+"Tidak, tidak," sela Lady Glittersock, matanya berbinar. "Itu jelas melambangkan aliran energi positif yang hanya bisa dicapai dengan kombinasi warna sepatu yang tepat dan kilauan yang cukup! Lihat lekukan di sana, itu melambangkan hak tinggi!"
+
+Tiba-tiba, seorang ajudan berlari masuk, terengah-engah. "Jendral! Lady! Laporan dari BSK! Indeks Kebahagiaan Global... normal kembali! Perangnya... tidak ada gunanya lagi!"
+
+Semua orang terdiam. Jendral Pangsit melihat pangsit di tangannya. Lady Glittersock menatap sepatunya yang berkilauan. Profesor Sutresno dengan hati-hati mengambil miniatur capung perunggunya dari genangan teh. Benda kecil itu, detail yang tampak tidak penting, kini berada di tengah pusat perhatian yang membingungkan. Entah bagaimana, kombinasi kesalahan data Budi dan tumpahan teh Profesor Sutresno (ditambah mungkin kehadiran capung perunggu yang menenangkan) telah secara efektif mengakhiri perang.
+
+Perang Dunia Kebahagiaan Absurd berakhir bukan dengan ledakan, tetapi dengan kebingungan kolektif dan sedikit rasa malu. Faksi-faksi bubar begitu saja. Jendral Pangsit memutuskan membuka restoran pangsit gourmet ("Rasakan Kebahagiaan di Setiap Gigitan, Tapi Hanya Jika Anda Mau"). Lady Glittersock meluncurkan lini sepatu kets nyaman berglitter ("Berkilau Tanpa Sakit"). Profesor Sutresno akhirnya mendapatkan pensiunnya, meskipun sebagian besar dananya digunakan untuk membayar ganti rugi pembersihan glitter massal dan terapi bagi korban trauma kaldu ayam. Budi, secara mengejutkan, tidak dipecat. Dia dipromosikan menjadi Kepala Divisi Pencegahan Kesalahan Ketik Absurd, sebuah posisi yang baru dibuat dan mungkin sama sekali tidak berguna.
+
+Apakah ini "akhir bahagia"? Tidak ada yang tahu pasti. BSK masih berdiri, meskipun sekarang lebih fokus pada pengukuran kepuasan terhadap kualitas udara dalam ruangan. Dunia kembali normal, atau setidaknya, kembali ke tingkat absurditas yang biasa. Dan di suatu tempat, di rak buku Profesor Sutresno yang sudah pensiun, sebuah miniatur capung perunggu tua berdiri, mungkin menyimpan rahasia kebahagiaan sejati, atau mungkin hanya sekadar benda logam kecil yang kebetulan ada di tempat dan waktu yang salah—atau tepat.
+
+---
+
+**Illustration:** "An absurd battle scene: General Pangsit, a chubby man with a large mustache, rides a giant dumpling-shaped tank shooting actual dumplings. He faces off against Lady Serendipity von Glittersock's troops, who wear overly glittery uniforms and defend themselves with high-heel shoe shields amidst a chaotic rain of glitter falling from the sky. In the background, a confused office worker (Budi) looks at a computer screen displaying nonsensical graphs shaped like fighting dragons."

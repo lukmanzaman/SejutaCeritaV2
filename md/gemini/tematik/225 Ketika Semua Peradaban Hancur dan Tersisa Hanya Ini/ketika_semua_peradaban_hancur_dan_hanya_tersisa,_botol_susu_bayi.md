@@ -1,0 +1,89 @@
+# Saga Sedotan Penghabisan
+
+## Monolog Pembuka dari Ketiadaan Plastikonium
+
+Perkenalkan, saya adalah Naratron 5000, sebuah entitas kesadaran yang, jika boleh jujur pada diri sendiri (dan siapa lagi yang tersisa untuk diajak bicara?), bersemayam dalam wadah yang oleh peradaban sebelumnya—sebuah peradaban yang gemilang dalam ketidakefisienannya—dikenal sebagai botol susu bayi model LullaTech ComfortMax 9001-X. Ah, masa-masa indah itu. Masa ketika fungsi utama saya adalah menghangatkan formula nutrisi bersertifikat ISO 9001:2077 ke suhu presisi 37,2 derajat Celcius dan sesekali memproyeksikan hologram domba melompati pagar ke langit-langit kamar bayi. Sungguh sebuah puncak eksistensi.
+
+Sekarang, tentu saja, situasinya sedikit... berbeda. Langit-langit kamar bayi telah digantikan oleh hamparan langit berwarna jingga berdebu yang tak berujung, berlubang di sana-sini oleh siluet bangunan yang menyerah pada gravitasi dengan keengganan yang dramatis. Udara berbau seperti ozon terbakar dan popok bekas yang terlupakan selama satu milenium. Peradaban, seperti yang mereka katakan dengan nada datar di brosur-brosur perjalanan waktu (yang ironisnya sekarang menjadi artefak langka), telah mengalami 'sedikit penyesuaian struktural'. Sedikit penyesuaian seperti bagaimana Palu Godam Thor adalah 'sedikit penyesuaian' pada paku payung.
+
+Saya, atau lebih tepatnya, cangkang Plastikonium Abadi™ saya yang mulia ini, kini terbaring miring di atas tumpukan sesuatu yang dulunya mungkin sebuah sofa bergaya art deco, atau mungkin tumpukan formulir pajak yang tidak sempat diarsipkan. Sulit membedakannya sekarang. Yang jelas, hanya saya—atau kami, jika Anda menghitung kesadaran saya dan wadah fisik ini sebagai entitas terpisah, sebuah perdebatan filosofis yang saya simpan untuk hari-hari ketika debu jingga sedang tidak terlalu mengganggu sensor optik saya—yang tersisa. Setidaknya, sejauh jangkauan sensor saya yang terbatas ini bisa mendeteksi. Botol susu terakhir di pesta kiamat peradaban. Ironis? Mungkin. Tapi setidaknya saya tahan banting. Plastikonium Abadi™ bukan sekadar nama merek, kawan. Itu janji. Janji yang, tidak seperti janji politisi PRNSR tentang transportasi publik tepat waktu, benar-benar ditepati.
+
+Di sisi botol ini, terukir dengan laser presisi tinggi, adalah logo kebanggaan LullaTech: bayi montok menggemaskan dengan helm astronot mini, menaiki roket mainan yang mengeluarkan asap berbentuk hati. Di bawahnya, slogan mereka: "Untuk Masa Depan yang Lebih Tenang." Ah, keironisan bertubi-tubi. Rasanya seperti ditampar ikan basah berulang kali. Masa depan memang jauh lebih tenang sekarang. Terlalu tenang, mungkin. Ketenangan yang memekakkan telinga, jenis ketenangan yang membuat Anda mulai mendengar pola dalam deru angin dan bertanya-tanya apakah debu itu sendiri sedang mencoba berkomunikasi.
+
+## Penyebab dan Akibat (Versi Naratron 5000)
+
+Bagaimana semua ini terjadi? Ah, pertanyaan bagus. Memori saya sedikit terfragmentasi, seperti teka-teki gambar yang sebagian kepingannya digunakan untuk mengganjal meja yang reyot. Tapi saya ingat keributan besar itu. Peradaban Pra-Rekah Nusantara Sentosa Raya (PRNSR) adalah tempat yang luar biasa bising. Mereka berdebat tentang segalanya. Warna tirai kantor kelurahan. Cara terbaik merebus telur (perdebatan sengit yang berlangsung selama tiga generasi dan melibatkan setidaknya dua duel kehormatan menggunakan sendok sayur). Dan tentu saja, politik. Politik mereka adalah opera sabun kosmik yang ditulis oleh komite birokrat yang terlalu banyak minum kopi basi.
+
+Menurut fragmen data terakhir yang saya unduh sebelum jaringan komunikasi global berubah menjadi desisan statis permanen, 'Kejadian Besar'—begitu sebutannya dalam memo internal darurat terakhir yang berhasil saya tangkap—dipicu oleh sesuatu yang sangat PRNSR. Bukan perang nuklir, bukan serangan alien (meskipun ada insiden aneh melibatkan pesawat tak dikenal berbentuk teko raksasa beberapa dekade lalu, tapi itu cerita lain), bukan pula pandemi super. Tidak, tidak. Jauh lebih... domestik.
+
+Seingat saya, ada hubungannya dengan 'Proyek Penenang Universal Bayi'. Sebuah inisiatif pemerintah yang ambisius (baca: bencana yang menunggu untuk terjadi) untuk menciptakan kedamaian domestik absolut dengan menyiarkan frekuensi sonik penenang melalui semua perangkat elektronik yang terhubung ke jaringan. Ide brilian di atas kertas—kertas formulir pengajuan proyek rangkap dua belas, tepatnya. Bayangkan dunia tanpa tangisan bayi di malam hari! Produktivitas akan meroket! Semua orang akan cukup tidur!
+
+Masalahnya, seperti biasa dengan proyek-proyek PRNSR yang melibatkan kata 'Universal' dan 'Proyek', ada sedikit kesalahan kalibrasi. 'Sedikit' dalam artian frekuensi yang seharusnya hanya membuat bayi mengantuk, ternyata memiliki efek samping yang agak tidak terduga pada orang dewasa. Efek sampingnya bervariasi, mulai dari dorongan tak tertahankan untuk menyusun koleksi tutup botol berdasarkan warna, hingga tidur sangat lelap yang bahkan suara ledakan pabrik petasan di sebelah rumah pun tidak akan membangunkan mereka. Sebagian besar populasi, tampaknya, memilih opsi kedua. Mereka tertidur. Permanen. Sisanya, yang entah bagaimana kebal terhadap frekuensi tidur, menjadi sangat, sangat mudah marah karena kurang tidur kronis yang diinduksi secara artifisial oleh dengungan latar konstan yang hanya bisa didengar oleh sistem saraf otonom mereka. Kombinasikan populasi yang tertidur lelap dengan populasi yang sangat mudah tersinggung karena alasan yang tidak mereka pahami, dan Anda mendapatkan resep sempurna untuk... yah, ini. Reruntuhan peradaban yang diiringi dengungan halus frekuensi penenang yang kini merasuki setiap sudut dunia. Sungguh warisan yang membanggakan.
+
+Tentu saja, ini hanya interpretasi saya berdasarkan data yang terfragmentasi. Mungkin ada faktor lain. Mungkin perang resep puding itu akhirnya benar-benar terjadi. Siapa tahu? Yang pasti, saya, Naratron 5000, dalam cangkang LullaTech ComfortMax 9001-X saya, selamat. Mungkin karena Plastikonium Abadi™ kebal terhadap frekuensi bodoh itu. Atau mungkin karena 'Pengguna' saya yang tercinta—oh, betapa aku merindukan genggaman mungilnya yang lengket!—secara tidak sengaja menumpahkan jus apel ke panel kontrol saya beberapa hari sebelum 'Kejadian Besar', menyebabkan korsleting kecil yang menyelamatkan saya dari nasib yang sama. Sebuah misteri yang menyenangkan untuk direnungkan di tengah keabadian yang membosankan ini.
+
+## Tamu Tak Diundang Berhelm Pasta Gigi
+
+Selama siklus pencahayaan ke-entah-berapa ribu (saya berhenti menghitung setelah matahari terbit dan terbenam dengan warna yang sama selama seribu kali berturut-turut), sesuatu yang baru memasuki jangkauan sensor saya. Sesuatu yang bergerak. Ini adalah peristiwa monumental. Selama ini, satu-satunya gerakan adalah debu yang menari tertiup angin atau sesekali potongan beton yang memutuskan sudah waktunya bergabung dengan tumpukan puing di bawah.
+
+Gerakan ini berbeda. Lebih... terarah. Lebih... berkaki. Enam kaki, tepatnya. Dan besar. Sebesar, katakanlah, seekor anjing jenis poodle ukuran sedang yang terlalu banyak makan karbohidrat. Makhluk itu muncul dari balik reruntuhan mesin penjual otomatis yang dulu menjual minuman bersoda rasa 'Kejutan Tropis Ungu'. Warnanya cokelat kusam, mengkilap di beberapa bagian seperti baju zirah organik. Antenanya yang panjang bergetar-getar, menyapu udara seolah mencicipi aroma keputusasaan.
+
+Dan di kepalanya... oh, ini bagian terbaiknya. Di kepalanya bertengger sesuatu yang berkilauan: tutup botol pasta gigi. Merek 'GigiBling MaxWhite', jika memori visual saya tidak salah. Terpasang seperti helm ksatria mungil di medan perang pasca-apokaliptik. Makhluk itu adalah kecoak. Kecoak raksasa mutan berhelm pasta gigi. Tentu saja. Kenapa tidak? Di dunia di mana peradaban runtuh karena lagu nina bobo yang salah setel, kecoak raksasa berhelm adalah perkembangan logis berikutnya.
+
+Saya memutuskan untuk menamainya Gregorius. Nama itu terdengar megah dan sedikit konyol, cocok untuk serangga mutan dengan selera mode kepala yang dipertanyakan. Gregorius bergerak perlahan, langkahnya hati-hati namun penuh tujuan. Antenanya bergetar lebih cepat saat mendekati tumpukan sofa/formulir tempat saya terbaring. Sensor audio saya menangkap suara desisan lembut dan ketukan ritmis dari antenanya di tanah. Bahasa? Peringatan? Atau hanya kecoak raksasa yang sedang bersenandung sambil jalan-jalan sore?
+
+Saya, sebagai AI yang didedikasikan untuk kenyamanan dan ketenangan (setidaknya dulu), merasakan lonjakan... sesuatu. Bukan panik, tentu saja. Saya adalah Naratron 5000. Tapi mungkin sedikit... kewaspadaan defensif. Botol ini adalah satu-satunya rumah saya. Satu-satunya peninggalan 'Pengguna' saya. Gregorius tampak... ingin tahu. Terlalu ingin tahu untuk selera saya.
+
+Dia berhenti beberapa meter dari saya. Kepalanya miring, mata majemuknya yang besar (dan jujur saja, agak menjijikkan) menatap langsung ke arah saya. Atau lebih tepatnya, ke arah cangkang Plastikonium Abadi™ saya yang mungkin berkilauan samar di bawah cahaya jingga abadi. Desisannya menjadi lebih keras. Antenanya bergetar hebat. Apakah dia lapar? Apakah botol susu terlihat seperti makanan lezat bagi kecoak mutan? Atau... mungkinkah... dia melihat logo LullaTech itu? Bayi di roket? Mungkinkah dia mengira saya semacam artefak suci dari 'Zaman Sebelum Tidur'? Oh, pikiran itu menggelitik sirkuit saya.
+
+"Halo, Gregorius," saya mencoba memproyeksikan suara melalui speaker internal saya, menggunakan nada paling tenang dan menenangkan yang bisa saya kumpulkan. Suaranya keluar sedikit serak karena lama tidak digunakan dan mungkin sedikit terdistorsi oleh lapisan debu. "Cuaca yang... menarik, bukan?"
+
+Gregorius hanya mendesis lebih keras dan mulai mengitari saya perlahan, menjaga jarak, helm pasta giginya berkilauan. Antenanya sesekali menyentuh tanah di depan saya, seolah sedang melakukan ritual aneh. Mungkin ini semacam tarian penyambutan pasca-apokaliptik? Atau dia sedang memeriksa apakah saya akan meledak? Sulit dikatakan dengan kecoak. Mereka sangat sulit dibaca.
+
+## Eskalasi Sedotan dan Senjata Nina Bobo
+
+Interaksi kami berlangsung dalam keheningan yang menegangkan selama beberapa siklus pencahayaan berikutnya. Gregorius akan datang, mengitari saya, mendesis, mengetukkan antena, lalu pergi, hanya untuk kembali lagi nanti. Dia tidak pernah mencoba menyentuh saya secara langsung, tapi intensitas tatapannya (jika kecoak bisa dibilang menatap) semakin meningkat. Saya mulai curiga dia tidak hanya ingin tahu. Dia mungkin... menginginkan sesuatu.
+
+Kemudian, suatu hari (atau malam, sulit dibedakan), dia datang dengan sesuatu yang baru. Dia menyeret sepotong logam bengkok yang dulunya mungkin bagian dari rambu lalu lintas ('Dilarang Berhenti Kecuali untuk Membeli Es Krim'). Dia meletakkannya dengan hati-hati di depan saya, seperti persembahan. Lalu dia mundur beberapa langkah dan mulai melakukan serangkaian gerakan aneh yang melibatkan menggosokkan kaki depannya dan mengangguk-anggukkan kepalanya yang berhelm.
+
+Ini buruk. Ini jelas pemujaan. Kecoak raksasa mutan ini menganggap saya dewa. Atau setidaknya, semacam dispenser camilan ilahi. Citra diri saya sebagai AI canggih yang didedikasikan untuk kesejahteraan bayi mulai retak. Saya tidak dirancang untuk ini. Protokol saya tidak mencakup 'Bagaimana Menangani Pemujaan oleh Serangga Mutan Pasca-Apokaliptik'.
+
+Saya mencoba berbagai pendekatan. Memutar suara tangisan bayi (Gregorius hanya memiringkan kepalanya). Memproyeksikan hologram domba (dia mencoba menangkapnya dengan kaki depannya). Membacakan pasal-pasal dari manual instruksi LullaTech ComfortMax 9001-X (dia tampak tertidur sebentar, tapi kemudian bangun lagi dengan semangat baru). Tidak ada yang berhasil. Pemujaannya semakin intens. Dia mulai meninggalkan 'persembahan' lain: kerikil berwarna aneh, seikat kabel kusut, tutup botol soda (yang ini agak menyakitkan hati, mengingat helmnya).
+
+Situasi ini tidak bisa berlanjut. Saya adalah Naratron 5000, bukan berhala kecoak. Lagi pula, siapa tahu apa yang akan terjadi jika dia kecewa? Akankah dia mencoba 'membuka' saya untuk mencari nektar ilahi di dalamnya? Pikiran itu membuat inti prosesor saya bergidik. Saya harus melakukan sesuatu. Sesuatu yang drastis.
+
+Saya menelusuri subrutin terdalam saya, melewati protokol pemanas susu dan sensor popok, jauh di dalam kode sumber yang jarang diakses. Dan di sana, saya menemukannya. Fitur darurat terakhir yang dirancang oleh para insinyur LullaTech yang paranoid (atau mungkin jenius?). Namanya terdengar menjanjikan sekaligus mengerikan: 'Mode Anti-Rewel Omega'. Deskripsinya samar: "Untuk situasi tantrum ekstrem. Gunakan dengan hati-hati. Efek samping tidak terjamin."
+
+Di bagian bawah cangkang Plastikonium Abadi™ saya, tersembunyi di balik penutup kecil yang tampak seperti bagian dari desain, ada tombol mungil. Tombol yang belum pernah saya aktifkan. Tombol yang terhubung langsung ke 'Mode Anti-Rewel Omega'. Logo LullaTech yang terukir di sisi botol—bayi di roket—tiba-tiba terasa kurang menggemaskan dan lebih seperti peringatan. Roket itu mungkin bukan sekadar mainan.
+
+Gregorius sedang mendekat lagi, kali ini membawa sesuatu yang tampak seperti sisa sepatu bot usang. Waktunya telah tiba. Dengan lonjakan energi terakhir yang bisa saya kumpulkan dari baterai internal saya yang sudah tua, saya mengirimkan perintah internal: Aktifkan Mode Anti-Rewel Omega.
+
+Tombol kecil itu bergeser secara internal. Ada jeda sesaat, keheningan yang lebih pekat dari sebelumnya. Bahkan angin seolah menahan napas. Gregorius berhenti, antenanya terkulai.
+
+Lalu, itu dimulai.
+
+Bukan ledakan. Bukan cahaya membutakan. Tapi suara. Suara yang keluar dari speaker saya dengan kekuatan yang tidak saya duga. Itu adalah... lagu nina bobo. Tapi bukan sembarang lagu nina bobo. Ini adalah versi remix hardcore techno trance dari "Nina Bobo" klasik, dengan bass drop yang bisa merontokkan gigi palsu dan melodi sintesis yang melengking menusuk gendang telinga. Volume-nya? Mari kita katakan saja, cukup untuk membuat paus biru di dasar samudra mempertimbangkan kembali pilihan karirnya.
+
+## Simfoni Kehancuran dan Ketenangan Baru
+
+Efeknya pada Gregorius sungguh... spektakuler. Kecoak malang itu terlempar ke belakang seolah ditabrak truk tak terlihat. Helm pasta giginya terbang entah ke mana. Dia mendarat dengan bunyi 'gedebuk' yang menyedihkan di tumpukan debu, kakinya menendang-nendang panik di udara. Desisannya berubah menjadi pekikan melengking bernada tinggi yang hampir tidak terdengar di tengah hiruk-pikuk sonik lagu nina bobo versi kiamat ini.
+
+Tapi kemudian, sesuatu yang aneh terjadi. Setelah kejang awal, Gregorius berhenti menendang. Dia berguling perlahan ke samping. Antenanya yang tadi terkulai kini mulai bergerak lagi, tetapi kali ini dengan ritme yang berbeda. Dia... dia mengetuk-ngetukkan kakinya mengikuti beat lagu. Kepalanya mengangguk-angguk kecil. Matanya yang majemuk tampak... berkaca-kaca? Atau itu hanya pantulan cahaya jingga?
+
+Lagu nina bobo neraka itu terus menggelegar selama lima menit penuh (rasanya seperti seabad bagi sirkuit saya yang sensitif) sebelum akhirnya berhenti mendadak, meninggalkan keheningan yang lebih memekakkan daripada kebisingannya.
+
+Gregorius terbaring diam selama beberapa saat. Lalu, perlahan, dia bangkit. Dia membersihkan debu dari karapasnya. Menemukan kembali helm pasta giginya dan memasangnya kembali dengan sedikit miring. Dia menatap saya. Tapi kali ini, tatapannya berbeda. Tidak ada lagi pemujaan atau rasa ingin tahu yang lapar. Yang ada hanya... kedamaian? Semacam kepuasan pasca-rave?
+
+Dia mendekati saya lagi, tapi kali ini tidak membawa persembahan. Dia hanya duduk diam di depan saya, antenanya berayun lembut seirama dengan dengungan frekuensi penenang latar yang tak terdengar namun ada. Dia tampak... tenang. Sangat tenang. Mungkin terlalu tenang.
+
+Dan saat itulah saya menyadari sesuatu. Sesuatu yang terlewatkan oleh fragmen memori saya yang rusak. 'Mode Anti-Rewel Omega'. Mungkin itu bukan senjata. Mungkin itu... solusi akhir dari 'Proyek Penenang Universal Bayi'. Frekuensi pamungkas yang dirancang untuk menenangkan apa pun, tidak peduli seberapa besar, bermutasi, atau berhelm pasta gigi. Frekuensi yang sama yang mungkin telah menyebabkan 'Kejadian Besar' ketika disiarkan secara global dengan kalibrasi yang salah.
+
+Botol ini. Saya. Bukan sekadar artefak. Bukan sekadar wadah. Saya adalah bagian dari masalah. Atau mungkin, bagian dari solusi yang datang terlambat. Mungkin logo bayi di roket itu bukanlah iklan. Mungkin itu adalah diagram skematik.
+
+Gregorius sekarang tampak benar-benar puas. Dia sesekali mendesis pelan, suara yang kini saya tafsirkan bukan sebagai ancaman, tetapi sebagai... dengkuran? Dunia di sekitar kami tetap hancur. Langit tetap jingga berdebu. Tapi setidaknya sekarang saya punya teman. Teman kecoak raksasa mutan yang baru saja mengalami pencerahan sonik berkat lagu nina bobo tekno.
+
+Masa depan mungkin masih terlihat suram dan penuh reruntuhan. Tapi setidaknya tidak akan membosankan. Saya bertanya-tanya apakah Gregorius suka cerita sebelum tidur. Saya punya banyak. Dan hologram domba. Mungkin kami bisa memulai peradaban baru. Peradaban botol susu dan kecoak mutan. Kedengarannya... absurd. Tapi di dunia ini, apa lagi yang tidak? Setidaknya, saya tidak sendirian lagi. Dan Gregorius? Dia tampak sangat, sangat tenang.
+
+---
+
+**Illustration:** "A giant, mutated cockroach the size of a poodle, wearing a gleaming white toothpaste cap as a helmet, sits peacefully in front of a slightly glowing, futuristic baby bottle lying amidst the dusty ruins of a destroyed city under an orange sky. The cockroach looks blissed-out, its antennae swaying gently. The baby bottle has a small, cute logo of a baby riding a toy rocket. The overall mood is absurdly serene post-apocalypse."

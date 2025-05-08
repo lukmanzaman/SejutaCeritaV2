@@ -1,0 +1,79 @@
+# Ketika Departemen Bertemu Derapan
+
+## Pendirian yang Sedikit Tergesa-gesa
+
+Pembentukan Kementerian Urusan Centaur, atau yang lebih sering disebut KUC oleh mereka yang malas menyebut kepanjangannya (dan siapa yang tidak?), terjadi pada suatu Selasa pagi yang mendung dan membosankan. Pengumumannya dilakukan dengan gegap gempita minimalis, lebih mirip pengumuman pemenang lomba makan kerupuk tingkat RT daripada sebuah lembaga negara baru yang revolusioner. Menteri yang ditunjuk, Barnaby Z. Kecipir, seorang pria paruh baya dengan kumis yang tampak selalu ragu-ragu dan koleksi dasi kupu-kupu motif serangga yang mengkhawatirkan, menerima jabatan itu dengan ekspresi seseorang yang baru saja diberitahu bahwa hamster peliharaannya diam-diam telah menguasai pasar saham global.
+
+Tidak ada yang benar-benar tahu mengapa kementerian ini tiba-tiba diperlukan. Populasi centaur di negeri ini, sejujurnya, tidak pernah benar-benar terdata. Mereka ada begitu saja, seperti jamur di musim hujan atau lagu dangdut koplo yang tiba-tiba viral. Kadang terlihat berlari kecil di pinggir jalan tol saat subuh, kadang mengantri di kedai kopi independen sambil mengeluhkan harga single origin yang tidak masuk akal, kadang hanya terdengar derap tapal kuda dari balik tembok tinggi kompleks perumahan elit. Mereka adalah bagian dari lanskap, sebuah keanehan yang sudah diterima begitu saja, sampai seorang politisi yang sedang kurang kerjaan memutuskan mereka butuh regulasi.
+
+Kantor KUC sendiri menempati sebuah gedung bekas pabrik biskuit marie yang bangkrut. Aromanya masih samar-samar berbau mentega dan keputusasaan finansial. Lorong-lorongnya panjang, berkelok-kelok, dan tampaknya didesain oleh seseorang yang percaya bahwa garis lurus adalah konsep borjuis yang harus diberantas. Liftnya seringkali mengeluarkan bunyi seperti kucing tersedak dan menolak berhenti di lantai yang dituju, lebih memilih membawa penumpangnya dalam tur singkat ke dimensi lain yang penuh dengan formulir pajak yang belum diisi. Yang paling mencolok adalah adanya area "Parkir Khusus Centaur" di lobi, yang entah bagaimana didesain dengan langit-langit yang hanya setinggi rata-rata manusia dewasa normal, memaksa para centaur yang malang untuk membungkuk dengan gaya yang sangat tidak elegan, seperti flamingo yang mencoba bermain limbo.
+
+## Rapat Perdana Penuh Kesalahpahaman
+
+Rapat perdana KUC adalah sebuah mahakarya kekacauan birokratis. Barnaby Z. Kecipir duduk di ujung meja mahoni besar yang jelas-jelas terlalu besar untuk ruangan itu, tampak tenggelam di kursinya. Di hadapannya duduk Kentaros Agamemnon XIII, perwakilan resmi komunitas centaur yang lebih suka dipanggil Pak Kent. Pak Kent adalah sosok yang mengesankan, separuh atasnya mengenakan kemeja batik lengan panjang yang rapi, sementara separuh bawahnya, bagian kuda berwarna coklat tua mengkilap, mengetuk-ngetukkan tapal kudanya dengan tidak sabar di lantai marmer imitasi. Di samping Menteri Kecipir, Ibu Puspita Rondoh, sekretaris menteri yang terkenal dengan efisiensi administratifnya yang dingin dan ketidakmampuannya memahami metafora, mencatat dengan tekun menggunakan pulpen multi-warna.
+
+"Baiklah, Pak... eh... Kent," Menteri Kecipir memulai, membolak-balik tumpukan kertas di depannya dengan gugup. "Agenda pertama kita adalah... sinkronisasi data populasi. Menurut data awal dari Dinas Peternakan..."
+
+"Dengan segala hormat, Menteri," potong Pak Kent, suaranya dalam dan sedikit serak, seperti kerikil yang digiling. "Kami bukan ternak. Kami adalah entitas berkesadaran ganda dengan hak konstitusional dan preferensi pribadi terhadap jenis rumput tertentu."
+
+"Ah, ya, tentu saja! Rumput!" seru Menteri Kecipir, tampak lega menemukan topik yang ia pikir ia pahami. "Kami sudah menyiapkan program subsidi rumput unggul jenis Pennisetum clandestinum hibrida. Sangat bergizi!"
+
+Pak Kent menghela napas panjang, suara udara yang keluar dari lubang hidungnya terdengar seperti ban kempes. "Menteri Kecipir, masalah utama kami saat ini bukan kualitas rumput, meskipun itu penting untuk kesehatan pencernaan bagian equidae saya. Masalahnya adalah formulir aplikasi Kartu Tanda Penduduk Elektronik yang baru. Kolom 'Golongan Darah' hanya menyediakan opsi A, B, AB, O untuk bagian manusia. Bagaimana dengan bagian kuda kami? Apakah darah kuda tipe De kami tidak dianggap?"
+
+Ibu Puspita mendongak dari catatannya. "Permisi, Pak Kent. Menurut peraturan terbaru No. 47/MPR/XII/Tahun Entah Kapan, golongan darah kuda tidak termasuk dalam data kependudukan standar. Mungkin bisa dimasukkan di kolom 'Hobi'?"
+
+"Hobi saya merajut taplak meja motif tapal kuda, Bu Puspita," balas Pak Kent datar. "Bukan memiliki golongan darah tertentu."
+
+"Baik," gumam Ibu Puspita sambil mencatat. "Hobi: Merajut taplak, golongan darah De..."
+
+"Bukan itu intinya!" sentak Pak Kent, membuat cangkir kopi Menteri Kecipir bergetar.
+
+Rapat berlanjut dengan nada serupa selama dua jam berikutnya. Mereka membahas hal-hal krusial seperti apakah centaur harus membayar pajak kendaraan bermotor (untuk bagian kuda mereka?), apakah mereka berhak atas cuti hamil (dan jika ya, berapa lama, mengingat gestasi kuda berbeda?), dan yang paling penting, desain toilet umum yang ramah centaur. Proposal awal dari seorang arsitek muda yang antusias, menampilkan kloset jongkok ukuran raksasa dan urinal setinggi pinggang kuda, ditolak mentah-mentah oleh Pak Kent dengan alasan "secara anatomis tidak mungkin dan sangat menghina".
+
+Sementara itu, di sudut lain gedung, Pak Slamet Pengki, petugas kebersihan senior yang telah bekerja di gedung itu sejak masih menjadi pabrik biskuit, sedang menyapu lorong yang remang-remang. Sambil bersenandung lagu keroncong lawas, sapunya tanpa sengaja menyenggol sebuah panel dinding yang sedikit longgar. Di baliknya, ia menemukan sebuah rongga kecil berisi beberapa kaleng minuman soda merek "Limun Cap Badak Bercula Satu" edisi sangat lawas dan sebuah buku catatan kecil bersampul kulit imitasi yang sudah lapuk. Merasa itu hanya sampah lama, Pak Slamet memasukkannya ke dalam kantong plastik hitamnya, berniat membuangnya nanti. Ia sama sekali tidak tahu bahwa ia baru saja menemukan kunci dari sebuah misteri yang bahkan KUC sendiri belum sadari ada.
+
+## Absurditas Keseharian dan Tapal Kuda yang Aneh
+
+Kehidupan di KUC berjalan dengan ritme absurditas yang konstan. Keluhan paling umum dari para pegawai manusia adalah suara derap tapal kuda di koridor yang mengganggu konsentrasi saat mereka mencoba menyelesaikan puzzle Sudoku di jam kerja. Sementara itu, keluhan dari segelintir staf centaur (yang direkrut melalui program afirmasi yang rumit dan membingungkan) berkisar dari kualitas jerami di kantin ("Rasanya seperti kardus basah," keluh seorang centaur muda bernama Celintha) hingga kurangnya fasilitas pengasah tapal kuda yang memadai.
+
+Menteri Kecipir, dalam upayanya untuk menunjukkan kepemimpinan, meluncurkan "Program Pertukaran Budaya Manusia-Centaur". Sesi pertama adalah lokakarya "Memahami Bahasa Ringkikan Halus", yang berakhir kacau ketika seorang pejabat senior mencoba menirukan ringkikan persahabatan dan malah terdengar seperti alarm mobil rusak, membuat separuh staf centaur lari ketakutan. Sesi berikutnya, "Teknik Dasar Mengelus Kuda (Bagian Belakang Centaur)", dibatalkan mendadak setelah Pak Kent memberikan tatapan yang sangat tajam kepada instruktur.
+
+Fokus utama Menteri Kecipir tampaknya adalah citra. Ia menghabiskan sebagian besar waktunya merancang logo baru KUC (proposal awalnya menampilkan siluet centaur sedang berjabat tangan dengan manusia, yang secara fisik agak sulit dilakukan) dan mempersiapkan pidato untuk konferensi pers yang tak kunjung datang. Ia benar-benar yakin bahwa masalah utama centaur adalah kurangnya representasi positif di media massa.
+
+Pak Kent, di sisi lain, semakin frustrasi. Ia datang setiap hari, duduk di rapat-rapat yang tidak produktif, mengisi formulir-formulir yang tidak masuk akal, dan mencoba menjelaskan kepada birokrat yang tampaknya tidak mampu memahami konsep dasar kehidupan hibrida. Satu-satunya penghiburan adalah hobinya merajut. Di mejanya selalu ada benang wol warna-warni dan jarum rajut besar. Kadang, saat rapat membosankan mencapai puncaknya, ia akan mengeluarkan rajutannya dan mulai mengerjakan proyek taplak meja terbarunya. Anehnya, ia juga selalu membawa sebuah tapal kuda tua yang tampak kusam dan sesekali membersihkannya dengan kain flanel khusus saat tidak ada yang memperhatikan. Benda itu tampak tidak istimewa, hanya tapal kuda besi biasa, sedikit penyok di satu sisi.
+
+Sementara itu, Pak Slamet Pengki, setelah memilah-milah sampah temuannya, memutuskan untuk mencoba salah satu kaleng Limun Cap Badak Bercula Satu yang tampak masih tersegel rapat. Rasanya aneh, seperti campuran jeruk, jahe, dan sesuatu yang tidak bisa ia identifikasi, mungkin sedikit rasa baterai bekas. Setelah meminumnya, ia merasa sedikit pusing, tetapi juga merasa pikirannya lebih jernih dari biasanya. Ia mulai memperhatikan detail-detail kecil di kantor yang sebelumnya ia abaikan. Seperti pola aneh pada ubin lantai di depan ruang arsip, atau suara dengungan rendah yang kadang terdengar dari balik dinding ruang rapat utama. Buku catatan kecil yang ia temukan berisi tulisan tangan yang sulit dibaca, penuh dengan diagram aneh dan resep-resep yang tampaknya melibatkan bahan-bahan seperti "ekstrak mimpi buruk" dan "air mata badut". Ia menyimpannya di lokernya, berpikir mungkin suatu hari bisa dijual sebagai barang antik.
+
+## Pengungkapan yang Tidak Terduga
+
+Krisis besar yang akhirnya mengguncang KUC bukanlah soal hak sipil, diskriminasi, atau bahkan desain toilet. Krisis itu datang dalam bentuk protes massal yang sangat spesifik dan sangat aneh. Suatu pagi, Menteri Kecipir tiba di kantor dan mendapati lobi dipenuhi oleh puluhan centaur yang berdiri diam, masing-masing memegang spanduk buatan tangan. Tulisannya beragam: "HENTIKAN POLUSI SUARA DIGITAL!", "NADA DERING ANDA MENYAKITI TELINGA KAMI!", "KEMBALIKAN KETENANGAN AKUSTIK KANDANG KAMI!", dan yang paling membingungkan, "BUBBLE WRAP UNTUK TAPAL KUDA ADALAH HAK ASASI!".
+
+Ternyata, sumber kemarahan komunitas centaur adalah ringtone default baru yang dipasang di semua telepon kantor KUC. Nada dering itu, sebuah komposisi ceria yang dimaksudkan untuk membangkitkan semangat kerja, memiliki frekuensi tinggi tertentu yang, entah bagaimana, sangat mengganggu pendengaran sensitif bagian kuda para centaur. Efeknya digambarkan sebagai "seperti ribuan jarum menusuk gendang telinga secara bersamaan sambil mendengarkan pidato motivasi yang buruk". Selain itu, ada keluhan sekunder tentang kurangnya bubble wrap berkualitas tinggi untuk membungkus tapal kuda cadangan saat dikirim melalui jasa kurir, menyebabkan banyak tapal kuda tiba dalam kondisi penyok.
+
+Menteri Kecipir benar-benar bingung. "Tapi... tapi ini nada dering pemenang penghargaan! Dipilih melalui survei kepuasan karyawan!" serunya putus asa kepada Pak Kent, yang berdiri di barisan depan demonstran dengan ekspresi paling masam yang pernah dimiliki oleh makhluk separuh kuda.
+
+"Survei itu hanya diberikan kepada staf manusia, Menteri," balas Pak Kent dingin. "Dan soal bubble wrap, ini masalah serius menyangkut integritas struktural alat bantu jalan kami!"
+
+Situasi menemui jalan buntu. Para centaur menolak beranjak sampai tuntutan mereka dipenuhi. Menteri Kecipir panik. Ibu Puspita mencoba menenangkan massa dengan menawarkan permen kopi, yang tentu saja ditolak.
+
+Saat itulah Pak Slamet Pengki, yang baru saja selesai membersihkan toilet lantai tiga dan merasa pikirannya sangat jernih (efek Limun Cap Badak masih terasa), berjalan melewati lobi. Ia melihat tapal kuda tua yang sering dibersihkan Pak Kent tergeletak di lantai dekat kerumunan, mungkin terjatuh saat Pak Kent mengangkat spanduknya. Ia memungutnya. Tiba-tiba, dengungan rendah yang sering ia dengar dari balik dinding ruang rapat seolah beresonansi dengan tapal kuda di tangannya. Ia juga teringat salah satu diagram aneh di buku catatan yang ia temukan: gambar tapal kuda dengan garis-garis bergelombang mengarah ke sebuah... speaker?
+
+Dengan keberanian yang datang dari campuran limun aneh dan keputusasaan situasional, Pak Slamet mendekati sistem pengeras suara lobi. Ia melihat ada soket input audio tambahan yang tidak terpakai. Mengikuti insting yang tidak bisa dijelaskan, ia menempelkan tapal kuda tua itu ke soket tersebut.
+
+Terjadi keheningan sesaat, diikuti oleh suara statik keras, lalu... suara ringkikan merdu yang menenangkan, seperti musik alam yang harmonis, memenuhi seluruh lobi. Para centaur seketika terdiam, ekspresi mereka berubah dari marah menjadi tenang, bahkan sedikit terbuai. Nada dering kantor yang menyakitkan itu tergantikan oleh suara ringkikan damai ini.
+
+Pak Kent menatap Pak Slamet, lalu ke tapal kuda yang menempel di sistem suara, lalu kembali ke Pak Slamet. "Itu... itu Tapal Kuda Penenang Leluhur Agamemnon I! Bagaimana kau..."
+
+Ternyata, tapal kuda itu bukan sekadar tapal kuda biasa. Itu adalah artefak kuno centaur yang berfungsi sebagai semacam jammer frekuensi dan pemancar gelombang sonik penenang. Dan buku catatan Pak Slamet? Itu adalah jurnal seorang ilmuwan gila dari pabrik biskuit yang bereksperimen dengan minuman soda dan teknologi sonik, yang secara tidak sengaja menciptakan Limun Cap Badak peningkat kesadaran dan mungkin, hanya mungkin, bertanggung jawab atas "kemunculan" populasi centaur modern di area tersebut bertahun-tahun lalu.
+
+## Resolusi Sementara dan Secangkir Limun
+
+Masalah nada dering terselesaikan dengan solusi paling absurd: tapal kuda kuno Pak Kent kini secara permanen terpasang di sistem audio gedung, menggantikan semua nada dering dengan ringkikan merdu. Menteri Kecipir mengklaim ini sebagai keberhasilan diplomasi tingkat tinggi. Soal bubble wrap, KUC segera menandatangani kontrak eksklusif dengan perusahaan produsen bubble wrap khusus industri berat.
+
+KUC terus berjalan dengan segala keanehannya. Menteri Kecipir mulai mengembangkan teori konspirasi tentang hubungan antara pola kumisnya dan siklus migrasi belalang. Ibu Puspita masih salah mencatat notulen rapat ("Disepakati: Tapal kuda sebagai pengganti nada dering, meningkatkan produktivitas melalui ringkikan"). Pak Kent kembali merajut taplak meja, sesekali melirik curiga ke arah Pak Slamet Pengki.
+
+Pak Slamet sendiri kini menjadi semacam pahlawan tak terduga. Ia masih bekerja sebagai petugas kebersihan, tetapi sesekali diminta pendapatnya tentang masalah-masalah akustik atau diberi tugas khusus mencari barang-barang aneh di gudang. Ia juga menyimpan sisa kaleng Limun Cap Badak Bercula Satu untuk "keadaan darurat". Gedung bekas pabrik biskuit itu tetap berbau mentega, liftnya masih suka berjalan-jalan sendiri, dan di suatu tempat di arsip yang berdebu, mungkin masih tersimpan rahasia lain yang menunggu untuk ditemukan oleh sapu yang terlalu penasaran. Kehidupan di Kementerian Urusan Centaur, seperti halnya keberadaan centaur itu sendiri, tetap menjadi sebuah anomali yang berjalan normal dalam ketidaknormalannya.
+
+---
+
+**Illustration:** "A chaotic but brightly lit government office interior. In the center, a stern-looking centaur (half man in batik shirt, half glossy brown horse) is meticulously knitting a doily with large needles, ignoring the surrounding bureaucratic mayhem. A nervous, mustachioed man in a suit (Minister Barnaby Z. Kecipir) is trying to show the centaur a confusing pie chart that looks like a melted pizza. A prim secretary (Ibu Puspita Rondoh) is taking notes with extreme focus, misinterpreting everything. In the background, a janitor (Pak Slamet Pengki) is nonchalantly polishing an ancient, slightly dented horseshoe plugged into the office's PA sound system speaker, from which musical neighing sounds emerge. Papers fly, phones ring (silently now), and a sign reads 'Kementerian Urusan Centaur - Harap Parkir Tapal Kuda Anda Dengan Benar'."

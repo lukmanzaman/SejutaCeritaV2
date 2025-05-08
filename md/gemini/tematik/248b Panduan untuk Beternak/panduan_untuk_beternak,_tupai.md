@@ -1,0 +1,65 @@
+# Risalah Kompleksitas Memelihara Hewan Pengerat Berbulu Ekor lebat
+
+Ini adalah kisah tentang Pak Gembul, seorang pria paruh baya yang mendadak memutuskan bahwa hidupnya belum lengkap tanpa kehadiran sekawanan tupai yang terlatih secara semi-militer di halaman belakang rumahnya. Keputusan ini muncul setelah ia menemukan sebuah buku panduan tua bersampul kulit imitasi warna cokelat kusam di sebuah toko loak interdimensional yang menyamar sebagai warung kopi. Judulnya bombastis: "Beternak Tupai: Sebuah Simfoni Kekacangan Menuju Pencerahan Finansial dan Spiritual", ditulis oleh Profesor Alarico Zucchini yang legendaris (atau setidaknya, legendaris di kalangan tiga orang yang pernah mendengar namanya).
+
+## Bab Satu: Akuisisi Spesimen Unggul dan Garpu Tala Ajaib
+
+Pak Gembul, yang nama aslinya adalah Bambang Gembulono tetapi lebih suka dipanggil "Pak Gembul" karena terdengar lebih berwibawa dalam konteks perkacangan, membaca bab pertama buku Profesor Zucchini dengan saksama. "Langkah pertama," demikian tertulis dengan gaya huruf Times New Roman yang sedikit miring seolah-olah sedang mabuk ringan, "adalah memperoleh spesimen tupai unggul. Hindari tupai biasa yang hanya tertarik pada hal-hal duniawi seperti kacang dan tempat sampah tetangga. Carilah tupai dengan sorot mata filosofis, yang ekornya mengembang bukan karena takut, melainkan karena kontemplasi mendalam tentang makna biji pinus."
+
+Setelah tiga minggu mengintai taman kota dengan teropong dan jaring kupu-kupu yang dimodifikasi (ditambah pegas pelontar dan alarm mini), Pak Gembul akhirnya menemukan kandidat ideal. Seekor tupai berwarna abu-abu keperakan dengan bercak putih unik di telinga kirinya, sedang duduk termenung di atas patung pahlawan lokal yang dilupakan, tampak jelas sedang merenungkan dualitas antara kebebasan arboreal dan gravitasi yang membosankan. Pak Gembul menamainya Si Cicit, bukan karena suaranya, tapi karena ia mencicit sekali saat Pak Gembul tanpa sengaja menginjak ekornya sendiri saat mencoba menangkapnya.
+
+Buku Profesor Zucchini juga menekankan pentingnya sebuah alat esensial: Garpu Tala Resonansi Tupai Cakra Alfa (GTRTCA). Menurut buku itu, alat ini, jika dibunyikan dengan frekuensi yang tepat (antara nada C# minor yang dimainkan pada biola Stradivarius palsu dan dengungan lemari es tua), dapat "menyelaraskan frekuensi bio-elektrik tupai dengan medan energi kacang kuantum di sekitarnya," yang konon akan meningkatkan kecerdasan dan kemampuan akrobatik mereka hingga 37,4%. Pak Gembul memesan GTRTCA ini dari katalog di halaman belakang buku, dengan biaya tambahan untuk "ukiran nama tupai pertama Anda" (meskipun ukirannya terlalu kecil untuk dibaca tanpa mikroskop elektron). Garpu tala itu tiba dalam kotak beludru ungu, terasa dingin dan sedikit bergetar aneh di tangan. Pak Gembul menyimpannya dengan hati-hati di laci kaus kaki, sesuai instruksi Profesor Zucchini ("Tempat paling aman, tupai jarang memeriksa kaus kaki untuk mencari kacang metafisik").
+
+## Bab Dua: Diet Bintang dan Komunikasi Antarspesies yang Rumit
+
+"Tupai unggul tidak boleh diberi makan sembarangan," tegas Profesor Zucchini di Bab Dua. "Lupakan pelet komersial murahan seperti 'Kacang Ria Cap Tikus Kejepit' atau 'Biji Bahagia Merek Anu'. Diet tupai Anda harus disesuaikan dengan konstelasi bintang kelahirannya (jika tidak diketahui, gunakan konstelasi saat Anda pertama kali melihatnya merenung)."
+
+Pak Gembul, setelah berkonsultasi dengan aplikasi astrologi gratis di ponselnya (yang tampaknya juga menyediakan horoskop untuk hamster dan ikan cupang), menentukan bahwa Si Cicit adalah seorang Scorpio yang sedang naik daun di Sagitarius, dengan sedikit pengaruh Bulan di Rumah Ketujuh Kacang Almond. Ini berarti dietnya harus terdiri dari campuran biji bunga matahari organik yang ditanam di lereng gunung berapi non-aktif, kenari yang direndam dalam air embun pagi selama tepat 7 jam, dan sejumput debu meteorit (jika tidak tersedia, remah-remah biskuit jahe bisa menjadi substitusi yang "cukup memadai secara spiritual," menurut Profesor Zucchini).
+
+Mendapatkan bahan-bahan ini terbukti lebih sulit dari yang dibayangkan. Biji bunga matahari organik gunung berapi hanya dijual oleh seorang pertapa eksentrik di puncak Gunung Kidul yang hanya menerima pembayaran dalam bentuk puisi haiku tentang kesepian. Air embun pagi harus dikumpulkan sendiri sebelum jam 5 subuh, membuat Pak Gembul seringkali basah kuyup dan disangka sedang melakukan ritual pemanggilan hujan oleh tetangganya. Debu meteorit? Pak Gembul akhirnya menyerah dan menggunakan remah biskuit jahe, berharap arwah Profesor Zucchini tidak terlalu kecewa.
+
+Komunikasi juga menjadi tantangan. Buku panduan menyarankan metode "Ketukan Kode Morse Pohon" dan "Interpretasi Kibasan Ekor Berdasarkan Teori Chaos." Pak Gembul menghabiskan sore harinya mengetuk-ngetuk batang pohon mangga di halaman belakang dengan sendok kayu, mencoba menyampaikan pesan seperti "APAKAH-KAMU-SUKA-KENARI-RENDAM?" atau "TOLONG-BERHENTI-MENGUBUR-REMOTE-TV-DI-POT-BUNGA." Si Cicit biasanya hanya menatapnya dengan pandangan yang sama seperti saat ia merenung di atas patung, sesekali mengibaskan ekornya dengan pola yang menurut Pak Gembul bisa berarti "Ya," "Mungkin," atau "Apakah Anda sudah kehilangan akal sehat, wahai Manusia Pembawa Sendok?"
+
+## Bab Tiga: Pelatihan Akrobatik Kuantum dan Opera Tupai
+
+Profesor Zucchini percaya bahwa tupai memiliki potensi terpendam untuk melakukan manuver akrobatik yang menentang hukum fisika Newton (tapi sangat patuh pada hukum fisika Zucchini yang belum dipublikasikan). Bab Tiga menguraikan program pelatihan yang melibatkan "lompatan transdimensional antar cabang," "seluncur kulit pisang berkecepatan tinggi," dan "seni menghindari kucing tetangga menggunakan teknik kamuflase kuantum."
+
+Pak Gembul membangun miniatur sirkuit pelatihan di halaman belakang, lengkap dengan tali jemuran yang diatur ulang menjadi jalur rintangan, trampolin mini dari tutup kaleng biskuit, dan sebuah portal antar-dimensi darurat yang dibuat dari cermin rias bekas dan banyak selotip (efektivitas portal ini masih diragukan, bahkan oleh Pak Gembul sendiri). Si Cicit, alih-alih melakukan lompatan transdimensional, lebih sering terlihat menggunakan trampolin mini untuk meluncurkan dirinya ke atap rumah tetangga, Bu Rengga, yang koleksi pot anggreknya mulai berkurang secara misterius.
+
+Bagian paling aneh dari bab ini adalah anjuran Profesor Zucchini untuk memperkenalkan tupai pada musik klasik, khususnya opera Italia. "Aria-aria megah," tulisnya, "dapat merangsang pusat kreativitas dan perencanaan strategis di otak tupai, sangat berguna untuk merencanakan rute pencarian kacang yang efisien atau mengorganisir serikat pekerja tupai lokal."
+
+Maka, setiap sore, halaman belakang rumah Pak Gembul dipenuhi alunan "Nessun Dorma" atau "Largo al factotum" dari pengeras suara portabel. Pak Gembul bahkan mencoba mengajari Si Cicit menyanyikan bagian-bagian sederhana, meskipun hasilnya lebih mirip suara pintu berderit yang sangat antusias. Bu Rengga mulai mengeluh secara terbuka tentang "konser hewan pengerat" yang mengganggu jam tidur siangnya dan getaran bass yang membuat gigi palsunya bergemeletuk.
+
+## Bab Empat: Insiden Garpu Tala dan Pemberontakan Kacang Kolektif
+
+Suatu sore yang cerah namun penuh firasat aneh, Pak Gembul memutuskan sudah waktunya mencoba GTRTCA. Buku panduan mengatakan ini adalah langkah krusial sebelum "Fase Kelima: Ekspansi Koloni dan Dominasi Pasar Kacang Lokal." Dengan tangan sedikit gemetar, Pak Gembul mengeluarkan garpu tala dari laci kaus kakinya. Aromanya aneh, campuran antara logam dingin, kaus kaki kemarin, dan sedikit bau ozon.
+
+Si Cicit sedang duduk di cabang pohon mangga, tampak mengabaikan opera sore itu (kali ini "Carmen" oleh Bizet). Pak Gembul mengambil napas dalam-dalam, mengingat instruksi: "Pukul garpu tala dengan lembut pada permukaan kayu ek padat (atau lutut Anda jika kayu ek tidak tersedia), lalu arahkan ujungnya ke cakra mahkota tupai (kira-kira di antara telinga, sedikit ke belakang)."
+
+Pak Gembul memukul garpu tala ke lututnya (agak terlalu keras, membuatnya meringis). Suara dengungan rendah dan aneh memenuhi udara. Bukan nada C# minor, lebih mirip suara dengungan transformator listrik yang kelebihan beban dicampur dengan suara paus biru yang sedang bersendawa.
+
+Reaksi Si Cicit instan dan tidak terduga. Matanya melebar, bulu ekornya mengembang tiga kali lipat dari ukuran normal, dan ia mengeluarkan suara pekikan tinggi yang sama sekali tidak mirip cicitan. Lalu, sesuatu yang lebih aneh terjadi. Dari segala penjuru Kompleks Perumahan "Pohon Kenari Asri Nan Dinamis," tupai-tupai lain mulai bermunculan. Tupai gemuk dari halaman Bu Rengga, tupai kurus dari taman bermain, bahkan seekor tupai albino langka yang biasanya hanya terlihat saat gerhana bulan parsial. Mereka semua berlari, melompat, memanjat menuju halaman belakang Pak Gembul, mata mereka terpaku pada garpu tala yang masih berdengung di tangannya.
+
+Dalam hitungan menit, halaman belakang Pak Gembul dipenuhi puluhan, mungkin ratusan tupai. Mereka tidak menyerang, tapi juga tidak ramah. Mereka duduk diam, menatap Pak Gembul dan garpu tala dengan intensitas kolektif yang mengerikan. Suasana hening mencekam, hanya dipecah oleh dengungan garpu tala dan suara samar Bu Rengga dari balik pagar, "Saya bilang juga apa! Pasti ada hubungannya dengan opera aneh itu!"
+
+Profesor Zucchini tidak pernah menyebutkan efek samping ini di bukunya. Tidak ada bab tentang "Manajemen Kerumunan Tupai yang Dipicu oleh Resonansi Cakra." Pak Gembul mulai curiga bahwa Profesor Zucchini mungkin tidak sepenuhnya... stabil. Atau mungkin, bab tersebut hanya tersedia di edisi "Platinum Plus dengan Bonus Bab Bencana."
+
+Si Cicit, yang kini tampak seperti pemimpin kultus tupai, melompat turun dari pohon. Ia berjalan perlahan ke arah Pak Gembul, tidak lagi dengan tatapan filosofis, tapi dengan sorot mata yang jelas mengatakan, "Serahkan garpu tala itu dan persediaan kenari rendammu, Manusia."
+
+Pak Gembul, dalam kepanikan, melakukan satu-satunya hal yang terpikirkan: ia melemparkan garpu tala itu sejauh mungkin. Alat itu terbang melintasi pagar dan mendarat dengan bunyi 'plink' lembut di pot anggrek terakhir Bu Rengga yang masih utuh.
+
+Seluruh pasukan tupai, termasuk Si Cicit, serentak menoleh ke arah bunyi itu. Lalu, seperti satu kesatuan yang terkoordinasi, mereka melesat mengejar garpu tala, meninggalkan Pak Gembul sendirian di halaman belakang yang tiba-tiba terasa sangat sunyi, kecuali alunan "Habanera" dari Carmen yang masih mengalun dari pengeras suara.
+
+## Bab Lima: Epilog Ad Hoc dan Panduan Baru
+
+Setelah "Insiden Garpu Tala," kehidupan di Kompleks Perumahan "Pohon Kenari Asri Nan Dinamis" tidak pernah sama lagi. Para tupai, yang kini tampaknya dipimpin oleh Si Cicit (yang sering terlihat membawa garpu tala itu seperti tongkat komando), menjadi jauh lebih terorganisir. Mereka mendirikan sistem barter kacang yang kompleks, menegosiasikan batas wilayah dengan kucing-kucing lokal, dan bahkan terlihat sedang mencoba membangun semacam struktur kayu rumit di pohon beringin besar di taman kompleks – beberapa warga berspekulasi itu adalah markas besar serikat pekerja, yang lain menduga itu adalah landasan peluncuran untuk perjalanan antarplanet berbasis kacang.
+
+Bu Rengga, setelah pot anggrek terakhirnya menjadi korban, secara mengejutkan menjadi sekutu para tupai. Ia menemukan bahwa mereka sangat efisien dalam mengusir sales asuransi dan pengantar brosur diskon pizza. Ia bahkan mulai meninggalkan sesajen kecil berupa biji kuaci pilihan di dekat pagar rumahnya.
+
+Pak Gembul? Ia membakar buku Profesor Zucchini dalam sebuah upacara kecil yang khidmat (dan sedikit berasap karena sampul kulit imitasinya). Ia menyadari bahwa beternak tupai, terutama yang memiliki kecenderungan filosofis dan potensi kepemimpinan revolusioner, bukanlah untuk semua orang.
+
+Namun, ia tidak menyerah pada dunia perkacangan. Beberapa minggu kemudian, tetangga melihatnya sedang mengetik dengan antusias di laptop tuanya. Ia sedang menulis panduannya sendiri, berjudul: "Hidup Berdampingan Secara Harmonis (dan Sedikit Takut) dengan Tetangga Tupai Anda: Sebuah Studi Kasus tentang Negosiasi Antarspesies dan Manajemen Krisis Garpu Tala." Bab pertamanya berjudul: "Mengapa Menyimpan Alat Resonansi Cakra di Laci Kaus Kaki Mungkin Bukan Ide Terbaik." Siapa tahu, mungkin panduannya akan lebih berguna daripada simfoni kekacangan Profesor Zucchini. Setidaknya, ia berharap begitu. Si Cicit, dari atas pohon beringin, tampak mengawasinya sambil sesekali mengelus garpu tala dengan penuh arti. Dunia perkacangan memang penuh misteri.
+
+---
+
+**Illustration:** "A middle-aged Indonesian man (Pak Gembul) stands frozen in his backyard, looking terrified, amidst dozens of squirrels sitting silently and staring intently at him. One particularly philosophical-looking squirrel (Si Cicit) stands closest, holding a strangely glowing tuning fork like a scepter. In the background, a neighbor woman (Bu Rengga) peeks over the fence with a horrified expression. A portable speaker nearby is playing opera music."

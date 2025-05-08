@@ -1,0 +1,81 @@
+# Monumen Nasional Rasa Kacang dan Konsekuensinya
+
+Di kota kecil Rengginang Renyah, yang terkenal bukan karena rengginangnya yang renyah melainkan karena peraturan daerahnya yang melarang warganya bersiul nada minor setelah pukul delapan malam, hiduplah seorang pria bernama Pak Sobirin. Pak Sobirin adalah pensiunan petugas sensus cuaca yang kini mendedikasikan hidupnya pada hobi-hobi eksentrik, salah satunya adalah memelihara seekor tupai bernama Ciprut dan membawanya ke mana-mana sebagai—menurut istilah Pak Sobirin sendiri—"Aksesori Kehidupan Berkelas". Keyakinan ini, seperti banyak keyakinan Pak Sobirin lainnya, berakar pada kesalahpahaman fundamental tentang definisi 'berkelas' dan 'aksesori'. Kisah ini adalah catatan mengapa membawa tupai, khususnya Ciprut, ke tempat-tempat umum bukanlah ide yang secemerlang kedengarannya di kepala Pak Sobirin.
+
+## Babak Pertama: Insiden Stempel Durian Emas
+
+Semua bermula di Kantor Pos Rengginang Renyah, sebuah bangunan peninggalan kolonial yang catnya mengelupas seperti kulit bawang bombay yang terlalu lama dijemur. Pak Sobirin, dengan Ciprut bertengger manis di bahu kirinya sambil mengunyah sebutir kuaci dengan kecepatan yang mengkhawatirkan, sedang antre untuk mengirimkan surat protes kepada produsen kecap lokal mengenai kadar kemanisan yang "tidak konsisten secara filosofis".
+
+Di depan Pak Sobirin, seorang ibu sedang berdebat sengit dengan petugas loket mengenai kelayakan mengirim paket berisi terasi udang fermentasi ganda ke kutub utara. Suasana tegang. Tiba-tiba, mesin stempel otomatis di sudut ruangan berbunyi nyaring—KRATAK-DUNG!—menandakan ia baru saja mencetak stempel edisi terbatas "Durian Emas Berkilau" yang sangat langka dan konon memiliki aroma samar buah durian jika digosok dengan benar.
+
+Ciprut, yang sistem sarafnya tampaknya disetel pada frekuensi kepanikan permanen, terlonjak kaget. Dalam sepersekian detik, ia melesat dari bahu Pak Sobirin, berlari melintasi meja loket dengan kelincahan seorang ninja parkour, menyambar segulung penuh stempel Durian Emas Berkilau, dan menghilang melalui jendela ventilasi yang terbuka selebar harapan Pak Sobirin untuk mendapatkan diskon ongkos kirim.
+
+"Ciprut! Kembali! Stempel itu bukan untuk dimakan!" seru Pak Sobirin, lebih khawatir pada potensi gangguan pencernaan Ciprut daripada nilai filateli stempel tersebut. Petugas pos hanya bisa melongo, memegang formulir pengiriman terasi yang kini ternoda jejak kaki kecil berlumpur. Insiden ini, yang awalnya tampak seperti kenakalan hewan peliharaan biasa, ternyata adalah domino pertama yang jatuh dalam serangkaian peristiwa absurd yang akan mengguncang ketenangan Rengginang Renyah hingga ke fondasi rengginangnya.
+
+## Babak Kedua: Simfoni Kacau di Menara Jam
+
+Ciprut, dengan gulungan stempel berharga di mulutnya, tidak lari jauh. Ia memutuskan untuk mencari perlindungan di ikon kota Rengginang Renyah: Jam Gedhe Raksasa. Menara jam ini bukan sembarang menara jam. Selain ukurannya yang memang gedhe dan raksasa (sesuai namanya yang kurang imajinatif), jam ini terkenal karena dentangnya yang unik. Alih-alih berdentang 'DONG DONG DONG' seperti jam normal, Jam Gedhe Raksasa berdentang dengan suara gamelan Jawa yang disetel khusus pada tangga nada minor kesedihan yang mendalam, konon untuk mengingatkan warga agar tidak terlalu bahagia dan lupa membayar pajak bumi dan bangunan.
+
+Dengan lincah, Ciprut memanjat dinding menara yang berlumut, menyelinap masuk melalui celah di dekat lonceng utama. Di dalam, ia menemukan surga seorang mekanik amatir yang gila: rangkaian roda gigi, tuas, pegas, dan kabel yang rumit. Merasa bosan dengan stempel durian (yang ternyata tidak seenak kelihatannya), Ciprut mulai "bermain".
+
+Dalam terminologi tupai, "bermain" dengan mekanisme jam presisi berarti menggerogoti kabel penting, memindahkan beberapa roda gigi ke posisi yang secara estetika lebih menyenangkan baginya, dan menggunakan pegas utama sebagai trampolin darurat. Hasilnya bisa ditebak. Sore itu, tepat pukul lima, alih-alih alunan gamelan minor yang melankolis, Jam Gedhe Raksasa tiba-tiba meraung dengan intro lagu dangdut koplo populer "Oplosan" versi remix kendang kempul, diikuti dengan dentang mundur dari dua belas ke satu, lalu hening sesaat sebelum memainkan melodi "Cicak Cicak di Dinding" dengan tempo dipercepat tiga kali.
+
+Kekacauan musikal ini paling dirasakan oleh Bu Martini, ketua Perkumpulan Apresiator Keroncong Langgam Asli (PAKLA) Rengginang Renyah. Beliau sedang memimpin latihan rutin di balai kota yang terletak persis di seberang menara jam. Suara dangdut koplo yang tiba-tiba menginterupsi alunan lembut "Bengawan Solo" membuat Bu Martini hampir menelan ujung biolanya. "Ini penghinaan terhadap warisan budaya!" pekiknya, menatap menara jam dengan pandangan nanar. "Pasti ada hubungannya dengan tupai itu!" Entah bagaimana, intuisi Bu Martini setajam silet cukur baru.
+
+## Babak Ketiga: Invasi Sukro dan Hukum yang Terlupakan
+
+Pak Sobirin, merasa bertanggung jawab atas kekacauan musikal yang melanda kota, memutuskan untuk membujuk Ciprut turun dari menara. Mengingat kelemahan Ciprut terhadap camilan gurih, Pak Sobirin mempersiapkan umpan pamungkas: satu kantong besar kacang sukro, penganan lokal berupa kacang tanah bersalut tepung renyah yang adiktif.
+
+Di sinilah sebuah detail kecil yang tampak sepele menjadi krusial. Rengginang Renyah memiliki Peraturan Daerah Nomor 7 Tahun 1982 tentang Pengendalian Akumulasi Penganan Ringan Berbasis Kacang Tanah Salut Tepung, atau lebih dikenal sebagai "Perda Anti Sukro Berlebihan". Perda ini melarang keras kepemilikan lebih dari lima kilogram kacang sukro per kepala keluarga tanpa izin khusus dari Dinas Ketahanan Pangan dan Jajanan Pasar. Alasan resmi perda ini adalah untuk "menjaga stabilitas harga kacang tanah lokal dan mencegah potensi gangguan pencernaan massal". Alasan sebenarnya, yang hanya diketahui segelintir pejabat tua, adalah karena walikota saat itu sangat tidak menyukai kacang sukro setelah tersedak saat mencoba memakannya sambil tertawa terbahak-bahak menonton acara lawak di televisi.
+
+Pak Sobirin, dalam kepanikannya, lupa total tentang Perda ini. Ia membeli tidak hanya satu, tapi tiga kantong besar kacang sukro, total seberat lima belas kilogram, jauh melampaui batas legal. Ia berdiri di bawah menara jam, menggoyang-goyangkan kantong sambil berseru, "Cipruuut! Sukrooo! Ayoo turuun!"
+
+Aroma kacang sukro yang khas dan menggoda menyebar terbawa angin sepoi-sepoi Rengginang Renyah. Efeknya tidak hanya menarik perhatian Ciprut, tetapi juga setiap tupai lain dalam radius lima kilometer. Ternyata, di pinggir kota, terdapat Taman Tupai Terpadu (TTT), sebuah cagar alam mini yang didirikan dengan dana hibah dari sebuah perusahaan minuman bersoda internasional sebagai bagian dari program "Tanggung Jawab Sosial Korporat yang Meragukan". Ratusan tupai penghuni TTT, yang biasanya sibuk berdebat tentang alokasi biji kenari terbaik, mencium aroma kacang sukro dan menganggapnya sebagai panggilan jihad kuliner.
+
+Dipimpin oleh Ciprut (yang entah bagaimana berhasil turun dari menara dan kini mengenakan peci kecil yang dicurinya dari jemuran masjid sebelah), gerombolan tupai menyerbu alun-alun kota. Mereka bergerak dengan formasi teratur yang mengejutkan, membentuk barisan-barisan rapi, seolah dilatih oleh instruktur militer yang sangat menyukai kacang. Mereka mengepung Pak Sobirin, mata mereka berkilat-kilat penuh hasrat sukro.
+
+## Babak Keempat: Negosiasi Kacang dan Pemberontakan Filateli
+
+Situasi berkembang cepat dari sekadar hewan peliharaan nakal menjadi krisis komunal berskala penuh. Gerombolan tupai, yang kini secara de facto dipimpin oleh Ciprut Sang Pemakai Peci, tidak hanya menuntut pasokan kacang sukro tanpa batas, tetapi juga mulai menunjukkan tanda-tanda organisasi sosial yang kompleks. Mereka menggunakan stempel Durian Emas Berkilau yang dicuri Ciprut sebagai mata uang internal, memperdagangkannya untuk mendapatkan posisi strategis di dekat Pak Sobirin atau hak untuk menggerogoti kabel lampu hias alun-alun.
+
+Narator yang mencoba objektif pun akan kesulitan menggambarkan situasi ini. Para tupai tidak sekadar meminta; mereka melakukan apa yang bisa disebut sebagai "negosiasi agresif dengan elemen intimidasi berbasis jumlah". Beberapa tupai yang lebih berani mulai memanjat kaki celana Pak Sobirin, sementara yang lain membentuk blokade di sekitar kaki Jam Gedhe Raksasa, seolah mengancam akan merusaknya lebih parah jika tuntutan sukro mereka tidak dipenuhi.
+
+Pak Sobirin, terjebak antara rasa bersalah, ketakutan akan Perda Anti Sukro, dan kewalahan oleh diplomasi antarspesies yang tidak pernah ia pelajari di kursus sensus cuaca, mencoba bernegosiasi. "Baiklah, baiklah," katanya tergagap, "Bagaimana kalau kita buat sistem barter? Dua puluh kacang sukro untuk satu jam tidak mengganggu Bu Martini latihan keroncong? Atau mungkin... lima puluh sukro untuk tidak mengganti bendera merah putih di tiang alun-alun dengan kaus kaki bekas?"
+
+Para tupai, terutama Ciprut, tampak mempertimbangkan tawaran itu. Ciprut bahkan terlihat mengangguk-angguk kecil, seolah sedang melakukan analisis biaya-manfaat yang rumit. Namun, negosiasi terhenti ketika salah satu tupai, mungkin dari faksi radikal yang tidak puas dengan kepemimpinan Ciprut, melemparkan kulit kuaci ke arah patung pendiri kota, Pangeran Rengginang I. Ini dianggap sebagai deklarasi perang terbuka terhadap tatanan sosial Rengginang Renyah.
+
+## Babak Kelima: Restrukturisasi Infrastruktur ala Tupai
+
+Terinspirasi oleh aksi pelemparan kulit kuaci tersebut, gerombolan tupai memutuskan bahwa diplomasi kacang tidak cukup. Mereka membutuhkan tindakan nyata untuk menunjukkan ketidakpuasan mereka terhadap status quo (dan mungkin juga karena efek samping terlalu banyak mengonsumsi kacang sukro). Dimulailah fase "Restrukturisasi Infrastruktur Kota Rengginang Renyah" versi tupai.
+
+Berbekal alat-alat seadanya yang mereka temukan (tusuk sate bekas, tutup botol limun, sedotan plastik yang patah), pasukan tupai menyebar ke seluruh penjuru kota. Target pertama adalah sistem lalu lintas. Dalam waktu kurang dari satu jam, semua lampu lalu lintas di perempatan utama hanya menampilkan warna kuning, menciptakan simfoni klakson dan kebingungan massal yang membuat kemacetan Jakarta terlihat seperti tarian balet yang teratur.
+
+Selanjutnya, mereka mengalihkan perhatian ke sistem irigasi. Saluran irigasi utama yang mengairi sawah-sawah di pinggir kota dibelokkan secara paksa menggunakan bendungan darurat terbuat dari lumpur, daun pisang kering, dan beberapa sandal jepit yang hilang. Air kini mengalir deras menerjang taman bonsai milik Pak Lurah, menghanyutkan koleksi bonsai Pinus Cemara Emas berusia 50 tahun yang menjadi kebanggaannya. Pak Lurah hanya bisa menangis sambil memegangi sertifikat keaslian bonsainya yang basah kuyup.
+
+Puncak dari aksi restrukturisasi ini adalah modifikasi monumen kota. Patung Pangeran Rengginang I yang gagah berani di tengah alun-alun, dalam semalam berubah menjadi sebuah instalasi seni abstrak yang mengerikan. Para tupai, bekerja sama dengan efisiensi yang menakutkan, menutup seluruh patung dengan permen karet bekas yang mereka kumpulkan dari bawah bangku taman, lalu menghiasinya dengan koleksi tutup botol dan beberapa gigi palsu yang entah mereka temukan di mana. Karya ini mereka namai (melalui serangkaian pekikan dan gerakan ekor yang ditafsirkan oleh Pak Sobirin yang semakin putus asa) sebagai "Monumen Perjuangan Hak Nutrisi Hewan Pengerat".
+
+## Babak Keenam: Resolusi Melalui Kebosanan Monoton
+
+Warga Rengginang Renyah akhirnya mencapai batas kesabaran. Dipimpin oleh Bu Martini yang kini bersenjatakan biola sebagai alat pukul potensial, dan Pak Lurah yang berduka atas bonsainya, mereka berkumpul di alun-alun, siap menghadapi invasi tupai dengan apa pun yang mereka miliki: sapu lidi, centong nasi, dan beberapa gamelan dari sanggar PAKLA.
+
+Situasi tampak akan berubah menjadi konfrontasi fisik antara manusia dan tupai. Pak Sobirin mencoba menengahi sekali lagi, menawarkan proposal perdamaian berbasis kacang mete dan almond (yang harganya lebih mahal, menunjukkan keseriusannya). Namun, Ciprut dan para letnannya tampak tidak tertarik. Mereka sedang sibuk merencanakan fase berikutnya: mengganti semua genteng balai kota dengan kulit durian.
+
+Di tengah ketegangan yang memuncak, terjadi sesuatu yang tak terduga. Ciprut, dalam keisengannya menjelajahi panel kontrol tua di kaki Jam Gedhe Raksasa (yang ternyata tidak hanya mengontrol jam, tapi juga sistem pengeras suara darurat kota yang sudah lama tidak digunakan), secara tidak sengaja menekan tombol besar berwarna merah pudar bertuliskan "Pidato Motivasi Drainase Tahunan".
+
+Seketika, dari seluruh pengeras suara di Rengginang Renyah, terdengarlah rekaman suara monoton mantan kepala Dinas Pekerjaan Umum era Orde Baru yang sedang membacakan laporan setebal 500 halaman tentang pentingnya pemeliharaan gorong-gorong dan klasifikasi jenis-jenis sedimen saluran air. Suaranya datar, tanpa intonasi, diselingi batuk-batuk kecil dan desahan lelah.
+
+Efeknya pada para tupai sungguh ajaib. Keagresifan mereka luntur. Kilat di mata mereka meredup. Satu per satu, mereka mulai menguap. Beberapa bahkan tertidur pulas di tempat. Pidato tentang drainase itu ternyata memiliki tingkat kebosanan yang melampaui batas toleransi sistem saraf tupai. Dalam sepuluh menit, seluruh pasukan tupai, termasuk Ciprut, tergeletak lemas, sebagian besar tertidur, sisanya menatap kosong ke angkasa dengan ekspresi kekalahan eksistensial (maaf, maksud saya kekalahan yang sangat mendalam dan membosankan).
+
+Perda Anti Sukro pun akhirnya terungkap motivasi sebenarnya saat Pak Sobirin diadili secara adat oleh dewan tetua kota. Seorang pensiunan sekretaris walikota dari tahun 80-an mengakui bahwa perda itu dibuat murni karena ketidaksukaan pribadi sang walikota terhadap kacang sukro. Warga hanya bisa menggeleng-gelengkan kepala, menyadari bahwa absurditas birokrasi terkadang lebih aneh dari invasi tupai.
+
+## Babak Penutup: Pelajaran (yang Mungkin Tidak Sepenuhnya) Dipetik
+
+Invasi tupai berakhir bukan dengan ledakan, tapi dengan dengkuran kolektif. Ciprut "direhabilitasi" – ia dikirim ke kursus merajut miniatur kaos kaki yang diselenggarakan oleh Bu Martini sebagai bagian dari program deradikalisasi pengerat. Stempel Durian Emas Berkilau yang tersisa dikembalikan ke kantor pos, meskipun beberapa sudah terlanjur digunakan sebagai alas gelas oleh para tupai.
+
+Pak Sobirin, setelah membayar denda ringan karena melanggar Perda Anti Sukro (yang segera diamandemen menjadi lebih masuk akal), bersumpah tidak akan pernah lagi membawa tupai ke tempat umum. Ia memutuskan untuk mencari hewan peliharaan baru yang lebih tenang dan tidak terlalu tertarik pada revolusi berbasis kacang. Pilihannya jatuh pada sebuah batu kali jenis andesit, yang ia beri nama Brutus dan sering diajaknya jalan-jalan menggunakan kereta dorong bayi.
+
+Kota Rengginang Renyah perlahan kembali normal, meskipun Jam Gedhe Raksasa sesekali masih memainkan lagu dangdut koplo di jam-jam ganjil, sebagai pengingat abadi akan hari-hari ketika seekor tupai bernama Ciprut dan sebungkus kacang sukro hampir mengubah wajah kota selamanya. Dan itulah, saudara-saudara, alasan fundamental mengapa membawa tupai ke mana-mana, meskipun tampak seperti ide brilian bagi sebagian orang, seringkali berakhir dengan konsekuensi yang jauh lebih rumit dan absurd daripada yang bisa dibayangkan. Terutama jika tupai itu memiliki jiwa kepemimpinan dan akses ke stempel langka serta mekanisme jam raksasa.
+
+---
+
+**Illustration:** "A wide shot of a chaotic town square in Rengginang Renyah. In the center, a large, colonial-style clock tower (Jam Gedhe Raksasa) has musical notes and dangdut lyrics symbols flying out of its belfry. Below, a massive crowd of squirrels, led by one small squirrel (Ciprut) wearing a tiny tilted peci hat, are aggressively negotiating with a bewildered man (Pak Sobirin) holding oversized bags of 'Kacang Sukro'. Some squirrels are using rare 'Durian Emas Berkilau' postage stamps as poker chips, while others are modifying a statue of a town founder with chewed bubblegum and bottle caps. In the background, traffic lights are stuck on yellow, and a woman (Bu Martini) angrily brandishes a violin like a weapon."

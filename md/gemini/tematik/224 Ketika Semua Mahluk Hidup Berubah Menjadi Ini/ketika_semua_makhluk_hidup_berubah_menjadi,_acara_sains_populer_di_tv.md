@@ -1,0 +1,89 @@
+# Frekuensi Fauna dan Flora yang Agak Laen
+
+Di kota Pudarasa, yang terkenal akan koleksi tutup botol soda antik dan misteri kenapa semua lampu lalu lintasnya selalu berwarna jingga, terjadi sebuah peristiwa yang kelak akan dikenang sebagai "Peristiwa Penyiaran Akbar". Suatu pagi, tanpa aba-aba atau iklan layanan masyarakat sebelumnya, seluruh makhluk hidup—dari amoeba bersel tunggal yang sedang asyik membelah diri hingga Pak Sobirin yang sedang mencoba mengingat di mana ia meletakkan kunci motornya—berubah. Bukan menjadi patung mentega atau kumpulan puisi buruk, melainkan menjadi acara sains populer di televisi.
+
+## Babak Satu: Statis di Pagi Hari
+
+Pak Sobirin terbangun bukan karena alarm jam weker digitalnya yang berbunyi seperti sekawanan bebek terkejut, melainkan oleh suara narator bariton yang bergema dari dalam dirinya sendiri. "Pada kedalaman mikroskopis," suara itu berujar dengan nada datar namun informatif, "spora jamur Aspergillus fumigatus memulai perjalanan udaranya, menumpang pada arus konvektif yang disebabkan oleh perbedaan suhu antara permukaan kulit mamalia dan udara sekitar."
+
+Pak Sobirin, yang kini secara esensial adalah sebuah dokumenter hitam-putih tahun 1970-an tentang mikologi dengan fokus pada penyebaran spora, duduk di tepi ranjang. Ia mencoba menggaruk kepalanya, sebuah tindakan yang segera disertai narasi detail tentang sudut optimal sendi siku dan gaya gesek antara ujung jari dan kulit kepala. "Gerakan mekanis ini," lanjut suara itu tanpa henti, "berpotensi mengganggu koloni mikroorganisme yang berdiam di stratum korneum."
+
+Di sebelahnya, Bu Ratih, istrinya, tidak lagi mendengkur pelan seperti biasanya. Ia kini memancarkan cahaya biru lembut dari kulitnya, disertai alunan musik orkestra yang dramatis. Ia telah bertransformasi menjadi episode definisi tinggi tentang kehidupan laut dalam, khususnya fenomena bioluminesensi pada ikan sungut ganda (Lophiiformes). "Di kedalaman abisal," suara naratornya, yang kontras dengan Pak Sobirin, terdengar penuh kekaguman dan sedikit terlalu bersemangat untuk pukul enam pagi, "kegelapan adalah kanvas mutlak. Namun, kehidupan menemukan cara... untuk bersinar!" Setiap kali Bu Ratih bergerak, misalnya membalikkan badan, efek suara gelembung bawah air dan gesekan lempeng tektonik samar terdengar.
+
+"Bu," Pak Sobirin mencoba berkata, tetapi yang keluar adalah penjelasan lanjutan tentang struktur hifa jamur. Suara naratornya sendiri yang mengambil alih. Ia menunjuk ke arah istrinya. "Organisme di sebelah," narator Pak Sobirin melanjutkan dengan nada analitis, "menunjukkan adaptasi ekstrem terhadap lingkungan tanpa cahaya, memanfaatkan reaksi kimia kompleks untuk menghasilkan foton."
+
+Bu Ratih, atau lebih tepatnya, episode "Keajaiban Laut Dalam: Pesta Cahaya Abisal", merespons. Cahayanya berkedip-kedip mengikuti irama musik yang semakin megah. Naratornya menyahut, "Komunikasi antarspesies di zona hadal seringkali bergantung pada sinyal visual yang rumit, sebuah tarian cahaya di tengah tekanan yang menghancurkan."
+
+Percakapan pagi mereka kini menyerupai dua saluran televisi berbeda yang diputar bersamaan, satu tentang jamur membosankan, satu lagi tentang ikan laut dalam yang spektakuler. Mencoba membahas rencana sarapan menjadi tantangan tersendiri. Ketika Pak Sobirin mencoba bertanya soal roti tawar, naratornya malah menjelaskan kandungan ragi Saccharomyces cerevisiae. Ketika Bu Ratih hendak menjawab, naratornya justru mengulas tentang strategi berburu ikan viperfish menggunakan umpan bercahaya.
+
+Kucing Belang mereka, seekor kucing kampung tiga warna dengan reputasi suka mencuri ikan asin, tidak luput dari transformasi ini. Ia kini adalah acara sains anak-anak beranggaran rendah tentang listrik statis. Setiap kali ia menggesekkan badannya ke perabotan—kebiasaan yang kini menjadi lebih sering—terdengar efek suara "Zzzzt!" kartun dan percikan api animasi CGI murahan tampak samar di bulunya. Ia mengejar seekor cicak (yang kini telah menjadi demonstrasi singkat tentang regenerasi ekor kadal, lengkap dengan grafik panah-panah), namun gerakannya terus-menerus menghasilkan penjelasan ceria tentang transfer elektron antar permukaan isolator. "Ingat ya adik-adik," suara narator Kucing Belang yang melengking ceria berkata, "jangan coba ini di rumah tanpa pengawasan orang tua atau fisikawan partikel bersertifikat!"
+
+## Babak Dua: Pasar Pagi yang Penuh Program
+
+Pergi ke pasar pagi di Kota Pudarasa kini memerlukan tingkat kesabaran dan kemampuan multitasking auditori yang luar biasa. Udara dipenuhi bukan hanya oleh aroma bumbu dan teriakan pedagang, tetapi juga oleh campuran narasi ilmiah dari berbagai genre dan kualitas produksi.
+
+Ibu penjual sayur langganan Bu Ratih, yang dikenal dengan julukan Mbok Genjer karena spesialisasinya, kini adalah sebuah segmen dari program "Keajaiban Fotosintesis untuk Pemula". Setiap kali ia menimbang kangkung atau bayam, naratornya dengan antusias menjelaskan peran klorofil dan siklus Calvin, seringkali dengan diagram sederhana yang seolah-olah terproyeksi samar di atas tumpukan sayuran. "Dan lihatlah! Energi matahari diubah menjadi energi kimia tepat di depan mata kita! Menakjubkan, bukan?" seru narator Mbok Genjer, sementara Mbok Genjer sendiri hanya tersenyum datar, menyerahkan kantong plastik berisi bayam yang kini disertai penjelasan tentang kandungan zat besi dan manfaatnya bagi hemoglobin.
+
+Di sebelahnya, penjual ayam potong, Pak Jago, telah menjadi episode investigatif berjudul "Anatomi Unggas: Di Balik Lezatnya Paha Atas". Dengan suara narator yang dalam dan sedikit mengancam, mirip suara di trailer film thriller, setiap potongan ayam dijelaskan struktur otot, tulang, dan sistem sarafnya. "Perhatikan serat otot pektoralis mayor," narator Pak Jago berujar dramatis saat ia membelah dada ayam, "kontraksinya memungkinkan gerakan mengepak yang kuat... atau dalam kasus ini, menjadi sajian makan malam yang memuaskan." Beberapa pelanggan tampak sedikit kehilangan nafsu makan.
+
+Pak Sobirin, yang masih terus-menerus menarasikan penyebaran spora jamur bahkan saat mencoba memilih tomat, merasa agak terganggu. Ia mendekati seorang penjual buah yang telah berubah menjadi acara kuis sains interaktif berjudul "Tebak Kandungan Vitamin!". "Selamat datang kembali di 'Tebak Kandungan Vitamin'!" seru suara riang dari penjual buah itu, yang tubuhnya kini dihiasi grafis tanda tanya berputar. "Pertanyaan hari ini: Buah manakah yang memiliki kandungan potasium tertinggi per 100 gram? A. Pisang Ambon, B. Alpukat Mentega, atau C. Durian Lokal Unggulan?" Pak Sobirin hanya ingin membeli jeruk, tetapi ia terpaksa menunggu segmen kuis selesai, lengkap dengan jingle dan tepuk tangan penonton studio virtual.
+
+Sementara itu, Bu Ratih, dengan cahaya bioluminesennya yang kini sedikit redup karena berada di bawah sinar matahari pagi (naratornya menjelaskan ini sebagai adaptasi terhadap perubahan tingkat cahaya sekitar), mencoba menawar harga ikan tongkol. Penjual ikan tersebut telah menjadi dokumenter gaya lama tentang migrasi ikan pelagis, dengan rekaman arsip yang agak buram dan musik latar yang monoton. Percakapan mereka menjadi aneh:  
+"Tiga puluh ribu saja, Pak?" tanya Bu Ratih, cahayanya berkedip lembut.  
+Narator Bu Ratih: "Di palung terdalam, negosiasi sumber daya adalah kunci bertahan hidup..."  
+Penjual Ikan (sambil membersihkan sisik): "...menempuh ribuan kilometer, mengikuti arus laut purba..." (suara naratornya datar).  
+Narator Bu Ratih: "...menggunakan sinyal visual untuk menunjukkan dominasi atau... keinginan mendapatkan diskon."  
+Penjual Ikan: "...menghadapi predator dan jaring nelayan..."  
+Pak Sobirin (mendekat): "Sporangium Rhizopus stolonifer melepaskan ribuan spora hitam..." (naratornya tetap pada topik jamur).  
+Kucing Belang (menggesek kaki Bu Ratih): "Zzzzt! Elektron berpindah dari bulu kucing ke serat kain celana! Seru kan?" (narator anak-anak).
+
+Situasi ini, menurut beberapa pengamat (yang kini telah menjadi program analisis data statistik atau studi perilaku sosial), mulai menunjukkan pola. Makhluk yang lebih kompleks cenderung menjadi program dengan anggaran lebih besar atau topik yang lebih rumit. Serangga kecil seringkali menjadi klip edukasi singkat berdurasi 30 detik tentang siklus hidup atau kamuflase. Tumbuhan, tergantung jenisnya, bisa menjadi apa saja dari tutorial berkebun time-lapse hingga penjelasan mendalam tentang biokimia getah.
+
+## Babak Tiga: Rapat Kelurahan yang Informatif Secara Berlebihan
+
+Kantor Kelurahan Pudarasa menjadi pusat kekacauan informatif. Pak Lurah Setiawan, seorang pria berperut buncit dengan kumis melintang yang mengesankan, kini adalah perwujudan program pemerintah era Orde Baru tentang "Penyuluhan Kebersihan Lingkungan dan Pengelolaan Sampah Terpadu". Lengkap dengan jingle "Bersih itu Sehat, Sampah pada Tempatnya!" yang diputar setiap beberapa menit dan grafis sederhana yang menampilkan keluarga tersenyum membuang sampah dengan benar.
+
+Rapat koordinasi mingguan yang biasanya membahas masalah saluran air tersumbat atau persiapan lomba panjat pinang 17 Agustus kini menjadi forum ilmiah yang tidak disengaja.  
+"Jadi, mengenai saluran air di RT 03," Pak Lurah memulai, atau mencoba memulai.  
+Narator Pak Lurah (dengan nada penyuluhan yang sedikit menggurui): "Saluran drainase yang tersumbat merupakan sarang ideal bagi vektor penyakit seperti nyamuk Aedes aegypti. Ingatlah untuk selalu membersihkan selokan secara berkala! Gotong royong adalah kunci!" Jingle "Bersih itu Sehat" mulai mengalun pelan.  
+Ketua RT 01, seorang pensiunan guru fisika, kini menjadi episode "Cara Kerja Alam Semesta" yang membahas mekanika fluida dan tekanan hidrostatis. "Secara prinsip," naratornya menjelaskan dengan animasi galaksi berputar sebagai latar belakang virtual, "penyumbatan meningkatkan tekanan balik, sesuai dengan persamaan Bernoulli..."  
+Ketua RT 02, seorang ibu rumah tangga yang gemar menonton telenovela, secara ironis berubah menjadi program investigasi skeptis berjudul "Mitos dan Fakta Sains Populer". Naratornya yang sinis langsung menyela, "Namun, klaim bahwa membersihkan selokan seminggu sekali secara signifikan mengurangi populasi nyamuk masih diperdebatkan dalam beberapa studi meta-analisis terkontrol..."  
+Ketua RT 03, yang rumahnya paling dekat dengan saluran air bermasalah, telah menjadi dokumenter tentang ekosistem lahan basah, lengkap dengan suara katak dan rekaman lumpur dari dekat. "Di lingkungan mikro ini," naratornya berbisik seolah takut mengganggu satwa liar, "akumulasi detritus organik menciptakan habitat unik bagi..."
+
+Pak Sobirin, yang hadir sebagai perwakilan warga senior, hanya bisa menyumbangkan narasi tentang jamur yang mungkin tumbuh di dinding saluran yang lembab. Sementara Bu Ratih, duduk di sebelahnya, memancarkan cahaya biru redup sambil naratornya menjelaskan adaptasi makhluk hidup terhadap lingkungan hipoksia (kekurangan oksigen) yang mungkin terjadi di air selokan yang tergenang.
+
+Rapat berlangsung selama tiga jam. Tidak ada keputusan konkret yang tercapai mengenai saluran air, tetapi semua yang hadir pulang dengan pemahaman mendalam (atau setidaknya paparan berulang) tentang fisika fluida, entomologi, skeptisisme ilmiah, ekologi lahan basah, mikologi jamur air, dan bioluminesensi dalam kondisi minim cahaya. Ditambah lagi, jingle kebersihan Pak Lurah kini terngiang-ngiang di kepala semua orang.
+
+## Babak Empat: Romansa Sains dan Kehidupan Sehari-hari
+
+Kehidupan pribadi Pak Sobirin dan Bu Ratih menjadi sebuah eksperimen dalam komunikasi antar-genre. Makan malam romantis di rumah kini diterangi oleh cahaya bioluminesen lembut dari Bu Ratih, sementara Pak Sobirin tanpa sengaja memberikan kuliah tentang fermentasi pada tapai singkong yang mereka makan sebagai hidangan penutup.  
+"Cahaya ini," narator Bu Ratih menjelaskan dengan musik syahdu, "adalah hasil dari luciferin dan luciferase, sebuah simfoni kimiawi yang menandakan..."  
+"...proses pemecahan gula kompleks oleh khamir Saccharomyces," potong narator Pak Sobirin dengan datar, "menghasilkan etanol dan karbon dioksida sebagai produk sampingan."
+
+Mencoba menonton televisi bersama menjadi pengalaman meta yang membingungkan. Mereka menyalakan TV (yang untungnya masih berfungsi normal sebagai benda mati) dan menemukan sebuah acara—ironisnya—dokumenter alam. Terjadilah tiga lapisan narasi: narator TV, narator Bu Ratih (yang membandingkan perilaku hewan di layar dengan ikan laut dalam), dan narator Pak Sobirin (yang mengidentifikasi jenis-jenis lumut kerak yang mungkin tumbuh di lokasi syuting acara tersebut).
+
+Kucing Belang seringkali menyela momen-momen tenang dengan demonstrasi listrik statisnya. Suatu malam, saat Pak Sobirin dan Bu Ratih sedang mencoba menikmati teh hangat di teras, Kucing Belang melompat ke pangkuan Bu Ratih.  
+"Zzzzt! Wow! Lihat teman-teman!" seru narator anak-anak Kucing Belang. "Terjadi transfer muatan negatif dari bulu Kucing Belang ke sweater wol Ibu Ratih! Sekarang Ibu Ratih mungkin sedikit bermuatan negatif!"  
+Benar saja, rambut Bu Ratih sedikit berdiri, dan cahaya bioluminesennya berkedip sedikit lebih cepat. Narator Bu Ratih segera merespons, "Fenomena medan listrik eksternal dapat mempengaruhi proses biologis tertentu pada tingkat seluler, meskipun mekanisme pastinya di kedalaman laut masih menjadi subjek penelitian..."
+
+Ada gosip yang beredar di Kota Pudarasa tentang bagaimana "Peristiwa Penyiaran Akbar" ini mempengaruhi aspek kehidupan lainnya. Pernikahan menjadi rumit jika satu pasangan adalah program anak-anak ceria dan yang lainnya adalah dokumenter suram tentang entropi dan kematian panas alam semesta. Proses melahirkan dilaporkan kini disertai narasi detail tentang biologi perkembangan embrio, kontraksi uterus, dan kadang-kadang, segmen animasi tentang pembelahan sel. Bayi yang baru lahir biasanya langsung menjadi program pengenalan sains dasar, seperti "Bentuk dan Warna di Sekitar Kita" atau "Belajar Menghitung Sampai Sepuluh Bersama Protozoa!".
+
+## Babak Lima: Mencari Remote Kosmik
+
+Beberapa warga Kota Pudarasa mulai berteori tentang penyebab fenomena aneh ini. Ada yang menyalahkan sinyal 5G (meskipun mereka kini menjadi program yang menjelaskan spektrum elektromagnetik). Ada yang menduga ini adalah eksperimen alien (dan kini menjadi episode "Pencarian Kehidupan Ekstraterestrial"). Ada pula yang pasrah dan mencoba beradaptasi, seperti membuka "Klinik Terapi Narasi" untuk membantu orang mengatasi narator internal yang terlalu cerewet atau tidak sesuai dengan kepribadian asli mereka.
+
+Pak Sobirin, dalam salah satu momen langka di mana narator jamurnya sedang jeda iklan (atau mungkin hanya mengambil napas), memiliki sebuah gagasan. "Bagaimana jika," ia bergumam pada Bu Ratih, "ini semua seperti... televisi? Dan ada yang memegang remotenya?"  
+Narator Bu Ratih segera menyahut, "Hipotesis kendali eksternal atas realitas teramati adalah konsep yang telah dieksplorasi dalam fisika teoretis dan... fiksi ilmiah populer." Cahayanya berkedip-kedip penuh arti.  
+Narator Pak Sobirin kembali aktif, "Analogi sistem kompleks dengan perangkat teknologi buatan manusia seringkali menyederhanakan realitas biologis yang jauh lebih bernuansa..."
+
+Meskipun naratornya skeptis, gagasan tentang "Remote Kosmik" mulai menyebar. Orang-orang mulai melihat ke langit, bukan mencari UFO, tetapi mencari tombol 'Off' raksasa. Beberapa mencoba melakukan ritual aneh, seperti mengarahkan remote TV mereka ke bulan atau mencoba mengubah 'saluran' mereka dengan berkonsentrasi sangat keras. Kucing Belang, dalam upayanya sendiri, terus menggesekkan diri ke antena radio tua di atap rumah, menghasilkan banyak suara "Zzzzt!" tapi tidak ada perubahan siaran.
+
+Pada akhirnya, tidak ada remote yang ditemukan. Tidak ada penjelasan yang memuaskan. Orang-orang Kota Pudarasa, dan mungkin seluruh dunia, perlahan-lahan menerima kenyataan baru mereka. Mereka adalah acara sains berjalan. Kehidupan terus berjalan, kini dengan soundtrack, narasi, dan kadang-kadang, efek khusus beranggaran rendah.
+
+Pak Sobirin belajar untuk hidup dengan narator jamurnya, sesekali menemukan fakta menarik tentang Penicillium saat sedang menyikat gigi. Bu Ratih menjadi daya tarik lokal saat malam hari, cahaya bioluminesennya menerangi jalanan gang yang gelap, sementara naratornya terus memberikan fakta menakjubkan tentang tekanan hidrostatik dan adaptasi makhluk laut dalam. Kucing Belang menjadi favorit anak-anak, sumber hiburan dan pelajaran sains dasar tentang listrik statis.
+
+Mungkin, pikir Pak Sobirin suatu sore, sambil mendengarkan naratornya menjelaskan siklus hidup jamur lendir, ini tidak terlalu buruk. Setidaknya, hidup tidak pernah membosankan. Selalu ada sesuatu yang baru untuk dipelajari, bahkan jika itu adalah detail intim tentang proses pencernaan rayap yang tiba-tiba dinarasikan oleh tetangga sebelah saat sedang menyiram tanaman. Dunia telah menjadi ensiklopedia hidup yang sedikit terlalu berisik. Dan di suatu tempat, mungkin, ada penonton kosmik yang sedang asyik menonton, atau mungkin sudah bosan dan mengganti saluran ke program lain tentang supernova atau pembuatan keju. Siapa tahu? Yang jelas, acara harus terus berlanjut.
+
+---
+
+**Illustration:** "A slightly chaotic morning market scene in an Indonesian town square. A middle-aged man (Pak Sobirin) looks confused as faint, black-and-white diagrams of mushroom spores seem to emanate from him. Beside him, a woman (Bu Ratih) glows with a soft blue light, and subtle CGI outlines of deep-sea anglerfish shimmer around her. A striped cat at their feet has cartoonish yellow 'Zzzzt!' effects around its fur as it rubs against a vegetable stall. The vegetable seller beams while ghostly animated diagrams of photosynthesis appear above her cabbages. Other shoppers in the background also show faint visual cues of different science shows (e.g., simple weather maps, DNA helixes, star charts)."

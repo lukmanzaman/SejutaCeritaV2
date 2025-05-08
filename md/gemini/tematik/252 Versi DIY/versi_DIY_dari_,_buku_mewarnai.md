@@ -1,0 +1,66 @@
+# Proyeksi Kromatik Sudiro Pamplemousse
+
+## Bab Satu: Di Mana Ambisi dan Kertas Daur Ulang Bertemu
+
+Sudiro Pamplemousse bukanlah pria yang mudah puas dengan status quo, terutama jika status quo tersebut melibatkan apa yang ia sebut sebagai "Tirani Garis Hitam Pra-cetak". Selama bertahun-tahun, Sudiro, seorang mantan akuntan pajak Divisi Pengembalian Dana yang Terlalu Rumit (sebuah divisi yang dibubarkan karena tingkat kerumitannya melampaui kapasitas pemahaman kepala divisinya sendiri), telah menyimpan dendam kesumat terhadap industri buku mewarnai komersial.
+
+"Mereka mendikte imajinasi!" gerutunya pada suatu Selasa pagi kepada pot kaktusnya, Agavebert Einstein (nama yang diberikan Sudiro setelah kaktus itu secara misterius selamat dari insiden tumpahan kopi dan rumus perhitungan depresiasi aset). "Garis-garis itu! Begitu dogmatis! Seolah-olah jerapah harus berwarna kuning kecoklatan dengan bercak heksagonal yang presisi! Bagaimana jika seseorang ingin jerapah berwarna biru langit dengan pola paisley? Apakah dunia akan runtuh? Apakah konstelasi bintang akan bergeser?"
+
+Agavebert Einstein, seperti biasa, hanya diam membisu, yang oleh Sudiro diinterpretasikan sebagai persetujuan filosofis yang mendalam. Maka, dengan semangat revolusioner yang biasanya hanya ditemukan pada pemimpin kudeta negara kecil atau penemu saus sambal jenis baru, Sudiro memutuskan untuk mengambil tindakan. Ia akan menciptakan buku mewarnai versinya sendiri. Sebuah Proyek Mandiri, sebuah Manifesto Pigmen, sebuah jawaban telak terhadap hegemoni garis hitam.
+
+Proyek ini dimulai di garasi Sudiro, sebuah ruang yang lebih mirip laboratorium alkemis yang gagal daripada tempat menyimpan mobil (mobilnya sendiri sudah bertahun-tahun diparkir di jalan, mengumpulkan denda tilang dan lapisan debu yang hampir mencapai status geologis). Bahan utamanya adalah tumpukan kertas daur ulang yang ia peroleh dari Departemen Penghancuran Dokumen Rahasia yang Tidak Terlalu Rahasia Lagi, dengan harga sangat miring setelah ia berhasil meyakinkan petugasnya bahwa kertas-kertas itu akan digunakan untuk "Proyek Reklamasi Imajinasi Nasional Skala Mikro". Petugas itu, yang lebih tertarik pada teka-teki silang di koran kemarin, hanya mengangguk dan menyuruh Sudiro membawa pergi tumpukan itu sebelum jam makan siang.
+
+## Bab Dua: Komponen Tak Lazim dan Semangat Kemandirian yang Dipertanyakan
+
+Masalah pertama adalah gambar. Sudiro menolak mentah-mentah gambar-gambar klise seperti putri duyung, mobil balap, atau pemandangan gunung dengan dua puncak dan matahari di tengahnya ("Puncak kreativitas yang dangkal!" cibirnya). Ia menginginkan sesuatu yang lebih... konseptual. Sesuatu yang menantang persepsi.
+
+Pilihan pertamanya jatuh pada pola abstrak yang terinspirasi dari keramik kamar mandi tetangganya, Ibu Rembulan. Ia menghabiskan tiga jam menatap ubin-ubin itu dari balik pagar bambu (yang sedikit reyot), membuat sketsa kasar di buku catatannya, sementara Ibu Rembulan sesekali melongok curiga dari jendela dapurnya. Gambar kedua adalah interpretasi artistik dari struk belanja supermarket yang sudah lecek, menonjolkan "keindahan fana dari konsumerisme impulsif". Gambar ketiga, dan yang paling ambisius, adalah diagram alir yang sangat kompleks tentang cara membuat teh celup yang sempurna, lengkap dengan anotasi tentang suhu air optimal dan lintasan orbital kantong teh saat dicelupkan.
+
+Masalah kedua, dan yang lebih pelik, adalah tinta untuk garis-garisnya. Sudiro alergi terhadap tinta pabrikan standar ("Terlalu komersial! Terlalu… hitam!"). Setelah serangkaian eksperimen yang melibatkan jus bit (terlalu merah muda), arang batok kelapa (terlalu berdebu dan membuat bersin), dan ekstrak kunyit (terlalu kuning dan meninggalkan noda permanen di segala hal), ia akhirnya menemukan formula yang 'sempurna': campuran antara ekstrak kangkung yang difermentasi selama tepat 72 jam di bawah sinar bulan purnama (menurut almanak petani warisan kakek buyutnya) dan sejumput serbuk halus yang ia yakini sebagai debu meteorit asli (dibeli dari situs lelang daring bernama "Kosmos di Kotak Anda", meski kemungkinan besar itu hanyalah amplas bekas). Hasilnya adalah tinta berwarna hijau lumut kusam yang berbau samar seperti kaus kaki basah dan harapan yang pupus.
+
+"Ah, aroma otentisitas!" seru Sudiro, mengabaikan fakta bahwa Agavebert Einstein tampak sedikit layu di sudut ruangan.
+
+Penjilidan adalah tantangan terakhir. Stapler biasa terlalu… biasa. Jahitan benang terlalu… feminin (menurut standar maskulinitas Sudiro yang agak ketinggalan zaman). Ia membutuhkan sesuatu yang lebih… permanen. Sesuatu yang menyegel mahakaryanya dengan kekuatan kosmik. Jawabannya datang dari iklan televisi tengah malam yang ditontonnya saat insomnia melanda: "Lem Semesta Rekat Abadi – Merekatkan Segalanya, Selamanya, Bahkan Mungkin Keretakan Rumah Tangga Anda!" Dengan keyakinan penuh pada janji pemasaran yang bombastis, Sudiro memesan satu tabung besar. Lem itu tiba dalam kemasan timah yang mencurigakan, tanpa instruksi penggunaan, hanya peringatan kecil: "Gunakan di area berventilasi baik. Sangat baik. Mungkin di luar angkasa." Sudiro mengabaikannya.
+
+Maka, lahirlah "Proyeksi Kromatik Sudiro Pamplemousse: Sebuah Eksplorasi Mandiri Melalui Garis dan Ruang Kosong". Lima belas eksemplar pertama dicetak, dijilid dengan Lem Semesta Rekat Abadi, dan siap untuk merevolusi dunia… atau setidaknya kompleks perumahan tempat Sudiro tinggal.
+
+## Bab Tiga: Lem Semesta, Ibu Rembulan, dan Konsekuensi Tak Terduga dari Mewarnai Ubin
+
+Korban pertama, atau mungkin lebih tepatnya, partisipan pertama dalam eksperimen besar Sudiro ini, adalah Ibu Rembulan. Sebagai permintaan maaf karena telah menguntit pola ubin kamar mandinya, Sudiro memberinya satu eksemplar buku mewarnainya, lengkap dengan satu set krayon murah yang ujungnya sudah tumpul.
+
+"Ini, Bu Rembulan," kata Sudiro dengan nada seorang filantropis seni. "Bebaskan jiwa kreatif Anda dari belenggu garis hitam tiranikal! Warnailah ubin imajiner ini sesuka hati!"
+
+Ibu Rembulan, seorang wanita praktis yang lebih tertarik pada diskon deterjen daripada revolusi artistik, menerima buku itu dengan senyum tipis yang menyimpan kebingungan. Malam itu, karena bosan menunggu episode terbaru sinetron kesayangannya, ia memutuskan untuk mencoba buku aneh pemberian Sudiro. Ia memilih halaman dengan pola ubin yang familiar itu.
+
+Apa yang terjadi selanjutnya sulit dijelaskan dengan terminologi psikologi konvensional. Saat Ibu Rembulan mulai mewarnai kotak-kotak hijau lumut kusam itu dengan warna merah menyala, kuning cerah, dan biru elektrik, sesuatu yang aneh terjadi. Ia merasa… terhubung. Terhubung dengan pola ubin itu. Bukan hanya pola di buku, tapi juga pola ubin asli di kamar mandinya. Ia mulai melihat keindahan geometris yang mendalam dalam susunannya, simetri yang agung, filosofi tersembunyi di balik nat-natnya yang mulai menghitam.
+
+Keesokan paginya, suami Ibu Rembulan menemukannya duduk bersila di lantai kamar mandi, menatap ubin dengan intensitas seorang biksu Zen yang baru saja mencapai pencerahan. Ia memegang krayon merah di satu tangan dan bergumam tentang "harmoni spasial antar-keramik" dan "potensi transendental dari glasir ganda". Ia menolak sarapan, mengabaikan panggilan telepon dari klub arisannya, dan hanya ingin bermeditasi di atas keagungan ubin kamar mandinya.
+
+Kejadian serupa menimpa Pak Bronto, ketua RT yang terkenal galak, setelah ia dengan enggan menerima buku mewarnai dari Sudiro (sebagai 'alat bantu relaksasi pasca-rapat warga yang menegangkan'). Pak Bronto memilih halaman diagram alir pembuatan teh. Beberapa jam kemudian, istrinya melaporkan bahwa Pak Bronto mulai berbicara dengan aksen Inggris yang aneh, bersikeras bahwa teh harus diseduh tepat pada suhu 93,7 derajat Celsius, dan, yang paling mengkhawatirkan, mulai mengeong pelan setiap kali merasa frustrasi – sebuah efek samping yang tidak tercantum dalam diagram alir mana pun. Rupanya, saat mewarnai, pikirannya secara tidak sengaja terpaku pada kucing peliharaannya yang sedang tidur di dekatnya.
+
+Kekacauan kecil mulai merebak di kompleks perumahan. Seorang remaja yang mewarnai gambar struk belanja mulai terobsesi mengumpulkan label harga. Seorang pensiunan guru mulai menjelaskan teori relativitas kepada pot bunganya setelah mewarnai halaman pola abstrak yang menyerupai nebula. Sumber masalahnya bukanlah tinta kangkung fermentasi yang berbau aneh, atau gambar-gambar konseptual yang membingungkan. Bukan. Itu adalah Lem Semesta Rekat Abadi. Lem super kuat itu, yang dibeli Sudiro dari iklan TV tengah malam, ternyata memiliki efek samping yang tidak tercantum dalam brosur (karena memang tidak ada brosur). Lem itu, entah bagaimana caranya, menciptakan hubungan psikis sementara antara orang yang mewarnai dan konsep dari apa yang mereka warnai. Ia merekatkan pikiran ke objek fokus. Sebuah fitur yang, harus diakui, tidak pernah terpikirkan oleh Sudiro.
+
+## Bab Empat: Birokrasi, Alergi, dan Penolakan Paten yang Sangat Logis (Menurut Mereka)
+
+Alih-alih panik atau merasa bersalah atas kekacauan yang ditimbulkannya, Sudiro Pamplemousse justru melihat ini sebagai sebuah terobosan. "Luar biasa!" serunya kepada Agavebert Einstein, yang kini daunnya sedikit menguning (mungkin karena stres). "Ini bukan sekadar buku mewarnai! Ini adalah alat pemicu empati lintas-objek! Sebuah jembatan menuju kesadaran kolektif tingkat dasar! Aku harus mematenkannya!"
+
+Dengan semangat membara, Sudiro menyusun formulir aplikasi paten yang terdiri dari 47 halaman, ditulis tangan dengan tinta kangkung fermentasi kebanggaannya, menjelaskan secara rinci "Mekanisme Psiko-Adesif dari Proyeksi Kromatik Berbasis Lem Semesta". Ia bahkan menyertakan grafik pai yang dibuat dari daun kangkung asli untuk mengilustrasikan potensi pasar.
+
+Ia membawa tumpukan formulir itu ke kantor Departemen Optimalisasi Kebahagiaan Melalui Pigmen Terapan (DOKMPT), sebuah lembaga pemerintah yang baru dibentuk dengan tugas yang sangat tidak jelas. Petugas di meja depan, seorang pria bernama Wawan Saptamurti yang tampak lelah dengan kehidupan dan tumpukan formulir di mejanya, menerima aplikasi Sudiro dengan enggan.
+
+Seminggu kemudian, Sudiro menerima surat penolakan. Alasannya? Bukan karena klaim patennya yang absurd tentang lem yang menghubungkan pikiran dengan ubin kamar mandi. Bukan juga karena potensi bahaya publik yang jelas. Bukan. Aplikasinya ditolak karena dua alasan utama:
+
+  1. **Formulir Tidak Dapat Dipindai:** Mesin pemindai dokumen otomatis di DOKMPT ternyata memiliki reaksi alergi yang parah terhadap ekstrak kangkung fermentasi. Setiap kali formulir Sudiro dimasukkan, mesin itu mengeluarkan bunyi sirene aneh, menyemprotkan busa berwarna ungu, dan menampilkan pesan error: "Ancaman Sayuran Tak Dikenal Terdeteksi. Hubungi Unit Anti-Terorisme Agraris."
+
+  2. **Grafik Pai Tidak Sesuai Standar:** Penggunaan daun kangkung asli sebagai bahan grafik pai dianggap "tidak profesional" dan "berpotensi menarik hama". Lampiran peraturan DOKMPT nomor 345/B/VII/2024 secara spesifik menyatakan bahwa semua grafik pai harus dibuat menggunakan perangkat lunak presentasi standar, dengan palet warna yang telah disetujui oleh Komite Estetika Birokrasi.
+
+
+
+
+Sudiro Pamplemousse terpukul. Bukan karena penemuannya dianggap berbahaya atau gila, tapi karena birokrasi telah menghalangi visinya dengan alasan teknis yang remeh temeh. "Mereka tidak mengerti seni!" ratapnya pada Agavebert Einstein, yang kini benar-benar layu. "Mereka terjebak dalam formalitas! Kangkungku adalah metafora untuk pertumbuhan organik dari ide!"
+
+Akhirnya, sisa buku "Proyeksi Kromatik Sudiro Pamplemousse" ditarik dari peredaran oleh Pak Bronto (yang sudah berhenti mengeong tapi masih memiliki keinginan kuat untuk minum teh pada pukul lima sore tepat), bukan karena efek lemnya yang aneh, tapi karena dianggap "Mengganggu Ketertiban Umum dan Berpotensi Menyebabkan Alergi pada Perangkat Kantor". Sudiro, dalam memoarnya yang tidak pernah diterbitkan (ditulis juga dengan tinta kangkung), menyalahkan konspirasi industri buku mewarnai komersial dan ketidakefisienan birokrasi atas kegagalan revolusi pigmennya. Lem Semesta Rekat Abadi tidak pernah disebut-sebut lagi, mungkin karena Sudiro sendiri secara tidak sengaja merekatkan tutup botolnya ke langit-langit garasi. Dan Ibu Rembulan? Ia akhirnya bosan dengan ubinnya dan menemukan minat baru pada pola awan kumulonimbus, untungnya tanpa bantuan buku mewarnai apa pun.
+
+---
+
+**Illustration:** "A middle-aged Indonesian woman (Ibu Rembulan) with wide, mesmerized eyes sits cross-legged on a bathroom floor, intensely staring at the mundane tile patterns as if discovering the secrets of the universe. A brightly but messily colored coloring book page featuring abstract tile designs lies beside her, next to scattered cheap crayons. In the slightly out-of-focus background, a quirky, bespectacled Indonesian man (Sudiro Pamplemousse) wearing an ill-fitting shirt beams proudly, holding up a wilting, handmade pie chart constructed from actual spinach leaves glued to cardboard, seemingly oblivious to the woman's strange state. The style is humorous, slightly absurd, vibrant colors clashing with the mundane setting, reminiscent of a slightly surreal editorial cartoon."

@@ -1,0 +1,66 @@
+# Riak Air Rasa Lemon di Galeri Gelembung
+
+## Kedatangan yang Agak Lembap
+
+Barnabas "Barnie" Puddlewick bukanlah tipe orang yang suka kejutan, terutama kejutan yang melibatkan kelembapan tak terduga sebelum pukul sembilan pagi. Namun, takdir, dalam bentuk undangan kencan dari seseorang bernama Felicity Fandango (nama yang terdengar seperti tarian eksotis yang salah langkah), telah membawanya ke pintu masuk "Aqua-Art Vortex". Tempat itu mengklaim dirinya sebagai "Titik Temu Avant-garde antara Seni Kontemporer dan Hidrodinamika Rekreasional", sebuah deskripsi yang bagi Barnie terdengar seperti cara mewah untuk mengatakan "galeri seni yang mungkin akan membuat celana Anda basah".
+
+Dugaannya terbukti benar lebih cepat dari dugaannya. Saat melangkah melewati pintu geser kaca buram yang diukir dengan pola riak air abstrak, sistem penyiram otomatis yang tersembunyi di langit-langit tiba-tiba aktif, menyemprotkan kabut halus beraroma samar lavender dan lemon.  
+"Ah, 'Embun Pencerahan'," sebuah suara melengking dari interkom. "Instalasi interaktif pertama kami. Merangsang indra penciuman sambil mempersiapkan jiwa Anda untuk perendaman artistik."  
+Barnie hanya merasakan bagian "perendaman", terutama di kerah kemejanya. Felicity belum terlihat. Mungkin dia terjebak di instalasi interaktif lain, pikir Barnie masam, sambil mengibaskan tetesan air dari kacamatanya. Dia mengeluarkan brosur mengkilap dari sakunya. Dicetak di atas kertas yang terasa anehnya tahan air, brosur itu penuh dengan jargon seni yang membingungkan dan foto-foto instalasi yang tampak seperti hasil persilangan antara mimpi buruk tukang ledeng dan pesta ulang tahun anak-anak yang lepas kendali. Satu bagian menarik perhatiannya: "Zona Refleksi Ketenangan Total" yang dijanjikan di area kolam ombak. Ironis, pikirnya. Tenang di kolam ombak? Brosur itu juga menyebutkan penggunaan "Klor-O-Zen™", formula kaporit revolusioner dengan aroma terapeutik. Lavender dan lemon, rupanya.
+
+Narator, yang saat ini sedang mencoba mengeringkan catatan imajinernya yang juga terkena 'Embun Pencerahan', harus mengakui bahwa Barnie mungkin memiliki alasan untuk skeptis. Tempat ini memang memancarkan aura keanehan yang kental, jenis keanehan yang biasanya hanya ditemukan di rapat dewan kota tentang peraturan tinggi pagar atau di bagian komentar video kucing online.
+
+## Tur Melalui Absurditas Akuatik
+
+Dengan enggan, Barnie memulai penjelajahannya. Felicity masih nihil. Galeri itu sendiri adalah labirin koridor biru kehijauan yang lembap, di mana suara tetesan air yang konstan bercampur dengan musik ambient yang terdengar seperti paus sedang mencoba memainkan theremin. Instalasi pertama yang dia temui adalah "Perputaran Tanpa Akhir", sebuah perosotan air fiberglas berwarna kuning neon yang melingkar ke atas, lalu ke bawah, lalu kembali ke titik awalnya, tanpa ada kolam di ujungnya. Penumpang (jika ada yang cukup berani atau bodoh) tampaknya hanya akan meluncur dalam lingkaran abadi.
+
+"Menakjubkan, bukan?" Suara itu datang dari seorang wanita dramatis yang muncul dari balik patung perunggu berbentuk keran bocor raksasa. Dia mengenakan gaun kaftan berkilauan, kacamata renang bertengger di atas sanggulnya yang rumit, dan sepasang pelampung lengan pink cerah. Di tangannya tergenggam sebuah pengering rambut kecil yang menyala. "Signora Aquamarina Bidet," katanya, mengulurkan tangan yang lembap. "Kurator dan Visioner Spiritual tempat ini." Nama aslinya, yang menurut rumor di kalangan staf kebersihan adalah Siti Maimunah dari Cikampek, terkubur di bawah lapisan pretensi artistik yang tebal.  
+"Ini..." Barnie mencari kata yang sopan. "...unik. Apa... tujuannya?"  
+"Tujuan?" Signora Bidet tertawa, suara yang mirip lumba-lumba tersedak jeli. "Ini adalah metafora, Tuan...?"  
+"Puddlewick. Barnabas Puddlewick."  
+"Tuan Puddlewick! Ini adalah metafora visual tentang siklus kehidupan yang tak terhindarkan! Perjuangan Sisifus melawan gravitasi eksis... eh, maksud saya, gravitasi biasa! Kita semua terjebak dalam perputaran kita sendiri, bukan?" Dia mengarahkan pengering rambut ke poninya sejenak. "Kelembapan ini merusak integritas artistik rambut saya."
+
+Barnie mengangguk perlahan, memutuskan lebih baik tidak bertanya mengapa siklus kehidupan berwarna kuning neon. Dia melanjutkan perjalanannya, melewati "Simfoni Tetesan", di mana ratusan keran dengan tingkat kebocoran berbeda menciptakan melodi acak yang membuat gigi ngilu, dan "Meditasi Genangan", sebuah area di mana seorang pria berjanggut lebat bernama Xerxes Splishsplash sedang melakukan seni performans. Performansinya? Berbaring telungkup di genangan air setinggi mata kaki yang sengaja dibuat di lantai, sesekali mengeluarkan suara gelembung.  
+"Dia sedang 'Menjadi Satu Dengan Kelembapan'," bisik seorang penjaga keamanan yang tampak bosan, yang tugas utamanya tampaknya adalah mencegah pengunjung mengelap genangan Xerxes.
+
+Di sudut lain, sepasang lansia, Pak Bronto dan Bu Sauria, tampak kebingungan di depan instalasi "Meriam Air Konseptual" – serangkaian selang taman yang menyemprotkan air secara acak ke dinding berlapis spons.  
+"Permisi, Nak," kata Pak Bronto kepada penjaga. "Di mana seluncuran 'Naga Melingkar Maut'? Di brosur waterpark yang kami dapat di hotel katanya ada."  
+Penjaga itu menghela napas. "Ini galeri seni, Pak. Bukan waterpark biasa."  
+"Oh," kata Bu Sauria, kecewa. "Jadi tidak ada ember tumpah raksasa?"  
+Narator mulai bertanya-tanya apakah Felicity Fandango sengaja mengirim Barnie ke sini sebagai bentuk lelucon kejam, atau apakah dia juga korban dari deskripsi tempat yang ambigu ini. Fokus Barnie, bagaimanapun, masih pada ketidakhadiran Felicity dan keinginan yang tumbuh untuk menemukan tempat kering.
+
+## Ombak Jeli dan Aroma Mencurigakan
+
+Perhatian Barnie (dan narator) kemudian teralih ke pusat atraksi utama: "Laut Labil", kolam ombak yang diisi dengan cairan kental berwarna merah muda transparan yang beraroma stroberi samar. Menurut plakat di dinding, ini bukan air, melainkan "Substansi Gelatin Semi-Padat yang Mempertanyakan Batasan Antara Cairan dan Padatan, Kesenangan dan Ketidaknyamanan Ringan". Dengan kata lain, jeli.  
+Saat itu, mesin ombak dihidupkan. Alih-alih ombak lembut yang bergulir, gelombang jeli raksasa yang lengket dan beraroma kuat menerjang kolam, menjebak beberapa pengunjung yang sedang "mengapresiasi" teksturnya hingga sebatas pinggang. Mereka melambai panik, tampak lebih tidak nyaman daripada tercerahkan secara artistik.  
+"Brilian!" seru Signora Bidet, yang muncul entah dari mana, kali ini dengan handuk kecil melilit lehernya. "Intervensi Artistik Tak Terduga! Lihat bagaimana substansi menantang kebebasan gerak individu! Sebuah komentar pedas tentang..."  
+Barnie tidak mendengarkan sisanya. Hidung akuntannya, yang biasanya terlatih untuk mencium ketidakberesan finansial, kini mencium sesuatu yang lain: aroma lavender-lemon dari Klor-O-Zen™ yang anehnya sangat kuat di dekat area ini, bercampur tidak sedap dengan bau stroberi sintetis. Naluri forensiknya berteriak bahwa ini bukan "intervensi artistik", tapi kesalahan teknis skala galeri. Dia melirik brosurnya lagi. "Zona Refleksi Ketenangan Total" di dekat kolam ombak. Sekarang dia melihat pita kuning polisi melintang di pintu masuk area itu, dengan tulisan tangan: "Sedang Dalam Proses Pengeringan Artistik". Mencurigakan.
+
+Narator, yang tadinya menganggap kepanikan pengunjung jeli sebagai bagian dari humor absurd, kini mulai merasa sedikit khawatir. Mungkin Barnie yang membosankan ini ada benarnya. Mungkin ada sesuatu yang lebih dari sekadar seni aneh di sini.
+
+## Investigasi di Balik Layar (yang Lembap)
+
+Dipandu oleh bau lavender-lemon yang semakin menyengat, Barnie menyelinap menjauh dari kerumunan yang sekarang terbagi antara mereka yang mencoba menolong korban jeli dan mereka yang menganggapnya sebagai puncak pameran. Dia mengikuti aroma itu ke sebuah pintu bertanda "Ruang Kontrol Hidro-Estetika - Staf Resmi Saja (dan Mungkin Kritikus Seni yang Sangat Berpengaruh)". Pintu itu tidak terkunci, mungkin karena asumsi bahwa tidak ada orang waras yang ingin masuk ke sana.  
+Ruangan itu sempit, panas, dan dipenuhi pipa-pipa berwarna cerah yang berdenyut serta panel kontrol dengan tombol-tombol berlabel membingungkan seperti "Fluktuasi Fluida Puitis" dan "Tingkat Kebasahan Metaforis". Di tengah ruangan, sebuah robot pembersih lantai berbentuk kura-kura bergerak sangat lambat, tampaknya terjebak dalam siklus membersihkan genangan kecil yang terus muncul dari pipa yang bocor.  
+Di salah satu dinding, Barnie menemukan sumber masalahnya. Serangkaian tangki besar diberi label. Satu tangki bertuliskan "Basis Jeli Stroberi Konsentrat". Tangki di sebelahnya, yang terhubung ke pompa kolam ombak melalui serangkaian katup yang tampak salah pasang, bertuliskan "Pembersih Industri Serbaguna - Aroma Lavender & Lemon". Rupanya, Klor-O-Zen™ yang "terapeutik" itu sebenarnya adalah produk pembersih curah yang salah diberi merek.  
+Kemudian dia melihat setumpuk kertas di atas meja kontrol. Itu adalah manual instruksi untuk mesin kabut di "Zona Refleksi Ketenangan Total". Tapi halaman depannya identik dengan brosur pameran yang dipegangnya! Seseorang telah menukar sampul manual dengan sampul brosur. Instruksi yang salah ini pasti menyebabkan mesin kabut menghasilkan sesuatu yang jauh lebih pekat dan lengket daripada "Embun Pencerahan", menjelaskan mengapa area itu ditutup. Dan kekacauan di kolam jeli? Akibat langsung dari pipa yang salah sambung dan penggunaan pembersih industri sebagai bahan ombak. Ini bukan seni, ini adalah bencana tata ledeng yang menunggu untuk terjadi.
+
+Narator harus menarik kembali penilaian sebelumnya tentang Barnie. Pria ini mungkin sekering roti panggang tanpa selai, tapi dia baru saja mengungkap kebenaran di balik fasad artistik yang basah ini. Sayangnya, pemahaman tidak selalu membawa solusi yang mudah.
+
+## Klimaks Busa Berwarna-warni
+
+Barnie mencoba mencari tombol untuk mematikan pompa jeli/pembersih. Panel kontrol tampak seperti dirancang oleh seseorang yang percaya bahwa instruksi yang jelas adalah bentuk penindasan artistik. Tombol-tombolnya berlabel: "Sentuh Untuk Disrupsi Konseptual", "Tekan Demi Harmoni Kinetik", "Aktifkan Kekosongan Cair", dan – yang paling mengkhawatirkan – "Jangan Pernah Tekan Tombol Merah Besar Ini Kecuali Anda Benar-Benar Menginginkan Pengalaman Transenden".  
+Tentu saja, saat mencoba meraih tombol "Nonaktifkan Aliran Naratif" (yang tampaknya paling netral), sikunya secara tidak sengaja menyenggol Tombol Merah Besar.  
+Alarm berbunyi – nada sirene yang diselingi dengan rekaman suara Signora Bidet yang berkata "Ekspresikan dirimu!" – dan nozel yang tersembunyi di seluruh galeri mulai menyemprotkan busa tebal berwarna pelangi. Dalam hitungan detik, Aqua-Art Vortex berubah menjadi pesta busa raksasa yang tidak direncanakan.  
+Xerxes Splishsplash tampak gembira, berenang gaya dada di lautan busa setinggi pinggang. Pak Bronto dan Bu Sauria akhirnya menemukan kesenangan mereka, meluncur di atas gundukan busa seolah-olah itu adalah seluncuran salju. Pengunjung yang terjebak di jeli sekarang terangkat oleh busa, melayang seperti gabus berwarna-warni.  
+Signora Bidet muncul di balkon lantai dua, basah kuyup tetapi berseri-seri. "Ah!" teriaknya di atas suara alarm. "Klimaks performatif yang sublim! Intervensi busa kolektif! Ini melampaui ekspektasi terliar saya! Seni hidup! Seni bernapas! Seni... agak lengket!"
+
+## Epilog yang Lengket
+
+Akhirnya, sistem busa kehabisan bahan bakar (atau mungkin kesabaran artistiknya). Kekacauan mereda menjadi keheningan yang basah dan lengket. Pameran ditutup tanpa batas waktu untuk apa yang disebut Signora Bidet sebagai "Re-kalibrasi Estetika dan Pembersihan Mendalam".  
+Barnie Puddlewick, basah kuyup dari ujung rambut sampai ujung sepatu, berbau seperti campuran lavender, lemon, stroberi, dan kekecewaan, berjalan keluar dari galeri. Felicity Fandango tidak pernah muncul. Saat Barnie mencapai tempat parkir yang secara ajaib kering, dia melihatnya. Felicity sedang asyik berfoto selfie di depan patung keran bocor di pintu masuk, sama sekali tidak menyadari atau tidak peduli dengan kekacauan busa berwarna-warni yang baru saja terjadi di dalam. Dia bahkan tidak terlihat sedikit pun basah oleh 'Embun Pencerahan'.  
+Barnie menghela napas, mengeluarkan ponselnya, dan menghapus nomor Felicity. Beberapa kejutan, pikirnya, lebih baik dibiarkan tak teralami. Dan beberapa karya seni, mungkin, lebih baik dibiarkan kering. Narator, sambil mencoba membersihkan busa imajiner dari keyboard imajinernya, hanya bisa setuju. Dunia memang tempat yang aneh dan seringkali lengket.
+
+---
+
+**Illustration:** "A chaotic art gallery interior filled waist-high with brightly colored rainbow foam. In the center, a very serious-looking man in a drenched business suit (Barnabas Puddlewick) stands bewildered, covered in foam. Nearby, an eccentric artist with a long beard (Xerxes Splishsplash) joyfully does the backstroke in the foam. An elderly couple (Pak Bronto & Bu Sauria) are gleefully sliding down a foam drift. High above on a balcony, a dramatic woman in a kaftan and swimming goggles (Signora Bidet) gestures wildly with a small hairdryer, looking ecstatic amidst the soapy chaos. The style should be whimsical, absurd, and slightly satirical, reminiscent of detailed comic art."

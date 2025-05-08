@@ -1,0 +1,93 @@
+# Riwayat Singkat Usaha Ternak Makhluk Bertapal Kuda
+
+Guntur Prakoso—nama yang ia pilih sendiri setelah merasa nama lahirnya, Bambang Sugeng Waskito, terdengar seperti kombinasi antara merek obat batuk dan nama jalan buntu di pinggiran kota—memandang hamparan lahan yang baru saja secara teknis menjadi miliknya. Secara teknis, karena proses pewarisannya melibatkan serangkaian formulir berwarna pastel yang membingungkan, notaris yang berbicara dengan aksen burung parkit, dan cap jempol yang harus dibubuhkan pada dokumen menggunakan tinta cumi-cumi jenis Loligo Pealeii yang didatangkan khusus dari perairan Atlantik Utara. Setidaknya, begitulah yang dijelaskan dalam klausul 7b sub-ayat 4. Guntur tidak terlalu ambil pusing; fokusnya adalah pada visi agung yang berputar di kepalanya: Peternakan Centaur Guntur Perkasa, sebuah oase kemakmuran di mana makhluk setengah kuda setengah manusia yang gagah berlarian bebas, menghasilkan pupuk berkualitas super dan, mungkin, bisa disewakan untuk acara pernikahan bertema fantasi.
+
+Visi ini, harus diakui, tidak sepenuhnya orisinal. Ia terinspirasi oleh sebuah pamflet lusuh yang ditemukannya tersangkut di antena parabola tetangganya suatu Selasa pagi yang gerimis. Pamflet itu, dengan gambar buram makhluk yang samar-samar mirip centaur sedang tersenyum di samping tumpukan jerami emas, menjanjikan "Potensi Tak Terbatas dalam Dunia Peternakan Hibrida!" dan mencantumkan alamat lahan ini di bagian bawah, bersama serangkaian instruksi yang tampak seperti resep kue bolu yang salah ketik. Guntur, yang saat itu sedang berada di puncak kejenuhan kariernya sebagai Penata Madya Urusan Penomoran Map di kantor Kelurahan Mekarjaya Mekarsari, melihatnya sebagai pertanda kosmis. Ia mengundurkan diri keesokan harinya, mengabaikan tatapan nanar Pak Lurah dan bisik-bisik kolega yang menduga ia akhirnya menyerah pada tekanan inventarisasi aset desa.
+
+Kenyataan, seperti biasa, memiliki selera humor yang agak kejam dan ironis.
+
+## Kedatangan dan Kekecewaan Tapal Kuda
+
+Peternakan itu lebih mirip lokasi syuting film horor anggaran rendah daripada oase kemakmuran. Pagar kayunya reyot dan lebih banyak berfungsi sebagai saran daripada penghalang. Bangunan utama, sebuah rumah panggung reyot yang catnya mengelupas seperti kulit terbakar matahari, mengeluarkan bunyi derit yang menyayat hati setiap kali angin berhembus—yang mana sering terjadi, karena lahan itu terletak di lembah yang tampaknya menjadi jalur utama angin muson galau.
+
+Dan centaurnya... oh, centaurnya. Lupakan gambaran gagah perkasa dari pamflet (yang kini Guntur curigai dicetak menggunakan kentang). Yang menyambutnya bukan barisan makhluk agung berotot, melainkan tiga individu yang tampak... letih.
+
+Yang pertama, yang memperkenalkan diri sebagai Sentot Pringgondani dengan suara serak seperti kerikil digerus, memiliki tubuh kuda yang agak kurus dan bagian atas manusia yang membungkuk, seolah memikul beban filsafat dunia (atau sekadar sakit punggung kronis). Matanya sayu dan ia lebih banyak menghabiskan waktu bersandar di pohon nangka sambil menggumamkan sesuatu tentang relativitas waktu dan kenapa rumput di seberang pagar selalu tampak lebih hijau padahal jenisnya sama persis.
+
+Yang kedua, Wiranti Sumbing, adalah centaur betina dengan obsesi merajut yang mengkhawatirkan. Tangannya tak pernah diam, selalu mengolah helai-helai rumput ilalang menjadi syal, topi, atau benda-benda tak teridentifikasi lainnya. Ia berbicara cepat, seringkali sambil menghitung jumlah tusukan rajutannya, dan memiliki pandangan kritis terhadap pilihan busana Guntur ("Kemeja kotak-kotak? Sungguh? Di era pasca-strukturalis ini?").
+
+Yang ketiga, Joko Klenting, adalah centaur yang lebih muda dan energik, namun energinya tersalurkan ke arah yang agak... spesifik. Ia adalah penganut teori konspirasi kelas berat. Menurut Joko, pendaratan di bulan itu palsu (dilakukan di studio rahasia di bawah Candi Borobudur), hujan adalah alat kontrol pikiran pemerintah, dan Guntur Prakoso (alias Bambang Sugeng Waskito, nama yang entah bagaimana sudah diketahui Joko) adalah agen rahasia yang menyamar untuk mencuri "teknologi propulsi tapal kuda" mereka.
+
+"Mereka tidak punya teknologi propulsi tapal kuda," bisik Guntur pada dirinya sendiri, sambil menatap tapal kuda Sentot yang salah satunya tampak longgar.
+
+Di antara tumpukan barang rongsokan di beranda rumah panggung, Guntur menemukan sebuah benda aneh: obeng gemuk berwarna jingga terang dengan ujung yang berputar-putar sendiri jika digoyang sedikit. Tidak ada merek, tidak ada instruksi, hanya benda jingga yang aneh. Merasa itu mungkin berguna suatu saat nanti, atau setidaknya bisa dijadikan ganjalan pintu yang efektif, ia menyimpannya di saku celana kargonya yang baru dibeli khusus untuk petualangan barunya ini.
+
+## Manual yang Menyesatkan dan Mimpi Buruk Birokrasi
+
+Pamflet yang menjadi pemandu Guntur ternyata lebih tidak berguna dari yang dibayangkan. Instruksi "Campurkan tiga bagian optimisme dengan satu bagian pupuk kandang, aduk rata di bawah sinar rembulan" tidak banyak membantu dalam merawat makhluk hidup. Bagian tentang "Pastikan suhu lingkungan tidak melebihi imajinasi Anda" juga agak ambigu. Satu-satunya bagian yang agak jelas adalah tentang pakan: "Rumput Agrostis Stolonifera var. Paradoxica sangat direkomendasikan untuk pencernaan hibrida yang optimal."
+
+Mencari rumput jenis ini menjadi obsesi pertama Guntur. Setelah riset mendalam di perpustakaan desa (yang koleksinya sebagian besar terdiri dari majalah pertanian lawas dan novel roman picisan), ia menemukan bahwa Agrostis Stolonifera var. Paradoxica adalah varietas yang sangat langka, terkenal karena hanya tumbuh subur di bawah cahaya bulan purnama ketiga setiap bulan kalender ganjil, dan itu pun hanya jika didahului oleh hujan gerimis selama minimal 47 menit. Ini menjelaskan kenapa halaman peternakan itu tampak gersang.
+
+Sementara Guntur sibuk berburu rumput mistis di malam hari (seringkali hanya berakhir dengan digigit nyamuk dan disangka maling oleh hansip desa), tantangan lain muncul dalam bentuk Dinas Peternakan Hibrida Antar-spesies Lokal, atau DP HALAL. Lembaga ini, yang kantornya terletak di bangunan beton tanpa jendela di ujung jalan buntu di belakang pasar induk, adalah perwujudan mimpi buruk birokrasi. Untuk "melegalkan" status peternakannya, Guntur diwajibkan mengisi Formulir K-7X/Omega-Alfa.
+
+Formulir itu setebal kamus ukuran saku dan ditulis dalam bahasa yang tampaknya merupakan campuran antara jargon hukum, terminologi ilmiah yang meragukan, dan puisi buruk. Pertanyaan-pertanyaannya berkisar dari yang masuk akal ("Jumlah tapal kuda per individu?") hingga yang benar-benar membingungkan ("Sebutkan tiga preferensi filosofis utama spesies ternak Anda dalam konteks dialektika materialisme historis?" atau "Apakah entitas hibrida menunjukkan kecenderungan kuantum saat tidak diamati? Lampirkan bukti video jika ya.").
+
+Petugas yang melayani Guntur, seorang wanita dengan papan nama bertuliskan "Ibu Puspita Wulandari Ningrum Sejati III" dan senyum kaku yang tidak pernah mencapai matanya, hanya menambah kebingungan. Setiap pertanyaan Guntur dijawab dengan kutipan peraturan lain atau permintaan untuk mengisi formulir tambahan (Formulir Lampiran Beta-9 untuk Pernyataan Preferensi Warna Kandang, Formulir Sub-Lampiran Gamma-12 untuk Analisis Dampak Suara Ringkikan terhadap Ekosistem Mikro Lokal). Belakangan, Guntur mulai curiga bahwa Ibu Puspita mungkin bukan manusia sepenuhnya; gerakannya terlalu kaku, suaranya terlalu monoton, dan ia tidak pernah terlihat berkedip. Mungkin robot? Atau pegawai negeri yang sudah terlalu lama bekerja di DP HALAL? Sulit dibedakan.
+
+Guntur menghabiskan berminggu-minggu terjebak dalam labirin birokrasi dan perburuan rumput langka. Ia yakin inilah inti masalahnya. Jika ia bisa mendapatkan rumput itu dan menaklukkan Formulir K-7X/Omega-Alfa, Peternakan Centaur Guntur Perkasa akan bangkit dari abu. Ia begitu fokus pada formulir dan rerumputan sehingga nyaris tidak menyadari keanehan yang meningkat di antara para penghuni peternakannya.
+
+## Konspirasi Tapal Kuda dan Karaoke Campursari
+
+Sementara Guntur berjuang melawan birokrasi dan botani, ketiga centaur itu tampak semakin tenggelam dalam dunia mereka sendiri. Sentot mulai bermeditasi dengan posisi aneh, mencoba berdiri dengan satu kaki belakang sambil menggumamkan mantra tentang "singularitas tapal kuda". Wiranti, dengan kecepatan yang mengkhawatirkan, telah menghasilkan cukup banyak rajutan rumput untuk mendekorasi ulang seluruh desa; pola-pola di syal terbarunya tampak semakin kompleks, menyerupai diagram sirkuit atau peta bintang yang rumit.
+
+Joko Klenting, tentu saja, berada di elemennya. Ia menghabiskan waktu berjam-jam menatap langit, mengklaim melihat "anomali atmosfer" yang ia yakini sebagai pesawat mata-mata antar-dimensi. Teorinya tentang Guntur semakin berkembang: kini ia yakin Guntur bukan hanya agen rahasia, tapi juga reptilian yang menyamar, dikirim oleh federasi kadal galaksi untuk mempelajari rahasia ketahanan centaur terhadap cuaca lembab. Ia bahkan mencoba memeriksa gigi Guntur saat Guntur tertidur di kursi goyang reyot di beranda.
+
+Kegiatan malam mereka juga menjadi sumber gesekan baru. Entah bagaimana, para centaur berhasil memasang sistem karaoke darurat di kandang mereka (yang masih belum sesuai standar DP HALAL, karena mereka menolak desain Guntur dan membangun bilik tambahan dari bambu dan terpal bekas). Setiap malam, lembah itu akan dipenuhi suara sumbang mereka menyanyikan lagu-lagu campursari dan dangdut koplo, seringkali dengan lirik yang diubah menjadi keluhan tentang kualitas jerami, kurangnya fasilitas Wi-Fi, atau kritik terhadap kebijakan moneter global.
+
+Tetangga terdekat, Pak Sastro Bejo, seorang pensiunan guru SD yang damai, mulai kehilangan kesabarannya. Setiap pagi, ia muncul di pagar peternakan Guntur dengan lingkaran hitam di bawah matanya, mengeluhkan "konser ilegal tapal kuda" yang membuatnya tidak bisa tidur.
+
+"Anak muda," kata Pak Sastro pada suatu pagi, suaranya serak karena kurang tidur, "Saya bisa maklum soal ringkikan sesekali. Saya bisa toleransi suara tapal kuda di jalan kerikil. Tapi Didi Kempot versi duet centaur jam dua pagi? Itu sudah melanggar batas kesopanan antar-spesies!"
+
+Guntur mencoba menengahi. Ia mendatangi kandang centaur, berniat memberikan ceramah tegas tentang tata krama bertetangga. Namun, ia malah terjebak dalam debat filosofis selama tiga jam dengan Sentot tentang definisi "kebisingan", hakikat seni pertunjukan, dan apakah konsep "jam tidur" hanyalah konstruksi sosial yang dipaksakan oleh mamalia bipedal. Guntur pulang dengan kepala pusing dan tanpa solusi. Ia semakin yakin bahwa kunci kesuksesan adalah rumput Paradoxica dan Formulir K-7X/Omega-Alfa. Fokusnya tetap di sana, tak tergoyahkan.
+
+## Obeng Jingga dan Pencerahan yang Mengejutkan
+
+Keputusasaan mulai merayap masuk ke dalam jiwa Guntur Prakoso (alias Bambang Sugeng Waskito yang semakin merindukan ketenangan monoton dalam menomori map). Rumput Paradoxica tetap sulit dipahami seperti konsep kebahagiaan abadi. Formulir K-7X/Omega-Alfa masih tergeletak di mejanya, mengejeknya dengan kolom-kolom kosongnya. Para centaur semakin eksentrik. Pak Sastro semakin sering mengancam akan melapor ke "otoritas yang lebih tinggi", entah apa pun itu di lembah terpencil ini.
+
+Suatu malam, saat bulan purnama ketiga di bulan September bersinar redup di balik awan tipis, Guntur sedang berjalan tanpa tujuan di padang rumput belakang peternakan. Ia menendang-nendang batu kecil dengan frustrasi. Salah satu batu yang ditendangnya adalah batu besar dan datar yang selalu ada di sana, yang ia anggap tidak lebih dari fitur geologis yang membosankan. Namun, kali ini, kakinya secara tidak sengaja menyenggol obeng sonik jingga yang terselip di sakunya. Benda itu jatuh dan mendarat tepat di atas batu datar tersebut.
+
+Seketika, obeng itu mulai bergetar hebat dan mengeluarkan bunyi dengung rendah. Ujungnya yang berputar kini bersinar lebih terang. Batu datar di bawahnya ikut bergetar, dan garis-garis cahaya biru mulai muncul di permukaannya, membentuk pola geometris yang rumit. Guntur mundur selangkah, terkejut sekaligus penasaran.
+
+Kemudian, dari tengah batu itu, sebuah proyeksi holografik tiga dimensi muncul. Bukan gambar centaur tersenyum atau tumpukan jerami emas. Melainkan diagram kompleks yang tampak seperti persilangan antara peta galaksi dan jadwal kereta api antarkota yang sangat padat. Di sudut proyeksi, teks muncul dalam bahasa yang tidak dikenal Guntur, tapi anehnya ia bisa memahaminya, seolah-olah kata-kata itu langsung ditanamkan ke otaknya:
+
+**TERMINAL TRANSIT ANTAR-REALITAS XR-7---*Status: Operasional Minimal. Modul Karaoke: Memerlukan Perawatan.---*Manajer Sementara: Entitas Karbon Lokal (Kode: Bambang S.W. / Alias: Guntur P.)---*Catatan: Panduan Aktivasi Awal (Pamflet Cetak Lokal) Kemungkinan Besar Mengalami Kerusakan Data Akibat Paparan Kelembaban Atmosfer Berlebih dan/atau Salah Terjemahan oleh Unit Publikasi Tingkat Rendah.**
+
+Guntur terpaku. Pamflet itu... bukan iklan jamur halusinogen atau panduan ternak hibrida. Itu adalah instruksi aktivasi terminal yang salah cetak parah. Peternakan ini... bukan peternakan. Itu adalah stasiun transit. Sebuah halte, semacam rest area kosmik untuk... makhluk seperti Sentot, Wiranti, dan Joko? Mereka bukan ternak, mereka adalah pelancong, turis, atau mungkin pengungsi antar-dimensi?
+
+Semuanya tiba-tiba masuk akal dalam cara yang paling tidak masuk akal. Obsesi Wiranti dengan rajutan berpola rumit – itu bukan sekadar hobi, itu navigasi! Teori konspirasi Joko – mungkin tidak sepenuhnya salah, hanya salah sasaran? Keengganan mereka pada kandang standar – tentu saja, mereka butuh fasilitas transit, bukan kandang ternak! Dan rumput Paradoxica itu? Mungkin bukan pakan, tapi semacam bahan bakar bio-organik untuk perjalanan mereka, atau mungkin hanya cemilan favorit saat menunggu "kereta" berikutnya.
+
+Dan Formulir K-7X/Omega-Alfa? Itu pasti bukan izin ternak. Itu adalah formulir pendaftaran untuk mengoperasikan Fasilitas Transit Antar-spesies Tingkat Lokal. Guntur Prakoso (alias Bambang Sugeng Waskito) tanpa sadar telah mendaftar, bukan sebagai peternak, tapi sebagai manajer stasiun luar angkasa gadungan.
+
+## Selamat Datang di Stasiun Transit Lembah Angin Galau
+
+Tepat saat kesadaran ini menghantam Guntur seperti truk gandeng bermuatan penuh durian, batu datar alias terminal transit itu mulai bersinar lebih terang. Udara di sekitarnya berdesir dan melengkung. Sebuah portal berwarna pelangi yang berdenyut terbuka di atas terminal, mengeluarkan suara seperti seribu mesin cuci yang sedang membilas secara bersamaan.
+
+Dari portal itu, melangkah keluar bukan satu, tapi selusin makhluk baru yang mirip centaur, namun dengan variasi yang membingungkan. Ada yang memiliki sayap kecil seperti capung di punggung kudanya. Ada yang kulitnya berpendar lembut kehijauan. Satu bahkan tampak memiliki tiga kepala manusia di atas tubuh kuda empat kakinya, dan ketiganya sedang berdebat sengit tentang arah mata angin mana yang paling benar secara filosofis.
+
+Kelompok baru ini segera mendekati Guntur, mengabaikan keterkejutannya.
+
+"Permisi, Manajer Stasiun?" kata salah satu centaur bersayap capung dengan nada sedikit kesal. "Kami adalah rombongan tur Paket Hemat Antar-Realitas 'Pesona Dimensi Tanah'. Jadwal kami agak terlambat karena ada gangguan fluktuasi kuantum di Sektor 7G. Bisakah Anda menunjukkan fasilitas karaoke? Dan apakah Wi-Fi di sini sudah di-upgrade ke standar Hipernet-5?"
+
+Sebelum Guntur bisa menjawab (atau pingsan), sesosok figur kaku muncul dari balik pohon nangka. Ibu Puspita Wulandari Ningrum Sejati III dari DP HALAL, entah bagaimana berhasil tiba di lokasi tanpa suara. Matanya yang tak berkedip menatap lurus ke arah Guntur, mengabaikan portal dan para pendatang baru.
+
+"Selamat malam, Bapak Bambang Sugeng Waskito alias Guntur Prakoso," katanya dengan nada datar yang khas. "Inspeksi mendadak fasilitas. Kami menerima laporan adanya aktivitas hiburan malam non-standar. Selain itu, Anda belum menyerahkan Formulir Z-99/Gamma-Epsilon untuk 'Persetujuan Fasilitas Hiburan Non-Karbon Berbasis Gelombang Suara'. Mohon segera dilengkapi."
+
+Guntur berdiri terpaku di antara portal antar-dimensi yang berdenyut, selusin turis centaur kosmik yang menuntut karaoke dan Wi-Fi cepat, Ibu Puspita yang menodongnya dengan formulir baru, dan di kejauhan, ia bisa mendengar Sentot, Wiranti, dan Joko mulai menyanyikan lagu pembuka karaoke malam mereka, kali ini sebuah lagu keroncong yang liriknya diubah menjadi protes tentang kurangnya variasi cemilan di stasiun transit.
+
+Dari bawah pohon nangka, Sentot Pringgondani membuka satu matanya yang sayu. Ia memandang kekacauan itu sejenak, lalu bergumam pelan, lebih pada dirinya sendiri daripada siapa pun. "Sudah kubilang," desahnya, "Relativitas itu penting. Terutama dalam hal penjadwalan karaoke dan birokrasi antar-dimensi." Ia menutup matanya lagi, tampak siap untuk melanjutkan tidurnya, seolah kekacauan kosmik di halaman belakang rumahnya adalah hal paling wajar di alam semesta.
+
+Guntur menarik napas panjang. Ini jelas bukan Peternakan Centaur Guntur Perkasa yang ia impikan. Ini adalah sesuatu yang jauh lebih aneh, lebih rumit, dan kemungkinan besar akan melibatkan lebih banyak formulir. Ia menatap obeng sonik jingga di tangannya, lalu pada kerumunan centaur yang mulai tidak sabar, lalu pada Ibu Puspita yang menunggunya dengan kesabaran mekanis. Mungkin, pikirnya dengan sedikit histeria, ini adalah promosi jabatan. Dari Penata Madya Urusan Penomoran Map menjadi Manajer Stasiun Transit Antar-Realitas. Setidaknya, pekerjaannya kini tidak membosankan lagi. Meskipun ia curiga tunjangan kesehatannya tidak akan mencakup cedera akibat portal dimensi yang tidak stabil.
+
+---
+
+**Illustration:** "An absurdly chaotic night scene at a dilapidated farm. In the center, a glowing, swirling rainbow portal hovers above a flat stone covered in glowing blue lines. A dozen bizarre centaurs (some with tiny wings, some glowing green, one with three heads arguing) are emerging, looking annoyed. A flustered man in cargo pants (Guntur/Bambang) stands dumbfounded, holding a bright orange sonic screwdriver. Facing him is a stiff, unblinking woman in a drab uniform (Ibu Puspita) holding out a thick stack of forms. In the background, three slightly shabby-looking 'local' centaurs are visible near a makeshift karaoke setup under a nangka tree, one looking philosophical, one knitting furiously with grass, and one pointing excitedly at the sky. The overall mood is comical confusion and bureaucratic nightmare meets interdimensional tourism."

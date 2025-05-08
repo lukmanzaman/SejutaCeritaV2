@@ -1,0 +1,59 @@
+# Ketika Bulat Menjadi Sakral
+
+## Awal Mula Kegemparan Ovoid
+
+Semua dimulai pada hari Selasa. Tentu saja Selasa. Hari-hari lain terlalu sibuk dengan urusannya sendiri—Senin dengan gerutuannya, Rabu dengan gundukannya, Kamis dengan antisipasinya yang sia-sia terhadap Jumat, dan Jumat terlalu mabuk kepayang dengan dirinya sendiri. Akhir pekan? Jangan mulai bicara soal akhir pekan. Hanya Selasa, dengan kekosongan eksistensialnya yang hambar, yang cukup rentan untuk melahirkan fenomena global seaneh pemujaan universal terhadap telur unggas.
+
+Tidak ada ledakan cahaya, tidak ada suara terompet surgawi, tidak ada tablet batu bertuliskan perintah. Suatu pagi, orang-orang bangun dan mendapati diri mereka memiliki rasa hormat yang mendalam dan tak bisa dijelaskan terhadap benda oval sederhana yang biasanya berakhir di penggorengan atau panci rebus.
+
+Barnaby Tumbuk-Halus, seorang pria yang karirnya sebelumnya memuncak (dan segera terjun bebas) sebagai kepala departemen inovasi untuk merek sendok pengaduk otomatis yang gagal total ("Aduk Sendiri 3000: Karena Mengaduk Itu Kuno!"), mendapati dirinya secara tidak sengaja menjadi salah satu nabi pertama gerakan ini. Dia hanya sedang mencoba membuat telur mata sapi untuk sarapan ketika dia terpaku oleh kesempurnaan bentuknya, kilau membrannya yang rapuh, janji kuning telur cair di dalamnya. Alih-alih memecahkannya, dia malah meletakkannya dengan hati-hati di atas bantal beludru kecil yang biasanya dia gunakan untuk memajang koleksi tutup botol langka miliknya. Dia kemudian menghabiskan sisa paginya menulis traktat setebal 30 halaman berjudul "Manifesto Membran: Memahami Keagungan Cangkang". Anehnya, traktat itu menjadi viral.
+
+Dalam beberapa minggu, dunia berubah. Arsitek mulai merancang gedung pencakar langit berbentuk telur ("Menara Albumin"). Perancang busana meluncurkan koleksi "Haute Coque-ture", menampilkan topi berbentuk karton telur dan gaun malam dengan motif retakan cangkang yang elegan. Wall Street panik ketika indeks saham baru, "NASDAQ Ovoid Composite", melampaui semua indeks lainnya. Orang-orang mulai berbicara dengan nada berbisik penuh hormat tentang "Yang Bulat", "Entitas Berkulit Keras", atau sekadar "Itu". Mengucapkan kata "Telur" dengan nada biasa dianggap sebagai penistaan tingkat tinggi.
+
+## Perdebatan Teologis dan Birokrasi Cangkang
+
+Tentu saja, di mana ada pemujaan, di situ ada perpecahan. Perdebatan teologis yang sengit meletus di seluruh dunia. Fraksi "Solaris Infernum" (penggemar telur mata sapi) bersikeras bahwa kuning telur yang setengah matang melambangkan potensi kehidupan yang belum terwujud, sementara fraksi "Aqua Fervens Durum" (pendukung telur rebus keras) berpendapat bahwa soliditas total mewakili pencerahan akhir dan stabilitas kosmik. Ada juga kelompok sempalan yang lebih kecil, seperti "Cultus Ovum Scrambletum" (Pemuja Telur Orak-Arik), yang dianggap sesat oleh hampir semua orang karena dianggap merusak kesucian bentuk asli.
+
+Pemerintah, yang awalnya bingung, segera melakukan apa yang paling mereka kuasai: membentuk birokrasi. Reginald "Reg" Rebus, seorang pegawai negeri sipil tingkat menengah yang sebelumnya bertanggung jawab atas standardisasi ukuran lubang pada keju Swiss impor, kini dipromosikan menjadi Kepala Departemen Urusan Ovoid Internasional (DUOI). Tugas pertamanya adalah menyusun "Prosedur Operasional Standar Penanganan Entitas Sakral Berkulit Keras", sebuah dokumen setebal 800 halaman yang mencakup segalanya mulai dari sudut kemiringan yang tepat untuk menyimpan telur di lemari es (3.14 derajat, untuk menghormati konstanta Pi yang juga bulat) hingga formulir B-734-Omega yang harus diisi rangkap tujuh jika seseorang secara tidak sengaja menjatuhkan telur ("Laporan Insiden Pelanggaran Integritas Membran").
+
+Reg mendapati pekerjaannya sangat membuat frustrasi. "Mereka tidak bisa sepakat tentang apa pun!" keluhnya pada suatu malam kepada potret hamster peliharaannya yang sudah meninggal, Sir Reginald Fluffernutter III. "Kemarin, delegasi dari Faksi Kuning Cerah menuntut agar semua sendok garpu didesain ulang agar tidak menusuk kuning telur suci. Hari ini, Lobi Rebus Keras mengirim memo yang menyatakan bahwa membiarkan kuning telur tetap cair adalah penghinaan terhadap stabilitas universal! Dan jangan tanya saya soal perdebatan tentang warna cangkang! Putih atau coklat? Ini bisa memicu perang dunia ketiga!"
+
+Sementara itu, di sudut lain dunia akademis, Profesor Agastya Von Crumbles, seorang ahli kosmologi yang reputasinya ternoda setelah secara keliru mengumumkan penemuan nebula berbentuk seperti teko teh raksasa, mengklaim telah menemukan penyebab fenomena tersebut. "Ini semua ada dalam data!" serunya dalam sebuah konferensi pers yang dihadiri oleh tiga wartawan magang dan seekor merpati yang kebingungan. "Fluktuasi minor dalam radiasi latar belakang kosmik, yang sebelumnya dianggap sebagai noise acak, sebenarnya adalah... dengkuran! Dengkuran dari Ayam Kosmik Primordial yang baru saja bertelur semesta kita!" Teorinya disambut dengan kesunyian yang canggung, meskipun beberapa orang kemudian terlihat memeriksa teleskop mereka dengan gugup.
+
+## Ekonomi Berbasis Kuning Telur dan Mesin Suci
+
+Di tengah hiruk-pikuk teologis dan birokrasi, ekonomi global berputar di sekitar telur. Harga sebutir telur biasa meroket. Pasar berjangka untuk kuning telur, putih telur, dan bahkan bubuk cangkang telur (digunakan dalam kosmetik anti-penuaan "Ovo-Glow") menjadi medan pertempuran para pialang saham. Clementine Ceplok, seorang pedagang kaki lima yang cerdik yang sebelumnya menjual kaus kaki bergambar politisi lucu, dengan cepat beralih haluan. Tokonya, "Serba Ovoid", menjual segala macam pernak-pernik: bantal berbentuk telur, pengharum ruangan beraroma telur rebus (yang secara mengejutkan laris manis), dan replika miniatur "Kuningan Suci 3000"—mesin perebus telur otomatis yang pernah dipasarkan oleh Barnaby Tumbuk-Halus.
+
+Ah, Kuningan Suci 3000. Entah bagaimana, mesin yang gagal total di pasaran itu kini dianggap sebagai artefak suci. Model aslinya, yang hanya beberapa ratus unit yang pernah diproduksi, kini dipajang di museum-museum besar. Barnaby sendiri memiliki satu unit asli yang dia simpan di ruang tamunya, di atas alas marmer. Mesin itu rumit, dengan lusinan tombol, layar LCD kecil yang menampilkan puisi acak tentang unggas, dan lengan robotik kecil yang seharusnya memutar telur dengan lembut saat merebus, tetapi lebih sering malah menjatuhkannya atau menghancurkannya. Kegagalannya kini ditafsirkan sebagai "ujian ilahi terhadap kesabaran dan iman". Barnaby, meskipun secara pribadi tahu mesin itu sampah, tidak berani mengatakannya keras-keras. Posisi barunya sebagai "Penjaga Membran Pertama" terlalu nyaman untuk dilepaskan.
+
+Konflik internasional kini diselesaikan melalui "Ovomatisasi Diplomatis"—pertukaran telur yang dihias dengan rumit. Sebuah KTT perdamaian antara dua negara yang bertikai hampir gagal total ketika duta besar satu negara secara tidak sengaja menyajikan telur rebus yang sedikit terlalu matang, yang dianggap sebagai penghinaan diplomatik yang mengerikan ("Insiden Kuning Telur Kering").
+
+## Retaknya Cangkang Realitas
+
+Puncak kegilaan terjadi selama "Konklaf Ovoid Agung Tahunan", sebuah acara global yang disiarkan langsung ke miliaran pemirsa. Acara ini diadakan di Stadion Olympia berbentuk Telur Raksasa yang baru dibangun di Jenewa. Momen utamanya adalah ketika Barnaby Tumbuk-Halus, sebagai Penjaga Membran Pertama, akan menggunakan Kuningan Suci 3000 miliknya untuk merebus "Telur Omega"—sebutir telur yang konon sempurna tanpa cacat yang ditemukan oleh seorang biarawan pertapa di puncak gunung Andes.
+
+Dengan penuh khidmat, diiringi paduan suara yang menyanyikan himne tentang keajaiban kalsium karbonat, Barnaby meletakkan Telur Omega ke dalam mesin. Dia menekan tombol "Mulai". Mesin itu berdengung, layarnya menampilkan puisi: "Ayam berkokok, mentari bersinar, takdirmu oval, sungguh benar." Lengan robotik kecil itu bergerak... lalu berhenti. Bergetar. Mengeluarkan percikan api. Dan kemudian, dengan suara KLANG yang memekakkan telinga, lengan itu meninju Telur Omega dengan kekuatan yang tak terduga, menghancurkannya menjadi serpihan cangkang dan cipratan kuning telur yang mengenai wajah Barnaby.
+
+Untuk sesaat, dunia terdiam. Keheningan total menyelimuti stadion dan ruang-ruang keluarga di seluruh planet. Lalu, seseorang di barisan belakang tertawa. Tawa kecil, gugup pada awalnya, lalu semakin keras. Tawa itu menular. Dalam beberapa menit, seluruh stadion bergemuruh oleh tawa. Orang-orang menunjuk ke layar, ke wajah Barnaby yang berlumuran telur, ke mesin yang berasap.
+
+Narator cerita ini, yang selama ini mencoba meyakinkan Anda (dan dirinya sendiri) tentang kedalaman spiritual gerakan telur, tiba-tiba merasa sangat konyol. Apakah mungkin... apakah mungkin Profesor Von Crumbles salah? Apakah mungkin tidak ada Ayam Kosmik? Apakah mungkin Reg Rebus hanya membuang-buang waktu dengan formulir B-734-Omega?
+
+Saat itulah berita mulai masuk. Seorang teknisi TV yang bosan di sebuah stasiun penyiaran kecil di Idaho mengaku bahwa beberapa bulan sebelumnya, saat menyiarkan ulang maraton acara memasak klasik Julia Child, dia secara tidak sengaja meninggalkan loop audio subliminal dari Julia yang berkata "Oh, telur yang sempurna!" selama 24 jam penuh karena tertidur di meja kontrol. Sinyal itu, karena anomali atmosfer langka yang disebabkan oleh badai matahari kecil, secara tidak sengaja terpancar ke seluruh jaringan satelit global, menanamkan gagasan tentang kesempurnaan telur ke dalam alam bawah sadar kolektif.
+
+## Setelah Kegemparan Mereda
+
+Pemujaan telur runtuh secepat ia muncul. Orang-orang merasa malu, membuang topi karton telur mereka, dan mencoba melupakan beberapa bulan terakhir. Gedung Menara Albumin diam-diam diubah namanya menjadi "Gedung Perkantoran Lakeside Point". Indeks NASDAQ Ovoid Composite dihapus dari bursa.
+
+Barnaby Tumbuk-Halus, setelah membersihkan wajahnya, mencoba meluncurkan kembali sendok pengaduk otomatisnya dengan slogan baru: "Aduk Sendiri 4000: Lupakan Telur, Kembali Mengaduk!" Penjualannya tetap buruk.
+
+Reg Rebus ditugaskan untuk memimpin Komite De-Ovoidfikasi Nasional, yang tugas utamanya adalah mengumpulkan dan memusnahkan jutaan formulir B-734-Omega. Dia menemukan tugas ini jauh lebih memuaskan.
+
+Profesor Agastya Von Crumbles segera menerbitkan teori baru yang mengklaim bahwa pesan subliminal Julia Child sebenarnya adalah transmisi dari peradaban alien canggih yang berkomunikasi melalui resep masakan, dan bahwa Ayam Kosmik hanyalah metafora. Tidak ada yang benar-benar mendengarkan.
+
+Clementine Ceplok? Dia sudah melihat tren berikutnya. Tokonya kini bernama "Serba Serabut Benang", menjual pernak-pernik bertema debu dan serat kain, setelah sebuah studi yang sangat meragukan mengklaim bahwa mengumpulkan debu di bawah sofa adalah kunci menuju kedamaian batin. Bisnisnya kembali meledak.
+
+Dunia kembali normal, atau setidaknya, kembali ke tingkat absurditas normalnya yang biasa. Selasa kembali menjadi hari yang hambar dan kosong, menunggu ide gila berikutnya untuk mengisinya. Dan di suatu tempat, sebutir telur biasa pecah di atas wajan panas, tidak dihormati, tidak dipuja, hanya siap untuk menjadi sarapan. Dan itu, mungkin, adalah hal yang paling masuk akal dari semuanya.
+
+---
+
+**Illustration:** "A bizarre scene inside a giant egg-shaped stadium. On a central stage, a distinguished man (Barnaby Tumbuk-Halus) in ceremonial robes is covered in splattered raw egg yolk, looking shocked. Next to him, a comically complex, slightly smoking, retro-futuristic egg-boiling machine (Kuningan Suci 3000) has a small robotic arm frozen mid-punch. The vast crowd in the stadium seats is roaring with laughter, pointing at the scene. Some people in the crowd are wearing absurd egg-carton hats. The style should be humorous, slightly chaotic, and reminiscent of retro sci-fi illustrations."

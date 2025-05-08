@@ -1,0 +1,109 @@
+# Krisis Kerning Komunal
+
+## Malam Ketika Huruf Menggila
+
+Semuanya dimulai pada Selasa malam yang, sejujurnya, tidak memiliki keistimewaan apa pun untuk direkomendasikan. Selasa di Repanggada cenderung menjadi hari di mana orang menyadari bahwa akhir pekan masih terasa seperti fatamorgana di gurun kalender dan semangat Senin sudah menguap seperti embun pagi di knalpot bemo. Saya, Bramasto Pijar, seorang Arsiparis Madya Tingkat II di Dinas Kearsipan dan Perpustakaan Kota Repanggada (sebuah jabatan yang terdengar jauh lebih penting daripada kenyataannya, yang sebagian besar melibatkan memerangi debu dan staples berkarat), sedang bersiap untuk ritual malam saya: menyeduh teh melati yang terlalu pekat dan mengeluh tentang margin dokumen yang tidak konsisten.
+
+Lalu, sekitar pukul 19:47, sesuatu yang aneh mulai terjadi. Awalnya halus, seperti dengungan nyamuk di frekuensi yang hanya bisa didengar oleh anjing dan orang-orang yang sangat sensitif terhadap estetika tipografi yang buruk. Tetangga sebelah saya, Pak Dibyo, seorang pensiunan guru PPKn yang biasanya menghabiskan malam dengan menonton berita sambil menggerutu, tiba-tiba keluar ke teras dengan seember cat putih dan kuas. Saya mengintip dari jendela, mengira mungkin fasad rumahnya mulai terlihat kusam. Tapi tidak. Dia mulai, dengan konsentrasi seorang ahli bedah otak, melukis ulang nomor rumahnya. Bukan sekadar mengecat ulang angka "17" yang lama. Oh, tidak. Dia sedang mendesain ulang angka tersebut dalam gaya blackletter yang rumit, lengkap dengan hiasan sulur dan titik-titik dekoratif yang membuatnya lebih mirip logo band metal abad pertengahan daripada penanda alamat.
+
+Saya mengangkat alis. Aneh, tapi mungkin Pak Dibyo sedang mengalami krisis paruh baya yang terlambat dan memilih ekspresi artistik yang ganjil. Saya kembali ke teh saya. Namun, beberapa menit kemudian, ponsel saya berdering. Itu dari Bu Parmi, pemilik warung gorengan "Sumber Rejeki" langganan saya. Biasanya, telepon dari Bu Parmi berarti kabar baik (tempe mendoan baru matang) atau kabar biasa (dia kehabisan kembalian receh). Kali ini, suaranya terdengar panik dan bersemangat secara bersamaan.
+
+"Mas Bram! Mas Bram! Gawat! Penting! Menurut Mas Bram, untuk daftar harga bala-bala, lebih cocok pakai Brush Script MT atau Lobster?"
+
+Saya terdiam sejenak, teh saya menggantung di udara. "Maaf, Bu? Brush Script apa?"
+
+"Itu lho, Mas! Font yang meliuk-liuk itu! Saya mau ganti papan menu saya. Yang lama itu, aduh, pakai Arial, Mas! Kaku banget kayak kanebo kering! Saya mau yang lebih... mengalir. Tapi saya bingung antara dua itu. Lobster kayaknya lebih modern, tapi Brush Script kesannya lebih... renyah? Gimana menurut Mas Bram? Ini krusial buat citra merek bala-bala saya!"
+
+Sebelum saya bisa merangkai jawaban yang koheren (sesuatu tentang fakta bahwa sebagian besar pelanggannya mungkin lebih peduli pada tingkat kegaringan daripada pilihan typeface), saya mendengar keributan dari jalan. Klakson bersahut-sahutan lebih riuh dari biasanya, yang di Repanggada biasanya berarti ada kucing menyeberang jalan dengan sangat lambat. Tapi ini berbeda. Ada teriakan-teriakan.
+
+"Itu bukan kerning, itu pembantaian spasi!"
+
+"Bodoni itu elegan, tapi untuk rambu 'Awas Anjing Galak'? Anda sudah gila?!"
+
+"Helvetica? Di abad ke-21? Dasar konservatif!"
+
+Saya bergegas ke jendela lagi. Pemandangan di luar membuat teh melati saya terasa seperti air comberan. Seluruh jalan telah berubah menjadi medan perang tipografi dadakan. Orang-orang keluar dari rumah mereka, membawa spidol, cat semprot, bahkan beberapa tampak memahat trotoar dengan pahat dan palu. Seorang remaja menyemprot grafiti di tembok gang, tapi bukan gambar atau tulisan kasar biasa. Dia sedang berdebat sengit dengan temannya tentang keunggulan ligature pada font Gotham versus Proxima Nova. Di seberang jalan, Pak RT sedang mencoba menenangkan warganya yang marah karena seseorang menulis ulang pengumuman kerja bakti dengan Comic Sans. "Ini masalah serius!" teriak seorang ibu sambil mengacungkan selebaran itu. "Bagaimana orang bisa menganggap serius ajakan membersihkan selokan jika ditulis dengan font yang sama seperti undangan pesta ulang tahun badut?!"
+
+Malam itu, Repanggada tidak tidur. Kota itu dilanda demam. Demam font.
+
+## Wabah Serif dan Sans-Serif
+
+Keesokan paginya, Repanggada terbangun menjadi dunia yang berbeda. Atau lebih tepatnya, dunia yang sama tetapi dengan layout yang kacau balau. Surat kabar pagi, "Repanggada Pos", biasanya dicetak dengan Times New Roman yang solid dan dapat diandalkan, hari itu muncul dengan headline utama ("WALIKOTA UMUMKAN KEBIJAKAN PAJAK BARU") yang ditulis dengan Papyrus, sementara berita olahraga menggunakan Wingdings (membuat skor pertandingan sepak bola terlihat seperti resep ramuan penyihir). Internet tidak lebih baik. Situs web resmi pemerintah kota menampilkan pengumuman penting dalam campuran acak Impact, Courier New, dan sesuatu yang tampak seperti coretan anak TK yang diberi nama "Font Kreatif Anak Bangsa".
+
+Saya, Bramasto, harus mengakui, pada awalnya ada sedikit bagian dari diri saya yang... menikmati kekacauan ini. Sebagai seorang arsiparis, saya mendambakan keteraturan, tetapi keteraturan yang estetis. Selama bertahun-tahun saya meratapi penggunaan Calibri yang monoton dalam surat-menyurat resmi. Mungkin ini adalah kesempatan? Kesempatan untuk merevolusi sistem pengarsipan? Saya mulai membayangkan folder-folder dengan label Trajan Pro, dokumen rahasia dengan Garamond Premier Pro Display Italic.
+
+Namun, antusiasme awal saya segera memudar ketika saya mencoba pergi bekerja. Rambu lalu lintas di perempatan utama telah "didesain ulang". Lampu merah sekarang menampilkan kata "BERHENTI" dalam font Chiller yang berdarah-darah, lampu kuning dengan "HATI-HATI" dalam Jokerman yang ceria namun membingungkan, dan lampu hijau dengan "GAS POL!" dalam Bauhaus 93. Hasilnya adalah simfoni klakson dan kebingungan total. Pengemudi terlalu sibuk mengagumi (atau mengkritik) pilihan font untuk benar-benar memperhatikan fungsinya. Saya melihat sebuah truk pengangkut ayam berhenti mendadak di tengah jalan, sopirnya turun dan mulai berdebat dengan pengendara motor di belakangnya tentang apakah Bauhaus 93 benar-benar menangkap esensi percepatan atau tidak.
+
+Di kantor, situasinya tidak lebih baik. Rekan-rekan saya, yang biasanya menghabiskan pagi dengan mengeluh tentang kopi instan atau membahas sinetron tadi malam, sekarang berkumpul di sekitar komputer, terlibat dalam perdebatan sengit tentang proporsi x-height dan keindahan counter tertutup pada huruf 'a'. Bu Retno dari bagian Keuangan bersikeras bahwa semua laporan anggaran harus menggunakan Copperplate Gothic untuk memberikan kesan soliditas fiskal, sementara Pak Wawan dari bagian Umum berpendapat bahwa Lucida Handwriting akan memberikan sentuhan personal yang lebih manusiawi pada memo internal. Rapat pagi dibatalkan karena mereka tidak bisa menyepakati font untuk agenda rapat.
+
+Kepala Dinas, Pak Agung, seorang pria yang biasanya tenang dan pragmatis, tampak di ambang kehancuran. Dia mondar-mandir di ruangannya, sesekali berhenti untuk menatap nanar pada tumpukan dokumen di mejanya – masing-masing ditulis dengan font yang berbeda, dari Algerian yang eksotis hingga Webdings yang sama sekali tidak bisa dipahami. "Bagaimana saya bisa menyetujui proposal pembangunan jembatan ini jika spesifikasi teknisnya ditulis pakai Curlz MT?!" ratapnya pada saya ketika saya memberanikan diri masuk. "Ini kelihatan seperti undangan pesta teh peri!"
+
+Saya mencoba menawarkan bantuan, menyarankan standarisasi menggunakan Garamond yang elegan namun profesional. Tapi Pak Agung hanya menatap saya dengan mata kosong. "Garamond? Terlalu... abad ke-17, Bramasto. Kita butuh sesuatu yang berbicara pada jiwa Repanggada modern!" Lalu dia bergumam tentang mencoba Bleeding Cowboys untuk surat keputusan berikutnya. Saya mundur perlahan dari ruangan itu.
+
+Saat itulah saya pertama kali melihat brosur itu. Tergeletak di meja resepsionis, di antara tumpukan formulir cuti yang sekarang dihiasi berbagai macam dingbat dan swash. Brosur glossy berwarna cerah dengan judul mencolok: "**FONTA MAX: Lepaskan Kreativitas Tipografi Anda!** ". Di dalamnya ada gambar-gambar orang tersenyum lebar sambil menatap layar komputer yang menampilkan berbagai desain font, disertai slogan-slogan seperti "Hidup Terlalu Singkat untuk Arial!" dan "Temukan Jati Diri Anda dalam Setiap Goresan!". Saya mengambilnya, lebih karena penasaran daripada apa pun. Warnanya terlalu norak untuk seleraku. Font yang digunakan di brosur itu sendiri tampak seperti perpaduan aneh antara Techno dan kaligrafi Arab. Saya mengangkat bahu, menyelipkannya ke dalam tas, dan melupakannya. Kesalahan besar, tentu saja. Tapi siapa yang tahu saat itu?
+
+## Profesor, Polisi, dan Paradoks Papan Nama
+
+Di tengah kekacauan tipografis ini, dua sosok muncul sebagai harapan (atau setidaknya, sebagai sumber kebingungan tambahan). Yang pertama adalah Profesor Agastya Lumintu, seorang akademisi dari Universitas Lokal Repanggada (ULR) yang departemennya, "Studi Interdisipliner Fenomena Urban Marginal", sering dianggap sebagai lelucon akademis. Profesor Agastya adalah pria kecil dengan kacamata tebal dan rambut yang tampak seperti baru saja bertengkar dengan pengering rambut dan kalah telak. Dia muncul di Balai Kota, membawa setumpuk grafik dan diagram yang tampak rumit, mengklaim memiliki penjelasan atas fenomena aneh ini.
+
+"Ini jelas kasus resonansi psiko-semantik frekuensi rendah!" serunya kepada kerumunan wartawan (yang terlalu sibuk memperdebatkan font byline mereka untuk benar-benar mendengarkan). "Saya menduga ini dipicu oleh emisi baru dari... yah, sesuatu yang baru! Mungkin menara pemancar radio di bukit utara itu? Atau mungkin... minuman energi baru yang iklannya ada di mana-mana itu? Yang namanya 'FontaMax'?"
+
+Beberapa orang mencibir. Menara radio itu baru saja diresmikan minggu lalu untuk meningkatkan sinyal siaran dangdut koplo lokal. Dan FontaMax? Itu hanya minuman energi baru dengan rasa aneh (seperti campuran jeruk nipis dan tinta printer) yang sedang gencar promosi. Profesor Agastya diabaikan, dianggap sebagai orang tua eksentrik lainnya yang mencoba mencari perhatian. Teorinya tenggelam dalam hiruk-pikuk perdebatan tentang apakah tanda "Toilet Umum" lebih efektif ditulis dengan Univers atau Frutiger.
+
+Sosok kedua adalah Kepala Polisi Broto. Seorang pria bertubuh besar dengan kumis lebat dan kesabaran yang biasanya setebal buku telepon (edisi lama, sebelum semuanya jadi digital dan tipis). Namun, kesabarannya kini menipis secepat es krim di bawah terik matahari Repanggada. Tugasnya menjaga ketertiban menjadi mimpi buruk. Bagaimana Anda bisa menilang seseorang karena melanggar batas kecepatan ketika surat tilangnya sendiri menjadi subjek kritik desain?
+
+"Saya mencoba memberi peringatan pada pengendara motor yang tidak pakai helm," keluh Broto pada wakilnya, Inspektur Wati, sambil memijat pelipisnya. "Tapi dia malah menguliahi saya selama sepuluh menit tentang mengapa font Impact yang saya gunakan di formulir peringatan itu 'kurang memiliki otoritas visual' dan menyarankan saya mencoba Bebas Neue lain kali! Saya hampir menangkapnya karena menghina petugas, tapi formulir penangkapannya... astaga, Wati, seseorang menggantinya dengan template Comic Sans!"
+
+Inspektur Wati, seorang wanita muda yang efisien dan biasanya tidak tergoyahkan, hanya bisa menghela napas. "Saya mencoba mengambil sidik jari tersangka pencurian tadi pagi, Pak. Tapi dia menolak bekerja sama sampai saya meyakinkannya bahwa kartu sidik jarinya akan dicetak menggunakan font Lato yang 'bersih dan modern'."
+
+Broto menggeram. "Ini sudah gila. Seluruh kota terobsesi dengan huruf! Kemarin saya menemukan dua geng remaja hampir baku hantam di alun-alun. Bukan karena narkoba atau wilayah kekuasaan. Tapi karena satu kelompok adalah pendukung fanatik serif, sementara yang lain adalah militan sans-serif! Mereka saling melempar kamus!"
+
+Putus asa, Broto memutuskan untuk melakukan penyelidikan sendiri. Dia mulai mewawancarai orang-orang secara acak, mencoba mencari pola atau petunjuk. Tapi setiap wawancara berakhir dengan frustrasi.
+
+"Pak, kapan Anda pertama kali merasa dorongan untuk menulis ulang menu restoran Anda dengan Lobster Two Italic?" tanya Broto pada pemilik warung soto.
+
+"Oh, sekitar Selasa malam, Pak Polisi," jawab pemilik warung dengan antusias. "Tiba-tiba saya merasa Times New Roman itu sungguh... membosankan. Saya butuh sesuatu dengan pizzazz! Sesuatu yang berteriak 'Soto Lezat Menggoda!' Anda tahu? Lobster Two Italic memiliki kerning yang pas untuk itu, menurut saya. Meskipun saya sempat mempertimbangkan Pacifico..."
+
+Broto mencatat dengan enggan di buku catatannya (yang sampulnya sekarang dihiasi stiker bertuliskan "Polisi Juga Butuh Font Keren" dalam Hobo Std). Dia berbicara dengan guru, dokter, tukang ojek, bahkan walikota. Semuanya sama. Obsesi mendadak dengan tipografi, dimulai Selasa malam. Tidak ada yang tahu mengapa. Mereka hanya merasa harus melakukannya.
+
+Saat sedang meninjau laporan-laporan aneh yang masuk (laporan kehilangan kucing ditulis dalam Blackadder ITC, keluhan tetangga berisik dalam Vivaldi Italic), Broto menemukan secarik kertas kusut di bawah tumpukan. Itu adalah brosur FontaMax yang sama seperti yang saya temukan. Dia hampir membuangnya, mengira itu sampah iklan biasa. Tapi sesuatu menahannya. Mungkin gambar orang-orang dengan senyum manik yang menatap layar penuh font. Atau mungkin slogan kecil di bagian bawah: "Peringatan: Dapat menyebabkan keinginan tak terkendali untuk mengatur ulang hierarki visual di sekitar Anda." Dia membacanya lagi. Lalu lagi. Sebuah kerutan muncul di dahinya yang lebar.
+
+## Titik Terang di Lautan Tipografi
+
+Situasi di Repanggada semakin memburuk. Komunikasi resmi praktis lumpuh. Bank menolak mencairkan cek karena tanda tangan nasabah kini berupa monogram rumit yang terinspirasi dari Old English Text MT. Rumah sakit kesulitan membaca resep dokter yang ditulis dengan font eksperimental yang lebih mirip karya seni abstrak daripada instruksi medis. Ekonomi mulai goyah. Pabrik penggaris terbesar di belahan bumi selatan, kebanggaan Repanggada, terpaksa menghentikan produksi karena para desainernya tidak bisa menyepakati font untuk tanda ukuran sentimeter dan inci pada produk baru mereka.
+
+Pertengkaran antar warga semakin sering terjadi. Perdebatan serif versus sans-serif memanas menjadi konflik terbuka. Alun-alun kota menjadi ajang pameran desain font dadakan, di mana orang-orang mempresentasikan karya mereka di atas kardus bekas atau spanduk kain. Bu Parmi, dengan papan menu Brush Script MT-nya yang baru, menjadi selebriti lokal sesaat, meskipun beberapa puritan mengkritik pilihan leading-nya yang terlalu rapat.
+
+Saya sendiri, Bramasto, terjebak dalam dilema pribadi. Obsesi awal saya untuk menata ulang arsip telah berubah menjadi siksaan. Saya menghabiskan berjam-jam mencoba memilih font yang sempurna untuk label folder "Surat Masuk Tahun 1987", berganti-ganti antara Minion Pro, Source Sans Pro, dan bahkan sempat tergoda oleh Papyrus sebelum menyadari kengeriannya. Ketidakandalan saya sebagai narator mungkin mencapai puncaknya di sini; saya begitu terfokus pada detail mikro tipografi arsip sehingga gambaran besar kekacauan kota menjadi kabur, hanya latar belakang dengungan bagi perjuangan pribadi saya melawan godaan ligature yang berlebihan. Saya mulai curiga bahwa kewarasan saya sendiri mulai terkikis oleh kerning yang tidak sempurna.
+
+Sementara itu, Kepala Polisi Broto, dengan brosur FontaMax di tangannya, mulai menghubungkan titik-titik. Dia ingat promosi gencar minuman itu minggu lalu. Sampel gratis dibagikan di mana-mana. Dia bahkan minum satu kaleng saat berjaga di acara peresmian menara radio baru. Rasanya aneh, tapi memberinya energi... dan keinginan mendadak untuk merapikan tumpukan formulir di mejanya berdasarkan jenis font. Dia juga mengingat teori Profesor Agastya yang diabaikan. Menara radio. Minuman energi. Semuanya terjadi bersamaan.
+
+Broto menemui Profesor Agastya, yang sedang sibuk mencoba menjelaskan konsep ascender dan descender kepada patung pahlawan di taman kota. Kali ini, Broto mendengarkan.
+
+"Jadi, Profesor," kata Broto, menunjukkan brosur FontaMax. "Anda pikir minuman ini... atau menara radio itu... yang menyebabkan semua ini?"
+
+Profesor Agastya menyesuaikan kacamatanya. "Sangat mungkin, Kepala Polisi! Hipotesis saya adalah bahwa FontaMax mengandung nootropic eksperimental yang dirancang untuk meningkatkan fokus visual, mungkin sebagai efek samping dari upaya meningkatkan energi. Secara terpisah, mungkin tidak berbahaya. Tapi! Menara radio baru itu, karena kesalahan kalibrasi atau desain yang buruk, mungkin memancarkan frekuensi sub-sonik pada pita gelombang theta-psi-gamma... atau semacamnya," (Profesor cenderung menjadi samar pada detail teknis), "yang secara tidak sengaja beresonansi dengan zat kimia dalam FontaMax, mengaktifkan bagian neocortex visual-linguistik otak yang biasanya dorman! Hasilnya? Obsesi kolektif terhadap desain font!"
+
+Penjelasan itu terdengar sangat tidak masuk akal. Tapi melihat sekeliling pada warga yang sedang mendekorasi pohon palem dengan huruf 'P' raksasa bergaya Art Nouveau, penjelasan Profesor Agastya tiba-tiba tampak sebagai satu-satunya hal yang paling logis di Repanggada saat itu.
+
+"Bagaimana kita menghentikannya?" tanya Broto.
+
+Profesor Agastya tampak berpikir keras. "Mematikan menara? Menghentikan distribusi FontaMax? Mungkin. Tapi itu bisa menimbulkan efek penarikan tipografis yang tidak terduga! Mungkin... kita perlu melawannya dengan stimulus lain?"
+
+## Resolusi yang Tidak Terlalu Rapi
+
+Rencana Profesor Agastya, seperti kebanyakan hal tentangnya, agak tidak konvensional. Dia berteori bahwa jika frekuensi tertentu dapat memicu obsesi font, mungkin frekuensi lain dapat menetralkannya. Atau, lebih baik lagi, menggantinya dengan obsesi lain yang kurang mengganggu. Setelah beberapa perhitungan rumit yang melibatkan konstanta Planck, resep rahasia gulai kambing ibunya, dan lirik lagu dangdut populer, Profesor mengklaim telah menemukan frekuensi penawar.
+
+Dengan bantuan teknisi radio kota (yang harus dibujuk dengan janji bahwa manual instruksi pemancar akan ditulis ulang dengan Roboto Condensed), frekuensi baru itu disiarkan dari menara radio yang sama. Selama beberapa jam pertama, tidak ada yang terjadi. Orang-orang masih sibuk memperdebatkan keindahan baseline grid. Broto mulai kehilangan harapan.
+
+Lalu, perlahan tapi pasti, perubahan mulai terasa. Bu Parmi tiba-tiba berhenti mengagumi papan menunya dan mulai merajut dengan panik menggunakan dua batang tusuk sate dan benang kasur. Pak Dibyo meninggalkan nomor rumah blackletter-nya yang setengah jadi dan mulai menata kerikil di halamannya menjadi pola geometris yang rumit. Di kantor, Bu Retno dan Pak Wawan berhenti berdebat tentang Copperplate Gothic versus Lucida Handwriting dan malah terlibat dalam diskusi sengit tentang teknik tusuk silang versus tusuk jelujur.
+
+Dalam waktu 24 jam, demam font telah reda. Repanggada kini dilanda... demam merajut dan kerajinan tangan. Kota itu dipenuhi dengan syal rajutan warna-warni yang melilit tiang lampu, patung-patung yang mengenakan topi pom-pom raksasa, dan mobil-mobil yang dihiasi macrame. Ini masih aneh, tentu saja, tapi setidaknya komunikasi mulai pulih. Surat kabar kembali menggunakan Times New Roman, meskipun beberapa artikel tentang pola rajut baru menyelinap masuk. Rambu lalu lintas kembali normal, meskipun beberapa pengendara kini terlihat merajut sambil menunggu lampu merah.
+
+Kepala Polisi Broto bisa bernapas lega, meskipun kantor polisinya sekarang dihiasi dengan lusinan penutup kursi rajutan dan sebuah pajangan dinding besar bertuliskan "KEPOLISIAN RESOR REPANGGADA" yang dibuat dengan teknik sulam pita. FontaMax diam-diam ditarik dari peredaran, digantikan oleh minuman energi baru bernama "RajutRia" dengan rasa teh tawar. Menara radio tetap menyiarkan frekuensi aneh itu – tidak ada yang berani mematikannya sekarang.
+
+Saya, Bramasto Pijar, kembali ke pekerjaan saya di arsip. Obsesi font saya telah mereda, digantikan oleh kelegaan yang membosankan. Namun, kadang-kadang, saat menyortir dokumen-dokumen lama, saya menemukan sisa-sisa kegilaan itu: memo internal yang ditulis dengan Wingdings, proposal anggaran dalam Curlz MT. Dan ada satu folder, terselip di bagian paling belakang lemari besi, berlabel "Insiden Tipografi Massal – SANGAT RAHASIA". Label itu sendiri ditulis dengan font yang tidak saya kenali. Sesuatu yang elegan, kuno, namun sedikit... mengganggu. Setiap kali melihatnya, saya merasakan sedikit getaran aneh, keinginan samar untuk menyesuaikan kerning-nya. Mungkin wabah itu tidak sepenuhnya hilang. Mungkin ia hanya tertidur, menunggu frekuensi yang tepat untuk membangunkan kembali hasrat terpendam kota ini pada huruf. Atau mungkin itu hanya imajinasi saya, sisa-sisa narator yang tidak bisa diandalkan ini. Siapa tahu? Yang pasti, arsip tahun itu adalah yang paling... berwarna dalam sejarah Repanggada.
+
+---
+
+**Illustration:** "A chaotic city street scene at night in Repanggada. A large, mustachioed police chief (Kepala Polisi Broto) looks overwhelmed, holding a brightly colored, garish brochure for 'FontaMax' energy drink. Around him, citizens are absurdly redesigning everything with bizarre fonts: a man painting his house number in elaborate Blackletter, a street food vendor (Bu Parmi) excitedly showing off her menu written in flowing Brush Script MT on her cart, teenagers spray-painting complex typography debates on walls ('Serif Rules!', 'Sans-Serif Forever!'), and a traffic light displaying 'STOP' in dripping Chiller font. The overall mood is one of comical, widespread obsession and typographic madness under the glow of streetlights. Style: Absurdist, slightly cartoonish, detailed."

@@ -1,0 +1,51 @@
+# Manual Presisi di Panggung Dunia
+
+## Prolog di Gerbang Ketujuh Belas
+
+Olimpiade Megah Internasional Ke-42¾ dibuka dengan kemeriahan yang hanya bisa dibeli dengan anggaran setara PDB negara kecil dan utang sponsor yang akan menghantui generasi mendatang. Kembang api melukis langit malam dengan logo perusahaan minuman bersoda dan merek sepatu olahraga yang menjanjikan kecepatan supersonik (catatan kaki: kecepatan aktual dapat bervariasi tergantung pada gravitasi lokal dan tingkat keputusasaan pengguna). Di tengah stadion utama, para atlet paling prima di planet ini berparade dengan senyum kaku, melambai pada lautan manusia yang lebih tertarik pada hot dog seharga ginjal daripada lempar cakram.
+
+Namun, jauh dari sorotan utama, di sudut paling terlupakan arena, dekat tempat pembuangan sampah daur ulang dan toilet portabel panitia yang aromanya menantang hukum fisika, berlangsung sebuah acara yang jauh lebih… spesifik. Selamat datang di cabang Olahraga Presisi Manual Divisi Perkakas Tangan, atau lebih dikenal sebagai Olimpiade Obeng.
+
+Ketua panitia divisi ini adalah Pak Purnomo Wibisono, seorang pria yang menemukan puncak kebahagiaan eksistensial dalam merapikan klip kertas berdasarkan warna dan tahun produksi. Baginya, Olimpiade Obeng bukan sekadar olahraga; ini adalah pembuktian supremasi keteraturan atas kekacauan alam semesta, satu sekrup pada satu waktu. Ia memegang clipboard dengan formulir B-7γ (Revisi 8.1.2) yang mengatur sudut kemiringan obeng relatif terhadap permukaan sekrup, dengan toleransi kesalahan 0,003 derajat. Pelanggaran akan dikenakan sanksi berupa pengisian formulir keluhan rangkap lima dan kemungkinan diskualifikasi sementara sambil menunggu sidang Komite Etik Perkakas Tangan (yang belum pernah benar-benar bersidang sejak didirikan pada Olimpiade Musim Dingin '98 karena perselisihan tentang jenis baut yang tepat untuk kursi rapat).
+
+## Sang Maestro Sekrup yang Gundah
+
+Di antara para peserta yang tampak tegang, berdirilah Bambang Sudiro, mantan akuntan junior yang kariernya hancur lebur akibat insiden "nol koma geser" yang secara tidak sengaja menyebabkan sebuah perusahaan multinasional membeli seluruh pasokan paprika dunia. Mencari penebusan (dan cara membayar cicilan panci presto), Bambang menemukan pelipur lara dalam seni mengencangkan dan melonggarkan sekrup. Ia bukan atlet biasa; pendekatannya lebih filosofis, nyaris mistis.
+
+Senjata andalannya adalah sebuah obeng Phillips warisan kakek buyutnya, yang konon pernah digunakan untuk merakit lemari arsip pertama di kantor gubernur jenderal Hindia Belanda. Obeng itu, yang ia beri nama "Si Bijak", memiliki aura tersendiri. Kadang, saat dipegang dengan sudut tertentu di bawah cahaya bulan purnama parsial, Bambang bersumpah mendengarnya bersenandung lirih nada-nada minor yang mengingatkannya pada lagu keroncong lawas. Tentu saja, ini mungkin hanya efek samping dari terlalu banyak menghirup uap pelumas WD-40, tapi Bambang memilih untuk percaya. (Narator mencatat: Klaim tentang kemampuan musikal obeng belum diverifikasi oleh lembaga sertifikasi perkakas independen mana pun, terutama karena lembaga semacam itu hanya ada dalam imajinasi Pak Purnomo saat mengisi formulir F-11δ).
+
+Lawannya yang paling ditakuti adalah Helga Schmidt, raksasa dari Bavaria yang terkenal dengan teknik "Der Schraubendreher Faust" (Kepalan Obeng). Helga mendekati setiap sekrup dengan determinasi brutal, seolah-olah sekrup itu secara pribadi telah menghina nenek moyangnya. Kecepatannya legendaris, torsinya menakutkan. Rumor mengatakan ia pernah secara tidak sengaja membongkar traktor hanya dengan tatapan tajam dan obeng minus kecil.
+
+## Babak Penyisihan yang Absurd
+
+Babak pertama adalah "Sinkronisasi Enam Belas Sekrup". Para atlet harus memasang enam belas sekrup berbeda (mulai dari sekrup kacamata mungil hingga baut jangkar kapal ukuran mini) ke dalam balok kayu jati solid dalam waktu kurang dari tiga menit, sambil menjaga ekspresi wajah netral sesuai standar ISO 9001: Ekspresi Wajah Kompetitif. Pak Purnomo mondar-mandir dengan penggaris mikrometer, mengukur kedalaman setiap sekrup dan mendiskualifikasi siapa saja yang sekrupnya miring lebih dari sepersekian rambut.
+
+Helga melesat, tangannya bergerak kabur, menghasilkan suara zzzzzztt yang memekakkan telinga. Bambang, sebaliknya, bergerak lambat dan penuh perasaan. Ia seperti sedang berdialog dengan setiap sekrup, memutar Si Bijak dengan lembut, berhenti sejenak seolah mendengarkan jawaban. Anehnya, ia selesai hanya beberapa detik setelah Helga, semua sekrupnya terpasang sempurna, dengan kedalaman yang konsisten hingga mikron terakhir. Pak Purnomo sampai harus memeriksa ulang alat ukurnya tiga kali, bergumam tentang anomali fisika dan kemungkinan interferensi gelombang radio dari stasiun pemancar terdekat.
+
+Babak kedua lebih aneh lagi: "Merakit Perangkat Misterius". Setiap atlet diberi sekotak komponen acak – bagian-bagian dari jam weker tua, pemanggang roti yang sudah menyerah pada hidup, mainan bebek karet, dan beberapa benda tak teridentifikasi yang sepertinya berasal dari pesawat alien yang jatuh – beserta satu set instruksi dalam bahasa Linear B yang ditulis terbalik. Tujuannya: merakit sesuatu yang berfungsi. Fungsi apa? Tidak ada yang tahu, termasuk panitia.
+
+Di sinilah keanehan dimulai. Helga, dengan pendekatan pragmatisnya, mencoba merakit semacam senjata laser darurat. Atlet lain mencoba membuat robot pembuat kopi. Bambang, setelah berkonsultasi panjang (dan hening) dengan Si Bijak, mulai merakit sebuah… topi. Topi yang terbuat dari pegas jam, elemen pemanas roti, dan dihiasi dengan mata bebek karet. Anehnya, saat ia memasang sekrup terakhir dengan Si Bijak, topi itu mulai bergetar pelan dan mengeluarkan aroma samar kayu manis panggang. Juri kebingungan. Pak Purnomo memeriksa buku peraturan setebal kamus, mencari pasal tentang topi beraroma, tapi tidak menemukannya. (Narator menambahkan: Ada kemungkinan besar bagian peraturan tentang topi aromatik tercoret secara tidak sengaja saat revisi 7.9.4 karena tumpahan kopi luwak).
+
+## Final: Teka-teki Torsi Tertinggi
+
+Hanya Bambang dan Helga yang tersisa di babak final: "Tantangan Torsi Tertinggi pada Substrat Ambigu". Di depan mereka ada sebuah kubus logam aneh berwarna ungu kusam yang tidak terdaftar dalam tabel periodik mana pun. Di tengah kubus itu tertanam sebuah sekrup tunggal yang tampak biasa saja, tetapi memancarkan aura ketidakpedulian kosmik. Tugasnya sederhana: kencangkan sekrup itu hingga mencapai torsi tepat 7.7 Newton-meter, tidak lebih, tidak kurang. Masalahnya, tidak ada alat ukur torsi yang disediakan. Para atlet harus mengandalkan insting dan "koneksi" mereka dengan obeng.
+
+Helga maju pertama. Ia mencengkeram obengnya, mengumpulkan seluruh kekuatan Bavaria-nya, dan memutar. Otot bisepnya menonjol seperti roti Jerman. Terdengar bunyi kreeekkkk… KLANG! Sekrup itu patah jadi dua. Kubus ungu itu mengeluarkan desisan kecewa. Pak Purnomo mencatat dengan sigap pada formulir D-9α (Insiden Kerusakan Material Eksotis).
+
+Giliran Bambang. Penonton menahan napas (atau mungkin hanya menahan bau dari toilet portabel). Bambang mendekati kubus itu dengan hormat. Ia membersihkan Si Bijak dengan kain mikrofiber khusus, lalu menempelkannya ke kepala sekrup. Ia tidak langsung memutar. Ia menutup mata, dahinya berkerut. Penonton bisa melihat bibirnya bergerak tanpa suara, seolah sedang membacakan puisi atau daftar belanjaan yang sangat penting. Si Bijak, di tangannya, mulai bersenandung lagi, kali ini nadanya sedikit lebih optimistis, mungkin C mayor dengan sedikit nuansa blues.
+
+Lalu, dengan gerakan yang nyaris tak terlihat, Bambang memutar pergelangan tangannya. Bukan putaran kuat, tapi putaran yang penuh keyakinan, seolah ia tahu persis di mana titik hentinya. Terdengar bunyi klik lembut yang memuaskan. Kubus ungu itu tiba-tiba berubah warna menjadi hijau cerah dan mulai memancarkan cahaya hangat. Dari dalam kubus terdengar suara samar-samar seperti paduan suara anak-anak yang menyanyikan lagu tentang manfaat serat makanan.
+
+Pak Purnomo, mulutnya ternganga, menjatuhkan clipboard-nya. Formulir-formulir beterbangan seperti konfeti birokrasi. Ia mendekati kubus itu, matanya menyipit. "Menurut perhitungan insting saya yang didukung oleh pengalaman puluhan tahun mengukur hal-hal sepele," ia bergumam, "Itu… itu tepat 7.7 Newton-meter."
+
+## Epilog di Warung Kopi Terdekat
+
+Bambang Sudiro dinyatakan sebagai juara Olimpiade Obeng. Hadiahnya bukan medali emas (anggarannya habis untuk membeli kubus ungu misterius dari penjual antar-dimensi di pasar gelap), melainkan voucher diskon 15% untuk pembelian sekrup jenis apa saja di toko bangunan "Maju Mundur Kena Sekrup" dan sebuah plakat kecil bertuliskan "Peserta Paling Presisi (Menurut Standar Kami Yang Agak Fleksibel)".
+
+Helga menerima medali perak dan tagihan perbaikan kubus ungu. Pak Purnomo menghabiskan sisa Olimpiade mencoba merekonstruksi formulir-formulirnya yang tertiup angin dan menulis laporan setebal 500 halaman tentang implikasi filosofis dari obeng yang bisa bersenandung dan kubus yang mengapresiasi serat makanan.
+
+Bambang sendiri, duduk di warung kopi dekat arena, menyeruput kopi tubruk sambil memandangi Si Bijak yang tergeletak di meja. Obeng itu tampak puas, berkilauan sedikit di bawah cahaya lampu neon warung. Apakah obeng itu benar-benar membantunya? Apakah semua itu hanya kebetulan yang sangat, sangat aneh? Bambang tidak yakin. Tapi saat ia mengangkat cangkirnya, ia bersumpah mendengar Si Bijak bersenandung pelan nada kemenangan, atau mungkin hanya suara dengung kulkas tua di sudut warung. Siapa yang tahu? Di dunia yang cukup gila untuk mengadakan Olimpiade Obeng, apa pun mungkin terjadi. Terutama jika melibatkan formulir rangkap lima.
+
+---
+
+**Illustration:** "A slightly bewildered Indonesian man (Bambang Sudiro) wearing an ill-fitting athlete's tracksuit, intently listening to an old-fashioned Phillips screwdriver (Si Bijak) he's holding delicately. The screwdriver seems to faintly glow. In the background, a stern-looking official (Pak Purnomo) is frantically trying to measure a bizarre, glowing green cube with a micrometer, while papers fly around him. The setting is a poorly lit corner of a massive, otherwise empty Olympic stadium, near recycling bins. Absurdist, slightly melancholic humor style."

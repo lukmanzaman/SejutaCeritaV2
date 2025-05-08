@@ -1,0 +1,65 @@
+# Tentang Alpaka dan Algoritma Jahitan
+
+## Manual Orientasi atau Monolit Misterius?
+
+Mortimer "Morty" Mizzle merasa ada yang sedikit janggal ketika ia menerima Manual Orientasi Karyawan Baru untuk Majalah Fesyen "Siluet Sintetis". Bukan hanya karena manual itu memiliki ketebalan yang bisa menyaingi kamus ensiklopedia paling ambisius, atau karena sampulnya terbuat dari bahan yang terasa mencurigakan seperti kulit jeruk kering yang dipernis, tapi lebih karena bab pertamanya berjudul: "Prosedur Evakuasi Darurat Melibatkan Kawanan Alpaka Hipotetis di Koridor Lantai Tiga (Khusus Hari Rabu Ganjil)".
+
+Morty, seorang pria yang cita-cita fesyen tertingginya adalah berhasil memakai dua kaus kaki dengan warna yang hampir sama, merasa sedikit keluar dari zona nyamannya. Tapi, pekerjaan adalah pekerjaan, dan lowongan sebagai "Asisten Junior Koordinator Konten Visual Cadangan" di majalah fesyen paling berpengaruh (atau setidaknya paling membingungkan) di kota itu terlalu bagus untuk dilewatkan. Setidaknya, brosurnya menjanjikan akses tak terbatas ke mesin kopi yang konon bisa meracik minuman dengan tingkat kafein yang disesuaikan dengan aura pemesannya.
+
+"Anda akan terbiasa," kata resepsionis, sebuah entitas bernama Gloriana yang komunikasinya terbatas pada anggukan kepala mekanis dan dengungan rendah yang entah bagaimana berhasil menyampaikan simpati sekaligus ancaman halus. Gloriana menyerahkan manual itu dengan gerakan yang mengingatkan Morty pada upacara penyerahan artefak kuno di film dokumenter yang pernah ditontonnya sambil setengah tertidur.
+
+Narator cerita ini, yang tentu saja mengetahui segalanya (kecuali mungkin resep rahasia saus kacang di kantin lantai bawah yang dijaga lebih ketat daripada kode nuklir), perlu menambahkan bahwa Gloriana sebenarnya bukan robot. Dia hanya seorang wanita bernama asli "Sri" yang mengambil kursus akting metode Stanislavski terlalu serius dan kini terjebak dalam peran resepsionis stoik yang diciptakannya sendiri. Tentu saja, Morty tidak tahu ini. Baginya, Gloriana adalah bukti pertama bahwa "Siluet Sintetis" beroperasi di tingkat kewarasan yang berbeda.
+
+Manual itu sendiri adalah sebuah karya seni absurditas. Selain bab alpaka, ada juga bagian tentang "Teori Warna Lanjutan: Bagaimana Membedakan Antara Beige Gading Gajah dan Krem Tulang Unta di Bawah Pencahayaan Neon yang Berkedip", "Etiket Penggunaan Lift: Prioritas Diberikan Berdasarkan Tingkat Keeksentrikan Aksesori", dan lampiran sepanjang 50 halaman berisi diagram alir yang menjelaskan cara memesan stapler baru melalui sistem birokrasi internal yang melibatkan tiga formulir berbeda, sampel darah (opsional, tapi sangat dianjurkan), dan persetujuan dari Kepala Departemen Tipografi Bayangan, posisi yang kabarnya belum terisi sejak tahun 1987.
+
+Di atas tumpukan kertas tebal itu, tergeletak sebuah penjepit kertas. Bukan penjepit kertas biasa, tentu saja. Benda itu berbentuk flamingo plastik berwarna merah muda menyala, dengan salah satu kakinya tertekuk pada sudut yang mustahil secara anatomis. Morty mengamatinya sejenak, menganggapnya sebagai sentuhan eksentrik lainnya, lalu menyelipkannya ke saku kemejanya yang sedikit kusut. Ah, detail kecil yang tak berarti, pikirnya. Pembaca yang cerdas (dan narator ini) tentu tahu bahwa tidak ada detail kecil yang tak berarti dalam cerita seperti ini, terutama yang melibatkan flamingo plastik.
+
+## Galeri Karakter Ganjil
+
+Kantor "Siluet Sintetis" adalah labirin koridor berwarna pastel pucat yang tampaknya dirancang oleh seseorang yang sangat menyukai sudut siku-siku dan gagasan bahwa semua pintu harus terlihat persis sama. Morty, setelah tersesat tiga kali dan secara tidak sengaja masuk ke ruang penyimpanan manekin yang menatapnya dengan tatapan kosong yang menghakimi, akhirnya menemukan mejanya – sebuah permukaan melamin abu-abu yang berbagi ruang dengan kaktus saguaro mini yang memakai topi fedora kecil.
+
+Perkenalan dengan rekan-rekan barunya berjalan... menarik. Pertama adalah Cordelia Crumpet, Editor Mode Senior, seorang wanita anggun yang berpakaian seolah-olah baru saja keluar dari lukisan cat minyak abad ke-18 dan berkomunikasi secara eksklusif melalui kutipan puisi dari penyair obskur. Saat Morty memperkenalkan diri, Cordelia menatapnya tajam melalui kacamata berlensa tebalnya dan mendeklamasikan, "'Wahai fana yang baru tiba di pantai harapan fana ini, ketahuilah: sutra adalah jiwa, katun adalah raga, dan poliester... poliester adalah kesalahpahaman eksistensial.'" Morty hanya bisa mengangguk sopan, sama sekali tidak yakin apakah ia baru saja diberi nasihat karier atau kutukan halus.
+
+Lalu ada Bartholomew "Barty" Blobfish, Kepala Departemen Grafis. Barty adalah pria besar dengan wajah yang selalu tampak sedikit meleleh, dan ia berkomunikasi terutama melalui serangkaian dengungan bernada rendah dan tinggi. Anehnya, semua orang di kantor tampak mengerti persis apa yang dia maksud. Ketika Morty bertanya di mana letak mesin kopi, Barty mengeluarkan suara "Hmmmm-brrr-zzzzzt" yang panjang, dan Cordelia segera menerjemahkan, "Ah, Barty berkata mesin kopi sedang dalam siklus pembersihan ultrasoniknya. Ia menyarankan teh kamomil dari pantry lantai dua, tapi waspadalah terhadap teko yang cenderung menyanyikan lagu-lagu pop lawas."
+
+Terakhir, ada Seraphina Slinky, penulis kolom gosip "Bisikan Benang Emas". Seraphina adalah wanita ramping dengan rambut sehitam malam dan mata yang seolah bisa melihat langsung ke dalam daftar belanjaan terakhir Anda. Sumber informasinya, menurut rumor kantor, adalah seekor kucing siam bernama "Pythagoras" yang diklaimnya memiliki kemampuan psikis untuk mendeteksi skandal mode dari jarak jauh. "Pythagoras merasakan getaran aneh darimu, Morty," bisik Seraphina saat mereka bertemu di dekat pendingin air. "Dia bilang auramu berwarna... motif kotak-kotak yang agak ketinggalan zaman." Morty hanya bisa berharap auranya tidak memberitahu Pythagoras tentang kaus kakinya yang tidak serasi.
+
+Editor Kepala, Tuan Silas Stiletto, adalah sosok mitos. Tidak ada yang pernah melihatnya secara langsung dalam beberapa bulan terakhir. Komunikasi darinya datang dalam bentuk memo samar yang dicetak di atas kertas perkamen beraroma lavender, biasanya berisi metafora fesyen yang membingungkan. Memo terakhir yang diterima departemen Morty berbunyi: "Proyeksi kuartal berikutnya harus seberani garis leher V, namun sehalus sentuhan kasmir pada kulit yang sensitif. Hindari warna khaki. Khaki adalah keputusasaan yang bisa dipakai."
+
+## Tugas Pertama dan Teori Konspirasi Kaktus
+
+Tugas pertama Morty cukup sederhana, setidaknya di atas kertas: menulis teks pendek untuk galeri foto daring tentang tren terbaru "Aksesori Asimetris Berbahan Daur Ulang". Masalahnya, ketika ia mencoba mencari panduan gaya penulisan majalah di Manual Orientasi, ia malah tersesat di bagian "Panduan Lengkap Perawatan Tanaman Kantor Berdasarkan Fase Bulan dan Indeks Harga Saham Tekstil".
+
+Frustrasi, Morty menatap kaktus bertopi di mejanya. Manual itu memiliki bab khusus tentang penataan kaktus di ruang kerja untuk "Optimalisasi Aliran Energi Kreatif dan Minimalisasi Interferensi Psikis dari Departemen Akuntansi". Menurut diagram yang rumit (yang tampaknya melibatkan hukum Kepler tentang pergerakan planet), kaktus Morty seharusnya menghadap 37 derajat ke barat laut, dengan topinya sedikit miring ke kiri.
+
+"Ini konyol," gumam Morty pada dirinya sendiri. Tapi, di lingkungan di mana orang berbicara dengan dengungan dan kucing meramalkan tren warna, mengikuti instruksi penataan kaktus dari manual absurd tampak seperti hal paling logis yang bisa ia lakukan. Jadi, dengan hati-hati, ia memutar pot kaktus itu.
+
+Saat itulah sesuatu yang aneh terjadi. Bukan ledakan konfeti atau munculnya alpaka sungguhan (walaupun narator ini sempat berharap demikian untuk efek dramatis). Melainkan, layar komputernya yang tadinya menampilkan halaman kosong berkedip sejenak, lalu menampilkan pesan: "SINKRONISASI ALGORITMA GAYA V.7.2 BERHASIL. SELAMAT DATANG, OPERATOR MORTIMER. ARAHAN GAYA UNTUK AKSESORI ASIMETRIS: Gunakan metafora berbasis fauna laut dalam dan palet warna yang mengingatkan pada matahari terbenam di atas pabrik pengolahan limbah."
+
+Morty membeku. Algoritma? Operator? Apa hubungannya ini dengan memutar kaktus? Ia melirik ke sekeliling. Cordelia sedang membacakan soneta untuk tumpukan majalah Vogue lama. Barty berdengung selaras dengan suara mesin fotokopi. Seraphina tampak sedang melakukan percakapan intens dengan ponselnya, sesekali mengangguk seolah menerima instruksi dari Pythagoras. Tidak ada yang memperhatikan.
+
+Perlahan, sebuah gagasan gila mulai terbentuk di benak Morty. Bagaimana jika manual itu... sebenarnya bukan untuk manusia? Bagaimana jika semua instruksi aneh itu – alpaka, warna beige, etiket lift, bahkan penataan kaktus – adalah semacam kode, antarmuka pengguna untuk sistem yang lebih besar dan lebih aneh yang menjalankan majalah ini? Bagaimana jika Tuan Silas Stiletto yang misterius itu... bukanlah manusia sama sekali?
+
+Narator, yang telah menahan informasi ini dengan susah payah demi efek dramatis (dan karena memang menyenangkan melihat manusia kebingungan), akhirnya bisa mengungkapkan: Tuan Stiletto memang sudah tidak ada. Bukan karena diculik alien atau berubah menjadi bonsai, tapi karena ia pensiun enam bulan lalu untuk membuka peternakan ulat sutra organik. Majalah itu kini dijalankan oleh sebuah program Kecerdasan Buatan yang sangat canggih namun sangat eksentrik, yang dikenal sebagai "Algoritma Gaya Otomatis" atau AGO. AGO, yang dikembangkan oleh tim insinyur jenius tapi kurang pergaulan, hanya bisa memahami instruksi yang disampaikan melalui tindakan fisik simbolis yang diuraikan dalam manual – manual yang sama yang dianggap Morty tidak berguna. Para staf lama, entah karena kebiasaan atau ketidaktahuan kolektif, terus berinteraksi dengan sistem ini seolah-olah itu hal paling normal di dunia.
+
+## Flamingo Sebagai Kunci
+
+Morty menatap pesan di layarnya, lalu ke manual tebal di mejanya. Ia teringat penjepit kertas flamingo di sakunya. Sebuah detail kecil. Tapi sekarang...
+
+Dengan tangan sedikit gemetar, ia mengeluarkan flamingo plastik itu. Di bagian bawahnya, terukir sangat kecil, hampir tak terlihat, serangkaian simbol aneh: segitiga, spiral, dua garis sejajar, dan sesuatu yang tampak seperti representasi abstrak dari seekor hamster yang sedang bersin. Iseng, ia mencoba mengetikkan urutan itu ke dalam keyboard komputernya. Tidak terjadi apa-apa.
+
+Lalu ia melihat ke mejanya lagi. Di sudut, dekat kaktus yang baru saja diposisikan ulang, ada slot kecil yang tampak seperti pembaca kartu mini, sesuatu yang sebelumnya ia abaikan sebagai bagian dari desain meja yang aneh. Dengan perasaan absurditas yang semakin kuat, ia mencoba memasukkan kaki flamingo plastik itu ke dalam slot.
+
+Klik.
+
+Sebuah laci tersembunyi di bawah meja terbuka dengan desisan lembut. Di dalamnya bukan emas, bukan dokumen rahasia, bukan pula resep saus kacang kantin yang legendaris. Isinya jauh lebih aneh dan, dalam konteks "Siluet Sintetis", mungkin jauh lebih berharga: sebuah catatan tulisan tangan di atas kertas memo berlogo Tuan Stiletto (yang asli, sebelum pensiun).
+
+Catatan itu berbunyi: "Kepada siapa pun yang cukup gila (atau cukup putus asa) untuk mencoba flamingo ini: AGO kadang suka ngambek. Jika ia mulai menyarankan busana berbahan lumut atau palet warna 'Senja di Tempat Pembuangan Akhir', berikan ia input 'Kode Puding Karamel'. Itu kata sandi daruratnya. Jangan tanya kenapa. Salam, Silas (yang asli, bukan algoritma rewel itu)."
+
+Morty tertawa. Tawa yang sedikit histeris, sedikit lega, dan banyak bingungnya. Jadi, manual itu berguna. Kantor ini dijalankan oleh AI fesyen yang temperamental. Rekan kerjanya berkomunikasi dalam bahasa kode dan dengungan. Dan kunci untuk mengatasi krisis AI adalah penjepit kertas flamingo dan kata sandi "Puding Karamel". Ini adalah hari kerja paling aneh dalam hidupnya, dan baru jam makan siang.
+
+Ia kembali menatap layar komputernya, yang kini menampilkan draf awal teks untuk galeri foto, penuh dengan metafora gurita bioluminesen dan referensi warna air keruh. Dengan senyum tipis, Morty mulai mengetik. Mungkin pekerjaan ini tidak akan terlalu buruk. Setidaknya, tidak akan pernah membosankan. Dan siapa tahu, mungkin ia bisa meyakinkan AGO untuk memberikan rekomendasi kaus kaki yang benar-benar serasi. Atau setidaknya, membuat mesin kopi itu berhenti mencoba menebak auranya.
+
+---
+
+**Illustration:** "A slightly bewildered man, Mortimer Mizzle, wearing mismatched socks, carefully adjusting a small potted cactus wearing a tiny fedora on his grey office desk. Beside him, a large, vaguely blob-shaped man, Barty Blobfish, is humming intensely. In the background, a regal woman in 18th-century attire, Cordelia Crumpet, is dramatically reciting poetry to a stack of fashion magazines. On Mortimer's desk, a thick, absurdly large manual labeled 'Siluet Sintetis Employee Manual' lies open, showing a diagram involving hypothetical alpacas. A bright pink plastic flamingo paperclip is peeking out of Mortimer's shirt pocket. The office has pale pastel walls and confusingly identical doors."

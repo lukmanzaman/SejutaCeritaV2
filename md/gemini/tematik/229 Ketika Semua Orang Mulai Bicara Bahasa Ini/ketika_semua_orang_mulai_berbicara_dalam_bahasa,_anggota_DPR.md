@@ -1,0 +1,73 @@
+# Orde Bahasa Baru di Kota Kembang Kertas
+
+Di Kota Kembang Kertas, sebuah kota yang terkenal karena pabrik lampion kertasnya yang bisa menyala tanpa listrik (dengan cara meniupnya penuh semangat nasionalisme, konon) dan populasi kucing liar yang secara kolektif menguasai tiga kantor kelurahan, sebuah fenomena linguistik aneh mulai merebak. Bukan wabah flu burung puyuh atau demam tren batu akik berbentuk wajah politisi, melainkan sesuatu yang jauh lebih membingungkan: semua orang, dari balita hingga lansia terhormat, tiba-tiba mulai berbicara dalam gaya bahasa anggota Dewan Perwakilan Rakyat Republik Indonesia. Ini bukan sekadar latah, tapi transformasi verbal total yang mengubah percakapan sehari-hari menjadi sidang paripurna mini yang tak berkesudahan.
+
+## Babak I: Gejala Awal dan Kopi Pagi yang Strategis
+
+Semuanya dimulai pada hari Selasa Kliwon yang cerah, hari yang biasanya diisi dengan suara pedagang pasar beradu tawar, kicau burung gereja yang sedang rapat koordinasi di kabel listrik, dan Pak Tisno, pensiunan kepala urusan sortir perangko, yang menikmati kopi paginya di Warung Kopi "Seduh Aspirasi".
+
+Pak Tisno, seorang pria berperawakan ringkas dengan kumis yang dipotong presisi menggunakan penggaris segitiga warisan kakeknya, mendekati Mas Brewok, sang barista merangkap filsuf paruh waktu. Biasanya, pesanan Pak Tisno singkat: "Kopi hitam satu, Mas. Gulanya sejumput nostalgia."
+
+Namun, pagi itu berbeda. Tanpa disadarinya, kata-kata yang keluar dari mulutnya adalah: "Selamat pagi, Saudara Pengelola Unit Usaha Mikro Strategis Kopi Seduh Aspirasi. Mengingat urgensi peningkatan kadar kafein dalam sistem metabolisme saya guna menunjang produktivitas harian dan kontribusi optimal terhadap lingkungan Rukun Tetangga 05, maka dengan ini saya mengajukan permohonan pengadaan satu unit minuman kopi hitam, dengan spesifikasi teknis kadar gula yang telah melalui kajian mendalam dan evaluasi dampak terhadap indeks glikemik, sesuai standar operasional prosedur yang berlaku."
+
+Mas Brewok, yang biasanya menjawab dengan anggukan atau gumaman puitis tentang derita eksistensial biji kopi, terdiam sejenak. Matanya yang biasanya sayu kini membelalak sedikit, lalu ia menjawab dengan nada datar namun formal, "Permohonan Saudara telah kami terima dan catat dalam risalah rapat internal warung. Setelah melakukan peninjauan komprehensif terhadap ketersediaan sumber daya biji kopi pilihan dan mempertimbangkan alokasi anggaran gula pasir, kami dapat memproses pengadaan tersebut. Mohon kesabaran Saudara selagi kami melaksanakan tahapan implementasi sesuai dengan roadmap penyeduhan yang telah disepakati bersama."
+
+Pak Tisno mengerjap. Ia hanya ingin kopi. Tapi entah kenapa, penjelasan Mas Brewok terasa... logis, dalam kerangka acuan yang baru saja terbentuk di otaknya. Ia mengangguk pelan, "Apresiasi setinggi-tingginya atas respons cepat dan akuntabel Saudara." Ia lalu duduk di kursi plastik kesayangannya, menunggu kopinya sambil merenungkan apakah perlu membentuk panitia khusus untuk mengawasi kualitas busa pada cappuccino pelanggan lain.
+
+Kejadian serupa mulai bermunculan di seluruh Kota Kembang Kertas. Di pasar, Bu Retno, penjual cabai rawit terpedas se-kecamatan (klaim yang belum terverifikasi oleh lembaga independen), mendapati dirinya tidak lagi berteriak, "Cabai setan, pedasnya nampol!" melainkan mendeklarasikan, "Dengan ini kami sampaikan penawaran produk agrikultur strategis kategori Capsicum frutescens dengan tingkat kepedasan terukur skala Scoville yang signifikan, sebagai bagian dari upaya mendukung ketahanan pangan dan diversifikasi bumbu dapur masyarakat. Harga bersifat negotiable pasca audiensi dan klarifikasi kebutuhan riil konsumen."
+
+Pelanggannya, bukannya menawar dengan sengit, malah menjawab, "Usulan penawaran Saudari kami catat. Namun, perlu ada kajian komparatif terkait HPP (Harga Pokok Penjualan) dari vendor lain serta analisis dampak inflasi terhadap daya beli kami. Kami mengusulkan pembentukan tim kecil untuk membahas detail teknis transaksi ini lebih lanjut." Negosiasi harga cabai satu ons kini memakan waktu 45 menit, melibatkan tiga kali skors untuk "konsolidasi internal" masing-masing pihak.
+
+## Babak II: Eskalasi Verbal dan Rapat Kerja Tingkat Taman Kanak-Kanak
+
+Dalam beberapa hari, "Bahasa DPR" – begitu warga mulai menyebutnya – telah menjangkiti hampir seluruh populasi. Percakapan di rumah menjadi serangkaian rapat keluarga formal. Makan malam bersama kini diawali dengan pembacaan agenda, dilanjutkan dengan penyampaian pandangan umum fraksi Ayah, fraksi Ibu, dan fraksi Anak-anak (yang seringkali terpecah lagi menjadi sub-fraksi Kakak dan sub-fraksi Adik). Isu-isu seperti siapa yang bertugas mencuci piring dibahas melalui mekanisme lobi antarfraksi dan pemungutan suara dengan sistem noken (menggunakan keranjang cucian kotor).
+
+Di Taman Kanak-Kanak "Tunas Progresif", suasana bermain menjadi lebih terstruktur. Ketika dua anak, Budi dan Wati, berebut sebuah mainan truk jungkit berwarna kuning cerah, Budi tidak lagi menangis atau merebut paksa. Ia berdiri tegak, merapikan kerah bajunya, dan berkata dengan lantang, "Interupsi, Pimpinan Sesi Bermain! Berdasarkan Pasal 3 Ayat 2 Peraturan Bersama tentang Pemanfaatan Aset Bermain di Lingkungan TK Tunas Progresif, saya mengajukan mosi tidak percaya terhadap alokasi sumber daya truk jungkit yang saat ini dimonopoli oleh Saudari Wati. Mohon peninjauan kembali status kepemilikan demi terciptanya keadilan distributif dan kondusivitas area bermain."
+
+Wati, yang baru berusia lima tahun tapi sudah menguasai jargon politik tingkat lanjut, membalas, "Keberatan, Pimpinan! Klaim Saudara Budi tidak didukung data empiris yang valid. Penguasaan aset ini bersifat sementara dan sesuai dengan jadwal pemanfaatan yang telah disosialisasikan sebelumnya. Justru, kami mempertanyakan urgensi interupsi ini yang berpotensi mengganggu jalannya program bermain yang telah ditetapkan."
+
+Guru mereka, Ibu Puspita, yang kini lebih mirip Ketua Sidang daripada pengajar PAUD, menengahi, "Tenang, tenang, para anggota cilik dewan bermain. Mari kita selesaikan perbedaan pandangan ini melalui musyawarah untuk mufakat. Jika tidak tercapai, kita akan menempuh mekanisme voting tertutup menggunakan kelereng."
+
+Bahkan dunia percintaan tak luput dari invasi bahasa ini. Seorang pemuda bernama Agus, yang berniat menyatakan cinta pada kembang desa, Primrose Puspitasari (nama asli: Mawar, tapi ia merasa nama Inggris campur Sansekerta lebih "aspiratif"), mendapati dirinya menyusun proposal setebal 15 halaman berjudul "Proposal Kerja Sama Strategis Bidang Afeksi Antara Agus Bin Sukarman dan Primrose Puspitasari: Menuju Sinergi Hati yang Berkelanjutan".
+
+Saat bertemu Primrose di bawah pohon beringin keramat (yang konon menjadi tempat rapat pertama para pendiri kota untuk membahas "optimalisasi penyerapan sinar matahari"), Agus membacakan ringkasan eksekutif proposalnya. "Saudari Primrose yang terhormat, setelah melalui kajian mendalam dan analisis SWOT terhadap potensi hubungan interpersonal kita, saya memberanikan diri mengajukan proposal ini sebagai landasan formal menuju eksplorasi kemungkinan sinergi afektif jangka panjang. Adapun visi-misi hubungan ini adalah..."
+
+Primrose mendengarkan dengan saksama, sesekali mencatat poin-poin penting di ponselnya. Setelah Agus selesai, ia berkata, "Terima kasih atas pemaparan proposal yang komprehensif ini, Saudara Agus. Saya mengapresiasi inisiatif proaktif Saudara. Namun, sesuai prosedur internal, saya memerlukan waktu untuk melakukan due diligence dan konsultasi dengan stakeholder terkait – dalam hal ini, ibu saya dan kucing peliharaan saya, Tuan Meong Meong III. Saya akan memberikan tanggapan resmi dalam 3x24 jam kerja." Agus hanya bisa mengangguk pasrah, merasa proses ini jauh lebih rumit daripada sekadar bilang "Aku suka kamu".
+
+## Babak III: Rapat Umum Warga yang Membahas Bahasa Rapat
+
+Kepanikan mulai menjalar, meski diekspresikan dalam bentuk memorandum internal dan permintaan audiensi. Bagaimana cara memesan mie ayam tanpa harus menjelaskan "kerangka acuan strategis penambahan topping pangsit"? Bagaimana cara menenangkan bayi menangis tanpa harus mengeluarkan "pernyataan sikap resmi terkait disrupsi kenyamanan audial"?
+
+Akhirnya, diputuskan untuk mengadakan Rapat Umum Warga Luar Biasa di Balai Kota Kembang Kertas. Tujuannya satu: membahas fenomena Bahasa DPR ini dan mencari solusi—atau setidaknya, membentuk panitia kerja untuk merumuskan rekomendasi solusi.
+
+Rapat dibuka oleh Walikota Kembang Kertas, Bapak Drs. H. Bambang Pangaribuan M.Si., M.Hum., M.Kn., Ph.D (Honoris Causa bidang Perbengkelan Ban Dalam dari Universitas Antah Berantah). Beliau memulai pidato pembukaannya: "Assalamu'alaikum Warahmatullahi Wabarakatuh, salam sejahtera bagi kita semua. Para hadirin yang terhormat, anggota masyarakat madani Kota Kembang Kertas yang saya banggakan. Pada kesempatan yang berbahagia namun penuh tantangan ini, kita berkumpul dalam rangka menyikapi isu krusial yang tengah berkembang di tengah-tengah kita, yakni transformasi lanskap linguistik komunal yang, terus terang, memerlukan kajian mendalam dan sikap responsif dari kita semua sebagai pemangku kepentingan..."
+
+Pidato berlangsung selama satu jam dua puluh menit, hanya untuk sampai pada poin "mari kita mulai rapatnya".
+
+Sesi tanya jawab berubah menjadi ajang interupsi, penyampaian pandangan fraksi-fraksi non-formal (Fraksi Pedagang Pasar, Fraksi Ibu-Ibu PKK, Fraksi Pemuda Karang Taruna Progresif Revolusioner), dan perdebatan sengit mengenai tata tertib rapat itu sendiri.
+
+Pak Tisno, yang tadinya hanya ingin datang sebagai peninjau, entah bagaimana terpilih secara aklamasi menjadi Ketua Tim Perumus Masalah Bahasa. Tugas pertamanya adalah mendefinisikan masalah, yang ternyata memakan waktu tiga jam karena setiap kata dalam definisi diperdebatkan signifikansinya. "Apakah kita menggunakan kata 'fenomena', 'isu', 'problem', atau 'tantangan dinamis'?" tanya seorang anggota tim. Perdebatan ini diskors dua kali untuk "lobi-lobi informal di luar ruang sidang".
+
+Bu Retno mengusulkan pembentukan sub-komite khusus untuk "mengkaji dampak sosio-ekonomi-kultural dari penggunaan terminologi 'optimalisasi' dalam percakapan sehari-hari di sektor informal." Usulannya diterima dengan suara bulat setelah melalui tiga putaran amendemen minor pada judul sub-komite.
+
+Rapat Umum Warga yang tadinya diharapkan selesai dalam satu sore, akhirnya berlangsung selama tiga hari tiga malam, menghasilkan setumpuk risalah rapat setebal kamus bahasa Inggris-Indonesia, namun belum ada satu pun solusi konkret. Yang ada hanyalah kesepakatan untuk membentuk 17 panitia kerja baru dan 5 gugus tugas khusus, yang masing-masing akan mengadakan rapat lanjutan.
+
+## Babak IV: Adaptasi Absurd dan Keseimbangan Baru yang Ganjil
+
+Minggu-minggu berlalu, dan solusi tak kunjung ditemukan. Anehnya, warga Kota Kembang Kertas mulai beradaptasi. Mereka menjadi sangat mahir dalam menggunakan Bahasa DPR untuk keperluan sehari-hari, meskipun terdengar absurd.
+
+Permintaan maaf kini berbentuk "Penyampaian Klarifikasi dan Permohonan Maaf Institusional atas Potensi Kesalahpahaman yang Timbul Akibat Pernyataan Sebelumnya". Ucapan selamat ulang tahun menjadi "Apresiasi atas Pencapaian Usia Produktif dan Doa Bersama untuk Keberlanjutan Kontribusi Positif di Masa Mendatang". Bahkan makian di jalan saat macet pun berubah menjadi lebih sopan namun panjang: "Saudara Pengemudi Kendaraan Roda Empat di depan, mohon kiranya dapat mengevaluasi kembali keputusan strategis Saudara untuk berhenti mendadak tanpa indikasi lampu sein yang memadai, mengingat hal tersebut berpotensi menimbulkan disrupsi arus lalu lintas dan membahayakan keselamatan pengguna jalan lain sesuai amanat Undang-Undang Lalu Lintas dan Angkutan Jalan."
+
+Anak-anak kecil menjadi ahli dalam negosiasi waktu bermain dan jatah permen menggunakan argumen berbasis data (jumlah permen yang dikonsumsi minggu lalu) dan analisis kebutuhan (tingkat energi yang dibutuhkan untuk bermain petak umpet).
+
+Para seniman lokal mulai menciptakan bentuk seni baru: "Puisi Paripurna", "Tari Interpretatif Rapat Kerja", dan "Lukisan Abstrak Aliran Dana Aspirasi". Grup musik lokal "Suara Rakyat Jelata" merilis album hit berjudul "Kompilasi Lagu Perjuangan Komisi III", yang anehnya menduduki puncak tangga lagu radio lokal selama berbulan-bulan, meskipun liriknya sebagian besar terdiri dari kutipan pasal dan ayat.
+
+Pak Tisno, meski masih merindukan kesederhanaan memesan kopi, menemukan bakat terpendamnya dalam memediasi sengketa antarwarga mengenai batas jemuran atau arah jatuh daun mangga tetangga, semuanya dilakukan dengan prosedur rapat yang ketat dan notulensi yang rapi. Ia bahkan membuka jasa "Konsultasi Mediasi Sengketa Berbasis Musyawarah Mufakat" di garasi rumahnya.
+
+Bu Retno di pasar menemukan bahwa presentasi harga cabai yang "komprehensif dan akuntabel" ternyata meningkatkan citra profesionalitasnya. Pelanggan merasa lebih yakin membeli cabai setelah mendengar analisis SWOT dan proyeksi inflasi harga bumbu dapur. Ia bahkan mulai mengeluarkan "Laporan Tahunan Harga Cabai" yang dicetak glossy.
+
+Kota Kembang Kertas tidak kembali normal. Ia mencapai sebuah keseimbangan baru yang aneh. Bahasa DPR telah meresap begitu dalam hingga menjadi bagian dari identitas kota. Mereka mungkin butuh waktu satu jam untuk memutuskan menu makan malam, tapi keputusan itu didokumentasikan dengan baik, dibubuhi materai (opsional, tergantung tingkat keseriusan menu), dan diarsipkan sesuai standar kearsipan nasional. Kehidupan berjalan terus, hanya saja kini setiap aspeknya terdengar seperti sedang dibahas dalam rapat komisi. Mungkin, inilah bentuk "optimalisasi komunikasi" yang sesungguhnya, pikir warga dalam hati, sebelum mengajukan usulan resmi untuk mengkaji kembali definisi "optimalisasi" itu sendiri.
+
+---
+
+**Illustration:** "A bustling Indonesian traditional market scene ('pasar'). A middle-aged female vendor (Bu Retno), wearing a formal batik blouse over her traditional attire, stands behind a stall overflowing with bright red chilies. Instead of shouting prices, she is using a laser pointer to indicate points on a large, professionally printed flip chart beside her stall. The chart shows complex graphs labeled 'Analisis SWOT Cabai Rawit', 'Proyeksi Inflasi Bumbu Dapur Q4', and 'Roadmap Ketahanan Pedas Nasional'. A potential customer, an equally serious-looking man in a batik shirt, is studying the chart intently, holding a notepad and pen, as if attending a corporate presentation. Other shoppers in the background are similarly engaged in overly formal discussions, some gesturing with printed documents."

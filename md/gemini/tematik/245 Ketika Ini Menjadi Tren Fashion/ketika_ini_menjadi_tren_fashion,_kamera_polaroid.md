@@ -1,0 +1,81 @@
+# Kegilaan Jepret Kilat Mengguncang Ibukota
+
+Dunia, atau setidaknya bagian dunia yang peduli pada hal-hal seperti warna kaus kaki apa yang paling in minggu ini (jawaban: magenta transparan dengan motif alpukat bersiul, tentu saja), terguncang oleh sebuah fenomena yang bahkan lebih tidak terduga daripada penemuan bahwa politisi sebenarnya bisa jujur jika diberi dosis serum kebenaran yang cukup kuat – yang, sayangnya, selalu habis stok tepat sebelum pemilihan umum. Fenomena ini adalah kebangkitan kembali, bukan sebagai alat fotografi nostalgia, tetapi sebagai puncak aksesori mode, dari Kamera Polaroid.
+
+Semua ini, menurut gosip yang beredar di lorong-lorong kafe yang menjual kopi dengan harga setara angsuran rumah sederhana, dimulai oleh Agnar Pompom. Agnar adalah seorang desainer yang kariernya sebelumnya berkisar pada pembuatan topi dari bahan-bahan yang tidak seharusnya dijadikan topi, seperti jeli rasa durian atau kumpulan struk belanjaan yang sudah luntur. Kreasinya seringkali lebih cocok dipajang di museum seni surealis daripada dikenakan di kepala manusia waras. Namun, suatu hari, entah karena ilham ilahi atau sekadar kehabisan ide topi jeli, Agnar muncul di Pekan Mode Metropolitan dengan sebuah Polaroid SX-70 antik tergantung di lehernya seperti kalung jimat raksasa.
+
+"Ini bukan sekadar kamera," Agnar mendeklarasikan pada kerumunan wartawan mode yang lebih tertarik pada apakah sepatu botnya terbuat dari kulit ular asli atau selotip bekas. "Ini adalah pernyataan. Pernyataan tentang kefanaan momen, tentang keindahan ketidaksempurnaan instan, tentang... yah, tentang betapa kerennya saya dengan benda ini."
+
+Entah bagaimana, pernyataan yang terdengar seperti kutipan dari kalender motivasi yang ditulis oleh filsuf yang sedang mabuk itu, berhasil. Keesokan harinya, semua orang – mulai dari sosialita kelas atas hingga petugas kebersihan gedung pencakar langit (yang diam-diam memiliki selera mode lebih baik dari kebanyakan penghuninya) – terlihat menenteng Polaroid.
+
+## Wabah Plastik Persegi dan Lensa Cembung
+
+Tren ini menyebar lebih cepat dari virus flu di gerbong kereta komuter jam sibuk. Toko-toko kamera antik yang sebelumnya hanya dikunjungi oleh kolektor sepuh dan mahasiswa seni yang terlalu serius, tiba-tiba diserbu. Harga Polaroid bekas meroket. Model 'PolaLux Aura 7000', yang dulunya hanya dianggap sebagai bongkahan plastik kikuk berwarna krem pudar, kini menjadi item yang wajib dimiliki, dijual dengan harga yang bisa membeli sebuah pulau kecil di antah berantah (pulau tanpa air bersih dan penuh nyamuk mutan, tapi tetap saja pulau).
+
+Tentu saja, seperti halnya semua tren fashion, logika dengan cepat dibuang ke luar jendela, diinjak-injak, lalu dilindas truk pengangkut pupuk kandang. Orang tidak benar-benar menggunakan kamera itu untuk mengambil foto. Oh, tidak, itu terlalu... fungsional. Memakainya adalah intinya. Ada yang mengalungkannya di leher dengan tali rantai emas murni. Ada yang menjadikannya gesper ikat pinggang. Seorang influencer terkenal, Kyla Kilat – yang nama aslinya mungkin sesuatu yang jauh lebih biasa seperti Siti atau Ujang, tapi siapa peduli? – terlihat memakai enam Polaroid berbeda sekaligus: satu di setiap pergelangan tangan, dua sebagai anting-anting raksasa, satu sebagai bros di dada, dan satu lagi diikat di pergelangan kakinya seperti alat pelacak elektronik yang sangat tidak praktis.
+
+"Ini bukan sekadar aksesori," cuit Kyla di akun media sosialnya yang diikuti oleh jutaan jiwa yang tampaknya tidak punya kegiatan lebih baik. "Ini adalah ekstensi jiwa. Setiap Polaroid menceritakan kisah yang berbeda. Yang di pergelangan tangan kanan ini melambangkan spontanitasku, yang di kiri melambangkan... yah, kiri." Postingan itu mendapat lima juta 'suka' dalam sepuluh menit, memicu gelombang baru orang-orang yang mencoba mengikat kamera ke bagian tubuh yang paling tidak mungkin. Ada laporan tentang seseorang yang mencoba menjadikannya tindik hidung, sebuah upaya yang berakhir dengan kunjungan ke unit gawat darurat dan penjelasan yang sangat canggung kepada dokter jaga.
+
+Saya sendiri, sebagai narator yang (mungkin) objektif dan (jelas) memiliki selera humor superior, harus mengakui bahwa menyaksikan kegilaan ini cukup menghibur. Maksud saya, orang-orang berdebat sengit di forum daring tentang apakah kilatan (flash) Polaroid model 'InstaGlimmer PocketRocket' lebih 'estetik' daripada model 'SpectraPro Opaque'. Padahal, 90% dari mereka bahkan tidak tahu di mana letak tombol rana, apalagi cara memasukkan film – jika mereka bisa menemukannya.
+
+Ah, ya, film. Itu masalah berikutnya.
+
+## Krisis Film dan Pasar Gelap Magenta Pudar
+
+Dengan semua orang tiba-tiba menginginkan Polaroid hanya untuk digantung di leher, permintaan akan kamera itu sendiri meroket. Tetapi, masalah yang lebih pelik muncul: film Polaroid. Produksi film instan, yang hampir mati suri di era digital, tiba-tiba harus memenuhi permintaan global yang absurd. Pabrik-pabrik tua yang hampir ditutup kini beroperasi 24/7, mengeluarkan lembaran-lembaran film dengan kualitas yang, terus terang saja, seringkali buruk. Warna-warna hasil jepretannya cenderung aneh – hijau jadi ungu, biru jadi jingga kecoklatan, dan warna kulit manusia seringkali terlihat seperti baru saja berenang di lumpur radioaktif.
+
+Anehnya, ini justru dianggap keren. "Ketidaksempurnaan warna ini adalah bagian dari vibe vintage autentik," seru seorang kritikus mode di majalah 'Gaya Gila'. Orang-orang mulai sengaja mencari film yang warnanya paling aneh. Film yang menghasilkan foto serba magenta pudar menjadi yang paling dicari, diperdagangkan di pasar gelap dengan harga setara ginjal sehat (pasar gelap ginjal juga sedang lesu, tampaknya).
+
+Di tengah kekacauan ini, muncullah sosok Pak Tua Gugun, seorang kolektor kamera eksentrik yang tinggal di sebuah apartemen sempit yang lebih mirip gudang daripada tempat tinggal manusia. Dindingnya dipenuhi rak-rak berisi ratusan kamera tua, debu beterbangan seperti konfeti abadi, dan satu-satunya sumber cahaya berasal dari lampu neon berkedip yang mengeluarkan suara mendengung sedih. Pak Tua Gugun, konon katanya, memiliki harta karun terbesar di dunia Polaroid: satu-satunya rol film 'ChronoChrome' yang masih ada. Rumor mengatakan film ini tidak hanya menangkap gambar, tetapi juga 'aura masa lalu' dari objek yang difoto. Tentu saja ini omong kosong, tapi di dunia yang tergila-gila pada plastik persegi, omong kosong berkualitas tinggi bisa sangat berharga. Saya, sebagai narator yang rendah hati ini, sempat melihat sekilas gulungan film itu saat mewawancarai Pak Tua Gugun untuk artikel (yang tidak pernah terbit karena editor saya menganggapnya 'terlalu waras'). Itu hanya gulungan film biasa, mungkin sedikit lebih berdebu dari rata-rata. Tapi siapa saya untuk menghancurkan ilusi?
+
+Sementara itu, Agnar Pompom, sang pencetus tren, sedang menikmati kejayaannya. Ia meluncurkan lini busana 'PolaWear', yang terdiri dari pakaian dengan saku khusus untuk menaruh Polaroid, topi berbentuk kamera, dan bahkan sepatu dengan sol yang bisa mengeluarkan suara 'klik' seperti rana kamera setiap kali melangkah. Peragaan busananya menjadi acara paling ditunggu, menampilkan model-model yang berjalan kikuk karena dibebani belasan kamera di tubuh mereka.
+
+Namun, awan gelap mulai berkumpul di cakrawala fashion yang cerah ini. Desainer saingan, seorang wanita flamboyan bernama Madame Glitzkrieg yang spesialisasinya adalah pakaian bertabur berlian imitasi dan bulu burung unta hasil rekayasa genetika, mulai menyebarkan rumor. "Polaroid Agnar itu palsu!" bisiknya di pesta-pesta kalangan atas. "Dia hanya menempelkan stiker merek pada kotak sabun bekas!"
+
+## Spionase Kotak Sabun dan Tombol Misterius
+
+Rumor Madame Glitzkrieg menyebar seperti api di tumpukan jerami kering yang disiram bensin. Orang-orang mulai memeriksa Polaroid mereka dengan curiga. Apakah tekstur plastiknya terasa benar? Apakah logonya sedikit miring? kepanikan massal merebak. Beberapa orang bahkan melaporkan Polaroid mereka mengeluarkan bau sabun samar saat basah. Ini, tentu saja, kemungkinan besar karena mereka secara tidak sengaja menumpahkan minuman bersoda pada aksesori fashion mahal mereka, tetapi di era ketakutan ini, logika adalah korban pertama.
+
+Madame Glitzkrieg bahkan diduga menyewa mata-mata industri – seorang pria licin bernama Silky Sid yang selalu mengenakan kacamata hitam, bahkan di dalam ruangan gelap, dan memiliki kebiasaan berbicara dalam bisikan konspiratif. Sid terlihat mengendap-endap di sekitar studio Agnar Pompom, mungkin mencoba mencuri 'rahasia' di balik kesuksesan Polaroid-nya. Setidaknya, begitulah yang saya dengar dari sumber saya yang sangat tidak dapat diandalkan (seekor burung beo peliharaan resepsionis di gedung sebelah studio Agnar, yang cenderung mencampuradukkan informasi rahasia dengan iklan sereal sarapan).
+
+Di tengah paranoia ini, Kyla Kilat, sang influencer multikamera, menemukan sesuatu yang aneh pada salah satu Polaroid kesayangannya, model 'SpectraPro Opaque' yang ia ikat di lutut kirinya (karena pergelangan kaki sudah terlalu mainstream). Ada sebuah tombol kecil berwarna ungu neon di bagian bawah kamera yang tidak ada di model SpectraPro lainnya. Tombol itu tidak berlabel dan tampak tidak memiliki fungsi apa pun. Kyla, yang otaknya lebih fokus pada filter Instagram daripada mekanik kamera, hanya menganggapnya sebagai fitur desain unik lainnya. Ia bahkan sempat memamerkannya dalam sebuah video tutorial 'Cara Memadupadankan Polaroid dengan Warna Aura Anda', meskipun ia tidak tahu cara mengaktifkan tombol itu atau apa fungsinya. Tombol itu, seperti detail kecil lainnya dalam hidup, terlupakan begitu saja. Setidaknya untuk sementara.
+
+Kegilaan terus berlanjut. Orang-orang mulai mengadakan 'PolaWalks', parade di mana ribuan orang berjalan bersama sambil memamerkan Polaroid mereka, tidak mengambil foto, hanya berjalan dan berpose. Ada kompetisi 'Polaroid Styling' di mana pemenangnya ditentukan berdasarkan cara paling kreatif (baca: paling tidak nyaman) dalam memakai kamera. Juara tahun ini adalah seorang pria yang berhasil menyeimbangkan tiga Polaroid di atas kepalanya sambil bermain suling dengan hidungnya. Jangan tanya bagaimana. Saya juga tidak tahu, dan sejujurnya, saya tidak ingin tahu.
+
+Saya sendiri mulai merasa sedikit lelah dengan semua ini. Awalnya lucu, lalu menjadi sedikit menyedihkan, dan sekarang mulai terasa seperti mimpi demam yang melibatkan terlalu banyak plastik dan kilatan blitz yang tidak perlu. Mungkin Madame Glitzkrieg benar? Mungkin Agnar Pompom hanyalah penipu ulung yang menjual kotak sabun berlogo? Mungkin Silky Sid akan mengungkap semuanya?
+
+## Kebenaran yang Lebih Aneh dari Fiksi (dan Jauh Lebih Lengket)
+
+Klimaks dari semua kegilaan ini terjadi pada acara puncak Pekan Mode Metropolitan: Penganugerahan 'Golden Shutter Award' untuk Inovasi Fashion Paling Berpengaruh. Agnar Pompom adalah kandidat kuat. Madame Glitzkrieg juga hadir, tampak puas diri, seolah menunggu momen untuk menjatuhkan bom kebenaran. Silky Sid terlihat bersembunyi di balik pot tanaman palem besar, buku catatannya siap. Kyla Kilat duduk di barisan depan, lutut kirinya yang dihiasi SpectraPro Opaque berkedut-kedut karena gugup (atau mungkin karena tali pengikatnya terlalu kencang).
+
+Saat nama Agnar Pompom diumumkan sebagai pemenang, Madame Glitzkrieg melompat berdiri. "Hentikan! Ini semua penipuan!" teriaknya, suaranya menggema di aula yang hening. "Polaroid Agnar itu palsu! Saya punya buktinya!"
+
+Silky Sid muncul dari balik pot palem, melambai-lambaikan buku catatannya. "Benar! Saya melihatnya sendiri! Dia punya gudang rahasia penuh kotak sabun merek 'Bersih Kinclong'!"
+
+Agnar Pompom tampak pucat pasi di atas panggung. Kerumunan mulai berbisik. Kamera-kamera (yang asli, yang dipakai wartawan sungguhan) menyorot ke arahnya. Momen kebenaran telah tiba.
+
+"Itu... itu tidak sepenuhnya benar," gagap Agnar, keringat mulai membasahi kerah kemejanya yang terbuat dari kantong teh bekas. "Maksud saya, ya, awalnya memang ada beberapa kotak sabun yang terlibat..."
+
+Sebelum Agnar bisa melanjutkan pengakuannya yang memalukan, terjadi sesuatu yang jauh lebih aneh. Kyla Kilat, yang sedari tadi gelisah di kursinya, tanpa sengaja menyenggol tombol ungu neon misterius di Polaroid SpectraPro Opaque di lututnya.
+
+Tidak ada kilatan cahaya. Tidak ada suara aneh. Hanya keheningan sesaat. Lalu...
+
+Dari lensa Polaroid di lutut Kyla, bukan foto yang keluar. Melainkan semburan cairan kental berwarna pelangi yang berbau seperti permen karet stroberi dan cairan pembersih lantai pinus. Cairan itu menyembur deras, mengenai Agnar Pompom, Madame Glitzkrieg, Silky Sid, dan beberapa orang di barisan depan.
+
+Dalam hitungan detik, mereka yang terkena semburan mulai... berubah. Pakaian mereka menyatu dengan kulit, membentuk semacam baju terusan ketat berkilauan dengan pola abstrak acak. Rambut mereka mengeras menjadi bentuk-bentuk aneh – spiral, kotak, bahkan ada yang berbentuk seperti teko teh. Ekspresi wajah mereka membeku menjadi senyum lebar yang agak mengerikan.
+
+Kepanikan meledak. Orang-orang berteriak dan berlarian. Di tengah kekacauan itu, Kyla Kilat menatap Polaroid di lututnya dengan ngeri. Tombol ungu itu sekarang berdenyut pelan.
+
+"Apa... apa ini?" bisik Kyla.
+
+Sebuah suara serak terdengar dari belakangnya. Pak Tua Gugun, sang kolektor, entah bagaimana sudah berada di sana, matanya berbinar aneh di balik kacamata tebalnya. "Ah, 'ProtoGoo Blaster' edisi terbatas," katanya, nadanya santai seolah mengomentari cuaca. "Kukira prototipe itu hilang selamanya. Itu adalah proyek sampingan Polaroid yang gagal di tahun 70-an. Tujuannya untuk 'mencetak' pakaian instan langsung ke tubuh pengguna dengan semburan polimer eksperimental. Efek sampingnya, yah... sedikit permanen dan cenderung membuat orang tersenyum terus-menerus."
+
+Pak Tua Gugun menunjuk ke arah Agnar, Madame Glitzkrieg, dan korban lainnya yang kini berdiri kaku seperti manekin warna-warni yang menyeramkan. "Dan sepertinya polimernya sedikit tidak stabil setelah sekian lama. Menarik."
+
+Jadi, bukan spionase industri. Bukan penipuan kotak sabun (atau setidaknya, itu bukan cerita utamanya). Hanya sebuah prototipe senjata fashion polimer aneh yang secara tidak sengaja diaktifkan oleh seorang influencer yang lebih peduli pada sudut selfie daripada tombol misterius. Kebenaran, seperti biasa, jauh lebih absurd dan lengket daripada yang bisa dibayangkan siapa pun.
+
+Apa yang terjadi selanjutnya? Tren Polaroid runtuh seketika. Tidak ada yang mau memakai sesuatu yang berpotensi mengubahmu menjadi patung permen karet permanen. Agnar, Madame Glitzkrieg, dan yang lainnya menjadi pajangan permanen di Museum Tren Mode Gagal. Kyla Kilat, setelah sesi terapi intensif dan sumpah untuk tidak pernah lagi mengikat alat elektronik ke lututnya, beralih menjadi influencer gaya hidup minimalis (yang ironisnya, juga melibatkan banyak pembelian barang mahal). Pak Tua Gugun kembali ke apartemen berdebunya, mungkin menyimpan prototipe aneh lainnya. Film ChronoChrome? Ternyata itu memang hanya film biasa yang kedaluwarsa. Saya menggunakannya untuk memotret kucing tetangga; hasilnya hanya bercak-bercak coklat tak berbentuk. Begitulah dunia fashion. Satu menit kau di puncak, menit berikutnya kau adalah patung polimer tersenyum abadi. Setidaknya, tidak ada yang bisa bilang itu membosankan. Dan saya? Saya kembali menulis artikel tentang hal-hal yang (sedikit) lebih waras. Seperti politisi dan serum kebenaran itu. Mungkin suatu hari nanti stoknya tidak akan habis. Mungkin.
+
+---
+
+**Illustration:** "A chaotic fashion show awards ceremony. On stage, a flamboyant fashion designer (Agnar Pompom) covered head-to-toe in a sticky, rainbow-colored goo that's hardening into a bizarre, abstract outfit. Another rival designer (Madame Glitzkrieg) and a sneaky spy (Silky Sid) nearby are similarly goo-covered and frozen mid-panic. In the front row, a famous influencer (Kyla Kilat) looks horrified at the Polaroid camera strapped to her knee, which is still spraying the rainbow goo. An eccentric old collector (Pak Tua Gugun) stands beside her, calmly observing the chaos with a knowing look. The style should be absurd, humorous, and slightly unsettling, reminiscent of Douglas Adams's visual humor."

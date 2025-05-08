@@ -1,0 +1,84 @@
+# Hari Ketika Listrik Malu-Malu Kucing
+
+Kota Kembangkol, sebuah metropolis yang lebih terkenal karena produksi brokoli organik berbentuk aneh daripada inovasi teknologinya, tiba-tiba terjun ke dalam era pra-listrik—atau setidaknya, era pra-stop kontak. Dekrit Pemadaman Colokan Permanen (DPCP) yang diumumkan secara mendadak melalui selebaran yang dijatuhkan dari pesawat capung sewaan (karena sistem peringatan dini kota sedang di-charge, ironisnya) menyatakan bahwa semua bentuk stop kontak listrik, baik yang tertanam di dinding maupun yang portabel, adalah ilegal. Alasannya? Sesuatu yang samar tentang "harmonisasi energi kosmik" dan "mengurangi ketergantungan pada medan elektromagnetik buatan yang mengganggu pola tidur lebah madu." Warga Kembangkol, yang terbiasa mengisi daya ponsel sambil merebus air dengan ketel listrik dan menonton sinetron tentang azab menantu durhaka yang kesetrum, sontak kebingungan massal.
+
+## ## Dekrit yang Mengguncang (Secara Metaforis, Tentu Saja)
+
+Pengumuman itu datang pada hari Selasa Kliwon, yang menurut primbon lokal adalah hari yang baik untuk memulai hal baru, meskipun tidak ada yang menyangka "hal baru" tersebut adalah kembali ke zaman di mana penerangan utama berasal dari kunang-kunang yang dilatih secara khusus. Reaksi pertama adalah ketidakpercayaan, diikuti oleh kepanikan ringan, dan akhirnya, sebuah resignasi yang aneh.
+
+Pak Tejo, seorang mantan teknisi listrik paruh baya dengan kumis yang bentuknya selalu mengingatkan orang pada antena televisi rusak, sedang memperbaiki pemanggang roti pelanggannya ketika berita itu tersiar. Pemanggang roti itu sendiri adalah sebuah artefak teknologi yang rumit, mampu memanggang roti dengan pola wajah selebriti lokal yang sedang naik daun. "Ilegal?" gumamnya, sambil menatap stop kontak di dinding dapur pelanggannya seolah itu adalah portal menuju dimensi lain yang baru saja dilarang oleh pemerintah. "Lalu bagaimana nasib roti panggang bergambar Mas Paijo Biduan ini?"
+
+Di sudut lain Kota Kembangkol, di kompleks perumahan elite "Puri Kembangkol Asri Sejahtera Sentosa Damai Selalu Jaya," Bu Susi sedang meratapi nasib "MeongTron 3000," dispenser makanan kucing otomatis kesayangannya. MeongTron 3000 bukan sekadar dispenser; ia dilengkapi kecerdasan buatan level rendah yang bisa mengenali pola meong berbeda dari Puspita, kucing anggora miliknya yang manja, dan mengeluarkan jenis makanan yang sesuai—ikan tuna untuk meong manja, ayam cincang untuk meong lapar, brokoli kukus untuk meong iseng (Puspita punya selera humor yang aneh). Tanpa listrik, MeongTron 3000 hanyalah seonggok plastik mahal yang tidak berguna. "Puspita bisa mogok makan!" serunya dramatis pada tembok yang kini tak lagi menawarkan daya listrik. Dari sudut ruangan, terdengar dengungan samar—sebuah suara misterius yang mulai merayap ke seluruh kota.
+
+Sementara itu, di kediaman megahnya yang penuh dengan barang antik dan rasa bosan, Raden Mas Klowor VII, seorang bangsawan eksentrik keturunan ke-17 dari garis yang tidak terlalu jelas (tapi sangat dihormati karena koleksi ikan mas koki bernyanyinya), justru melihat larangan ini sebagai sebuah tantangan kreatif. "Listrik itu terlalu... mainstream," katanya pada kepala pelayannya, Pak Bejo, sambil mengelus salah satu ikan mas koki bernama Lord Reginald von Fishybottom III. "Saatnya kita mengeksplorasi sumber energi alternatif yang lebih... puitis. Bagaimana dengan baterai kentang skala industri?" Pak Bejo hanya bisa mengangguk pasrah, membayangkan tugas barunya: mengupas berton-ton kentang Granola pilihan.
+
+## ## Era Gelap yang Terang Benderang Secara Ilegal
+
+Larangan stop kontak tidak serta merta mematikan listrik Kota Kembangkol. Sumber utama dari Perusahaan Listrik Nasional (yang namanya dengan cepat diubah menjadi Perusahaan Lentera Nasional, meskipun mereka masih mengelola jaringan kabel) tetap menyala. Yang ilegal adalah aksesnya melalui stop kontak. Ini menciptakan situasi absurd di mana listrik ada di mana-mana—di dalam dinding, di sepanjang kabel di tiang—tetapi tidak dapat diakses secara legal oleh warga biasa.
+
+Ini adalah lahan subur bagi Pak Tejo. Dengan keahliannya sebagai mantan teknisi dan jiwa wirausahanya yang terpendam (dulu ia pernah mencoba menjual sisir anti kusut untuk rambut keriting, gagal total), ia segera melihat peluang. Ia memulai bisnis bawah tanah: "Instalasi Titik Daya Alternatif" atau disingkat ITDA. Tentu saja, ini hanyalah nama samaran untuk pemasangan stop kontak ilegal yang disembunyikan dengan cerdik.
+
+Metodenya bervariasi. Ada stop kontak yang disamarkan sebagai hiasan dinding keramik bergambar pemandangan Gunung Kawi. Ada yang tersembunyi di balik lukisan repro "Monalisa Berkumis." Ada juga yang paling populer: stop kontak di dalam buku tebal palsu berjudul "Seratus Cara Hidup Tanpa Listrik: Sebuah Panduan Filosofis." Ironis, tentu saja, tapi laris manis.
+
+"Prinsipnya sederhana," jelas Pak Tejo pada klien barunya, seorang penulis novel misteri yang putus asa karena laptopnya kehabisan baterai tepat di bagian klimaks di mana detektifnya akan mengungkap bahwa pembunuhnya adalah seekor burung beo. "Kita tarik kabel dari jalur utama di plafon, sambungkan ke stop kontak ini," ia menunjuk sebuah stop kontak yang tertanam rapi di dalam globe dunia palsu, tepat di posisi Antartika, "lalu kita berdoa semoga tidak ketahuan Kapten Brotoseno."
+
+Ah, Kapten Polisi Brotoseno. Kepala Kepolisian Sektor Kembangkol Tengah ini adalah perwujudan dilema. Di satu sisi, ia ditugaskan menegakkan DPCP dengan segala cara. Di sisi lain, ia diam-diam merindukan kemewahan pisau cukur listriknya. Bercukur dengan silet manual membuatnya sering terluka, dan ia merasa penampilannya kurang berwibawa dengan plester-plester kecil di dagunya. Ia memimpin razia-razia dadakan ke rumah-rumah warga, mencari stop kontak ilegal, sambil menyembunyikan charger pisau cukurnya di dalam kotak P3K. Seringkali, saat menggeledah, ia mendengar dengungan samar generator portabel atau suara mendesis aneh dari instalasi listrik darurat, menambah kecurigaannya sekaligus rasa irinya.
+
+## ## Kentang, Hamster, dan Energi Interpretatif
+
+Raden Mas Klowor VII tidak tertarik pada solusi ilegal Pak Tejo. Baginya, itu kurang memiliki 'jiwa seni'. Ia benar-benar serius dengan eksperimen energi alternatifnya. Proyek pertamanya adalah baterai kentang raksasa. Ribuan kentang jenis tertentu (setelah riset mendalam melibatkan pencicipan dan pengukuran voltase mikro, ia memutuskan bahwa kentang jenis "Tes Super Unggul" adalah yang terbaik) dihubungkan secara seri dan paralel di halaman belakang kediamannya, menciptakan sebuah instalasi yang lebih mirip pameran seni instalasi agrikultur daripada pembangkit listrik.
+
+"Lihat, Bejo!" seru Raden Mas Klowor VII dengan antusias, menunjuk pada sebuah lampu LED kecil yang berkedip redup, ditenagai oleh lautan kentang. "Energi murni dari bumi!"  
+"Nggih, Den Mas," jawab Pak Bejo, sambil mengipasi tumpukan kentang yang mulai mengeluarkan bau aneh. "Tapi niki kadosipun dereng cekap kagem akuarium Lord Reginald." (Ya, Den Mas. Tapi ini sepertinya belum cukup untuk akuarium Lord Reginald).
+
+Memang benar. Energi yang dihasilkan hanya cukup untuk menyalakan satu LED, jauh dari cukup untuk pompa filter dan lampu penghangat koleksi ikan mas koki bernyanyinya. Eksperimen berikutnya melibatkan hamster. Raden Mas Klowor VII membeli seratus hamster gemuk dan roda putar mini, menghubungkannya ke dinamo kecil. Hasilnya? Suara berisik yang memekakkan telinga, bau pesing yang menyengat, dan energi yang hanya cukup untuk membuat salah satu mata ikan mas koki berkedip sesekali.
+
+Upaya terakhirnya adalah yang paling absurd: Pembangkit Listrik Tenaga Tari Interpretatif. Ia menyewa sekelompok penari kontemporer untuk menari tanpa henti di atas lantai khusus yang dilengkapi sensor piezoelektrik. Teorinya, energi kinetik dari gerakan tarian akan diubah menjadi listrik. Praktiknya, para penari kelelahan setelah lima belas menit, dan energi yang dihasilkan hanya cukup untuk menyalakan alarm jam digital selama tiga detik. Raden Mas Klowor VII mulai curiga bahwa fisika tidak menghargai seni.
+
+## ## MeongTron 3000 dan Misi Penyelamatan Puspita
+
+Bu Susi, di sisi lain, tidak punya waktu untuk eksperimen puitis. Kucingnya, Puspita, benar-benar mulai menunjukkan tanda-tanda protes. Ia menolak makan dari mangkuk biasa dan hanya duduk di depan MeongTron 3000 yang mati dengan tatapan penuh celaan. Akhirnya, Bu Susi menyerah dan menghubungi nomor telepon samar yang didapatnya dari grup gosip ibu-ibu kompleks: nomor Pak Tejo.
+
+Pertemuan dilakukan secara rahasia di gang belakang pasar loak, di antara tumpukan ban bekas dan penjual obat kuat pinggir jalan.  
+"Saya butuh daya... untuk kucing saya," bisik Bu Susi, merasa seperti karakter dalam film mata-mata kelas B.  
+Pak Tejo mengangguk paham. Ia sudah mendengar berbagai alasan aneh dari kliennya, tapi ini termasuk yang paling menyentuh. "MeongTron 3000, ya? Model dengan sensor meong ganda?" tanyanya, menunjukkan pengetahuannya yang luas tentang teknologi rumah tangga (dan kucing). "Bisa diatur, Bu. Tapi instalasinya agak rumit. Harus kita sembunyikan di dalam unitnya sendiri. Mungkin di kompartemen penyimpanan makanan kering?"
+
+Operasi pemasangan stop kontak ilegal di rumah Bu Susi dilakukan pada malam hari, di bawah cahaya bulan sabit dan senter bertenaga baterai (yang ironisnya, baterainya diisi secara ilegal menggunakan jasa Pak Tejo sebelumnya). Pak Tejo bekerja dengan cekatan, membongkar MeongTron 3000, menyolder kabel-kabel kecil, dan menanam sebuah stop kontak mini di bagian belakang mesin, tersembunyi di balik stiker garansi palsu. Seluruh proses diiringi dengungan samar dari genset mini milik tetangga Bu Susi yang disembunyikan di dalam kandang merpati.
+
+"Voila!" bisik Pak Tejo, setelah menyambungkan kabel tersembunyi ke jalur listrik utama di dinding (yang disamarkannya sebagai retakan biasa). MeongTron 3000 kembali hidup, layarnya menyala dengan sambutan ceria: "Selamat Datang Kembali, Hamba Puspita!"  
+Bu Susi hampir menangis terharu. Puspita, yang sedari tadi mengamati dengan skeptis, segera mendekat dan mengeluarkan meong paling manja yang pernah didengar Bu Susi. MeongTron 3000 merespon dengan mengeluarkan setumpuk kecil ikan tuna premium. Harmoni kembali tercipta di rumah tangga Bu Susi, meskipun sekarang ada sedikit rasa was-was setiap kali mendengar suara langkah kaki di luar.
+
+## ## Razia Besar dan Kekacauan Aroma Kentang
+
+Kapten Brotoseno semakin frustrasi. Laporan tentang aktivitas listrik ilegal terus masuk, tetapi setiap kali ia melakukan razia, bukti-bukti seolah menguap begitu saja. Stop kontak palsu, instalasi yang dibongkar pasang dengan cepat, dan warga yang pandai berakting polos membuatnya merasa dipermainkan. Ditambah lagi, dagunya terus-menerus dihiasi plester baru. Ia memutuskan untuk melakukan operasi besar-besaran, berdasarkan informasi dari seorang informan (yang dibayar dengan baterai AA isi ulang ilegal). Targetnya: kediaman Raden Mas Klowor VII, yang diduga menjadi pusat eksperimen energi ilegal skala besar.
+
+Malam itu, Pak Tejo kebetulan sedang berada di kediaman Raden Mas Klowor VII. Bukan untuk memasang stop kontak ilegal (karena Raden Mas tetap teguh pada prinsip energi alternatifnya), melainkan untuk memberikan konsultasi teknis tentang bagaimana mengoptimalkan output baterai kentang. "Mungkin jika kentangnya direbus setengah matang dulu, Den Mas?" saran Pak Tejo, sambil mengukur voltase antar kentang dengan multimeter tuanya.
+
+Tiba-tiba, pintu gerbang didobrak. "POLISI! JANGAN BERGERAK! ANGKAT KENTANG ANDA!" teriak Kapten Brotoseno, memimpin pasukan polisi yang tampak sama bingungnya melihat lautan kentang di halaman.  
+Raden Mas Klowor VII, alih-alih panik, justru tampak tersinggung. "Ini adalah instalasi seni energi terbarukan, Kapten! Bukan aktivitas ilegal!"  
+"Seni energi terbarukan yang ditenagai oleh apa? Hah?" tantang Kapten Brotoseno, matanya menyapu halaman, mencari stop kontak tersembunyi.
+
+Di tengah kekacauan itu, tanpa sepengetahuan mereka, Bu Susi sedang mengalami masalah di rumahnya. Instalasi darurat Pak Tejo pada MeongTron 3000 rupanya sedikit tidak stabil. Terjadi lonjakan daya kecil dari jaringan utama (mungkin karena tetangganya menyalakan mesin cuci ilegal bertenaga super). Akibatnya, MeongTron 3000 mengalami malfungsi. Alih-alih mengeluarkan makanan, ia mulai menembakkan brokoli kukus dengan kecepatan tinggi ke seluruh ruangan, sambil mengeluarkan suara meong elektronik yang melengking dan terdistorsi. Puspita lari ketakutan ke bawah sofa.
+
+Kembali ke kediaman Raden Mas Klowor VII, saat Kapten Brotoseno hendak memeriksa salah satu kentang yang tampak mencurigakan (karena ada kabel kecil keluar darinya), ponselnya berdering. Itu adalah laporan dari petugas patroli tentang "serangan brokoli otomatis" di Puri Kembangkol.  
+"Serangan... brokoli?" ulang Kapten Brotoseno, tidak percaya. Ia menatap Raden Mas Klowor VII, lalu ke tumpukan kentang, lalu ke Pak Tejo yang mencoba menyembunyikan multimeternya. Absurditas situasi ini mulai terasa membebani. Ditambah lagi, aroma kentang rebus setengah matang mulai menguar, bercampur dengan bau tanah dan keputusasaan.
+
+"Baiklah," kata Kapten Brotoseno, menghela napas. "Razia ini ditunda. Ada keadaan darurat... sayuran." Ia memerintahkan pasukannya mundur, meninggalkan Raden Mas Klowor VII, Pak Tejo, dan ribuan kentang mereka dalam kebingungan yang sama besarnya. Pak Tejo cepat-cepat berpamitan, merasa perlu memeriksa kembali instalasinya di rumah Bu Susi.
+
+## ## Adaptasi Absurd dan Jamur Penerang
+
+Dekrit Pemadaman Colokan Permanen tetap berlaku. Namun, warga Kota Kembangkol, seperti sifat dasar manusia (atau mungkin hanya sifat dasar warga Kembangkol), menemukan cara untuk beradaptasi. Kehidupan tanpa stop kontak legal terus berjalan, hanya saja menjadi jauh lebih aneh.
+
+Pak Tejo, setelah insiden MeongTron 3000, memutuskan untuk beralih ke solusi yang lebih 'organik'. Ia mulai membudidayakan jenis jamur bioluminesen langka yang ditemukannya di lereng Gunung Kawi. Jamur ini tidak menghasilkan listrik, tetapi cahayanya cukup terang untuk membaca atau mencari kunci yang jatuh. Ia menjualnya sebagai "Lampu Hias Organik Anti-Razia." Bisnisnya kembali meledak.
+
+Raden Mas Klowor VII, setelah kegagalan baterai kentang dan tari interpretatif, menemukan panggilan baru. Ia menyadari bahwa suara dengungan ribuan kentang yang terhubung secara seri menghasilkan harmoni yang aneh dan menenangkan. Ia mendirikan "Orkestra Kentang Kembangkol," yang memainkan musik avant-garde hanya dengan suara desisan dan getaran kentang. Konser perdananya dihadiri oleh para pencinta seni paling eksentrik di kota. Lord Reginald von Fishybottom III bahkan tampak mengangguk-angguk setuju dari akuariumnya (yang kini ditenagai oleh beberapa panel surya kecil yang diselundupkan dari luar kota).
+
+Bu Susi, setelah MeongTron 3000 diperbaiki (dengan tambahan sekering super sensitif oleh Pak Tejo), memutuskan untuk mengurangi ketergantungannya pada teknologi. Ia mulai melatih Puspita untuk menekan tombol manual pada dispenser makanan setiap kali lapar. Ajaibnya, Puspita belajar dengan cepat, meskipun terkadang ia sengaja menekan tombol brokoli hanya untuk melihat reaksi Bu Susi.
+
+Kapten Brotoseno akhirnya menyerah pada silet manual. Ia memutuskan untuk memelihara janggut, yang menurut rekan-rekannya justru menambah kesan berwibawa (atau setidaknya menyembunyikan bekas luka cukur). Ia masih memimpin razia sesekali, tetapi semangatnya sudah agak luntur. Terkadang, saat patroli malam, ia melihat cahaya lembut jamur bioluminesen dari jendela rumah warga atau mendengar alunan aneh Orkestra Kentang Kembangkol dari kejauhan. Ia hanya bisa menggelengkan kepala dan melanjutkan patroli, diam-diam merindukan dengungan halus pisau cukur listriknya.
+
+Kota Kembangkol terus berputar dalam absurditasnya. Listrik masih mengalir di balik dinding, tak tersentuh secara legal, sementara warganya menyalakan rumah dengan jamur, mengisi daya perangkat secara sembunyi-sembunyi, dan mendengarkan musik yang dimainkan oleh umbi-umbian. Dengungan samar kehidupan ilegal dan alternatif menjadi latar suara baru kota itu. Dan tak seorang pun benar-benar mempertanyakan lagi mengapa stop kontak dilarang. Itu sudah menjadi bagian dari tatanan kosmik Kembangkol yang unik dan sedikit sinting.
+
+---
+
+**Illustration:** "A dimly lit, slightly chaotic living room in Kota Kembangkol. In the center, a fancy automated cat feeder ('MeongTron 3000') is erratically shooting small pieces of broccoli across the room. A fluffy Angora cat (Puspita) is peeking out from under a sofa with wide, alarmed eyes. On a side table, several large, glowing mushrooms provide the main source of light. In the background, barely visible through a window, is a large pile of potatoes connected with wires, emitting a faint hum."

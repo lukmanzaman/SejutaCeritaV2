@@ -1,0 +1,85 @@
+# Gunjingan Siput Berbulu di Jendela Ungu
+
+Glempo Pudjisastro, seorang pria yang garis rambutnya telah menyerah pada gravitasi jauh sebelum semangatnya menyerah pada akuntansi pajak, kini mendedikasikan sisa hidupnya pada apa yang ia sebut sebagai "Seni Agung Beternak Siput Wol Merana" (Helix lanatus lugubris). Keputusan karier ini, yang diambil setelah insiden traumatik melibatkan formulir SPT tahunan dan secangkir kopi yang tumpah secara strategis di atas kalkulator kesayangannya, telah membawanya ke dunia yang jauh lebih lambat, lebih berlendir, dan, sejujurnya, jauh lebih membingungkan.
+
+Siput Wol Merana bukanlah invertebrata kebun biasa. Mereka adalah makhluk agung seukuran kepalan tangan orang dewasa, diselimuti bulu lembut berwarna lembayung gelap yang berkilauan samar di bawah cahaya redup. Kecepatan gerak mereka bisa disetarakan dengan lempeng tektonik yang sedang malas-malasan, dan satu-satunya suara yang mereka hasilkan adalah dengkuran halus nan menenangkan saat tertidur pulas, yang biasanya terjadi selama 23 jam sehari. Glempo memelihara koloninya di sebuah akuarium raksasa yang telah dimodifikasi dengan perabotan rumah boneka skala 1:12, termasuk sofa beludru mini dan lampu baca mungil yang, sejujurnya, lebih untuk kepuasan estetika Glempo daripada kebutuhan siput.
+
+Landasan filosofis dan praktis dari usaha barunya ini tertuang dalam mahakarya setebal 847 halaman yang ditulisnya sendiri: "Panduan Komprehensif Beternak Siput Wol Merana untuk Pemula yang Terlalu Bersemangat dan Mungkin Sedikit Keliru". Buku ini, dicetak secara swadaya dengan sampul karton tebal, berisi diagram anatomi siput yang tampak seperti peta sistem kereta bawah tanah kota metropolitan yang dirancang oleh seseorang yang baru saja minum tiga gelas espresso terlalu banyak, serta bab-bab esoterik seperti "Interpretasi Filosofis Arah Lendir" dan "Teknik Merajut Miniatur Menggunakan Bulu Siput Pilihan (Untuk Tingkat Lanjut)". Di antara alat-alatnya yang paling berharga adalah sebuah gunting kuku kecil berukir naga perak, warisan dari kakek buyutnya yang seorang kolektor alat manikur eksotis, yang ia gunakan dengan khidmat untuk merapikan ujung-ujung bulu siput yang paling bandel.
+
+## Estetika Etalase dan Kegelisahan Invertebrata
+
+Masalah pertama muncul bukan dari siput, tetapi dari dunia luar yang kejam dan berorientasi pada laba. Glempo, dengan jiwa wirausahawannya yang baru tumbuh, memutuskan bahwa dunia perlu tahu tentang keajaiban bulu siput lembayung. Targetnya: etalase "Serba Serbi Tak Lazim Klemira", sebuah toko di ujung jalan yang reputasinya dibangun di atas fondasi kebingungan massal. Tidak ada yang benar-benar yakin apa yang dijual Nyonya Klemira – suatu hari bisa jadi koleksi tutup botol vintage, hari berikutnya patung-patung abstrak dari sikat gigi bekas. Satu-satunya konstanta adalah etalasenya, sebuah panggung sandiwara absurditas yang berganti tema setiap Selasa pagi.
+
+Nyonya Klemira, seorang wanita dengan selera berpakaian yang tampaknya terinspirasi oleh tabrakan antara lemari kostum teater avant-garde dan toko kain diskon, adalah kurator tunggal dari etalase tersebut. Minggu ini, temanya adalah "Refleksi Hampa Konsumerisme Melalui Media Lumut Kering dan Garpu Bengkok". Itu adalah pemandangan yang menyedihkan sekaligus memikat: gundukan lumut berwarna coklat kusam diatur secara artistik di sekitar garpu-garpu yang jelas-jelas pernah mengalami hari yang buruk, disinari oleh satu bola lampu 15 watt yang berkedip-kedip.
+
+"Nyonya Klemira," Glempo memulai, memegang salah satu siputnya yang paling fotogenik (seekor jantan bernama Reginald) dengan hati-hati, "Saya punya proposal bisnis yang revolusioner. Bayangkan... kelembutan lembayung ini di etalase Anda. Kontras yang menakjubkan dengan... err... garpu penyok itu."
+
+Nyonya Klemira memicingkan matanya, yang disembunyikan di balik kacamata berbentuk seperti dua segi lima yang tidak serasi. "Glempo, sayang," desahnya, suaranya seperti gesekan amplas halus pada beludru. "Estetika saya saat ini mengeksplorasi kekosongan inheren dalam objek sehari-hari. Memasukkan makhluk hidup berbulu warna-warni akan merusak integritas naratifnya. Itu terlalu... penuh. Terlalu... bermakna." Dia mengernyit seolah kata "bermakna" meninggalkan rasa tidak enak di mulutnya. "Dan terus terang, warna lembayung itu terlalu ceria untuk palet 'Keputusasaan Pasca-Industri' yang sedang saya kembangkan."
+
+Glempo, yang tidak pernah pandai berdebat tentang naratif estetika, hanya bisa mundur dengan Reginald yang tampak sama kecewanya. Harapan untuk ketenaran siputnya pupus, setidaknya untuk minggu ini.
+
+## Krisis Beige dan Birokrasi Absurd
+
+Namun, penolakan Nyonya Klemira segera menjadi masalah sekunder. Bencana sesungguhnya melanda beberapa hari kemudian. Glempo, saat melakukan ritual pagi memberi makan irisan mentimun organik pada koloninya, memperhatikan sesuatu yang mengerikan. Bulu Reginald, yang kemarin masih lembayung cemerlang, kini memiliki semburat... kusam. Bukan sekadar kusam, tapi warna yang spesifik dan menyedihkan: beige. Warna map arsip kantor. Warna karpet motel murah. Warna keputusasaan birokratis.
+
+Dalam beberapa jam, seluruh koloni menunjukkan gejala yang sama. Bulu lembayung mereka yang agung memudar, digantikan oleh lapisan bulu berwarna beige yang membosankan. Kepanikan mulai merayap di tulang punggung Glempo, dingin dan tidak menyenangkan seperti tangan auditor pajak. Dia segera membuka panduan tebalnya, membolak-balik halaman dengan panik. Bab tentang nutrisi? Tidak ada. Bab tentang penyakit umum? Hanya menyebutkan "Kelesuan Cangkang Akut" dan "Sindrom Lendir Berlebihan". Tidak ada satu kata pun tentang perubahan warna bulu menjadi beige.
+
+Seolah alam semesta memiliki selera humor yang kejam, bel pintu berdering tepat di tengah kepanikan Glempo. Di depan pintu berdiri seorang pria kurus dengan kumis terpangkas rapi, setelan abu-abu yang terlalu kaku, dan ekspresi wajah yang menyiratkan bahwa senyum adalah konsep asing yang hanya dipraktikkan oleh suku-suku terpencil. Dia membawa sebuah tas kerja yang tampak berat karena beban formulir.
+
+"Selamat siang," kata pria itu, suaranya datar seperti jalan tol yang baru diaspal. "Nama saya Bamblung Sudiro, dari Dinas Peternakan Absurditas Perkotaan, Divisi Regulasi Invertebrata Non-Konvensional dan Fenomena Fauna Minor. Saya di sini untuk melakukan inspeksi terjadwal."
+
+Glempo, yang tidak ingat pernah menjadwalkan inspeksi apa pun, hanya bisa tergagap. "In-inspeksi? Untuk... siput?"
+
+"Tepat sekali," kata Pak Bamblung, mengeluarkan setumpuk formulir yang tampak lebih rumit dari diagram mesin pesawat terbang. "Formulir P-37B, Lampiran Sub-bagian IV, mengenai Standarisasi Warna Bulu pada Gastropoda Terestrial Non-asli. Dan juga formulir P-42X-Alpha, tentang Prosedur Pengajuan Izin Variansi Pigmentasi Kutikula." Dia melirik ke arah akuarium. "Hmm, saya lihat ada sedikit... penyimpangan dari standar warna lembayung yang tertera di aplikasi awal Anda, Pak Pudjisastro."
+
+Glempo merasa dunianya runtuh. Siputnya berubah warna menjadi beige, dan sekarang birokrasi datang mengetuk pintu. Ini bahkan lebih buruk daripada musim pelaporan pajak.
+
+## Eksperimen Gila dan Etalase Eksentrik
+
+Hari-hari berikutnya adalah kabut kebingungan dan keputusasaan bagi Glempo. Dihantui oleh tatapan datar Pak Bamblung (yang berjanji akan kembali untuk "penilaian lanjutan") dan perubahan warna bulu siputnya yang semakin parah, Glempo mulai mencoba solusi-solusi dari bagian paling obskur di panduannya.
+
+Dia mencoba memperdengarkan rekaman suara paus bungkuk selama 12 jam sehari (Bab 17: "Terapi Akustik Lintas Spesies"). Hasilnya: siput-siput tampak semakin mengantuk, bulu mereka tetap beige. Dia mencoba memberi mereka makan pure bit organik yang dicampur dengan debu meteorit (Bab 23: "Nutrisi Kosmik untuk Vitalitas Maksimal" – Glempo mengganti debu meteorit dengan abu dari perapiannya). Hasilnya: siput-siput menolak makan, bulu mereka tetap beige, dan sekarang kandangnya berbau seperti api unggun yang gagal. Dia bahkan mencoba melakukan sesi meditasi bersama siput-siputnya, mencoba menyalurkan energi positif berwarna lembayung (Bab 31: "Komunikasi Psikis Subliminal dengan Invertebrata"). Hasilnya: Glempo tertidur dan bermimpi dikejar formulir pajak raksasa, sementara siput-siputnya tetap beige dan tampak tidak terkesan.
+
+Sementara itu, Nyonya Klemira juga menghadapi krisisnya sendiri. Asosiasi Pemilik Toko Lokal, sebuah kelompok yang sebagian besar terdiri dari penjual barang pecah belah dan suvenir turis, mulai menekan Nyonya Klemira untuk membuat etalasenya "lebih menarik bagi pelanggan umum".
+
+"Mereka bilang lumut kering saya 'kurang memiliki daya tarik komersial'," keluh Nyonya Klemira kepada Glempo suatu sore, sambil menata ulang tumpukan sendok penyok di etalasenya. "Mereka menyarankan tema 'Diskon Musim Panas' atau 'Kembali ke Sekolah'. Betapa dangkalnya!"
+
+Dalam upaya untuk membuktikan kedalaman artistiknya sekaligus (mungkin secara tidak sadar) membungkam para kritikus, Nyonya Klemira mencoba serangkaian tema etalase yang semakin aneh. Ada "Ode untuk Kesepian Perkotaan Menggunakan Tutup Selokan Bekas", diikuti oleh "Dialog Antara Kaus Kaki Hilang dan Ambisi yang Tak Tercapai", dan puncaknya adalah "Rekonstruksi Miniatur Pertempuran Gettysburg Menggunakan Pasta Kering dan Saus Tomat". Tak satu pun yang berhasil mengesankan asosiasi, meskipun tema saus tomat berhasil menarik perhatian beberapa merpati lokal.
+
+Pak Bamblung, sang birokrat, sesekali muncul kembali seperti hantu kantor yang gentayangan. Dia akan mengajukan pertanyaan-pertanyaan yang semakin tidak relevan. "Apakah siput-siput ini memiliki asuransi jiwa?" tanyanya pada satu kunjungan, sambil mencatat sesuatu di formulirnya. "Bagaimana rencana kontingensi Anda jika terjadi invasi jamur lendir raksasa?" Pada kunjungan lain, dia meminta Glempo mengisi kuesioner setebal 20 halaman tentang preferensi musik siput. Selama interogasi ini, matanya sesekali melirik ke arah meja kerja Glempo, tempat gunting kuku naga perak tergeletak di samping tumpukan buku. Dia tidak berkomentar, tetapi Glempo menangkap kilatan aneh di matanya sebelum kembali ke ekspresi datarnya yang biasa.
+
+## Secercah Harapan Ungu Terong
+
+Keputusasaan memiliki cara aneh untuk mempertajam observasi. Suatu sore, ketika Glempo sedang meratapi nasib beige siput-siputnya, matanya tertuju pada Reginald. Siput jantan itu, tidak seperti yang lain, tampak sedang berusaha keras menggosok-gosokkan sisi tubuhnya yang berbulu beige pada sebuah pot bunga keramik kecil berwarna ungu terong yang Glempo letakkan di sudut akuarium sebagai hiasan beberapa bulan lalu. Pot itu tadinya menampung sukulen mini yang telah lama mati karena kelalaian Glempo.
+
+Sebuah ide gila, mungkin sama gilanya dengan memberi makan abu perapian pada siput, mulai terbentuk di benak Glempo. Mungkinkah... mungkinkah warna ungu terong dari pot itu? Dia membuka kembali panduannya, kali ini ke bagian indeks yang jarang digunakan. Di bawah entri "Pigmentasi", ada catatan kaki kecil yang ditulis tangan: "Potensi pengaruh kromatik lingkungan pada sintesis melanin bulu? Perlu riset lebih lanjut. Mungkin coba cat ungu?" Glempo tidak ingat pernah menulis itu, tapi itu ada di sana.
+
+Pada saat yang hampir bersamaan, di tokonya, Nyonya Klemira sedang mengalami momen pencerahan artistik yang dipicu oleh kecelakaan kecil. Saat mencoba memindahkan sebuah patung abstrak yang terbuat dari kaleng biskuit penyok, dia tidak sengaja menyenggol sekaleng cat yang sudah lama terlupakan di sudut ruangan. Cat itu tumpah, menciptakan genangan besar berwarna... ungu terong pekat di lantai dekat etalase.
+
+Alih-alih panik, Nyonya Klemira justru terpaku. Warna ungu terong itu, dalam kekacauan tumpahannya, tampak begitu... definitif. Begitu... berani. Tiba-tiba, visi untuk etalase berikutnya muncul di benaknya, jelas dan cemerlang. Dia akan meninggalkan lumut, garpu, dan pasta kering. Dia akan merangkul kekuatan warna murni. Dan dia tahu persis apa yang akan menjadi pusat perhatiannya. Sesuatu yang tak terduga, sesuatu yang pribadi, sesuatu yang tersembunyi di laci mejanya selama bertahun-tahun. Koleksi gunting kuku antiknya.
+
+## Klimaks Manikur dan Resolusi Birokratis
+
+Hari inspeksi final Pak Bamblung tiba. Glempo, dalam upaya terakhir yang putus asa, telah mengecat seluruh bagian dalam akuarium siputnya dengan cat akrilik berwarna ungu terong (dia memastikan catnya aman untuk hewan, tentu saja). Siput-siput itu kini merayap di lanskap ungu yang mencolok, masih dengan bulu beige mereka, tetapi Glempo berharap terapi warna intensif ini akan membuahkan hasil.
+
+Di toko Nyonya Klemira, etalase baru telah terpasang. Latar belakangnya adalah bidang ungu terong yang solid dan menggetarkan. Di tengahnya, di atas beberapa balok kayu kecil yang juga dicat ungu terong, terpajang rapi koleksi gunting kuku antik Nyonya Klemira. Ada gunting kuku dari era Victoria, gunting kuku lipat art deco, gunting kuku berbentuk binatang, dan di posisi paling menonjol, sebuah gunting kuku perak dengan ukiran naga yang rumit – gunting kuku yang sama persis dengan milik Glempo.
+
+Pak Bamblung berjalan menyusuri jalan, formulir P-Final (Penilaian Akhir Pigmentasi Invertebrata) di tangannya. Dia pertama kali melirik ke akuarium Glempo yang kini serba ungu. Alisnya sedikit terangkat, tetapi ekspresinya tetap datar. Kemudian, matanya tertuju pada etalase Nyonya Klemira. Dia berhenti. Matanya terpaku pada gunting kuku berukir naga itu. Ekspresi datarnya retak. Sedikit demi sedikit, sebuah senyuman lebar – senyuman tulus pertama yang pernah dilihat Glempo – merekah di wajahnya.
+
+"Itu..." bisik Pak Bamblung, suaranya bergetar karena emosi yang tak terduga. Dia menunjuk ke gunting kuku naga di etalase. "Itu gunting kuku Kakek Buyut Sudiro! Hilang bertahun-tahun lalu!"
+
+Ternyata, seluruh inspeksi ini hanyalah kedok. Pak Bamblung telah mendengar desas-desus tentang seorang kolektor barang antik eksentrik (Nyonya Klemira) dan seorang peternak makhluk aneh (Glempo) di jalan yang sama. Dia curiga salah satu dari mereka mungkin memiliki pusaka keluarganya yang hilang, yang dicuri oleh pamannya yang kleptomania dan memiliki obsesi aneh pada alat manikur. Sikap kakunya, pertanyaan-pertanyaan anehnya, lirikannya pada gunting kuku Glempo (yang ternyata hanya replika murah yang dibeli kakek buyut Glempo karena menyukai naganya) – semuanya adalah bagian dari penyelidikan pribadinya yang canggung.
+
+"Nyonya Klemira," kata Pak Bamblung, matanya berkaca-kaca. "Bolehkah saya... membelinya kembali? Ini sangat berarti bagi keluarga kami."
+
+Nyonya Klemira, yang selalu menghargai cerita bagus di balik sebuah objek, setuju untuk menjualnya dengan harga yang sangat wajar (ditambah diskon khusus karena Pak Bamblung berjanji akan membatalkan semua tuntutan birokrasi terhadap Glempo dan merekomendasikan etalase Nyonya Klemira untuk penghargaan "Inovasi Display Paling Mengejutkan").
+
+Dan keajaiban terjadi. Mungkin karena stres Glempo hilang seketika setelah saga birokrasi berakhir, atau mungkin karena paparan ungu terong yang konstan akhirnya berhasil, atau mungkin siput-siput itu hanya ingin berhenti membuat Glempo panik – bulu beige mereka mulai menunjukkan semburat lembayung lagi. Dalam beberapa hari, seluruh koloni kembali ke kemegahan warna asli mereka.
+
+Etalase gunting kuku ungu terong Nyonya Klemira, secara ironis, memenangkan Penghargaan Khusus dari Asosiasi Pemilik Toko untuk "Keberanian Menampilkan Koleksi Pribadi yang Sangat Spesifik dalam Konteks Warna yang Menantang". Nyonya Klemira menerima penghargaannya dengan pidato singkat tentang "transendensi objek utilitarian menjadi artefak emosional".
+
+Cerita berakhir beberapa minggu kemudian. Glempo dan Nyonya Klemira duduk di depan toko Serba Serbi Tak Lazim, minum teh chamomile dengan sedikit rasa lumut kering (eksperimen Nyonya Klemira yang baru). Etalase kini menampilkan tema "Interpretasi Ulang Fungsi Sendok Sup Melalui Lensa Optimisme Pasca-Modern", tentu saja dengan latar belakang ungu terong. Di rumah Glempo, siput-siput Wol Merana merayap bahagia di habitat ungu mereka, bulu lembayung mereka berkilau lembut. Glempo sendiri sedang sibuk membuat catatan untuk buku barunya: "Manajemen Stres Siput Lanjutan: Terapi Warna, Negosiasi Birokrasi, dan Misteri Alat Manikur yang Hilang". Dunia, dalam segala keabsurdannya, terasa sedikit lebih teratur. Setidaknya untuk saat ini.
+
+---
+
+**Illustration:** "An eccentric, balding man (Glempo) beaming proudly beside a large aquarium filled with snails covered in vibrant purple fluff, the entire interior of the aquarium is painted a shocking eggplant purple. Next to him, a woman with mismatched glasses and avant-garde clothing (Nyonya Klemira) sips tea. In the background, visible through a shop window, is a bizarre display featuring antique nail clippers arranged artistically against an eggplant purple backdrop, including one prominent silver nail clipper intricately carved with a dragon. A thin, mustachioed bureaucrat (Pak Bamblung) is walking away happily clutching the dragon nail clipper. Absurdist, humorous, detailed illustration style."

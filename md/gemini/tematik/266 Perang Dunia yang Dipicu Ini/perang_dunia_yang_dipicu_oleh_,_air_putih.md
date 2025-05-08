@@ -1,0 +1,63 @@
+# Republik Haus Perang
+
+## Awal Mula Kehausan Universal
+
+Semua ini, seperti banyak bencana besar dalam sejarah antar-galaksi—oh, maaf, maksud saya sejarah antar-bangsa di planet ini saja, yang sejujurnya seringkali terasa lebih membingungkan daripada perjalanan menembus lubang cacing tanpa peta—dimulai bukan dengan ledakan dahsyat atau pengkhianatan tingkat tinggi, melainkan dengan sebuah studi ilmiah yang sangat, sangat membosankan. Atau setidaknya, tampak membosankan bagi siapa pun yang tidak memiliki gelar doktor ganda dalam bidang Hidrologi Komparatif dan Psikologi Molekuler.
+
+Dr. Klara Dehidrasiana, seorang wanita yang antusiasmenya terhadap struktur ikatan hidrogen hanya bisa disaingi oleh koleksi tutup botol air antiknya yang membingungkan, menerbitkan makalah setebal 700 halaman berjudul: "Dampak Subliminal Kandungan Mineral Air Minum terhadap Kecenderungan Memilih Warna Tirai Jendela: Studi Kasus di Republik Akuafilia Prima dan Konfederasi Hidrasi Osmosis Terbalik." Judulnya saja sudah cukup untuk membuat rata-rata pembaca tertidur lebih cepat daripada efek samping obat batuk dosis tinggi.
+
+Namun, di kalangan elite politik dan hidrasi global, makalah ini meledak seperti gelembung soda dalam botol yang dikocok terlalu keras. Intinya, studi Dr. Klara (yang didanai oleh hibah misterius dari Perusahaan Manufaktur Tirai Jendela Global, sebuah detail yang sering diabaikan) menyimpulkan bahwa warga Republik Akuafilia Prima (RAP), yang membanggakan air murni langsung dari mata air glasial Gunung Menggigil, cenderung lebih menyukai tirai berwarna pastel pucat dan mudah tersinggung jika suhu ruangan di atas 22.3 derajat Celcius. Sebaliknya, warga Konfederasi Hidrasi Osmosis Terbalik (KHOT), yang menyembah air hasil penyulingan ultra-teknologi dengan tambahan mineral sintetis presisi, menunjukkan preferensi kuat pada tirai berwarna neon menyilaukan dan memiliki toleransi aneh terhadap musik disko tahun 70-an yang diputar berulang-ulang.
+
+"Penghinaan!" gemuruh Jenderal Tiberius Sumbermata, pemimpin tertinggi RAP, sambil membanting tinjunya ke meja yang terbuat dari es glasial abadi (dan sangat tidak praktis). "Mereka bilang air suci kita membuat rakyatku lemah dan menyukai warna krem? Ini jelas propaganda KHOT yang dibungkus jargon ilmiah murahan!"
+
+Di sisi lain, di ibu kota KHOT yang berkilauan dan penuh pipa transparan, Presiden Seumur Hidup Aquanetta Filterina terkekeh di balik gelas laboratorium berisi air yang disaring 47 kali. "Pastel pucat? Betapa primitif! Air ilmiah kami jelas meningkatkan apresiasi estetika dan ketahanan mental terhadap bebunyian monoton. Studi ini membuktikan superioritas osmosis terbalik!"
+
+Dunia, yang sebelumnya hanya peduli pada air putih sebatas apakah cukup dingin atau tidak, tiba-tiba terpecah menjadi dua kubu: Kubu Murni Alami dan Kubu Sintetis Presisi.
+
+## Eskalasi Tetesan Demi Tetesan
+
+Di tengah kekacauan diplomatik yang semakin keruh ini, duduklah Pramudya Gelaswara di biliknya yang sempit di lantai 17 Gedung Kementerian Air Bersih Internasional (KABI). Pekerjaan Pramudya sebagian besar melibatkan pemindahan data dari satu spreadsheet ke spreadsheet lain yang tampak identik, sebuah tugas yang ia lakukan dengan tingkat antusiasme setara lumut yang tumbuh di dinding kamar mandi. Hari itu, Pramudya hanya ingin memesan pasokan air galon baru untuk dispenser kantor yang bunyinya sudah seperti traktor sekarat.
+
+Namun, karena kombinasi fatal antara kantuk akut akibat begadang menonton maraton serial detektif Skandinavia dan gangguan notifikasi dari aplikasi kencan yang menjanjikan 'pasangan sempurna berdasarkan preferensi tingkat keasaman air liur', Pramudya secara tidak sengaja mengirim memo pesanan galon ke alamat email rahasia saluran komunikasi darurat antara RAP dan KHOT. Memo itu, yang seharusnya berbunyi "Mohon kirim 10 galon Air Murni Gunung Menggigil ke Lt. 17, segera," karena suatu anomali digital atau mungkin kutukan kosmik kecil, terkirim sebagai: "Kirim 10. Segera. Murni Menggigilkan. Lt. 17."
+
+Di markas Jenderal Sumbermata, pesan itu diterjemahkan oleh algoritma paranoia militer sebagai: "Kami akan mengirim 10 Divisi Kavaleri Hidrasi kami untuk membekukan Anda di lantai 17 neraka!" Di istana Presiden Filterina, sistem analisis linguistik canggih mereka menafsirkannya sebagai: "Peringatan Tingkat 10: Senjata pembekuan murni mereka menargetkan lantai 17 infrastruktur vital kami!"
+
+Dalam sekejap, insiden yang seharusnya hanya berakhir dengan Pramudya dimarahi karena salah pesan, memicu Perang Dingin Air pertama dalam sejarah. Embargo diberlakukan. RAP melarang ekspor es batu glasialnya, sementara KHOT mematenkan suara 'gluk-gluk' saat air dituang dari botol hasil desain ergonomis mereka, menuntut royalti setiap kali seseorang menuang air dari botol merek lain.
+
+Perang propaganda mencapai tingkat absurditas baru. Iklan RAP menampilkan beruang kutub gagah berani minum langsung dari mata air sambil menatap kamera dengan bijak, diiringi musik orkestra megah. Iklan KHOT menampilkan robot berkilauan yang menjelaskan rumus kimia air mereka dengan grafik 3D holografik, diiringi musik tekno minimalis. Kedua iklan sama-sama tidak meyakinkan dan membuat orang lebih haus dari sebelumnya.
+
+Agen Rahasia 00H2O, alias Basahudin Tiris, dari Kadipaten Air Tenang yang netral, ditugaskan untuk menyusup dan mencari tahu apa yang sebenarnya terjadi. Misi pertamanya adalah menyamar sebagai teknisi dispenser air di KABI. Sayangnya, ia salah membaca briefing dan malah datang dengan kostum maskot botol air raksasa, lengkap dengan senyum plastik permanen yang mengerikan. Ia ditangkap oleh petugas keamanan KABI karena dianggap sebagai ancaman estetika serius terhadap lingkungan kerja.
+
+Sementara itu, semua orang—diplomat, jenderal, ilmuwan, dan komentator berita—terobsesi dengan komposisi kimia air. Debat sengit meletus di PBB tentang apakah kandungan natrium bikarbonat 0.001% lebih tinggi membuat suatu bangsa lebih agresif atau hanya lebih rentan terhadap cegukan. Pramudya, yang kini secara tidak resmi dianggap sebagai 'pakar strategis tingkat rendah' karena memo misteriusnya, dipanggil ke rapat-rapat tingkat tinggi di mana ia hanya bisa mengangguk bingung sambil diam-diam menghitung berapa banyak tetesan air yang jatuh dari langit-langit ruangan yang bocor.
+
+## Kebenaran yang Tersembunyi di Dasar Gelas
+
+Bulan-bulan berlalu dalam ketegangan hidrasi. Satelit mata-mata dikerahkan bukan untuk mencari silo rudal, tetapi untuk mendeteksi cadangan air mineral tersembunyi. Peretas disewa bukan untuk mencuri data keuangan, tetapi resep rahasia penambahan mineral KHOT atau koordinat mata air paling jernih RAP. Dunia berada di ambang perang habis-habisan gara-gara H2O.
+
+Pramudya, dalam keputusasaan dan kebosanan yang memuncak, suatu sore ditugaskan untuk mengarsipkan dokumen-dokumen KABI yang sudah berdebu di gudang bawah tanah. Di antara tumpukan laporan studi kelayakan pembangunan bendungan di Antartika (proyek yang dibatalkan karena penguin lokal mengajukan protes resmi melalui pengacara mereka) dan proposal untuk mengubah semua air laut menjadi limun (ditolak karena alasan yang jelas), Pramudya menemukan sebuah map coklat kusam bertuliskan: "Risalah Rapat Komite Ad Hoc Suhu Penyajian Optimal Air Putih - Tahun 1957."
+
+Dengan rasa ingin tahu yang jarang muncul, Pramudya membukanya. Isinya mengejutkan. Ternyata, puluhan tahun sebelum Dr. Klara dan makalah tirai jendelanya, para pendiri RAP dan KHOT (yang dulunya bersahabat karib dan sering piknik bersama) pernah terlibat dalam perdebatan sengit yang hampir memicu perang saudara mini. Bukan tentang kemurnian, bukan tentang mineral, tetapi tentang suhu ideal untuk minum air putih.
+
+Perwakilan awal RAP bersikeras bahwa air harus disajikan pada suhu tepat 4 derajat Celcius, suhu di mana "molekul air mencapai puncak kesegarannya dan jiwa glasialnya bernyanyi". Sebaliknya, perwakilan awal KHOT berpendapat keras bahwa suhu optimal adalah 12.7 derajat Celcius, suhu di mana "potensi hidrasi ilmiah dapat dimaksimalkan tanpa menyebabkan kejutan termal pada email gigi". Perdebatan ini berakhir buntu, penuh makian, dan lemparan gelas (kosong, untungnya). Mereka sepakat untuk tidak pernah membahasnya lagi dan fokus pada aspek 'kemurnian' sebagai cara untuk melanjutkan persaingan tanpa mengakui pertengkaran konyol awal mereka.
+
+Semua ini—perang dingin, propaganda, ketegangan global—adalah pengalihan isu raksasa. Umpan palsu yang sempurna. Akar masalahnya bukanlah apa yang ada di dalam air, tetapi seberapa dingin air itu seharusnya. Sesuatu yang begitu mendasar, begitu sehari-hari, tersembunyi di depan mata semua orang yang terlalu sibuk menganalisis spektrum massa dan ikatan kovalen.
+
+Pramudya menatap dokumen itu. Lalu ia menatap dispenser air di sudut gudang. Ia menekan tombol air dingin, lalu tombol air biasa. Ia mencicipi keduanya. Rasanya... seperti air. Sedikit berbeda suhunya, tentu saja, tapi apakah perbedaan itu layak memicu konflik global? Mungkin tidak. Tapi mungkin juga iya, pikir Pramudya, sambil mengingat betapa kesalnya ia jika kopinya terlalu panas atau terlalu dingin. Mungkin manusia memang spesies yang dirancang untuk berdebat tentang hal-hal sepele dengan keseriusan yang mematikan.
+
+## Gencatan Senjata Termal yang Rapuh
+
+Dengan membawa dokumen tahun 1957 itu (dan beberapa biskuit basi yang ia temukan di gudang), Pramudya berhasil—melalui serangkaian kebetulan yang melibatkan lift macet, seekor kucing kantor yang bisa membuka pintu, dan seorang petugas keamanan yang tertidur pulas—menyampaikan temuannya kepada petinggi KABI.
+
+Kabar tentang 'akar konflik suhu' menyebar seperti tumpahan air di lantai. Awalnya ada penyangkalan. Lalu kemarahan. Lalu, akhirnya, kelegaan yang canggung. Jenderal Sumbermata dan Presiden Filterina, setelah saling melotot melalui konferensi video selama tiga jam, setuju untuk bertemu di tempat netral: sebuah pulau kecil di Pasifik yang terkenal karena sumber air panas alaminya (ironis, bukan?).
+
+Perundingan berlangsung alot. Mereka tidak lagi membahas mineral atau pH, tetapi derajat Celcius. Argumen tentang "sensasi renyah es" versus "kelembutan suhu ruangan" mencapai tingkat filosofis yang membingungkan. Akhirnya, setelah perdebatan sengit selama 72 jam yang hanya diselingi oleh jeda untuk minum (air yang suhunya dirata-ratakan secara cermat di 8.35 derajat Celcius sebagai kompromi sementara), mereka mencapai 'Perjanjian Titik Beku Parsial'.
+
+Isinya? Kedua negara setuju untuk menghormati preferensi suhu masing-masing di wilayah mereka sendiri. Namun, untuk acara internasional dan zona demiliterisasi air (ya, itu sekarang ada), suhu air standar ditetapkan pada 10 derajat Celcius, plus minus 0.2 derajat. Sebuah solusi yang tidak memuaskan siapa pun, tetapi cukup untuk menghentikan perang yang akan datang.
+
+Pramudya Gelaswara kembali ke mejanya, ke spreadsheet-nya, dan ke mesin kopi kantor yang (syukurlah) tidak pernah menjadi subjek sengketa internasional. Ia tidak mendapat medali atau promosi. Memo tidak sengajanya dilupakan. Studinya Dr. Klara tentang tirai jendela kini digunakan sebagai alas gelas di kantin KABI. Agen Basahudin Tiris dibebaskan dari tahanan KABI dan dipulangkan, meskipun ia sekarang memiliki fobia aneh terhadap botol plastik.
+
+Dunia selamat dari perang air putih. Setidaknya, untuk saat ini. Karena beberapa hari kemudian, Pramudya secara tidak sengaja mendengar dua diplomat dari RAP dan KHOT berdebat sengit di lift tentang apakah bentuk es batu kubus atau bulat lebih superior secara aerodinamis saat dimasukkan ke dalam gelas. Pramudya hanya bisa menghela napas dan berharap persediaan kopi di kantor tidak akan pernah habis. Karena setidaknya kopi punya alasan yang jelas untuk diperdebatkan: kafein.
+
+---
+
+**Illustration:** "An absurdly tense diplomatic negotiation scene. Two eccentric leaders, one resembling a stern general in a uniform adorned with icicle medals (Jenderal Tiberius Sumbermata), the other a scientist-president in a lab coat covered in water molecule diagrams (Presiden Aquanetta Filterina), are furiously arguing over a single glass of water placed precisely in the middle of a large, polished table. Instead of weapons, the table is littered with thermometers, ice cube trays of different shapes (cubes vs spheres), and complex scientific charts comparing water temperatures. In the background, a bewildered, low-level office worker (Pramudya Gelaswara) peeks from behind a dusty filing cabinet, holding an ancient document labeled 'Optimal Water Temperature Treaty 1957'. The overall style is comical, slightly surreal, reminiscent of vintage sci-fi illustrations but focused on the mundane absurdity of water temperature."

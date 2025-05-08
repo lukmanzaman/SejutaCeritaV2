@@ -1,0 +1,63 @@
+# Ambang Pintu Berlumur Pelumas
+
+## Selamat Datang (atau Tidak) di Anticipolis
+
+Barnabas Puddlewick adalah pria yang menghargai ketidakjelasan. Bukan jenis ketidakjelasan filosofis yang membuat orang mengernyit sambil memegang dagu, melainkan jenis ketidakjelasan praktis sehari-hari. Dia ingin keberadaannya seringan hembusan napas seekor ngengat yang sedang bermeditasi – ada, tapi sama sekali tidak perlu diperhatikan. Sayangnya, takdir, dalam kejenakaannya yang seringkali kejam, memutuskan untuk menempatkannya di satu-satunya kota metropolis di planet ini yang tampaknya dirancang oleh sutradara teater musikal yang terlalu banyak minum kopi: Anticipolis.
+
+Anticipolis bukanlah kota biasa. Di sini, pintu tidak hanya terbuka; mereka meledak terbuka. Lorong-lorong tidak hanya menggemakan langkah kaki; mereka menggemakan langkah kaki dengan efek reverb katedral dan sesekali semburan asap kering tanpa alasan yang jelas. Bahkan trotoar di beberapa distrik memiliki sensor tekanan yang akan memicu serangkaian lampu sorot kecil untuk mengikuti Anda berjalan, seolah-olah Anda adalah bintang film yang baru saja memenangkan penghargaan untuk "Penampilan Paling Meyakinkan sebagai Orang yang Membeli Roti."
+
+Kepindahan Barnabas ke Anticipolis adalah hasil dari kesalahpahaman birokrasi yang melibatkan formulir relokasi yang salah tik, seekor merpati pos yang sangat bingung, dan cap stempel bertuliskan "DISETUJUI DENGAN ANTUSIASME YANG TIDAK PERLU". Dia tiba dengan sebuah koper berisi pakaian berwarna beige dan harapan untuk menemukan sudut tenang di apartemen barunya, sebuah unit di lantai tujuh Gedung Menara Euforia (nama yang seharusnya sudah menjadi peringatan).
+
+Pengalaman pertamanya dengan fenomena lokal terjadi kurang dari dua puluh empat jam setelah kedatangannya. Keran dapur bocor – masalah sepele. Namun, kedatangan tukang ledeng, seorang pria bernama Reginald Pistonpipe, jauh dari sepele. Setelah bel pintu berbunyi dengan nada pembuka simfoni kelima Beethoven (versi remix tekno), pintu terbuka perlahan, mengungkapkan Reginald dalam posisi berlutut satu kaki, memegang kunci inggris seperti pedang Excalibur, sementara ponselnya memutar lagu "O Fortuna" dengan volume maksimal. Dia bangkit dengan gerakan slow-motion yang menyakitkan, menatap Barnabas dengan intensitas dramatis, dan mengumumkan, "Kebocoran... akan DIHENTIKAN!"
+
+Barnabas hanya bisa berdiri membeku, mulutnya ternganga, jantungnya berdebar seperti genderang perang suku pedalaman yang baru saja menemukan minuman energi. Saat itulah dia menyadari: dia tidak hanya pindah ke kota baru, dia pindah ke sebuah panggung pertunjukan permanen yang menyamar sebagai area metropolitan.
+
+## Manual yang Dipertanyakan dan Tupai Mekanis
+
+Panik mulai merayapi Barnabas seperti lumut di dinding kamar mandi yang lembap. Dia membutuhkan solusi. Pencarian online yang panik membawanya ke sebuah judul yang menjanjikan: "Seni Subtilitas: Manual Penghindaran Kejutan Pintu Masuk" oleh Profesor Alistair Quibble. Dengan harapan setinggi menara radio tertinggi di Anticipolis, Barnabas memesan edisi digitalnya.
+
+Profesor Quibble, seperti yang segera diketahui Barnabas, adalah akademisi yang teorinya jauh lebih mengesankan di atas kertas daripada dalam praktik. Buku itu penuh dengan diagram rumit, grafik aliran yang membingungkan, dan bab-bab seperti "Teori Kamuflase Wallpaper Tingkat Lanjut", "Manuver Pengalihan Perhatian Menggunakan Fauna Mekanis Kecil", dan "Psikologi Terbalik: Meyakinkan Pintu Bahwa Anda Tidak Ada".
+
+Bab pertama yang dicoba Barnabas adalah "Teknik Peredam Kehadiran Pintu Depan". Instruksinya melibatkan pemasangan tiga lapis tirai manik-manik super padat, sebuah karpet keset dengan kemampuan menyerap suara tingkat industri, dan melumasi engsel pintu dengan campuran mentega yak dan minyak ular (sumber tidak disebutkan). Hasilnya? Petugas sensus yang datang keesokan harinya terjerat dalam tirai manik-manik seperti ikan tuna di jaring nelayan, berteriak minta tolong sampai Tim Penyelamat Udara Anticipolis harus turun dari helikopter (tentu saja, dengan tali, asap berwarna, dan musik heroik) untuk membebaskannya. Proses penyelamatan itu sendiri merupakan dramatic entrance skala epik yang membuat seluruh kompleks apartemen keluar untuk menonton. Barnabas merasa lebih terlihat dari sebelumnya.
+
+Kegagalan berikutnya datang dari bab "Pengalihan Perhatian". Profesor Quibble menyarankan penggunaan tupai mekanis yang dapat diaktifkan dari jarak jauh untuk menarik perhatian siapa pun yang mendekati pintu. Barnabas, dalam keputusasaannya, berhasil menemukan penjual tupai mekanis di sudut jalan (di Anticipolis, Anda bisa menemukan apa saja). Dia menempatkan tupai itu di ambang jendela dekat pintu. Ketika pengantar pizza tiba (dengan salto ke belakang dan teriakan "PIZZA TIME!"), Barnabas menekan tombol. Tupai itu melesat, bukan ke arah pengantar pizza, tetapi langsung ke arah sekawanan kucing liar yang sedang tidur siang di tempat sampah seberang jalan. Kekacauan yang terjadi kemudian melibatkan cakaran, desisan, pizza yang terbang, dan pengantar pizza yang harus memanjat pohon untuk menyelamatkan diri. Sekali lagi, Barnabas menjadi pusat perhatian yang tidak diinginkannya.
+
+Sementara itu, tanpa sepengetahuan Barnabas, reputasinya sebagai "Pria Yang Mencoba Tidak Terlihat Tapi Selalu Gagal Secara Spektakuler" mulai menyebar di kalangan elite dramatic entrance Anticipolis. Dan tidak ada yang lebih elite, atau lebih dramatis, daripada Esmeralda Flaunterbottom.
+
+## Sang Ratu Pintu Masuk dan Pelumas yang Dilupakan
+
+Esmeralda Flaunterbottom adalah legenda hidup di Anticipolis. Entrance-nya adalah karya seni. Dia pernah memasuki rapat dewan kota dengan menunggangi burung unta sambil memainkan terompet. Dia membuka pameran seni dengan meluncur turun dari langit-langit menggunakan tali sutra, mendarat dengan sempurna di atas tumpukan bantal beludru. Baginya, pintu hanyalah sebuah saran, sebuah portal yang menunggu untuk dirobek dengan gaya.
+
+Mendengar tentang seorang pria yang secara aktif menghindari sorotan, yang bahkan mencoba menggagalkan entrance orang lain (meskipun secara tidak sengaja), adalah sebuah tantangan pribadi bagi Esmeralda. Barnabas Puddlewick, si pria beige yang malang, telah menjadi proyek terbarunya. Dia memutuskan untuk memberinya Grand Entrance yang akan terukir dalam sejarah Anticipolis.
+
+Barnabas, tentu saja, tidak menyadari status barunya sebagai target utama. Dia terlalu sibuk mencoba memperbaiki engsel pintu apartemennya yang mulai berderit lagi, mungkin sebagai protes karena dilumuri campuran aneh rekomendasi Profesor Quibble. Di toko perangkat keras lokal (yang penjualnya menyapanya dengan membungkuk dalam dan sorotan lampu mini dari topinya), Barnabas menemukan sekaleng produk bernama "Pelumas Pintu Super Licin Anti-Gesekan Merk 'Slippy' - Dijamin Lebih Licin dari Belut Berminyak di Seluncuran Es". Terkesan dengan deskripsinya yang bombastis (sesuatu yang ironisnya dia benci), dia membelinya.
+
+Kembali di apartemen, sambil bergumam tentang ketidakpraktisan teori Quibble, Barnabas mencoba mengaplikasikan pelumas 'Slippy' ke engsel. Namun, kaleng itu memiliki mekanisme semprot yang terlalu antusias. Dengan satu tekanan lembut, seluruh isi kaleng menyembur keluar, tidak hanya mengenai engsel, tetapi juga melapisi lantai di depan pintu masuk dengan lapisan tipis, hampir tak terlihat, dari zat paling licin yang pernah diciptakan oleh ilmu kimia terapan yang terlalu bersemangat. Sambil mengomel, Barnabas membersihkan engselnya sebisanya, tetapi benar-benar lupa tentang lantai yang kini menyerupai arena seluncur es mini. Dia meletakkan kaleng kosong itu di dekat tempat sampah, perhatiannya sudah teralih pada suara aneh dari pipa pembuangan wastafel (dia mulai curiga pipa itu sedang berlatih beatboxing).
+
+Inilah momen yang dipilih Esmeralda Flaunterbottom untuk pertunjukannya.
+
+## Klimaks yang Licin dan Warisan yang Tak Terduga
+
+Di luar pintu apartemen Barnabas, di lorong lantai tujuh, persiapan sedang mencapai puncaknya. Esmeralda telah menyewa marching band mini (khusus spesialisasi lorong apartemen), dua penembak konfeti profesional, dan seorang pelepas merpati terlatih. Dia sendiri mengenakan gaun berkelap-kelip dengan jubah sepanjang lima meter. Rencananya: pintu akan didobrak terbuka (dia sudah menyuap petugas keamanan gedung), marching band akan memainkan fanfare kemenangan, konfeti akan meledak, merpati akan terbang membentuk formasi namanya, dan dia akan melangkah masuk dengan pose kemenangan yang memukau.
+
+Di dalam, Barnabas baru saja berhasil mengidentifikasi suara pipa sebagai tiruan buruk dari ritme lagu "Ice Ice Baby". Dia sama sekali tidak siap.
+
+"SEKARANG!" teriak Esmeralda dari lorong.
+
+BRAKKK! Pintu didobrak terbuka dengan kekuatan yang cukup untuk meretakkan kusennya. Marching band mini melengkingkan nada pertama fanfare mereka. Konfeti meledak ke udara seperti kembang api dalam ruangan. Merpati-merpati dilepaskan.
+
+Dan Esmeralda Flaunterbottom, Sang Ratu Dramatic Entrance, melangkah maju dengan penuh percaya diri... kakinya mendarat tepat di atas lapisan Pelumas Pintu Super Licin Anti-Gesekan Merk 'Slippy' yang terlupakan.
+
+Apa yang terjadi selanjutnya bukanlah dramatic entrance. Itu adalah catastrophic comedy of errors. Kaki Esmeralda meluncur ke depan seolah-olah lantai itu terbuat dari sabun beku. Gravitasi, yang biasanya tunduk pada keinginannya yang dramatis, kali ini memutuskan untuk menegakkan hukumnya dengan kejam. Dia terlempar ke udara dalam posisi yang sangat tidak anggun, jubahnya melilit kepalanya. Dia menabrak pemain trombon dari marching band mini, yang kemudian jatuh menimpa pemain snare drum, menciptakan efek domino musikal yang menyakitkan. Merpati-merpati, bingung oleh kekacauan dan konfeti, terbang panik ke segala arah, beberapa menabrak dinding, yang lain mencoba bersarang di rambut palsu pemain terompet. Konfeti mendarat bukan sebagai hujan kemeriahan, tetapi sebagai lapisan debu menyedihkan di atas tumpukan musisi dan seorang ratu drama yang terjerembab.
+
+Barnabas, yang muncul dari dapurnya karena keributan itu, hanya bisa menatap pemandangan tersebut. Esmeralda terbaring di lantai, tertutup konfeti, dikelilingi oleh anggota band yang mengerang dan merpati yang kebingungan. Satu-satunya suara adalah desisan pelan dari kaleng konfeti yang bocor dan kepakan sayap merpati yang mencoba mencari jalan keluar.
+
+Keheningan yang canggung menyelimuti lorong. Kemudian, Esmeralda mulai tertawa. Bukan tawa kemenangan, tapi tawa geli yang tak tertahankan. Dia mencoba bangkit, terpeleset lagi, dan tertawa lebih keras.
+
+Anehnya, insiden itu tidak menghancurkan reputasi Esmeralda. Sebaliknya, "Flaunterbottom Slip," begitu julukannya, menjadi sensasi baru di Anticipolis. Itu dipuji sebagai bentuk anti-entrance yang berani, sebuah pernyataan meta-komedi tentang sifat fana dari drama itu sendiri. Orang-orang mulai dengan sengaja mencoba meniru kejatuhan spektakulernya di berbagai acara.
+
+Dan Barnabas Puddlewick? Secara ironis, dia menjadi pahlawan tanpa disengaja. Dia dipuji karena secara tidak langsung menciptakan gaya entrance baru yang paling tidak dramatis namun paling banyak dibicarakan. Profesor Quibble mencoba mengklaim bahwa "ketidakstabilan permukaan tak terduga" adalah bagian dari teori subtilitasnya, tetapi tidak ada yang percaya. Buku Barnabas (yang tidak pernah dia tulis) tentang "Filosofi Lantai Licin" menjadi bestseller imajiner. Dia masih membenci perhatian, tetapi setidaknya sekarang, ketika orang mencoba melakukan dramatic entrance di dekatnya, mereka melakukannya dengan sangat hati-hati, takut akan kemungkinan adanya pelumas tak terlihat. Barnabas tidak pernah menemukan kedamaian total, tapi dia menemukan semacam keseimbangan yang aneh dan licin di kota Anticipolis. Dan kadang-kadang, dia bersumpah, dia masih bisa mendengar pipa wastafelnya mencoba menyanyikan lagu Vanilla Ice.
+
+---
+
+**Illustration:** "A chaotic and funny scene in an apartment hallway. Esmeralda Flaunterbottom, a flamboyant woman in a sparkling gown and long cape, is mid-air, having slipped spectacularly on a nearly invisible patch of oil right inside the doorway. Her cape is tangled around her head. A mini marching band behind her is in disarray, musicians falling like dominoes. Confetti floats sadly in the air, and confused white doves fly erratically, some bumping into walls. Barnabas Puddlewick, a plain-looking man in beige clothes, stands in the doorway looking utterly bewildered at the slapstick mess. The overall style should be vibrant, slightly exaggerated, and capture the comedic absurdity of the moment, Douglas Adams-esque visual humor."

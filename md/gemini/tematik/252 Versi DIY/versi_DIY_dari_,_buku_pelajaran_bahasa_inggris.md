@@ -1,0 +1,77 @@
+# Manifesto Linguistik Mentega Terbang
+
+## Ilham di Tengah Dengung Mesin Tik Usang
+
+Dunia pendidikan, menurut keponakan Bu Retno yang kebetulan sedang menginap dan bertugas sebagai juru ketik tak resmi proyek ini (yaitu saya), seringkali terasa seperti sepotong roti tawar kemarin sore: kering, agak berjamur di pinggir, dan sama sekali tidak menginspirasi keinginan untuk melahapnya dengan antusiasme, apalagi jika dibandingkan dengan keripik singkong pedas level ‘Meteor Jatuh’ buatan Bu Retno. Pandangan inilah, atau sesuatu yang mendekati itu meski mungkin diungkapkan dengan kosakata yang lebih terbatas pada umpatan ringan soal harga cabai, yang tampaknya bersemayam di benak Pak Mulyono Sudarsono dan Bu Retno Wulandari suatu Selasa pagi yang cerah nan membosankan.
+
+Pak Mulyono, seorang pria yang masa jayanya dihabiskan membujuk mesin tik keras kepala untuk bekerja sama dan kini mengisi pensiunnya dengan melipat origami dari struk belanjaan dengan presisi bedah, menemukan buku pelajaran Bahasa Inggris milik cucunya tergeletak mengenaskan di meja teras. Sampulnya bergambar anak-anak tersenyum generik yang tampak terlalu bahagia melihat sebuah apel. Isinya, setelah diselidiki Pak Mulyono dengan kening berkerut, penuh dengan dialog kaku seperti "Hello, my name is Budi. What is your name?" yang menurutnya kurang memiliki daya kejut dramatis.
+
+"Ini," gumam Pak Mulyono pada Bu Retno yang kebetulan lewat sambil membawa seember adonan keripik, "tidak mencerminkan kompleksitas kehidupan nyata. Di mana percakapan tentang pipa bocor yang menolak diperbaiki? Atau bagaimana cara sopan menolak tawaran asuransi via telepon saat sedang khusyuk menonton final lomba makan kerupuk?"
+
+Bu Retno, yang dunianya lebih banyak diwarnai oleh intrik percintaan segitiga, amnesia mendadak, dan pewaris kaya raya yang tertukar saat bayi dalam telenovela Meksiko favoritnya, "Corazón Roto de Paprika", setuju sepenuhnya. "Betul, Pak Mul! Tidak ada bab tentang cara mengungkapkan kekecewaan mendalam ketika karakter antagonis berhasil mencuri warisan keluarga menggunakan seekor iguana terlatih!" Ia mengaduk adonan keripiknya dengan lebih bersemangat, seolah sedang mencampur ramuan pembalasan dendam.
+
+Dan begitulah, di bawah naungan pohon mangga Pak Mulyono yang buahnya selalu misterius asam sebelah, sebuah gagasan monumental lahir. Bukan, bukan cara baru membasmi hama wereng, melainkan proyek ambisius untuk menciptakan buku pelajaran Bahasa Inggris versi DIY: "Bahasa Inggris Praktis Untuk Situasi Tak Terduga dan Sedikit Dramatis". Sebuah mahakarya, setidaknya menurut mereka berdua dan saya, yang akan merevolusi cara bangsa ini memesan kopi atau menanyakan arah ke toilet umum terdekat dengan gaya yang lebih… berbumbu.
+
+## Kamus Berbisik dan Paprika yang Berkhianat
+
+Proses kreatif dimulai dengan semangat membara yang biasanya hanya terlihat saat ada diskon besar-besaran minyak goreng. Pak Mulyono, dengan jiwa seniman terpendamnya, didapuk menjadi ilustrator. Menggunakan pensil warna pinjaman dari cucunya dan interpretasi harfiah yang mengkhawatirkan, ia menghasilkan gambar-gambar ikonik. Idiom "It's raining cats and dogs" digambarkan persis seperti itu: kucing dan anjing berbagai ras mengenakan parasut mini warna-warni turun dari awan kelabu. Frasa "break a leg" diilustrasikan dengan diagram sinar-X kaki yang patah di tiga tempat, lengkap dengan catatan kaki tentang pentingnya kalsium.
+
+Sementara itu, Bu Retno menjadi kepala bagian konten dan kosakata. Berbekal ponsel pintar yang layarnya retak membentuk pola mirip peta konstelasi Ursa Minor dan aplikasi terjemahan gratis yang tampaknya memiliki selera humor aneh, ia menyusun contoh-contoh kalimat. Pengaruh "Corazón Roto de Paprika" begitu kuat merasuk. Bab "Greetings and Introductions" berisi contoh seperti: "Good morning. Is it true that Ricardo ran away with Esmeralda's prize-winning alpaca?" atau "Excuse me, do you know where I can find a lawyer specializing in amnesia-induced inheritance disputes?"
+
+Aplikasi terjemahan itu sendiri adalah sumber kekacauan linguistik yang tak ada habisnya. Kata "butterfly" secara konsisten diterjemahkan menjadi "mentega terbang". "Traffic jam" menjadi "selai lalu lintas". Dan yang paling epik, frasa "I miss you" entah bagaimana selalu keluar sebagai "Saya kehilangan celana panjang Anda". Mereka memutuskan untuk memasukkan terjemahan aneh ini ke dalam buku, dengan catatan kaki menjelaskan bahwa ini adalah "varian dialek modern yang sedang tren di kalangan ekspatriat eksentrik".
+
+Setiap halaman naskah yang sudah difinalisasi (setelah perdebatan sengit apakah "alpaca" termasuk kata kerja atau kata benda) kemudian diketik ulang oleh saya di mesin tik tua Pak Mulyono yang legendaris. Mesin itu memiliki kebiasaan unik: setiap kali tombol 'E' ditekan, ia mengeluarkan suara seperti desahan kecewa, dan tintanya kadang luntur, meninggalkan noda samar yang jika dilihat dari sudut tertentu dan dengan sedikit imajinasi, mirip wajah Javier, aktor utama pemeran Ricardo yang tampan namun licik di "Corazón Roto de Paprika". Ini dianggap sebagai fitur, bukan bug.
+
+Di sela-sela mengetik dialog telenovela berbahasa Inggris yang janggal, saya sering melihat Bu Retno mencorat-coret di pinggir halaman naskah. Bukan revisi tata bahasa, melainkan daftar bahan dan langkah-langkah membuat keripik singkong super pedasnya. Uniknya, ia menggunakan kode rahasia yang hanya dia (dan mungkin penonton setia telenovela lainnya) yang paham. Nama-nama seperti 'Air Mata Esmeralda' merujuk pada jumlah cabai rawit, 'Pengkhianatan Fernando si Chihuahua' adalah takaran garam, dan 'Senyum Misterius Don Alejandro' menandakan suhu minyak yang tepat. Saya pikir itu hanya kebiasaan anehnya, seperti bicara pada tanaman kaktusnya. Oh, betapa naifnya saya.
+
+## Kritik Pedas dan Popularitas Tak Lazim
+
+Produk akhir, setelah dijilid seadanya menggunakan teknik jahit manual yang dipelajari Pak Mulyono dari majalah bekas, adalah sebuah buku yang lebih mirip artefak dari peradaban alternatif yang bahasanya berevolusi secara berbeda. Mereka mencetaknya dalam jumlah terbatas (sekitar 50 eksemplar) di tempat fotokopi langganan yang pemiliknya, Mas Tono, selalu terlihat bingung tapi tak pernah bertanya.
+
+Reaksi pertama datang dari Pak Broto, guru Bahasa Inggris paling senior di kompleks perumahan, seorang pria yang meyakini bahwa puncak evolusi Bahasa Inggris tercapai pada era Shakespeare dan segala sesuatu setelahnya adalah penurunan kualitas yang menyedihkan. Setelah meminjam satu eksemplar (lebih tepatnya, merebutnya dari tangan Pak Mulyono dengan ekspresi ngeri), Pak Broto mengembalikannya keesokan harinya sambil mengomel panjang lebar tentang "penghancuran sistematis kaidah linguistik", "contoh kalimat yang memicu migrain", dan "ilustrasi yang tampak seperti digambar oleh seekor tupai yang sedang mabuk". Kritikannya begitu pedas, hampir menyaingi level kepedasan keripik Bu Retno.
+
+Anehnya, justru kritik pedas inilah yang memicu gelombang pertama popularitas buku "Bahasa Inggris Praktis Untuk Situasi Tak Terduga dan Sedikit Dramatis". Beberapa remaja iseng yang mendengar omelan Pak Broto menjadi penasaran. Mereka membeli buku itu, menertawakan isinya, memfotonya, dan mengunggahnya ke media sosial dengan tagar #BukuAjaibPakMulBuRet dan #MentegaTerbangItuNyata.
+
+Dalam semalam, buku itu menjadi sensasi viral minor. Bukan karena nilai edukasinya, tentu saja, tapi karena keanehannya yang absolut. Kolektor barang-barang unik memburunya. Komunitas pecinta seni absurd memujinya sebagai karya outsider art yang brilian. Bahkan ada klub penggemar telenovela yang mencoba menerjemahkan balik contoh kalimat Bu Retno ke Bahasa Spanyol untuk mencari petunjuk plot tersembunyi "Corazón Roto de Paprika". Pak Mulyono dan Bu Retno, alih-alih tersinggung, malah merasa divalidasi. "Lihat kan, Pak Mul," kata Bu Retno bangga, "dunia haus akan drama dan mentega terbang!"
+
+## Agen Rahasia Beraroma Singkong
+
+Di tengah keriuhan tak terduga ini, muncul sosok baru di lingkungan kompleks: seorang pria berpenampilan necis bernama Tuan Dimitri Volkov, yang memperkenalkan diri sebagai distributor keripik skala internasional dari sebuah negara Eropa Timur yang namanya sulit diucapkan dan sering salah dieja. Ia menunjukkan minat yang sangat besar pada keripik singkong Bu Retno, memujinya sebagai "simfoni kepedasan yang revolusioner".
+
+Tuan Volkov sering mampir ke rumah Bu Retno, bukan hanya untuk memesan keripik dalam jumlah mencurigakan, tapi juga untuk bertanya-tanya tentang buku Bahasa Inggris DIY itu. Awalnya kami pikir dia hanya salah satu penggemar eksentrik lainnya. Dia bahkan membeli beberapa eksemplar, mengklaim ingin mempelajarinya untuk "memahami nuansa pasar lokal". Namun, tatapannya saat membolak-balik halaman buku itu terasa terlalu intens, terlalu fokus pada coretan-coretan di pinggir halaman.
+
+Saya, sebagai narator yang mulai curiga (meski bias saya pada kejeniusan Bu Retno dan Pak Mulyono masih kuat), mulai memperhatikan hal-hal kecil. Tuan Volkov selalu memakai sarung tangan kulit, bahkan saat cuaca panas menyengat. Aksennya kadang berubah-ubah, dari Eropa Timur ke logat Texas Selatan yang kental, lalu kembali lagi. Dan yang paling aneh, dia sepertinya alergi terhadap mesin tik Pak Mulyono, selalu bersin hebat setiap kali mendekatinya.
+
+Fokus kami, dan mungkin juga pembaca, masih tertuju pada kelucuan buku dan popularitasnya yang aneh. Kami sibuk menanggapi permintaan wawancara dari blog-blog kuliner (yang salah mengira buku itu resep masakan) dan menolak tawaran dari galeri seni avant-garde yang ingin memamerkan ilustrasi Pak Mulyono. Kami sama sekali tidak menyadari bahwa Tuan Volkov bukanlah distributor keripik biasa, dan minatnya pada buku itu sama sekali tidak ada hubungannya dengan Bahasa Inggris atau mentega terbang.
+
+## Kode Telenovela dan Senjata Rahasia Renyah
+
+Titik baliknya terjadi ketika Pak Broto, dalam upayanya untuk sekali lagi menunjukkan betapa absurdnya buku itu, meminjamnya kembali. Kali ini, ia tidak fokus pada tata bahasa, tapi pada coretan pinggir halaman Bu Retno. Sebagai penggemar berat "Corazón Roto de Paprika" (fakta yang ia sembunyikan rapat-rapat di balik citra guru konservatifnya), Pak Broto mengenali nama-nama karakter dan referensi plot.
+
+"Ini... ini bukan sekadar catatan resep," gumam Pak Broto pada dirinya sendiri, keningnya berkerut dalam konsentrasi. "'Air Mata Esmeralda' dikali 'Pengkhianatan Fernando'... lalu 'Senyum Misterius Don Alejandro' sebagai katalisator? Ini... ini seperti puisi! Atau... formula?"
+
+Di saat yang bersamaan, Tuan Volkov, yang ternyata adalah agen rahasia dari negara pesaing yang terkenal paranoid soal supremasi kuliner (dan senjata), berhasil menyadap pembicaraan Pak Broto melalui alat penyadap mini berbentuk bros capung (yang dikiranya hanya aksesori fesyen eksentrik). Intelijen negaranya telah lama mencurigai Indonesia mengembangkan "senjata biologis berbasis capsaicin" yang mampu melumpuhkan musuh dengan sensasi pedas tak tertahankan. Dan kini, mereka yakin telah menemukan formulanya, tersembunyi dalam kode telenovela di buku pelajaran Bahasa Inggris paling aneh di dunia. Resep keripik singkong Bu Retno, dengan tingkat kepedasan legendarisnya, disalahartikan sebagai formula senjata pemusnah massal bercita rasa gurih.
+
+Tuan Volkov mendapat perintah: dapatkan buku itu dengan cara apa pun. Bahaya sebenarnya bukanlah kesalahan linguistik, melainkan potensi perang keripik internasional.
+
+## Pertarungan Final di Lorong Fotokopi
+
+Malam itu, Tuan Volkov menyelinap ke rumah Pak Mulyono, tempat sisa eksemplar buku dan naskah aslinya disimpan di dekat mesin tik tua. Rencananya sederhana: masuk, ambil buku, keluar. Tapi ia tidak memperhitungkan dua hal: kebiasaan Pak Mulyono begadang sambil melipat origami berbentuk binatang nokturnal, dan kesetiaan mesin tik tua itu pada pemiliknya.
+
+Saat Volkov mencoba meraih tumpukan buku, mesin tik itu tiba-tiba mengeluarkan suara dengung keras dan mulai mengetik sendiri: "A-L-A-R-M! P-E-N-Y-U-S-U-P B-E-R-A-R-O-M-A P-A-P-R-I-K-A!". Pak Mulyono terbangun kaget.
+
+Terjadilah pertarungan paling absurd dalam sejarah spionase dan kerajinan tangan. Volkov mengeluarkan pistol berperedam. Pak Mulyono, dengan refleks seorang veteran perang melawan tombol macet, melemparkan origami kelelawar kertas setajam silet buatannya. Bu Retno, terbangun oleh keributan dan dipersenjatai dengan sekantong keripik level ‘Ledakan Supernova’, bergabung dalam pertempuran, melemparkan keripik-keripik pedas itu ke arah Volkov seperti shuriken renyah.
+
+Volkov, yang ternyata memiliki alergi capsaicin akut (ironis, mengingat misinya), mulai bersin tak terkendali, matanya berair, dan keseimbangannya goyah. Ia tersandung kabel mesin tik, jatuh menimpa tumpukan kertas struk belanjaan, dan akhirnya berhasil dilumpuhkan bukan oleh peluru atau pukulan, melainkan oleh kombinasi serangan origami presisi dan bombardir keripik maha pedas. Mesin tik itu berderak puas.
+
+## Epilog Keripik dan Origami Mata-Mata
+
+Agen rahasia yang malang itu kemudian dijemput oleh pihak berwenang yang tampak sama bingungnya dengan kami semua, terutama setelah mendengar penjelasan tentang kode telenovela dan senjata keripik. Buku "Bahasa Inggris Praktis Untuk Situasi Tak Terduga dan Sedikit Dramatis" akhirnya ditarik dari peredaran, bukan karena konten linguistiknya yang dipertanyakan, tapi atas rekomendasi badan keamanan pangan nasional yang menyatakan tingkat kepedasannya (jika resep di pinggirnya diikuti) "berpotensi mengganggu stabilitas pencernaan regional".
+
+Namun, akhir cerita ini tidaklah suram. Bu Retno, berkat publisitas tak sengaja dari insiden mata-mata dan keunikan kode resepnya, dihubungi oleh produser "Corazón Roto de Paprika". Mereka menawarinya kontrak untuk menulis episode spesial berdasarkan resep keripiknya, sebuah crossover kuliner-drama yang belum pernah terjadi sebelumnya. Pak Mulyono kembali ke dunianya yang damai, kini melipat origami berbentuk agen rahasia yang sedang bersin, sesekali mesin tik tuanya masih mendesah pelan jika mendengar kata "paprika".
+
+Dan saya, sang narator? Saya masih di sini, kadang masih membantu Bu Retno mencatat resep (kali ini di buku resep sungguhan), dan sesekali merindukan era ketika "mentega terbang" adalah kemungkinan linguistik yang nyata. Dunia, seperti yang sering dikatakan Pak Mulyono sambil melipat struk diskon supermarket menjadi bentuk tapir, mungkin memang belum siap untuk perpaduan unik antara linguistik DIY, drama telenovela, dan kepedasan yang mengguncang jiwa. Tapi setidaknya, kami sudah mencoba, dan itu jauh lebih menarik daripada sekadar bertanya, "What is your name?"
+
+---
+
+**Illustration:** "A chaotic scene in a cluttered living room. An elderly man with glasses (Pak Mulyono) is seriously folding origami from grocery receipts, surrounded by malfunctioning old typewriters emitting puffs of smoke. Next to him, an energetic middle-aged woman (Bu Retno) excitedly gestures while holding a cracked smartphone displaying nonsensical translations and a bowl of fiery red cassava chips. On the wall behind them are absurd, hand-drawn illustrations: cats and dogs parachuting from clouds, an X-ray of a broken leg labeled 'Break a Leg!', and a stick figure asking 'Do you know where the amnesia inheritance lawyer is?'. The overall mood is one of earnest absurdity and DIY enthusiasm gone wild. Style: quirky, slightly cartoonish, reminiscent of humorous book illustrations."

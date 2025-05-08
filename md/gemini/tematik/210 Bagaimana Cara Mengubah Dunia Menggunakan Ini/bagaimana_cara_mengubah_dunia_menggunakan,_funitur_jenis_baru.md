@@ -1,0 +1,77 @@
+# Revolusi Ruang Tamu Mengguncang Semesta Lokal
+
+Pak Bronto Saurus, seorang pensiunan ahli perkakas rumah tangga yang reputasinya di Kampung Konstelasi Ketupat lebih banyak dibangun di atas kegagalan spektakuler daripada keberhasilan gemilang, sedang merenung di depan mahakarya terbarunya. Ini bukan sembarang perabot. Ini adalah Sofa Empati Sinkronik Mark VII, sebuah nama yang terdengar jauh lebih canggih daripada wujudnya yang menyerupai gabungan kikuk antara bangku taman era kolonial dan kursi pijat futuristik yang kehabisan baterai. Kampung Konstelasi Ketupat sendiri adalah tempat di mana hal-hal aneh dianggap sebagai bumbu penyedap kehidupan sehari-hari, seperti awan berbentuk capcay atau festival layang-layang di mana layangan pemenang tahun lalu adalah replika kuitansi pajak bumi dan bangunan skala 1:1.
+
+## Bab I: Kelahiran Sebuah Legenda (atau Sekadar Perabot Aneh)
+
+Semua bermula dari keluhan Bu Rumi, istri Pak Bronto, tentang ketidakmampuannya memahami mengapa Pak Bronto bersikeras menanam pohon pisang terbalik di halaman belakang. "Aku hanya ingin merasakan apa yang ada di kepalamu, Bronto!" seru Bu Rumi suatu sore, sambil menunjuk pohon pisang yang akarnya mencuat angkuh ke langit. Terinspirasi (atau mungkin lebih tepatnya, terpojok), Pak Bronto memutuskan untuk menciptakan solusi. Bukan solusi untuk pohon pisang terbalik itu, tentu saja—itu adalah sebuah pernyataan artistik—tetapi solusi untuk masalah kesalahpahaman universal.
+
+Maka, dimulailah proyek Sofa Empati Sinkronik. Prinsip kerjanya, menurut catatan Pak Bronto yang ditulis di balik kalender bekas bergambar bebek berenang di lautan saus tomat, cukup sederhana. Sofa ini dilengkapi dengan "Resonator Psiko-Akustik Berbasis Serabut Kelapa Pilihan" dan "Generator Medan Simpatetik Miniatur" yang ditenagai oleh tiga buah baterai ukuran D dan harapan. Teorinya, siapa pun yang duduk di sofa ini akan secara otomatis merasakan emosi dominan dari orang lain yang juga sedang duduk di sofa yang sama, secara real-time.
+
+Prototipe awal (Mark I hingga Mark VI) memiliki beberapa kendala. Mark I hanya membuat penggunanya merasakan keinginan kuat untuk makan kerupuk udang. Mark II secara acak menukar rasa gatal di kaki kiri satu pengguna dengan sensasi ingin bersin pengguna lain. Mark III, secara misterius, hanya berfungsi jika penggunanya memakai topi berbentuk nanas. Mark IV meledak dengan kepulan asap beraroma pandan. Mark V dan VI hilang secara misterius, kemungkinan besar digunakan sebagai tempat berteduh oleh koloni semut rangrang yang ambisius.
+
+Namun Mark VII, dengan lapisan beludru berwarna ungu terong dan sandaran tangan yang terbuat dari gagang sapu ijuk daur ulang, tampak menjanjikan. Uji coba pertama melibatkan Kakatua Kuantum, burung beo peliharaan Pak Bronto yang terkenal mampu menirukan suara-suara kompleks seperti deru mesin cuci rusak atau dialog filsuf Yunani kuno yang salah kutip. Pak Bronto duduk di satu ujung, Kakatua Kuantum bertengger di ujung lain. Setelah beberapa saat hening yang menegangkan, Pak Bronto tiba-tiba merasakan dorongan kuat untuk mematuk biji bunga matahari dan membersihkan bulu-bulunya dengan paruh. Sementara itu, Kakatua Kuantum mulai menggumamkan keluh kesah tentang tagihan listrik yang membengkak dan betapa sulitnya mencari remot TV yang hilang. "Eureka!" seru Pak Bronto, sambil tanpa sadar mencoba memiringkan kepalanya 180 derajat. "Atau... kukuruyuk?" balas Kakatua Kuantum, terdengar bingung.
+
+## Bab II: Uji Coba Lapangan dan Insiden Keripik Kentang
+
+Kabar tentang sofa aneh Pak Bronto menyebar secepat gosip tentang Pak Lurah yang diduga menggunakan pelet agar ayam jagonya selalu menang lomba kokok. Warga Kampung Konstelasi Ketupat, yang selalu haus akan hal baru (terutama yang berpotensi menjadi bahan tertawaan), berbondong-bondong ingin mencoba.
+
+Uji coba pertama melibatkan dua tetangga, Pak Bejo dan Mang Udin, yang sudah bertahun-tahun berseteru gara-gara batas tanah yang digeser oleh seekor kambing yang sedang melamun. Mereka didudukkan di Sofa Empati Sinkronik Mark VII. Awalnya mereka saling melotot. Lalu, perlahan, ekspresi mereka berubah. Pak Bejo mulai merasakan kejengkelan Mang Udin karena ayamnya selalu bertelur di pekarangan Pak Bejo. Mang Udin mulai merasakan frustrasi Pak Bejo karena kambingnya (kambing yang sama yang menggeser batas tanah) gemar mengunyah jemuran Pak Bejo.
+
+Lima menit kemudian, keduanya menangis tersedu-sedu, saling berpelukan, dan berjanji akan membangun pagar bersama yang kokoh, mungkin dilengkapi dengan menara pengawas mini untuk mengawasi kambing dan ayam mereka. Sukses? Mungkin. Tapi kemudian mereka berdua tiba-tiba merasakan keinginan kuat yang sama untuk makan keripik kentang rasa barbekyu. Keinginan itu begitu kuat hingga mereka meninggalkan sofa, berlari ke warung terdekat, dan berakhir dengan perdebatan sengit tentang siapa yang berhak mendapatkan bungkus terakhir. Sofa itu menyinkronkan emosi, tapi rupanya tidak menyinkronkan solusi logistik untuk keinginan bersama.
+
+Insiden lain terjadi saat rapat RT membahas iuran keamanan. Pak RT yang bijaksana memutuskan menggunakan sofa itu untuk menumbuhkan rasa kebersamaan. Semua pengurus RT duduk berdempetan. Awalnya suasana khidmat. Lalu, bendahara RT, Bu Siti, yang diam-diam merasa sangat lapar karena belum makan siang, mulai memikirkan soto ayam panas dengan perasan jeruk nipis. Seketika, seluruh pengurus RT merasakan keroncongan hebat yang sama. Rapat dibubarkan lebih awal karena semua orang serentak memutuskan untuk menyerbu warung soto Mak Ijah. Iuran keamanan terlupakan, digantikan oleh perdebatan sengit tentang apakah soto lebih enak pakai koya atau tidak.
+
+Pak Bronto mulai menyadari bahwa ciptaannya ini memiliki potensi yang... rumit. Ia menambahkan catatan kaki di manual sofa (yang ditulis di lembaran daun pisang kering): "Peringatan: Dapat menyebabkan keinginan kolektif tak terduga terhadap makanan ringan atau hidangan berkuah. Gunakan dengan perut kenyang."
+
+## Bab III: Ambisi Global dari Kampung Konstelasi Ketupat
+
+Meskipun ada beberapa efek samping yang menggelikan, potensi sofa itu tak terbantahkan. Pak Bronto, didorong oleh optimisme yang kadang berbatasan dengan delusi, mulai bermimpi lebih besar. Bagaimana jika sofa ini bisa mendamaikan bukan hanya tetangga yang bertengkar atau pengurus RT yang lapar, tapi juga... dunia?
+
+Ide ini disambut dengan skeptis oleh Bu Rumi. "Bronto, sofa itu bahkan tidak bisa membuatmu ingat di mana menaruh kunci motor. Bagaimana bisa mendamaikan negara-negara?"
+
+"Justru itu, Rumi!" balas Pak Bronto bersemangat. "Masalah dunia itu kan karena orang tidak saling memahami. Dengan sofa ini, pemimpin A bisa merasakan kekhawatiran pemimpin B tentang harga bawang global! Diplomat C bisa merasakan keinginan tulus diplomat D untuk pulang cepat karena serial drama Korea favoritnya akan tayang!"
+
+Pak Bronto mulai menyusun proposal ambisius yang ia ketik menggunakan mesin tik tua warisan kakeknya (yang tombol 'E' nya sering macet dan harus diganti dengan kombinasi 'I' dan 'A'). Proposal itu ditujukan kepada... yah, ia belum yakin kepada siapa. Mungkin PBB? Atau organisasi pecinta perabot unik sedunia?
+
+Sementara itu, ia melakukan modifikasi kecil pada sofa. Ia menambahkan fitur "Peredam Keinginan Kuliner" (yang ternyata hanyalah tempat menaruh toples biskuit) dan "Filter Sensasi Minor" (yang secara teknis adalah bantal tambahan dengan motif batik mega mendung). Ia juga mengganti nama Kakatua Kuantum menjadi "Profesor Kaka" dalam proposalnya, agar terdengar lebih ilmiah saat disebut sebagai asisten riset.
+
+Percobaan skala besar pertama dilakukan saat festival layang-layang tahunan Kampung Konstelasi Ketupat. Pak Bronto meletakkan Sofa Empati Sinkronik Mark VII di tengah alun-alun, berharap para peserta lomba yang biasanya saling sikut (secara harfiah dan kiasan) bisa merasakan semangat sportivitas bersama.
+
+Hasilnya... beragam. Di satu sisi, tingkat persaingan memang menurun drastis. Para peserta yang duduk di sofa atau bahkan hanya berdiri di dekatnya mulai merasakan kekaguman tulus pada layang-layang lawan. Ada momen indah ketika dua rival abadi, Mas Joko Kewer dan Bang Tigor Sang Penakluk Angin, terlihat saling memuji desain layang-layang naga milik lawan, bahkan bertukar tips tentang perekat terbaik untuk rangka bambu.
+
+Di sisi lain, festival menjadi sangat membosankan. Tidak ada lagi teriakan sengit, tidak ada manuver layangan agresif, tidak ada drama benang putus yang disengaja. Semua orang hanya berdiri tersenyum simpul, merasakan kedamaian kolektif dan sedikit rasa pegal karena terlalu lama mendongak. Puncaknya adalah ketika semua orang yang terkena medan empati sofa secara bersamaan merasakan keinginan untuk... tidur siang. Alun-alun yang tadinya ramai mendadak hening, dipenuhi dengkuran lembut dari para peserta, juri, dan penonton yang tertidur pulas di bawah terik matahari. Layang-layang melayang tanpa arah di langit, seolah ikut merasakan kantuk massal.
+
+Pak Bronto mencatat: "Catatan Tambahan: Medan empati dapat menginduksi rasa kantuk jika emosi dominan adalah kebosanan atau kelelahan kolektif. Pertimbangkan penambahan fitur pemutar musik dangdut koplo untuk menjaga tingkat energi."
+
+## Bab IV: Eskalasi Tak Terduga dan Intervensi Profesor Kaka
+
+Berita tentang "Sofa Ajaib Pembawa Kantuk Massal" dari Kampung Konstelasi Ketupat entah bagaimana sampai ke telinga pihak-pihak di luar kampung. Seorang pejabat dari departemen (yang namanya terlalu panjang dan birokratis untuk diingat, mari kita sebut saja Departemen Urusan Hal-Hal Aneh Tapi Berpotensi Berguna) datang berkunjung. Namanya Pak Gandrung Wibawa, seorang pria berkumis tebal yang selalu membawa tas koper berisi formulir rangkap tujuh untuk setiap kemungkinan.
+
+Pak Gandrung skeptis, tapi juga penasaran. Ia melihat potensi sofa ini untuk... yah, ia belum tahu untuk apa, tapi pasti ada formulir yang cocok untuk itu. Ia meminta demonstrasi. Pak Bronto, dengan bangga, mendudukkan Pak Gandrung bersama Pak Lurah dan beberapa tokoh masyarakat di sofa tersebut.
+
+Awalnya berjalan lancar. Pak Gandrung merasakan kepusingan Pak Lurah memikirkan proposal perbaikan jembatan bambu. Pak Lurah merasakan kebingungan Pak Gandrung memahami cara kerja sofa. Lalu, Bu Rumi masuk membawa teh hangat dan sepiring pisang goreng. Tanpa sengaja, ia menyenggol tombol "Amplifikasi Medan Empati" yang baru dipasang Pak Bronto (dan belum diberi label).
+
+Apa yang terjadi selanjutnya sulit dijelaskan dengan logika linear. Medan empati sofa tidak lagi terbatas pada orang yang duduk di atasnya. Medan itu meluas, menyelimuti seluruh ruang tamu, lalu merambat keluar jendela, menyebar ke seluruh Kampung Konstelasi Ketupat. Dalam hitungan detik, setiap warga kampung mulai merasakan emosi kolektif yang campur aduk. Rasa lapar Bu Siti yang belum hilang, kekhawatiran Pak Lurah tentang jembatan, kebingungan Pak Gandrung, optimisme Pak Bronto, kejengkelan Mang Udin pada kambingnya, rasa kantuk sisa festival layang-layang, bahkan rasa ingin tahu seekor kucing kampung yang sedang mengamati cicak di dinding.
+
+Semua emosi ini berputar, menyatu, dan membesar menjadi sebuah gelombang psiko-emosional yang membingungkan. Orang-orang di pasar berhenti tawar-menawar, tiba-tiba merasakan keinginan kolektif untuk merapikan tumpukan cabai berdasarkan gradasi warna. Anak-anak yang sedang bermain kelereng mendadak merasakan kecemasan tentang perubahan iklim global (yang mungkin berasal dari Pak Gandrung yang baru membaca berita pagi). Kambing milik Mang Udin berhenti mengunyah jemuran, tampak merenungkan makna kehidupannya sebagai seekor kambing.
+
+Situasi mulai kacau ketika medan empati terus meluas, mencapai kota sebelah, lalu provinsi, lalu... Pak Bronto panik. Ia mencoba mematikan sofa, tapi tombol on/off-nya macet (mungkin karena tersiram teh hangat Bu Rumi). Dunia, atau setidaknya sebagian besar Pulau Jawa, berada di ambang kekacauan emosional massal. Orang-orang merasakan ribuan emosi asing secara bersamaan: keinginan makan pecel lele dari Lamongan bercampur dengan kekesalan karena macet di Jakarta, kegembiraan karena tim sepak bola lokal menang di Surabaya, dan kecemasan samar tentang ujian matematika dari seorang pelajar di Bandung.
+
+Di tengah kepanikan itu, Profesor Kaka (alias Kakatua Kuantum), yang sedari tadi hanya mengamati dari sangkarnya, tiba-tiba terbang ke arah sofa. Dengan ketepatan yang mengejutkan, ia menggunakan paruhnya untuk mematuk urutan tombol yang benar pada panel kontrol darurat yang dipasang Pak Bronto di bagian bawah sofa (dan dilupakan keberadaannya). Urutan tombol itu adalah kode yang pernah secara tak sengaja diajarkan Pak Bronto saat sedang menjelaskan konstanta Planck kepada si burung beo (jangan tanya mengapa).
+
+Klik! Medan empati menyusut drastis, kembali terbatas hanya pada sofa itu sendiri. Hening sejenak. Lalu, warga Kampung Konstelasi Ketupat (dan mungkin separuh Pulau Jawa) menghela napas lega secara kolektif, merasa sedikit pusing dan sangat bingung mengapa mereka tiba-tiba ingin sekali mencoba resep rendang dari Padang sambil merajut syal untuk musim dingin di Eropa.
+
+## Bab V: Kesimpulan Sementara dan Masa Depan Perabotan Empatik
+
+Pak Gandrung Wibawa, setelah pulih dari pengalaman merasakan emosi 10 juta orang secara bersamaan (yang sebagian besar ternyata adalah keinginan untuk libur panjang), memutuskan bahwa Sofa Empati Sinkronik Mark VII terlalu... tidak stabil untuk penggunaan skala besar. Ia mengisi formulir "Penemuan Aneh Dengan Potensi Bencana Skala Menengah" (rangkap tujuh, tentu saja) dan menyarankan agar sofa itu disimpan di tempat aman.
+
+Pak Bronto sedikit kecewa, tapi juga lega. Mengubah dunia ternyata jauh lebih rumit dan berantakan daripada yang ia bayangkan. Ia memutuskan untuk fokus pada proyek yang lebih kecil dan tidak terlalu berisiko mengganggu keseimbangan emosional regional, seperti Sikat Gigi Yang Bisa Bernyanyi Lagu Kebangsaan atau Panci Anti Gosong Yang Memberi Saran Kehidupan.
+
+Sofa Empati Sinkronik Mark VII kini tersimpan di gudang belakang rumah Pak Bronto, di sebelah prototipe Mark IV yang hangus dan tumpukan kalender bekas. Kadang-kadang, Pak Bronto dan Bu Rumi duduk di sana berdua, merasakan kejengkelan satu sama lain tentang hal-hal kecil, lalu tertawa bersama. Profesor Kaka kadang ikut bertengger, menggumamkan rumus fisika atau keluhan tentang kualitas biji bunga matahari saat ini.
+
+Dunia mungkin belum berubah secara drastis oleh sebuah sofa. Tapi di Kampung Konstelasi Ketupat, setidaknya ada pemahaman baru: bahwa merasakan apa yang dirasakan orang lain itu bisa sangat membingungkan, kadang membuat lapar, kadang membuat ngantuk, tapi mungkin, hanya mungkin, itu adalah langkah pertama untuk memahami mengapa seseorang menanam pohon pisang terbalik di halaman belakang. Dan terkadang, pemahaman kecil itulah yang paling berarti. Meskipun sebuah tombol pemutar musik dangdut koplo mungkin tetap akan berguna.
+
+---
+
+**Illustration:** "An absurdly designed sofa, plush purple velvet clashing with recycled broom handles for armrests, sits in the middle of a chaotic Indonesian village square during a kite festival. People around it are frozen mid-action: kite flyers suddenly hugging rivals, vendors falling asleep beside their carts, officials looking utterly bewildered, all bathed in a faint, shimmering purple aura emanating from the sofa. A single, intelligent-looking parrot with glasses perched on its beak is expertly pecking at a hidden control panel on the sofa's base."

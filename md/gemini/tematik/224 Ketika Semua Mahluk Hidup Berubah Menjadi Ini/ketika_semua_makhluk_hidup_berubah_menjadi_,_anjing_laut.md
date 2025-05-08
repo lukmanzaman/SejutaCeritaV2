@@ -1,0 +1,119 @@
+# Revolusi Sirip yang Agak Basah
+
+## Selasa Licin yang Tak Terduga
+
+Selasa pagi dimulai seperti selasa pagi lainnya di kota metropolis Pangkalan Susu Tiga, yang ironisnya tidak terkenal karena susu ataupun pangkalannya, melainkan karena tingkat kelembapannya yang selalu membuat perangko menempel pada apa saja kecuali amplop. Warga memulai rutinitas mereka: menyeduh kopi yang rasanya agak terlalu mirip air laut encer akhir-akhir ini, mengumpat pada kemacetan yang belum terjadi tapi sudah dirasakan kehadirannya secara preventif, dan, yang paling penting, menuangkan semangkuk besar sereal sarapan favorit bangsa: Krunchy Krill.
+
+Krunchy Krill, produk andalan dari korporasi misterius bernama Mamalia Munchies Inc., telah menaklukkan meja makan di seluruh negeri. Dengan maskot seekor krill antropomorfik yang mengenakan topi bowler dan membawa tas kerja (sebuah citra yang membingungkan secara biologis maupun sosial), sereal ini menjanjikan "Sensasi Lautan dalam Setiap Gigitan!". Kebanyakan orang menganggapnya sekadar slogan pemasaran yang cerdik, mengabaikan rasa asin yang samar dan tekstur yang kadang terasa... licin.
+
+Profesor Agam Saptono, seorang ahli biologi kelautan yang karirnya agak mandek setelah insiden presentasi di mana ia secara tidak sengaja membuktikan bahwa lumba-lumba kemungkinan besar menertawakan gaya rambutnya, sedang menikmati Krunchy Krill-nya sambil membaca jurnal ilmiah tentang pola kawin siput laut yang membosankan. Tiba-tiba, ia merasakan sensasi gatal yang aneh di seluruh tubuhnya. Bukan gatal biasa karena lupa mencuci handuk, tapi gatal yang dalam, menggelitik, seolah-olah kulitnya memutuskan untuk menegosiasikan ulang kontrak keberadaannya. Ia melirik tangannya, yang tampak... lebih bulat? Dan sedikit... bersirip? "Aneh," gumamnya, "Mungkin alergi gluten laut?"
+
+Di apartemen penthouse-nya yang menghadap pemandangan indah pabrik pengalengan sarden, Brenda Mutiara, influencer gaya hidup yang mottonya adalah "Tetap Berkilau Bahkan Saat Mendung (atau Sedang Difoto Paparazzi)", sedang melakukan pose yoga matahari pagi. Tiba-tiba, pose 'Anjing Menghadap ke Bawah' terasa sangat, sangat alami. Terlalu alami. Ia merasakan dorongan kuat untuk menggonggong, bukan gonggongan pudel mungilnya, Coco Chanel (yang juga mulai menggeliat aneh di karpet Persia), melainkan gonggongan yang dalam, bergema, dan basah. Ketika ia mencoba melihat bayangannya di jendela kaca besar, yang balas menatapnya bukanlah ikon mode yang ia kenal, melainkan makhluk bulat, berkumis, dengan mata besar dan ekspresi bingung yang sama sekali tidak fotogenik. Jeritannya tertahan menjadi serangkaian gonggongan panik.
+
+Sementara itu, di Perumahan Griya Tentram Sejahtera Sentosa (yang ironisnya sering dilanda banjir dan perselisihan antarwarga soal batas jemuran), Pak RT Gembul sedang memimpin senam pagi lansia. Ia adalah pria yang percaya pada ketertiban, jadwal, dan formulir yang diisi rangkap tiga. Ketika ia mengangkat tangannya untuk aba-aba "gerakan pendinginan", tangannya terasa berat dan kikuk, seolah terbungkus sarung tangan oven basah. Ia melihat ke bawah dan mendapati kakinya telah menyatu menjadi ekor yang kuat. Para lansia di sekitarnya juga mengalami metamorfosis serupa, gerakan senam mereka berubah menjadi goyangan kikuk dan serudukan kepala yang tidak disengaja. Alih-alih keluhan tentang sakit pinggang, udara dipenuhi gonggongan kebingungan massal.
+
+Di seluruh Pangkalan Susu Tiga, dan mungkin di tempat lain (berita belum sempat menyebar, karena para jurnalis juga sibuk berubah menjadi anjing laut), fenomena serupa terjadi. Sopir bus mendapati setirnya terlalu sulit digenggam dengan sirip. Pegawai kantor menatap keyboard mereka dengan putus asa. Kucing jalanan bernama Komet, yang sedang asyik mengintai tempat sampah restoran, tiba-tiba merasakan kegembiraan luar biasa saat tubuhnya menjadi lebih ramping, lebih hidrodinamik, sempurna untuk menyelam... mungkin ke dalam tempat sampah itu sendiri.
+
+Dalam beberapa jam, kota itu berubah. Suara klakson digantikan oleh gonggongan serempak. Jalanan mulai tergenang entah dari mana—mungkin efek kolektif dari ribuan makhluk yang kini lebih menyukai lingkungan lembap. Pangkalan Susu Tiga telah memasuki era baru: Era Keanjingan Lautan. Dan tidak ada yang punya formulir untuk ini.
+
+## Perjuangan Adaptasi di Dunia yang Basah
+
+Kehidupan pasca-transformasi, atau yang oleh Profesor Agam disebut sebagai "Insiden Metamorfosis Pinnipedia Spontan Skala Besar" (singkatan IMPSSB, yang terlalu sulit diucapkan dengan moncong anjing laut), adalah sebuah tantangan logistik dan eksistensial.
+
+Profesor Agam, dengan jiwa ilmiahnya yang kini terperangkap dalam tubuh yang lebih cocok untuk menyeimbangkan bola di hidung daripada memegang pipet, mencoba melanjutkan penelitiannya. Ia mendirikan 'laboratorium' darurat di bak mandi apartemennya yang kini selalu penuh air. Usahanya untuk mencatat pengamatan terbukti sia-sia. Siripnya hanya bisa menorehkan goresan basah tak berarti di buku catatannya yang tahan air (satu-satunya benda yang ia syukuri dari konferensi oseanografi terakhir).
+
+"Ini tidak bisa diterima!" gonggongnya pada bayangannya di air keruh bak mandi. "Bagaimana saya bisa mempublikasikan temuan jika saya bahkan tidak bisa menulis judul? 'Studi Komparatif Adaptasi Vokal Pasca-IMPSSB pada Homo Sapien Pinnipedus versus Felis Catus Pinnipedus'? Kedengarannya brilian, tapi siapa yang akan mengetiknya?"
+
+Ia mencoba mengembangkan teori. Mungkinkah ini terkait dengan medan magnet bumi? Fase bulan? Atau mungkin, hanya mungkin, ini ada hubungannya dengan obsesi nasional terhadap Krunchy Krill? Ia mengingat rasa asin yang aneh itu. Ia juga ingat pernah membaca artikel daring yang dengan cepat ia abaikan sebagai 'hoaks konspirasi' tentang Mamalia Munchies Inc. yang didanai oleh kelompok rahasia penyembah Poseidon. "Ah, tidak mungkin," gonggongnya pada dirinya sendiri, mencoba menepis pikiran itu. "Itu terlalu... sederhana."
+
+Di ujung lain spektrum adaptasi, Brenda Mutiara menghadapi krisis identitas yang jauh lebih berkilauan. Bagaimana mempertahankan status sebagai ikon gaya ketika pakaian terbaikmu adalah kulitmu sendiri yang licin? "Tren baru adalah... minimalisme basah?" ia mencoba meyakinkan para pengikutnya melalui serangkaian gonggongan antusias yang direkam di ponselnya yang kini dibungkus plastik kedap air dan dioperasikan dengan susah payah menggunakan hidungnya.
+
+Ia menemukan pelampung flamingo bocor yang hanyut dan mendeklarasikannya sebagai "syal avant-garde". Tutup botol plastik berwarna-warni menjadi "bros statement". Puncaknya adalah ketika ia mencoba memakai topi pantai lebar di kepalanya yang bulat, yang terus-menerus melorot menutupi matanya, membuatnya menabrak tiang lampu (yang juga basah). "Ini derita demi fashion!" gonggongnya dramatis, meskipun tidak ada yang mengerti kecuali mungkin Coco Chanel (anjing laut mungil yang dulunya pudel) yang menggonggong simpatik di sebelahnya.
+
+Pak RT Gembul, di sisi lain, melihat kekacauan ini sebagai tantangan organisasional. Dengan siripnya, ia mencoba menyusun "Peraturan Lingkungan Anjing Laut Griya Tentram Sejahtera Sentosa". Bab pertama: "Dilarang Menggonggong Setelah Pukul Sepuluh Malam (Kecuali Ada Ikan Tuna Segar)". Bab kedua: "Penggunaan Seluncuran Lumpur Umum Harus Bergantian". Bab ketiga: "Wajib Menyerahkan Fotokopi Sirip Depan Kiri untuk Pendataan Warga".
+
+Mengadakan rapat warga adalah mimpi buruk logistik. Balai desa yang tergenang menjadi arena kekacauan. Agenda rapat ("Pembahasan Distribusi Bantuan Ikan Sarden Kalengan Secara Adil dan Merata") dengan cepat dilupakan saat seekor anjing laut (mantan pengacara perceraian) mencoba mencuri jatah sarden anjing laut lain (mantan guru TK). Pak RT Gembul mencoba menengahi dengan meniup peluit (yang kini tersangkut di kumisnya), tetapi hanya menghasilkan suara gelembung menyedihkan. "Ketertiban! Kita butuh ketertiban!" gonggongnya frustrasi, suaranya tenggelam dalam riuh rendah gonggongan lainnya.
+
+Sementara para mantan manusia berjuang, Komet, mantan kucing, justru menemukan nirwana barunya. Dunia adalah kolam renang raksasa yang penuh petualangan. Ia melesat lincah di antara kaki-kaki (atau sirip-sirip) anjing laut yang lebih besar, mencuri ikan kering dari 'dapur' darurat tetangga, dan bermain kejar-kejaran dengan anjing laut lain yang dulunya adalah anjing penjaga galak di kompleks sebelah. Baginya, IMPSSB bukanlah bencana, melainkan upgrade besar-besaran. Ia bahkan tidak merindukan belaian atau makanan kaleng rasa tuna palsu. Rasa tuna asli jauh lebih enak, terutama jika didapat dengan sedikit usaha pencurian yang gesit.
+
+Dunia baru ini memiliki aturan dan ritme sendiri. Supermarket menjadi zona penjarahan akuatik, terutama di lorong makanan laut. Pasar gelap sarden dan makarel bermunculan di sudut-sudut jalan yang tergenang. Pemerintah, yang para pejabatnya juga kini bersirip dan lebih tertarik pada kondisi kolam kantor daripada kebijakan publik, membentuk "Komite Penanggulangan Transformasi Fauna Tak Terduga" (KPTFTT). Rapat perdana KPTFTT ditunda tanpa batas waktu karena ketua komite tidak sengaja menelan notulen rapat (yang terbuat dari rumput laut yang dapat dimakan, sebuah inovasi birokrasi yang gagal).
+
+## Gonggongan Kebenaran di Dasar Kotak Sereal
+
+Hari-hari berubah menjadi minggu-minggu yang basah dan licin. Kehidupan sebagai anjing laut, meskipun awalnya mengejutkan, mulai menjadi semacam normalitas yang aneh. Warga Pangkalan Susu Tiga belajar berkomunikasi melalui berbagai nada gonggongan, mengembangkan sistem barter berbasis ikan, dan menemukan kegembiraan sederhana dalam berjemur di atas mobil-mobil yang setengah terendam. Namun, di benak beberapa anjing laut yang lebih analitis (atau sekadar lebih penasaran), pertanyaan 'mengapa' terus bergema seperti sonar yang hilang.
+
+Profesor Agam Saptono, setelah gagal total dalam upayanya membuat jurnal ilmiah bergambar menggunakan lumpur dan siripnya, mulai mengalihkan perhatiannya dari teori-teori besar ke detail-detail kecil yang mengganggu. Kenapa semua orang begitu tergila-gila dengan Krunchy Krill sebelum transformasi? Itu hanyalah sereal, bukan? Tapi ia ingat bagaimana antrean mengular di supermarket setiap kali ada diskon Krunchy Krill edisi terbatas (seperti rasa "Sensasi Gurita Bakar" atau "Kejutan Landak Laut"). Ia juga tidak bisa mengabaikan rasa asin yang aneh pada air keran yang semakin terasa seperti air laut daur ulang.
+
+Suatu sore, saat sedang 'berburu' makanan di tumpukan sampah yang hanyut di dekat apartemennya (sebuah aktivitas yang akan membuatnya ngeri beberapa minggu lalu, tapi kini terasa seperti tugas rumah tangga biasa), ia menemukan sebuah kotak Krunchy Krill kosong yang mengapung dengan menyedihkan. Dengan susah payah, ia menyeretnya ke 'laboratorium' bak mandinya dan memeriksa daftar bahan-bahannya menggunakan kaca pembesar yang ia selamatkan dari kantor lamanya (diikat ke kepalanya dengan tali rumput laut, ciptaan Brenda). Di antara bahan-bahan biasa seperti "serpihan gandum utuh", "pemanis buatan rasa alga", dan "pewarna karamel kelas IV", ada satu item yang menarik perhatiannya: "Ekstrak Plankton Laut Dalam Dipatenkan (Formula MM-7)". MM-7? Mamalia Munchies? Hatinya (yang kini berdetak lebih lambat, seperti seharusnya jantung anjing laut) mulai berdebar lebih kencang.
+
+Di belahan kota lain, Brenda Mutiara, dalam pencarian abadinya akan 'aksesori' unik, sedang mengaduk-aduk tumpukan kertas basah yang terdampar di lobi gedung apartemen mewahnya. Di antara tagihan kartu kredit yang luntur dan undangan pesta yang sudah tidak relevan, ia menemukan selembar pamflet promosi Krunchy Krill yang setengah sobek. Warnanya cerah, menampilkan maskot krill bertopi bowler yang tersenyum lebar. Di bawahnya, dalam huruf besar yang ceria, tertulis slogan: **"KRUNCHY KRILL: Rasakan Sensasi Lautan Setiap Pagi... Secara Permanen!"** Brenda mengerjap. Permanen? Ia selalu melewatkan bagian itu, terlalu fokus pada gambar krill yang menurutnya 'agak chic'. Mungkin 'permanen' itu bukan sekadar kiasan pemasaran?
+
+Pak RT Gembul, dalam upayanya yang tak kenal lelah untuk memulihkan ketertiban, sedang mencoba memperbaiki pipa utama di kompleks perumahannya yang bocor parah, dibantu oleh seekor anjing laut gempal yang dulunya adalah tukang ledeng paling terpercaya di lingkungan itu (meskipun kini alat kerjanya terbatas pada gigi dan sirip). Saat mereka berdua bergulat dengan sambungan pipa yang berkarat, air menyembur ke wajah Pak RT. Rasanya tidak salah lagi: asin. Sangat asin. "Hei, Jumadi," gonggongnya pada mantan tukang ledeng itu, "Apa kau tidak merasa air ini lebih mirip kuah ikan pindang daripada air minum?" Jumadi (yang kini hanya bisa menggonggong setuju) mengangguk-angguk vigorously, menyebabkan kumisnya bergetar.
+
+Secara terpisah, sebuah ingatan samar muncul di benak seekor anjing laut kurus yang dulunya adalah loper koran. Ia ingat, beberapa hari sebelum Selasa Licin itu, saat mengantar koran subuh, ia melihat sebuah truk besar berwarna cerah dengan logo Mamalia Munchies Inc. parkir secara mencurigakan di dekat menara air utama kota pada jam tiga pagi. Saat itu ia hanya berpikir mungkin sopirnya sedang mencari toilet umum, tapi sekarang... ingatan itu terasa signifikan.
+
+Potongan-potongan puzzle mulai menyatu, meskipun gambar yang terbentuk masih kabur dan berbau amis. Krunchy Krill. Mamalia Munchies Inc. Air keran asin. Plankton Laut Dalam Dipatenkan. Truk misterius di menara air. Slogan "Permanen". Semua petunjuk itu tersembunyi di depan mata, diabaikan dalam hiruk-pikuk kehidupan sehari-hari dan kemudian dalam kekacauan transformasi. Sesuatu yang sangat besar dan sangat aneh sedang terjadi, dan sepertinya itu semua berpusat pada perusahaan sereal dengan maskot krustasea yang terlalu modis.
+
+## Audiensi dengan CEO Bersirip
+
+Dipersenjatai dengan penemuan kotak sereal, pamflet basah, dan kesaksian samar dari mantan loper koran (yang harus dibujuk dengan janji tiga ekor ikan kembung segar), Profesor Agam, Brenda Mutiara, dan Pak RT Gembul membentuk aliansi yang tidak mungkin. Tujuan mereka: mengkonfrontasi Mamalia Munchies Inc. dan menuntut penjelasan (dan mungkin, jika mungkin, pengembalian dana untuk semua sereal yang telah mereka beli). Komet, mencium bau petualangan (dan kemungkinan ikan gratis), memutuskan untuk ikut serta.
+
+Markas besar Mamalia Munchies Inc. adalah sebuah gedung pencakar langit megah di pusat kota, yang kini tampak seperti karang buatan raksasa yang menjulang dari genangan air. Lantai-lantai bawahnya terendam total, menciptakan lobi akuatik yang ironis. Perjalanan menuju gedung itu sendiri adalah sebuah epik komedi. Mereka harus menavigasi jalanan yang tergenang, menghindari pusaran air yang disebabkan oleh sistem drainase yang tersumbat, dan bernegosiasi dengan 'feri' darurat yang dioperasikan oleh anjing laut oportunistik (tarifnya: dua ikan teri per blok).
+
+Menyelinap masuk ternyata lebih mudah dari yang diperkirakan. Penjaga keamanan, seekor anjing laut besar yang dulunya mungkin seorang binaragawan, sedang tertidur pulas di meja resepsionis yang mengapung, sesekali mengeluarkan gelembung udara dalam tidurnya. Tim investigasi amatir itu meluncur diam-diam melewati penjaga, sirip mereka mendayung pelan di air setinggi pinggang anjing laut.
+
+Mereka mengikuti tanda arah darurat yang samar-samar terlihat menuju "Departemen Riset & Pengembangan Sensasi Lautan". Koridor-koridor gedung itu gelap dan lembap, hanya diterangi oleh cahaya aneh yang berasal dari laboratorium di ujung lorong. Di dalam laboratorium, pemandangan yang menyambut mereka sungguh absurd. Tangki-tangki kaca besar berisi plankton berwarna-warni yang berpendar lembut memenuhi ruangan. Diagram-diagram rumit yang digambar dengan spidol tahan air menutupi dinding, menampilkan rumus kimia aneh dan gambar-gambar anjing laut yang tersenyum bahagia. Di tengah ruangan, sebuah proyektor sedang menampilkan grafik penjualan Krunchy Krill yang meroket, meskipun tidak ada penonton.
+
+"Selamat datang, para pencari kebenaran!" sebuah suara menggonggong dari sudut ruangan yang gelap. Sesosok anjing laut berperawakan sedang, mengenakan dasi kupu-kupu yang basah kuyup, meluncur keluar dari balik tangki plankton terbesar. Ekspresinya tenang, hampir puas. "Saya Bintoro Mengkudu, CEO dan Pendiri Mamalia Munchies Inc. Saya sudah menduga akan ada tamu."
+
+Terjadi keheningan canggung, hanya dipecahkan oleh suara tetesan air dan gonggongan bertanya dari Pak RT Gembul, "Anda punya formulir keluhan resmi?"
+
+Bintoro Mengkudu terkekeh, suara gonggongan yang anehnya terdengar seperti tawa kering. "Formulir? Oh, tidak, tidak. Ini bukan keluhan, ini adalah... pencerahan!" Ia mengaktifkan proyektor dengan siripnya, menampilkan serangkaian slide presentasi yang membingungkan.
+
+"Lihatlah dunia sebelum ini!" gonggongnya, menunjuk gambar kemacetan lalu lintas dan orang-orang yang tampak stres di kantor. "Manusia terlalu rumit, terlalu cemas, terlalu... kering! Saya, melalui penelitian planktonik revolusioner saya, menemukan kunci kebahagiaan sejati: kesederhanaan akuatik! Ekstrak Plankton MM-7 dalam Krunchy Krill bukanlah racun, melainkan serum kebahagiaan! Sebuah katalis evolusi menuju eksistensi yang lebih damai, lebih basah, lebih... anjing laut!"
+
+Profesor Agam ternganga (sejauh moncong anjing laut bisa ternganga). "Ini gila! Anda tidak bisa seenaknya mengubah seluruh spesies hanya karena Anda pikir kami terlalu stres!"
+
+"Kenapa tidak?" balas Bintoro. "Lihatlah diri Anda sekarang! Apakah Anda merindukan tenggat waktu? Rapat anggaran? Tagihan kartu kredit? Atau apakah Anda lebih menikmati sensasi air dingin di kulit Anda, kelezatan ikan segar, kebebasan dari kerumitan fana?"
+
+"Saya rindu sepatu hak tinggi saya!" gonggong Brenda Mutiara. "Dan kemampuan untuk membuka toples selai tanpa bantuan!"
+
+"Saya rindu ketertiban!" seru Pak RT Gembul. "Dan formulir rangkap tiga!"
+
+Komet hanya memiringkan kepalanya, tampak lebih tertarik pada plankton bercahaya di dalam tangki.
+
+Debat sengit pun terjadi, sebagian besar terdiri dari gonggongan yang saling tumpang tindih. Profesor Agam mencoba menyajikan argumen ilmiah tentang integritas genetik, Brenda mengeluh tentang bencana fashion, dan Pak RT Gembul terus menanyakan prosedur banding resmi. Bintoro Mengkudu menangkis semua argumen dengan keyakinan seorang fanatik yang benar-benar percaya bahwa mengubah semua orang menjadi anjing laut adalah layanan publik.
+
+Di tengah kekacauan itu, mata Profesor Agam tertuju pada satu tangki kecil yang terselip di sudut, berbeda dari yang lain. Isinya cairan bening, bukan plankton bercahaya. Sebuah label tulisan tangan tertempel di atasnya: **"ANTIDOT MM-7X - Formula Eksperimental. JANGAN DIMINUM LANGSUNG. Efek Samping Tidak Diketahui (Kemungkinan Sangat Aneh)."**
+
+"Antidot!" gonggong Profesor Agam, menunjuk dengan siripnya.
+
+Ekspresi tenang Bintoro Mengkudu retak untuk pertama kalinya. Ia tampak panik, sepanik anjing laut bisa terlihat panik (yang melibatkan banyak getaran kumis dan mata melotot). "Itu... itu hanya untuk keadaan darurat! Belum teruji!"
+
+Terlambat. Kesadaran bahwa ada jalan kembali (meskipun tidak pasti) memicu perebutan yang kacau dan licin. Pak RT Gembul mencoba meraih tangki itu dengan wibawa, Brenda mencoba memikatnya dengan gonggongan genit, Profesor Agam mencoba menggunakan prinsip-prinsip fisika dasar untuk menjatuhkannya, sementara Komet hanya berputar-putar dengan gembira di tengah keributan. Bintoro mencoba melindungi penemuannya yang paling berbahaya. Dalam pergulatan kikuk itu, tangki antidot terlepas dari dudukannya, melayang sejenak di udara sebelum pecah berkeping-keping di lantai, isinya yang bening mengalir deras menuju saluran ventilasi air gedung.
+
+"Tidak!" gonggong Bintoro Mengkudu ngeri. "Kalian tidak tahu apa yang telah kalian lakukan!"
+
+## Era Baru Hibriditas Basah
+
+Antidot MM-7X, yang kini tercampur dalam sistem pasokan air Pangkalan Susu Tiga yang sudah meragukan, tidak bekerja seperti yang diharapkan (atau ditakutkan). Tidak ada perubahan instan kembali ke wujud manusia. Prosesnya lambat, sporadis, dan yang terpenting, sangat tidak dapat diprediksi.
+
+Beberapa minggu kemudian, kota itu menjadi pemandangan yang bahkan lebih surealis. Beberapa anjing laut memang mulai menunjukkan tanda-tanda 'de-transformasi', tetapi hasilnya jauh dari normal. Seorang mantan bankir mendapati dirinya memiliki kepala manusia di atas tubuh anjing laut. Seorang mantan guru balet kini memiliki kaki manusia yang kikuk di mana sirip belakangnya seharusnya berada, membuatnya terus-menerus tersandung di darat maupun di air. Mantan anjing penjaga galak di kompleks Pak RT Gembul tiba-tiba berubah menjadi manusia paruh baya yang bingung dan hanya bisa menggonggong.
+
+Profesor Agam Saptono sendiri mengalami transformasi parsial yang aneh: ia tetap menjadi anjing laut, tetapi kedua sirip depannya berubah menjadi tangan manusia yang cekatan. Ironisnya, ia akhirnya bisa memegang pena dan melanjutkan catatan lapangannya, meskipun subjek penelitiannya kini jauh lebih rumit. Ia mulai mendokumentasikan "Fenomena Hibridisasi Pasca-Antidot Acak" (FHPAA).
+
+Brenda Mutiara bernasib lebih baik, setidaknya dari sudut pandang hidrodinamika. Ia berubah menjadi lumba-lumba merah muda yang ramping. Meskipun kehilangan kesempatan memakai topi pantai, ia menemukan ceruk baru sebagai influencer gaya hidup akuatik, memberikan tips "Cara Melompat Indah dari Gelombang" dan "Perawatan Kulit Lumba-lumba Organik". Vlognya menjadi sangat populer di kalangan makhluk hibrida baru.
+
+Pak RT Gembul? Ia tidak kembali menjadi manusia. Sebaliknya, ia tumbuh lebih besar, lebih berwibawa, lengkap dengan kumis lebat dan dua gading kecil. Ia telah menjadi Walrus Ketua RT, sebuah posisi yang ia emban dengan gravitasi yang bahkan lebih besar dari sebelumnya. Rapat warganya kini jauh lebih tertib, mungkin karena tidak ada yang berani membantah walrus yang memegang palu sidang (yang terbuat dari tulang ikan paus).
+
+Komet tetap menjadi anjing laut kecil yang lincah dan bahagia, tampaknya kebal terhadap efek antidot. Ia masih mencuri ikan dan bermain di genangan air, tidak peduli dengan krisis identitas yang melanda banyak penduduk kota lainnya.
+
+Bintoro Mengkudu menghilang setelah insiden di laboratorium. Beberapa rumor mengatakan ia berubah menjadi plankton raksasa, yang lain mengatakan ia hanya berenang ke laut lepas untuk memulai peradaban anjing laut baru. Tidak ada yang tahu pasti.
+
+Dunia tidak kembali normal, juga tidak tetap menjadi dunia anjing laut. Ia telah memasuki era baru yang aneh, era hibriditas basah yang penuh ketidakpastian dan peluang komedi yang tak terbatas. Suatu hari, saat berbelanja di supermarket terapung yang baru dibuka, Profesor Agam (dengan tangannya yang baru) melihat sebuah produk baru di rak sereal, tepat di sebelah Krunchy Krill klasik. Kemasannya berkilauan, menampilkan gambar makhluk setengah manusia setengah gurita yang tersenyum. Namanya: **"Krunchy Krill 2.0: Pilih Transformasi Anda! (Hasil Dapat Bervariasi. Mamalia Munchies Inc. Tidak Bertanggung Jawab Atas Sirip Tambahan atau Keinginan Mendadak untuk Memakan Kerang)".**
+
+Profesor Agam hanya bisa menggelengkan kepalanya (yang masih merupakan kepala anjing laut) dan mulai membuat catatan baru di buku lapangannya. Siklus absurditas, tampaknya, akan terus berlanjut.
+
+---
+
+**Illustration:** "A chaotic town meeting scene inside a partially flooded community hall. Numerous seal-people and various human-animal hybrids (like a man with seal flippers, a walrus wearing an RT vest, a pink dolphin attempting to take a selfie with a waterproof phone) are arguing, barking, and splashing around. In the center, a walrus figure (Pak RT Gembul) tries to maintain order by banging a fish bone gavel on a floating table. Empty cans of sardines litter the water. Style: humorous, absurd, detailed cartoon."

@@ -1,0 +1,97 @@
+# Perubahan Total Gastronomi Kota Martapurba
+
+Pagi itu dimulai seperti pagi-pagi lainnya di kota Martapurba, sebuah pemukiman urban yang terjepit di antara pabrik kecap yang ambisius dan tempat pembuangan akhir ban bekas yang filosofis. Matahari, seperti biasa, tampak enggan menunaikan tugasnya, mengintip malu-malu dari balik awan berbentuk seperti tapir yang sedang mencoba bermain ukulele. Bagi Pak Parno, seorang pegawai rendahan di Dinas Tata Ruang dan Pertamanan Lanskap Vertikal (sebuah dinas yang keberadaannya sering dipertanyakan, bahkan oleh pegawainya sendiri), pagi itu seharusnya diisi dengan ritual sakral: dua lembar roti tawar gandum utuh yang dipanggang sempurna, diolesi selai kacang impor ilegal dari negara yang bahkan belum ditemukan di peta, ditemani secangkir kopi hitam pahit tanpa gula yang konon bisa membangunkan mumi Firaun dari tidur panjangnya.
+
+Namun, alam semesta, dalam kebijaksanaannya yang tak terduga dan seringkali menyebalkan, punya rencana lain. Ketika Pak Parno mengangkat penutup panggangan rotinya dengan antisipasi seorang arkeolog membuka sarkofagus, yang menyambutnya bukanlah roti panggang keemasan yang ia dambakan. Bukan. Yang ada di sana adalah dua lempeng bulat, agak berminyak, dengan taburan cokelat meses dan parutan keju yang tampak curiga mirip dengan yang dijual di warung seberang jalan. Itu adalah martabak manis mini.
+
+"Tidak mungkin," gumam Pak Parno, matanya membelalak ngeri seolah baru saja melihat seekor bekicot memenangkan lomba lari maraton. "Ini pasti... ini pasti halusinasi akibat kurang tidur. Atau efek samping dari membaca pamflet motivator kemarin malam."
+
+Ia mencubit lengannya keras. Sakit. Lalu ia mencubit martabak mini itu. Empuk dan sedikit lengket. Ia mengendusnya. Aroma manis mentega dan adonan matang menyeruak, aroma yang tidak salah lagi adalah aroma martabak. Dengan enggan, ia mencoba menggigit ujungnya. Rasanya... persis seperti martabak manis keju-cokelat. Tapi teksturnya aneh, ada remah-remah gandum utuh yang seharusnya milik roti panggangnya.
+
+"KONSPIRASI!" pekik Pak Parno tiba-tiba, membuat cicak di dinding terlonjak kaget dan jatuh ke dalam gelas kopinya. Ia menatap gelas itu dengan horor. Kopi hitam pahitnya yang legendaris kini berwarna cokelat keruh, dengan lapisan tipis minyak mengambang di permukaannya, dan mengeluarkan aroma samar... martabak telur?
+
+Ini bukan sekadar pagi yang buruk. Ini adalah awal dari sesuatu yang jauh, jauh lebih aneh. Ini adalah hari di mana Martapurba, tanpa peringatan atau persetujuan dalam bentuk formulir rangkap tiga bermeterai, mengalami Transformasi Gastronomi Total.
+
+## Kepanikan di Warung Bu Leni dan Teori Awal yang Liar
+
+Kabar menyebar lebih cepat dari gosip terbaru tentang perselingkuhan ketua RT dengan pot bunga kaktusnya. Telepon berdering tanpa henti. Grup WhatsApp RT/RW meledak dengan foto-foto sarapan yang berubah wujud. Sereal jagung menjadi butiran-butiran martabak mini rasa jagung manis. Bubur ayam berubah menjadi semangkuk adonan martabak lembek dengan topping suwiran ayam, cakwe martabak, dan kerupuk martabak. Bahkan air putih di dispenser kantor Pak Parno, entah bagaimana caranya, kini memiliki rasa samar seperti air rendaman adonan martabak (untungnya masih bening, sebuah keajaiban kecil yang patut disyukuri).
+
+Pusat kepanikan lokal tak lain dan tak bukan adalah Warung Makan Sederhana Tapi Lumayan Bu Leni, sebuah institusi kuliner Martapurba yang terkenal dengan aneka lauk pauknya yang mampu memuaskan selera dari sopir angkot hingga pejabat eselon empat. Pagi itu, Bu Leni membuka warungnya seperti biasa, siap menyajikan rendang daging sapi pilihan, sayur lodeh terong ungu, ayam goreng lengkuas, dan hidangan andalan lainnya.
+
+Namun, ketika ia membuka tutup panci-panci besarnya, yang terlihat bukanlah pemandangan lazim. Panci rendang berisi potongan-potongan martabak tebal berwarna cokelat tua dengan aroma daging pedas yang samar. Panci sayur lodeh berisi kuah santan kuning dengan potongan-potongan martabak hijau (entah dari mana warna hijaunya) yang mengambang bersama irisan terong yang anehnya juga terasa seperti martabak terong. Ayam gorengnya? Jangan ditanya. Itu adalah potongan-potongan martabak berbentuk paha ayam, lengkap dengan kulit luar yang renyah (dan berminyak) serta taburan serundeng lengkuas yang menempel pada adonan martabak.
+
+"Astaganaga halilintar menyambar kabel PLN!" seru Bu Leni, menepuk dahinya dengan sendok sayur. "Ini bencana! Siapa yang mau makan martabak rendang?!"
+
+Ternyata, banyak. Dalam keputusasaan dan kelaparan, warga Martapurba yang malang mulai berdatangan. Awalnya ragu, lalu penasaran, akhirnya pasrah. Mereka memesan "martabak gulai ikan," "martabak telur balado," "martabak oseng kangkung," dan bahkan ada yang nekat mencoba "martabak sambal terasi." Anehnya, rasanya tidak seburuk yang dibayangkan. Tidak enak juga, sebenarnya. Tapi setidaknya itu adalah sesuatu yang bisa dimakan, dan dalam situasi krisis seperti ini, standar kuliner cenderung menurun drastis seiring menipisnya kesabaran dan meningkatnya kadar asam lambung.
+
+Sementara itu, Pak Parno, yang berhasil mencapai kantornya setelah melewati pemandangan surealis orang-orang mencoba meminum "jus martabak jeruk" dan kucing jalanan yang menatap curiga pada "ikan asin martabak," mendapati kantornya dalam keadaan kacau balau. Kepala Dinasnya, Bapak Sigit Gemilang (seorang pria yang senyumnya selebar jalan tol tapi otaknya sesempit gang senggol), sedang mencoba menenangkan para pegawai yang panik karena bekal makan siang mereka berubah menjadi aneka ragam martabak.
+
+"Tenang, tenang saudara-saudara!" seru Pak Sigit, sambil tanpa sadar mengunyah sesuatu yang tadinya adalah apel Washington tapi kini berbentuk seperti martabak apel mini dengan taburan kayu manis. "Ini pasti hanya... eh... fenomena cuaca sementara! Atau mungkin... mungkin ini adalah program diversifikasi pangan terbaru dari pemerintah pusat yang sosialisasinya terlewat oleh kita! Ya, pasti itu!"
+
+Di tengah kekacauan itulah muncul Profesor Adalbertus Kutilang, Kepala Institut Kajian Fenomena Aneh Tapi Nyata Martapurba (sebuah lembaga swadaya masyarakat yang kantornya menumpang di garasi rumah Profesor Kutilang sendiri). Profesor Kutilang, seorang pria dengan rambut Einstein-esque yang tampaknya memiliki medan gravitasinya sendiri dan kacamata setebal dasar botol kecap, menerobos kerumunan dengan membawa sebuah papan tulis portabel.
+
+"Saudara-saudara warga Martapurba yang saya hormati dan partikel-partikel subatomiknya!" pekik Profesor Kutilang, suaranya melengking antusias. "Jangan panik! Saya punya penjelasan ilmiahnya!"
+
+Semua mata tertuju padanya. Bahkan Pak Sigit berhenti mengunyah martabak apelnya.
+
+"Setelah melakukan analisis mendalam selama... eh... tiga puluh menit terakhir," lanjut Profesor Kutilang, sambil menggambar diagram rumit yang melibatkan lingkaran, segitiga, dan gambar sesuatu yang mirip adonan martabak yang sedang tersenyum, "Saya menyimpulkan bahwa kita sedang mengalami apa yang saya sebut sebagai 'Resonansi Kuantum Martabakogenik Spontan'!"
+
+Hening. Hanya suara dengungan samar dari AC kantor yang sepertinya juga mulai mengeluarkan aroma martabak pandan.
+
+"Intinya," kata Profesor Kutilang, menyederhanakan, "Medan energi tak kasat mata yang kemungkinan berasal dari kombinasi unik polusi pabrik kecap, emisi gas metana dari tempat pembuangan ban, dan tingkat kelembaban udara yang spesifik, telah berinteraksi dengan... eh... frekuensi molekuler dasar dari struktur adonan martabak universal! Akibatnya, semua materi organik yang dapat dikonsumsi di wilayah Martapurba secara spontan mentransformasikan dirinya menjadi bentuk martabak terdekat!"
+
+Penjelasan itu sama sekali tidak menjelaskan apa-apa, tapi karena diucapkan dengan penuh percaya diri dan melibatkan kata-kata seperti "kuantum" dan "molekuler," banyak orang yang mengangguk-angguk seolah paham, termasuk Pak Sigit.
+
+Pak Parno, bagaimanapun, tidak terkesan. Ia punya teorinya sendiri. Konspirasi. Dan entah kenapa, tatapannya tertuju pada radio tua transistor di mejanya, sebuah peninggalan almarhum kakeknya yang biasanya hanya mengeluarkan suara kresek-kresek atau siaran lagu dangdut lawas. Semalam, sebelum tidur, ia sempat mendengar suara aneh dari radio itu, seperti siaran berbahasa asing yang terdistorsi, diselingi bunyi mendesis seperti minyak panas di wajan. Mungkinkah? Ah, tidak mungkin. Itu hanya radio tua. Atau mungkin tidak? Pikirannya mulai berputar liar.
+
+## Sang Martabak Muncul dan Birokrasi Menggulir
+
+Di tengah kebingungan massal dan teori-teori pseudoscientific, muncullah sosok yang tak terduga: Joko Santoso, seorang pemuda pengangguran yang sehari-harinya dihabiskan dengan bermain gim daring dan mengomentari status media sosial orang lain. Namun, di hari Martabakokalips ini, Joko menemukan panggilan hidupnya. Saat orang lain meratap, Joko justru bersorak.
+
+"INI ADALAH KEAJAIBAN!" teriak Joko di alun-alun kota, sambil melahap sepotong "martabak pecel lele" dengan nikmatnya. "Selama ini kita terpenjara oleh tirani nasi dan lauk pauk! Sekarang, kita dibebaskan! Hidup martabak!"
+
+Anehnya, antusiasme Joko menular. Beberapa orang, yang mungkin sudah lelah panik atau memang diam-diam menyukai martabak lebih dari yang mereka akui, mulai ikut bersorak. Joko, dengan cepat, didaulat menjadi "Sang Martabak," ikon tidak resmi dari era baru kuliner Martapurba. Ia mulai mengadakan tur "Wisata Martabak Ekstrem," mengajak orang mencicipi varian-varian teraneh seperti "martabak gado-gado" atau "martabak soto babat." Popularitasnya meroket. Ia bahkan diundang menjadi bintang tamu di acara bincang-bincang radio lokal (yang tentu saja, kini hanya bisa menyiarkan iklan martabak dan lagu-lagu bertema martabak).
+
+Sementara Joko menikmati ketenaran barunya, pemerintah kota Martapurba akhirnya bergerak. Setelah rapat darurat selama enam jam yang diisi dengan perdebatan sengit mengenai apakah martabak manis lebih superior dari martabak telur (dan tentu saja, hanya menyajikan kopi dan berbagai jenis martabak sebagai hidangan rapat), Walikota Martapurba, Bapak Drs. Bambang Prakoso M.Sc (Martabakologi Science), mengumumkan pembentukan Satuan Tugas Penanggulangan Krisis Martabak Nasional, disingkat SPKMN.
+
+Tugas pertama SPKMN adalah mengeluarkan Surat Edaran No. 001/SPKMN/X/TAHUN INI tentang "Standarisasi Ukuran dan Metode Pemotongan Martabak yang Baik dan Benar Sesuai Norma Kesopanan dan Keamanan Pangan." Surat edaran setebal 20 halaman itu (lengkap dengan diagram dan ilustrasi berwarna yang dicetak di atas kertas licin yang ironisnya beraroma samar keju) mengatur secara detail berapa ukuran potongan martabak yang ideal untuk sarapan, makan siang, dan makan malam, serta sudut kemiringan pisau yang dianjurkan saat memotong martabak telur agar isiannya tidak berhamburan kemana-mana.
+
+"Ini adalah langkah konkret pemerintah dalam menyikapi situasi!" kata Bapak Walikota dalam konferensi pers (di mana para wartawan disuguhi "martabak mikrofon" dan "martabak kamera" sebagai camilan). "Kita harus memastikan bahwa meskipun makanan kita berubah, tata krama dan standar kita tetap terjaga!"
+
+Pak Parno, yang kebetulan ditugaskan untuk mendistribusikan surat edaran tersebut ke seluruh kantor kelurahan (karena semua kurir lain sedang sibuk mencari cara mengubah motor mereka kembali dari bentuk "martabak vespa"), hanya bisa menggelengkan kepala. Birokrasi, pikirnya, akan selalu menemukan cara untuk menjadi tidak relevan secara spektakuler, bahkan di tengah kiamat martabak sekalipun. Kecurigaannya pada radio tua di mejanya semakin kuat. Ia mulai membawa radio itu kemana-mana, mendengarkannya dengan saksama, mencoba menangkap kembali suara aneh semalam. Orang-orang menganggapnya semakin sinting, tapi Pak Parno yakin ia berada di jalur yang benar. Radio ini adalah kuncinya.
+
+## Investigasi Amatir dan Puncak Kebingungan
+
+Hari-hari berganti menjadi minggu-minggu. Martapurba mulai beradaptasi, atau lebih tepatnya, pasrah pada nasib martabaknya. Bu Leni menjadi koki selebriti lokal, warungnya kini bernama "Istana Martabak Fushion Bu Leni" dan selalu ramai pengunjung yang penasaran mencoba menu baru seperti "Martabak Sushi Salmon Teriyaki" atau "Martabak Lasagna Bolognaise." Profesor Kutilang terus mengembangkan teorinya, kini melibatkan konsep "lubang cacing martabak" dan "energi gelap rasa cokelat." Joko "Sang Martabak" merilis lini merchandise-nya sendiri: kaos bertuliskan "Saya Selamat dari Martabakokalips dan Yang Saya Dapatkan Hanyalah Kaos Ini (dan Mungkin Sedikit Kolesterol)."
+
+Pak Parno, di sisi lain, semakin terobsesi dengan radio tuanya. Ia begadang setiap malam, memutar-mutar kenop frekuensi, mencatat setiap suara kresek aneh atau desisan tak jelas. Ia bahkan mulai menggambar peta Martapurba, menandai lokasi-lokasi di mana ia merasa "getaran martabak" paling kuat (yang secara kebetulan selalu berada di dekat toko martabak terkenal). Tetangganya mulai menghindarinya, dan istrinya mengancam akan mengganti radio itu dengan pot anggrek jika ia tidak berhenti membawanya ke tempat tidur.
+
+"Kau tidak mengerti, Sumi!" seru Pak Parno pada suatu malam, sambil menempelkan telinganya ke speaker radio. "Ini bukan sekadar radio! Ini adalah... ini adalah Oracle Delphi versi Martapurba! Ia mencoba memberitahu kita sesuatu!"
+
+"Yang ia coba beritahu mungkin adalah saatnya membeli baterai baru, Mas," jawab Bu Sumi datar, sambil mencoba menyuapi kucing mereka, Si Meong, dengan "martabak whiskas" (yang ditolak mentah-mentah oleh Si Meong dengan tatapan penuh penghinaan).
+
+Suatu sore, ketika Pak Parno sedang khusyuk mendengarkan radio di taman kota (yang bunga-bunganya kini berbentuk seperti kelopak martabak berwarna-warni), ia mendengar sesuatu. Di antara suara statis yang biasa, terdengar alunan musik tekno amatir yang cempreng, diselingi suara tawa cekikikan remaja dan kalimat-kalimat dalam bahasa campuran Indonesia-Inggris-Jawa ngapak yang sulit dipahami. Lalu, ada suara seperti seseorang memukul-mukul wajan besar. TENG! TENG! TENG! Dan kemudian, suara remaja itu lagi, "Oke, tes frekuensi kebahagiaan martabak tahap tiga! Semoga kali ini antenanya nggak korslet kena jemuran Mak!"
+
+Mata Pak Parno terbelalak. Frekuensi kebahagiaan martabak? Antena? Jemuran Mak? Potongan-potongan puzzle yang absurd itu mulai menyatu di benaknya. Ia teringat cerita dari sepupunya di kota sebelah, Kota Rengginang Jaya, tentang keponakannya yang gila radio amatir dan suka bereksperimen dengan alat-alat aneh. Salah satu eksperimen terakhirnya melibatkan upaya menyiarkan "gelombang positif" menggunakan antena parabola bekas yang dimodifikasi dengan... wajan martabak raksasa milik ibunya.
+
+"Tidak mungkin..." bisik Pak Parno. Mungkinkah penyebab seluruh kekacauan ini... hanyalah seorang remaja iseng di kota sebelah yang bermain-main dengan teknologi radio amatir dan penggorengan martabak? Itu terlalu... terlalu konyol. Terlalu sepele. Terlalu... Martapurba.
+
+## Resolusi yang Renyah dan Sedikit Berminyak
+
+Dengan semangat seorang detektif partikelir yang baru saja menemukan petunjuk krusial (meskipun petunjuk itu melibatkan wajan martabak), Pak Parno segera menghubungi sepupunya di Kota Rengginang Jaya. Setelah percakapan telepon yang panjang, canggung, dan penuh dengan kesalahpahaman lintas kota, kebenaran akhirnya terungkap.
+
+Memang benar. Keponakan sepupunya, seorang remaja bernama Dimas "DJ Frequency" Prakoso (tidak ada hubungan dengan Walikota Martapurba, hanya kebetulan nama pasaran), dalam upaya isengnya menciptakan "mesin pemancar mood booster," secara tidak sengaja telah menyetel pemancar radionya ke frekuensi yang sangat spesifik dan tidak stabil. Antena wajan martabak raksasanya, yang dipasang di atap rumah persis di sebelah tiang jemuran ibunya, ternyata memancarkan gelombang aneh yang, karena kondisi atmosferik yang unik antara Rengginang Jaya dan Martapurba (mungkin melibatkan partikel kecap dan ban bekas, siapa tahu?), beresonansi sempurna dengan struktur molekuler dasar makanan di Martapurba, menyebabkannya berubah wujud menjadi... yah, Anda tahu sendiri.
+
+Mengapa hanya Martapurba? Tidak ada yang tahu pasti. Mungkin karena jaraknya pas. Mungkin karena kandungan zat besi dalam tanah Martapurba (akibat bocornya pipa PDAM tua) bereaksi aneh dengan gelombang tersebut. Mungkin alam semesta hanya sedang ingin iseng.
+
+Bagaimana krisis ini berakhir? Sama absurdnya dengan awalnya. Ibu Dimas, yang akhirnya mengetahui bahwa wajan martabak kesayangannya dijadikan antena radio ilegal dan menyebabkan jemurannya berbau sangit, mengamuk hebat. Pemancar radio amatir Dimas disita, antenanya dibongkar (dan wajannya segera dicuci bersih untuk membuat martabak sungguhan sebagai permintaan maaf), dan Dimas dihukum tidak boleh main gim daring selama sebulan penuh.
+
+Begitu pemancar itu dimatikan, efeknya di Martapurba tidak langsung hilang. Butuh beberapa hari bagi "Resonansi Kuantum Martabakogenik Spontan" (Profesor Kutilang tetap bersikeras dengan teorinya, bahkan menambahkan bab baru tentang "Interferensi Gelombang Jemuran Ibu-Ibu") untuk memudar. Perlahan tapi pasti, makanan mulai kembali ke bentuk aslinya. Roti panggang kembali menjadi roti panggang. Kopi kembali menjadi hitam pahit. Rendang kembali menjadi rendang.
+
+Warga Martapurba menyambut kembalinya makanan normal dengan perasaan campur aduk. Ada kelegaan, tentu saja. Tapi ada juga sedikit... kekecewaan? Beberapa orang ternyata diam-diam mulai menyukai "martabak soto." Bu Leni, melihat peluang pasar, memutuskan untuk tetap mempertahankan beberapa menu martabak fushion andalannya. Joko "Sang Martabak" kehilangan sebagian besar pengikutnya dan kembali menjadi pengangguran, meskipun kini ia memiliki blog review martabak yang cukup populer di kalangan terbatas. Profesor Kutilang menerbitkan buku laris berjudul "Martabakokalips: Ketika Kuantum Bertemu Keju," yang isinya 90% salah tapi sangat menghibur.
+
+Dan Pak Parno? Ia menyimpan radio tuanya baik-baik, kini sebagai pengingat akan absurditas kehidupan. Meskipun ia tahu penyebab sebenarnya, sebagian kecil dari dirinya masih curiga. Apakah ini benar-benar sudah berakhir? Atau apakah ini hanyalah jeda sebelum gelombang transformasi kuliner berikutnya datang? Mungkin suatu hari nanti, semua makanan akan berubah menjadi... lemper? Atau cilok? Ia bergidik ngeri membayangkannya. Tapi setidaknya, untuk saat ini, ia bisa kembali menikmati roti panggang selai kacangnya. Meskipun, entah kenapa, rasanya masih ada sedikit aroma samar martabak yang tertinggal. Atau mungkin itu hanya imajinasinya saja. Atau mungkin... konspirasi belum benar-benar usai. Ia menatap curiga pada pot bunga kaktus di sudut ruangan.
+
+---
+
+**Illustration:** "A chaotic city council meeting room in Martapurba. Officials in batik shirts sit around a long table covered not with documents, but with dozens of bizarre martabak variations: martabak rendang, martabak sayur lodeh, martabak shaped like microphones and cameras. The Mayor, a portly man with a wide smile, is gesturing grandly with a slice of martabak apel. In the background, Professor Kutilang excitedly draws complex, nonsensical diagrams involving martabak shapes on a portable whiteboard. Pak Parno stands awkwardly in the corner, clutching an old transistor radio to his ear with a suspicious expression. The overall atmosphere is one of bureaucratic absurdity trying to maintain order amidst culinary chaos. Style: Absurdist cartoon, detailed, humorous, slightly surreal."

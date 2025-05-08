@@ -1,0 +1,75 @@
+# Kronik Pencarian Lempengan Logam Bernomor
+
+Di Kota Angin Ribut, sebuah kota yang terkenal karena hembusan anginnya yang kadang membawa selebaran diskon supermarket dari kecamatan sebelah dan sikap warganya yang sama tak terduganya, sebuah fenomena baru sedang menjangkiti pikiran kolektif. Bukan epidemi flu burung yang disebabkan oleh unggas yang terlalu banyak membaca buku filsafat, bukan pula invasi bekicot raksasa yang menuntut hak pilih. Kali ini, biang keladinya adalah sesuatu yang jauh lebih profan namun entah bagaimana berhasil mencapai tingkat absurditas kosmik: tantangan viral plat nomor kendaraan. Semua orang, dari balita yang baru bisa menunjuk hingga lansia yang menjadikan mengomentari lalu lintas sebagai olahraga kompetitif, tiba-tiba terobsesi dengan kombinasi huruf dan angka yang menempel di bokong kendaraan bermotor.
+
+## Babak I: Angin Perubahan dan Obsesi Plat
+
+Semua dimulai dengan cukup polos. Sebuah unggahan dari akun media sosial anonim bernama "@PlatNomorAdalahKoentji" menampilkan foto plat nomor B 4160 LA (dibaca: Baligo La?), dengan keterangan: "Siapa yang bisa menemukan plat nomor yang lebih puitis dari ini? Tantangan dimulai!" Dalam hitungan jam, unggahan itu meledak. Orang-orang mulai memburu plat nomor dengan kombinasi huruf yang membentuk kata-kata lucu, akronim aneh, atau sekadar susunan angka yang menurut feng shui digital pribadi mereka, membawa keberuntungan ekstra saat terjebak macet.
+
+Pak Tejo, seorang penarik becak yang rambutnya mulai memutih seiring dengan pudarnya cat becaknya, awalnya tak ambil pusing. Baginya, plat nomor hanyalah sekumpulan kode acak yang diperlukan agar tidak ditilang oleh Pak Polisi Kumis Melintang, seorang petugas legendaris yang konon kumisnya bisa mendeteksi pelanggaran lalu lintas dari jarak tiga kilometer. Namun, semua berubah ketika tantangan itu berevolusi.
+
+Fase kedua tantangan, yang dipopulerkan oleh Bu Retno, seorang sosialita digital yang koleksi filter Instagramnya lebih banyak dari jumlah kosakata rata-rata penduduk kota, menaikkan tingkat kesulitan. "Carilah plat nomor dengan angka kembar tiga! Pemenang akan mendapatkan kesempatan eksklusif untuk... melihat saya mencoba resep puding alpukat terbaru!" serunya dalam sebuah siaran langsung yang ditonton oleh ribuan orang (dan setidaknya tiga kucing liar yang penasaran dengan layar ponsel yang menyala).
+
+Kota Angin Ribut menjadi lautan mata yang memindai. Pengendara motor melambat bukan karena macet, tapi karena mencoba membaca plat mobil di depannya. Pejalan kaki menabrak tiang listrik karena fokus pada barisan motor yang diparkir. Bahkan burung-burung dara di alun-alun kota tampak memiringkan kepala mereka dengan penuh minat pada setiap kendaraan yang lewat, seolah ikut berpartisipasi.
+
+Pak Tejo masih bertahan. "Angka kembar tiga? Apa istimewanya? Angka di argo becak saya lebih sering kembar, tapi tidak ada yang heboh," gumamnya sambil mengelap setang becaknya dengan kain lap yang dulunya mungkin adalah kaos oblong band metal era 90-an. Ia memiliki obsesi lain, sebuah pencarian pribadi yang jauh lebih mendesak: menemukan kembali Jangkrik Juara miliknya, si Kliwon, yang hilang secara misterius setahun lalu setelah memenangkan lomba adu jangkrik tingkat RT. Satu-satunya petunjuk adalah secarik kertas catatan dari saksi mata (seekor cicak yang kebetulan lewat) yang hanya berhasil menulis "Plat B 1... KRI..." sebelum tintanya habis—atau mungkin cicaknya keburu dikejar kucing. Sejak saat itu, Pak Tejo diam-diam memperhatikan plat nomor, tapi bukan untuk tantangan viral. Ia mencari B 1xxx KRI, berharap itu adalah kunci menuju keberadaan Kliwon.
+
+Sementara itu, Mas Bambang, seorang mekanik muda jenius yang bengkelnya lebih mirip laboratorium ilmuwan gila daripada tempat servis motor, sedang sibuk dengan proyek terbarunya. Bengkelnya, "Bengkel Maju Mundur Kena," terkenal karena solusi otomotifnya yang tidak konvensional. Pernah ia memodifikasi knalpot motor agar mengeluarkan aroma melati setiap kali pengendara mengerem mendadak, dengan alasan "untuk menenangkan jiwa di tengah kemacetan." Kali ini, ia sedang merakit sebuah perangkat aneh dari pemanggang roti bekas, antena TV rusak, dan kalkulator mainan. Tujuannya? Menciptakan alat yang bisa menerjemahkan "bahasa mesin" menjadi puisi haiku. "Siapa tahu," jelasnya pada seekor kecoa yang kebetulan mampir, "motor juga punya perasaan."
+
+## Babak II: Eskalasi Absurditas dan Alat Getar Misterius
+
+Tantangan plat nomor memasuki fase ketiga, yang lebih absurd. Kali ini, tantangannya adalah menemukan plat nomor yang jumlah angkanya, jika dibagi dengan jumlah hurufnya, menghasilkan tanggal lahir idola K-Pop yang sedang naik daun, dikalikan dengan tingkat kelembaban udara saat itu. Logika di baliknya sama sekali tidak jelas, tapi popularitasnya meroket. Orang-orang mulai membawa kalkulator, higrometer, dan poster idola K-Pop saat bepergian.
+
+Bu Retno, tentu saja, berada di garis depan. Ia mempekerjakan sekelompok mahasiswa jurusan matematika untuk menghitung probabilitas dan menyewa drone yang dilengkapi kamera resolusi tinggi dan perangkat lunak pengenal plat nomor. "Ini bukan sekadar tantangan, ini adalah personal branding opportunity!" pekiknya dalam sebuah seminar daring tentang "Monetisasi Kegilaan Massa". Ia bahkan menyebarkan rumor tentang adanya "Plat Emas Legendaris" (AA 1 GOLD) yang konon bisa mengabulkan satu permintaan, sengaja untuk menyesatkan para pesaingnya. Desas-desus ini menyebabkan beberapa insiden kecil, termasuk seorang warga yang mencoba mencungkil plat nomor berwarna kuning keemasan dari mobil dinas pariwisata, mengira itu adalah Plat Emas yang dimaksud.
+
+Pak Tejo mulai merasa sedikit terganggu. Pencarian plat nomor yang semakin intensif ini mempersulitnya mencari nafkah. Jalanan menjadi lebih padat oleh para "pemburu plat" yang bergerak lambat. "Orang-orang ini," keluhnya pada penumpang setianya, seekor manekin bernama Budi yang selalu ia dudukkan di kursi penumpang saat sepi, "lebih peduli pada kombinasi acak di logam daripada tujuan hidup mereka sendiri. Atau tujuan hidup jangkrik saya."
+
+Di bengkelnya, Mas Bambang mengalami kemajuan tak terduga. Alat penerjemah bahasa mesinnya gagal total—alih-alih menghasilkan haiku, alat itu malah menyebabkan semua perangkat elektronik di sekitarnya memainkan lagu dangdut koplo versi instrumental secara acak. Namun, ada efek samping yang aneh. Setiap kali lagu "Kereta Malam" versi remix jedag-jedug diputar oleh alat itu, plat nomor motor uji cobanya (sebuah motor bebek tua yang dimodifikasi dengan sayap kardus dan lampu disko mini) mulai bergetar dengan ritme yang aneh. Getarannya cukup kuat untuk membuat baut-baut di sekitarnya sedikit longgar.
+
+"Hmm, menarik," gumam Mas Bambang, sambil mengetuk-ngetuk dagunya. Ia mencoba lagu lain. "Pergi Pagi Pulang Pagi" versi akustik membuat plat nomor itu hanya bersenandung pelan, nyaris tak terdengar. "Kopi Dangdut" versi techno trance? Plat nomor itu berputar 360 derajat sebelum akhirnya jatuh. Mas Bambang mencatat temuannya dengan saksama di buku catatan yang sampulnya bergambar bebek mengenakan kacamata hitam. Ia belum tahu apa gunanya temuan ini, tapi rasanya penting. Mungkin bisa jadi fitur tambahan untuk motor customernya? "Fitur Pijat Plat Nomor Otomatis," pikirnya. Kedengarannya cukup menjual di Kota Angin Ribut.
+
+Sementara itu, Pak Tejo mendapatkan secercah harapan. Seorang pedagang kerak telor di pinggir jalan, Pak Kumis (bukan Pak Polisi Kumis Melintang, yang ini kumisnya lebih mirip sapu ijuk), memberinya informasi samar. "Oh, jangkrik Kliwon? Saya ingat setahun lalu ada orang aneh naik motor dengan plat B 1-sesuatu KRI, dia beli kerak telor spesial nggak pake bawang. Katanya jangkrik di keranjangnya baru menang lomba, mau dibawa ke 'Pusat Rehabilitasi Serangga Berprestasi' di daerah Cigombong."
+
+Cigombong! Pak Tejo merasa jantungnya berdegup lebih kencang. Itu adalah petunjuk paling konkret yang ia dapatkan selama setahun ini. Ia segera mengayuh becaknya menuju arah Cigombong, matanya kini lebih awas dari sebelumnya, memindai setiap plat B yang berakhiran KRI. Pencarian pribadinya kini memiliki tujuan geografis. Ia juga membawa sebotol kecil semir khusus yang ia gunakan untuk mengkilapkan kerangka jangkrik kesayangannya dulu, sebuah ritual kecil yang memberinya semangat. Semir itu berbau aneh, campuran antara pandan dan minyak rem.
+
+## Babak III: Konvergensi di Cigombong dan Semir Ajaib
+
+Perjalanan Pak Tejo ke Cigombong tidak mudah. Jalanan dipenuhi para pemburu plat yang semakin nekat. Ada yang menggunakan teropong bintang, ada yang memasang jaring di pinggir jalan (berharap plat nomor akan 'tersangkut'), bahkan ada yang mencoba menghipnotis pengendara agar mau berhenti dan menunjukkan plat nomornya. Bu Retno, dengan armadanya, sudah lebih dulu menyisir area tersebut, mencari plat nomor "unik" lainnya setelah rumor Plat Emasnya ternyata hanya menghasilkan kekecewaan massal (dan beberapa laporan polisi).
+
+Di tengah kekacauan itu, Pak Tejo dengan sabar mengayuh becaknya. Sesekali ia berhenti untuk menyemir bagian becaknya yang terbuat dari logam, termasuk emblem kecil berbentuk jangkrik di dekat setang. Saat ia sedang mengoleskan semir beraroma pandan-minyak rem itu, sebuah motor bebek butut berwarna biru langit melintas dengan cepat. Plat nomornya: B 1234 KRI.
+
+Jantung Pak Tejo serasa berhenti berdetak. Itu dia! Ia mencoba mengejar, tapi motor itu terlalu cepat. Namun, saat motor itu menghilang di tikungan, Pak Tejo melihat sesuatu yang aneh. Sedikit semir dari kain lapnya yang berkibar tertiup angin tanpa sengaja menempel pada plat nomor motor tersebut. Anehnya, bagian plat yang terkena semir itu mulai berpendar dengan cahaya hijau lembut yang samar.
+
+"Apa-apaan ini?" gumam Pak Tejo, bingung tapi juga merasa ini adalah pertanda. Ia mengayuh becaknya lebih kencang, mengikuti arah perginya motor berpendar itu.
+
+Sementara itu, Mas Bambang sedang menguji coba "Alat Penggetar Plat Berbasis Musik Dangdut Koplo" (nama resminya) di pinggir jalan dekat Cigombong. Ia ingin melihat apakah alat itu bisa bekerja dari jarak jauh. Ia menyetel lagu "Oplosan" versi remix paling keras. Beberapa meter di depannya, sebuah gerobak es krim tua yang diparkir di bawah pohon nangka tiba-tiba mulai bergetar hebat. Plat nomor gerobak itu (yang anehnya juga B 1234 KRI, karena pemiliknya menggantinya secara ilegal setelah plat aslinya hilang dicuri tupai) bergetar begitu kencang hingga tutup freezer-nya terbuka dan beberapa bungkus es lilin rasa kembang sepatu meluncur keluar, mengenai seekor burung pelikan yang kebetulan sedang beristirahat di dahan pohon.
+
+Pada saat yang bersamaan, Bu Retno dan timnya tiba di lokasi. Drone-nya mendeteksi "anomali energi" (yang sebenarnya adalah getaran dari alat Mas Bambang dan pendaran dari semir Pak Tejo). "Ini dia! Pasti Plat Emas atau sesuatu yang lebih hebat!" seru Bu Retno, memerintahkan timnya untuk mendekat.
+
+Pak Tejo tiba beberapa saat kemudian, mengikuti jejak pendaran hijau samar yang kini menuntunnya ke gerobak es krim yang sama. Ia melihat plat B 1234 KRI di gerobak itu, masih berpendar tipis di bagian yang terkena semirnya. Di samping gerobak, Mas Bambang sedang mencoba menenangkan burung pelikan yang marah sambil memegangi alat anehnya. Bu Retno dan timnya, dengan pakaian seragam berwarna oranye terang, mengepung gerobak itu seolah-olah itu adalah artefak alien.
+
+Pemilik gerobak, seorang kakek tua bernama Mbah Rejo yang pendengarannya sudah agak berkurang, keluar dari warung kopi di seberang jalan, tampak bingung dengan keributan di sekitar gerobaknya.
+
+"Permisi, Mbah," kata Pak Tejo dengan sopan, menunjuk plat nomor yang berpendar. "Apakah Mbah tahu tentang plat nomor ini? Atau mungkin... seekor jangkrik bernama Kliwon?"
+
+Mbah Rejo mengerutkan kening. "Plat nomor? Oh, ini saya pasang sendiri. Yang asli hilang. Kalau jangkrik... Kliwon? Wah, nama yang bagus. Dulu sekali, setahun lalu mungkin, ada pemuda aneh datang ke sini naik motor butut, platnya mirip ini. Dia panik karena jangkrik juaranya lepas di dekat sini. Katanya mau dibawa ke pusat rehabilitasi serangga."
+
+"Di mana dia sekarang?" tanya Pak Tejo, penuh harap.
+
+"Wah, ndak tahu, Nak. Tapi jangkriknya? Saya lihat kemarin sore ada di dalam kaleng biskuit kosong di belakang warung kopi itu. Suaranya merdu sekali, saya kira radio rusak."
+
+Pak Tejo bergegas ke belakang warung. Dan di sana, di dalam kaleng biskuit Khong Guan bekas, duduk dengan tenang seekor jangkrik gempal berwarna hitam legam. Kliwon! Ia masih hidup dan tampak sehat, mungkin sedikit lebih gemuk karena memakan remah-remah biskuit.
+
+## Babak IV: Epilog yang Tidak Kalah Absurd
+
+Reuni Pak Tejo dan Kliwon berlangsung haru biru (bagi Pak Tejo; Kliwon hanya menggesekkan kakinya, menghasilkan bunyi 'krik' yang merdu). Sementara itu, Bu Retno menyadari bahwa "anomali energi" itu hanyalah kombinasi dari semir sepatu aneh dan alat musik mekanik yang tak kalah aneh. Kecewa tapi pantang menyerah, ia segera mengumumkan di media sosialnya bahwa ia telah "memecahkan misteri plat nomor Cigombong" dan bahwa tantangan berikutnya adalah menemukan awan yang bentuknya paling mirip dengan artis sinetron terkenal. Tantangan plat nomor pun perlahan mereda, tergantikan oleh kegilaan baru.
+
+Mas Bambang menemukan bahwa alat penggetar platnya, jika disetel dengan benar, bisa menghasilkan nada-nada harmonis. Ia memutuskan untuk memasarkannya bukan sebagai fitur otomotif, tapi sebagai instrumen musik perkusi baru bernama "Platofon". Anehnya, alat itu cukup laku di kalangan musisi eksperimental dan dukun modern yang mencari cara baru untuk memanggil hujan.
+
+Plat nomor B 1234 KRI di gerobak es krim Mbah Rejo berhenti berpendar setelah dicuci dengan sabun colek. Semir ajaib Pak Tejo ternyata hanya bereaksi sementara pada jenis logam tertentu yang kebetulan digunakan untuk plat nomor ilegal Mbah Rejo. Pak Tejo menyimpan sisa semirnya baik-baik, siapa tahu berguna lagi nanti, mungkin untuk memoles antena TV agar menangkap siaran dari dimensi lain.
+
+Pak Tejo kembali ke rutinitasnya menarik becak, kini dengan Kliwon yang duduk manis di dalam sangkar baru yang lebih mewah di sebelahnya. Sesekali, Kliwon mengeluarkan suara 'krik krik' merdunya, yang menurut Pak Tejo, jauh lebih menenangkan daripada deru mesin atau kehebohan tantangan viral manapun. Kota Angin Ribut kembali normal—atau setidaknya, kembali ke tingkat absurditas normalnya, di mana angin masih kadang membawa selebaran diskon dan orang-orang mulai menatap langit, mencari awan berbentuk Dude Herlino.
+
+---
+
+**Illustration:** "An Indonesian becak driver (Pak Tejo) joyfully holding a small cricket cage, beside him stands a confused old man (Mbah Rejo) next to his slightly vibrating ice cream cart which has a faintly glowing license plate (B 1234 KRI). In the background, a flashy social media influencer (Bu Retno) looks disappointed while her team in orange uniforms examines the cart, and a young mechanic (Mas Bambang) tries to calm down an angry pelican hit by flying popsicles, holding a strange device made of a toaster and antenna."

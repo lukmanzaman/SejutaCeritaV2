@@ -1,0 +1,85 @@
+# Orkes Roda Empat di Telinga Semua Orang
+
+Di Kota Dengung, sebuah metropolis yang terkenal karena arsitekturnya yang sedikit miring dan kecintaan warganya pada acar timun fermentasi, suatu pagi dimulai dengan nada yang agak berbeda. Bukan nada alarm atau kicau burung sintetis yang biasa, melainkan suara konstan sepatu roda meluncur di atas permukaan yang tidak rata, bergema di gendang telinga setiap penduduk, tanpa terkecuali.
+
+## Bab 1: Sarapan Pagi yang Bergejolak
+
+Pak Agil menatap roti panggangnya dengan tatapan nanar. Bukan karena hangus – Bu Lilis, istrinya, adalah maestro pemanggang roti – tetapi karena suara krrrssshhh-skutt-skutt-krrrssshhh yang tanpa henti memenuhi dapur, rumah, dan tampaknya, seluruh alam semesta kecil mereka. Suara itu terasa seperti ada sekelompok remaja tanggung yang sedang berlatih manuver sepatu roda di dalam tengkoraknya.
+
+"APA KATAMU, MAS?" Bu Lilis berteriak dari seberang meja makan, tangannya menggenggam erat teko teh seolah itu adalah pelampung di lautan kebisingan. Bibirnya bergerak-gerak membentuk kata-kata, tetapi yang terdengar oleh Pak Agil hanyalah krrrssshhh yang diselingi skutt-skutt yang menyayat hati.
+
+Pak Agil menggeleng keras, menunjuk telinganya, lalu menunjuk ke luar jendela dengan putus asa. Bu Lilis mengangguk paham, atau setidaknya Pak Agil berharap begitu. Komunikasi verbal telah menjadi komoditas langka sejak fajar menyingsing, digantikan oleh campuran bahasa isyarat darurat, ekspresi wajah berlebihan, dan teriakan frustrasi yang sia-sia.
+
+Ia mencoba mengoleskan selai nanas pada rotinya, tetapi getaran halus dari suara konstan itu membuat tangannya sedikit gemetar. Selai itu mendarat sebagian di taplak meja bermotif bunga matahari murung. Pak Agil menghela napas, yang tentu saja tidak terdengar. Ia bertanya-tanya apakah suara sepatu roda ini memiliki frekuensi khusus yang mengganggu koordinasi motorik halus, atau apakah ia hanya terlalu stres karena tidak bisa mendengar suara sendoknya sendiri beradu dengan piring. Itu adalah pertanyaan filosofis yang mungkin tidak akan pernah terjawab, terendam dalam simfoni roda poliuretan yang tak berkesudahan.
+
+Di luar jendela, Pak Agil bisa melihat tetangganya, Pak Sobirin, seorang pensiunan akuntan yang biasanya menghabiskan paginya dengan menyiram kaktus kesayangannya sambil bersenandung lagu keroncong lawas. Pagi ini, Pak Sobirin tampak sedang berdebat sengit dengan kaktus saguaro miliknya, menggunakan gerakan tangan yang dramatis dan ekspresi wajah yang seolah menuduh kaktus itu sebagai biang keladi suara bising ini. Kaktus itu, tentu saja, tetap diam membisu, tidak terpengaruh oleh tuduhan tak berdasar maupun suara sepatu roda universal. Mungkin kaktus lebih bijak dari manusia dalam menghadapi absurditas, pikir Pak Agil getir.
+
+Ia memutuskan untuk meninggalkan sarapannya yang kini terasa hambar. Menghabiskan energi untuk mengunyah dalam kebisingan seperti ini terasa seperti sebuah upaya sisifus. Ia harus keluar, mencari tahu apa yang sebenarnya terjadi, meskipun ia punya firasat buruk bahwa jawabannya akan sama absurdnya dengan masalahnya.
+
+## Bab 2: Dunia yang Berputar (Secara Metaforis dan Auditori)
+
+Melangkah keluar dari rumahnya, Pak Agil disambut oleh pemandangan kekacauan yang teredam oleh suara krrrssshhh yang maha hadir. Jalanan Kota Dengung, yang biasanya ramai dengan suara klakson mobil listrik berbentuk jamur dan obrolan warga, kini menjadi panggung pantomim massal yang aneh. Orang-orang saling berteriak tanpa hasil, menunjuk-nunjuk telinga mereka, dan berkomunikasi dengan isyarat tangan yang seringkali salah diartikan. Seorang pria tampak berusaha memesan kopi di kedai pinggir jalan dengan menirukan gerakan menggiling biji kopi dan memerah susu, tetapi barista yang kebingungan malah memberinya sebuah sapu lidi.
+
+Di sudut jalan, terlihat Profesor Piko Pangaribuan, seorang akademisi eksentrik dari Universitas Lokal Miring (dinamai sesuai kondisi bangunannya), sedang berpidato dengan penuh semangat di atas sebuah tong sampah terbalik. Tentu saja, tidak ada yang bisa mendengar kata-katanya di tengah deru sepatu roda. Namun, Profesor Piko telah menyiapkan papan tulis kecil yang digantung di lehernya. Dengan kapur berdebu, ia menulis: "INI FASE 1! OPERASI RODA GILA! MERPATI! MEREKA MENGINC--"
+
+Sebelum ia sempat menyelesaikan kalimatnya, seekor merpati gemuk mendarat di kepalanya, menjatuhkan topinya, dan terbang lagi dengan santai. Profesor Piko tampak menganggap ini sebagai konfirmasi teorinya dan mulai mencatat dengan panik di buku catatan kecilnya, mengabaikan fakta bahwa merpati itu mungkin hanya mencari tempat bertengger yang nyaman. Teori Profesor Piko, yang telah lama ia gaungkan di jurnal-jurnal ilmiah pinggiran, menyatakan bahwa merpati kota sebenarnya adalah agen intelijen super canggih yang berkomplot untuk mengambil alih dunia, dimulai dengan menguasai tempat parkir dan kini, tampaknya, mengendalikan lanskap auditori global.
+
+Pak Agil menggelengkan kepalanya. Bahkan di tengah fenomena global yang membingungkan ini, beberapa hal tetap sama: Profesor Piko akan selalu menyalahkan merpati. Ia berjalan terus, melewati toko kelontong milik Pak Mahmud. Di depan toko, Pak Mahmud sedang berusaha menjelaskan harga sebungkus kerupuk udang kepada seorang pelanggan dengan menggunakan jari-jarinya, namun karena suara skutt-skutt yang intens, ia terus kehilangan hitungan dan memulai lagi dari awal. Pelanggan itu tampak pasrah, menatap kerupuk udang seolah itu adalah artefak kuno yang tak ternilai harganya.
+
+Di taman kota, sekelompok anak muda yang biasanya berlatih breakdance dengan musik hip-hop dari boombox besar, kini tampak kebingungan. Musik mereka tidak terdengar sama sekali, tenggelam oleh suara sepatu roda. Beberapa mencoba menari mengikuti irama krrrssshhh yang monoton, menghasilkan gerakan-gerakan kaku dan canggung yang lebih mirip robot rusak daripada tarian. Yang lain hanya duduk termenung, menatap boombox mereka dengan sedih, seolah baru saja kehilangan teman baik.
+
+Pak Agil memperhatikan sesuatu yang menarik: tidak ada satu orang pun yang benar-benar memakai sepatu roda. Jalanan, trotoar, taman – semuanya bebas dari objek yang seharusnya menghasilkan suara ini. Suara itu ada di mana-mana dan tidak berasal dari mana-mana, seperti pajak atau perasaan canggung saat bertemu mantan. Ini menambah lapisan absurditas pada situasi tersebut. Sumber suara itu tak terlihat, tak teridentifikasi, namun begitu nyata dan mengganggu.
+
+## Bab 3: Upaya-Upaya Penyesuaian yang Aneh
+
+Hari-hari berlalu, dan suara sepatu roda tidak menunjukkan tanda-tanda akan menghilang. Kota Dengung, seperti halnya seluruh dunia (menurut siaran berita bisu yang kini dilengkapi teks berjalan super cepat), mulai beradaptasi dengan cara-cara yang hanya bisa digambarkan sebagai... aneh.
+
+Industri penyumbat telinga meledak. Namun, penyumbat telinga standar terbukti tidak efektif melawan suara krrrssshhh yang meresap ini. Inovasi pun muncul. Sebuah perusahaan rintisan lokal, "Telinga Tenang Sentosa", meluncurkan produk andalan mereka: penyumbat telinga berlapis timah foil dengan antena kecil yang diklaim dapat 'mengalihkan frekuensi roda gila'. Efektivitasnya diragukan, tetapi orang-orang memakainya karena membuat mereka terlihat seperti robot serangga dari film fiksi ilmiah kelas B, yang setidaknya memberikan sedikit hiburan visual di tengah kekacauan auditori.
+
+Pak Agil sendiri mencoba berbagai solusi. Ia mencoba memakai headphone peredam bising, tetapi suara sepatu roda itu entah bagaimana berhasil menyusup, bercampur dengan musik klasik yang coba ia dengarkan, menciptakan simfoni disonan yang membuat giginya ngilu. Ia mencoba mengisi telinganya dengan kapas, lalu dengan adonan roti (ide Bu Lilis, yang dengan cepat ditarik kembali setelah adonan mulai mengembang), dan bahkan mencoba memakai helm sepeda motor di dalam rumah. Hasilnya nihil. Suara itu tampaknya tidak masuk melalui telinga fisik, melainkan langsung beresonansi di pusat pendengaran otak, atau mungkin di jiwa itu sendiri.
+
+Di tempat kerja Pak Agil, sebuah pabrik pengolahan acar timun fermentasi (produk ekspor kebanggaan Kota Dengung), komunikasi menjadi tantangan utama. Rapat direksi kini dilakukan menggunakan proyektor dan papan tulis interaktif, dengan para manajer saling melempar spidol untuk mendapatkan perhatian. Di lantai produksi, para pekerja mengembangkan sistem komunikasi berbasis ketukan pada tong-tong acar raksasa, menciptakan ritme perkusi yang aneh di atas latar belakang krrrssshhh yang konstan. Anehnya, kualitas acar timun justru meningkat. Beberapa ahli berspekulasi bahwa getaran konstan dari suara sepatu roda entah bagaimana mempercepat proses fermentasi dengan cara yang menguntungkan.
+
+Sementara itu, Maestro Sonatina yang Merdu, komposer paling avant-garde di Kota Dengung, melihat fenomena ini sebagai peluang artistik. Ia mulai mengerjakan karya terbarunya, "Simfoni No. 4: Keresek Roda di F Minor". Komposisi ini tidak menggunakan instrumen musik tradisional sama sekali. Sebaliknya, partiturnya berisi instruksi detail tentang bagaimana pendengar harus memfokuskan perhatian mereka pada berbagai nuansa suara krrrssshhh yang ada, mencari pola dan melodi tersembunyi di dalamnya. Pertunjukan perdananya diadakan di gedung konser kota. Penonton duduk diam dalam keheningan (kecuali suara sepatu roda, tentu saja) selama empat puluh lima menit, mencoba 'mendengarkan' simfoni tersebut. Di akhir pertunjukan, tepuk tangan meriah (yang juga tak terdengar) memenuhi ruangan, meskipun tidak ada yang yakin apakah mereka benar-benar 'mendengar' musiknya atau hanya menghargai upaya sang maestro.
+
+Bahkan dunia kriminal pun beradaptasi. Seorang perampok bank mencoba melakukan aksinya dengan menyerahkan catatan ancaman kepada teller. Namun, karena semua orang terlalu fokus pada kebisingan di kepala mereka, tidak ada yang memperhatikan pria bertopeng itu sampai ia menyerah karena frustrasi dan ikut mengantri untuk menyetor uang receh. Tingkat kejahatan jalanan menurun drastis, bukan karena peningkatan moralitas, tetapi karena koordinasi antar pelaku menjadi hampir mustahil.
+
+## Bab 4: Busa Peredam Cap Badak Ngantuk dan Harapan Palsu
+
+Suatu sore, saat sedang merapikan gudang untuk mencari pengalih perhatian dari suara skutt-skutt yang terasa semakin menusuk, Pak Agil menemukan sebuah gulungan besar busa berwarna abu-abu kusam. Labelnya sudah pudar, tetapi ia masih bisa membaca tulisan: "Busa Peredam Akustik Super Efektif - Cap Badak Ngantuk". Ia samar-samar ingat membelinya bertahun-tahun lalu untuk proyek studio rekaman mini di rumah yang tidak pernah terwujud.
+
+Sebuah ide gila (atau mungkin putus asa) muncul di benaknya. Bagaimana jika busa ini bisa meredam suara sepatu roda yang ada di dalam kepalanya? Tentu saja, secara fisik itu tidak mungkin. Tapi logika sudah lama meninggalkan Kota Dengung sejak suara sepatu roda datang.
+
+Dengan gunting tumpul dan tekad baja, Pak Agil mulai memotong-motong busa tersebut. Bu Lilis memperhatikannya dari ambang pintu gudang dengan ekspresi campuran antara khawatir dan penasaran. Pak Agil mengabaikannya, terlalu fokus pada misinya. Ia memotong dua lembar busa berbentuk lingkaran seukuran telinganya. Lalu, ia memotong lembaran yang lebih besar.
+
+Pertama, ia mencoba menyumpalkan lingkaran busa ke telinganya. Hasilnya? Sama saja. Suara krrrssshhh tetap bergema dengan intensitas yang sama. Ia mendesah kecewa.
+
+Namun, Pak Agil belum menyerah. Ia mengambil lembaran busa yang lebih besar dan, dalam sebuah tindakan yang didorong oleh keputusasaan murni, mulai melapisi bagian dalam topi fedora kesayangannya dengan busa tersebut. Ia memotong, menempel (menggunakan selotip motif kucing yang entah dari mana datangnya), dan membentuk busa itu hingga pas di dalam topinya. Hasilnya adalah sebuah topi yang tampak normal dari luar, tetapi memiliki lapisan peredam tebal di dalamnya.
+
+Dengan jantung berdebar (yang detaknya pun samar-samar tertutup suara krrrssshhh), Pak Agil mengenakan topi modifikasinya. Ia berdiri diam, berkonsentrasi penuh, mencoba mendeteksi perubahan sekecil apa pun.
+
+Dan... tidak ada. Suara sepatu roda masih ada, nyaring dan jelas seperti sebelumnya. Topi busa itu sama tidak bergunanya dengan mencoba menjelaskan warna pada orang yang belum pernah melihat. Pak Agil melepaskan topinya, melemparkannya ke tumpukan barang bekas di sudut gudang. Busa Peredam Cap Badak Ngantuk ternyata hanyalah harapan palsu dalam bentuk poliuretan.
+
+Bu Lilis mendekat, menepuk pundak suaminya dengan lembut. Ia kemudian mengambil secarik kertas dan pena dari sakunya (kini menjadi perlengkapan standar setiap warga Kota Dengung) dan menulis: "Mungkin kita hanya perlu belajar berdansa dengannya, Mas."
+
+Pak Agil menatap catatan itu, lalu menatap mata istrinya yang lelah namun penuh pengertian. Mungkin Bu Lilis benar. Mungkin perlawanan itu sia-sia. Mungkin satu-satunya jalan adalah menerima absurditas ini sebagai bagian baru dari kenyataan. Ia mengambil topi busanya kembali dari tumpukan barang, membersihkannya, dan memakainya lagi. Bukan karena ia berharap busa itu bekerja, tetapi karena entah bagaimana, memakai topi yang diisi busa peredam terasa seperti pernyataan sikap yang tepat dalam menghadapi dunia yang tiba-tiba dipenuhi suara sepatu roda tak terlihat.
+
+## Bab 5: Normalitas Baru yang Berderit
+
+Bulan-bulan berganti. Suara sepatu roda tidak pergi. Ia menjadi bagian dari lanskap auditori permanen Kota Dengung, seperti suara dengungan rendah dari pabrik acar timun atau teriakan sesekali dari Profesor Piko tentang konspirasi merpati terbaru (kali ini melibatkan penggunaan remah roti sebagai alat pengendali pikiran).
+
+Ajaibnya, kehidupan terus berjalan. Manusia adalah makhluk yang luar biasa adaptif, bahkan terhadap hal-hal yang paling tidak masuk akal sekalipun. Bahasa isyarat berkembang pesat, melahirkan dialek-dialek lokal yang rumit dan seringkali lucu. Sekolah-sekolah mulai memasukkan "Bahasa Isyarat Dengung Dasar" sebagai mata pelajaran wajib. Pertunjukan teater bisu dan pantomim mengalami kebangkitan popularitas yang luar biasa.
+
+Ironisnya, popularitas sepatu roda sebagai alat rekreasi atau transportasi menurun drastis. Tidak ada yang mau menambahkan lebih banyak suara sepatu roda ke dalam hidup mereka. Rak-rak sepatu roda di toko olahraga berdebu, digantikan oleh pajangan penyumbat telinga aneka warna dan model, serta buku-buku panduan bahasa isyarat.
+
+Pak Agil dan Bu Lilis mengembangkan sistem komunikasi mereka sendiri, campuran antara bahasa isyarat resmi, gerakan tangan pribadi yang hanya mereka mengerti, dan serangkaian kedipan mata serta tarikan alis yang kompleks. Sarapan pagi mereka kini diiringi oleh koreografi sunyi pemahaman dan kesalahpahaman kecil, yang entah bagaimana terasa lebih intim daripada percakapan verbal mereka sebelumnya. Pak Agil masih memakai topi busanya setiap hari, sebagai semacam jimat pribadi melawan absurditas.
+
+Profesor Piko Pangaribuan akhirnya menerbitkan bukunya, "Merpati Beroda: Konspirasi Auditif Global", yang secara mengejutkan menjadi bestseller lokal, meskipun sebagian besar pembeli mengaku membelinya karena sampulnya yang menampilkan merpati memakai helm dan sepatu roda mini. Maestro Sonatina yang Merdu terus menggelar konser "Simfoni Keresek Roda", menarik audiens setia yang mengklaim telah mencapai pencerahan auditori melalui kebisingan tersebut.
+
+Tidak ada yang pernah menemukan sumber suara sepatu roda itu. Teori berkisar dari eksperimen pemerintah yang salah, fenomena alam kuantum yang aneh, hingga lelucon kosmik oleh entitas superior yang bosan. Pada akhirnya, kebanyakan orang berhenti bertanya. Mereka menerima suara krrrssshhh-skutt-skutt sebagai latar belakang baru kehidupan mereka, seperti udara yang mereka hirup atau pajak yang mereka bayar.
+
+Kota Dengung tidak lagi hanya terkenal karena arsitektur miring dan acar timun fermentasinya. Kini ia juga dikenal sebagai kota tempat keheningan telah mati, digantikan oleh orkes sepatu roda tak berwujud yang dimainkan tanpa henti, sebuah pengingat abadi bahwa alam semesta memiliki selera humor yang sangat, sangat aneh. Dan di tengah semua itu, Pak Agil, dengan topi busanya, menyeruput teh paginya, mencoba mengingat seperti apa suara keheningan itu, dan mendapati bahwa ia hampir tidak bisa lagi membayangkannya. Mungkin, pikirnya sambil mengunyah roti panggangnya dengan hati-hati, ini tidak terlalu buruk. Setidaknya tidak pernah membosankan.
+
+---
+
+**Illustration:** "An overhead view of a slightly tilted, whimsical city street (Kota Dengung). People are communicating with exaggerated gestures and confused expressions. One man (Pak Agil) wears a fedora visibly stuffed with grey foam. Another eccentric man (Profesor Piko) stands on an overturned bin, pointing angrily at a pigeon wearing a tiny, imaginary roller skate helmet, while holding a sign that reads 'MERPATI RODA GILA!'. The air seems to vibrate with invisible sound waves depicted as subtle concentric lines, and everyone has a slightly pained look from the constant, unseen roller skate noise."

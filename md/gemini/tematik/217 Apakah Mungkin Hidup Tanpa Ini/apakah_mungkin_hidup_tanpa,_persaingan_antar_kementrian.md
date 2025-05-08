@@ -1,0 +1,87 @@
+# Ode Gembira Minim Gesekan Birokrasi
+
+Di Republik Aglomerasi Gado-Gado, atau RAGG, sebuah negara kepulauan yang peta resminya menyerupai tumpahan saus kacang kosmik, sebuah eksperimen sosial-politik paling ambisius sedang berlangsung. Dipicu oleh dekrit Presiden Seumur Hidup (yang kebetulan juga seorang filatelis fanatik perangko bergambar jamur), RAGG mencanangkan era "Nir-Saing Antar Instansi". Tujuannya mulia: menciptakan harmoni absolut di antara kementerian-kementerian, menghapus persaingan anggaran, ego sektoral, bahkan lomba tarik tambang antar departemen saat perayaan hari kemerdekaan. Cerita ini mengisahkan upaya heroik, sekaligus agak kikuk, untuk mewujudkan utopia birokrasi tersebut.
+
+## ## Peluncuran Piagam Kerukunan dan Sendok Sup yang Canggung
+
+Semuanya dimulai pada hari Selasa Kliwon yang cerah namun membingungkan. Bapak Agastya Purnomo, Menteri Koordinasi Urusan Kerukunan Absolut (Menko UKA), berdiri di podium yang terbuat dari bambu apus daur ulang dan gabus styrofoam bekas pembungkus televisi layar datar. Wajahnya berseri-seri, meski sedikit berkeringat di bawah sorotan lampu neon hemat energi yang baru dipasang kemarin lusa oleh Kementerian Penerangan Jalan dan Hal-Hal Remang Lainnya.
+
+"Saudara-saudara sebangsa dan setanah liat!" seru Menko Agastya, suaranya menggema sedikit tertahan oleh akustik Aula Harmoni Semesta yang belum sepenuhnya selesai direnovasi (proyek bersama antara Kementerian Pekerjaan Umum dan Kementerian Seni Kriya Lokal). "Hari ini adalah tonggak sejarah! Kita tinggalkan era kelam persaingan antar kementerian yang hanya menghasilkan lemparan stapler di rapat koordinasi dan sindiran halus di grup WhatsApp pejabat!"
+
+Di hadapannya, para menteri dan pejabat tinggi lainnya duduk dengan khidmat, atau setidaknya berusaha tampak khidmat. Ibu Ratri Wulandari, Menteri Pengadaan Sendok Garpu dan Urusan Sepele Lainnya (Menpen Segar USELA), diam-diam memoles gagang sendok sup di tas tangannya. Ia sedikit merindukan adrenalin saat berhasil 'mencuri' alokasi dana riset sendok sup anti-gravitasi dari Kementerian Riset dan Teknologi Terapan Kemarin Sore.
+
+Menko Agastya mengangkat sebuah piagam berbingkai emas imitasi yang berkilauan. "Inilah dia! Piagam Kerukunan Antar-Kementerian! Ditandatangani dengan tinta cumi-cumi organik hasil budidaya Kementerian Kelautan dan Perikanan Darat!"
+
+Piagam itu sendiri berisi kalimat-kalimat indah tentang kerjasama, sinergi, dan pentingnya tidak saling sikut saat mengambil kopi di pantry bersama. Poin utamanya adalah larangan keras terhadap segala bentuk kompetisi, baik yang terang-terangan maupun terselubung. Termasuk, namun tidak terbatas pada: membandingkan ukuran ruang kerja, jumlah staf ahli yang bisa bermain ukulele, atau kecepatan mobil dinas (meskipun semua mobil dinas kini dibatasi kecepatannya hingga 30 km/jam oleh peraturan Kementerian Perhubungan dan Perlambatan Umum).
+
+Acara peluncuran ditutup dengan sesi foto bersama. Terjadi sedikit kebingungan ketika dua menteri dari kementerian berbeda secara refleks mencoba berdiri di posisi paling tengah, sebelum akhirnya saling mempersilakan dengan senyum kaku dan sedikit tarikan di sudut bibir. Sesi makan siang bersama menjadi ajang pembuktian pertama. Para menteri saling menawarkan lauk, memuji masakan katering (yang notabene disediakan oleh unit usaha Kementerian Koperasi dan Usaha Sambilan), dan berusaha keras tidak melirik piring kolega untuk melihat siapa yang mengambil ayam goreng bagian paha paling besar. Ibu Ratri hampir saja secara otomatis membandingkan kilau sendok sup di mejanya dengan meja sebelah, namun berhasil menahan diri dan malah memuji motif taplak meja dari Kementerian Tekstil dan Benang Kusut. Era baru telah dimulai, dengan kecanggungan yang terasa kental seperti kuah lontong sayur kemarin pagi.
+
+## ## Profesor Kresno dan Alat Deteksi Ambisi Terselubung
+
+Untuk memastikan semangat Nir-Saing benar-benar meresap ke tulang sumsum birokrasi, Menko Agastya mengandalkan inovasi dari Profesor Doktor Insinyur Kresno Adiwijaya. Profesor Kresno adalah Kepala Lembaga Riset Keharmonisan Spasial (LRKS), sebuah lembaga semi-otonom yang kantornya terletak di bekas gudang penyimpanan pupuk urea, dihiasi mural bergambar atom-atom berpegangan tangan.
+
+Profesor Kresno, seorang pria paruh baya dengan rambut menyerupai sarang burung manyar yang ditinggal penghuninya dan kacamata setebal dasar botol kecap, adalah seorang jenius eksentrik. Ia percaya bahwa harmoni, seperti medan magnet atau sinyal Wi-Fi, dapat diukur dan dimanipulasi. Ciptaan pertamanya untuk era baru ini adalah "Harmoni-Meter". Alat ini berbentuk seperti termometer digital raksasa dengan antena spiral di ujungnya.
+
+"Cara kerjanya sederhana, Bapak Menko," jelas Profesor Kresno saat demonstrasi di ruang rapat Menko UKA. "Harmoni-Meter ini mendeteksi gelombang alfa-beta-gama-delta-epsilon-hingga-omega yang dipancarkan oleh interaksi antar-individu di suatu ruangan. Semakin harmonis, semakin tinggi angkanya dan semakin hijau warnanya. Jika terdeteksi adanya friksi, persaingan, atau pikiran untuk menyembunyikan laporan kemajuan dari kementerian lain, angkanya turun dan warnanya berubah menjadi... nah, semacam oranye kecoklatan tidak menarik."
+
+Harmoni-Meter segera dipasang di setiap ruang rapat antar-kementerian, pantry bersama, bahkan di dekat mesin fotokopi. Awalnya, alat ini sering menunjukkan warna oranye kecoklatan, terutama saat pembahasan anggaran atau pembagian tugas proyek bersama. Namun, secara bertahap, para pejabat belajar mengendalikan ekspresi dan bahkan pikiran mereka agar Harmoni-Meter tetap hijau. Rapat menjadi sangat sopan, penuh senyum simpul, dan minim perdebatan substantif. Kemajuan proyek bersama melambat drastis karena tidak ada yang berani mengkritik atau menyarankan perbaikan yang mungkin dianggap sebagai upaya 'menonjolkan diri'.
+
+Tidak puas dengan Harmoni-Meter, Profesor Kresno mengembangkan "Alat Deteksi Ambisi Terselubung" (ADAT). Alat ini lebih portabel, berbentuk seperti pemindai harga di supermarket, dan mengeluarkan bunyi 'ting!' lembut jika mendeteksi niat kompetitif dalam radius tiga meter.
+
+"ADAT bekerja dengan menganalisis fluktuasi mikro-ekspresi, pola pernapasan tak sadar, dan frekuensi kedipan mata yang terkait dengan dorongan untuk mengungguli orang lain," terang Profesor Kresno dengan bangga. "Sangat sensitif. Bahkan niat untuk mengambil biskuit terakhir di toples rapat pun bisa terdeteksi jika dilandasi motif persaingan."
+
+Penggunaan ADAT di lingkungan kementerian menimbulkan suasana yang lebih aneh lagi. Para pegawai negeri sipil berjalan lebih pelan, berbicara lebih hati-hati, dan menghindari kontak mata terlalu lama. Ada laporan bahwa beberapa pejabat mulai berlatih meditasi Zen hanya agar bisa melewati koridor tanpa memicu bunyi 'ting!' dari ADAT yang dibawa oleh Satuan Tugas Pengawas Kerukunan (Satgas Peka) yang baru dibentuk. Wayan Kadek Sudarmaji, staf magang baru di Menko UKA, menghabiskan sebagian besar waktunya dengan pura-pura sibuk merapikan kertas atau menatap langit-langit agar tidak sengaja memancarkan 'ambisi' saat diminta mengambilkan kopi untuk atasannya.
+
+## ## Misteri Stapler yang Hilang dan Kopi Rasa Asparagus
+
+Meskipun teknologi Profesor Kresno tampak efektif di permukaan, kerukunan absolut ternyata sulit dicapai. Insiden-insiden kecil mulai terjadi, menguji batas kesabaran dan semangat Nir-Saing. Dimulai dari hal sepele: stapler di ruang rapat bersama sering menghilang secara misterius, hanya untuk muncul kembali beberapa hari kemudian di laci meja Kementerian Pertanian dan Holtikultura Urban, terisi staples ukuran berbeda. Lalu, tinta printer di lantai tiga (digunakan bersama oleh Kementerian Pendidikan Karakter dan Kementerian Olahraga Rekreasi) selalu habis lebih cepat dari perkiraan.
+
+Puncaknya adalah insiden kopi rasa asparagus. Suatu pagi, mesin kopi otomatis di pantry lantai lima, yang merupakan fasilitas bersama antara Kementerian Keuangan dan Penghematan Ekstrem dengan Kementerian Pariwisata dan Cinderamata Lokal, mengeluarkan kopi yang rasanya... aneh. Beberapa pegawai menggambarkannya sebagai "sedikit pahit, ada aroma tanah basah, dan aftertaste seperti asparagus rebus yang terlupakan di kulkas".
+
+Kepanikan senyap melanda. Satgas Peka segera diturunkan, lengkap dengan ADAT dan Harmoni-Meter portabel. Mereka menginterogasi setiap pegawai yang mengambil kopi pagi itu. Harmoni-Meter menunjukkan level hijau stabil – semua orang tampak tenang dan kooperatif, meski wajah mereka sedikit pucat. ADAT hanya berbunyi 'ting!' sesekali, itupun ketika seseorang teringat belum membayar cicilan panci multifungsi.
+
+Kecurigaan mulai beredar dalam bisik-bisik di toilet atau melalui pesan terenkripsi menggunakan sandi morse ketukan jari di meja. Siapa pelaku sabotase halus ini? Apakah ini bentuk persaingan baru yang lebih licik, di luar jangkauan deteksi alat Profesor Kresno?
+
+Perhatian sempat tertuju pada Ibu Ratri Wulandari dari Menpen Segar USELA. Beberapa saksi mata mengaku melihatnya berlama-lama di dekat mesin kopi sehari sebelumnya, sambil membawa tas jinjing yang tampak mencurigakan. Namun, saat dikonfrontasi (dengan sangat sopan dan hati-hati, tentu saja), Ibu Ratri menjelaskan bahwa ia hanya sedang melakukan riset perbandingan ergonomi gagang cangkir kopi standar pemerintah dengan cangkir bermotif batik Mega Mendung produksi UMKM binaan kementeriannya. Tas jinjingnya berisi prototipe sendok pengaduk anti-tumpah. Alibinya kuat, dan Harmoni-Meter di ruangan tetap hijau cemerlang.
+
+Kecurigaan kemudian beralih pada Pak Bejo, petugas kebersihan paruh waktu yang terkenal sedikit ceroboh dan sering salah meletakkan barang. Mungkin saja ia tidak sengaja menumpahkan sesuatu ke dalam tangki air mesin kopi? Atau salah memasukkan bubuk kopi? Pak Bejo, ketika ditanyai (lagi-lagi dengan penuh kehati-hatian agar tidak menyinggung), hanya menggeleng bingung. Ia mengaku hari itu hanya membersihkan lantai dan mengosongkan tempat sampah. Ia bahkan menawarkan untuk mencicipi kopi 'rasa aneh' itu, tapi Satgas Peka dengan halus menolak. Misteri kopi asparagus tetap tak terpecahkan, menjadi semacam legenda urban di kalangan birokrat RAGG. Insiden ini, meskipun kecil, menanamkan benih keraguan: apakah harmoni yang dipaksakan ini benar-benar berfungsi?
+
+## ## Peresmian Jembatan Toleransi dan Bencana Dua Nuansa Beige
+
+Klimaks dari eksperimen Nir-Saing RAGG dijadwalkan pada acara Peresmian Jembatan Toleransi Antar-Departemen. Jembatan ini, sebuah struktur megah (menurut standar RAGG) yang menghubungkan gedung Kementerian Sosial dan Pengentasan Gundah Gulana dengan gedung Kementerian Kebudayaan dan Festival Tahunan, adalah simbol puncak kerjasama. Proyek ini melibatkan tidak kurang dari tujuh kementerian, mulai dari desain (Kementerian Pekerjaan Umum bekerja sama dengan Kementerian Seni Kriya Lokal), pembiayaan (Kementerian Keuangan dan Penghematan Ekstrem), pengadaan material (Kementerian Perindustrian dan Barang Jadi), hingga perencanaan acara peresmian (gabungan antara Menko UKA, Kementerian Informasi dan Klarifikasi Isu, serta Menpen Segar USELA untuk urusan sendok garpu acara).
+
+Semua persiapan berjalan dengan sangat... harmonis. Rapat koordinasi dipenuhi anggukan kepala dan pujian. Setiap keputusan diambil melalui konsensus bulat setelah diskusi panjang yang hati-hati agar tidak ada yang merasa pendapatnya dikesampingkan. Harmoni-Meter di ruang rapat proyek hampir selalu menunjukkan warna hijau zamrud yang menenangkan. ADAT hanya berbunyi sesekali, biasanya saat ada yang berpikir untuk pulang lebih awal.
+
+Namun, di hari H, bencana terjadi. Bukan bencana struktural – jembatannya kokoh, dibangun dengan presisi yang mengejutkan mengingat minimnya perdebatan teknis. Bencana itu bersifat estetis, namun dampaknya luar biasa bagi kerukunan yang rapuh.
+
+Dua spanduk raksasa dijadwalkan untuk dibentangkan di kedua ujung jembatan. Spanduk pertama, diproduksi oleh Kementerian Sosial, bertuliskan: "Melangkah Bersama Menuju Kesejahteraan Tanpa Pandang Departemen". Spanduk kedua, dari Kementerian Kebudayaan, berbunyi: "Harmoni dalam Keberagaman Birokrasi Adalah Seni Tertinggi". Masalahnya: kedua kementerian, dalam upaya untuk tidak saling 'mengungguli' dalam desain, secara independen memutuskan untuk menggunakan warna latar belakang yang paling netral dan tidak menyinggung: beige.
+
+Tapi, bukan beige yang sama.
+
+Spanduk Kementerian Sosial menggunakan warna Beige Pasir Sahara Saat Senja, sementara spanduk Kementerian Kebudayaan memilih Beige Gading Gajah Setelah Mandi Lumpur. Perbedaannya tipis, nyaris tak kasat mata bagi orang awam. Namun, bagi mata terlatih para birokrat yang selama berbulan-bulan hidup di bawah tekanan Harmoni-Meter dan ADAT, perbedaan dua nuansa beige itu terasa seperti jurang pemisah yang menganga.
+
+Saat kedua spanduk dibentangkan secara bersamaan, terdengar desahan kolektif dari kerumunan pejabat. Menko Agastya Purnomo memucat. Profesor Kresno buru-buru mengarahkan Harmoni-Meter raksasanya ke arah kerumunan; jarumnya bergetar hebat di zona oranye kecoklatan. ADAT di tangan Satgas Peka mulai berbunyi 'ting! ting! ting!' tanpa henti seperti mesin kasir di hari gajian.
+
+Di tengah kerumunan, seorang pejabat eselon IV dari Kementerian Keuangan berbisik kepada rekannya, "Sudah kuduga, Kementerian Kebudayaan selalu ingin tampil lebih 'artistik', bahkan dalam memilih beige." Rekannya dari Kementerian Sosial balas berbisik, "Justru beige kami yang lebih mencerminkan kesederhanaan dan kepedulian sosial!" Dalam sekejap, suasana yang tadinya penuh senyum kaku berubah menjadi tegang. Bisik-bisik menyebar, tatapan curiga dilayangkan. Ibu Ratri terlihat mencengkeram sendok sup cadangan di tasnya.
+
+## ## Menemukan Keseimbangan (yang Tetap Absurd)
+
+Insiden 'Dua Nuansa Beige' menjadi titik balik. Menko Agastya Purnomo menyadari bahwa harmoni absolut yang dipaksakan ternyata sama tidak produktifnya dengan persaingan sengit. Rapat darurat segera diadakan (kali ini Harmoni-Meter dan ADAT sengaja dimatikan 'karena alasan teknis').
+
+"Saudara-saudara," kata Menko Agastya dengan nada lelah namun tulus, "mungkin... mungkin kita terlalu ekstrem. Mungkin sedikit gesekan itu perlu untuk menghasilkan api kreativitas? Mungkin beige yang sedikit berbeda itu tidak apa-apa?"
+
+Terjadi keheningan sesaat, lalu Ibu Ratri Wulandari angkat bicara, "Dengan segala hormat, Bapak Menko, saya setuju. Terus terang, saya sedikit rindu sensasi memenangkan tender pengadaan penjepit kertas paling ergonomis. Tentu saja, dengan cara yang sehat dan sportif."
+
+Yang mengejutkan, banyak menteri lain mengangguk setuju. Mereka mengakui bahwa meskipun era Nir-Saing bertujuan baik, pelaksanaannya membuat pekerjaan menjadi lambat, membosankan, dan penuh kepura-puraan. Mereka merindukan sedikit tantangan, sedikit adu argumen (yang konstruktif, tentu saja), bahkan mungkin sedikit perbedaan pendapat soal warna beige.
+
+Akhirnya, setelah diskusi panjang (yang kali ini terasa lebih hidup dan otentik), RAGG memutuskan untuk merevisi kebijakan. Era Nir-Saing digantikan dengan era "Kompetisi Sehat Minim Gesekan" (KSMG). Aturan baru ini mengizinkan kompetisi dalam batas-batas tertentu, yang diatur oleh serangkaian peraturan yang lebih absurd lagi.
+
+Misalnya, kompetisi anggaran diperbolehkan, tetapi pemenangnya wajib mentraktir kopi (bukan rasa asparagus) kepada pihak yang 'kalah'. Adu argumen dalam rapat diizinkan, tetapi volume suara tidak boleh melebihi 60 desibel (dipantau oleh 'Desibel-o-Meter Harmonis' ciptaan baru Profesor Kresno). Perbedaan pendapat soal warna beige? Diperbolehkan, asalkan disertai presentasi PowerPoint minimal 10 slide yang menjelaskan filosofi di balik pilihan warna tersebut.
+
+Piagam Kerukunan Antar-Kementerian yang berbingkai emas imitasi kini digunakan sebagai tatakan gelas raksasa di lobi utama Menko UKA. Harmoni-Meter dan ADAT disimpan di gudang LRKS, kadang-kadang dikeluarkan untuk acara-acara seremonial atau jika ada kecurigaan serius tentang 'kompetisi tidak sehat' (seperti menyembunyikan remote AC).
+
+Kehidupan di RAGG kembali normal, atau setidaknya 'normal' menurut standar mereka. Persaingan antar kementerian kembali ada, namun kini dibungkus dengan lapisan kesopanan ekstra tebal dan aturan-aturan aneh. Apakah mungkin hidup tanpa persaingan antar kementerian? Mungkin tidak sepenuhnya. Tapi Republik Aglomerasi Gado-Gado telah membuktikan bahwa mencoba melakukannya bisa menghasilkan cerita yang sangat panjang, sedikit melelahkan, dan luar biasa absurd. Wayan Kadek Sudarmaji, sang staf magang, masih sering terlihat bingung, tetapi setidaknya sekarang ia bisa mengambil biskuit terakhir di toples tanpa takut memicu alarm.
+
+---
+
+**Illustration:** "An absurdist scene in an overly formal government office in the fictional Republik Aglomerasi Gado-Gado. Several bureaucrats in stiff, slightly mismatched uniforms are gathered around a giant, thermometer-like device labeled 'Harmoni-Meter' which is showing an alarming orange-brown color. In the foreground, two officials are subtly glaring at each other over two large banners hanging side-by-side: one is 'Sahara Sand Beige at Dusk' and the other is 'Elephant Ivory Beige After a Mud Bath'. The difference in beige is almost imperceptible. An intern in the corner looks utterly confused, holding a coffee cup suspiciously smelling like asparagus. A small, handheld scanner labeled 'ADAT' held by a guard is flashing and beeping frantically near the beige banners."

@@ -1,0 +1,111 @@
+# Pusat Pemulihan Meridian Miring
+
+Komet Wibisana tidak yakin persis bagaimana ia bisa berakhir di tempat yang baunya seperti kombinasi kertas tua, lem kanji yang sedikit basi, dan keputusasaan geografis yang samar. Tempat itu menyebut dirinya "Pusat Pemulihan Meridian Miring", sebuah nama yang terdengar seperti judul puisi buruk karya seorang surveyor yang sedang patah hati. Komet hanya ingat samar-samar tentang intervensi keluarganya yang melibatkan sebuah atlas dunia edisi kolektor berukuran masif, teriakan, beberapa lemparan bantal sofa berbentuk benua Afrika, dan akhirnya, sebuah perjalanan mobil yang panjang di mana satu-satunya hiburan adalah mencoba menebak koordinat setiap sapi yang mereka lewati di pinggir jalan.
+
+Kedatangannya disambut oleh koridor panjang yang dindingnya dilapisi peta-peta cuaca usang yang warnanya sudah pudar menjadi nuansa krem dan biru pucat yang membosankan. Udara terasa berat, seolah dipenuhi oleh garis lintang dan bujur yang tak terlihat. Seorang perawat, atau mungkin petugas kebersihan—sulit dibedakan dengan seragam abu-abu tak berbentuknya—berjalan melewatinya dengan gaya berjalan yang aneh, sedikit miring ke kiri, seolah-olah sedang secara naluriah mengikuti kelengkungan bumi pada paralel ke-45 Utara.
+
+"Selamat datang di Meridian Miring, Tuan Wibisana," sebuah suara menggelegar, namun dengan nada datar yang aneh, menyambutnya. Itu adalah Dr. Eustachius Skala, kepala sekaligus satu-satunya dokter (sejauh yang Komet tahu) di fasilitas tersebut. Dr. Skala adalah perwujudan fisik dari ensiklopedia tua yang terlupakan: rambutnya berantakan seperti perbatasan negara yang disengketakan, dan ia memakai kacamata dengan lensa setebal dasar botol soda Vostok-Cola edisi terbatas, yang membuat matanya tampak seperti dua pulau kecil yang terdistorsi oleh proyeksi peta yang salah. "Kami harap Anda menemukan tempat ini... sesuai dengan skala ekspektasi Anda." Sebuah kedipan mata, atau mungkin hanya kedutan saraf akibat terlalu lama menatap garis kontur.
+
+Komet diberitahu bahwa ia menderita Kartografi Kompulsif Tingkat Lanjut (KKTL), sebuah kondisi yang, menurut brosur penerimaan setebal direktori telepon kota kecil, ditandai dengan "dorongan tak terkendali untuk mengidentifikasi, mengklasifikasikan, melipat, atau sekadar menatap peta dalam bentuk apa pun, seringkali dengan mengorbankan kebersihan pribadi, hubungan sosial, dan kemampuan untuk mengingat di mana kunci mobil diletakkan." Komet harus mengakui, diagnosis itu cukup akurat, terutama bagian kunci mobil.
+
+Di ruang rekreasi—yang lebih mirip gudang arsip kartografi yang gagal—Komet diperkenalkan kepada beberapa penghuni lainnya. Ada Aurora Lintang, seorang wanita paruh baya dengan rambut diikat cepol ketat, yang terobsesi menggambar ulang perbatasan negara sesuai dengan "estetika Feng Shui geografis" versinya sendiri. Lalu Guntur Khatulistiwa, pria kurus dengan mata liar yang selalu membawa setumpuk peta kertas bekas dan percaya bahwa ia bisa melipat ruang dan waktu jika menemukan kombinasi lipatan yang tepat pada peta Semenanjung Kamchatka. Dan yang paling aneh, Nebula Meridian, seorang pemuda yang tampaknya hanya bisa berkomunikasi menggunakan koordinat geografis. Ketika Komet mencoba menyapanya, Nebula hanya menatap kosong dan bergumam, "51°30′26″ LU, 0°7′39″ BB... Teh sore akan segera disajikan." Komet kemudian menyadari itu adalah koordinat Big Ben di London. Rupanya, itu cara Nebula mengatakan "Halo, selamat datang."
+
+Narasi Komet tentang hari-hari pertamanya mungkin sedikit kabur. Ada perasaan disorientasi yang konstan, seolah-olah kutub magnet pribadinya sedikit bergeser. Apakah Dr. Skala benar-benar mengukur jarak ke kamar mandi menggunakan jengkal tangannya? Apakah makanan di kantin benar-benar disajikan dalam piring berbentuk benua (ia bersumpah makan siang kemarin disajikan di atas piring berbentuk Australia, lengkap dengan Tasmania sebagai mangkuk sambal)? Atau apakah ini semua hanya efek samping dari penarikan peta yang parah? Sulit dikatakan.
+
+## Rutinitas Rotasi Bumi dan Terapi Tektonik
+
+Kehidupan di Meridian Miring berputar pada poros rutinitas yang anehnya sekaku garis meridian utama. Pagi dimulai dengan "Senam Sinkronisasi Kutub", di mana pasien diharuskan melakukan peregangan sambil menghadap utara geografis yang sebenarnya (yang, menurut Dr. Skala, sedikit berbeda setiap hari karena goyangan sumbu bumi, atau mungkin karena dia lupa di mana utara kemarin).
+
+Sesi terapi kelompok, yang diberi nama bombastis "Konfrontasi Kontinental", adalah acara utama. Di sini, pasien berkumpul di sekitar sebuah globe besar yang agak penyok (Komet curiga Guntur pernah mencoba melipatnya) dan didorong untuk "mengungkapkan perasaan terdalam mereka tentang isobarisobar, batas lempeng tektonik, dan ketidakadilan inheren dari proyeksi Mercator." Perdebatan seringkali memanas.
+
+"Sungai Nil jelas lebih superior!" seru Aurora suatu pagi, mengacungkan spidol merah. "Lihat lekukannya yang anggun melintasi Mesir! Amazon itu terlalu... berantakan. Seperti coretan anak TK dengan spidol hijau!"
+
+"Omong kosong!" balas Guntur, hampir melompat dari kursinya. "Kau tidak memperhitungkan fraktal garis pantai deltanya! Jika kau mengukurnya hingga ke tingkat molekuler, Amazon jelas lebih panjang! Dan lagi pula," tambahnya dengan nada konspiratif, "jika kau melipat peta Delta Nil dengan Lipatan Piramida Ganda Terbalik, kau bisa mengakses dimensi saku yang berisi resep acar mentimun Firaun asli!"
+
+Nebula, seperti biasa, menyumbangkan wawasannya dengan caranya sendiri. "3°43′ LS, 11°48′ BT... Seseorang lupa menyiram toilet di lantai dua."
+
+Terapi individu, yang disebut Dr. Skala sebagai "Navigasi Narsisme", bahkan lebih aneh lagi. Komet menghabiskan satu sesi penuh mencoba menggambar peta Pulau Paskah dari ingatan menggunakan spageti dingin dan saus tomat sebagai tinta, sementara Dr. Skala mengamati dengan intens, sesekali bergumam tentang "akurasi garis pantai" dan "integritas struktural moai spageti". Di sesi lain, ia harus bermeditasi sambil menatap sebuah peta dunia di mana semua benua telah ditukar posisinya (Afrika di tempat Asia, Amerika Selatan di Kutub Utara, dll.), sebuah latihan yang dirancang untuk "memutus keterikatan emosional pada konfigurasi geografis yang arbitrer." Latihan favorit Dr. Skala adalah "Menahan Diri dari Atlas", di mana pasien dikunci di ruangan yang dipenuhi rak-rak berisi atlas paling langka dan indah, dengan instruksi tegas untuk tidak menyentuh, melihat terlalu dekat, atau bahkan memikirkan tentang indeks di halaman belakang. Komet biasanya gagal dalam tiga puluh detik pertama.
+
+Di tengah semua keanehan ini, Komet mulai memperhatikan satu detail yang konsisten. Di ruang rekreasi utama, tergantung sebuah peta dinding dunia yang sangat besar dan tampak kuno. Peta itu indah, digambar tangan dengan detail yang luar biasa, tetapi ada satu kejanggalan: noda tinta hitam pekat yang aneh dan tidak berbentuk menutupi sebagian besar wilayah Antartika. Dr. Skala sangat protektif terhadap peta ini. Pasien dilarang keras menyentuhnya, dan setiap kali ada yang bertanya tentang noda itu, Dr. Skala akan mengalihkan pembicaraan dengan kecepatan seorang diplomat yang mencoba menghindari pertanyaan tentang anggaran pertahanan negaranya. Dia menyebut area bernoda itu sebagai "Zona Terlarang Kutub"—tempat di mana "pemahaman kita tentang realitas menjadi sedikit... licin."
+
+Komet juga memperhatikan kebiasaan Guntur Khatulistiwa. Setiap malam sebelum tidur, Guntur akan mengambil selembar peta kertas bekas—biasanya peta jalur bus kota atau diagram jaringan pipa ledeng—dan dengan hati-hati melipatnya menjadi pola segitiga tiga dimensi yang rumit dan presisi. Dia melakukannya dengan konsentrasi seorang ahli bedah otak yang sedang melakukan operasi paling penting dalam karirnya. Komet menganggapnya hanya sebagai salah satu dari banyak kebiasaan eksentrik Guntur, seperti keyakinannya bahwa burung dara adalah agen rahasia yang dikirim oleh perusahaan pembuat globe untuk memata-matai pengguna peta independen.
+
+Ingatan Komet tentang periode ini masih terasa seperti peta yang dilipat berkali-kali dengan cara yang salah. Detail-detail tampak jelas sesaat, lalu kabur atau bertentangan dengan detail lainnya. Apakah Nebula benar-benar pernah memberikan koordinat tepat untuk lokasi kaus kaki Komet yang hilang? Apakah Aurora pernah berhasil 'memperbaiki' perbatasan Swiss sehingga terlihat lebih mirip sepotong keju Gruyère? Mungkin saja. Di Meridian Miring, batas antara realitas dan obsesi geografis adalah garis putus-putus yang sangat tipis.
+
+## Hilangnya Sang Ahli Pulau dan Teka-Teki Lipatan
+
+Kehidupan di Meridian Miring, dengan segala keanehannya, memiliki ritme tersendiri, seperti pasang surut yang diatur oleh peta fase bulan yang tergantung di lorong (yang, tentu saja, tidak akurat secara astronomis). Namun, ritme itu tiba-tiba terganggu ketika salah satu pasien, seorang pria pendiam bernama Pak Samudra Pasifik (nama aslinya terlupakan, semua orang memanggilnya berdasarkan obsesinya pada pulau-pulau kecil tak berpenghuni di Pasifik Selatan), menghilang tanpa jejak.
+
+Suatu pagi, tempat tidurnya kosong. Tidak ada tanda-tanda perkelahian, tidak ada catatan, hanya keheningan yang aneh. Satu-satunya petunjuk adalah selembar peta kecil Kepulauan Pitcairn yang tergeletak di atas bantalnya, terlipat menjadi bentuk segitiga tiga dimensi yang rumit dan familier. Itu adalah lipatan khas Guntur Khatulistiwa.
+
+Kepanikan—atau setidaknya, versi panik ala Meridian Miring, yang lebih mirip kebingungan terstruktur—menyebar di antara para pasien. Aurora Lintang langsung menyalahkan "Kartel Kartografi Rahasia", sebuah entitas jahat yang menurutnya bertanggung jawab atas desain perbatasan yang tidak estetis di seluruh dunia dan penculikan para ahli geografi yang terlalu kritis. Guntur Khatulistiwa, di sisi lain, tampak pucat pasi dan terus bergumam tentang "konsekuensi tak terduga dari pelipatan dimensi orde ketujuh". Nebula Meridian, ketika ditanya apakah dia tahu sesuatu, hanya memberikan serangkaian koordinat yang, setelah diperiksa di atlas tua di perpustakaan, merujuk ke Segitiga Bermuda. Sangat membantu.
+
+Dr. Skala tampak lebih gelisah dari biasanya. Kacamata tebalnya terus melorot di hidungnya, dan ia mulai mondar-mandir di koridor sambil mengukur langkahnya dengan presisi yang mencurigakan. Dia mengumumkan bahwa Pak Samudra kemungkinan besar mengalami "episode disosiatif geografis akut" dan memutuskan untuk "mencari perspektif baru" di luar klinik. Penjelasan yang sama sekali tidak meyakinkan, bahkan menurut standar Meridian Miring. Malam itu, Dr. Skala terlihat memasang gembok tambahan—yang tampak terbuat dari kuningan padat dan diukir dengan simbol-simbol astrolabe kuno—di pintu Ruang Peta Utama, tempat Peta Dunia Besar dengan noda Antartika tergantung.
+
+Bisikan-bisikan aneh mulai beredar di antara pasien yang tersisa. Ada yang menyebut tentang "Pengawas Proyeksi", sosok bayangan yang konon mengawasi operasional klinik dari lokasi yang dirahasiakan (mungkin dari sebuah bunker di bawah Palung Mariana, atau apartemen studio di atas toko roti di Jenewa). Ada juga cerita tentang instruksi-instruksi misterius yang kadang-kadang muncul di bawah pintu kantor Dr. Skala, ditulis pada perkamen dengan tinta yang terbuat dari sari buah beri langka dari Pegunungan Andes.
+
+Komet, yang merasa kecurigaannya terhadap Dr. Skala semakin menguat (atau mungkin hanya bosan menggambar peta dengan spageti), memutuskan bahwa ia harus mencari tahu apa yang sebenarnya terjadi. Tapi narasinya sendiri mulai terasa tidak stabil. Apakah bayangan yang dilihatnya bergerak di ujung koridor saat tengah malam itu nyata, atau hanya efek dari kurang tidur dan terlalu banyak menatap garis isobarik di peta cuaca? Apakah suara dengungan rendah yang kadang terdengar dari balik dinding Ruang Peta Utama itu mesin misterius, atau hanya pipa air tua yang perlu diperbaiki? Ingatannya tentang percakapan dengan pasien lain terasa terfragmentasi, seperti peta yang sobek dan ditempel kembali dengan urutan yang salah.
+
+## Operasi Atlas Tengah Malam
+
+Dipicu oleh hilangnya Pak Samudra dan perilaku Dr. Skala yang semakin aneh, Komet memutuskan untuk membentuk aliansi yang tidak mungkin: dirinya sendiri, Aurora Lintang (yang termotivasi oleh keinginan untuk 'membebaskan' peta-peta dari 'penjara' Dr. Skala), dan Guntur Khatulistiwa (yang merasa bersalah karena lipatannya mungkin telah 'mengirim' Pak Samudra ke dimensi yang salah, mungkin dimensi di mana semua jalan buntu). Nebula Meridian setuju untuk 'membantu' dari jarak jauh dengan menyediakan 'navigasi koordinat' jika diperlukan, meskipun bantuannya sejauh ini lebih sering menghasilkan kebingungan daripada kejelasan.
+
+Misi mereka: menyusup ke Ruang Peta Utama pada tengah malam dan mencari tahu apa yang ada di balik Peta Dunia Besar dan noda misterius di Antartika. Rencana mereka, yang dirancang oleh Aurora dengan diagram alir yang digambar di belakang peta menu kantin, melibatkan pengalihan perhatian perawat jaga (dengan memulai perdebatan sengit tentang status politik Sahara Barat), menonaktifkan robot pembersih penjaga (yang dikenal sangat agresif jika mendeteksi debu di atas rata-rata), dan yang paling sulit, membuka gembok astrolabe kuno di pintu Ruang Peta.
+
+Malam itu, suasana di Meridian Miring terasa lebih tegang dari biasanya. Bulan purnama bersinar melalui jendela koridor, membiaskan cahaya pada lensa kacamata Dr. Skala saat ia melakukan patroli terakhirnya, langkah kakinya menggema seperti detak jam geologi.
+
+Pengalihan perhatian berjalan lebih baik dari yang diharapkan. Aurora berhasil memancing perawat jaga ke dalam diskusi filosofis yang mendalam tentang apakah Greenland lebih cocok diklasifikasikan sebagai pulau terbesar atau benua terkecil, sebuah topik yang tampaknya sangat diminati oleh perawat tersebut.
+
+Menghadapi robot pembersih, R0-B3RT (Robotik Otomatis Bersih Ruangan Tingkat Tiga), terbukti lebih sulit. R0-B3RT, sebuah mesin berbentuk cakram perak mengkilap dengan sikat berputar yang tampak mengancam, tampaknya telah diprogram ulang untuk menjaga Ruang Peta. Ia menyerang dengan semprotan pembersih furnitur beraroma pinus kutub yang menyengat dan mencoba menyedot tali sepatu Guntur. Setelah pertarungan singkat yang melibatkan banyak manuver menghindar dan penggunaan strategis selembar peta lipat sebagai perisai sementara, Guntur berhasil menonaktifkan R0-B3RT dengan melipat kabel dayanya menjadi simpul Gordian geografis yang rumit.
+
+Tantangan terakhir adalah gembok astrolabe. Gembok itu tidak memiliki lubang kunci biasa, hanya serangkaian cincin berputar dengan simbol-simbol aneh. "Ini bukan gembok biasa," bisik Aurora, matanya bersinar karena tantangan intelektual. "Ini teka-teki proyeksi! Kita harus menyelaraskan simbol-simbol ini sesuai dengan... mungkin, sudut deklinasi matahari pada titik balik musim panas di Tropic of Capricorn?"
+
+Setelah beberapa menit mencoba berbagai kombinasi astronomi dan geografis yang sia-sia, Komet tiba-tiba mendapat ide. Dia teringat Nebula pernah menggumamkan serangkaian koordinat saat melihat gembok itu beberapa hari sebelumnya. "Coba ini," kata Komet, membisikkan angka-angka yang diingatnya. "29°58′45″ LU, 31°8′3″ BT."
+
+Aurora memutar cincin-cincin itu. Gembok itu berbunyi klik dan terbuka. "Piramida Giza!" seru Aurora. "Tentu saja! Selalu kembali ke Mesir Kuno!"
+
+Mereka menyelinap masuk ke Ruang Peta Utama. Ruangan itu remang-remang, hanya diterangi oleh cahaya bulan yang masuk melalui jendela tinggi. Di dinding terjauh, tergantung Peta Dunia Besar itu, tampak lebih mengesankan dan misterius dari sebelumnya. Noda tinta hitam di Antartika tampak berdenyut samar dalam kegelapan.
+
+Guntur mendekati peta itu, matanya terpaku pada noda hitam. "Ini bukan tinta," bisiknya, suaranya bergetar karena kegembiraan atau ketakutan. "Ini... sesuatu yang lain." Dia mengeluarkan selembar peta kertas dari sakunya—peta jaringan kereta bawah tanah London—dan mulai melipatnya menjadi pola segitiga tiga dimensi yang rumit, pola yang sama seperti yang ditemukan di tempat tidur Pak Samudra, pola yang sama seperti yang selalu dia buat.
+
+"Apa yang kau lakukan?" tanya Komet.
+
+"Saya tidak yakin," jawab Guntur, tangannya bergerak dengan kecepatan dan presisi yang menghipnotis. "Tapi saya punya firasat... lipatan ini bukan hanya untuk melipat kertas. Ini adalah kunci. Kunci untuk... sesuatu."
+
+Dia menyelesaikan lipatan segitiga itu dan dengan hati-hati, hampir dengan hormat, menempelkannya pada noda hitam di Antartika pada Peta Dunia Besar.
+
+## Kebenaran di Balik Kontur Kosong
+
+Untuk sesaat, tidak terjadi apa-apa. Keheningan di ruangan itu begitu pekat hingga Komet bisa mendengar detak jantungnya sendiri, berpacu seperti kereta ekspres di jalur Trans-Siberia. Lalu, terdengar bunyi gerinda pelan, seperti batu besar yang bergeser. Noda hitam di Antartika mulai bersinar lebih terang, dan bagian dinding tempat peta itu tergantung bergeser ke dalam, mengungkapkan sebuah lorong tersembunyi yang gelap.
+
+Ragu-ragu, Komet, Aurora, dan Guntur melangkah masuk. Lorong itu pendek dan berakhir di sebuah ruangan bundar kecil yang diterangi oleh cahaya lembut yang berasal dari sumber yang tidak terlihat. Di tengah ruangan, duduk di kursi berlengan beludru merah yang tampak tidak pada tempatnya, adalah Pak Samudra Pasifik. Dia tampak tenang, bahkan sedikit kosong, matanya terpaku pada sebuah objek di pangkuannya: sebuah peta dunia berukuran sedang, tetapi benar-benar kosong. Putih bersih dari kutub ke kutub, tanpa satu garis pun, tanpa satu nama pun.
+
+Berdiri di sampingnya adalah Dr. Eustachius Skala, tampak lelah namun lega. Dan di sebelahnya lagi, berdiri sosok tinggi yang mengenakan jubah berkerudung abu-abu gelap, wajahnya tersembunyi dalam bayangan. Sosok inilah, Komet menyadari dengan sedikit rasa dingin, yang pasti adalah "Pengawas Proyeksi" atau perwakilan dari kekuatan tak terlihat yang mengatur tempat ini.
+
+"Ah, para penyelidik kita," kata Dr. Skala, nadanya datar seperti dataran garam Bonneville. "Saya kira penjelasan sudah waktunya."
+
+Sosok berjubah itu mengangguk pelan, kerudungnya sedikit bergoyang. Suaranya, ketika berbicara, terdengar seperti kerikil yang digiling di bawah gletser—dingin, impersonal, dan sangat kuno. "Pusat Pemulihan Meridian Miring," kata sosok itu, "bukanlah tempat untuk menyembuhkan kecanduan peta, seperti yang Anda kira. Sebaliknya, ini adalah fasilitas untuk mengelola individu-individu seperti Anda—mereka yang, melalui obsesi atau kebetulan belaka, terlalu dekat untuk menemukan kebenaran mendasar tentang realitas geografis kita."
+
+"Kebenaran?" ulang Komet, merasa otaknya mencoba melakukan proyeksi peta yang terlalu rumit.
+
+"Bahwa peta dunia yang Anda kenal," lanjut sosok berjubah itu, menunjuk ke peta kosong di pangkuan Pak Samudra, "adalah sebuah konstruksi. Sebuah fabrikasi yang rumit dan elegan, dirancang dan dipelihara selama berabad-abad oleh organisasi saya, Konsorsium Kontur Kosong."
+
+"Fabrikasi? Tapi... kenapa?" tanya Aurora, spidol merahnya terkulai lemas di tangannya.
+
+"Untuk menyembunyikan kebenaran yang lebih besar, lebih... kosong," jawab Dr. Skala. "Kebenaran bahwa di balik semua garis dan nama itu, tidak ada apa-apa. Atau lebih tepatnya, ada potensi tak terbatas yang terlalu menakutkan bagi pikiran manusia biasa untuk dipahami. Peta kosong ini adalah representasi paling akurat dari dunia kita."
+
+Guntur menatap peta kosong itu, lalu pada lipatan segitiga di tangannya. "Jadi... lipatan saya?"
+
+"Sebuah anomali," kata sosok berjubah itu. "Sebuah 'kata sandi' darurat yang secara tidak sengaja Anda temukan kembali, mungkin dari ingatan leluhur kartografer pemberontak. Itu membuka akses ke... yah, ke sini. Ke tingkat pemahaman selanjutnya." Dia menunjuk Pak Samudra. "Dia sedang menjalani Fase Penerimaan. Belajar untuk merasa nyaman dengan kekosongan." Noda di Antartika pada Peta Dunia Besar, ternyata, adalah semacam tombol akses darurat ke markas Konsorsium, atau setidaknya ke ruang tunggu ini.
+
+Komet menatap peta kosong itu, lalu ke wajah tenang Pak Samudra, lalu ke Dr. Skala dan sosok berjubah misterius itu. Apakah ini kebenaran yang mengejutkan? Atau hanya delusi kolektif yang paling rumit dan terorganisir dalam sejarah? Otaknya terasa seperti globe yang diputar terlalu cepat.
+
+"Jadi... apa yang terjadi pada kami sekarang?" tanya Komet, suaranya nyaris tak terdengar.
+
+Dr. Skala tersenyum tipis, senyum seorang guru yang sabar menjelaskan konsep sulit kepada murid yang agak lambat. "Kembali ke kamar Anda, tentu saja. Dengan sedikit... penyesuaian memori. Mungkin secangkir teh herbal rasa Samudra Pasifik kami yang menenangkan akan membantu." Sosok berjubah itu hanya mengangguk setuju, seolah-olah 'penyesuaian memori' adalah prosedur standar seperti mengisi formulir pajak.
+
+Kehidupan di Pusat Pemulihan Meridian Miring kembali normal keesokan harinya. Atau setidaknya, senormal mungkin di tempat seperti itu. Komet, Aurora, dan Guntur tidak dapat mengingat dengan jelas peristiwa malam sebelumnya, hanya ada perasaan samar tentang mimpi aneh yang melibatkan peta kosong dan jubah abu-abu. Namun, Komet kadang-kadang merasa ada sesuatu yang hilang ketika dia melihat bagian selatan peta dunia. Dan Guntur, meskipun dia tidak ingat mengapa, terus melipat serbet kertas di kantin menjadi bentuk segitiga kecil yang rumit, matanya bersinar dengan percikan pemahaman yang hampir terlupakan. Mungkin kunci itu tidak sepenuhnya hilang. Mungkin suatu hari nanti, dia akan melipat jalan kembali ke kebenaran, atau setidaknya ke dimensi di mana acar mentimun Firaun benar-benar ada.
+
+---
+
+**Illustration:** "An absurdly decorated room in a strange clinic. Walls are covered in mismatched, peeling world maps. In the center, three eccentric patients react differently to a large, empty, completely white world map held by a stern doctor with extremely thick glasses and a tall, mysterious figure hidden in a dark grey hooded robe. One patient (Komet) looks utterly confused, another (Aurora) looks disappointed holding a red marker, and the third (Guntur) is intently folding a paper napkin into a complex 3D triangle, a glimmer of understanding in his eyes. Bright, slightly surreal, clinical lighting. Style: whimsical absurdism, detailed, slightly unsettling."

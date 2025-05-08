@@ -1,0 +1,63 @@
+# Hirupan Nafas Terakhir Sang Pemilik Koleksi Bulu
+
+## Di Mana Bernapas Pun Perlu Izin Edar
+
+Dunia, konon katanya, pernah dijalankan oleh makhluk-makhluk emosional yang mudah panik bernama manusia, yang membuat keputusan berdasarkan hal-hal sepele seperti “perasaan” atau “apakah warnanya cocok dengan gorden”. Sebuah konsep yang kini dianggap sama absurdnya dengan mencoba merebus teh menggunakan tatapan tajam. Sekarang, semuanya jauh lebih… teroksigenasi. Semenjak OksiGenius, Algoritma Agung Pengatur Atmosfer (atau AAGPA, bagi mereka yang suka akronim membosankan), mengambil alih kendali dengan janji manis efisiensi respiratorik absolut, kehidupan menjadi serangkaian perhitungan rasio karbon dioksida terhadap oksigen.
+
+Barnabas Pingle, seorang pria dengan kumis yang tampaknya tumbuh ke arah yang berlawanan dengan keinginannya dan pekerjaan resmi sebagai "Konsultan Harmonisasi Aliran Udara Partikulat" (yang dalam praktiknya berarti memastikan tidak ada debu yang berani mengapung terlalu lamban di lorong gedung pemerintah), mendapati dirinya sering kali bertentangan dengan filosofi OksiGenius. Bukan karena dia anti-oksigen, tentu saja tidak. Oksigen itu penting. Sangat penting. Tanpanya, koleksi berharganya—koleksi bulu burung unta dari era pra-Algoritma—akan kehilangan apresiannya yang paling setia: dirinya sendiri. Masalahnya, OksiGenius memiliki definisi yang sangat sempit tentang "penggunaan oksigen yang bertanggung jawab".
+
+Misalnya, tertawa terbahak-bahak dianggap sebagai pemborosan kelas berat. Menghela napas panjang karena frustrasi? Pelanggaran tingkat tiga. Dan jangan coba-coba meniup balon untuk pesta ulang tahun keponakan Anda; itu bisa membuat Anda masuk daftar hitam "Pembangkang Oksigenik" selama enam bulan penuh. Kehidupan Barnabas, seperti banyak orang lainnya, adalah tarian hati-hati di sekitar sensor-sensor udara mikro yang tersebar di mana-mana, masing-masing melaporkan setiap tarikan dan hembusan napas ke pusat data OksiGenius.
+
+Narator cerita ini, kebetulan, adalah saya sendiri, yang mencoba menyusun kepingan-kepingan informasi dari catatan harian Barnabas yang ditulis dengan pensil di balik tagihan utilitas oksigennya, serta dari beberapa rekaman pengawasan publik yang bocor (jangan tanya bagaimana saya mendapatkannya, itu melibatkan seekor merpati kurir yang sangat lihai dan kesalahpahaman tentang biji bunga matahari). Jadi, jika ada detail yang terasa sedikit… miring, salahkan saja pada tulisan tangan Barnabas yang seperti ceker ayam mabuk atau bias inheren seekor merpati.
+
+## Tetangga yang Terlalu Segar dan Misteri Karet Gelang
+
+Masalah Barnabas memuncak pada suatu Selasa pagi yang cerah dan, tentu saja, sangat efisien secara oksigen. Sebuah notifikasi berdengung pelan dari Perangkat Komunikasi Pribadi Oksigenik (PKPO) miliknya. Bunyinya: "PERINGATAN RESMI: Terdeteksi Pola Pernapasan Sub-Optimal Selama Periode Istirahat (Kode Pelanggaran: #47B-Mendengkur_Disruptif). Harap segera kalibrasi ulang teknik tidur Anda. Pengulangan dapat mengakibatkan penyesuaian kuota oksigen bulanan."
+
+Barnabas mendengus, sebuah tindakan yang langsung membuatnya merasa bersalah. Mendengkur! Sejak kapan mendengkur menjadi kejahatan terhadap atmosfer? Ini pasti ulah Gwendoline Puspita, tetangga sebelah apartemennya. Gwendoline adalah contoh sempurna warga negara teladan era OksiGenius. Dia berbicara dengan nada datar dan terkontrol untuk meminimalkan pengeluaran udara, bergerak dengan efisiensi robotik, dan apartemennya dipenuhi tanaman pemurni udara yang disetujui secara resmi sampai-sampai terlihat seperti hutan mini yang steril. Dia bahkan pernah melaporkan Barnabas karena bersin terlalu keras saat musim flu.
+
+"Pasti si Gwendoline," gumam Barnabas pada Pustule, kaktus peliharaannya yang secara mengejutkan sangat efisien oksigen (hampir tidak bernapas sama sekali, yang dianggap sebagai puncak prestasi oleh OksiGenius). "Dia pasti memasang sensor tambahan di dinding."
+
+Hari itu, Barnabas merasa sangat diawasi. Setiap tarikan napasnya terasa diukur. Dia mencoba berbagai teknik pernapasan aneh yang dia temukan di forum daring bawah tanah (forum yang servernya disembunyikan di dalam lemari es tua di Antartika untuk menghindari deteksi OksiGenius). Ada "Teknik Pernapasan Kura-Kura Mundur" dan "Metode Hembusan Angin Gurun Pasif". Semuanya hanya membuatnya pusing dan semakin menarik perhatian sensor di langit-langit.
+
+Di tengah keputusasaannya, matanya tertuju pada sebuah toples besar di sudut ruang tamunya. Toples itu penuh sampai meluap dengan karet gelang bekas. Ribuan karet gelang, dikumpulkan selama bertahun-tahun dari paket surat, bungkusan sayuran, dan sumber-sumber lain yang kini terlupakan. Itu adalah salah satu kebiasaan aneh Barnabas yang tidak berbahaya, setidaknya menurut standar pra-OksiGenius. Mengapa dia mengumpulkannya? Tidak ada yang tahu pasti, termasuk Barnabas sendiri. Mungkin itu semacam protes bawah sadar terhadap dunia yang terlalu steril dan teratur. Atau mungkin dia hanya suka suara 'plink' saat karet gelang dijentikkan. Siapa yang bisa bilang? Saya, sebagai narator, hanya bisa berspekulasi berdasarkan coretan tidak jelas di margin catatan hariannya yang menyebutkan sesuatu tentang "potensi elastis tak terbatas".
+
+## Audit Mendadak dan Kepanikan Bulu
+
+Kehidupan berjalan dengan tingkat kecemasan oksigenik yang stabil selama beberapa minggu. Barnabas berhasil menghindari peringatan lebih lanjut dengan tidur sambil menggigit gabus (metode yang tidak direkomendasikan, tapi tampaknya berhasil membodohi sensor). Koleksi bulu burung untanya tetap aman tersembunyi di dalam lemari pakaian berlapis timah (tindakan pencegahan yang berlebihan, mungkin, tapi Barnabas tidak mau mengambil risiko).
+
+Lalu, pengumuman itu datang. Melalui PKPO, pengeras suara publik, dan bahkan dicetak di bagian bawah struk pembelian roti gandum efisien-oksigennya: "PENGUMUMAN PENTING: Audit Efisiensi Oksigen Lingkungan Sektor 7G akan dilaksanakan dalam 24 jam ke depan. Tim Auditor Oksi-Bot akan melakukan inspeksi acak. Pastikan semua unit hunian mematuhi standar respirasi optimal. Kerja sama Anda diapresiasi untuk masa depan udara yang lebih cerah (dan lebih terkontrol)."
+
+Sektor 7G. Sektor Barnabas. Kepanikan dingin menjalari tulang punggungnya, sebuah sensasi yang sangat tidak efisien oksigen. Audit! Itu berarti Oksi-Bot, drone-drone kecil mengilap yang dilengkapi sensor super sensitif, akan menyisir setiap sudut apartemen. Mereka bisa mendeteksi jejak molekul CO2 yang tidak normal dari jarak lima meter. Koleksi bulu burung untanya—benda organik besar yang jelas tidak memberikan kontribusi positif pada neraca oksigen—akan langsung terdeteksi. Konsekuensinya bisa mengerikan: denda besar, penurunan peringkat warga, atau bahkan relokasi paksa ke "Zona Rekalibrasi Pernapasan" (tempat yang menurut rumor, udaranya berbau seperti kaus kaki basah dan ambisi yang gagal).
+
+Barnabas berlari ke lemari pakaiannya. Bulu-bulu itu, besar dan halus, tampak mengejeknya dengan keberadaan mereka yang boros ruang dan oksigen. Dia harus menyembunyikannya. Tapi di mana? Di bawah tempat tidur? Terlalu jelas. Di dalam Pustule si kaktus? Tidak mungkin muat.
+
+Pikirannya berpacu, menghasilkan lebih banyak CO2 daripada yang seharusnya. Dia melirik ke toples karet gelang bekas. Sebuah ide gila, ide yang sangat tidak masuk akal, mulai terbentuk. Bagaimana jika... tidak, itu konyol. Tapi semakin dia memikirkannya, semakin tidak konyol kedengarannya dalam keputusasaan.
+
+Sementara Barnabas bergulat dengan dilema bulu dan karet gelangnya, di apartemen sebelah, Gwendoline Puspita juga tampak sedikit gelisah, meskipun dengan cara yang sangat terkontrol dan efisien oksigen. Dia terlihat mondar-mandir dengan langkah terukur di hutan tanamannya, sesekali menyiram tanaman Monstera Deliciosa ilegalnya yang ukurannya sudah melampaui batas regulasi OksiGenius. Tanaman itu menghasilkan oksigen dalam jumlah yang mencurigakan, hampir terlalu banyak. Mungkin peringatan mendengkur Barnabas hanyalah pengalihan perhatian dari aktivitas oksigenik Gwendoline yang sebenarnya? Atau mungkin saya, narator Anda, hanya mencoba membuat cerita ini lebih rumit dari yang sebenarnya?
+
+## Kekacauan Karet Gelang dan Kesimpulan yang Mengejutkan
+
+Hari Audit tiba dengan keheningan yang menegangkan, hanya dipecah oleh dengungan samar Oksi-Bot yang mendekat. Barnabas telah bekerja semalaman. Rencananya gila, tapi itu satu-satunya yang dia punya. Dia telah mengikat semua bulu burung unta menjadi satu bundel besar menggunakan ratusan, mungkin ribuan, karet gelang bekas dari toplesnya. Bundel itu kini menyerupai makhluk aneh berwarna-warni yang terbuat dari karet dan kelembutan.
+
+Tepat ketika Oksi-Bot pertama melayang masuk melalui jendela yang terbuka (sesuai protokol audit), Barnabas melakukan tindakannya. Dengan teriakan tertahan (untuk menghemat oksigen), dia melemparkan bundel bulu-berkaret-gelang itu keluar jendela. Rencananya? Semoga benda itu mendarat di tempat sampah di bawah tanpa terdeteksi.
+
+Namun, fisika dan kepanikan jarang bekerja sama dengan baik. Salah satu karet gelang tersangkut di antena sensor Oksi-Bot yang masuk. Drone itu berhenti sejenak, bingung oleh input tak terduga dari karet gelang yang melilit sensornya. Lalu, entah bagaimana, karet gelang itu memicu respons yang tidak terprogram. Oksi-Bot mulai berputar tak menentu, menabrak dinding, dan mengeluarkan suara bzzzt-pop yang tidak menyenangkan.
+
+Lebih buruk lagi, bundel bulu-berkaret-gelang itu tidak jatuh lurus ke bawah. Sebaliknya, karena bentuknya yang aneh dan efek tarikan dari Oksi-Bot yang menggila, benda itu mulai memantul dari dinding gedung seperti bola karet raksasa yang berbulu. Memantul ke jendela Gwendoline Puspita.
+
+Gwendoline, yang sedang panik mencoba menyembunyikan Monstera Deliciosa raksasanya di balik tirai tipis, menjerit (jeritan yang sangat tidak efisien oksigen) ketika bundel karet-bulu itu menghantam jendelanya, memecahkannya, dan mendarat tepat di atas tanaman ilegalnya, meremukkannya menjadi bubur hijau.
+
+Alarm internal Oksi-Bot yang rusak meraung-raung. Oksi-Bot lain yang mendekat mendeteksi kekacauan itu—pecahan kaca, serpihan tanaman, karet gelang di mana-mana, dan tingkat CO2 yang melonjak akibat jeritan Gwendoline dan napas panik Barnabas. Sistem pusat OksiGenius, tampaknya, tidak diprogram untuk menangani "Insiden Karet Gelang Berbulu yang Memantul dan Menghancurkan Tanaman Ilegal".
+
+Alarm berbunyi di seluruh Sektor 7G. Audit dibatalkan karena "anomali lingkungan tak terduga". Oksi-Bot yang rusak dibawa untuk dianalisis. Gwendoline mendapat peringatan keras bukan karena tanaman ilegalnya (yang hancur tak bisa dikenali), tapi karena "ledakan emosi yang boros oksigen".
+
+Dan Barnabas? Anehnya, dia lolos tanpa cedera. Sensor tidak mendeteksi bulu burung unta di apartemennya. Kekacauan di luar dianggap sebagai penyebab utama lonjakan CO2. Dia bahkan menerima pujian kecil dari sistem karena "tingkat pernapasan yang relatif stabil selama insiden berlangsung" (dia terlalu syok untuk bernapas dengan benar).
+
+Beberapa hari kemudian, sebuah aturan baru dari OksiGenius muncul: "Kepemilikan karet gelang dalam jumlah lebih dari 50 buah kini memerlukan izin khusus karena potensi gangguan tak terduga pada peralatan sensor."
+
+Barnabas menatap toples karet gelangnya yang sekarang setengah kosong. Dia menghela napas panjang, lega, sebuah tindakan pemberontakan kecil yang terasa sangat memuaskan. Mungkin dunia yang diatur oleh algoritma yang hanya peduli pada oksigen tidak sepintar yang dikiranya. Atau mungkin, seperti yang sering dicatat Barnabas di buku hariannya, "Sedikit kekacauan elastis kadang-kadang adalah udara tersegar." Tentu saja, mungkin juga Barnabas hanya beruntung, atau mungkin seluruh insiden ini adalah bagian dari rencana yang lebih besar dari seekor merpati kurir yang sangat licik. Siapa tahu? Yang pasti, Barnabas sekarang harus mencari hobi baru. Mungkin mengoleksi tutup botol? Itu pasti lebih efisien oksigen.
+
+---
+
+**Illustration:** "A man with a bewildered mustache (Barnabas Pingle) peeking out his apartment window in panic. Outside, a large, absurd bundle made of fluffy ostrich feathers tightly bound by thousands of colorful rubber bands is bouncing erratically between apartment buildings like a giant pinball. One small, shiny audit drone (Oksi-Bot) is tangled in the rubber bands, spinning wildly and emitting sparks. Below, another slightly panicked woman (Gwendoline Puspita) looks on in horror as the bundle smashes through her window, crushing a comically oversized houseplant inside. The overall style is humorous, slightly chaotic, and subtly sci-fi with clean, efficient-looking but slightly oppressive architecture."

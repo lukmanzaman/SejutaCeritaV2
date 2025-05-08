@@ -1,0 +1,79 @@
+# Kementrian Aritmetika Fundamental dan Kopi Pagi
+
+## Kelahiran Kebutuhan yang Tak Terbantahkan (Atau Begitulah Kata Memo Itu)
+
+Di jantung ibu kota, terjepit di antara gedung pencakar langit yang menjulang angkuh dan kedai kopi yang menjual minuman dengan nama-nama seperti "Espresso Eksistensial Entropi" (yang untungnya segera bangkrut karena melanggar setidaknya tiga peraturan penamaan minuman kafein), berdirilah sebuah anomali arsitektural: Gedung Kementrian Urusan Akurasi Aritmetika Dasar, atau KUAAD. Gedung ini, entah bagaimana, berhasil dibangun menyerupai angka "2" raksasa yang miring sekitar 15 derajat. Para arsitek bersikeras bahwa ini adalah metafora mendalam tentang "fleksibilitas dalam kepastian matematis," sementara kontraktornya hanya bergumam tentang kesalahan pengukuran fatal dan bonus akhir tahun yang menguap.
+
+Pembentukan KUAAD sendiri adalah sebuah legenda urban birokrasi. Tidak ada yang benar-benar ingat mengapa tiba-tiba diputuskan bahwa negara membutuhkan sebuah lembaga pemerintah penuh, lengkap dengan anggaran membengkak dan armada mobil dinas berwarna beige pucat, yang didedikasikan khusus untuk memastikan kebenaran fundamental bahwa satu ditambah satu memang sama dengan dua. Memo resmi yang beredar hanya menyebutkan "Insiden Kalkulatif Nasional yang Memprihatinkan" dan "urgensi penegakan kepastian numerik dasar demi stabilitas peradaban." Beberapa berbisik tentang skor pertandingan sepak bola antar departemen yang salah hitung secara spektakuler, yang lain menyalahkan resep kue bolu Ibu Negara yang gagal total karena konversi takaran yang keliru. Apapun penyebabnya, KUAAD kini ada, nyata, dan dipimpin oleh sosok flamboyan bernama Menteri Buntaran Perdana.
+
+Menteri Buntaran adalah tipe pejabat yang menganggap rapat sebagai kesempatan berpidato dan konferensi pers sebagai audisi. Jasnya selalu licin mengkilap, rambutnya dipomade hingga tampak seperti helm sepeda motor yang dipahat dari arang, dan senyumnya selebar Sungai Kapuas saat musim hujan. Fokus utamanya tampaknya bukan pada angka, melainkan pada citra. Ia terobsesi dengan logo baru KUAAD (yang menampilkan dua jari telunjuk saling menunjuk dengan ragu) dan memastikan bahwa kopi di ruangannya selalu berasal dari biji yang dipetik oleh monyet terlatih secara etis di lereng gunung terpencil. Saat pertama kali menempati kantor barunya yang mewah (dengan pemandangan langsung ke tembok belakang gedung sebelah), ia langsung mengeluh tentang hilangnya stapler emas kesayangannya – sebuah pusaka keluarga yang konon pernah digunakan oleh kakek buyutnya untuk menjepit proposal pembangunan jembatan gantung pertama di desa mereka. Kehilangan ini menjadi obsesi kecil sang menteri, seringkali menyela diskusi penting tentang implikasi ontologis dari angka nol.
+
+Mendampingi Menteri Buntaran adalah Sekretaris Jenderal (Sekjen) Wiryo Sastroklepto, seorang birokrat karir sejati yang bergerak di koridor kekuasaan dengan kelincahan seekor belut yang dilumuri oli. Sekjen Wiryo adalah master seni berbicara panjang lebar tanpa mengatakan apapun, ahli memproduksi diagram alir yang begitu rumit hingga bisa membuat labirin Minotaur tampak seperti jalan lurus, dan memiliki kemampuan luar biasa untuk selalu berada di tempat yang tepat ketika pujian dibagikan, dan secara misterius tidak dapat ditemukan ketika kesalahan terjadi. Namanya, meskipun mungkin hanya kebetulan belaka, seringkali memicu pemeriksaan ulang dompet dan barang berharga setelah ia meninggalkan ruangan.
+
+Saya sendiri? Yah, anggap saja saya adalah salah satu roda penggerak kecil yang memastikan mesin birokrasi raksasa ini terus berderit maju. Mungkin saya staf magang yang penuh kekaguman naif, atau mungkin pegawai rendahan yang terlalu sibuk memastikan mesin fotokopi tidak memakan dokumen penting untuk benar-benar memahami gambaran besarnya. Yang jelas, dari sudut pandang saya di lantai dasar (yang secara teknis adalah bagian bawah dari lekukan angka '2' dan sering tergenang air saat hujan), KUAAD tampak seperti sebuah lembaga vital yang bekerja tanpa lelah demi mencerahkan bangsa. Setidaknya, brosurnya berkata begitu.
+
+## Satu Ditambah Satu Sama Dengan Rapat Maraton
+
+Rapat perdana Tim Inti Penegasan Konstanta Penjumlahan Dasar (TIPKPB) – sebuah nama yang jelas dirancang oleh komite yang dibayar per huruf – diadakan di Ruang Sidang Bilangan Prima. Ruangan itu didominasi oleh meja berbentuk oval sempurna yang terbuat dari kayu jati imitasi dan proyektor yang lebih sering menampilkan pesan "Sinyal Tidak Ditemukan" daripada data relevan.
+
+Menteri Buntaran membuka rapat dengan pidato berapi-api selama 45 menit tentang pentingnya "sinergi numerik" dan "paradigma kepastian fundamental" dalam menghadapi tantangan globalisasi abad ke-21. Ia mengakhirinya dengan pengumuman perekrutan Dr. Arith Meticus, seorang ahli matematika brilian yang konon bisa menghitung jumlah bintang di galaksi Bima Sakti hanya dengan menggunakan sempoa dan secangkir teh basi.
+
+Dr. Meticus, seorang pria kurus dengan kacamata setebal dasar botol soda dan ekspresi wajah yang permanen seperti baru saja mencium bau kaus kaki basi, duduk dengan gelisah di ujung meja. Ia direkrut dari universitas terpencil dengan janji fasilitas penelitian mutakhir, yang ternyata adalah sebuah papan tulis bekas dan spidol yang hampir habis.
+
+"Baik, Dr. Meticus," kata Sekjen Wiryo, menginterupsi lamunan sang doktor tentang keindahan persamaan diferensial parsial. "Bisa Anda berikan pencerahan awal mengenai… eh… substansi dari permasalahan ini?"
+
+Dr. Meticus menghela napas panjang. "Permasalahan apa? Satu ditambah satu sama dengan dua. Itu aksioma dasar Peano. Sudah terbukti. Selesai. Bisa saya pulang sekarang?"
+
+Ruangan hening sejenak. Menteri Buntaran tampak bingung. "Aksioma? Peano? Apakah itu merek pasta gigi baru, Doktor? Yang ingin kita capai di sini adalah kepastian yang bisa dipahami oleh masyarakat awam. Kita perlu standar nasional! Prosedur Operasional Baku! Mungkin sebuah aplikasi ponsel?"
+
+"Tapi… itu sudah pasti," protes Dr. Meticus, suaranya meninggi. "Satu objek, ditambah satu objek lagi dari jenis yang sama, hasilnya adalah dua objek. Tidak ada keraguan di sana!"
+
+"Ah, tapi bagaimana kita mendefinisikan 'objek'?" sela seorang kepala bagian dari Divisi Semantik Numerik, seorang wanita bernama Ibu Laksmi Logorea yang bisa berbicara tanpa henti tentang makna kata "adalah". "Apakah satu awan ditambah satu awan sama dengan dua awan, atau satu awan yang lebih besar? Bagaimana dengan ide? Satu ide ditambah satu ide apakah selalu menghasilkan dua ide berbeda?"
+
+"Dan simbol '+' itu sendiri," tambah Kepala Biro Standardisasi Simbol, Bapak Roto Grafir, sambil membetulkan letak dasi kupu-kupunya yang bermotif integral lipat tiga. "Apakah sudah cukup inklusif? Bagaimana dengan mereka yang lebih nyaman dengan simbol '∪' dari teori himpunan, atau mungkin emoji tangan yang sedang tos?"
+
+Dr. Meticus memijat pelipisnya. "Ini… ini matematika dasar. Bukan filsafat eks… eh… bukan filsafat rumit!"
+
+"Justru itu, Doktor!" seru Menteri Buntaran dengan antusias. "Kita harus memastikan semua aspek tercakup! Sekjen Wiryo, tolong segera bentuk sub-komite untuk definisi 'satu', sub-komite untuk simbol '+', dan gugus tugas khusus untuk implikasi filosofis angka 'dua'. Dan jangan lupa siapkan formulir persetujuan multi-lapis untuk setiap kesimpulan sementara!"
+
+Sekjen Wiryo mengangguk sigap, mengeluarkan buku catatan setebal batu bata dan mulai menulis dengan kecepatan mengerikan. "Siap, Pak Menteri. Formulir KUAAD/TPKPB/DEF-001a untuk Definisi 'Satu' sudah dalam proses draf. Membutuhkan tanda tangan dari minimal tujuh eselon berbeda dan materai khusus bergambar sempoa."
+
+Rapat berlanjut selama tiga jam berikutnya, membahas kemungkinan penggunaan warna standar untuk angka (apakah '1' sebaiknya biru langit atau hijau daun?), dampak psikologis bentuk angka '2' pada anak-anak prasekolah, dan apakah perlu diadakan studi banding ke negara lain yang mungkin memiliki pendekatan berbeda terhadap 1+1. Dr. Meticus tenggelam semakin dalam di kursinya, wajahnya memucat. Dari sudut pandang saya di lantai bawah, suara dengungan rapat yang samar terdengar seperti sebuah proses yang sangat penting dan ilmiah sedang berlangsung. Memo internal yang saya terima sore itu hanya berisi instruksi untuk memesan 50 lusin donat tambahan untuk rapat lanjutan besok pagi. KUAAD jelas bekerja keras.
+
+## Mesin Penentu Kebenaran dan Teori Konspirasi Kopi Susu
+
+Untuk mempercepat proses penentuan kebenaran 1+1=2, KUAAD menginvestasikan sebagian besar anggarannya pada sebuah mesin raksasa yang dijuluki "Kalkulator Definitor Magnifico 9000". Mesin ini memenuhi satu ruangan penuh, berdengung keras, berkedip dengan lampu-lampu aneka warna, dan sesekali mengeluarkan kepulan asap beraroma ozon dan roti panggang gosong. Teorinya, mesin ini dirancang untuk menganalisis semua kemungkinan input dan memberikan jawaban definitif untuk 1+1.
+
+Dalam praktiknya, Kalkulator Definitor lebih sering rewel daripada seekor balita yang kekurangan tidur. Ketika Dr. Meticus mencoba memasukkan input "1+1=", mesin itu bergetar hebat selama sepuluh menit sebelum mencetak selembar kertas panjang berisi puisi haiku tentang kesepian angka prima. Di lain waktu, ia hanya menampilkan pesan "Error 404: Kepastian Not Found" atau malah bertanya balik, "Apakah Anda yakin '1' yang Anda maksud adalah bilangan kardinal atau ordinal?"
+
+Ketidakandalan mesin ini memicu gelombang baru teori konspirasi di lorong-lorong KUAAD, biasanya dibisikkan di dekat dispenser air atau saat mengantre kopi susu di kantin. Rumor paling populer adalah bahwa Kementrian Keuangan, yang gedungnya kebetulan bersebelahan (dan secara mencurigakan tidak berbentuk angka apapun), sengaja menyabotase Kalkulator Definitor. Konon, Kementrian Keuangan telah melakukan kesalahan perhitungan anggaran yang kolosal beberapa tahun lalu, dan kepastian absolut bahwa 1+1=2 akan mengungkap skandal tersebut. Mereka dituduh menyewa peretas kuantum untuk mengacaukan logika mesin atau bahkan menyelundupkan bubuk cabai ke dalam sistem pendinginnya.
+
+Sekjen Wiryo Sastroklepto tampak sangat sibuk selama periode ini. Ia sering terlihat tergesa-gesa di koridor, membawa map-map tebal bertuliskan "SANGAT RAHASIA SEKALI" atau "KOORDINASI LINTAS SEKTORAL STRATEGIS", bergumam tentang "memastikan integritas data" dan "menjaga harmonisasi antarlembaga." Ia mengadakan serangkaian pertemuan tertutup dengan pejabat-pejabat Kementrian Keuangan, yang selalu berakhir dengan kedua belah pihak keluar ruangan dengan senyum kaku dan mata sedikit berkedut.
+
+Dr. Meticus, di sisi lain, semakin frustrasi. Ia mencoba menjelaskan konsep dasar himpunan dan fungsi kepada komite-komite, tetapi presentasinya selalu disela oleh pertanyaan tentang apakah diagram Venn yang digambarnya sudah sesuai dengan palet warna korporat KUAAD atau apakah penggunaan panah dalam diagram fungsi bisa dianggap terlalu agresif. Ia akhirnya menyerah dan menghabiskan sebagian besar waktunya mencoba mengajari burung merpati di jendela kantornya tentang teorema Pythagoras, dengan hasil yang sama-sama nihil.
+
+Dari tempat saya biasa duduk, mengamati lalu lintas formulir yang tak berkesudahan, semua tampak normal. Birokrasi berjalan seperti seharusnya: lambat, membingungkan, tapi penuh dengan kesibukan artifisial. Saya bahkan sempat melihat Sekjen Wiryo membawa setumpuk dokumen yang dijepit dengan sesuatu yang berkilauan – mungkin klip kertas edisi khusus? – saat ia bergegas menuju lift khusus pejabat tinggi. Tampaknya koordinasi antar-lembaga berjalan lancar.
+
+## Stapler Emas dan Kesimpulan yang Terjepit
+
+Hari penentuan final pun tiba. Atmosfer di Ruang Sidang Bilangan Prima terasa tegang, seperti udara sebelum badai petir atau antrean toilet di konser musik rock. Menteri Buntaran tampak sedikit pucat di balik lapisan pomadenya. Kalkulator Definitor telah "diperbaiki" (yang berarti seorang teknisi memukulnya dengan kunci inggris besar dan mengganti sekringnya dengan sebatang permen karet) dan siap untuk pembuktian terakhir.
+
+Dr. Meticus dipanggil ke depan untuk memasukkan input keramat: "1+1=". Dengan tangan gemetar, ia menekan tombol-tombol besar itu. Mesin berdengung, berderak, mengeluarkan kepulan asap berwarna ungu lavender, dan… layar utamanya menampilkan gambar kucing lucu yang sedang bermain benang wol.
+
+Saat itulah kekacauan pecah. Di luar gedung, sekelompok demonstran dari "Aliansi Pecinta Angka Tiga" mulai melempari jendela dengan buah plum (mereka merasa angka tiga kurang mendapat perhatian). Di dalam ruangan, Ibu Laksmi Logorea mulai berdebat sengit dengan Bapak Roto Grafir tentang apakah gambar kucing itu merupakan metafora untuk ketidakpastian kuantum atau sekadar screensaver default.
+
+Di tengah keributan itu, saya melihatnya. Sekjen Wiryo Sastroklepto mencoba menyelinap keluar pintu belakang. Di tangannya ada setumpuk dokumen tebal – Laporan Audit Investigatif Kementrian Keuangan, jika tulisan samar di sampulnya bisa dipercaya. Dan menjepit dokumen-dokumen krusial itu adalah… sebuah stapler emas yang sangat mencolok. Stapler pusaka Menteri Buntaran!
+
+Rupanya, Sekjen Wiryo, dalam upaya liciknya untuk mendapatkan promosi (atau mungkin hanya menyelamatkan diri dari potensi skandal), telah "meminjam" stapler emas itu dan menggunakannya untuk menjepit bukti-bukti kesalahan anggaran Kementrian Keuangan yang ia dapatkan entah bagaimana. Rencananya mungkin adalah membocorkan dokumen itu secara anonim. Namun, ia tidak memperhitungkan satu hal: stapler emas itu terlalu bling-bling.
+
+"STAPLER SAYA!" raung Menteri Buntaran, tiba-tiba melupakan semua tentang 1+1=2. Ia melompat dari kursinya, menabrak proyektor (yang akhirnya menampilkan pesan "Terima Kasih Telah Menonton"), dan mengejar Sekjen Wiryo. Terjadilah kejar-kejaran absurd di sekitar meja oval, diiringi teriakan demonstran di luar dan bunyi "meong" elektronik dari Kalkulator Definitor.
+
+Pada akhirnya, Sekjen Wiryo tersandung kabel mikrofon dan dokumen-dokumen itu beterbangan ke udara, menyingkap kolom-kolom angka yang membingungkan dan catatan kaki tentang "penyesuaian kreatif." Stapler emas itu sendiri mendarat dengan bunyi denting di depan Dr. Meticus.
+
+Krisis 1+1=2 tidak pernah benar-benar terselesaikan hari itu. Namun, KUAAD berhasil mengeluarkan Keputusan Menteri No. 001/KUAAD/FONT/XII tentang "Standarisasi Ukuran Font Arial 12pt untuk Penulisan Angka '1' dan '2' dalam Korespondensi Resmi Internal." Ini dipuji sebagai pencapaian monumental. Menteri Buntaran mendapatkan kembali stapler emasnya, meskipun sedikit penyok dan kehilangan beberapa lapisan emasnya. Sekjen Wiryo Sastroklepto, secara misterius, dipromosikan ke posisi baru sebagai Kepala Divisi Pengarsipan Bawah Tanah dan Pengelolaan Debu Strategis.
+
+Dr. Arith Meticus mengundurkan diri keesokan harinya. Kabar terakhir menyebutkan ia membuka kursus matematika privat yang sangat eksklusif untuk hamster peliharaan para sosialita. Dan saya? Saya masih di sini, di lekukan bawah angka '2', menyortir formulir dan memastikan pasokan kopi pagi tidak terganggu. Dari sudut pandang saya, Kementrian Urusan Akurasi Aritmetika Dasar adalah sebuah kesuksesan besar. Mereka berhasil mengeluarkan peraturan baru, bukan? Itu yang terpenting dalam birokrasi.
+
+---
+
+**Illustration:** "A chaotic government ministry office housed inside a giant, leaning number '2' structure. Inside, eccentric bureaucrats in ill-fitting, shiny suits panic amidst flying papers. One bureaucrat, looking shifty, is being chased around an oval table by another irate bureaucrat pointing accusingly at a golden stapler clutched by the shifty one. In the background, a massive, steampunk-style calculator machine with blinking lights is emitting purple smoke and displaying a picture of a cute kitten playing with yarn. Outside the window, protesters are throwing plums. Style: whimsical, detailed cartoon, slightly surreal, reminiscent of Terry Gilliam's animations."

@@ -1,0 +1,63 @@
+# Hari Ketika Semuanya Menjadi Sedikit Lebih Tropis
+
+Di kota Sirupsari, yang terkenal dengan koleksi tutup botol limun antik terbanyak se-kecamatan dan patung berbentuk durian raksasa yang bisa berputar jika koin dimasukkan (meski sering macet di bagian duri nomor 37), suatu Selasa pagi berjalan seperti biasa. Artinya, Pak Sobirin sedang menghitung ulang selisih tiga perak di pembukuan toko kelontongnya, Bu Menik sedang menyiapkan adonan bakwan udang rebon super renyahnya, dan seekor kucing belang tiga bernama Komet sedang mempertimbangkan secara serius apakah tidur siang di atas tumpukan karung beras lebih strategis daripada di bawah gerobak siomay. Lalu, tanpa peringatan, tanpa dentuman kosmik atau pengumuman dari pengeras suara kelurahan, segalanya berubah. Menjadi air kelapa.
+
+## Babak Satu: Kelembaban yang Tak Terduga
+
+Pak Sobirin adalah orang pertama yang menyadari ada sesuatu yang fundamental salah, meskipun awalnya ia mengira itu hanya masalah pribadi. Pensil 2B kesayangannya, yang baru diraut pagi itu dengan sudut presisi 23.5 derajat (ia punya alat ukurnya), tiba-tiba terasa lembek di tangannya. Ia menunduk, dan mendapati pensil itu telah berubah menjadi segumpal cairan bening agak keruh yang menetes ke buku kasnya. Tinta di buku kas itu, yang tadinya hitam pekat dan rapi, kini menyebar seperti cat air yang disiram… yah, air kelapa.
+
+"Lhoalah," gumam Pak Sobirin, lebih kesal karena potensi ketidakakuratan pembukuan daripada fakta bahwa pensilnya kini bisa diminum (meskipun ia belum kepikiran untuk mencobanya). Ia mencoba mengambil penghapus di mejanya, hanya untuk mendapati tangannya melewati genangan kecil yang beraroma manis samar. Meja kayu jatinya? Kini danau mini air kelapa dengan serpihan-serpihan yang tampak seperti ampas kayu mengambang malas. Lantai keramiknya? Sebuah kolam dangkal air kelapa. Dinding? Air terjun air kelapa yang mengalir pelan.
+
+Di luar toko, kekacauan serupa terjadi dengan tingkat kebasahan yang bervariasi. Mobil-mobil di jalanan bukan lagi logam padat, melainkan genangan-genangan besar berbentuk mobil, lengkap dengan pusaran-pusaran kecil di tempat mesinnya dulu berada. Aspal jalan raya telah menjadi sungai dangkal air kelapa berwarna kehitaman. Pohon-pohon angsana di pinggir jalan kini adalah pilar-pilar air kelapa kehijauan yang terus-menerus meneteskan embun kelapa.
+
+Bu Menik, yang sedang memegang wajan panas berisi minyak mendidih, merasakan sensasi aneh. Wajannya tiba-tiba terasa dingin dan ringan. Ia melihat ke bawah dan mendapati wajan besi cor itu kini menjadi cekungan air kelapa yang anehnya masih mempertahankan bentuk wajan, namun isinya adalah air kelapa yang sedikit lebih kental dan berminyak. Gorengan bakwan yang baru setengah matang kini mengapung seperti pulau-pulau kecil di danau wajan kelapa itu.
+
+"Waduh, resep rahasia!" serunya, bukan karena dunia berubah jadi minuman tropis, tapi karena ia khawatir proporsi air kelapa dalam adonan bakwannya jadi tidak seimbang. Dengan sigap (dan sedikit basah kuyup karena gerobaknya sendiri mulai mencair di bagian roda), ia meraih seroknya – yang kini menjadi jaring-jaring fleksibel dari air kelapa yang lebih padat – dan mencoba menyelamatkan bakwannya. Ajaibnya, bakwan itu sendiri tetap padat, mungkin karena sudah terlanjur digoreng. Ini adalah anomali pertama yang tercatat dalam sejarah singkat dunia air kelapa.
+
+Kucing bernama Komet, yang sedang meregangkan badan di atas karung beras, merasakan pijakannya menjadi lembek dan basah. Karung-karung beras itu kini adalah gundukan-gundukan besar air kelapa berwarna putih susu. Komet mendarat dengan bunyi 'pluk' lembut di genangan itu, tampak bingung sesaat, lalu dengan gaya khas kucing, mulai menjilati cakarnya yang basah seolah berkata, "Yah, setidaknya ini rasa baru."
+
+## Babak Dua: Menavigasi Lautan Kelapa Perkotaan
+
+Berita menyebar secepat air kelapa merembes ke dalam sol sepatu. Atau lebih tepatnya, secepat sepatu berubah menjadi genangan berbentuk sepatu berisi air kelapa. Komunikasi menjadi masalah. Telepon genggam kini adalah persegi panjang licin berisi air kelapa yang sedikit hangat dengan gelembung-gelembung udara kecil di tempat layarnya dulu. Internet? Kabel-kabel fiber optik kini hanyalah selang-selang panjang berisi air kelapa murni, data yang mengalir mungkin terasa seperti sensasi sedikit manis di ujung lidah jika Anda cukup berani menyedotnya.
+
+Profesor Purnomo Kelapadirgantara, satu-satunya pemegang gelar PhD bidang Astrofisika Terapan dan Teori Dendeng Sapi di Sirupsari, berdiri di balkon apartemennya di lantai 15 (atau apa yang tersisa darinya, kini lebih mirip air terjun kelapa bertingkat). Ia memegang teropongnya – yang kini menjadi tabung air kelapa dengan lensa dari air kelapa yang lebih jernih – dan mencoba mengamati fenomena ini secara ilmiah.
+
+"Menarik," gumamnya pada asistennya, Gendut (nama asli Gendut adalah Bambang, tapi semua orang memanggilnya Gendut karena… yah, alasan yang jelas, meskipun sekarang ia sedikit lebih ramping karena sebagian lemaknya ikut terlarut menjadi air kelapa berlemak). "Gravitasi tampaknya masih berlaku, namun kohesi antarmolekul objek padat telah digantikan oleh tegangan permukaan air kelapa. Pertanyaannya adalah, apakah ini air kelapa murni (Cocos nucifera) varietas hijau, atau ada campuran dari varietas kopyor?"
+
+Gendut, yang sedang sibuk mencoba membuat rakit dari sisa-sisa sofa kulit (yang kini menjadi lembaran-lembaran air kelapa kental berwarna coklat), hanya mengangguk. "Mungkin kita harus coba dulu, Prof?" sarannya praktis.
+
+Profesor Purnomo mengabaikannya. "Lihat, Gendut! Struktur bangunan tampaknya mempertahankan bentuk dasarnya untuk sesaat sebelum perlahan larut. Mungkin ada semacam 'memori bentuk' dalam matriks air kelapa ini. Atau mungkin hanya gaya antarmolekul kelapa yang malas." Ia mencelupkan jari ke dalam genangan yang dulunya adalah pot bunga kesayangannya. "Hmm, sedikit asam. Mungkin bekas tanaman kaktus?"
+
+Di jalanan, atau lebih tepatnya, di sungai kelapa yang dulunya jalanan, warga Sirupsari mulai beradaptasi dengan cara-cara yang aneh. Agus, seorang pemuda pengangguran dengan imajinasi berlebih, menemukan papan setrikaan ibunya (kini sebilah papan air kelapa yang agak kaku) dan mulai berselancar di arus yang terbentuk dari larutnya gedung kantor kecamatan. Ia meneriakkan "Tsunami Kelapa!" dengan gembira, meskipun tidak ada ombak sama sekali.
+
+Bu Menik, dengan kecerdikan seorang pedagang kaki lima sejati, berhasil menambatkan gerobak terapungnya (yang kini sebagian besar terdiri dari bambu yang berubah jadi batang-batang air kelapa berserat) ke tiang lampu jalan (sekarang pilar air kelapa yang kokoh). Ia menemukan beberapa batok kelapa utuh yang entah bagaimana tidak ikut berubah, mengisinya dengan air kelapa dari bekas wajannya (yang ternyata memiliki rasa gurih samar), dan menawarkannya sebagai "Es Kelapa Wajan Legendaris". Anehnya, ada beberapa pembeli. Kebutuhan akan sesuatu yang normal, bahkan jika itu adalah air kelapa dari wajan yang larut, memang kuat.
+
+Pak Sobirin, setelah beberapa saat meratapi buku kasnya, memutuskan bahwa pembukuan bisa menunggu. Prioritas sekarang adalah menyelamatkan kalkulatornya, sebuah Casio antik peninggalan ayahnya. Kalkulator itu kini mengapung malas di tengah danau kelapa yang dulunya adalah tokonya. Ia dengan hati-hati mulai mengarungi genangan itu, menggunakan penggaris besinya (kini sebatang air kelapa metalik yang lentur) sebagai dayung darurat. Setiap langkahnya menimbulkan riak-riak kecil di dunia barunya yang beraroma tropis.
+
+## Babak Tiga: Filsafat Air Kelapa dan Sedikit Tentang Kucing
+
+Hari berganti menjadi sore kelapa. Matahari terbenam memantulkan warna jingga dan ungu di permukaan lautan kelapa yang kini menutupi Sirupsari. Udara terasa lembap dan manis. Anehnya, tidak ada nyamuk. Mungkin mereka juga berubah menjadi titik-titik air kelapa kecil yang berdengung? Tidak ada yang tahu pasti, dan sejujurnya, tidak ada yang terlalu peduli.
+
+Profesor Purnomo dan Gendut berhasil mencapai atap gedung apartemen (kini sebuah pulau datar dari air kelapa yang agak padat). Mereka duduk di tepi, kaki mereka terendam dalam genangan yang dulunya adalah genteng.
+
+"Prof," kata Gendut sambil menyeruput air kelapa langsung dari genangan di dekatnya (yang dulunya adalah AC outdoor). "Menurut Profesor, kenapa ini terjadi?"
+
+Profesor Purnomo menatap cakrawala kelapa yang berkilauan. "Ada banyak teori, Gendut. Mungkin ini adalah fase transisi universal yang tak terhindarkan, di mana semua materi pada akhirnya mencapai keadaan termodinamika paling stabil: air kelapa. Atau mungkin ini ulah iseng entitas kosmik dengan selera humor yang sangat spesifik dan kecintaan pada minuman tropis." Ia berhenti sejenak. "Atau, bisa jadi, ini hanya hari Selasa yang sangat, sangat aneh."
+
+"Tapi," lanjutnya, lebih pada dirinya sendiri, "yang lebih penting adalah: bagaimana kita mengklasifikasikan rasa air kelapa yang berasal dari ban bekas? Apakah itu termasuk kategori 'mineral' atau 'industri'?"
+
+Di bawah mereka, di sungai kelapa utama, Pak Sobirin akhirnya berhasil mencapai kalkulatornya. Benda itu kini adalah bongkahan air kelapa berbentuk kalkulator, tombol-tombolnya adalah gelembung-gelembung kecil. Ia mengambilnya dengan hati-hati, menimangnya di tangan. Angka-angka di layarnya tidak terlihat, hanya kilauan samar. Anehnya, ia merasa damai. Pembukuan mungkin hancur, toko mungkin hilang, tapi setidaknya ia punya kalkulator air kelapanya. Itu sesuatu.
+
+Sementara itu, Bu Menik kehabisan batok kelapa. Ia mulai menyajikan "Es Kelapa Wajan Legendaris" dalam gelas-gelas yang terbuat dari air kelapa yang lebih padat, yang ia bentuk dengan tangannya. Gelas itu bocor perlahan, tapi menambah pengalaman 'minum sambil basah'. Dagangannya laris manis. Orang-orang butuh sesuatu untuk dilakukan, dan minum air kelapa dari sumber yang tidak jelas tampaknya sama baiknya dengan aktivitas lain.
+
+Agus si peselancar papan setrika kelapa telah menemukan tantangan baru: mencoba melompati air mancur kelapa yang dulunya adalah patung durian raksasa. Ia gagal beberapa kali, mendarat dengan bunyi 'cebur' yang memuaskan di genangan kelapa berduri (rasanya sedikit lebih tajam di lidah).
+
+Dan Komet, si kucing belang tiga? Ia menemukan tempat tidur baru yang nyaman: sebuah pulau kecil mengapung yang dulunya adalah tumpukan koran bekas. Pulau itu perlahan-lahan larut, tapi cukup stabil untuk tidur siang. Ia meringkuk, sesekali menjilat bulunya yang kini selalu lembap, dan mendengkur pelan. Baginya, dunia air kelapa tidak terlalu buruk. Setidaknya tidak ada anjing (anjing-anjing juga berubah menjadi genangan air kelapa yang sedikit lebih berisik dan cenderung mengejar genangan berbentuk kucing).
+
+Narator cerita ini, yang kebetulan juga terbuat dari air kelapa (dulunya seorang pustakawan yang sangat menyukai ketenangan), mengamati semua ini dari sudut pandang yang sedikit kabur dan beriak. Apakah ini akhir dunia? Atau awal dari era baru yang sangat menyegarkan? Sulit dikatakan ketika otakmu sendiri terasa seperti santan encer. Yang jelas, hari itu di Sirupsari, segalanya menjadi sedikit lebih tropis, sedikit lebih basah, dan jauh lebih absurd. Dan entah mengapa, ada keinginan kuat untuk menambahkan sedikit sirup cocopandan ke dalam genangan bekas kantor walikota. Mungkin besok. Jika kantor walikotanya belum hanyut terlalu jauh.
+
+Malam tiba, membawa kesejukan kelapa dan suara riak lembut saat bangunan-bangunan terakhir perlahan melebur sepenuhnya ke dalam lanskap cair. Bintang-bintang (yang untungnya tidak berubah menjadi air kelapa, mungkin karena terlalu jauh atau karena mereka punya pengecualian kosmik) memantul di permukaan dunia baru yang aneh ini. Di tengah keheningan basah itu, terdengar suara Pak Sobirin yang samar-samar mencoba menekan tombol gelembung di kalkulator air kelapanya, berharap menemukan kembali saldo tiga perak yang hilang itu. Beberapa hal memang tidak pernah berubah, bahkan ketika segalanya berubah menjadi air kelapa.
+
+---
+
+**Illustration:** "A surreal cityscape completely submerged in shimmering, translucent coconut water under a sunset sky. A man in soggy office clothes (Pak Sobirin) paddles carefully on a floating, dissolving wooden desk using a floppy metal ruler made of metallic coconut water, reaching for a calculator-shaped blob of coconut water with tiny bubbles for buttons. In the background, a street food cart floats precariously, tended by a woman (Bu Menik) serving coconut water from a melting wok into leaky coconut water cups. A young man (Agus) joyfully surfs on a wobbly ironing board made of coconut water down a gentle slope of dissolving buildings."

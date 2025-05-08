@@ -1,0 +1,95 @@
+# Santapan Menjadi Santapan Mata Saja
+
+Hari itu dimulai seperti hari Selasa lainnya di kota Astaganaga, yang berarti dimulai dengan tingkat kebingungan yang sedikit di atas rata-rata global, bahkan sebelum sarapan. Namun, kebingungan kali ini memiliki tekstur yang berbeda, lebih keras, dan, terus terang saja, mengkilap. Fenomena yang kemudian oleh Profesor Pimponius Panglek (seorang pria yang koleksi gelar akademiknya hanya kalah banyak dari koleksi dasi kupu-kupu berbahan tak lazim miliknya) disebut sebagai "Pembekuan Kuliner Spontan" atau PKS, telah tiba tanpa undangan, seperti kerabat jauh yang datang saat kau baru saja ingin bersantai.
+
+Semuanya berawal dari hal-hal kecil. Seseorang mencoba menggigit roti bakar mentega kacang kesayangannya, hanya untuk menemukan giginya beradu dengan sesuatu yang sekeras porselen Dinasti Ming kualitas menengah. Di tempat lain, seorang ibu mencoba menyuapi bayinya bubur apel, namun sendoknya terpental seolah mengenai batu akik. Dalam beberapa jam, laporan serupa membanjiri saluran telepon darurat (yang saat itu sedang sibuk menangani keluhan tentang warna baru seragam petugas parkir). Nasi goreng berubah menjadi mosaik keramik berwarna-warni. Sup ayam mengeras menjadi amber jernih, menjebak potongan wortel dan ayam seperti fosil prasejarah. Bahkan secangkir kopi panas yang baru diseduh tiba-tiba memadat menjadi bongkahan obsidian hitam mengkilap, masih dengan sedikit uap yang membeku di atasnya.
+
+Makanan, dalam segala bentuk dan ukurannya, dari hidangan mewah di restoran bintang lima hingga mi instan di dasar mangkuk mahasiswa, telah memutuskan secara kolektif bahwa fungsi utamanya bukan lagi untuk dimakan, melainkan untuk dipajang. Mereka telah bertransformasi.
+
+## Estetika Kelaparan
+
+"Sungguh sebuah evolusi artistik yang tak terduga!" seru Profesor Pimponius Panglek, lebih kepada dirinya sendiri dan mikrofon perekam antiknya daripada kepada dunia yang mulai panik. Saya, narator kisah ini, adalah Profesor Panglek itu sendiri, dan izinkan saya mengatakan, dari sudut pandang estetika murni, fenomena ini sungguh menakjubkan. Bayangkan, sebuah galeri seni instan di setiap meja makan! Sebuah demokratisasi keindahan benda mati! Tentu, ada sedikit efek samping berupa kelaparan massal yang membayangi, tapi mari kita fokus pada keindahannya dulu. Setiap biji nasi yang mengeras menjadi mutiara mini, setiap lembar selada yang kini berkilauan seperti zamrud tipis. Sungguh, alam semesta memiliki selera humor visual yang luar biasa.
+
+Tentu saja, tidak semua orang berbagi antusiasme artistik saya. Sebagian besar populasi Astaganaga tampaknya lebih peduli pada fakta sepele bahwa mereka tidak bisa makan. Sungguh kurang apresiasi seni. Mereka berkerumun di depan toko roti yang kini memajang roti baguette sekeras tongkat baseball berlapis pernis, menatap dengan lapar pada croissant yang tampak lezat namun bisa digunakan sebagai pemberat kertas yang efektif. Antrean mengular di depan supermarket, bukan untuk membeli, tapi untuk menatap nanar pada deretan buah-buahan yang kini menyerupai koleksi bola kaca berwarna-warni.
+
+Pemerintah, dalam kebijaksanaannya yang seringkali membingungkan, segera membentuk sebuah badan baru: Agensi Tata Hidangan Tak Bernyawa, atau ATHETA. Tujuan resmi ATHETA adalah "Mengelola, Mengkatalogkan, dan Mengapresiasi Aset Kuliner Statis Nasional". Dalam praktiknya, mereka menghabiskan sebagian besar anggaran awal untuk mendebatkan apakah spageti bolognese yang mengeras harus diklasifikasikan sebagai 'Seni Instalasi Organik' atau 'Patung Linear Abstrak'. Rapat pertama mereka berlangsung selama enam jam dan hanya menghasilkan keputusan untuk memesan kopi dan donat – yang, tentu saja, segera berubah menjadi pajangan keramik begitu tiba di ruang rapat, menambah koleksi artefak ATHETA.
+
+Sementara itu, di sudut kota yang lebih gelap dan berdebu, Barnabas Bonggol, seorang pria yang mengabdikan hidupnya untuk mengoleksi hal-hal yang orang lain anggap sampah atau sekadar aneh (koleksi tutup botol soda dari tahun genap, kumpulan debu dari berbagai museum terkenal, kaus kaki kiri yang kehilangan pasangannya), menemukan panggilan hidup barunya. "Ini bukan bencana," gumamnya sambil memoles sepotong piza pepperoni yang kini sekeras frisbee berlapis resin, "Ini adalah peluang koleksi sekali seumur hidup!"
+
+## Pasar Gelap Kudapan Keras
+
+Astaganaga dengan cepat terbagi menjadi dua kubu: mereka yang putus asa mencari cara untuk makan, dan mereka yang sibuk menawar harga untuk sepotong sushi salmon yang membatu sempurna. Barnabas Bonggol menjadi raja tak resmi dari kubu kedua. Apartemennya yang sudah penuh sesak kini meluap dengan 'hidangan' dari seluruh penjuru kota. Ada telur mata sapi yang kuningnya mengeras seperti kuning ambar, semangkuk soto Lamongan yang kuahnya menjadi kaca buram dengan 'toping' koya yang tertanam permanen, bahkan sebiji permen karet bekas yang mengeras di bawah meja kafe (Barnabas mengklaimnya sebagai 'artefak jalanan era Pra-Pembekuan').
+
+Koleksi paling berharga Barnabas, yang ia pamerkan di etalase beludru merah khusus, adalah sepotong roti tawar biasa. Namun, roti ini istimewa. Beberapa minggu sebelum PKS melanda, seorang seniman jalanan iseng (atau mungkin sedang kehabisan kanvas) telah menyemprot roti tawar itu dengan cat emas murahan. Kini, roti tawar emas itu berkilauan di bawah sorot lampu kecil, tampak seperti artefak dari makam Firaun yang sangat menyukai sarapan sederhana. Saya sendiri sempat mengunjunginya, murni untuk tujuan penelitian akademis, tentu saja. "Sungguh komposisi yang menarik," komentar saya pada Barnabas, "Tekstur roti yang kasar berpadu kontras dengan kilauan logam imitasi. Sebuah metafora tentang ilusi kemewahan dalam kehidupan sehari-hari." Barnabas hanya mengangguk, matanya berbinar karena nilai pasar potensial roti emasnya yang terus meroket di bursa kolektor pajangan makanan darurat. Roti itu tampak begitu... signifikan, meskipun saya tidak yakin mengapa. Mungkin hanya efek pencahayaannya.
+
+Di sisi lain spektrum kepanikan, muncul Seraphina Serundeng. Sebelum PKS, Seraphina adalah seorang aktivis anti-kebosanan kronis. Dia pernah mengorganisir protes menuntut hari libur nasional tambahan untuk 'mengagumi awan', dan kampanye agar lampu lalu lintas memiliki pilihan warna ungu untuk 'variasi visual'. Kini, dengan ancaman kelaparan yang nyata, energi aktivismenya menemukan fokus baru yang jauh lebih mendesak.
+
+"Ini bukan seni! Ini adalah tirani perut kosong!" pekiknya di alun-alun kota, berdiri di atas peti sabun (salah satu dari sedikit benda yang belum terpengaruh PKS, meskipun beberapa orang mulai mencobanya sebagai alternatif makanan dengan hasil yang bisa ditebak). "Kita tidak butuh katalog ATHETA! Kita butuh sesuatu yang bisa dikunyah! Kita butuh kembali ke era di mana garpu bukan hanya aksesori mode!"
+
+Pengikut Seraphina, yang sebagian besar terdiri dari orang-orang yang sangat lapar dan sedikit kesal, bertambah setiap hari. Mereka membawa spanduk bertuliskan slogan-slogan seperti "Lebih Baik Kembung Daripada Kaku!" dan "Kembalikan Fungsi Mengunyah Kami!". Mereka mencoba menghancurkan beberapa pajangan makanan publik sebagai bentuk protes, tetapi martabak manis yang mengeras itu ternyata lebih tahan banting daripada moral mereka.
+
+## Investigasi Inspektur Gerutu
+
+Di tengah kekacauan estetika dan perut keroncongan ini, muncullah Inspektur Gerutu dari Kepolisian Sektor Astaganaga Tengah. Inspektur Gerutu adalah pria yang tampaknya dilahirkan dengan ekspresi wajah seolah-olah sepatunya terlalu sempit dan dunia berkonspirasi untuk menyembunyikan kunci mobilnya. PKS adalah kasus teraneh dalam karirnya yang sudah cukup aneh (kasus sebelumnya melibatkan serangkaian pencurian flamingo taman plastik yang ternyata dilakukan oleh seekor musang yang mengalami krisis identitas).
+
+"Jadi, Anda bilang," kata Inspektur Gerutu kepada seorang saksi mata yang histeris, sambil mencatat di buku sakunya dengan pensil yang tumpul, "Anda sedang menikmati semangkuk laksa, lalu tiba-tiba... poof... jadi pajangan keramik?"
+
+"Bukan poof, Pak Inspektur!" jerit wanita itu. "Lebih seperti... krrrk! Seperti suara tulang yang membeku!"
+
+Inspektur Gerutu menghela napas panjang, suara yang menyiratkan bahwa alam semesta sengaja mengganggunya. "Baiklah, krrrk. Ada tersangka? Mungkin penyihir lokal? Atau alien dengan selera desain interior yang buruk?"
+
+Investigasi Inspektur Gerutu berjalan lambat, terutama karena setiap kali dia mencoba mengumpulkan 'barang bukti' makanan, barang itu sudah menjadi barang bukti permanen dalam bentuk pajangan. Dia mengembangkan berbagai teori: konspirasi restoran cepat saji untuk menjual makanan mainan seharga makanan asli, virus dari angkasa luar yang hanya menyerang molekul makanan, atau efek samping dari sinyal ponsel 5G yang terlalu kuat (teori terakhir ini sangat populer di kalangan warga yang juga percaya bahwa bumi itu datar dan berbentuk seperti pizza pepperoni raksasa – yang kini, ironisnya, mungkin benar dalam bentuk pajangan).
+
+Saya sendiri sempat diwawancarai oleh Inspektur Gerutu. "Profesor Panglek," katanya, menatap curiga pada dasi kupu-kupu saya yang terbuat dari keyboard komputer bekas, "Anda tampak... tenang menghadapi bencana ini. Terlalu tenang."
+
+"Ketenangan adalah kunci apresiasi estetika, Inspektur," jawab saya dengan halus. "Di tengah kekacauan visual ini, kita harus mencari pola, keindahan tersembunyi. Bukankah transformasi mendadak dari fungsional menjadi ornamental ini adalah komentar sosial yang mendalam tentang..."
+
+"Ya, ya, komentar sosial," potong Inspektur Gerutu, jelas tidak tertarik pada analisis mendalam saya. "Apakah Anda baru-baru ini melakukan eksperimen aneh? Mungkin melibatkan, katakanlah, pengawet makanan super kuat?"
+
+Pertanyaan itu sedikit mengejutkan saya. Memang benar, beberapa bulan lalu, saya sedang mengerjakan proyek pribadi: 'Formula Pengawet Abadi Pimponius', sebuah upaya ambisius untuk membuat selai kacang bisa bertahan hingga kiamat termodinamika. Ada beberapa... kecelakaan kecil di laboratorium. Beberapa ledakan tak terduga yang menghasilkan gumpalan berwarna pelangi dengan tekstur menarik. Tapi itu pasti tidak ada hubungannya dengan PKS. Pasti tidak. "Saya seorang ilmuwan pangan teoritis, Inspektur," jawab saya, berusaha terdengar meyakinkan. "Saya lebih banyak berurusan dengan persamaan daripada pengawetan." Semoga dia tidak memeriksa tempat sampah di belakang lab saya.
+
+Sementara itu, ada satu detail kecil yang tampaknya luput dari perhatian semua orang, termasuk Inspektur Gerutu yang sibuk mengejar teori burung dara pembawa virus. Sebuah produk baru telah membanjiri pasar beberapa minggu sebelum PKS: garam meja merek "Gurih Gemilang". Kemasannya cerah, harganya murah, dan rasanya... asin, seperti garam pada umumnya. Di bagian belakang kemasan, dengan huruf sangat kecil di bawah daftar bahan (yang hanya mencantumkan 'Natrium Klorida Superlatif' dan 'Anti-Kempal Eksotis'), terdapat slogan: "Gurih Gemilang: Menjadikan hidangan Anda abadi dalam kenangan... dan penampilan." Siapa yang menyangka slogan pemasaran bisa begitu harfiah? Tentu saja tidak ada. Itu terlalu jelas, terlalu... biasa. Semua orang masih menggunakan garam itu, karena garam 'kan bukan 'makanan' dalam arti langsung. Hanya bumbu. Betapa naifnya.
+
+## Klimaks di Galeri Bonggol
+
+Situasi mencapai puncaknya pada suatu sore yang mendung, ketika Seraphina Serundeng memutuskan untuk membawa protesnya langsung ke jantung 'industri' pajangan makanan: galeri darurat milik Barnabas Bonggol. Ratusan pengunjuk rasa lapar berkumpul di depan apartemen Barnabas, meneriakkan slogan-slogan dan mengacungkan sendok garpu secara simbolis (karena menggunakannya untuk makan sudah tidak mungkin).
+
+"Hancurkan penindasan estetika!" teriak Seraphina melalui megafon bertenaga baterai lemah. "Kami mau kalori, bukan keramik!"
+
+Barnabas Bonggol, dari balkon lantai duanya, balas berteriak, "Pergi kalian, kaum barbar anti-seni! Kalian tidak mengerti nilai historis dari semangkuk bakso yang terawetkan sempurna ini!"
+
+Di tengah kerumunan, saya hadir, tentu saja, untuk mendokumentasikan 'pertunjukan seni partisipatif spontan' ini. Sementara itu, Inspektur Gerutu dan dua petugasnya yang tampak sama bingungnya mencoba membentuk barikade manusia yang tidak efektif.
+
+Kekacauan pun tak terhindarkan. Seseorang melemparkan sepatu (karena batu terlalu berat dan makanan pajangan terlalu berharga untuk dilempar). Sepatu itu meleset dari Barnabas tetapi mengenai etalase beludru merah tempat roti tawar emas kesayangannya dipajang. Kaca etalase pecah berkeping-keping, dan roti emas itu jatuh dengan bunyi gedebuk yang anehnya empuk ke trotoar di bawah.
+
+Anehnya, roti itu tidak pecah berkeping-keping seperti yang diharapkan dari pajangan keramik. Sebaliknya, lapisan cat emasnya retak dan sedikit terkelupas di salah satu sudutnya. Serbuk emas halus beterbangan sesaat di udara. Beberapa serbuk itu secara kebetulan mendarat di atas sepotong apel pajangan yang sebelumnya terlempar dari stan buah terdekat saat protes dimulai.
+
+Dan kemudian, sesuatu yang sangat aneh terjadi. Di titik-titik di mana serbuk emas menyentuh permukaan apel pajangan yang keras dan mengkilap itu, apel itu mulai... melunak. Warnanya berubah dari hijau kaca menjadi hijau apel asli. Dalam beberapa detik, di bawah tatapan heran semua orang (termasuk saya, yang mencoba keras mempertahankan ketenangan ilmiah saya), sebagian kecil apel itu kembali menjadi... apel. Apel sungguhan, sedikit bonyok karena jatuh, tapi jelas organik dan, secara teori, bisa dimakan.
+
+Keheningan melanda kerumunan. Bahkan Seraphina terdiam, megafonnya tergantung lemas di tangannya. Inspektur Gerutu mengucek matanya. Barnabas Bonggol menjerit ngeri melihat artefak berharganya rusak.
+
+Saya, Profesor Panglek, merasakan sensasi dingin yang aneh menjalari tulang punggung saya. Serbuk emas? Penangkal? Formula Pengawet Abadi saya... salah satu eksperimen gagal melibatkan partikel emas koloidal sebagai stabilisator... dan saya ingat pernah memberikan sampel kecil lapisan pelindung eksperimental kepada Barnabas beberapa waktu lalu untuk 'melindungi' salah satu koleksi tutup botol langkanya. Dia pasti salah menggunakannya untuk roti itu. Oh, dear. Ini mungkin sedikit lebih dari sekadar 'anomali visual minor'.
+
+## Solusi yang Agak Logam
+
+Penemuan tak sengaja di depan apartemen Barnabas Bonggol memicu serangkaian peristiwa yang bergerak dengan kecepatan birokrasi yang membingungkan. Setelah analisis mendalam (yang melibatkan ATHETA mencoba mengklasifikasikan serbuk emas sebagai 'Pigmen Penangkal Artistik'), terungkaplah kebenaran yang absurd.
+
+Bukan cat emas murahan itu sendiri yang menjadi penangkal. Tetapi, tanpa sepengetahuan Barnabas, cat itu secara tidak sengaja terkontaminasi oleh sisa-sisa formula penangkal eksperimental yang pernah saya, Profesor Panglek, berikan padanya untuk tujuan yang sama sekali berbeda (melapisi koleksi sendok garpu peraknya agar tidak perlu digosok). Formula penangkal itu dirancang untuk menetralkan agen pengikat super dalam Formula Pengawet Abadi saya. Dan agen pengikat super itulah, yang secara tidak sengaja bocor dan entah bagaimana caranya (mungkin melalui rantai pasokan garam meja yang sangat tidak higienis) berakhir di garam "Gurih Gemilang" sebagai 'Anti-Kempal Eksotis'. Nano-partikel pengikat inilah yang bereaksi dengan udara atau enzim, mengubah makanan menjadi keramik pajangan.
+
+Solusinya tampak jelas: hentikan penggunaan garam "Gurih Gemilang". Namun, ATHETA, yang kini memiliki pengaruh politik signifikan dan telah menginvestasikan banyak dana dalam pembuatan katalog pajangan makanan nasional, menolak keras. Mereka berargumen bahwa garam itu adalah 'Komponen Esensial Warisan Kuliner Statis' dan menariknya dari peredaran akan 'merusak integritas artistik koleksi nasional'.
+
+Maka, tercapailah kompromi yang hanya mungkin terjadi di Astaganaga. Garam "Gurih Gemilang" tetap beredar. Namun, sebagai solusinya, semua makanan yang dijual kini wajib dilapisi dengan lapisan tipis formula penangkal Panglek (yang diproduksi massal dengan nama dagang "Lapis Legit Logam").
+
+Hasilnya? Orang-orang Astaganaga akhirnya bisa makan lagi. Roti tidak lagi sekeras batu bata, sup tidak lagi membeku menjadi amber. Namun, ada satu kekurangan kecil: lapisan penangkal itu memberikan rasa logam yang samar tapi persisten pada semua makanan. Ayam terasa sedikit seperti gagang pintu. Salad terasa seperti kunci pas. Bahkan cokelat pun memiliki nuansa akhir seperti koin tua.
+
+Barnabas Bonggol awalnya merugi besar karena koleksi pajangan makanannya kini bisa 'dinetralkan' dan kehilangan nilai kelangkaannya. Namun, ia segera beradaptasi dan mulai mengoleksi 'Hidangan Era Lapis Legit Logam', mengklaim bahwa rasa logam samar itu menambahkan 'dimensi sensorik baru yang menarik'.
+
+Seraphina Serundeng merasa sedikit kecewa. Tujuannya tercapai sebagian – orang bisa makan – tetapi makanan masih terasa 'salah'. Dia pun meluncurkan kampanye baru: "Kembalikan Rasa Non-Logam ke Piring Kami!", yang disambut dengan antusiasme moderat oleh warga yang terlalu sibuk mencoba membiasakan diri dengan rasa spageti mirip kawat.
+
+Inspektur Gerutu menutup kasus PKS dengan laporan setebal direktori telepon, menyimpulkan bahwa fenomena tersebut disebabkan oleh kombinasi rumit antara "fluktuasi partikel sub-atomik tak terduga, anomali medan magnet lokal yang dipicu oleh terlalu banyak siaran ulang acara masak, dan kemungkinan keterlibatan tupai yang sangat cerdas". Laporannya segera diarsipkan dan dilupakan.
+
+Dan saya, Profesor Pimponius Panglek? Saya mengamati semua ini dengan kepuasan seorang seniman yang karyanya, meskipun disalahpahami, telah mengubah lanskap budaya (dan kuliner) selamanya. Dalam jurnal pribadi saya (yang dilapisi formula penangkal, untuk jaga-jaga), saya menulis: "Manusia akhirnya belajar menghargai makanan tidak hanya sebagai substansi, tetapi juga sebagai objek estetika. Bahwa substansi itu kini terasa sedikit seperti timah solder hanyalah detail kecil dalam skema besar evolusi apresiasi sensorik. Sebuah kontribusi tak sengaja, mungkin, tapi tetap sebuah kontribusi." Sungguh, dunia adalah tempat yang jauh lebih menarik (dan sedikit lebih metalik) sekarang.
+
+---
+
+**Illustration:** "An absurdly detailed scene in the city of Astaganaga. In the foreground, Professor Pimponius Panglek, an eccentric man in a bowtie made of old keyboard keys, is enthusiastically examining a slice of pizza that has hardened into a ceramic-like, glossy pajangan, using a magnifying glass. Behind him, chaos reigns: people are sadly poking at rock-hard bread loaves displayed in a bakery window, Barnabas Bonggol is gleefully polishing a petrified hamburger in his cluttered apartment window gallery, and Seraphina Serundeng is leading a small, hungry-looking protest group holding signs like 'Chewable, Not Viewable!', while Inspector Gerutu looks utterly confused nearby, scratching his head and looking suspiciously at a pigeon. The overall style should be whimsical, slightly cartoonish, capturing the Douglas Adams-esque absurdity."

@@ -1,0 +1,61 @@
+# Dekret Keramik Global
+
+## Sarapan yang Mengejutkan dan Kehancuran Rutinitas
+
+Bartholomew "Barty" Bumble, seorang pria yang kariernya—mantan pencicip es krim profesional kaliber internasional—telah lama meleleh seperti sorbet di bawah terik matahari Agustus, sedang menatap sarapannya dengan ekspresi yang biasanya hanya diperuntukkan bagi formulir pajak atau undangan reuni sekolah. Nasi goreng spesial pesanannya, yang beberapa detik lalu masih menebarkan aroma surgawi bawang putih dan terasi udang, kini telah bermetamorfosis. Bukan menjadi sesuatu yang lebih enak, atau bahkan sesuatu yang masih bisa dikategorikan sebagai 'makanan'. Nasi gorengnya telah berubah menjadi piring keramik bermotif ayam jago generik. Lengkap. Padat. Keras. Dan sama sekali tidak mengundang selera.
+
+"Ini... ini pasti semacam promosi aneh," gumam Barty pada dirinya sendiri, menusuk-nusuk permukaan piring-nasi-goreng itu dengan garpu. Garpu itu berbunyi ting! nyaring, memantul seolah menertawakan optimisme Barty yang naif.
+
+Di seberang ruangan, Nyonya Periwinkle dari lantai atas menjerit. Sup kacang merah kesayangannya rupanya telah memutuskan untuk menjalani kehidupan baru sebagai mangkuk sup porselen bergagang emas imitasi. Di luar jendela, terdengar serangkaian bunyi gedebuk, prak, dan klontang yang aneh, diikuti oleh paduan suara klakson mobil yang panik. Fenomena ini, yang kemudian secara resmi (dan sangat tidak imajinatif) dinamai "Insiden Peralihan Gastronomis Hebat" atau IPGH oleh birokrasi yang berwenang, rupanya tidak terbatas pada apartemen Barty.
+
+Dalam hitungan jam, dunia terjebak dalam krisis yang belum pernah ada dalam sejarah peradaban: kelaparan massal yang disebabkan oleh surplus peralatan makan yang tiba-tiba. Setiap molekul makanan, dari kaviar paling mewah hingga remah roti paling sederhana, secara spontan mengeras, memadat, dan membentuk dirinya menjadi replika piring, mangkuk, cawan, atau sesekali, sendok garpu keramik yang membingungkan. Daging steik menjadi piring oval tebal, spageti menjadi jalinan piring-piring tipis yang rumit, dan es krim (duka mendalam bagi Barty) kini hadir dalam bentuk mangkuk sundae porselen dingin yang menyedihkan.
+
+## Birokrasi di Ambang Kelaparan dan Munculnya DUPMD
+
+Pemerintah, seperti biasa dalam menghadapi krisis yang tidak terduga dan sama sekali tidak masuk akal, bereaksi dengan kecepatan glasial dan efisiensi seekor kungkang yang sedang mabuk. Setelah seminggu perdebatan sengit mengenai apakah insiden ini masuk dalam yurisdiksi Kementerian Pertanian, Kementerian Perdagangan, atau Kementerian Seni dan Kerajinan Tangan, akhirnya dibentuklah sebuah badan baru: Departemen Urusan Peralatan Makan Darurat (DUPMD).
+
+Kepala departemen sementara, Agnes Periwinkle (bukan Nyonya Periwinkle dari lantai atas, kebetulan nama saja, sebuah ironi yang hanya diapresiasi oleh segelintir orang yang masih punya waktu untuk ironi di tengah kelaparan), segera mengeluarkan serangkaian pedoman. Pedoman setebal 700 halaman ini, dicetak di atas kertas daur ulang berkualitas rendah (karena kertas berkualitas tinggi rupanya juga mulai menunjukkan kecenderungan mengkhawatirkan untuk berubah menjadi tatakan gelas keramik), merinci prosedur standar untuk "interaksi aman dengan materi pangan terkonversi."
+
+"Sangat dilarang keras," demikian bunyi Pasal 3, Ayat 12b, sub-bagian iv, "mencoba mengonsumsi materi pangan terkonversi secara langsung. Risiko tersedak, kerusakan gigi permanen, dan rasa malu sosial yang akut sangat tinggi." Pedoman tersebut selanjutnya menyarankan metode alternatif untuk mendapatkan nutrisi, seperti "menjilati permukaan piring dengan harapan menyerap sisa-sisa energi molekuler" (hasilnya dapat diabaikan), "mengagumi keindahan estetika piring sebagai pengganti kepuasan oral" (sangat tidak efektif), dan "mengisi formulir DUPMD-Form-PIRING-001alpha untuk mengajukan permohonan ransum darurat" (formulir tersebut, ironisnya, terbuat dari bahan yang sangat mirip biskuit gandum yang sudah terkonversi).
+
+Agnes Periwinkle, seorang wanita yang menemukan kenyamanan dalam keteraturan birokrasi bahkan ketika dunia di sekitarnya berubah menjadi toko pecah belah raksasa, bekerja tanpa lelah. Kantornya dipenuhi tumpukan formulir yang belum diproses dan memo antar-departemen yang membahas urgensi pembentukan sub-komite untuk standarisasi motif piring hasil konversi. "Prioritas utama kita," katanya dalam konferensi pers yang disiarkan di saluran televisi yang tersisa (banyak stasiun TV bangkrut karena kameramennya kelaparan), "adalah memastikan bahwa proses konversi ini terdokumentasi dengan baik. Kita tidak bisa membiarkan kekacauan ini tanpa formulir yang tepat!"
+
+## Teori Frekuensi, Sendok Bengkok, dan Koki yang Berduka
+
+Sementara DUPMD sibuk dengan urusan administratifnya, komunitas ilmiah (yang anggotanya juga kelaparan dan mulai terlihat sangat kurus) berdebat sengit mengenai penyebab fenomena aneh ini. Teori berkisar dari radiasi kosmik yang tidak diketahui, efek samping dari pemanis buatan terbaru, hingga kutukan kuno yang dilepaskan oleh arkeolog yang ceroboh.
+
+Namun, satu teori yang paling aneh, dan oleh karena itu paling mungkin benar dalam alam semesta yang jelas-jelas kehilangan akal sehatnya, datang dari Profesor Quentin Quibble. Profesor Quibble adalah seorang pria yang menghabiskan sebagian besar hidupnya di laboratorium bawah tanah yang remang-remang, meneliti hal-hal yang dianggap tidak penting oleh orang lain, seperti "Pengaruh Musik Dangdut Terhadap Pertumbuhan Jamur Kancing" dan "Potensi Aerodinamis Roti Tawar Gosong." Peliharaannya adalah seekor sendok sup bengkok bernama Simon, yang sering diajaknya bicara.
+
+Menurut Profesor Quibble, masalahnya terletak pada "Disrupsi Harmoni Frekuensi Piring Universal." Dia berteori bahwa setiap objek di alam semesta bergetar pada frekuensi tertentu, dan baru-baru ini, frekuensi kolektif semua makanan di planet ini secara tidak sengaja selaras dengan frekuensi fundamental piring keramik. "Penyebabnya?" Quibble bergumam pada Simon sambil mengelus gagangnya yang bengkok, "Saya curiga ini ada hubungannya dengan nada dering ponsel baru yang sangat populer itu, 'Joget Bebek Guling'. Frekuensinya sangat mengganggu!" Teorinya disambut dengan skeptisisme luas, terutama karena tidak ada yang pernah mendengar nada dering "Joget Bebek Guling". Ini adalah pengalihan perhatian klasik, meskipun Quibble sendiri sangat mempercayainya.
+
+Di ujung lain spektrum keputusasaan adalah Chef Antoine Flambé, seorang maestro kuliner yang dulunya terkenal dengan hidangan soufflé-nya yang setinggi menara Pisa (dan sama-sama rentan runtuh). IPGH telah menghancurkan karier dan jiwanya. Restoran bintang limanya kini menjadi galeri seni dadakan yang menampilkan "Instalasi Piring Kosong: Sebuah Refleksi Kelaparan." Pengunjung (yang semakin sedikit jumlahnya) bisa berjalan-jalan mengagumi deretan piring porselen berkilauan yang dulunya adalah foie gras, coq au vin, dan crème brûlée. Chef Antoine sendiri sering terlihat berdiri di sudut, menangis tersedu-sedu sambil memeluk piring bekas bouillabaisse-nya. Beberapa orang berbisik bahwa sesaat sebelum kejadian, Chef Antoine terlihat mengoceh di dapurnya tentang "menciptakan simfoni piring yang sempurna," tetapi kesaksiannya dianggap tidak dapat diandalkan karena tingkat stres dan kekurangan gizinya yang parah.
+
+## Piring Antik Menyelamatkan Dunia (Mungkin Sedikit Berlebihan)
+
+Barty Bumble, sementara itu, mencapai titik terendah. Persediaan makanan kaleng pra-IPGH miliknya telah habis. Menjilati piring bekas nasi gorengnya hanya meninggalkan rasa getir keramik di lidahnya. Dalam keputusasaan, dia mulai memeriksa koleksi piring antik warisan nenek buyutnya, yang selama ini hanya berfungsi sebagai penangkap debu di lemari pajangan.
+
+Ada piring Delft biru-putih, piring Imari Jepang, dan satu piring makan malam Wedgewood berwarna krem pucat dengan retakan halus di tepinya. Saat tangannya menyentuh piring Wedgewood itu, sesuatu yang aneh terjadi. Atau lebih tepatnya, sesuatu tidak terjadi. Piring itu tetaplah piring. Tidak ada perubahan, tidak ada konversi. Hanya piring tua biasa.
+
+Sebuah ide gila—jenis ide yang hanya muncul ketika perut Anda keroncongan dan dunia tampak seperti lelucon kosmik yang buruk—mulai terbentuk di benak Barty. Dia teringat teori Profesor Quibble tentang frekuensi. Mungkinkah piring antik ini memiliki "frekuensi" yang berbeda? Mungkinkah... menetralisir efeknya? Dia juga samar-samar mengingat ocehan Chef Antoine tentang "simfoni piring", mungkinkah sang koki secara tidak sengaja memicu sesuatu? Tapi kesaksian Chef Antoine terlalu kacau untuk diandalkan.
+
+Dengan sisa tenaganya, Barty mencari Profesor Quibble. Dia menemukannya di atap sebuah menara radio tua yang ditinggalkan (stasiun radio itu bangkrut jauh sebelum IPGH, karena daftar putar mereka hanya terdiri dari suara dengungan lemari es). Profesor Quibble sedang mencoba "menyetel" Simon, sendok bengkoknya, menggunakan garpu tala raksasa yang terhubung ke antena pemancar. "Saya mencoba menyiarkan frekuensi penangkal 'Joget Bebek Guling'!" seru Quibble dengan antusias.
+
+Barty, mengabaikan omong kosong nada dering, menunjukkan piring Wedgewood antik itu. "Profesor, coba ukur frekuensi ini!"
+
+Dengan enggan, Quibble mengarahkan alat pengukur frekuensinya yang berkedip-kedip ke piring itu. Jarumnya berputar liar sebelum berhenti pada nilai yang sangat spesifik dan stabil. "Luar biasa!" seru Quibble. "Frekuensi ini... ini adalah harmonik negatif yang sempurna terhadap... yah, terhadap apa pun yang menyebabkan kekacauan ini! Bukan 'Joget Bebek Guling', ternyata. Sungguh mengecewakan."
+
+Dalam momen kejeniusan yang tidak disengaja, saat mencoba menyetel garpu talanya agar sesuai dengan frekuensi piring Wedgewood, Quibble tanpa sengaja menyiarkan frekuensi penetralisir itu melalui antena radio ke seluruh kota.
+
+## Konsekuensi Rasa Porselen dan Formulir Baru
+
+Efeknya instan dan dramatis. Di seluruh kota, terdengar serangkaian bunyi plop, squish, dan splat yang melegakan. Piring-piring mulai meleleh kembali menjadi bentuk aslinya: nasi goreng, sup kacang merah, steik, spageti, bahkan es krim. Dalam beberapa jam, dengan bantuan jaringan radio global yang dengan enggan menyiarkan frekuensi aneh itu (setelah diancam dengan formulir DUPMD), makanan di seluruh dunia kembali normal.
+
+Krisis telah berakhir. Orang-orang bersorak, berpesta, dan makan sampai sakit perut. Barty Bumble kembali ke kariernya sebagai pencicip es krim, meskipun dia bersumpah sekarang bisa mendeteksi sedikit rasa keramik halus di setiap sendokan vanila. Chef Antoine Flambé membuka kembali restorannya dengan konsep baru: setiap hidangan disajikan di atas piring yang secara ajaib memiliki sedikit rasa pelengkap (misalnya, ikan bakar disajikan di piring dengan sedikit rasa lemon). Restorannya menjadi sangat populer.
+
+Profesor Quibble menghilang tak lama setelah itu, meninggalkan catatan yang hanya berisi gambar garpu tala dengan tanda tanya besar di sebelahnya, dan Simon si sendok bengkok tergeletak di meja laboratoriumnya.
+
+Dan Agnes Periwinkle? Dia tidak membuang waktu. Keesokan paginya, DUPMD mengeluarkan formulir baru: DUPMD-Form-PASCA-PIRING-002beta, "Formulir Deklarasi Rasa Residual Peralatan Makan Pasca-Normalisasi." Karena, seperti yang selalu dikatakannya, bahkan dalam pemulihan dari krisis pecah belah global, dokumentasi yang tepat adalah segalanya. Dunia mungkin telah kembali normal, tetapi birokrasi, seperti halnya piring yang bagus, akan bertahan selamanya. Piring antik Wedgewood milik Barty kini disimpan di museum nasional, dilabeli sebagai "Artefak Penyelamat Peradaban (Kemungkinan Besar Kebetulan)".
+
+---
+
+**Illustration:** "A man, Bartholomew 'Barty' Bumble, looking utterly desperate and confused, sits at a table. Instead of the nasi goreng he ordered, there's a ceramic dinner plate with a generic rooster pattern sitting where the food should be. He's poking the plate cautiously with a fork, which is bouncing off with a 'ting!' sound effect visually represented. Around him, subtle chaos ensues: a glimpse of another person screaming at a soup bowl, distant sounds of crashing plates outside the window. The style should be whimsical, slightly absurd, and reminiscent of quirky British humor illustrations, detailed but slightly cartoonish."

@@ -1,0 +1,61 @@
+# Para Pembisik Alfabetikal Kejuaraan Glosarium
+
+## Introduksi ke Hiruk Pikuk Tekstual
+
+Stadion Gelora Aksara berdengung, bukan dengan sorak-sorai penonton yang biasanya memekakkan telinga, melainkan dengan suara halaman buku dibalik serentak, desahan frustrasi yang tertahan, dan sesekali, suara sendok teh jatuh dari hidung seseorang. Selamat datang di Olimpiade Membaca Internasional (OMI) pertama, sebuah gagasan brilian (atau mungkin hanya membingungkan) dari Federasi Internasional Literasi Atletik (FILA), sebuah badan yang terkenal lebih ahli dalam menciptakan formulir rangkap delapan daripada acara yang benar-benar masuk akal.
+
+Narator Anda saat ini—sebut saja saya Bimo, seorang jurnalis olahraga yang kariernya tampaknya menukik tajam sejak saya salah melaporkan hasil turnamen catur antar-kelurahan sebagai "skor imbang antara pion dan seekor bajing"—ditugaskan meliput acara absurd ini. Jangan tanya kenapa. Mungkin atasan saya pikir ini semacam humor ironis. Atau mungkin dia hanya lupa saya masih bekerja di sana. Bagaimanapun, inilah saya, terjebak di antara aroma kertas tua, ambisi literasi yang membara, dan tingkat kafein kolektif yang secara teoretis bisa menyalakan kota kecil selama seminggu.
+
+Di tengah kerumunan atlet-pembaca yang tampak sama tegangnya dengan senar biola yang ditarik terlalu kencang, berdiri Pak Dobleh Suwiryo. Pensiunan pustakawan dengan kumis yang menentang gravitasi dan tatapan mata yang seolah baru saja memecahkan misteri kenapa kaus kaki selalu hilang sebelah di mesin cuci. Keikutsertaannya di OMI, kabarnya, adalah hasil dari taruhan yang sangat disesalkan yang melibatkan ensiklopedia edisi lawas, tiga kilogram petis udang, dan seekor marmut. Ah ya, marmut. Pak Dobleh tidak pernah terlihat tanpa Hegel, marmut peliharaannya yang tampak bosan abadi, yang kini meringkuk nyaman di dalam sangkar rotan kecil yang diletakkan hati-hati di samping kursinya. Sebuah detail yang tampaknya tidak penting, seperti kebanyakan hal dalam hidup, sampai tiba-tiba menjadi sangat penting. Atau mungkin juga tidak. Siapa yang tahu? Saya jelas tidak dibayar cukup untuk peduli.
+
+## Cabang-Cabang Perlombaan yang Mempertanyakan Kewarasan
+
+OMI bukanlah sekadar ajang adu cepat membaca sinopsis di belakang novel roman picisan. Oh, tidak. FILA, dalam kebijaksanaannya yang tak terbatas, telah merancang cabang-cabang lomba yang menguji batas-batas pemahaman manusia tentang kata "membaca".
+
+Ada "Membaca Cepat Sinkronisasi Emosi", di mana peserta harus membaca karya tragedi klasik sambil mempertahankan ekspresi wajah datar sempurna. Konon, air mata yang menetes berarti diskualifikasi instan dan mungkin sesi konseling wajib dengan psikolog FILA yang juga merangkap sebagai petugas kebersihan paruh waktu.
+
+Lalu, ada "Interpretasi Puisi Kuantum Lintas Genre". Jangan tanya saya apa artinya. Yang saya lihat hanyalah peserta menatap buku-buku fisika teoretis dengan ekspresi bingung, sesekali menggumamkan sesuatu tentang kucing Schrödinger dan metafora eksistensial bunga sepatu. Salah satu peserta bahkan mencoba menjelaskan teori string menggunakan bahasa isyarat dan sebungkus keripik kentang. Dia didiskualifikasi karena "penyalahgunaan properti karbohidrat".
+
+Favorit pribadi saya (dalam artian "yang paling membuat saya ingin mempertanyakan pilihan karier saya") adalah "Membaca Ekstrem di Lingkungan Tidak Kondusif". Bayangkan mencoba memahami alur cerita Perang dan Damai saat disemprot air dari selang pemadam kebakaran, diiringi musik death metal polka, sementara sekelompok badut melempar pai krim ke arah Anda. Ini bukan lagi olahraga, ini adalah bentuk penyiksaan literer yang rumit.
+
+Tentu saja, bintang arena adalah Madame Esmeralda Von Teksburger. Diva sastra asal (konon) sebuah negara kecil di Eropa Timur yang namanya terdengar seperti penyakit kulit langka. Dengan gaun beludru ungu menyapu lantai dan aksen yang lebih tebal dari kamus Oxford edisi lengkap, dia membaca dengan dramatisasi yang membuat opera sabun terlihat seperti film dokumenter tentang pembuatan semen. Asistennya yang kurus kering terus-menerus menyemprotkan parfum beraroma "Perpustakaan Terbakar" di sekelilingnya. Rumor mengatakan dia tidak benar-benar membaca; dia menyerap kata-kata melalui osmosis teatrikal.
+
+Sementara itu, Pak Dobleh berkompetisi dengan caranya sendiri. Di cabang "Membaca Sambil Melakukan Aktivitas Absurd", dia memilih merajut syal pola Argyle sambil membaca katalog suku cadang traktor tahun 1978. Anehnya, dia melakukannya dengan cukup baik, meskipun sesekali Hegel si marmut tampak mencoba mengunyah benang wolnya.
+
+## Formulir, Konspirasi, dan Marmut yang Mencurigakan
+
+Di balik layar kemegahan (atau kekonyolan) OMI, birokrasi FILA berjalan seperti mesin Rube Goldberg yang dirancang oleh seseorang yang sedang mabuk berat. Pak Purnomo Gundala, Ketua Panitia Penyelenggara yang terhormat, lebih sibuk memastikan semua formulir Pendaftaran Ulang Peserta Cadangan (Formulir 7B-Omega) telah ditandatangani dengan tinta biru laut (bukan biru dongker, JANGAN SAMPAI SALAH!) daripada mengurus insiden kecil seperti hilangnya seluruh pasokan koma untuk cabang "Menyusun Kalimat Terpanjang Tanpa Henti Napas".
+
+"Saudara-saudara," Pak Purnomo berpidato di depan stafnya yang tampak lesu, "ingatlah peribahasa: 'Di mana ada kemauan, di situ ada jalan... menuju loket fotokopi!' Jadi, pastikan semua salinan sudah rangkap sembilan!" Seorang staf muda memberanikan diri bertanya apakah rangkap sembilan tidak berlebihan. Pak Purnomo menatapnya tajam. "Lebih baik kelebihan formulir daripada kekurangan argumen saat audit nanti! Itu ada di buku panduan halaman 347, paragraf 4, catatan kaki nomor 12!" (Saya cukup yakin buku panduan itu sebenarnya menu restoran India di seberang jalan).
+
+Di tengah kekacauan administratif ini, sebuah skandal kecil mulai merebak. Ada bisik-bisik tentang "doping intelektual". Seorang atlet dari tim Republik Pisang Goreng (nama negaranya memang itu, jangan tanya saya) dicurigai menggunakan tetes mata ilegal yang diklaim dapat meningkatkan kecepatan pemahaman plot sebesar 300%. Isu ini dengan cepat dialihkan oleh FILA menjadi perdebatan sengit tentang apakah penggunaan penanda buku berperekat dianggap sebagai "bantuan teknis yang tidak sah". Fokus semua orang—termasuk saya, yang seharusnya mencari berita besar—terjebak pada drama penanda buku ini. Sebuah pengalihan perhatian yang sempurna, saya akui.
+
+Sementara itu, sesuatu yang aneh terjadi pada Hegel. Marmut yang biasanya apatis itu mulai menunjukkan minat pada buku-buku tertentu. Saat Pak Dobleh sedang berlatih untuk cabang "Dekripsi Resep Kuno dalam Bahasa Sandi Piktogram", Hegel tiba-tiba mencicit keras dan mulai menggaruk-garuk halaman yang menggambarkan sejenis kue tart dengan pola spiral yang rumit. Pak Dobleh, yang terlalu fokus pada arti simbol "burung hantu membawa nanas", hanya menyingkirkan Hegel dengan lembut. "Hus, Hegel, ini bukan waktunya camilan," gumamnya. Tapi saya, dari sudut mata saya (karena jujur saja, meliput lomba merajut sambil membaca itu membosankan), melihat kilatan aneh di mata marmut itu. Atau mungkin hanya pantulan lampu neon stadion. Sulit dikatakan.
+
+## Klimaks Kertas dan Kue Tart Misterius
+
+Babak final OMI adalah "Ekstraksi Makna Absolut dari Teks Ambigu Universal". Peserta diberi satu salinan manual instruksi perakitan perabot Swedia yang terkenal membingungkan, ditulis dalam bahasa Esperanto yang diterjemahkan buruk melalui tiga bahasa lain yang sudah punah. Tujuannya: menemukan "kebenaran filosofis fundamental" yang tersembunyi di dalamnya.
+
+Madame Esmeralda mendekati tugas itu dengan gayanya yang khas. Dia mendeklamasikan instruksi tentang cara memasang sekrup tipe Z ke lubang tipe Omega seolah-olah itu adalah monolog Hamlet. "Oh, sekrup fana! Betapa rapuhnya eksistensimu di hadapan lubang tak terhingga ini!" serunya, membuat beberapa juri menitikkan air mata (mungkin karena kebingungan, bukan terharu).
+
+Pak Dobleh, di sisi lain, tampak frustrasi. Dia membolak-balik manual itu, kumisnya berkedut karena jengkel. Lalu, matanya tertuju pada Hegel. Marmut itu kembali bertingkah aneh. Dia mengendus-endus manual itu, lalu berlari kecil ke arah tumpukan buku referensi di sudut arena, dan mulai menggaruk-garuk sebuah buku masak tua berjilid kulit yang tampak tidak pada tempatnya.
+
+"Hegel?" Pak Dobleh bergumam, rasa ingin tahunya terusik. Dia mengikuti marmut itu. Buku masak itu terbuka pada halaman yang—anehnya—memiliki diagram yang mirip dengan pola spiral pada resep kuno yang Hegel garuk sebelumnya. Dan di samping diagram itu, tertulis dengan tulisan tangan yang elegan: "Resep Rahasia Kue Tart Spiral Nenek Buyut Von Teksburger - Jangan Sampai Jatuh ke Tangan Orang Biasa!"
+
+Pada saat yang sama, Madame Esmeralda tiba-tiba menghentikan deklamasinya. Matanya menyipit ke arah Pak Dobleh dan buku masak itu. Sebuah kesadaran tampak menyambar wajahnya yang dramatis. Ternyata, partisipasinya di OMI bukan semata-mata demi kejayaan literasi. Dia sedang dalam misi pribadi: menemukan resep kue tart keluarganya yang hilang, yang menurut legenda keluarga, disembunyikan oleh kakek buyutnya yang eksentrik di dalam salah satu buku "paling membosankan" di dunia—manual perabot Swedia dalam bahasa Esperanto yang diterjemahkan buruk! Kakek buyutnya jelas punya selera humor yang aneh. Hegel, entah bagaimana, telah menemukan petunjuk yang sebenarnya.
+
+Pak Dobleh kini dihadapkan pada dilema. Haruskah dia menggunakan penemuan ini untuk memenangkan OMI (mungkin dengan mengklaim "kebenaran filosofis" adalah tentang kesia-siaan perakitan furnitur dan pentingnya kue tart)? Atau haruskah dia... yah, melakukan sesuatu yang lain?
+
+## Epilog yang Tidak Sepenuhnya Memuaskan
+
+Apa yang terjadi selanjutnya agak kabur, sebagian karena saya mulai bosan dan fokus pada sisa keripik kentang saya, sebagian lagi karena narasi resmi FILA sangat tidak jelas. Laporan akhir menyatakan bahwa Pak Dobleh "mengalami pencerahan mendadak tentang keterkaitan antara puisi kuantum dan teknik pembuatan kue" dan memutuskan untuk mundur dari kompetisi demi "eksplorasi kuliner-tekstual lebih lanjut". Madame Esmeralda dinyatakan sebagai pemenang secara default, meskipun dia terlihat agak kecewa saat menerima piala berbentuk tanda tanya raksasa. Dia kemudian terlihat bernegosiasi sengit dengan Pak Dobleh di belakang panggung, melibatkan buku masak, Hegel, dan tampaknya, janji pasokan petis udang seumur hidup.
+
+Pak Purnomo Gundala menutup OMI dengan pidato yang mengutip peribahasa yang salah lagi ("Seperti kata pepatah, 'Semua jalan menuju Roma... jika Anda punya peta yang benar dan cukup formulir perjalanan dinas!'"). Skandal doping tetes mata menguap begitu saja, terkubur di bawah tumpukan laporan insiden penanda buku.
+
+Pak Dobleh pulang ke rumah, tidak membawa piala, tetapi dengan Hegel yang tampak puas dan selembar kertas resep kue tart yang sedikit lecek. Apakah dia berhasil membuktikan teori konspirasi Shakespeare-kalkunnya? Tidak ada yang tahu. Apakah kue tart spiral itu enak? Laporan awal menyebutkan rasanya "menarik secara struktural tapi sedikit membingungkan di langit-langit mulut".
+
+Dan saya? Saya menulis laporan ini, mengirimkannya, dan berharap atasan saya tidak akan menugaskan saya meliput Kejuaraan Dunia Menatap Dinding tahun depan. Hegel si marmut? Terakhir terlihat sedang mencoba membaca label nutrisi pada makanannya sendiri. Mungkin dia memang bukan marmut biasa. Atau mungkin saya hanya terlalu banyak minum kopi dan kurang tidur. Siapa yang peduli? Ini hanya cerita lain di kota yang penuh dengan cerita aneh. Dan setidaknya, saya punya cukup bahan untuk kolom gosip selama sebulan.
+
+---
+
+**Illustration:** "A whimsical, slightly retro cartoon scene depicting the 'Extreme Reading in Unconducive Environments' event at the International Reading Olympiad. In the center, a flustered, middle-aged man with a large, gravity-defying mustache (Pak Dobleh) is desperately trying to read a thick book while simultaneously knitting an Argyle scarf. He's being sprayed by a fire hose held by a clown, while another clown throws a cream pie that's about to hit him. In the background, a death metal polka band plays enthusiastically. Nearby, a small, bored-looking guinea pig (Hegel) sits in a wicker cage, nibbling nonchalantly on a piece of yarn."

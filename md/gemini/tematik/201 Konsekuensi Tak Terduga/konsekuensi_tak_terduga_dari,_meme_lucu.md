@@ -1,0 +1,63 @@
+# Ketika Seekor Kucing Menatap Martabak dengan Curiga
+
+Di Kota Kembangkol, sebuah metropolis yang terkenal bukan karena gedung pencakar langitnya melainkan karena varietas kol raksasa yang bisa diajak bicara (meski percakapannya cenderung monoton seputar fotosintesis dan keluhan soal ulat), hiduplah seorang pria bernama Bejo Santoso. Pak Bejo adalah maestro martabak telor di gerobaknya yang mangkal di sudut Jalan Melinjo Merindu. Martabaknya legendaris, bukan hanya karena rasio telur-bebek-ke-daging-cincangnya yang presisi, tetapi juga karena kehadiran Si Manis, kucing peliharaannya yang selalu duduk di atas tumpukan kaleng kerupuk, menatap dunia dengan tatapan penuh penghakiman filosofis.
+
+Suatu sore yang gerah, ketika lalat-lalat berdansa waltz di udara dan aroma knalpot bersaing dengan wangi martabak, Pak Bejo iseng memotret Si Manis. Kucing itu kebetulan sedang menatap nanar sepotong martabak yang agak gosong di bagian pinggirnya. Ekspresinya tak ternilai: campuran antara kekecewaan mendalam, pertanyaan tentang tujuan hidup martabak tersebut, dan sedikit tuduhan bahwa martabak itu mungkin telah melakukan kejahatan kecil terhadap standar kuliner universal. Pak Bejo, dengan keisengan khas bapak-bapak grup WhatsApp kompleks, menambahkan tulisan "Ketika kamu sadar besok Senin tapi cicilan belum lunas." Ia mengirimkannya ke grup alumni SD Negeri Kembangkol 3 Pagi. Dalam beberapa jam, gambar itu, yang kemudian dikenal sebagai Meme Kucing Martabak Kecewa, menyebar seperti gosip terbaru tentang Walikota Kembangkol yang diduga memakai kaus kaki beda warna.
+
+## Kegemparan di Dunia Maya (dan Nyata)
+
+Meme itu viral. Bukan sekadar viral biasa, tapi jenis viral yang membuat para pakar sosiologi digital menggaruk-garuk kepala dan para influencer gaya hidup tiba-tiba merasa perlu membuat konten tentang "Filosofi di Balik Tatapan Kucing terhadap Karbohidrat." Meme Kucing Martabak Kecewa muncul di MukaBuku, InstaGrammophon, TikTak, bahkan di grup percakapan daring para pensiunan pegawai departemen pengairan. Si Manis mendadak menjadi selebritas. Orang-orang datang ke gerobak Pak Bejo bukan hanya untuk martabak, tapi untuk berfoto selfie dengan Si Manis (yang tentu saja menatap mereka dengan ekspresi serupa: kecewa).
+
+Namun, popularitas datang dengan harga. Dan dalam kasus ini, harganya sungguh absurd. Konsekuensi tak terduga pertama mulai terasa sekitar tiga hari setelah meme itu mencapai puncak ketenarannya. Dimulai dari keluhan-keluhan kecil di media sosial. Seseorang di ujung kota mengunggah video martabak buatannya yang bentuknya lebih mirip amuba daripada lipatan persegi panjang yang semestinya. Lalu ada lagi, seorang ibu rumah tangga menangis tersedu-sedu karena martabaknya hancur saat dilipat. Pola ini menyebar. Penjual martabak lain di Kota Kembangkol mulai melaporkan kesulitan yang sama. Seolah-olah, dalam semalam, seluruh kota lupa cara melipat martabak dengan benar.
+
+"Saya sudah jualan martabak sejak zaman Orde Baru masih pakai celana pendek," keluh Mang Udin, rival Pak Bejo dari seberang jalan, sambil menunjukkan martabaknya yang kini berbentuk seperti peta Pulau Sulawesi yang penyok. "Tiba-tiba tangan saya kaku kalau mau melipat. Rasanya... salah. Seperti melipat selimut tapi melawan arah serat kainnya."
+
+Pak Bejo awalnya menganggap ini lelucon. Mungkin efek kelelahan massal atau konspirasi dari penjual kebab. Tapi ketika dia sendiri mencoba membuat pesanan martabak spesial keju-coklat-wijen-susu-dobel, tangannya gemetar. Lipatan pertama lancar, tapi saat hendak melipat sisi kedua, otaknya seakan membeku. Gambaran Si Manis menatap martabak gosong itu melintas di benaknya. Tiba-tiba, tindakan melipat martabak terasa seperti sebuah pelanggaran etika fundamental. Hasilnya? Martabak yang lebih mirip instalasi seni kontemporer gagal daripada makanan.
+
+## Sindrom Lupa Lipat Martabak (SLLM)
+
+Fenomena ini segera mendapat nama tidak resmi: Sindrom Lupa Lipat Martabak (SLLM). Kota Kembangkol gempar. Martabak bukan sekadar makanan; ia adalah institusi, ritual malam, solusi lapar darurat, dan terkadang, alat diplomasi antar tetangga. Krisis ini lebih parah dari kenaikan harga cabai atau musim layangan putus massal.
+
+Departemen Kesehatan Kota Kembangkol segera membentuk satuan tugas khusus, dipimpin oleh Dr. Purbasari Gergaji, seorang ahli epidemiologi kuliner yang terkenal karena tesis doktornya tentang "Dampak Psikologis Makan Kerupuk Melempem Terhadap Tingkat Optimisme Masyarakat Urban." Dr. Purbasari awalnya skeptis. "Sindrom lupa melipat martabak? Yang benar saja," gumamnya saat rapat pertama. "Mungkin ini hanya histeria massa yang dipicu oleh... oleh apa ya? Terlalu banyak nonton sinetron azab penjual makanan curang?"
+
+Namun, setelah mewawancarai puluhan penderita SLLM, termasuk Mang Udin dan Pak Bejo sendiri (yang berpura-pura hanya "sedikit kaku"), Dr. Purbasari mulai melihat pola yang mengganggu. Semua penderita mengaku pernah melihat Meme Kucing Martabak Kecewa. Dan entah bagaimana, tatapan Si Manis dalam meme itu telah menanamkan keraguan subliminal tentang legitimasi tindakan melipat martabak.
+
+"Ini fenomena psiko-kulinari yang belum pernah terjadi sebelumnya," jelas Dr. Purbasari dalam konferensi pers yang disiarkan langsung oleh stasiun TV lokal, KembangkolTV (slogannya: "Menyiarkan Berita Seputar Kol dan Sekitarnya"). "Tatapan kucing dalam meme tersebut, yang secara teknis kita sebut sebagai Feline Judgement Gaze, tampaknya telah mengganggu sirkuit motorik halus yang bertanggung jawab atas prosedur pelipatan adonan berbasis telur dan tepung. Spesifiknya, hanya pada martabak telor. Martabak manis tampaknya kebal, mungkin karena struktur gulungannya yang berbeda secara filosofis."
+
+Teori ini disambut dengan campuran antara kebingungan dan kepanikan. Beberapa warga mulai menghindari kontak mata dengan kucing mana pun. Yang lain mencoba terapi alternatif, seperti meditasi sambil membayangkan martabak yang terlipat sempurna atau mengikuti kelas origami tingkat lanjut dengan harapan bisa mentransfer keterampilannya.
+
+## Pak Bejo dan Margarin Cap Kupu-Kupu Malam
+
+Pak Bejo merasa bersalah. Meme isengnya telah menyebabkan bencana kuliner skala kota. Gerobaknya kini lebih sering dikunjungi wartawan dan peneliti SLLM daripada pelanggan martabak. Si Manis, sang bintang meme, tampak semakin murung, mungkin karena bosan terus-menerus difoto atau karena merasakan beban ketenaran yang tak diinginkannya. Kucing itu bahkan mulai menolak whiskas rasa salmon impor, lebih memilih menatap kosong ke arah kaleng Margarin Cap Kupu-Kupu Malam yang selalu dipakai Pak Bejo.
+
+Ah, Margarin Cap Kupu-Kupu Malam. Margarin legendaris dengan tanggal kedaluwarsa yang selalu tampak ambigu. Pak Bejo memakainya turun-temurun. Kakeknya bilang, margarin ini punya "jiwa" tersendiri. Pak Bejo tak pernah terlalu memikirkannya, selain fakta bahwa harganya murah dan aromanya cukup khas (campuran antara vanili, kenanga, dan sedikit bau bengkel las). Ia selalu menyimpan beberapa kaleng di bawah gerobak, dekat tempat Si Manis biasa tidur siang.
+
+Suatu malam, putus asa dan dihantui bayangan martabak-martabak gagal berbentuk aneh, Pak Bejo mencoba lagi. Ia menyiapkan adonan dengan konsentrasi penuh. Kali ini, ia mencoba sesuatu yang berbeda. Biasanya ia mengolesi loyang dengan sedikit margarin biasa sebelum menuang adonan. Kali ini, entah kenapa, ia mengambil secolek besar Margarin Cap Kupu-Kupu Malam dan mengoleskannya tebal-tebal. Asap tipis beraroma unik mengepul.
+
+Ketika adonan setengah matang dan siap dilipat, Pak Bejo menarik napas panjang. Ia mencoba melipat sisi pertama. Berhasil. Sisi kedua... tangannya mulai gemetar. Bayangan Si Manis muncul lagi. Tapi kali ini, ada sesuatu yang berbeda. Aroma Margarin Cap Kupu-Kupu Malam yang menyengat seolah menciptakan perisai mental. Tatapan Si Manis dalam benaknya tampak sedikit... terdistorsi, seperti gambar di televisi rusak. Dengan satu gerakan cepat, Pak Bejo berhasil melipat sisi kedua, ketiga, dan keempat. Hasilnya? Sebuah martabak telor yang terlipat sempurna, persegi panjang simetris yang indah.
+
+Pak Bejo ternganga. Ia mencoba lagi. Hasilnya sama. Sempurna. Mungkinkah? Mungkinkah Margarin Cap Kupu-Kupu Malam adalah penawarnya? Margarin kedaluwarsa yang sering diejek Mang Udin ini?
+
+## Operasi Penyelamatan Martabak Nasional (Skala Kota)
+
+Kabar penemuan Pak Bejo menyebar lebih cepat dari meme itu sendiri. Awalnya dianggap hoaks, seperti berita bahwa kol raksasa di alun-alun kota bisa bermain catur (mereka hanya bisa bermain dam, itu pun sering curang). Tapi ketika beberapa penjual martabak lain mencoba menggunakan Margarin Cap Kupu-Kupu Malam dan melaporkan kesuksesan serupa, harapan mulai tumbuh.
+
+Dr. Purbasari Gergaji dan timnya segera melakukan penelitian darurat. Hasilnya mengejutkan. "Analisis spektroskopi massa dan kromatografi gas menunjukkan bahwa Margarin Cap Kupu-Kupu Malam mengandung senyawa volatil tak dikenal, yang kami beri nama sementara 'Foldonium-7'," jelas Dr. Purbasari dalam konferensi pers kedua, kali ini dengan nada lebih optimis. "Senyawa ini tampaknya memiliki efek neuro-protektif terhadap Feline Judgement Gaze, memungkinkan korteks motorik berfungsi normal saat melakukan tugas pelipatan martabak telor. Kami belum tahu bagaimana cara kerjanya, mungkin melibatkan interaksi kuantum dengan partikel keraguan atau semacamnya. Yang jelas, ini berhasil!"
+
+Masalahnya, Margarin Cap Kupu-Kupu Malam adalah produk langka. Pabriknya sudah tutup sejak puluhan tahun lalu, konon karena pemiliknya memutuskan untuk berkarir sebagai peniup trompet jazz di kapal pesiar. Stok yang ada hanyalah sisa-sisa yang beredar di pasar loak atau tersimpan di gudang-gudang tua.
+
+Pemerintah Kota Kembangkol segera mendeklarasikan "Darurat Margarin Nasional (Skala Kota)". Tim khusus dibentuk untuk mencari sisa-sisa Margarin Cap Kupu-Kupu Malam di seluruh penjuru kota, bahkan sampai menggerebek gudang-gudang tua yang dihuni oleh komunitas hantu penggemar musik keroncong. Harga margarin langka itu meroket, mengalahkan harga emas dan tiket konser grup K-Pop "Anak Laki-Laki Kedelai Hitam" (parodi dari BTS).
+
+Pak Bejo, sang penemu solusi, mendadak menjadi pahlawan. Ia diundang ke berbagai acara, diminta memberikan ceramah motivasi tentang "Menemukan Solusi di Tempat Tak Terduga (Seperti Kaleng Margarin Tua)", dan bahkan ditawari menjadi duta margarin (meski produknya sudah tidak diproduksi lagi). Gerobaknya kini dijaga oleh Satpol PP khusus Divisi Kuliner Darurat.
+
+## Epilog di Sudut Jalan Melinjo Merindu
+
+Perlahan tapi pasti, Kota Kembangkol pulih dari SLLM. Distribusi Margarin Cap Kupu-Kupu Malam yang dijatah ketat memungkinkan para penjual martabak kembali beroperasi normal, meskipun setiap lipatan kini terasa lebih sakral dan penuh penghargaan terhadap kestabilan neuro-motorik. Meme Kucing Martabak Kecewa perlahan memudar dari peredaran, digantikan oleh tren baru: video orang-orang mencoba meniru suara kol raksasa.
+
+Pak Bejo kembali ke rutinitasnya, meski kini dengan sedikit aura kebintangan. Ia masih menggunakan Margarin Cap Kupu-Kupu Malam (stok pribadinya diamankan oleh pemerintah kota sebagai "aset strategis"). Mang Udin, rivalnya, terpaksa mengakui keunggulan margarin tua itu, meski masih sering menggerutu.
+
+Dan Si Manis? Kucing itu tetap sama. Duduk di tumpukan kaleng kerupuk, menatap dunia dengan tatapan khasnya. Mungkin sedikit lebih lelah, sedikit lebih bijaksana, seolah ia tahu persis kekacauan yang telah disebabkan oleh satu foto iseng sore itu. Kadang, ketika Pak Bejo sedang sibuk melayani pelanggan, Si Manis akan menatap kaleng Margarin Cap Kupu-Kupu Malam di bawah gerobak. Tatapannya kini bukan lagi penghakiman, melainkan semacam... pengakuan? Atau mungkin, ia hanya sedang mempertimbangkan apakah margarin itu cukup enak untuk dijilat jika tidak ada yang melihat. Siapa yang tahu isi pikiran seekor kucing yang pernah (secara tidak sengaja) melumpuhkan industri martabak sebuah kota? Yang jelas, di Kota Kembangkol, orang-orang kini dua kali berpikir sebelum membagikan meme kucing. Dan mereka melipat martabak dengan penuh rasa syukur.
+
+---
+
+**Illustration:** "A slightly chaotic Indonesian street food stall at night. Pak Bejo, a middle-aged man in an apron, nervously holds a spatula, looking at a perfectly folded square Martabak Telor glowing faintly on the griddle. Next to him, his cat, Si Manis, sits regally on a stack of cracker tins, staring intensely not at the Martabak, but at an old, slightly dented tin of 'Margarin Cap Kupu-Kupu Malam' (Margarine Brand Night Butterflies) placed prominently near the griddle. The background shows blurry city lights and maybe a giant, vaguely sentient cabbage silhouette in the distance."

@@ -1,0 +1,65 @@
+# Kronik Perekat Kosmik Kertasari
+
+## Ritual Lem Tahunan yang Merepotkan
+
+Di kota kecil Kertasari, sebuah anomali geografis yang terjepit di antara pabrik kertas daur ulang raksasa dan cagar alam capung langka, peristiwa tahunan yang paling ditunggu-tunggu bukanlah parade bunga atau lomba makan kerupuk, melainkan Festival Lipatan Suci. Konon, menurut catatan kaki yang agak kabur di buku panduan wisata lokal (yang ironisnya, dijilid dengan sangat buruk), festival ini didedikasikan untuk Sang Penjilid Agung, entitas semi-mitologis yang dipercaya telah menjilid Dokumen Akal Sehat Universal pertama menggunakan getah pohon sagu dan kesabaran tingkat dewa. Tentu saja, ini semua terdengar sangat penting dan khusyuk, setidaknya bagi penduduk Kertasari. Bagi orang luar, atau bagi saya yang pernah tinggal di sana cukup lama untuk mengetahui seluk-beluk lemari arsip Balai Kota, festival ini lebih mirip ajang pameran teknik penjilidan yang sedikit berlebihan dan kesempatan emas bagi pedagang lem lokal.
+
+Pusat perhatian festival, jantungnya yang berdenyut (atau lebih tepatnya, berderit seperti engsel buku tua), adalah Agnesius Bumblefoot. Beliau adalah Kepala Perpustakaan Daerah merangkap Penjilid Kehormatan Tertinggi Kertasari. Posturnya sedikit bungkuk, seolah-olah memikul beban semua buku yang belum terbaca di dunia, dan kacamatanya sering melorot ke ujung hidung, terutama ketika ia sedang menginspeksi kelurusan tulang punggung sebuah kamus edisi revisi. Agnesius hidup dan bernapas demi penjilidan. Baginya, festival ini adalah momen pembuktian, sebuah simfoni lem, benang, dan karton tebal. Namun, jauh di lubuk hatinya yang dilapisi sampul kulit imitasi, Agnesius diam-diam membenci keramaian festival. Ia lebih suka ketenangan ruang penjilidan pribadinya, ditemani aroma khas lem tulang ikan paus sintetis dan suara menenangkan mesin potong kertas hidrolik tua.
+
+Tahun ini, kecemasan Agnesius mencapai tingkat kerapuhan kertas tisu basah. Persediaan Lem Ritual Formula 7-Gamma—satu-satunya perekat yang dianggap layak untuk menyatukan halaman-halaman suci Buku Keluhan Tahunan—menipis secara misterius. Buku Keluhan Tahunan ini adalah artefak sentral festival; sebuah volume tebal tempat warga menumpahkan segala unek-unek, mulai dari tetangga yang parkir sembarangan hingga kualitas sinetron sore yang semakin menurun, semuanya ditulis di atas kertas nasi khusus yang, entah mengapa, bisa dimakan.
+
+"Formula 7-Gamma hampir habis, Barnaby!" desis Agnesius kepada asistennya yang terlalu bersemangat, Barnaby Clutterbuck. Barnaby, seorang pria dengan antusiasme yang berbanding terbalik dengan ketepatannya, sedang mencoba merangkai ornamen festival dari klip kertas bekas. Sebuah klip kertas berwarna ungu cerah—model 'Pelikan Menukik' edisi terbatas tahun 1987, kalau ingatan saya tidak salah—terlepas dan nyaris mengenai mata Agnesius. Saya ingat betul klip kertas itu, karena dulu Paman saya pernah kehilangan koleksi lengkapnya dalam insiden yang melibatkan seekor bajing peliharaan dan sebotol saus tiram. Ah, tapi itu cerita lain.
+
+"Hampir habis, Pak Agnesius? Tidak masalah!" seru Barnaby riang, sambil secara tidak sengaja menjatuhkan segulung benang jilid ke dalam kaleng pernis. "Kita bisa pakai lem super dari toko kelontong! Atau lem kanji buatan Nenek saya! Katanya sih, bisa merekatkan kembali hubungan yang retak!"
+
+Agnesius memijat pelipisnya. "Barnaby, ini bukan soal merekatkan piring pecah atau hati yang terluka. Ini Buku Keluhan Tahunan! Tradisi! Kesakralan! Lem Nenekmu mungkin bagus untuk maket rumah-rumahan, tapi tidak untuk menahan beban keluhan kolektif satu kota!"
+
+Satu-satunya alternatif adalah sebotol perekat eksperimental berwarna hijau neon yang mencurigakan, peninggalan seorang alkemis lokal yang dipecat karena mencoba mengubah timbal menjadi emas menggunakan mesin fotokopi dan doa. Botol itu diberi label "Proyek Chimera: Hati-hati, Mungkin Menggigit". Agnesius menatap botol itu dengan perasaan campur aduk antara putus asa dan rasa ingin tahu yang berbahaya.
+
+## Jurnalisme Investigasi dan Misteri Klip Ungu
+
+Di tengah kekalutan pra-festival, muncul Seraphina Quill, seorang jurnalis dari surat kabar ibu kota yang reputasinya dibangun di atas pembongkaran skandal kecil-kecilan dan penggunaan metafora yang agak berlebihan. Ia datang ke Kertasari dengan misi mengungkap "kebenaran" di balik Festival Lipatan Suci, yang menurut sumber anonimnya (kemungkinan besar Barnaby yang salah sambung telepon) adalah kedok untuk sindikat penyelundupan kertas bekas internasional.
+
+"Jadi, Tuan Bumblefoot," kata Seraphina, menyodorkan perekam suaranya yang tampak lebih canggih dari komputer di Balai Kota, "apa tanggapan Anda mengenai tuduhan bahwa festival ini hanyalah pengalihan isu dari praktik monopoli industri penjilidan lokal?"
+
+Agnesius, yang sedang sibuk mengukur ketebalan kertas nasi dengan mikrometer laser, hanya mendengus. "Nona Quill, satu-satunya monopoli di sini adalah monopoli kesabaran saya yang hampir habis. Sekarang, jika Anda permisi, saya harus memastikan sudut lipatan kertas keluhan ini tepat 87,4 derajat. Sedikit saja meleset, keseimbangan kosmik kota ini bisa terganggu." Kedengarannya memang dramatis, tapi mengingat Agnesius pernah menghentikan rapat dewan kota hanya karena margin halaman notulen rapat tidak simetris, saya cenderung percaya dia serius.
+
+Seraphina mengamati sekeliling ruang persiapan yang kacau. Tumpukan kertas nasi, gulungan benang warna-warni, kaleng-kaleng lem dengan label peringatan yang membingungkan, dan di sudut ruangan, Barnaby sedang berjuang membebaskan dirinya dari lilitan pita perekat raksasa. Perhatian Seraphina kemudian tertuju pada sebuah buku catatan tebal bersampul kulit kusam yang tergeletak agak tersembunyi di bawah tumpukan katalog suku cadang mesin jilid. Buku itu tampak biasa saja, mungkin buku catatan pribadi Agnesius. Namun, ada sesuatu yang menarik perhatiannya: sebuah klip kertas ungu model 'Pelikan Menukik' terselip di salah satu halamannya. Klip kertas yang sama dengan yang nyaris mengenai mata Agnesius tadi.
+
+"Buku apa itu?" tanya Seraphina, mencoba terdengar santai.
+
+Agnesius melirik sekilas. "Oh, itu? Cuma catatan denda keterlambatan pengembalian buku perpustakaan. Tidak penting. Lebih penting dari stabilitas finansial kota ini, mungkin," gumamnya pelan di bagian akhir, lebih ditujukan pada dirinya sendiri.
+
+Seraphina mencatat dalam benaknya. Catatan denda perpustakaan... klip kertas ungu... monopoli... Mungkin ada hubungannya? Otak jurnalistiknya mulai merangkai teori konspirasi yang melibatkan kode rahasia dalam sistem denda perpustakaan dan klip kertas sebagai penanda transaksi ilegal. Kedengarannya jauh lebih menarik daripada sekadar festival penjilidan aneh. Dia memutuskan untuk mengawasi buku catatan itu.
+
+Sementara itu, saya, sebagai narator yang (seharusnya) objektif, merasa perlu menambahkan sedikit konteks. Penduduk Kertasari memang sangat patuh dalam membayar denda perpustakaan. Ada legenda urban bahwa denda yang tidak dibayar akan menyebabkan buku yang dipinjam berubah menjadi puisi cinta yang sangat buruk secara spontan. Tidak ada yang mau mengambil risiko itu. Keuangan perpustakaan, dan secara tidak langsung keuangan kota, sangat bergantung pada aliran denda ini. Buku catatan Agnesius, yang tampak begitu sepele itu, sebenarnya adalah pilar ekonomi Kertasari yang tak terlihat. Tapi siapa yang peduli detail membosankan seperti itu ketika ada lem misterius dan klip kertas ungu?
+
+## Klimaks Perekat dan Wahyu yang Lengket
+
+Hari puncak Festival Lipatan Suci tiba. Udara dipenuhi aroma campuran kertas nasi, lem Formula 7-Gamma yang tersisa (yang dijaga Agnesius seperti menjaga permata mahkota), dan sedikit bau gosong dari stan sate capung di dekatnya. Penduduk Kertasari berkumpul di alun-alun, membawa lembaran-lembaran keluhan mereka yang ditulis dengan tinta cumi-cumi organik.
+
+Agnesius berdiri di panggung darurat, tampak pucat pasi. Lem Formula 7-Gamma tinggal beberapa tetes terakhir, cukup untuk beberapa halaman pertama Buku Keluhan Tahunan. Di belakang panggung, Barnaby, dalam upaya terakhir untuk "membantu", tanpa sengaja menyenggol botol hijau neon berisi Perekat Eksperimental Proyek Chimera. Botol itu menggelinding, tutupnya terlepas, dan isinya tumpah mengenai tumpukan besar kertas keluhan yang belum terjilid.
+
+"TIDAAAK!" jerit Agnesius, melihat cairan hijau berpendar itu meresap cepat ke dalam kertas-kertas nasi.
+
+Namun, sebelum kepanikan massal terjadi, sesuatu yang aneh terjadi. Kertas-kertas yang terkena lem hijau itu mulai bergerak sendiri. Mereka melipat, merekat, dan menyusun diri dengan kecepatan dan presisi yang mustahil. Dalam hitungan detik, tumpukan kertas keluhan itu telah berubah menjadi sebuah buku tebal yang terjilid sempurna, bahkan lebih rapi dari hasil kerja Agnesius yang paling teliti. Buku itu memancarkan cahaya hijau lembut dan mengeluarkan dengungan rendah yang aneh.
+
+Penduduk Kertasari ternganga, lalu serentak bersorak. "Mukjizat! Sang Penjilid Agung telah memberkati kita!"
+
+Barnaby, alih-alih merasa bersalah, malah mengangkat kedua tangannya penuh kemenangan. "Sudah kubilang lem itu hebat!"
+
+Seraphina Quill, yang sejak tadi mengintai buku catatan denda Agnesius, melihat kesempatan. Saat semua orang terhipnotis oleh buku keluhan yang bersinar hijau, ia menyelinap ke meja Agnesius dan mengambil buku catatan denda itu. Klip kertas ungu itu masih di sana. Ia membukanya secara acak. Isinya memang daftar nama dan jumlah denda. Tidak ada kode rahasia, tidak ada peta harta karun penyelundupan kertas. Hanya administrasi perpustakaan yang sangat, sangat rapi.
+
+Namun, saat Seraphina hendak menutup buku itu dengan kecewa, matanya menangkap sesuatu di halaman terakhir, tertulis dengan tinta merah di bawah total denda tahunan: "Dana Operasional Kota - Dialokasikan dari Denda. Disetujui oleh Walikota (via Memo Capung No. 42B)".
+
+Seraphina terdiam. Jadi... tidak ada sindikat internasional? Tidak ada konspirasi rumit? Festival ini, penjilidan ini, semua keanehan ini... intinya hanyalah cara yang sangat rumit dan absurd untuk menyeimbangkan anggaran kota melalui denda perpustakaan? Kebenaran itu tersembunyi di tempat terbuka, di buku catatan yang dianggapnya tidak penting.
+
+Di atas panggung, Agnesius menatap Buku Keluhan Tahunan yang baru terjilid secara ajaib itu. Semua keluhan warga kini tersegel rapat di dalamnya, mungkin untuk selamanya, oleh perekat eksperimental yang tidak stabil. Anehnya, ia merasa lega. Tidak perlu lagi membaca curhatan tentang kucing tetangga yang berisik.
+
+"Yah," gumam Agnesius pada dirinya sendiri, sambil melirik sisa Perekat Chimera yang menetes di lantai. "Setidaknya lem ini berguna." Diam-diam, ia mengambil botol itu. Mungkin perekat super kuat ini bisa digunakan untuk menjilid koleksi pribadinya: katalog lengkap semua jenis stapler yang pernah diproduksi sejak abad ke-19. Itu adalah proyek yang benar-benar penting.
+
+Seraphina akhirnya menulis artikelnya. Bukan tentang skandal, tapi tentang "Inovasi Fiskal Unik Melalui Tradisi Penjilidan di Kota Kertasari". Artikel itu memenangkan penghargaan jurnalistik kategori "Kisah Paling Membingungkan Namun Entah Mengapa Mengharukan Tahun Ini". Buku Keluhan Tahunan yang terjilid secara ajaib menjadi objek wisata baru, meskipun tidak ada yang berani membukanya karena takut meledak atau melepaskan kutukan keluhan abadi. Dan Agnesius? Ia akhirnya berhasil menjilid katalog staplernya dengan sempurna menggunakan sisa Perekat Chimera. Buku itu kini sekuat baja, tahan api, dan sedikit berdenyut dalam gelap. Ia sangat puas. Kadang, solusi paling absurd adalah yang paling memuaskan, terutama jika melibatkan lem yang berpotensi mengubah struktur molekul kertas. Setidaknya, begitulah yang saya ingat dari semua itu, meskipun detail kecil seperti warna klip kertas atau jenis lem mungkin sedikit... fleksibel dalam ingatan saya. Klip kertas ungu itu? Ah, mungkin itu hanya imajinasi Seraphina saja. Atau mungkin itu memang kunci segalanya, tapi kita terlalu sibuk dengan lem hijau untuk menyadarinya. Siapa tahu?
+
+---
+
+**Illustration:** "An absurdly chaotic scene at an outdoor festival stage in a small town square. Center stage, a flustered, nerdy librarian type (Agnesius Bumblefoot) stares in horror at a large, ancient-looking book (the Annual Grievances Book) that is glowing with an eerie green light and binding itself together magically. Behind him, a clumsy, overly enthusiastic assistant (Barnaby Clutterbuck) beams proudly next to a spilled, bubbling bottle of neon green experimental glue labeled 'Project Chimera'. In the foreground, a cynical female journalist (Seraphina Quill) ignores the glowing book, instead intently studying a mundane-looking leather-bound ledger labeled 'Library Fines', marked with a single, bright purple pelican-shaped paperclip. The crowd of townspeople looks on with a mixture of awe and confusion. The style should be whimsical, slightly cartoonish, reminiscent of humorous book illustrations, capturing the organized chaos and absurdity. Indonesian town elements visible in background."

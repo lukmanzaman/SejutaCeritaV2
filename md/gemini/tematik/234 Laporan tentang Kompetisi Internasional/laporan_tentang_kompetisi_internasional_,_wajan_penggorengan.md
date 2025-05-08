@@ -1,0 +1,61 @@
+# Gegap Gempita Besi Ceper Global
+
+## Di Mana Telur Berani Berkibar
+
+Puncak Berisik bukanlah kota yang akan Anda temukan di peta pariwisata standar. Posisinya terjepit di antara pabrik pengolahan acar lobak yang terlalu antusias dan suaka margasatwa khusus marmut pemalu. Namun, setahun sekali, kota yang biasanya berbau cuka dan ketakutan hewan pengerat ini menjadi pusat perhatian dunia—atau setidaknya pusat perhatian segelintir orang yang sangat, sangat peduli pada nasib sebutir telur di atas permukaan logam panas. Selamat datang di Kejuaraan Balik Telur Mata Sapi Sedunia (WSSUFC), sebuah ajang yang tingkat kepentingannya hanya bisa disaingi oleh Kejuaraan Mengupas Jeruk Nipis dengan Sumpit Antar Galaksi (yang, untungnya, belum ditemukan).
+
+Tahun ini, suasana lebih meriah dari biasanya. Mungkin karena sponsor utama, "Semir Sepatu Cap Tapir Mengkilap", memberikan diskon besar-besaran untuk setiap penonton yang datang memakai sepatu bot karet berwarna ungu. Atau mungkin karena Jenderal (Purn.) Kentang Rebus, ketua juri seumur hidup WSSUFC, berjanji akan mengungkapkan "interpretasi filosofis terbaru tentang kuning telur yang bergoyang". Jenderal Rebus, seorang pria dengan kumis yang tampaknya memiliki kesadarannya sendiri dan kecenderungan untuk berbicara dalam metafora makanan yang membingungkan, duduk di meja juri yang ditinggikan, tampak serius mengamati arena. Di sampingnya, dua juri lain—seorang ahli semiotika dari universitas lokal yang lebih tertarik pada pola hangus di wajan, dan seorang mantan pesulap panggung yang karirnya berakhir setelah insiden "kelinci yang menolak kembali ke topi"—tampak sama pentingnya, atau sama bingungnya.
+
+Para kontestan mulai berdatangan, membawa senjata pilihan mereka: wajan penggorengan. Ini bukan wajan biasa yang Anda temukan di dapur Ibu Minah (yang, kebetulan, duduk di barisan depan, lebih sibuk merajut penutup teko berbentuk brokoli). Ada Helga Hammerwurf dari Jerman, juara bertahan tiga kali, dengan wajannya "Brunhilde", sebuah mahakarya teknik Teutonik yang dikabarkan bisa mendeteksi perubahan tekanan barometrik dan menyesuaikan panasnya secara otomatis. Lalu Jean-Pierre Croissant dari Belgia, membawa "Fifi Flambé", wajan tembaga yang gagangnya bertatahkan berlian imitasi dan bisa mengeluarkan api kecil sesuai permintaan (meskipun lebih sering tidak sengaja membakar alis Jean-Pierre).
+
+Dan kemudian, ada Budi Doremi dari negara yang hanya dikenal sebagai Antah Berantah (perwakilan sebelumnya pernah didiskualifikasi karena mencoba menggoreng telur menggunakan kaca pembesar dan sinar matahari langsung). Budi membawa wajan hitam legam, sedikit penyok di satu sisi, yang menurut legenda keluarga, pernah digunakan oleh nenek buyutnya untuk menangkis serangan beruang madu yang kesal karena tidak dibagi martabak. Wajan itu tampak sederhana, bahkan menyedihkan, di antara kilauan logam eksotis lainnya. Budi sendiri tampak tenang, sesekali menyenandungkan lagu daerah yang liriknya terdengar seperti resep membuat sambal terasi.
+
+Di meja juri, Jenderal Rebus dengan hati-hati mengeluarkan sebotol kecil berisi cairan berwarna cokelat kemerahan yang mencurigakan. Ia mengoleskannya tipis-tipis pada sepotong roti panggang yang selalu dibawanya, mengabaikan tatapan ingin tahu dari juri ahli semiotika. "Ah, Saus Rahasia Nenek Kentang," gumamnya pada dirinya sendiri. "Memberikan perspektif yang tepat pada hari yang berat." Tak seorang pun tahu apa sebenarnya isi saus itu, tapi gosip di kalangan staf menyebutkan mulai dari ekstrak jamur langka hingga pelumas mesin jahit. Detail ini, seperti banyak detail lain di WSSUFC, tampak tidak penting saat itu.
+
+## Seni Melempar Sarapan
+
+Babak penyisihan dimulai. Udara dipenuhi desisan minyak panas dan seruan antusias penonton (sebagian besar bersorak untuk mendapatkan diskon semir sepatu). Helga Hammerwurf membalik telurnya dengan presisi robotik, mendarat sempurna tanpa setetes pun kuning telur pecah. Skornya tinggi, meskipun Jenderal Rebus mengkritik kurangnya "jiwa pemberontakan eksistensial" dalam gerakan pergelangan tangannya.
+
+Jean-Pierre Croissant mencoba melakukan quadruple somersault flip yang ambisius. Fifi Flambé mengeluarkan api sedikit terlalu bersemangat, membakar ujung taplak meja juri terdekat sebelum telurnya mendarat—setengah matang di satu sisi, arang di sisi lain. Para juri berdebat tentang nilai artistik dari kehancuran tersebut.
+
+Budi Doremi maju dengan wajan neneknya. Ia tidak melakukan gerakan akrobatik. Ia hanya memecahkan telur, membiarkannya mendesis lembut, lalu dengan satu gerakan pergelangan tangan yang tenang dan efisien, membaliknya. Telur itu mendarat dengan sempurna. Biasa saja. Hampir membosankan. Namun, ada sesuatu yang aneh. Juri ahli semiotika tiba-tiba berdiri. "Lihat! Pola cipratan minyaknya! Membentuk konstelasi Ursa Minor yang terbalik! Ini... ini adalah komentar mendalam tentang ketidakkekalan kosmos!" serunya, membuat Jenderal Rebus hampir tersedak roti panggang bersausnya.
+
+Sementara itu, Wartawan Bimbang, seorang jurnalis dari "Koran Kemarin Sore" yang ditugaskan meliput acara tersebut karena editornya sedang kesal, mencatat dalam buku catatannya: Hari ke-3 di Puncak Berisik. Bau acar masih kuat. Kompetisi telur. Peserta Jerman efisien tapi membosankan. Peserta Belgia hampir membakar gedung. Peserta lokal menyebabkan krisis interpretasi astronomi dengan minyak goreng. Juri utama makan saus aneh. Ibu Minah sudah menyelesaikan satu lengan sweater brokoli. Butuh kopi. Atau liburan panjang.
+
+Di tengah hiruk pikuk penilaian Budi, terjadi keributan. Tim Helga Hammerwurf mengajukan protes resmi. "Telur Herr Croissant tampak terlalu bulat! Terlalu sempurna! Kami curiga itu telur sintetis buatan laboratorium!" tuduh manajer tim Helga, seorang pria berkacamata tebal yang tampak selalu di ambang serangan panik. Perhatian semua orang langsung teralih pada Jean-Pierre, yang kini membela kehormatan telurnya dengan argumen berapi-api dalam bahasa Prancis campur aduk dengan istilah teknis perunggasan yang meragukan. Perdebatan sengit tentang keaslian ovalitas telur pun terjadi, melibatkan diagram, contoh fisik (yang segera dimasak oleh juri mantan pesulap untuk 'demonstrasi'), dan banyak teriakan. Ini adalah pengalih perhatian yang sempurna.
+
+Tak seorang pun memperhatikan Sosis, kucing liar berbulu oranye belang-belang yang merupakan maskot tidak resmi Balai Kota Puncak Berisik (dan terkenal suka mencuri ikan asin dari pasar). Sosis, yang tertarik oleh bau saus misterius Jenderal Rebus, menyelinap tanpa suara di bawah meja juri, matanya terpaku pada botol kecil berwarna cokelat kemerahan itu.
+
+Juga tak ada yang terlalu memperhatikan pembacaan Peraturan 37B sub-ayat (iv) oleh panitia, yang menyatakan: "Penggunaan spatula yang gagangnya tidak terbuat dari minimal 15% bulu burung unta yang diperoleh secara etis dari burung unta yang bahagia akan mengakibatkan diskualifikasi langsung, kecuali jika hari itu adalah Selasa ketiga bulan ganjil dan bulan sedang dalam fase sabit menurun." Kebanyakan orang menganggapnya sebagai salah satu keanehan birokrasi WSSUFC lainnya.
+
+## Licinnya Jalan Menuju Kejayaan
+
+Babak final menyisakan dua kontestan: Helga Hammerwurf yang dingin dan presisi, melawan Budi Doremi yang tenang dan misterius (atau mungkin hanya sedikit bingung). Jean-Pierre didiskualifikasi bukan karena telur sintetis (ternyata telurnya asli, hanya saja ayamnya mengikuti program diet khusus yang menghasilkan telur super bulat), melainkan karena spatulanya hanya mengandung 14.8% bulu burung unta bahagia. Beberapa kontestan lain juga gugur karena pelanggaran sepele: memakai kaus kaki beda warna, bersiul sumbang saat membalik telur, atau wajannya terdeteksi memiliki "aura negatif" oleh juri mantan pesulap.
+
+Ketegangan terasa di udara, bercampur dengan aroma minyak panas dan sedikit bau cuka yang samar. Helga bersiap melakukan gerakan andalannya: "Gotterdammerung Flip", sebuah manuver berisiko tinggi yang melibatkan tiga putaran di udara sambil melafalkan puisi Rilke dalam bahasa Jerman Kuno. Brunhilde memanas dengan dengungan rendah.
+
+Budi, di sisi lain, tampak sedang mengagumi pantulan langit-langit stadion di permukaan wajan neneknya yang mengkilap karena sering digosok.
+
+Saat itulah Sosis si kucing memutuskan untuk bertindak. Dengan lompatan anggun yang tak terduga dari seekor hewan yang sebagian besar hidupnya dihabiskan untuk tidur di atas tumpukan dokumen pajak, ia mendarat di meja juri, tepat di sebelah botol saus Jenderal Rebus. Seekor lalat besar yang berdengung—mungkin tertarik oleh aroma roti panggang atau sekadar ingin ikut serta dalam drama—terbang melintas. Sosis menerkam lalat itu, meleset, dan malah menyenggol botol saus itu dengan cakarnya.
+
+Botol Saus Rahasia Nenek Kentang terguling, tutupnya lepas, dan cairan cokelat kemerahan yang kental dan licin itu tumpah ke lantai panggung, tepat di jalur lari Helga Hammerwurf.
+
+Helga, yang sudah memulai putaran pertamanya, tidak melihat bahaya itu. Kaki kanannya menginjak genangan saus. Dalam sepersekian detik, hukum fisika mengambil alih. Alih-alih meluncur anggun ke udara, Helga melakukan gerakan selip tak terkendali yang lebih mirip tarian breakdance yang gagal total. Telurnya terbang ke arah yang sama sekali tidak terduga, mengenai lampu sorot di langit-langit dan meledak dalam hujan kuning telur dan pecahan cangkang. Brunhilde terlempar dari tangannya, mendarat dengan bunyi dentang keras di dekat kaki Ibu Minah, yang hanya berkomentar, "Oh, bagus, bisa buat alas rajutan."
+
+Di tengah kekacauan itu, Budi Doremi, yang tidak terpengaruh oleh drama di sekitarnya, dengan tenang membalik telurnya sekali lagi. Sempurna. Biasa saja.
+
+Jenderal Rebus, setelah memastikan kumisnya masih utuh, berdiri dan mengumumkan dengan suara menggelegar (setelah membersihkan tenggorokannya dari remah roti panggang), "Akibat insiden tak terduga yang melibatkan... eh... dinamika fluida tak terduga dan intervensi fauna lokal... serta kegagalan teknis dari pihak lawan... dengan ini saya nyatakan... Budi Doremi dari Antah Berantah sebagai Juara Dunia Balik Telur Mata Sapi yang baru!"
+
+Penonton terdiam sejenak, mencoba memproses apa yang baru saja terjadi. Lalu tepuk tangan meriah yang agak bingung membahana. Budi dianugerahi trofi WSSUFC: sebuah wajan emas raksasa yang sedikit miring ke kiri, seolah-olah wajan itu sendiri merasa sedikit canggung dengan kemenangannya.
+
+## Epilog Bau Acar dan Kucing Tidur
+
+Keesokan harinya, Puncak Berisik kembali normal, meskipun bau Saus Rahasia Nenek Kentang masih samar-samar tercium di sekitar arena. Jenderal Rebus menyalahkan insiden itu pada "konspirasi lalat internasional" dan menolak berkomentar lebih lanjut tentang komposisi sausnya. Helga Hammerwurf terbang kembali ke Jerman, bersumpah akan mengembangkan wajan dengan sistem pengereman anti-slip. Jean-Pierre membuka kedai telur dadar kecil di pinggir kota, menggunakan spatula non-regulasi dengan bangga.
+
+Wartawan Bimbang menulis artikel panjang yang aneh berjudul "Wajan, Kehendak Bebas, dan Licinnya Eksistensi Kuning Telur", yang membuatnya dinominasikan untuk penghargaan jurnalisme obskur. Budi Doremi kembali ke Antah Berantah, membawa trofi wajan emas raksasa yang kini ia gunakan sebagai tempat tidur gantung darurat di teras rumahnya.
+
+Dan Sosis si kucing? Ia ditemukan tidur nyenyak di dalam Brunhilde, wajan canggih milik Helga yang tertinggal, mendengkur puas seolah baru saja menyelesaikan misi paling penting dalam hidupnya. Wajan itu, entah bagaimana, terasa pas untuknya.
+
+---
+
+**Illustration:** "An absurdly chaotic scene at the World Sunny-Side Up Flipping Championship. In the foreground, a contestant named Helga Hammerwurf is slipping dramatically on a puddle of mysterious brown sauce, her egg flying towards a spotlight. In the background, another contestant, Budi Doremi, calmly flips a perfect egg in a dented old pan. Judges look on in confusion, one of them a general with a large mustache holding a half-eaten toast. A smug-looking orange tabby cat, Sosis, sits near the spilled sauce bottle on the judges' table. The trophy, a giant golden tilted frying pan, waits nearby. Spectators look bewildered, one old lady is knitting a broccoli-shaped cozy. Style: Whimsical, slightly cartoonish, capturing the chaotic energy and dry humor."

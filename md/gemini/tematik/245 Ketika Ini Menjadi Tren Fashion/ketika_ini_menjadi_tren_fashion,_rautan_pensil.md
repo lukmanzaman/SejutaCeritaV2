@@ -1,0 +1,95 @@
+# Estetika Tajam Tak Terduga
+
+## Debut yang Meruncingkan Alis
+
+Jakarta Fashion Week tahun itu dimulai dengan sebuah dentuman—atau lebih tepatnya, serangkaian bunyi krrrk-krrrk halus yang membingungkan. Bukan musik latar yang aneh, bukan pula suara sepatu hak tinggi yang mengetuk lantai catwalk dengan cara baru yang revolusioner. Itu adalah suara aksesori yang dikenakan para model. Dan aksesori itu adalah rautan pensil.
+
+Di bawah sorotan lampu yang menyilaukan, koleksi "Puncak Presisi" karya desainer eksentrik Raden Mas Turbo Sastrodimulyo (yang bersikeras dipanggil "Turbo" saja, karena menurutnya "Raden Mas terlalu feodal untuk era disrupsi estetika") mengguncang fondasi dunia mode ibu kota. Model-model berjalan dengan anggun—atau setidaknya mencoba anggun—sambil dihiasi rautan pensil dalam segala bentuk dan ukuran. Ada anting-anting menjuntai terbuat dari rautan plastik warna-warni murahan, kalung choker yang dirangkai dari rautan logam antik, bros berkilauan berbentuk rautan elektrik mini (lengkap dengan baterai AAA yang disembunyikan entah di mana), dan bahkan—puncak dari keberanian desain—sebuah korset yang seluruhnya terbuat dari ratusan rautan baja tahan karat yang disusun menyerupai sisik naga mekanis.
+
+Penonton terbagi. Separuh ternganga, mungkin karena terpukau, mungkin karena mencoba memahami apakah ini lelucon rumit atau visi artistik yang melampaui pemahaman fana mereka. Separuh lainnya sibuk berbisik, mengeluarkan ponsel untuk mengabadikan keanehan itu, atau sekadar mengerutkan dahi dalam-dalam. Di barisan depan, Jeng Sri Wahyuni Pertiwi, kritikus mode paling ditakuti seantero nusantara, mengamati dengan ekspresi wajah yang bisa memotong baja—jauh lebih efektif daripada pisau rautan mana pun di panggung. Matanya menyipit di balik kacamata berbingkai tanduk kerbau impor, bibirnya membentuk garis tipis. "Inovatif, atau sekadar putus asa mencari perhatian?" gumamnya pada buku catatannya, di sebelah sketsa kasar sebuah rautan pensil dengan tanda tanya besar di atasnya.
+
+Turbo sendiri, sang maestro di balik kegilaan ini, muncul di akhir peragaan. Ia mengenakan setelan sutra berwarna grafit, dengan satu rautan emas murni berukuran besar menggantung di lehernya seperti jimat agung. Ia membungkuk singkat, senyumnya lebar dan sedikit manik, seolah baru saja berhasil menjual lemari es kepada suku Eskimo. "Ini bukan sekadar aksesori!" serunya pada pers yang mengerumuni. "Ini adalah metafora! Metafora tentang ketajaman ide, tentang presisi dalam ekspresi, tentang bagaimana kita semua perlu 'diraut' sesekali agar tetap relevan! Juga, terus terang, saya kehabisan ide lain dan menemukan sekotak rautan tua di gudang nenek." Pernyataan terakhir itu mungkin diucapkan sedikit lebih pelan, tapi cukup untuk membuat beberapa jurnalis saling pandang.
+
+## Serutan Menjadi Viral
+
+Dalam hitungan hari, apa yang dimulai sebagai pertunjukan mode ganjil berubah menjadi fenomena budaya. Tagar #RautanGaya dan #TajamTapiModis merajai media sosial. Orang-orang mulai menggali laci meja belajar mereka, mencari rautan-rautan terlupakan untuk diubah menjadi pernyataan mode. Toko alat tulis tiba-tiba kebanjiran pembeli yang bukan anak sekolah atau seniman, melainkan fashionista yang berdebat sengit tentang keunggulan aerodinamis rautan merek A dibandingkan kilau metalik merek B.
+
+Bambang "Bams" Sujarwo, seorang mantan akuntan junior yang merasa hidupnya kurang 'tajam', melihat peluang emas. Dengan antusiasme seorang penjual obat mujarab dan pemahaman dasar tentang algoritma media sosial, ia memproklamirkan diri sebagai "Influencer Rautan Estetik Pertama di Indonesia". Kanal YouTube-nya, "Raut Wajah Bams", meledak. Ia mengunggah tutorial "DIY Anting Rautan dalam 5 Menit", "Memadupadankan Rautan dengan Batik Kontemporer", dan "Review Jujur: 10 Rautan Paling Nyaman Dipakai Seharian".
+
+"Ini bukan soal fungsi, teman-teman!" Bams berkoar di salah satu videonya, sambil memutar-mutar gantungan kunci rautan berbentuk landak yang baru dibelinya. "Ini soal statement! Ketika Anda memakai rautan, Anda bilang pada dunia, 'Saya siap diasah! Saya siap jadi lebih baik! Saya mungkin sedikit berbahaya jika disentuh sembarangan!'" Pengikutnya bertambah secara eksponensial, meskipun sebagian besar mungkin hanya menonton karena penasaran atau ingin melihat apakah Bams akan tidak sengaja melukai dirinya sendiri dengan koleksinya.
+
+Di sisi lain spektrum, Jeng Sri Wahyuni Pertiwi menulis kolom mingguan pedasnya di majalah "Glosir Gaya". Judulnya: "Ketika Kebodohan Didaur Ulang Menjadi Tren: Rautan Pensil dan Akhir Peradaban Mode". Ia mencerca tren itu sebagai puncak kedangkalan, simbol kehabisan akal industri fashion, dan bahaya laten bagi kesehatan masyarakat (ia mengutip tiga kasus jari tergores yang dilaporkan di UGD minggu itu). Namun, ada sesuatu yang mengganggunya. Diam-diam, ia mulai memperhatikan detail rautan. Tekstur logam dingin, lekukan plastik yang ergonomis (atau justru tidak ergonomis sama sekali), bahkan aroma samar kayu cedar yang tertinggal di beberapa rautan bekas. Ia mendapati dirinya menatap rautan di mejanya sendiri—sebuah model logam tua peninggalan ayahnya—dengan minat baru yang aneh. "Omong kosong," gumamnya pada dirinya sendiri, lalu segera memesan teh melati ekstra kuat.
+
+Masalah praktis memang mulai bermunculan. Maskapai penerbangan memperbarui daftar barang terlarang mereka, menambahkan "rautan pensil modifikasi atau yang dikenakan sebagai perhiasan" di antara pisau lipat dan pemotong kuku. Satpam mal menjadi bingung, harus menavigasi peraturan baru yang ambigu tentang batas antara alat tulis dan senjata tajam potensial. Muncul perdebatan sengit di forum online: apakah rautan elektrik mini yang dayanya habis masih dianggap berbahaya? Bagaimana dengan rautan plastik tumpul? Apakah aman membawa rautan berbentuk karakter kartun?
+
+Industri pun merespons. Merek-merek alat tulis besar, yang awalnya bingung, kini berlomba-lomba meluncurkan "Edisi Fashion" dari rautan mereka. Ada rautan bertatahkan kristal swarovski palsu, rautan berlapis emas 18 karat (dengan pisau baja standar di dalamnya), bahkan rautan edisi terbatas yang berkolaborasi dengan selebriti papan atas. Harga meroket. Rautan yang dulu hanya beberapa ribu rupiah kini bisa mencapai jutaan. Pasar gelap rautan antik pun berkembang pesat.
+
+## Sang Profesor dan Bekantan Emas
+
+Di tengah hiruk-pikuk ini, sebuah stasiun televisi berita memutuskan untuk mencari sudut pandang akademis. Mereka mengundang Profesor Agastya Pranoto, seorang pria paruh baya berperawakan kecil dengan kacamata tebal dan rambut yang seolah memiliki kehendaknya sendiri. Profesor Agastya adalah ahli metalurgi terapan dan, secara kebetulan yang sangat aneh, juga kurator paruh waktu Museum Alat Tulis Nasional (sebuah institusi yang keberadaannya tidak banyak diketahui orang sebelum tren rautan meledak).
+
+Diwawancarai di studio yang terasa terlalu terang dan dingin baginya, Profesor Agastya tampak sedikit gugup. Ia lebih terbiasa berbicara tentang titik leleh paduan logam daripada tentang tren fashion. Namun, ketika ditanya tentang sejarah rautan, matanya berbinar.
+
+"Ah, rautan pensil!" katanya, suaranya menghangat. "Sebuah keajaiban rekayasa mikro yang sering diremehkan. Dari model awal yang dipatenkan di Prancis pada abad ke-19, hingga desain ergonomis modern. Setiap era memiliki inovasinya sendiri. Bahan berevolusi, dari kuningan, baja, seng, hingga plastik ABS yang tahan banting."
+
+Pembawa acara, seorang wanita muda dengan senyum kaku yang jelas lebih tertarik pada aspek gosip tren ini, mencoba mengarahkan pembicaraan. "Jadi, Profesor, apakah ada rautan yang benar-benar 'berharga' dari sudut pandang kolektor?"
+
+Profesor Agastya menyesuaikan kacamatanya. "Tentu saja! Ada banyak model langka. Misalnya, rautan 'Jupiter' buatan Jerman awal abad ke-20, atau rautan 'Globe' dengan mekanisme planetarium mini. Tapi yang paling legendaris..." Ia berhenti sejenak, seolah ragu untuk berbagi rahasia. "...adalah Rautan Bekantan Emas dari Kalimantan."
+
+Studio mendadak senyap. Bahkan kru kamera tampak tertarik. "Rautan Bekantan Emas?" ulang pembawa acara.
+
+"Ya," lanjut Profesor Agastya. "Dibuat sekitar tahun 1920-an oleh seorang pengrajin emas Dayak yang eksentrik untuk seorang pejabat kolonial Belanda yang terobsesi dengan fauna lokal dan alat tulis presisi. Hanya ada satu yang diketahui pernah dibuat. Terbuat dari emas murni 22 karat, berbentuk miniatur bekantan yang sedang duduk sambil memegang... yah, sebilah pisau rautan kecil yang terbuat dari baja Damaskus lipat. Detailnya luar biasa. Konon, mata bekantan itu terbuat dari batu mirah delima kecil. Sebuah mahakarya yang hilang ditelan sejarah."
+
+Penyebutan Rautan Bekantan Emas ini, meskipun hanya sekilas dalam wawancara televisi yang mungkin segera dilupakan, bagaikan menabur benih di tanah yang subur akan obsesi. Di kalangan kolektor rautan garis keras (sebuah kelompok yang tiba-tiba muncul entah dari mana), Rautan Bekantan Emas menjadi cawan suci baru.
+
+## Birokrasi Meruncing dan Dalang Misterius
+
+Kegilaan rautan mencapai puncaknya ketika pemerintah, didorong oleh laporan jari tergores yang semakin banyak dan lobi dari Asosiasi Produsen Perban Nasional, memutuskan untuk turun tangan. Lahirlah Peraturan Menteri Keamanan Publik No. 17/SKRF/XI/Tahun Berjalan tentang "Standarisasi Keamanan Rautan Fashion".
+
+Dokumen setebal 50 halaman itu (dicetak bolak-balik untuk menghemat kertas, sebuah ironi yang luput dari perhatian semua orang) menetapkan standar yang rumit dan seringkali kontradiktif. Rautan yang dikenakan di atas leher harus memiliki sudut mata pisau tidak lebih dari 37,5 derajat. Rautan yang dikenakan di bawah pinggang harus terbuat dari bahan non-konduktif jika berpotensi bersentuhan dengan perangkat elektronik. Rautan berbentuk binatang (kecuali ikan dan unggas domestik) memerlukan sertifikasi khusus dari Balai Konservasi Sumber Daya Alam setempat. Dan yang paling membingungkan, setiap rautan fashion wajib dilengkapi dengan "Indikator Potensi Cedera" (IPC) berupa stiker kecil berwarna: hijau (Aman), kuning (Hati-hati), dan merah (Berisiko Tinggi/Hanya untuk Profesional Fashion).
+
+"Ini birokrasi gila!" teriak Bams Sujarwo dalam video terbarunya. Ia baru saja didenda oleh petugas Satpol PP karena mengenakan bros rautan berbentuk landak (kategori binatang mamalia liar, memerlukan sertifikasi) dengan stiker IPC yang sudah pudar. "Bagaimana mereka menentukan 'profesional fashion'? Apakah saya harus punya lisensi untuk memakai rautan roket ini?" Ia menunjuk kalung rautan berbentuk roket mainan yang menggantung di lehernya. Ironisnya, saat ia bergerak terlalu antusias, ujung roket itu menyenggol mikrofonnya, menimbulkan suara kresek keras.
+
+Protes meletus. "Aliansi Pecinta Rautan Estetik" (APRE), yang dipimpin oleh seorang wanita paruh baya bernama Ibu Puspita yang memiliki koleksi 5.000 rautan antik, menggelar demonstrasi damai di depan kantor Kementerian. Mereka membawa spanduk bertuliskan "Jangan Tumpulkan Kreativitas Kami!" dan "Rautan Kami Bukan Senjata!". Demonstrasi itu berakhir sedikit kacau ketika salah satu demonstran tidak sengaja menjatuhkan sekotak rautan logam berat ke kaki seorang petugas.
+
+Sementara publik terfokus pada drama peraturan SKRF dan tingkah laku para penggemar rautan, sesuatu yang lain sedang terjadi di balik layar. Di menara perkantoran berkilauan milik Perusahaan Alat Tulis Megah Jaya (PATMJ), produsen merek pensil dan rautan "Merkurius" yang ada di mana-mana, sebuah memo internal beredar di kalangan eksekutif tingkat tinggi.
+
+Dari: Kantor CEO (SW)  
+Kepada: Kepala Divisi Pemasaran Global, Kepala Divisi Produksi, Kepala Divisi Serutan Kayu Cedar Berkualitas Tinggi  
+Subjek: Fase II Operasi 'Puncak Presisi'
+
+Tren rautan fashion melampaui proyeksi awal kita. Sangat bagus. Publik teralihkan oleh kilau logam dan debat peraturan. Ini saat yang tepat untuk mengintensifkan Fase II. Pastikan pasokan serutan kayu cedar kualitas premium dari pensil Merkurius Edisi Khusus (yang diam-diam kita distribusikan melalui 'kebocoran' pasar sekunder) terkumpul sesuai target. Ingat, tujuan akhir kita bukanlah sekadar menjual lebih banyak rautan—meskipun itu bonus yang menyenangkan. Tujuan sebenarnya adalah mengumpulkan cukup bahan baku untuk Proyek 'Aroma Nostalgia'. Jangan sampai ada kebocoran informasi. Kegagalan bukan pilihan. SW.
+
+Tidak ada yang tahu siapa SW itu sebenarnya. Tuan Sastro Wijoyo, CEO legendaris PATMJ, adalah sosok yang sangat tertutup. Ia tidak pernah tampil di publik, tidak pernah diwawancarai. Beberapa orang bahkan meragukan keberadaannya, menganggapnya hanya legenda korporat. Namun, memo-memo berkode SW ini adalah bukti bahwa ada tangan tak terlihat yang mengendalikan kegilaan rautan ini, dengan motif yang jauh lebih aneh daripada sekadar keuntungan finansial: obsesi pada serutan kayu cedar.
+
+## Gala Rautan dan Kekacauan Bekantan
+
+Puncak dari semua kegilaan ini adalah "Grand Gala Rautan Internasional", sebuah acara amal (dengan biaya masuk yang sangat mahal) yang diselenggarakan oleh Turbo Sastrodimulyo sendiri. Acara ini diadakan di sebuah ballroom hotel mewah yang didekorasi dengan instalasi seni raksasa terbuat dari—tentu saja—rautan pensil. Tema malam itu adalah "Kilau Abadi Serutan".
+
+Semua orang penting hadir. Turbo, mengenakan tuksedo yang dihiasi ratusan rautan mini berkilauan, tampak seperti landak disko. Bams Sujarwo, mencoba memperbaiki citranya setelah insiden denda, datang dengan setelan konservatif, hanya dihiasi satu klip dasi berbentuk rautan perak kecil (dengan stiker IPC hijau yang mencolok). Jeng Sri Wahyuni Pertiwi hadir, tampak lebih sinis dari biasanya, membawa buku catatan dan pena yang ujungnya setajam tatapannya. Profesor Agastya Pranoto juga diundang sebagai tamu kehormatan, tampak tidak nyaman dalam balutan jas pinjaman yang sedikit kebesaran.
+
+Puncak acara adalah peragaan mahakarya terbaru Turbo: "Gaun Serutan Emas". Seorang model berjalan perlahan ke tengah panggung, mengenakan gaun malam megah yang seluruhnya terbuat dari lapisan tipis serutan kayu berwarna keemasan (yang menurut rumor, berasal dari pensil edisi terbatas yang sangat mahal) yang direkatkan dengan hati-hati ke kain sutra. Gaun itu berkilauan di bawah lampu sorot, mengeluarkan aroma samar kayu cedar yang memabukkan.
+
+Namun, perhatian sebagian tamu teralihkan ke sebuah etalase kaca tebal di sudut ruangan. Di dalamnya, di atas bantalan beludru merah, tergeletak sebuah benda kecil berkilauan: Rautan Bekantan Emas Kalimantan yang legendaris. Rupanya, Turbo, melalui koneksi misteriusnya (atau sekadar kekayaannya yang luar biasa), berhasil meminjam artefak itu dari seorang kolektor pribadi anonim untuk dipamerkan malam itu.
+
+Saat itulah kekacauan dimulai. Lampu tiba-tiba berkedip. Terdengar suara pecahan kaca dari arah etalase. Beberapa orang berteriak. Ketika lampu kembali normal beberapa detik kemudian, etalase itu kosong. Rautan Bekantan Emas telah hilang.
+
+Kepanikan singkat terjadi. Petugas keamanan bergegas, mencoba menutup pintu keluar. Bams, dalam upaya heroiknya untuk membantu, tersandung kabel sound system dan jatuh menimpa meja minuman, menyebabkan hujan es batu dan koktail berwarna-warni. Jeng Sri, bukannya panik, justru mengeluarkan kaca pembesar kecil dari tas tangannya dan mulai memeriksa lantai di sekitar etalase yang pecah. Profesor Agastya hanya bisa berdiri mematung, tampak pucat.
+
+Namun, pencurian itu ternyata antiklimaks. Seorang petugas keamanan menemukan sang pencuri—seorang pelayan muda yang gugup—tersangkut di dekat pintu dapur. Bukan karena kehebatan petugas, tapi karena ujung jubah seragam pelayan itu tersangkut pada salah satu paku rautan dekoratif raksasa di dinding. Di tangannya tergenggam Rautan Bekantan Emas. Rupanya, ia adalah anggota fanatik forum kolektor rautan online yang memutuskan untuk mengambil tindakan nekat.
+
+## Serutan Mereda, Aroma Tersisa
+
+Insiden di Gala Rautan menjadi titik balik. Publisitas negatif (dan fakta bahwa memakai rautan ternyata cukup merepotkan dan kadang menyakitkan) membuat tren itu mulai kehilangan kilaunya. Para fashionista beralih ke obsesi baru: memakai penghapus sebagai sol sepatu (tren yang dipelopori oleh siapa lagi kalau bukan Turbo Sastrodimulyo, yang mengklaimnya sebagai "komentar tentang menghapus jejak karbon kita... atau semacamnya").
+
+Toko alat tulis kembali sepi, hanya didatangi oleh pelanggan reguler mereka: pelajar, seniman, dan akuntan. Harga rautan kembali normal, kecuali untuk beberapa model "fashion" edisi terbatas yang kini diobral murah. Peraturan SKRF diam-diam dicabut, dianggap "tidak lagi relevan dengan dinamika mode kontemporer".
+
+Bams Sujarwo menutup kanal YouTube-nya dan kembali bekerja sebagai akuntan, meskipun ia tetap menyimpan satu rautan landak kesayangannya di laci meja sebagai kenang-kenangan akan masa kejayaannya yang singkat dan tajam. Jeng Sri Wahyuni Pertiwi menulis kolom terakhir tentang fenomena rautan, dengan nada yang lebih bingung daripada sinis. Ia mengakui bahwa meskipun absurd, tren itu setidaknya "membuat orang berpikir tentang objek sehari-hari dengan cara baru", sebelum ia beralih mengkritik tren sol sepatu penghapus.
+
+Profesor Agastya Pranoto dengan senang hati kembali ke ketenangan laboratorium metalurgi dan Museum Alat Tulis Nasional. Rautan Bekantan Emas dikembalikan ke pemiliknya yang misterius, dan sang profesor kembali meneliti korosi pada klip kertas antik.
+
+Dan Tuan Sastro Wijoyo? Dalang di balik semua ini tetap menjadi misteri. PATMJ melaporkan sedikit peningkatan penjualan rautan, tetapi tidak ada yang spektakuler. Namun, di lantai teratas menara perkantorannya, di sebuah ruangan pribadi yang tidak tercatat dalam denah bangunan, seorang pria yang tidak pernah terlihat publik berdiri di depan tumpukan besar serutan kayu cedar berkualitas tinggi yang dikumpulkan dari seluruh penjuru negeri. Ia mengambil segenggam serutan itu, mendekatkannya ke hidung, dan menghirup dalam-dalam. Senyum tipis yang aneh tersungging di bibirnya. Fase II berhasil. Proyek "Aroma Nostalgia"—parfum paling eksklusif dan paling aneh di dunia, beraroma pensil yang baru diraut—bisa dimulai. Dunia mungkin telah melupakan kegilaan rautan, tetapi bagi SW, itu hanyalah permulaan dari sesuatu yang jauh lebih... personal. Dan jauh lebih harum, setidaknya menurutnya.
+
+---
+
+**Illustration:** "An absurdly glamorous fashion gala scene. In the center, a high-fashion model wears a flowing evening gown made entirely of shimmering golden wood shavings from pencils. Around her, chaotic yet funny details: a clumsy man in a suit (Bams) has tripped over cables and is falling onto a drinks table; a stern-looking older woman with sharp glasses (Jeng Sri) examines the floor with a magnifying glass amidst the chaos; giant decorative pencil sharpener sculptures adorn the ballroom walls. In a shattered glass display case in the background, a golden monkey-shaped pencil sharpener is conspicuously missing. The overall mood is surreal, high-fashion chaos with pencil sharpeners as the central, bizarre theme. Style: Whimsical, detailed, slightly satirical."

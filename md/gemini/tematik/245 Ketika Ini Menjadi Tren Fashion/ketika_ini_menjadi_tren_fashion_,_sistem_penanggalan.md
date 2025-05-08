@@ -1,0 +1,66 @@
+# Para Pemakai Hari Esok
+
+Di Kota Metrokronom, kebosanan adalah komoditas yang melimpah ruah, diperdagangkan secara terbuka di pasar gelap ide dan didistribusikan secara gratis melalui siaran berita malam. Tren mode datang dan pergi seperti musim hujan tropis yang jadwalnya semakin tidak bisa diandalkan—singkat, intens, dan seringkali meninggalkan genangan kekecewaan di trotoar kesadaran kolektif. Orang-orang mendambakan sesuatu yang baru, sesuatu yang benar-benar berbeda, sesuatu yang bisa membuat tetangga mereka mengangkat alis lebih tinggi dari biasanya saat bertemu di lift pagi. Dan seperti biasa terjadi dalam sejarah peradaban yang penuh dengan kebetulan aneh dan keputusan impulsif, jawabannya datang dari tempat yang paling tidak terduga: kalender dinding yang tergantung miring di kantor seorang desainer yang hampir bangkrut.
+
+Kalender itu menampilkan gambar anak kucing bermain dengan benang wol, sebuah pemandangan yang tingkat keorisinalannya mendekati nol mutlak. Setiap pagi, Chronosius Makara, sang desainer dengan nama yang terdengar seperti campuran filsuf Yunani kuno dan sejenis serangga malam tropis, akan menatap kalender itu dengan ekspresi campuran antara putus asa dan inspirasi yang belum matang. "Lihat itu," gumamnya pada manekin tanpa kepala di sudut ruangannya, yang ia panggil Eustace. "Statis. Tidak bergerak. Terjebak dalam siklus dua belas bulan yang monoton. Persis seperti lemari pakaian semua orang di kota ini." Eustace, tentu saja, tidak menjawab, hanya memantulkan cahaya neon redup dari permukaannya yang halus. Keluhan Chronosius tentang kalender anak kucing itu menjadi ritual paginya, detail kecil yang tampak tidak berarti di tengah kekacauan benang dan kain perca di studionya.
+
+## Kebangkitan Estetika Almanak
+
+Chronosius Makara bukanlah desainer biasa. Karyanya cenderung berada di spektrum antara "avant-garde yang membingungkan" dan "bisa dipakai sebagai tenda darurat". Ia pernah mencoba meluncurkan koleksi berdasarkan pola migrasi burung camar dan satu lagi yang terinspirasi oleh diagram sirkuit pemanggang roti tua. Keduanya gagal total, kecuali di kalangan kritikus seni yang sangat menyukai penggunaan kata "dekonstruksi" dalam ulasan mereka.
+
+Namun, tatapan kosongnya pada kalender anak kucing itu akhirnya membuahkan hasil—atau setidaknya, sesuatu yang menyerupai hasil. Sebuah ide mulai terbentuk, absurd namun gigih, seperti lumut yang tumbuh di sisi utara gedung apartemen. Bagaimana jika... bagaimana jika waktu itu sendiri bisa dipakai? Bukan jam tangan, itu terlalu biasa. Tapi konsep waktu. Hari. Bulan. Tahun.
+
+Maka, lahirlah "Kronika Kouture", koleksi busana Musim Gugur/Dingin (atau lebih tepatnya, Musim September/Oktober/November/Desember) dari Rumah Mode "Sekarang Nanti", satu-satunya aset Chronosius selain Eustace dan tumpukan tagihan. Peluncurannya diadakan di sebuah gudang tua yang disewa murah, dihiasi jam dinding berbagai ukuran yang semuanya menunjukkan waktu yang berbeda—atau tidak sama sekali.
+
+Model pertama melangkah keluar mengenakan gaun malam elegan berwarna hitam pekat, dengan potongan asimetris yang menantang gravitasi. Yang membuatnya berbeda adalah detailnya: di sepanjang keliman gaun itu, tersemat angka-angka kecil berkilauan: 1 hingga 31, mewakili tanggal dalam sebulan. Model berikutnya memakai topi fedora yang dimodifikasi; bukan pita biasa yang melingkarinya, melainkan miniatur tiga dimensi dari fase bulan, dari sabit hingga purnama, terbuat dari logam perak yang dipoles. Lalu ada setelan pria dengan motif cetak halus yang jika dilihat lebih dekat ternyata adalah halaman-halaman kalender Gregorian yang disobek secara artistik. Puncaknya adalah sebuah jubah megah berwarna emas dan perak, dihiasi relief rumit yang menggambarkan zodiak dan konstelasi, dengan kerah tinggi berbentuk jam matahari mini.
+
+Reaksi penonton, campuran antara sosialita kota, jurnalis mode yang sinis, dan beberapa orang yang salah alamat mencari pertemuan klub filateli, sangat beragam. Ada yang ternganga takjub, ada yang tertawa terbahak-bahak, dan ada seorang wanita tua di barisan depan yang dengan serius bertanya apakah angka di gaun itu bisa diubah sesuai tanggal hari itu. Chronosius, dalam balutan jaket yang tampak seperti terbuat dari halaman-halaman buku telepon tua, hanya tersenyum misterius. "Ini bukan sekadar pakaian," katanya pada seorang reporter yang berhasil mendekat. "Ini adalah pernyataan temporal. Kita tidak lagi hanya hidup dalam waktu, kita memakai waktu."
+
+## Demam Tanggal Merajalela
+
+Awalnya, "Kronika Kouture" dianggap sebagai lelucon eksentrik lainnya dari Chronosius. Namun, sesuatu yang aneh terjadi. Agniya Tepatwaktu, seorang selebgram mode dengan jutaan pengikut dan reputasi sebagai penentu tren yang tak terduga (dialah yang mempopulerkan pemakaian kaus kaki berbeda warna di setiap kaki), terlihat mengenakan kalung dengan liontin berbentuk angka "17" besar dan berkilau di sebuah acara amal. Ketika ditanya, ia menjawab dengan santai, "Oh, ini? Ini hari Selasa favoritku bulan ini. Sangat chic, bukan?"
+
+Dan seperti percikan api di tumpukan jerami kering birokrasi yang membosankan, tren itu meledak. Dalam semalam, toko-toko di Metrokronom mulai menjual aksesori berbentuk tanggal, bros peniti berbentuk bulan, dan syal dengan pola hari libur nasional. Orang-orang mulai terobsesi dengan "memakai" tanggal lahir mereka, tanggal pernikahan, atau bahkan tanggal ketika mereka berhasil mendapatkan parkir paralel yang sempurna.
+
+Situasi menjadi semakin absurd. Muncul persaingan sengit untuk "memakai" tanggal-tanggal populer. Tanggal 1 Januari menjadi sangat eksklusif, hanya terlihat pada tokoh-tokoh paling berpengaruh atau mereka yang rela membayar mahal di pasar gelap "tanggal bekas". Hari Valentine? Lupakan saja, kecuali Anda punya koneksi di sindikat pemalsu kalender. Bahkan hari-hari biasa seperti "Rabu ketiga bulan Mei" tiba-tiba memiliki nilai pasar tersendiri jika seorang selebriti terlihat memakainya.
+
+Agniya Tepatwaktu semakin memperumit keadaan dengan meluncurkan lini produknya sendiri: "Momen Saya", yang menawarkan pin enamel untuk setiap hari dalam setahun, termasuk tahun kabisat. Tagline-nya: "Jangan hanya jalani harimu, kenakan harimu!" Pasar gelap pun berkembang pesat. Di gang-gang sempit belakang butik-butik mewah, transaksi bisik-bisik terjadi: pertukaran "25 Desember" kondisi mulus dengan "17 Agustus" edisi terbatas, atau penjualan ilegal replika "Hari Pembayaran Gaji Pertama".
+
+## Regulasi Temporal yang Rumit
+
+Kekacauan ini tak luput dari perhatian pemerintah Kota Metrokronom, sebuah entitas birokrasi yang dikenal lebih karena kemampuannya menghasilkan formulir berlapis tiga daripada solusi praktis. Setelah serangkaian rapat panjang yang diisi dengan kopi basi dan perdebatan sengit tentang apakah "Selasa" dianggap sebagai kata benda kolektif atau individual dalam konteks fesyen, dibentuklah Departemen Validasi Temporal Busana (DVTB).
+
+Tugas pertama DVTB adalah mencoba mengatur tren yang tak terkendali ini. Mereka mengeluarkan serangkaian peraturan yang membingungkan dan seringkali kontradiktif. Misalnya, Peraturan 7-G/Bis menyatakan bahwa seseorang tidak boleh memakai tanggal yang sama lebih dari dua kali seminggu, kecuali jika tanggal tersebut jatuh pada hari libur bank, dalam hal ini diperbolehkan tiga kali, asalkan dikombinasikan dengan aksesori bertema musim yang sesuai (ditentukan oleh Komite Penasihat Musiman DVTB, yang anggotanya masih diperdebatkan).
+
+Pajak diberlakukan untuk "Hari Libur Premium" dan "Tanggal Angka Cantik" (seperti 11/11 atau 12/12). Formulir aplikasi untuk mendapatkan lisensi memakai "Tanggal Bersejarah Penting" (seperti hari kemerdekaan atau penemuan mesin pembuat kopi instan) tebalnya menyaingi novel klasik Rusia.
+
+Seorang petugas lapangan DVTB, Purnomo Kelipkelip, ditugaskan untuk menyelidiki laporan tentang "pasar gelap tanggal" di Distrik Krono-Kompleks. Laporannya kembali ke markas besar penuh dengan kebingungan. Ia mencatat percakapan yang didengarnya: "Dia menawariku 'Kamis Wage' langka, Pak, tapi aku curiga itu palsu, jahitannya tidak rapi." dan "Aku melihat seorang wanita menukar 'Hari Pajak' miliknya dengan 'Jumat Agung', sepertinya transaksi yang adil." Purnomo, seorang pria sederhana yang puncak ambisi fesyennya adalah memastikan kaus kakinya serasi, sama sekali tidak mengerti apa yang sedang terjadi. Kesaksiannya dianggap tidak dapat diandalkan, lebih membingungkan daripada mencerahkan, menambah lapisan absurditas pada upaya regulasi.
+
+## Krisis Identitas Kalender
+
+Sementara DVTB sibuk mencetak lebih banyak formulir, krisis baru muncul di jalanan Metrokronom. Perdebatan sengit meletus antara para penganut mode "Gregorian Murni" dan faksi sempalan "Julian Klasik". Kelompok Gregorian bersikeras bahwa hanya kalender yang berlaku saat ini yang relevan secara gaya, sementara kelompok Julian berargumen bahwa memakai tanggal dari kalender yang lebih tua menunjukkan apresiasi terhadap sejarah dan keunikan. Bentrokan verbal (dan kadang-kadang, lemparan bros tanggal) terjadi di kafe-kafe dan alun-alun kota.
+
+"Kalender Julian itu ketinggalan zaman! Seperti memakai celana cutbray di era metaverse!" seru seorang fashionista Gregorian.  
+"Oh ya? Setidaknya kalender kami konsisten! Tidak seperti Gregorian yang seenaknya menambahkan hari kabisat seperti pemanis buatan dalam kopi!" balas seorang penganut Julian, sambil merapikan pin bertuliskan "IX Martius".
+
+Di tengah hiruk-pikuk ini, muncul tren tandingan. Beberapa kelompok mulai memakai jam dinding rusak sebagai kalung pernyataan, melambangkan penolakan terhadap tirani waktu terjadwal. Yang lain menggali kalender-kalender kuno yang tidak akurat—kalender Maya, kalender Mesir Kuno, bahkan kalender yang ditemukan di balik bungkus sereal edisi terbatas tahun 1987—dan memakainya sebagai bentuk protes ironis.
+
+Fokus publik begitu tercurah pada perang gaya kalender ini sehingga hal-hal yang lebih mendasar mulai terabaikan (inilah pengalihan fokus yang sempurna). Orang-orang mulai lupa tanggal sebenarnya. Pertemuan penting terlewatkan karena semua orang terlalu sibuk memperdebatkan apakah hari itu lebih cocok direpresentasikan dengan gaya "Senin Minimalis" atau "Kamis Barok". Jadwal bus menjadi kacau karena sopirnya bersikeras bahwa menurut kalender Aztek yang ia kenakan di topinya, hari itu adalah "Hari Jaguar Beristirahat", bukan hari kerja.
+
+## Kembali ke Dasar (atau Tidak Sama Sekali)
+
+Chronosius Makara, sang nabi temporal yang memulai semua ini, mengamati kekacauan dari jendela studionya yang menghadap ke jalanan yang dipenuhi orang-orang berdebat tentang estetika tanggal. Ia menghela napas panjang, sebuah suara yang mirip udara keluar dari balon yang sudah berumur seminggu. Eustace si manekin tetap diam.
+
+"Sudah cukup, Eustace," kata Chronosius. "Tren ini sudah mencapai titik jenuhnya. Terlalu banyak angka. Terlalu banyak perdebatan tentang apakah Februari lebih chic dengan 28 atau 29 hari."
+
+Minggu berikutnya, Rumah Mode "Sekarang Nanti" mengumumkan koleksi baru: "Fluktuasi Atmosfer". Tidak ada lagi angka, tidak ada lagi bulan. Model-modelnya berjalan di catwalk mengenakan pakaian yang terinspirasi oleh awan kumulonimbus, tekanan udara rendah, dan pola angin muson. Ada gaun yang berubah warna sesuai kelembaban udara, dan topi yang mengeluarkan suara gemerisik lembut saat tekanan barometer turun.
+
+Publik mode Metrokronom terdiam. Bingung. Apakah ini berarti kalender sudah ketinggalan zaman (lagi)? Haruskah mereka sekarang mulai memakai barometer sebagai anting-anting?
+
+Ironisnya, di tengah kebingungan baru ini, sebuah tren mikro mulai muncul di kalangan hipster paling avant-garde: kalender dinding murah bergambar anak kucing bermain benang wol. Dipakai bukan sebagai pakaian, tentu saja, tapi digantung dengan sengaja miring di dinding apartemen mereka sebagai pernyataan ironic chic. Kalender yang dulu dikeluhkan Chronosius karena monoton dan membosankan (detail kecil yang kini kembali) tiba-tiba menjadi simbol perlawanan terhadap kompleksitas tren waktu yang ia ciptakan sendiri.
+
+Kota Metrokronom, seperti biasa, terus berjalan dalam siklus absurditasnya sendiri, tidak pernah benar-benar belajar, tetapi selalu siap untuk tren aneh berikutnya yang menunggu di tikungan kalender—atau mungkin, ramalan cuaca. Purnomo Kelipkelip dari DVTB akhirnya menyerah dan memutuskan untuk memakai dasi dengan motif ramalan cuaca saja. Setidaknya itu terasa sedikit lebih bisa diprediksi.
+
+---
+
+**Illustration:** "An absurdly chaotic black market scene in a dimly lit alleyway in the city of Metrokronom. People are huddled in small groups, whispering conspiratorially. One shady character wearing a long trench coat opens it slightly to reveal rows of glittering, jewel-encrusted number pendants ('1', '17', '25', '31') and small metallic moon phase pins hanging inside. Another person is anxiously examining a large, ornate 'February 29th' brooch under a magnifying glass, while someone else tries to discreetly exchange a rolled-up scroll resembling a calendar page for a handful of glowing 'Holiday Premium' tokens. The overall atmosphere is a comical blend of high fashion and low-life crime, centered around the bizarre commodity of wearable dates. Style: detailed cartoonish illustration with a touch of surrealism and humor, reminiscent of Terry Gilliam's animations."

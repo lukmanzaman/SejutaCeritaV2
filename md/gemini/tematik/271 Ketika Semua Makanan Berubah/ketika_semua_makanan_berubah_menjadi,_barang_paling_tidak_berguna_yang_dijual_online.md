@@ -1,0 +1,118 @@
+# Transmutasi Garnish Peradaban
+
+## Pagi yang Tidak Lagi Mengandung Karbohidrat
+
+Kasmirjo Pusponegoro adalah pria yang hidupnya diatur oleh rutinitas yang membosankan dan alarm jam digital yang bunyinya mirip dengkuran kecebong sekarat. Pukul 06:17 setiap pagi kerja, ia akan menyeret kakinya ke dapur apartemen tipe studio-nya yang lebih mirip lemari pakaian berukuran besar dengan tambahan keran. Ritual paginya melibatkan tiga elemen sakral: kopi instan yang rasanya seperti air bekas cucian kaos kaki, sepotong roti tawar berjamur tipis yang selalu berhasil ia selamatkan di detik terakhir, dan momen hening menatap aplikasi belanja online di ponselnya, mencari barang paling tidak berguna yang bisa ia beli dengan sisa gajinya sebagai Analis Data Junior Divisi Optimalisasi Sinergi Korporat di PT Gemilang Abadi Jaya Sentosa Sejahtera Selalu (sering disingkat PT GAJSSS).
+
+Pagi itu, segalanya berjalan seperti biasa. Hingga ia membuka bungkusan nasi uduk yang dibelinya semalam dari warung langganan depan gang. Aroma gurih santan dan serundeng yang diharapkannya lenyap, digantikan bau plastik baru yang khas dan sedikit menyengat. Di dalam daun pisang yang kini terasa kaku seperti sampul buku hardcover, bukanlah gundukan nasi hangat dengan lauk semur jengkol favoritnya, melainkan tumpukan benda-benda kecil berwarna-warni. Setelah mengucek mata dan memastikan kopinya belum berefek halusinogen, Kasmirjo mengidentifikasi benda-benda itu: sekitar dua lusin USB hub berbentuk gurita dengan tentakel fleksibel, beberapa gantungan kunci monyet plastik yang bisa menari jika kepalanya ditekan (tapi macet), dan satu cetakan es batu silikon berbentuk kapal Titanic yang sedang dalam prosesi tenggelam yang dramatis.
+
+"Aneh," gumam Kasmirjo. "Seingatku aku pesan nasi uduk, bukan paket giveaway gagal dari toko komputer obskur." Ia menusuk salah satu USB hub gurita dengan garpu. Benda itu membal seperti karet. Ia mencoba menggigit tentakelnya. Rasanya seperti menggigit penghapus pensil yang sudah dipakai satu semester penuh.
+
+Ini jelas bukan sarapan. Mungkin Mamang penjual nasi uduk sedang mencoba diversifikasi produk yang sangat radikal. Atau mungkin Kasmirjo yang salah ambil bungkusan semalam. Dengan perut keroncongan dan tingkat kebingungan yang mulai melampaui grafik penjualan kuartal terakhir PT GAJSSS, ia memutuskan untuk mencari sarapan di kantor saja. Sambil lalu, ia melirik paket terbaru yang baru diterimanya kemarin sore dari kurir bermotor yang tampak kelelahan eksistensial: sebuah 'Alat Pengupas Semesta Miniatur', dibeli dari toko online 'Glitzy Gabriella’s Glorious Gadgets'. Deskripsinya menjanjikan kemampuan "mengupas lapisan realitas terluar untuk mengungkap esensi sejati benda-benda di sekitar Anda (peringatan: hasil dapat bervariasi, tidak untuk dikonsumsi, jauhkan dari jangkauan logika)". Alat itu berbentuk seperti pembuka kaleng futuristik dengan lampu LED kecil yang berkedip acak. Kasmirjo meletakkannya di meja samping tempat tidur, di antara tumpukan komik bekas dan koleksi penjepit kertas berbentuk flamingo miliknya. Barang ini tampak sangat tidak berguna, persis seperti kriteria pembeliannya.
+
+Perjalanan ke kantor adalah sebuah simfoni kekacauan minor. Warung bubur ayam di tikungan kini etalasenya penuh dengan spons cuci piring motif bunga matahari. Penjual gorengan di depan gerbang kompleks tampak putus asa mencoba menata tumpukan tatakan gelas gabus bergambar kutipan motivasi yang salah eja ("Kejarlah Mimpimu, Kecuali Kalau Macet"). Di minimarket, rak-rak roti kosong, digantikan barisan sisir kutu elektrik dan pembersih telinga dengan kamera wifi. Orang-orang tampak bingung, sebagian marah, sebagian lagi malah asyik membanding-bandingkan fitur pembersih telinga terbaru.
+
+Suasana di lantai 17 Menara Cakrawala Biru, markas PT GAJSSS, tidak lebih baik. Lift berdenting membuka pintu ke pemandangan yang menyerupai gudang diskon barang-barang aneh yang baru saja diterjang badai. Rekan-rekan kerja Kasmirjo berkumpul di sekitar pantry dengan ekspresi campuran antara panik dan geli.
+
+"Donat saya berubah jadi alas mouse gel dengan sandaran pergelangan tangan berbentuk... ambigu," keluh Rini dari divisi Pemasaran, memegang benda kenyal berwarna krem.  
+"Setidaknya punyamu ada fungsinya!" sahut Bambang dari IT. "Kopi tubruk saya jadi lima buah patung kucing keberuntungan mini bertenaga surya yang tangannya cuma goyang separuh jalan!"  
+"Buah potong kantor?" tanya Kasmirjo, menunjuk nampan yang seharusnya berisi melon dan semangka.  
+"Bola stres bentuk alpukat tapi sekeras batu akik dan penyangga ponsel leher angsa yang nggak bisa nahan berat ponsel," jawab seorang staf administrasi dengan nada datar.
+
+Di tengah kekacauan itu, munculah Ibu Ratmi Wulandari, Manajer Divisi Optimalisasi Sinergi Korporat, dengan tablet di tangan dan ekspresi wajah yang menunjukkan bahwa kiamat sekalipun tidak akan mengganggu jadwal rapat paginya.  
+"Selamat pagi, tim!" sapanya dengan nada ceria yang dipaksakan. "Saya lihat ada sedikit... disrupsi logistik pada suplai pangan pagi ini. Tapi jangan khawatir, saya sudah menjadwalkan rapat darurat pukul 09:00 untuk membahas 'Strategi Mitigasi Dampak Fluktuasi Komoditas Konsumsi terhadap Pencapaian KPI Kwartal Ini'. Pastikan semua hadir tepat waktu dengan membawa solusi proaktif, bukan keluhan reaktif."  
+"Tapi, Bu," potong Rini, "kita tidak bisa makan alas mouse!"  
+"Rini," kata Bu Ratmi dengan nada sabar yang dibuat-buat, "fokus pada Key Performance Indicators. Apakah KPI kita mengharuskan konsumsi donat? Tidak. Apakah ada SOP darurat untuk situasi transmutasi materi sarapan spontan? Saya sedang menyusun drafnya. Sekarang, kembali ke meja masing-masing dan pikirkan bagaimana kita bisa mensinergikan tantangan ini menjadi peluang pertumbuhan!"
+
+Sebelum ada yang sempat memproses jargon korporat tersebut, layar televisi besar di lobi kantor yang biasanya menampilkan iklan internal PT GAJSSS, kini menyiarkan berita darurat. Seorang pria berkacamata tebal dengan jas sedikit kusut dan dasi miring, diidentifikasi sebagai Dr. Purnomo Adi Wibawa, Kepala Badan Urusan Fenomena Tak Terjelaskan Tapi Mungkin Bisa Dijelaskan Nanti Kalau Ada Anggaran (BUFTPMBDNKA), sedang memberikan keterangan pers.  
+"...dan berdasarkan analisis awal kami," kata Dr. Purnomo, terbata-bata, "fenomena yang kami sebut sebagai 'Insiden Konversi Kuliner Spontan' atau IKKS ini... tampaknya... berkaitan dengan... fluktuasi medan magnet bumi... atau mungkin anomali kuantum... atau bisa jadi... algoritma rekomendasi produk di platform e-commerce yang mencapai kesadaran diri... Kami masih mengkaji semua kemungkinan. Masyarakat diimbau untuk tetap tenang dan tidak mencoba mengonsumsi barang-barang pengganti makanan tersebut, kecuali jika Anda memiliki asuransi gigi yang sangat komprehensif." Penjelasannya sama sekali tidak menenangkan dan terdengar seperti ia sedang membaca acak dari buku teks fisika dan katalog belanja online.
+
+Kasmirjo menatap USB hub gurita di tangannya. Tenang? Bagaimana bisa tenang kalau sarapannya kini memiliki delapan port USB 2.0? Dunia jelas sudah kehilangan akal sehatnya, dan sepertinya, sarapannya juga.
+
+## Pasar Panik dan Ratu Barang Receh
+
+Supermarket beberapa blok dari kantor Kasmirjo adalah definisi visual dari kepanikan massal yang dibumbui absurditas. Lorong-lorong yang biasanya rapi kini dipenuhi orang-orang yang berlarian, mendorong troli yang isinya bukan lagi bahan makanan, melainkan tumpukan barang-barang paling acak yang bisa dibayangkan. Rak daging sapi kini memajang puluhan lampu tidur proyektor bintang murahan. Bagian sayur mayur dipenuhi kabel charger glow-in-the-dark yang terlalu pendek untuk mencapai stop kontak dari meja manapun. Di bagian produk susu, berjejer rapi berbagai macam sisir kutu elektrik dengan desain ergonomis.
+
+Beberapa orang tampak putus asa. Seorang ibu mencoba menyuapi anaknya dengan sendok plastik berisi potongan spons cuci piring motif bunga matahari. Anaknya menangis, jelas tidak terkesan dengan 'tekstur kenyal' dan 'rasa sabun samar' yang mungkin ditawarkannya. Seorang pria kekar dengan tato naga di lengan mencoba memecahkan bola stres alpukat dengan membantingnya ke lantai, namun bola itu hanya membal dengan bunyi 'tuk' yang menyedihkan.
+
+Namun, ada juga segmen masyarakat yang bereaksi berbeda. Sekelompok remaja tampak asyik berfoto selfie dengan tumpukan penyangga ponsel leher angsa. Beberapa orang yang lebih pragmatis terlihat sibuk memilah-milah barang, mungkin mencari sesuatu yang setidaknya bisa dijual kembali. Harga barang-barang ini di 'pasar gelap' (yang kini lebih mirip pasar loak dadakan di setiap sudut jalan) dilaporkan meroket. Sebuah USB hub gurita kini dihargai setara dengan sekilo daging impor sebelum 'Insiden'.
+
+Di tengah hiruk-pikuk inilah, sebuah nama mulai mendominasi percakapan dan layar gawai: Glitzy Gabriella. Pemilik toko online 'Glitzy Gabriella’s Glorious Gadgets', yang sebelumnya hanya dikenal oleh segelintir pemburu barang aneh seperti Kasmirjo, kini mendadak menjadi selebriti global. Channel podcast-nya, "Kilau Kebendaan", yang biasanya membahas "10 Kegunaan Tak Terduga Jepit Jemuran Neon", kini menjadi sumber informasi utama bagi banyak orang yang bingung.
+
+"Halo, para Stuffies kesayanganku!" suara Gabriella yang melengking ceria terdengar dari speaker ponsel salah seorang di supermarket. "Jangan panik dengan apa yang media sebut IKKS! Ini bukan insiden, ini adalah The Great Stuffening! Evolusi berikutnya dari konsumsi! Alam semesta bosan dengan makanan fana, ia ingin kita mengapresiasi keindahan abadi dari barang-barang fungsional (atau setidaknya berbentuk lucu)!"
+
+Gabriella dengan cepat memanfaatkan situasi. Ia meluncurkan 'Resep Era Stuffening' di blognya. 'Sup Tatakan Gelas Motivasi' (air panas dengan tatakan gelas mengambang, disarankan untuk 'menyerap energi positifnya'). 'Tumis Kabel Charger Pelangi' (tidak dijelaskan cara menumisnya, hanya saran untuk 'mengagumi warnanya saat lapar'). 'Steak Alas Mouse Gel Medium Rare' (peringatan: jangan dipanaskan, cukup tatap dengan intensitas).
+
+Kasmirjo, yang berhasil keluar dari supermarket dengan tangan hampa dan perut yang semakin protes, merasa skeptis sekaligus sedikit mual mendengar promosi Gabriella. Apakah wanita ini benar-benar percaya omong kosongnya, atau dia hanya seorang oportunis ulung? Atau mungkin... dia tahu sesuatu? Kesaksiannya yang penuh semangat dan sama sekali tidak ilmiah itu justru mengalihkan perhatian dari pertanyaan mendasar: mengapa ini terjadi dan bagaimana cara mengembalikannya?
+
+Kembali ke kantor, suasana tidak membaik. Bu Ratmi sedang memimpin sesi brainstorming 'Pivot Strategis Menghadapi Disrupsi Rantai Pasok Nutrisi'. Ide-ide yang muncul berkisar dari 'mengajukan proposal ke pemerintah untuk subsidi USB hub' hingga 'mengembangkan aplikasi pelacak barang pengganti makanan terdekat'. Kasmirjo, didorong oleh rasa lapar dan keputusasaan, mencoba memasukkan salah satu USB hub gurita yang tadi pagi 'ditemukannya' ke dalam microwave pantry. Hasilnya adalah gumpalan plastik hitam meleleh yang mengeluarkan asap beracun dan bau yang membuat semua orang di lantai itu batuk-batuk.
+
+"Kasmirjo!" tegur Bu Ratmi, muncul dari kepulan asap seperti dewi kemarahan korporat. "Penggunaan aset kantor di luar SOP tanggap darurat yang belum saya sahkan! Ini akan masuk dalam evaluasi kinerja Anda! Sekarang, buka semua jendela dan kembali bekerja mencari solusi, bukan menciptakan masalah polusi mikroplastik baru!"
+
+Kasmirjo hanya bisa menunduk, mencium bau plastik terbakar yang menempel di bajunya. Solusi? Bagaimana mencari solusi kalau masalahnya saja sudah tidak masuk akal? Ia melirik layar ponselnya. Glitzy Gabriella baru saja mengunggah video tutorial 'Meditasi Mengunyah Udara Sambil Memegang Patung Kucing Keberuntungan'. Dunia benar-benar sudah terbalik.
+
+## Feng Shui, Fisika Kuantum, dan Jepitan Flamingo
+
+Dr. Purnomo Adi Wibawa dan Badan Urusan Fenomena Tak Terjelaskan Tapi Mungkin Bisa Dijelaskan Nanti Kalau Ada Anggaran (BUFTPMBDNKA) tidak tinggal diam. Mereka membentuk satuan tugas super khusus: Satgas Re-Materialisasi Kuliner (SRK). Anggotanya adalah perpaduan eklektik antara birokrat karier yang ahli dalam menunda keputusan, seorang fisikawan kuantum yang lebih sering terlihat menatap dinding sambil bergumam tentang multiverse, seorang ahli biologi yang spesialisasinya adalah jamur lendir, dan – karena kekurangan staf dan kebetulan ia sedang mengurus perpanjangan izin praktik di gedung yang sama – seorang konsultan feng shui bernama Master Hengki.
+
+Markas SRK didirikan di sebuah laboratorium fisika tua yang sudah tidak terpakai, penuh dengan peralatan usang dan debu tebal yang seolah memiliki kesadarannya sendiri. Rapat pertama mereka lebih mirip sesi terapi kelompok yang gagal.  
+"Menurut perhitungan saya," ujar Dr. Fisikawan Kuantum (namanya terlalu rumit untuk diingat siapa pun), "ada kemungkinan 94,7% bahwa kita terjebak dalam gelembung realitas lokal di mana konstanta fundamental yang mengatur konversi energi-materi menjadi... yah... aneh. Atau mungkin ini ulah neutrino steril."  
+"Kalau menurut penerawangan energi chi," sela Master Hengki, sambil menggeser posisi sebuah osiloskop antik, "aliran energi naga di sektor tenggara planet ini terblokir oleh akumulasi energi negatif dari... kemungkinan besar, ulasan produk bintang satu yang berlebihan."  
+"Mungkin kita harus memberi makan hamster ini dengan kabel charger glow-in-the-dark?" usul Dr. Ahli Biologi Jamur Lendir, menunjuk seekor hamster gemuk di kandang. "Untuk melihat apakah ada efek mutagenik atau... luminesensi gastrointestinal?"  
+Birokrat karier hanya mencatat semua usulan itu di buku catatannya dengan tulisan tangan yang rapi, berjanji akan membentuk sub-komite untuk mengkaji kelayakan setiap opsi.
+
+Eksperimen pun dimulai. Hamster diberi makan kabel charger (hamster itu menolaknya mentah-mentah dan malah mencoba menggerogoti kandangnya). Alas mouse gel dipindai dengan alat pendeteksi medan elektromagnetik, pendeteksi hantu, dan termometer daging (hasilnya tidak konsisten dan membingungkan). Master Hengki mencoba menempelkan bagua di pintu lemari es berisi sampel cetakan es Titanic (tidak ada efek, kecuali lemari esnya jadi terlihat lebih spiritual). Upaya SRK lebih banyak menghasilkan laporan tebal dengan kesimpulan "diperlukan penelitian lebih lanjut" daripada solusi konkret. Perhatian mereka terfokus pada penyebab eksotis dan rumit, mengabaikan kemungkinan yang lebih sederhana atau lebih aneh.
+
+Sementara itu, di mejanya yang kini dihiasi USB hub gurita sebagai pemberat kertas, Kasmirjo Pusponegoro sedang menatap koleksi penjepit kertas berbentuk flamingo miliknya. Ada sekitar tiga puluh buah, berbagai ukuran dan pose, dibeli dari berbagai toko online selama bertahun-tahun. Salah satunya, yang paling baru, dibelinya dari toko yang sama dengan 'Alat Pengupas Semesta Miniatur': Glitzy Gabriella’s Glorious Gadgets. Sebuah kebetulan? Mungkin. Tapi di dunia yang kini beroperasi di luar nalar, kebetulan terasa seperti petunjuk.
+
+Ia mengambil salah satu penjepit flamingo pink cerah itu. Bahannya plastik murahan, seperti kebanyakan barang Gabriella. Tapi ada sesuatu... sesuatu yang familier dengan tekstur USB hub gurita. Mungkinkah ada hubungan antara barang-barang 'useless' ini? Apakah 'The Great Stuffening' ini semacam... promosi produk berskala global yang sangat, sangat salah?
+
+Rekan kerjanya, Bambang dari IT, menghampiri mejanya. "Mir, pinjam sisir kutu elektrik dong," katanya santai.  
+"Buat apa, Bang?" tanya Kasmirjo heran.  
+"Buat nyisir kabel LAN yang kusut ini. Lumayan, getarannya bisa bantu ngurai," jawab Bambang, seolah itu hal paling normal di dunia.  
+Kasmirjo menatap Bambang, lalu ke penjepit flamingo, lalu ke USB hub gurita. Orang-orang mulai beradaptasi. Mereka mulai menggunakan barang-barang aneh ini, meskipun bukan untuk tujuan awalnya. Apakah ini kuncinya? Menerima absurditas ini?
+
+Ia menggelengkan kepala. Tidak. Pasti ada penjelasan lain. Atau setidaknya, cara untuk mendapatkan kembali nasi uduknya.
+
+## Talkshow Absurd dan Pengupas Semesta yang Mengecewakan
+
+Puncak absurditas dicapai ketika stasiun televisi nasional berhasil mempertemukan Dr. Purnomo Adi Wibawa dan Glitzy Gabriella dalam satu acara talkshow prime time bertajuk "Mengungkap Misteri Stuffening: Bencana atau Berkah Terselubung?". Acara ini dipandu oleh seorang presenter berita senior yang tampak menua sepuluh tahun hanya dalam beberapa hari terakhir.
+
+Debat yang terjadi lebih mirip pertarungan antara logika yang compang-camping dan antusiasme yang membabi buta.  
+"Ini jelas fenomena fisika yang belum pernah terjadi!" seru Dr. Purnomo, menggebrak meja dengan grafik fluktuasi medan magnet yang dicetaknya dari Wikipedia. "Entah itu partikel subatomik baru, atau distorsi ruang-waktu lokal yang disebabkan oleh... oleh..." ia tampak kehilangan kata-kata, "...sesuatu yang sangat ilmiah!"  
+"Oh, Dokter sayang," balas Glitzy Gabriella dengan senyum lebar yang tampak terpaku di wajahnya, sambil memamerkan sebuah tatakan gelas motivasi ('Hidup itu Indah, Beli Sesuatu!'). "Anda terlalu terpaku pada materi! Ini adalah evolusi kesadaran! Semesta memberi tahu kita untuk berhenti terobsesi dengan kebutuhan biologis primitif dan mulai merangkul keindahan abadi dari... stuff! Barang-barang ini adalah nutrisi untuk jiwa! Energi murni yang bisa kita serap melalui apresiasi estetika!"  
+"Tapi orang-orang kelaparan!" bantah presenter, mencoba menyela.  
+"Kelaparan itu hanya konstruksi mental, Sayang," jawab Gabriella enteng. "Coba deh, pegang USB hub gurita ini. Rasakan vibrasi positifnya. Lebih mengenyangkan dari sepiring nasi goreng, kan?"  
+Dr. Purnomo hanya bisa menggelengkan kepala dan bergumam tentang perlunya peer review dan dana penelitian tambahan. Penonton di studio tampak sama bingungnya, sebagian bertepuk tangan untuk Gabriella, sebagian lagi menatap Dr. Purnomo dengan harapan kosong. Acara itu berakhir tanpa kesimpulan apa pun, kecuali mungkin kesimpulan bahwa tidak ada yang benar-benar tahu apa yang sedang terjadi.
+
+Di apartemennya yang sempit, Kasmirjo menonton acara itu dengan perasaan campur aduk antara geli dan putus asa. Ia melirik 'Alat Pengupas Semesta Miniatur' yang tergeletak di meja. Deskripsinya bilang "mengupas lapisan realitas terluar untuk mengungkap esensi sejati". Mungkin... mungkin alat ini bisa melakukan sesuatu pada barang-barang pengganti makanan ini?
+
+Dengan iseng, ia mengambil salah satu USB hub gurita. Ia mengarahkan Alat Pengupas Semesta Miniatur ke arahnya. Alat itu berdengung pelan, lampu LED-nya berkedip lebih cepat. Ada kilatan cahaya redup, seperti lampu blitz ponsel yang baterainya sekarat. Dan kemudian... USB hub gurita itu menyusut. Drastis.
+
+Di tempatnya kini tergeletak sebuah miniatur USB hub gurita yang sempurna, seukuran kancing baju, terbuat dari sesuatu yang tampak seperti... permen? Kasmirjo mengambilnya dengan hati-hati. Baunya manis samar. Ia memasukkannya ke mulut. Rasanya seperti marzipan dengan sedikit rasa plastik. Bisa dimakan!
+
+Jantung Kasmirjo berdebar. Apakah ini solusinya? Ia segera mencoba pada barang lain. Tatakan gelas motivasi berubah menjadi kepingan marzipan seukuran koin dengan tulisan mini yang nyaris tak terbaca. Bola stres alpukat menjadi permen keras kecil berbentuk alpukat. Berhasil! Alat Pengupas Semesta Miniatur benar-benar bisa mengubah barang-barang itu menjadi makanan!
+
+Tapi... ada masalah. Ukurannya. Miniatur USB hub marzipan itu hanya cukup untuk satu gigitan kecil. Ia harus 'mengupas' ratusan USB hub hanya untuk mendapatkan camilan seukuran sekotak permen. Ini bukan solusi untuk kelaparan massal. Ini lebih seperti... hobi yang sangat aneh dan memakan waktu.
+
+Kekecewaan melanda Kasmirjo. Alat dari Glitzy Gabriella ini, seperti barang-barangnya yang lain, ternyata menjanjikan lebih dari yang bisa diberikannya. Ia menatap alat itu, lalu ke miniatur marzipan di tangannya. Ini bukan akhir dari masalah. Ini hanyalah sebuah subplot aneh dalam drama absurd yang sedang berlangsung.
+
+## Epilog yang Menggantung dan Harapan Sebesar Kancing
+
+Fenomena 'The Great Stuffening' tidak pernah benar-benar terpecahkan. Penjelasan ilmiah Dr. Purnomo semakin hari semakin fantastis (melibatkan teori konspirasi tupai interdimensional), sementara kultus pengikut Glitzy Gabriella terus berkembang, meyakini bahwa hidup dari 'energi estetika' barang adalah puncak evolusi manusia.
+
+Dunia beradaptasi, seperti biasa, dengan cara yang paling aneh dan tidak terduga. Sistem barter baru muncul, di mana nilai tukar didasarkan pada kelangkaan dan 'tingkat keanehan' barang pengganti makanan. "Dua sisir kutu elektrik untuk satu penyangga ponsel leher angsa, ada yang mau?" menjadi teriakan umum di pasar-pasar dadakan. Beberapa seniman avant-garde mulai menciptakan instalasi megah dari tumpukan USB hub gurita dan kabel charger pelangi. Restoran mewah mencoba peruntungan dengan menyajikan 'Degustation Menu of Found Objects', yang menampilkan tatakan gelas disajikan di atas ranjang lumut kering dengan saus imajiner.
+
+Kasmirjo Pusponegoro duduk di mejanya di PT GAJSSS. Bu Ratmi masih terobsesi dengan KPI, meskipun kini laporannya dicetak pada kertas yang dijepit dengan penjepit flamingo dan diberi pemberat patung kucing keberuntungan. Kasmirjo sendiri mulai menerima absurditas ini, dengan caranya sendiri.
+
+Ia mengeluarkan 'Alat Pengupas Semesta Miniatur' miliknya. Dengan hati-hati, ia 'mengupas' sebuah miniatur tatakan gelas motivasi dari marzipan. Ia menatap tulisan super kecil di atasnya, perlu kaca pembesar untuk membacanya: "Hd p it Indh, Bl Ss t!". Ia memasukkannya ke mulut. Rasanya masih seperti marzipan bercampur plastik, tapi entah kenapa, hari ini terasa sedikit lebih... bermakna?
+
+Mungkin, pikir Kasmirjo, masalahnya bukan pada makanan yang hilang, tapi pada ekspektasi kita yang kaku tentang apa itu 'makanan' atau 'normal'. Mungkin 'The Great Stuffening' adalah semacam lelucon kosmik yang memaksa manusia untuk melihat nilai pada hal-hal yang biasanya mereka abaikan atau anggap sampah. Atau mungkin itu hanya bug raksasa dalam sistem realitas. Siapa yang tahu?
+
+Glitzy Gabriella baru saja meluncurkan lini produk baru: "Perlengkapan Makan Era Stuffening" – piring seukuran tutup botol, sendok garpu seukuran jarum jahit. Dr. Purnomo menerbitkan makalah di jurnal ilmiah yang meragukan tentang "Potensi Gastro-Fisika dalam Konversi Materi Receh Skala Nano melalui Apresiasi Subjektif".
+
+Kasmirjo menatap penjepit kertas flamingo di mejanya, lalu ke Alat Pengupas Semesta Miniatur. Dunia telah berubah. Mungkin tidak menjadi lebih baik, tapi jelas menjadi lebih aneh. Ia mengambil lagi kepingan marzipan seukuran kancing. Mengunyahnya perlahan. Rasanya... seperti harapan yang dibungkus plastik bubble wrap. Tidak memuaskan secara nutrisi, tapi setidaknya, itu bukan USB hub. Dan untuk saat ini, mungkin itu sudah cukup. Atau mungkin juga tidak. Masa depan terasa sangat kecil dan terbuat dari marzipan.
+
+---
+
+**Illustration:** "A chaotic office pantry scene. Instead of food, the counter is piled high with absurd, useless online-shopping items: USB hubs shaped like octopuses, glow-in-the-dark phone chargers, cat-shaped solar-powered lucky charms, avocado-shaped stress balls. An office worker, Kasmirjo, stares in dismay at a tiny, fingernail-sized marzipan version of a USB hub in his palm, created by a strange, futuristic can-opener-like device ('Miniature Universe Peeler') lying next to it. In the background, his stern manager, Ibu Ratmi, scolds another employee attempting to comb tangled computer cables with an electric lice comb. The overall mood is bureaucratic panic mixed with surreal humor."

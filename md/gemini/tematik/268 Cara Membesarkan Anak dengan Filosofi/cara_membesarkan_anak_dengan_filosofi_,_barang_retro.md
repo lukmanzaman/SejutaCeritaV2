@@ -1,0 +1,95 @@
+# Warisan Oranye Pudar Sang Buah Hati
+
+## Prolog: Kelahiran di Bawah Naungan Binacularisme
+
+Saya sering ditanya bagaimana rasanya tumbuh besar. Biasanya saya menjawab dengan mengangkat bahu dan gumaman tidak jelas yang bisa diartikan sebagai "biasa saja" atau "tolong jangan tanya lagi." Kenyataannya, tumbuh besar bagi saya, Katarsis Jenggot Merapi – ya, itu nama asli saya, jangan mulai – adalah sebuah eksperimen jangka panjang dalam bidang ketidaknyamanan yang disengaja dan estetika plastik usang. Orang tua saya, Purnomo Filobaton dan Ganitri Retronita, adalah penganut teguh ajaran filsuf semi-terlupakan, Poncokusumo Binacular, dan kolektor fanatik segala sesuatu yang berbau tahun 70-an dan 80-an. Kombinasi ini, seperti yang bisa Anda bayangkan, menghasilkan masa kecil yang... berwarna. Sangat berwarna. Terutama oranye pudar dan cokelat lumpur.
+
+Ayah saya, Pilo, menemukan karya Binacular di sebuah toko buku loak yang berdebu, terjepit di antara buku panduan merajut pola sweter kura-kura dan manual perbaikan traktor Belarusia. "Intisari Ketidaksempurnaan yang Membahagiakan," begitu judulnya. Sejak saat itu, hidup kami tidak pernah sama lagi. Ibu saya, Gani, dengan antusiasme yang sama besarnya terhadap rok maxi bermotif geometris dan pemutar piringan hitam portabel, langsung menyambut Binacularisme sebagai pelengkap sempurna gaya hidup retro mereka.
+
+Menurut Binacular (atau setidaknya interpretasi Ayah yang seringkali melibatkan penerjemahan kreatif dari bahasa Sansekerta campur aduk Jawa Kuno yang bahkan Binacular sendiri mungkin tidak akan kenali), kebahagiaan sejati hanya dapat dicapai melalui penerimaan total terhadap ketidaksempurnaan dan, yang lebih penting, penciptaan aktif kondisi yang kurang ideal. "Menggaruk saat tidak gatal," salah satu pepatah favorit Ayah, "adalah langkah pertama menuju pencerahan disko."
+
+Maka, ketika saya lahir, di sebuah rumah sakit yang untungnya masih cukup konvensional untuk tidak menggunakan stetoskop dari kaleng bekas dan benang, keputusan pertama mereka adalah nama saya. "Katarsis," Ayah menjelaskan kepada perawat yang tampak bingung, "melambangkan pelepasan emosi yang diperlukan untuk memahami absurditas keberadaan." "Jenggot Merapi," tambah Ibu sambil mengagumi selimut bayi bermotif jamur cokelat saya, "terinspirasi dari pola awan panas di foto kalender tahun 1978 yang kita pajang di ruang tamu. Sangat... vintage." Perawat itu hanya mengangguk pelan, mungkin berpikir tentang pilihan karier lain.
+
+Rumah kami adalah kuil bagi Binacularisme dan surga bagi barang bekas. Dindingnya dicat warna alpukat busuk dan mustard basi. Furniturnya terdiri dari sofa kulit imitasi retak, meja kopi dari drum minyak yang dimodifikasi, dan rak-rak penuh dengan kaset-kaset lagu yang kualitas rekamannya membuat kucing berkelahi terdengar seperti simfoni Mozart. Di sudut ruang tamu, berdiri dengan megah sebuah artefak yang dianggap Ayah sebagai pusaka paling berharga: "Lampu Kesabaran Kosmik." Itu adalah lava lamp oranye pudar raksasa yang gelembung lilinnya bergerak dengan kelambatan yang menyiksa. "Lihat, Atar," kata Ayah suatu hari sambil menggendong saya di depannya, "amati aliran yang tak pasti namun gigih ini. Ini adalah metafora kehidupan. Dan kesabaran. Terutama kesabaran menunggu lilinnya panas." Saya waktu itu baru berumur enam bulan dan lebih tertarik pada pola ludah di baju Ayah.
+
+## Pendidikan Dasar Gaya Pong
+
+Masa balita saya dipenuhi dengan penerapan praktis filosofi Binacular melalui medium retro. Ayah menolak membelikan saya walker modern. Sebagai gantinya, dia memodifikasi sepasang sepatu roda disko ukuran dewasa dengan menambahkan palang kayu di belakangnya. "Ini mengajarkan keseimbangan dinamis dan konsekuensi gravitasi secara langsung," jelasnya saat saya berulang kali terjatuh dengan bunyi gedebuk yang memuaskan (bagi filosofinya, bukan bagi kepala saya).
+
+Waktu makan adalah petualangan tersendiri. Sereal jagung saya sering disajikan dalam mangkuk yang terbuat dari piringan hitam The Bee Gees yang sudah tidak bisa diputar lagi, permukaannya yang beralur memberikan "sensasi tekstur tak terduga," kata Ibu. Kami tidak punya televisi layar datar. Kami punya televisi tabung cembung raksasa merek Grundig yang membutuhkan waktu lima menit untuk menyala dan gambarnya sering bergoyang seperti jeli. Satu-satunya hiburan elektronik adalah konsol Atari Pong yang Ayah sambungkan ke Grundig. "Ini," katanya dengan bangga, "adalah puncak kesederhanaan interaktif. Dua dayung, satu bola. Representasi sempurna dualitas eksistensial. Dan tidak ada save point, mengajarkan penerimaan terhadap kefanaan." Saya lebih sering kalah melawan dinding daripada Ayah.
+
+Komunikasi di rumah kami juga unik. Ayah dan Ibu sering berbicara satu sama lain menggunakan sepasang walkie-talkie RadioShack berwarna krem yang antenanya sudah agak bengkok. "Roger itu, Gani Sayang, persediaan bubur gandum Binacular menipis, over," seru Ayah dari ruang kerja (bekas gudang yang penuh tumpukan majalah Aktuil). "Dimengerti, Pilo Ksatria Retro. Akan segera dieksekusi setelah episode Charlie's Angels ini selesai, over and out," jawab Ibu dari dapur, suaranya berkeresek. Mereka bersikeras saya juga harus belajar menggunakannya, meskipun kamar saya hanya berjarak sepuluh langkah dari ruang tamu. Seringkali, saya malah menangkap percakapan supir truk atau, pada suatu kesempatan yang aneh, siaran radio berbahasa entah apa yang terdengar seperti instruksi merakit lemari IKEA dengan nada panik.
+
+Tentu saja, ada Lampu Kesabaran Kosmik. Setiap kali saya merengek atau mengamuk – hal yang cukup sering terjadi mengingat diet piringan hitam dan pendidikan sepatu roda saya – Ayah akan membawa saya ke depan lampu itu. "Tenang, Nak," katanya dengan suara lembut, "fokus pada gelembung oranye yang naik turun. Rasakan ketenangan dalam ketidakpastian pergerakannya. Apakah dia akan naik? Apakah dia akan turun? Siapa yang tahu? Itulah keindahan ketidaktahuan yang disengaja." Anehnya, kadang-kadang itu berhasil. Mungkin karena hipnotis, mungkin karena saya akhirnya tertidur karena bosan. Lampu itu, dengan cahaya oranye hangatnya yang redup dan gelembung lilinnya yang lamban, menjadi semacam jangkar aneh di lautan kekacauan retro-filosofis masa kecil saya. Saya ingat pernah menempelkan stiker dinosaurus kecil di kakinya saat Ayah tidak melihat. Stiker itu bertahan di sana selama bertahun-tahun, saksi bisu pertumbuhan saya.
+
+## Sekolah Dasar Negeri 03 Utilitarianisme Praktis: Sebuah Studi Kasus Benturan Peradaban
+
+Memasuki usia sekolah adalah momen di mana alam semesta pribadi keluarga Filobaton-Retronita bertabrakan dengan realitas abad ke-21 yang membingungkan. Sekolah Dasar Negeri 03 Utilitarianisme Praktis, namanya saja sudah menyiratkan pendekatan yang sangat berbeda dengan Binacularisme. Kepala Sekolahnya, Ibu Ratna Logika, adalah seorang wanita yang percaya pada jadwal, efisiensi, dan formulir yang diisi dengan benar rangkap tiga.
+
+Hari pertama saya diantar Ayah menggunakan sepeda tandem Raleigh berwarna hijau lumut yang remnya berdecit seperti tikus terjepit. Saya memakai seragam standar, tetapi tas ransel saya adalah tas kamera Kodak tua yang baunya seperti debu dan penyesalan. Bekal makan siang saya, yang disiapkan Ibu dengan penuh cinta (dan interpretasi Binacular), terdiri dari roti gandum utuh dengan isian selai kacang dan acar mentimun ("kombinasi rasa yang menantang zona nyaman lidah," kata Ibu), disajikan dalam kotak makan siang The Six Million Dollar Man yang gambarnya sudah terkelupas.
+
+Guru kelas saya, Pak Waseso Pragmatika (kebetulan tetangga kami, yang sering terlihat mengintip dari balik tirai jendela rumahnya dengan ekspresi campuran antara ngeri dan geli), berusaha keras untuk memahami saya. Ketika dia bertanya apa cita-cita saya, saya menjawab dengan mengutip Binacular, "Menemukan kepuasan dalam ketidaksempurnaan rutinitas sehari-hari, Pak." Pak Waseso hanya bisa menghela napas dan menulis sesuatu di catatannya, mungkin "memerlukan observasi lebih lanjut" atau "periksa persediaan aspirin di laci."
+
+Interaksi dengan teman sebaya juga... menarik. Mereka pamer mainan robot terbaru atau konsol game portabel. Saya mencoba menjelaskan keindahan filosofis dari permainan Pong atau mengapa walkie-talkie lebih otentik daripada ponsel. Mereka biasanya hanya menatap saya dengan tatapan kosong sebelum kembali membahas kartun Jepang terbaru. Saya pernah mencoba bertukar bekal makan siang dengan seorang anak bernama Budi (nama yang menurut Ayah "kurang memiliki resonansi puitis"). Budi menawarkan nugget ayam berbentuk dinosaurus; saya menawarkan roti selai kacang acar saya. Setelah gigitan pertama, Budi membuat ekspresi wajah yang mirip dengan orang yang baru saja menjilat baterai. Pertukaran itu tidak pernah terjadi lagi.
+
+Di rumah, Ayah dan Ibu mencoba menerapkan Binacularisme pada pekerjaan rumah saya. Soal matematika tentang berapa banyak apel yang tersisa jika Budi punya lima dan memberikan dua kepada Ani dijawab Ayah dengan esai satu halaman tentang sifat kepemilikan, ilusi kelangkaan, dan bagaimana apel sebenarnya adalah metafora untuk peluang yang hilang. "Jawaban numerik itu terlalu membatasi, Nak," katanya. "Pikirkan implikasi filosofisnya!" Pak Waseso memberikan nilai C- dengan komentar "jawaban kreatif, tapi tidak menjawab soal."
+
+Kegagalan saya untuk "berintegrasi secara konvensional" (istilah Ibu Ratna Logika dalam surat peringatan pertama) menjadi sumber diskusi filosofis panjang di rumah. Ayah berteori bahwa ini adalah bentuk "ketidaknyamanan sosial yang disengaja" yang akan memperkuat karakter saya. Ibu lebih praktis, mencoba membuatkan saya kostum pahlawan super dari bahan gorden bekas bermotif bunga matahari raksasa untuk acara pentas seni sekolah. Nama pahlawannya: Kapten Retro. Lengkap dengan kacamata las sebagai topeng dan antena walkie-talkie diikat di kepala. Saya menolak memakainya, yang memicu diskusi Binacularisme lain tentang "penolakan sebagai bentuk penegasan diri yang belum matang."
+
+Lampu Kesabaran Kosmik tetap menjadi pusat perhatian. Semakin saya stres karena sekolah, semakin sering Ayah menyuruh saya duduk di depannya. Cahaya oranye pudar itu menjadi latar belakang banyak momen frustrasi masa kecil saya. Gelembung-gelembung lamban itu seolah mengejek ketidaksabaran saya dengan dunia luar yang normal dan membosankan. Stiker dinosaurus kecil di kakinya mulai mengelupas di bagian tepi.
+
+## Insiden Pameran Sains dan Ledakan Oranye
+
+Titik balik, atau mungkin lebih tepatnya titik ledak, terjadi saat Pameran Sains tahunan kelas empat. Setiap siswa diminta membawa proyek sains. Anak-anak lain membawa gunung berapi dari soda kue, model tata surya dari bola styrofoam, atau rangkaian listrik sederhana. Ayah, tentu saja, punya ide lain.
+
+"Kita akan menunjukkan keajaiban fisika termodinamika dan psikologi persepsi menggunakan artefak Binacular paling agung!" serunya dengan mata berbinar. Dia menunjuk ke Lampu Kesabaran Kosmik.
+
+"Ayah, itu cuma lampu lava," protes saya. "Semua orang punya itu di tahun 90-an."
+
+"Ah, tapi ini bukan sembarang lampu lava, Nak!" sahut Ayah. "Ini adalah instrumen meditasi, portal menuju ketenangan batin! Dan kita akan mendemonstrasikan bagaimana fluktuasi termal lilin cair di dalamnya mencerminkan pasang surut kesadaran manusia!"
+
+Proyek kami diberi judul bombastis: "Studi Korelasi Antara Viskositas Cairan Non-Newtonian dalam Medan Termal Gradien dengan Tingkat Stres Subjektif Pengamat". Intinya, Ayah ingin saya berdiri di samping lampu lava itu, sementara teman-teman sekelas saya diminta menilai tingkat stres mereka sebelum dan sesudah menatap gelembung oranye selama lima menit. Ayah bahkan menyiapkan kuesioner dengan skala Likert dari "Sangat Tegang Seperti Senar Biola Putus" hingga "Tenang Seperti Kucing Tidur di Atas Tumpukan Handuk Hangat".
+
+Hari-H pameran adalah kekacauan yang bisa ditebak. Membawa lampu lava raksasa itu ke sekolah dengan sepeda tandem saja sudah merupakan tontonan. Di gimnasium sekolah yang panas dan penuh sesak, Ayah dengan susah payah mencoba mencari stopkontak yang berfungsi di antara kabel-kabel proyek gunung berapi dan model DNA dari permen jeli.
+
+Akhirnya, Lampu Kesabaran Kosmik berhasil dinyalakan, memancarkan cahaya oranye lembutnya di sudut ruangan. Ayah memasang poster penjelasan tulisan tangan yang penuh dengan jargon Binacular dan diagram panah yang membingungkan. Saya berdiri di sampingnya, merasa seperti pajangan museum yang aneh.
+
+Awalnya berjalan... aneh, tapi relatif tenang. Beberapa guru dan orang tua murid singgah, membaca poster dengan dahi berkerut, menatap lampu sebentar, lalu buru-buru pindah ke stan magnet kulkas yang lebih mudah dipahami. Beberapa teman sekelas saya mencoba mengisi kuesioner, meskipun sebagian besar jawaban mereka tampaknya lebih dipengaruhi oleh keinginan untuk segera kembali bermain kejar-kejaran.
+
+Masalah dimulai ketika Budi, anak yang sama yang trauma dengan roti selai kacang acar saya, secara tidak sengaja menyenggol kabel lampu saat berlari menghindari kejaran Ani (yang rupanya masih kesal karena tidak pernah benar-benar mendapatkan dua apel dalam soal matematika itu). Lampu Kesabaran Kosmik berkedip sejenak.
+
+"Hati-hati!" seru Ayah, panik. Dia bergegas memperbaiki posisi kabel. Tapi entah karena guncangan, usia lampu yang sudah uzur, atau mungkin intervensi kosmik dari Poncokusumo Binacular sendiri yang merasa filosofinya disalahgunakan untuk pameran sains SD, sesuatu di dalam lampu itu mulai bereaksi aneh.
+
+Gelembung-gelembung oranye yang biasanya bergerak lamban kini mulai bergolak liar, naik turun dengan kecepatan panik. Warnanya tampak semakin pekat. Kaca lampu terasa lebih panas dari biasanya.
+
+"Lihat!" seru Ayah, tiba-tiba bersemangat lagi. "Peningkatan entropi yang drastis! Mungkin ini korelasi langsung dengan tingkat stres kolektif di ruangan ini! Luar biasa!"
+
+Saya tidak merasa ini luar biasa. Saya merasa ini mengkhawatirkan. Stiker dinosaurus di kaki lampu itu tampak seperti ikut bergetar.
+
+"Ayah, sepertinya lampunya mau..."
+
+Sebelum saya sempat menyelesaikan kalimat, terdengar bunyi POP keras, diikuti oleh suara kaca pecah dan semburan cairan lilin oranye panas ke segala arah.
+
+Kekacauan instan. Lilin panas mengenai poster proyek gunung berapi, membuatnya terbakar sedikit di bagian tepi. Beberapa tetes mendarat di model tata surya, memberi Saturnus cincin oranye tambahan yang tidak akurat secara astronomis. Yang terparah, sebagian besar lilin muncrat ke arah stan terdekat: stan Pak Waseso Pragmatika yang memamerkan koleksi perangko langka miliknya.
+
+Pak Waseso menjerit dengan nada yang tidak pernah saya dengar keluar dari seorang guru SD. Beberapa perangko Ratu Wilhelmina edisi terbatas kini terlapisi lapisan lilin oranye yang mengeras dengan cepat. Ibu Ratna Logika meniup peluitnya berulang kali. Anak-anak menangis. Ayah berdiri terpaku di tengah kekacauan, mulutnya ternganga, kacamata tebalnya sedikit miring.
+
+Di tengah keributan itu, saya melihat sesuatu yang aneh. Di dasar lampu yang pecah, di antara pecahan kaca dan sisa lilin, ada sepotong logam kecil yang terlepas. Itu bukan bagian dari mekanisme lampu. Itu tampak seperti... kunci kecil. Kunci laci model lama.
+
+## Epilog: Kunci Menuju Kewarasan (Relatif)
+
+Insiden Pameran Sains, yang kemudian dikenal sebagai "Letusan Oranye '98," menjadi legenda di SDN 03 Utilitarianisme Praktis. Pak Waseso akhirnya bisa memaafkan kami setelah Ayah mengganti rugi perangkonya dengan satu set lengkap kaset ceramah motivasi Binacular (yang ironisnya mungkin lebih menyakitkan). Lampu Kesabaran Kosmik, atau apa yang tersisa darinya, dibuang (atas desakan Ibu Ratna Logika dan ancaman tuntutan hukum dari Pak Waseso).
+
+Namun, kunci kecil yang saya temukan di reruntuhan lampu itu membawa perubahan tak terduga. Saat kami membersihkan kekacauan di rumah, saya iseng mencoba kunci itu pada sebuah laci di meja tulis tua peninggalan kakek buyut Poncokusumo (bukan Binacular, yang ini kerabat asli Ayah). Laci itu selalu terkunci, dan Ayah menganggapnya sebagai "simbol misteri keluarga yang tak perlu dipecahkan, cukup direnungkan."
+
+Kunci itu pas. Di dalam laci, kami tidak menemukan manuskrip filosofis rahasia atau harta karun retro. Kami menemukan setumpuk surat. Surat-surat itu ditulis oleh Poncokusumo Binacular asli. Ternyata, dia bukanlah seorang filsuf obskur. Dia adalah seorang penulis resep kue dan manisan yang sangat eksentrik di era kolonial. "Intisari Ketidaksempurnaan yang Membahagiakan" sebenarnya adalah buku kumpulan resep bolu kukus dan onde-onde dengan instruksi yang ditulis dalam gaya puitis berlebihan. "Menggaruk saat tidak gatal" ternyata adalah tips untuk menguji apakah adonan kue sudah kalis. "Menerima ketidaksempurnaan" merujuk pada saran untuk tetap menyajikan kue yang agak gosong atau bantat kepada tamu ("anggap saja sebagai variasi tekstur yang unik").
+
+Ayah terdiam selama tiga hari setelah penemuan itu. Ibu, di sisi lain, tampak lega. "Setidaknya sekarang kita tahu cara membuat onde-onde yang benar-benar bulat, Pilo," katanya sambil menepuk punggung Ayah.
+
+Hidup kami tidak langsung normal setelah itu. Kami masih tinggal di rumah berwarna alpukat busuk, masih mendengarkan musik dari kaset, dan Ayah kadang-kadang masih mengutip "Binacular" (sekarang dengan nada sedikit ironis) saat memberikan nasihat hidup yang meragukan. Tapi intensitasnya berkurang. Sedikit demi sedikit, barang-barang dari abad ke-21 mulai menyusup masuk. Kami akhirnya membeli televisi layar datar (meskipun Ayah bersikeras meletakkannya di atas Grundig tua sebagai "penghormatan historis"). Saya diizinkan memiliki ponsel (model lama, tapi tetap ponsel).
+
+Melihat ke belakang, masa kecil saya memang absurd. Dipenuhi logika terpelintir, barang-barang aneh, dan filosofi yang ternyata resep kue. Tapi, entah bagaimana, di tengah semua kekacauan oranye pudar itu, ada semacam... kehangatan. Mungkin itu hanya efek sisa dari Lampu Kesabaran Kosmik, atau mungkin, seperti yang pernah ditulis Binacular dalam resep bolu pandannya, "sedikit kekacauan dalam adonan justru bisa menghasilkan tekstur yang paling menarik." Saya tidak yakin mana yang benar, tapi setidaknya saya punya cerita yang bagus untuk diceritakan. Atau untuk dihindari saat ditanya bagaimana rasanya tumbuh besar.
+
+---
+
+**Illustration:** "A chaotic school science fair scene. In the center, a giant, shattered orange lava lamp is spewing hot orange wax everywhere. Wax splatters onto a nearby volcano model, a solar system model, and tragically, onto a display of rare stamps guarded by a horrified, bespectacled teacher (Pak Waseso). A young boy (Atar) looks on with weary resignation, while his eccentric father (Pilo), wearing thick glasses and retro clothes, stares at the mess with a shocked yet slightly intrigued expression, perhaps seeing philosophical meaning in the explosion. Another teacher (Ibu Ratna Logika) blows a whistle frantically amidst crying children and general mayhem. The style should be humorous, slightly exaggerated, and capture the absurdity of the moment, with a vintage color palette (avocado green, mustard yellow, faded orange)."

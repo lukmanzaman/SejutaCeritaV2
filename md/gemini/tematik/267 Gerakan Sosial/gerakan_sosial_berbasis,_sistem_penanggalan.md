@@ -1,0 +1,83 @@
+# Hikayat Jam Bunga di Kota Kembang Kertas
+
+Di Kota Kembang Kertas, sebuah pemukiman yang namanya lebih puitis daripada kondisi jalannya yang kerap berlubang diselingi tambalan aspal berbentuk seperti pulau-pulau tak dikenal, waktu tidak berjalan linear seperti rel kereta api. Waktu di sini lebih mirip jalinan benang kusut di tangan seorang nenek pikun, terutama sejak lahirnya Paguyuban Kalender Kembang Semalam. Gerakan sosial ini, yang berpusat pada sistem penanggalan unik berdasarkan siklus mekar Kembang Semalam (Flor nocturna dormiens var. kertasiana), sebuah spesies endemik yang hanya sudi tumbuh di bawah bayangan pohon randu alas di alun-alun kota, telah mengubah cara pandang penduduk terhadap konsep "besok" dan "lusa", menggantinya dengan "saat kelopak ketiga mulai menguap" atau "ketika putik sari mencapai kemiringan 47 derajat".
+
+## ## Kelahiran Sebuah Era (atau Sekadar Jadwal Baru yang Merepotkan)
+
+Semua bermula dari Bapak Ngadimin Alon-Alon, seorang pensiunan ahli botani yang menghabiskan masa tuanya mengamati hal-hal yang oleh orang kebanyakan dianggap tidak penting, seperti pola terbang laron setelah hujan gerimis pertama di bulan Sura atau kecepatan lumut tumbuh di sisi utara tembok kelurahan. Suatu malam, ditemani secangkir kopi jahe yang sudah dingin dan sebungkus keripik singkong rasa original tanpa MSG (beliau sangat anti-MSG, menganggapnya konspirasi global untuk menumpulkan indera perasa terhadap keajaiban alam), Bapak Ngadimin memperhatikan Kembang Semalam di alun-alun.
+
+Bunga ini aneh. Mekarnya hanya di malam hari, dengan pola yang tampak acak bagi mata awam. Namun, Bapak Ngadimin, dengan ketelitian seorang kolektor prangko langka, mulai mencatat. Kelopak pertama membuka pukul 21:17, kelopak kedua menyusul 43 menit kemudian, kelopak ketiga perlu waktu 1 jam 2 menit persis sebelum merekah sempurna, dan seterusnya. Pola ini, meski tidak sama setiap malam, memiliki ritme internal yang menurut Bapak Ngadimin, jauh lebih 'organik' dan 'selaras dengan denyut kosmos' (meskipun kosmos yang dimaksud sepertinya tidak lebih jauh dari batas kecamatan) daripada kalender Gregorian yang kaku dan 'dipaksakan oleh penjajah waktu'.
+
+Dari catatan-catatan inilah lahir Kalender Kembang Semalam. Satu hari tidak lagi 24 jam, melainkan satu siklus penuh mekarnya Kembang Semalam hingga layu kembali menjelang fajar. Panjangnya bervariasi, bisa 22 jam 15 menit, bisa juga 25 jam 48 menit, tergantung mood sang bunga, atau mungkin kadar kelembaban udara, atau siapa tahu, posisi relatif bulan terhadap pedagang cilok terakhir yang mangkal di alun-alun.
+
+Minggu terdiri dari tujuh 'fase mekar', bukan tujuh hari. Nama-namanya pun disesuaikan: Senyap Kuncup, Selasa Tunas Muda, Rabu Rekah Perlahan, Kamis Kelopak Inti, Jumat Wangi Penuh, Sabtu Transisi Layu, dan Minggu Gugur Tenang. Bulan, atau 'Rangkaian Mekar', dihitung berdasarkan siklus bulan baru hingga bulan baru berikutnya, namun dengan koreksi berdasarkan jumlah total kelopak yang berhasil mekar sempurna dalam periode tersebut. Ini menciptakan kerumitan administratif yang membuat petugas kelurahan pusing tujuh keliling, terutama saat harus mencocokkan jadwal Posyandu.
+
+Bapak Ngadimin, dengan semangat membara layaknya pemuda yang baru menemukan filter Instagram favorit, mendirikan Paguyuban Kalender Kembang Semalam. Anggotanya awalnya hanya beberapa pensiunan lain yang bosan main catur dan Ibu Ratmi Rapih, seorang ibu rumah tangga yang terkenal karena kerapian lipatan bajunya yang presisi hingga tingkat mikrometer. Ibu Ratmi melihat potensi keteraturan dalam ketidakteraturan kalender ini, sebuah paradoks yang entah bagaimana menarik baginya. Beliau kemudian didapuk menjadi Sekretaris Jenderal Paguyuban, bertanggung jawab atas penjadwalan segala acara berdasarkan Kalender Kembang Semalam, sebuah tugas yang membutuhkan kesabaran setingkat biksu Shaolin dan kemampuan multitasking sekelas gurita bermain rubik.
+
+Di sudut lain kota, Mas Joko Nyengir, pemilik Warung Kopi "Seduh Selow", hanya bisa mengamati fenomena ini dengan senyum khasnya yang lebar tapi penuh keraguan. "Jadi, rapat RT nanti malam mulainya 'setelah kelopak keempat berwarna lembayung pucat'? Itu jam berapa persisnya?" tanyanya pada salah satu anggota Paguyuban yang sedang memesan kopi tubruk. "Ya ditunggu saja, Mas. Yang penting niatnya," jawab anggota itu dengan khidmat, seolah membahas wahyu ilahi, bukan jadwal rapat membahas iuran sampah. Mas Joko hanya bisa menggeleng, menambahkan sedikit gula ke kopinya, berharap kemanisan itu bisa sedikit mengimbangi absurditas yang sedang mekar di kotanya.
+
+## ## Ritual dan Ketidakpastian Harian
+
+Kehidupan di Kota Kembang Kertas mulai beradaptasi, atau lebih tepatnya, dipaksa beradaptasi. Jadwal sekolah mencoba mengikuti Kalender Kembang Semalam, menghasilkan situasi di mana ujian matematika kadang dimulai pukul 2 dini hari (bertepatan dengan Fase Kelopak Inti Paling Semarak) dan pelajaran olahraga dijadwalkan saat Fase Gugur Tenang (yang bisa jatuh kapan saja antara jam 10 pagi hingga 3 sore). Anak-anak sekolah terlihat lebih sering mengantuk, namun orang tua mereka, terutama yang tergabung dalam Paguyuban, meyakinkan bahwa ini adalah proses "sinkronisasi alami".
+
+Ibu Ratmi Rapih menjadi figur sentral dalam operasionalisasi kalender ini. Dengan bersenjatakan buku catatan tebal, stopwatch antik warisan kakeknya, dan teropong kecil untuk mengamati Kembang Semalam dari jendela kantor Paguyuban (sebuah ruangan kecil di belakang balai desa yang dipinjamkan dengan setengah hati oleh Pak Lurah Bingung), beliau mengeluarkan "Maklumat Waktu Harian". Maklumat ini, ditulis tangan dengan rapi di atas kertas daur ulang berwarna krem dan ditempel di papan pengumuman alun-alun setiap 'Subuh Kembang' (waktu ketika kelopak terakhir layu), berisi prediksi jadwal mekar untuk siklus berikutnya dan konversi kasar ke jam Gregorian untuk 'kemudahan kaum awam'. Tentu saja, prediksi ini sering meleset, karena Kembang Semalam terkenal moody.
+
+Salah satu ritual penting Paguyuban adalah "Siraman Embun Fajar". Setiap anggota diwajibkan mengumpulkan embun pagi dari tujuh jenis daun berbeda (jenis daunnya ditentukan oleh fase mekar malam sebelumnya) dan menyiramkannya secara seremonial ke akar Kembang Semalam tepat saat matahari terbit menurut jam Gregorian – sebuah ironi yang tampaknya luput dari perhatian Bapak Ngadimin. Ritual ini dipercaya dapat 'menjaga kestabilan emosi' sang Bunga, sehingga siklus mekarnya tidak terlalu liar. Pernah suatu ketika, karena embun yang terkumpul kurang dari tujuh jenis (daun ketapang sedang susah dicari), Kembang Semalam 'ngambek' dan hanya mekar tiga kelopak selama seminggu, menyebabkan kekacauan jadwal total dan kepanikan ringan di kalangan anggota Paguyuban. Mereka menyalahkan insiden itu pada 'interferensi energi negatif dari sinyal Wi-Fi gratis alun-alun'.
+
+Mas Joko Nyengir pernah iseng bertanya pada Bapak Ngadimin, "Pak, kalau misalnya, amit-amit, Kembang Semalam itu keinjek sapi atau dimakan ulat bulu gitu, gimana nasib kalender kita?"
+
+Bapak Ngadimin memandangnya dengan tatapan serius, menyesap teh tawar hangatnya perlahan. "Mas Joko, Kembang Semalam itu bukan sekadar tanaman. Ia adalah manifestasi keteraturan tersembunyi alam semesta. Ia dijaga oleh energi kosmik..." Beliau berhenti sejenak, lalu menambahkan dengan nada sedikit lebih rendah, "...dan Pak Bejo, penjaga malam alun-alun, yang sudah saya sogok pakai singkong goreng setiap malam." Detail terakhir ini, yang seharusnya menjadi titik lemah argumennya, justru diucapkan dengan keyakinan penuh, seolah keberadaan Pak Bejo adalah bagian tak terpisahkan dari tatanan kosmik tersebut. Detail kecil tentang Pak Bejo ini tampak sepele, hanya pengaman praktis, namun entah mengapa terasa menyimpan potensi lain.
+
+Kehidupan sosial pun berubah. Undangan pernikahan kini mencantumkan waktu seperti "Akad Nikah akan dilaksanakan pada Fase Jumat Wangi Penuh, diperkirakan setelah kelopak kelima membuka sempurna, atau sekitar pukul 23:00 WIB, mana saja yang tercapai lebih dulu." Arisan ibu-ibu dijadwalkan pada "Setiap Rabu Rekah Perlahan Ketiga dalam Satu Rangkaian Mekar". Hal ini menyebabkan banyak kesalahpahaman dan tamu yang datang terlambat (atau terlalu cepat), tetapi anggota Paguyuban menganggapnya sebagai latihan kelenturan mental.
+
+## ## Persaingan Temporal dan Konspirasi Kelopak Layu
+
+Tentu saja, tidak semua orang sepakat dengan Kalender Kembang Semalam. Sebuah faksi sempalan muncul, dipimpin oleh Mbah Karso Ngantuk, seorang pensiunan masinis kereta api yang merasa jadwal Kembang Semalam terlalu tidak bisa diandalkan untuk hal sepenting minum kopi pagi. Mbah Karso mengusulkan sistem penanggalan alternatif: Kalender Dengkur Kucing.
+
+"Kucing itu konsisten!" seru Mbah Karso dalam sebuah rapat tandingan yang diadakan di bawah pohon beringin, hanya dihadiri lima orang dan seekor kucing kampung belang tiga yang tampak tidak peduli. "Mereka tidur, bangun, makan, tidur lagi. Pola ini jauh lebih stabil daripada bunga rewel itu!"
+
+Kalender Dengkur Kucing membagi hari berdasarkan siklus tidur siang kucing peliharaan Mbah Karso, si Belang. Satu 'Hari Kucing' dimulai saat Belang bangun dari tidur siangnya yang pertama, dan berakhir saat ia bangun dari tidur siang terakhir sebelum malam. Hari liburnya adalah 'Hari Belang Malas Total', yaitu ketika si kucing memutuskan tidur sepanjang hari. Sistem ini, meskipun terdengar lebih absurd, anehnya memiliki pendukung, terutama dari kalangan yang merasa jadwal Kembang Semalam terlalu menguras energi.
+
+Persaingan antara Paguyuban Kalender Kembang Semalam dan Kelompok Kalender Dengkur Kucing memanas. Mereka saling sindir melalui pamflet-pamflet yang ditempel bersebelahan di tiang listrik. Paguyuban menuduh Kalender Dengkur Kucing sebagai "tidak ilmiah dan terlalu bergantung pada mood seekor hewan berbulu", sementara Kelompok Kucing membalas dengan menyebut Kalender Kembang Semalam sebagai "elitis dan mengabaikan kebutuhan istirahat siang yang hakiki".
+
+Di tengah persaingan ini, sebuah insiden terjadi. Suatu pagi, beberapa kelopak Kembang Semalam ditemukan layu sebelum waktunya, tampak seperti dipotong paksa. Kecurigaan langsung tertuju pada Kelompok Kucing. Bapak Ngadimin murka. "Ini sabotase! Mereka iri dengan keanggunan dan presisi kosmik kalender kita!"
+
+Ibu Ratmi Rapih segera membentuk tim investigasi internal Paguyuban, yang terdiri dari dirinya sendiri, seorang remaja anggota karang taruna yang kebetulan lewat, dan seekor capung yang hinggap di topinya. Mereka memeriksa TKP (Tempat Kejadian Perbungaan) dengan saksama. Ditemukan jejak kaki kecil di dekat akar bunga dan sisa-sisa remah singkong goreng.
+
+"Aha!" seru Ibu Ratmi. "Jejak kaki ini bukan jejak kaki manusia dewasa! Dan singkong goreng ini... persis seperti yang biasa dibawa Pak Bejo!"
+
+Namun, menyalahkan Pak Bejo terasa tidak mungkin. Pak Bejo adalah penjaga setia Kembang Semalam (dan penerima rutin singkong goreng dari Bapak Ngadimin). Fokus kembali pada Kelompok Kucing. Mbah Karso Ngantuk tentu saja menyangkal keras. "Fitnah! Kami mungkin punya kalender aneh, tapi kami bukan perusak tanaman!"
+
+Situasi di Kota Kembang Kertas menjadi tegang. Orang-orang mulai berbisik-bisik tentang 'Perang Kalender'. Mas Joko Nyengir hanya bisa menuang lebih banyak kopi, warungnya menjadi tempat netral di mana pendukung kedua kubu bisa mengeluh tentang ketidakpastian waktu sambil menyeruput minuman hangat.
+
+## ## Hari Penyerbukan Agung dan Resolusi Tak Terduga
+
+Di tengah ketegangan, sebuah peristiwa penting dalam Kalender Kembang Semalam mendekat: Hari Penyerbukan Agung. Menurut Bapak Ngadimin, ini adalah momen krusial ketika Kembang Semalam mencapai puncak kesuburannya, dan energi kosmik akan melimpah ruah di alun-alun. Paguyuban merencanakan perayaan besar, lengkap dengan tarian kelopak (diperagakan oleh ibu-ibu PKK), pembacaan puisi tentang putik sari, dan pembagian es dawet gratis sebagai simbol kesuburan. Hari ini diprediksi jatuh pada Fase Sabtu Transisi Layu berikutnya, yang waktunya masih belum pasti.
+
+Namun, ada masalah. Penyerbukan Kembang Semalam membutuhkan bantuan serangga penyerbuk spesifik, yaitu Kupu-Kupu Senja Berbintik Tujuh (Papilio crepusculum septempunctata), yang populasinya belakangan ini menurun drastis di Kota Kembang Kertas. Bapak Ngadimin cemas. Tanpa penyerbukan, siklus kalender bisa terganggu permanen.
+
+Tim investigasi Ibu Ratmi, setelah menemui jalan buntu dalam kasus kelopak layu, secara tidak sengaja menemukan petunjuk baru saat mewawancarai Pak Bejo. Pak Bejo, sambil mengunyah singkong goreng (kali ini pemberian Ibu Ratmi sebagai bagian dari 'interogasi ramah'), bercerita bahwa beberapa malam sebelumnya, ia melihat sekelompok anak kecil bermain di dekat Kembang Semalam pada jam-jam aneh. Mereka membawa gunting kertas dan mengejar sesuatu.
+
+"Ngejar apa, Pak Bejo?" tanya Ibu Ratmi penasaran.
+
+"Kurang jelas, Bu. Gelap. Tapi kayaknya ngejar... kupu-kupu?" jawab Pak Bejo ragu. "Terus paginya, saya nemu beberapa kelopak bunga rusak. Saya kira dimakan ulat, jadi ya saya buang saja sisanya biar rapi. Terus anak-anak itu ninggalin remah-remah singkong saya."
+
+Ternyata, pelaku perusakan kelopak bukanlah Kelompok Kucing, melainkan sekelompok anak SD yang sedang mengerjakan tugas prakarya: membuat kolase dari kelopak bunga dan menangkap Kupu-Kupu Senja Berbintik Tujuh untuk diawetkan. Mereka tidak tahu bahwa tindakan iseng mereka hampir menyebabkan krisis temporal di kota mereka. Remah singkong Pak Bejo tertinggal karena mereka sempat mencicipi bekal sang penjaga malam. Misteri terpecahkan dengan cara yang paling biasa dan antiklimaks.
+
+Kabar ini sampai ke telinga Mbah Karso Ngantuk. Alih-alih merasa menang, Mbah Karso justru merasa kasihan pada Bapak Ngadimin. Ia mendatangi kantor Paguyuban, membawa serta si Belang yang sedang tertidur pulas di gendongannya.
+
+"Pak Ngadimin," kata Mbah Karso. "Soal kalender kita boleh beda, tapi soal nasib kota ini, kita sama. Saya dengar Kembang Semalam butuh Kupu-Kupu Senja?"
+
+Bapak Ngadimin mengangguk lesu.
+
+"Kebetulan," lanjut Mbah Karso, "Si Belang ini kemarin menangkap satu. Masih hidup, cuma agak lemas karena kaget. Mungkin bisa membantu?" Mbah Karso mengeluarkan sebuah toples kecil berisi Kupu-Kupu Senja Berbintik Tujuh yang tampak sedikit pusing.
+
+Pada malam Hari Penyerbukan Agung, yang jatuh tepat saat adzan Isya berkumandang menurut jam Gregorian (sebuah kebetulan yang membuat kedua kubu sedikit canggung), suasana alun-alun meriah. Kupu-kupu sumbangan Mbah Karso dilepaskan oleh Bapak Ngadimin dengan upacara khidmat. Ajaibnya, kupu-kupu itu langsung terbang menuju Kembang Semalam dan melakukan tugasnya. Energi kosmik mungkin tidak terasa melimpah ruah, tapi es dawet gratis tetap dibagikan, dan semua orang tampak senang.
+
+Sejak malam itu, persaingan antara dua kalender mereda. Pak Lurah Bingung, merasa ini momen yang tepat, mengeluarkan Surat Keputusan Lurah yang menetapkan bahwa Kota Kembang Kertas secara resmi mengakui kedua kalender. Jadwal kegiatan pemerintahan akan menggunakan Kalender Kembang Semalam pada hari ganjil (menurut penanggalan Gregorian) dan Kalender Dengkur Kucing pada hari genap. Untuk hari Minggu, digunakan sistem 'mana yang bangun duluan antara Kembang Semalam dan Kucing Belang'. Keputusan ini tidak menyelesaikan masalah penjadwalan, malah membuatnya semakin rumit, tapi setidaknya semua pihak merasa diakomodir.
+
+Kota Kembang Kertas terus berjalan dengan ritme waktunya yang unik. Bapak Ngadimin masih setia mencatat pola mekar Kembang Semalam, Ibu Ratmi masih berjibaku dengan jadwal yang cair, Mbah Karso masih mengamati siklus tidur si Belang, dan Mas Joko Nyengir masih tersenyum lebar sambil menyeduh kopi, menyaksikan absurditas yang mekar dan mendengkur di kotanya. Waktu mungkin relatif, tapi kopi hangat dan singkong goreng Pak Bejo adalah konstanta yang bisa diandalkan.
+
+---
+
+**Illustration:** "A whimsical night scene in an Indonesian town square (Alun-Alun Kota Kembang Kertas). In the center, a large, fantastical 'Kembang Semalam' flower with intricately patterned petals is in mid-bloom under moonlight. Around it, several eccentric elderly Indonesian figures are consulting oversized, confusing calendars. One figure (Bapak Ngadimin) uses a magnifying glass on a flower petal. Another (Ibu Ratmi) consults a stopwatch and points dramatically at the flower. In the background, a fat tabby cat (Belang) sleeps soundly on a bench next to another old man (Mbah Karso). A small signpost nearby has arrows pointing in multiple directions, labeled with absurd day names like 'Rabu Rekah Perlahan' and 'Sabtu Transisi Layu'. The overall mood is humorous, slightly chaotic, yet oddly peaceful."

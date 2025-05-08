@@ -1,0 +1,51 @@
+# Revolusi Baling-Baling di Hari Selasa yang Lembab
+
+Selasa itu dimulai seperti Selasa lainnya di Kota Berputar Indah: lembab, sedikit lengket, dan dengan tingkat kekesalan umum yang hanya bisa dicapai oleh kombinasi macet pagi dan prospek lima hari kerja lagi sebelum akhir pekan yang kemungkinan besar juga akan lembab. Saya sedang mencoba memutuskan apakah kopi pagi saya lebih terasa seperti air cucian kaos kaki atau hanya sekadar dingin ketika dunia memutuskan untuk, yah, sedikit berputar lebih literal dari biasanya.
+
+Peristiwa itu, yang kemudian oleh para akademisi (yang entah bagaimana berhasil mempertahankan jurnal mereka tetap terbit meskipun kini berbentuk kipas angin meja model retro) disebut sebagai "Osilasi Ontologis Massal" atau, lebih populer di kalangan dengungan jalanan, "Angin Puyuh Apokaliptik Ringan", terjadi tanpa banyak pengumuman. Tidak ada ledakan dramatis, tidak ada kilatan cahaya membutakan. Hanya suara mendengung kolektif yang semakin keras, seperti jutaan nyamuk raksasa memutuskan untuk melakukan konser amal serentak.
+
+Saya ingat melihat Pak Broto, tetangga sebelah yang hobi utamanya adalah memarkir mobilnya separuh di halaman saya, tiba-tiba mulai bergetar hebat di tengah trotoar. Bukan getaran marah karena saya memintanya menggeser mobil lagi, tapi getaran mekanis. Dalam hitungan detik, sosok tambunnya melipat ke dalam dirinya sendiri dengan serangkaian bunyi 'klik' dan 'klak' yang memuaskan, sebelum akhirnya mengembang menjadi sebuah kipas angin berdiri berwarna krem pudar, lengkap dengan tiga bilah plastik yang sedikit menguning di ujungnya. Baling-balingnya mulai berputar pelan, mengembuskan angin sepoi-sepoi beraroma samar minyak tanah dan kekecewaan.
+
+Kucing liar belang tiga yang biasa nongkrong di atas tong sampah di ujung jalan juga tak luput. Ia melolong sebentar—suara yang anehnya mirip sekring putus—sebelum berubah menjadi kipas angin gantung kecil yang mungil, dengan rantai tarikan yang menjuntai seperti ekor logam. Burung-burung pipit di kabel listrik menjadi serangkaian kipas angin mini bertenaga baterai yang berdengung riang. Bahkan lalat yang sejak tadi mengganggu acara minum kopi saya tiba-tiba menjadi kipas angin USB mungil, jatuh ke meja dengan bunyi 'plink' yang menyedihkan sebelum mulai berputar tak berdaya.
+
+Panik? Mungkin sedikit. Tapi jujur saja, kekhawatiran utama saya saat itu adalah kopi saya yang sekarang jadi lebih cepat dingin berkat embusan angin konstan dari arah Pak Broto-Kipas. Prioritas, Anda tahu.
+
+## Adaptasi Berdengung dan Birokrasi Berputar
+
+Dalam beberapa hari, dunia baru ini mulai menemukan ritme anehnya. Kota Berputar Indah, secara ironis, kini benar-benar dipenuhi benda-benda berputar. Komunikasi adalah tantangan awal. Sulit berdebat soal batas tanah dengan seseorang yang hanya bisa merespons dengan tiga tingkat kecepatan dengungan dan osilasi 90 derajat. Namun, entah bagaimana, kami berhasil. Bahasa dengungan berkembang, dengan nada tinggi untuk setuju, nada rendah bergetar untuk tidak setuju, dan osilasi cepat berarti "Minggir, kabel saya hampir terinjak!".
+
+Tentu saja, birokrasi segera menyusul. Kantor Urusan Kecepatan Angin (KUKA) didirikan dalam seminggu, dikelola oleh kipas-kipas angin model kantor berwarna abu-abu yang tampaknya paling cocok untuk tugas-tugas administratif. Formulir harus diisi (dengan bantuan alat tulis yang dioperasikan oleh kipas angin meja yang dimodifikasi secara khusus) untuk segalanya: izin berosilasi di tempat umum, pendaftaran nomor seri baling-baling, dan tentu saja, pajak watt tahunan. Saya pernah menghabiskan tiga jam mengantre di KUKA hanya untuk mendapatkan stempel persetujuan agar bisa memindahkan diri saya—sebuah kipas angin dinding model agak kuno—dari ruang tamu ke dapur. Prosesnya melibatkan banyak dengungan birokratis dan pemeriksaan ketat pada steker tiga cabang saya.
+
+Muncul pula tokoh-tokoh aneh. Profesor Dengung Suprapto, yang sebelum Osilasi adalah seorang penjual ensiklopedia pintu-ke-pintu yang kurang sukses, kini memproklamirkan diri sebagai ahli "Kipasologi Terapan". Dia sering terlihat di alun-alun kota (sekarang disebut Lapangan Osilasi Sentral), memberikan ceramah dengan pengeras suara yang ditenagai oleh dinamo yang diputar oleh kipas angin lantai berkecepatan tinggi. Teorinya berkisar dari konspirasi melibatkan produsen pelumas hingga klaim bahwa kita semua sebenarnya sedang dalam simulasi yang dijalankan oleh sebuah thermostat raksasa yang bosan. Tak ada yang terlalu memperhatikannya, tapi dengungannya cukup menghibur.
+
+Di tengah kekacauan adaptif ini, saya menemukan sebuah benda aneh di laci meja tua saya, peninggalan penghuni rumah sebelumnya yang sepertinya punya selera humor yang buruk atau ketertarikan pada teknologi usang. Benda itu adalah sebuah remote control besar dan kikuk bertuliskan "Pengendali Osilasi Universal Mark IV - Edisi Kolektor (Mungkin Berfungsi)". Bentuknya seperti batu bata plastik dengan terlalu banyak tombol berlabel samar seperti "Angin Laut Buatan", "Mode Badai Gurun (Jangan Digunakan di Dalam Ruangan)", dan favorit saya, "Puteran Tak Terduga". Saya menganggapnya sampah elektronik dan hampir membuangnya, tapi karena tong sampah sekarang adalah kipas angin gantung kecil yang rewel, saya menaruhnya kembali di laci. Sebuah detail kecil yang terlupakan.
+
+## Konflik Internal dan Misteri Angin Puyuh 3000
+
+Ketegangan mulai muncul di antara populasi kipas. Kipas angin berdiri memandang rendah kipas angin meja. Kipas angin gantung merasa superior karena posisi mereka yang tinggi. Dan semua orang membenci kipas angin USB karena dianggap berisik dan tidak efisien. Ada perdebatan sengit (diekspresikan melalui kontes dengungan paling keras dan osilasi paling agresif) tentang merek mana yang paling unggul. Anehnya, banyak dari kami yang berubah menjadi model dari satu merek tertentu: Angin Puyuh 3000. Pamfletnya bahkan mulai muncul secara misterius, terselip di bawah pintu atau tertiup angin ke jendela, mengiklankan fitur "Revolusi Pendinginan Total" dan "Transformasi Udara Terbaik".
+
+Saya mulai curiga. Sebelum Osilasi, saya ingat melihat beberapa sales berpakaian aneh membagikan pamflet Angin Puyuh 3000 ini dengan senyum yang terlalu lebar. Mereka menawarkannya sebagai "solusi untuk semua masalah panas Anda, secara permanen". Saat itu saya menolaknya, lebih tertarik pada diskon sosis di supermarket seberang. Tapi sekarang...
+
+Kecurigaan saya memuncak ketika fluktuasi listrik mulai terjadi lagi, mirip seperti sesaat sebelum Osilasi. Lampu-lampu berkedip, dengungan kolektif kota menjadi tidak stabil. Beberapa kipas mulai berputar tak menentu. Profesor Dengung Suprapto mengklaim ini adalah fase kedua dari rencana thermostat raksasa, tapi saya punya firasat lain.
+
+Saat itulah saya teringat pada remote control usang di laci. Pengendali Osilasi Universal Mark IV. Mungkinkah? Dalam keputusasaan yang didorong oleh suara dengungan panik yang semakin keras di luar, saya mengambil remote itu. Debu menempel di permukaannya. Tombol-tombolnya terasa longgar. Dengan keraguan besar, saya mengarahkannya ke jendela, ke arah Pak Broto-Kipas yang sedang berputar panik, dan menekan tombol bertuliskan "Normalisasi Aliran Udara".
+
+Tidak terjadi apa-apa. Tentu saja. Itu kan cuma remote tua aneh. Saya merasa bodoh.
+
+Lalu, saya melihat tombol lain, tersembunyi di bagian bawah, hampir tidak terlihat. Labelnya sudah pudar, tapi sepertinya bertuliskan: "Pengaturan Pabrik Global". Itu terdengar penting, atau setidaknya sangat berlebihan. Apa ruginya? Saya menekannya.
+
+## Kembali ke Kelembaban yang Akrab
+
+Untuk sesaat, dunia menjadi sunyi senyap. Semua dengungan berhenti. Semua putaran terhenti. Keheningan itu begitu absolut sehingga terasa memekakkan telinga. Saya sendiri, sebagai kipas angin dinding, merasa bilah-bilah saya berhenti bergerak.
+
+Lalu, perlahan, suara baru mulai terdengar. Bukan dengungan, tapi gumaman. Keluhan. Orang-orang mengerang, meregangkan anggota tubuh yang sudah lama tidak mereka rasakan. Di luar jendela, Pak Broto kembali menjadi Pak Broto, berdiri di trotoar dengan ekspresi bingung, memegangi kepalanya. Kucing liar itu mengeong kaget di atas tong sampah. Lalat berdengung (kali ini secara biologis) di dekat cangkir kopi saya.
+
+Peristiwa Osilasi Ontologis Massal telah berakhir secepat dimulainya. Tidak ada penjelasan. Remote control di tangan saya terasa hangat, lalu dingin kembali, tampak sama tidak bergunanya seperti sebelumnya. Pamflet Angin Puyuh 3000 yang berserakan di jalanan kini tampak seperti sampah biasa. Apakah remote itu yang melakukannya? Apakah itu semua hanya kebetulan yang luar biasa? Atau mungkin ingatan saya tentang menekan tombol itu hanyalah khayalan yang disebabkan oleh fluktuasi listrik terakhir? Saya tidak yakin, dan sejujurnya, saya tidak terlalu peduli.
+
+Profesor Dengung Suprapto, yang kembali menjadi penjual ensiklopedia, mencoba menjelaskan kejadian itu sebagai "halusinasi massa akibat gas rawa", tapi tidak ada yang mendengarkan. Orang-orang terlalu sibuk mengeluh tentang betapa kaku leher mereka atau betapa anehnya merasakan rambut lagi.
+
+Selasa sore itu terasa sangat mirip dengan Selasa pagi. Lembab, sedikit lengket. Saya melihat kopi saya. Masih dingin. Sambil menghela napas, saya mendengar suara familiar dari luar. Pak Broto sedang memarkir mobilnya lagi, separuh di halaman saya. Beberapa hal, tampaknya, tidak pernah berubah, entah Anda manusia atau kipas angin. Dan sejujurnya, setelah beberapa hari menjadi benda mati yang berputar, sedikit kelembaban dan tetangga yang menyebalkan terasa... normal. Hampir melegakan. Meskipun, saya bersumpah, kadang-kadang saya masih bisa mendengar dengungan samar di telinga saya ketika angin bertiup kencang. Atau mungkin itu hanya tinitus. Siapa yang tahu?
+
+---
+
+**Illustration:** "A chaotic city street where humans, animals (cats, dogs, birds), and even insects are depicted mid-transformation into various models of electric fans (standing fans, desk fans, ceiling fans, USB fans). Some fans are already fully formed and spinning awkwardly, while others are still halfway, showing a bizarre mix of organic limbs and mechanical parts. The overall tone should be absurdly comedic and slightly surreal, set against a backdrop of mundane city buildings. Style: whimsical, slightly cartoonish, reminiscent of humorous science fiction illustrations."

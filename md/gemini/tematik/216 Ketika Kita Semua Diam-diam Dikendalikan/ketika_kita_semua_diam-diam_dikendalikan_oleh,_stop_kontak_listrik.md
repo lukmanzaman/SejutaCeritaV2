@@ -1,0 +1,69 @@
+# Tarian Arus Searah di Kelurahan Colok Sentosa
+
+Pak Bejo, seorang pensiunan teknisi listrik yang kini mendedikasikan hidupnya pada seni pengamatan awan kompetitif, mulai curiga bahwa ada sesuatu yang tidak beres di Kelurahan Colok Sentosa. Bukan masalah got mampet atau iuran RT yang telat dibayar, melainkan sesuatu yang lebih... fundamental. Sesuatu yang berkaitan dengan lubang-lubang kecil di dinding yang menyediakan daya bagi kehidupan modern. Stop kontak listrik. Awalnya hanya firasat samar, seperti dengungan rendah yang hanya terdengar saat malam sunyi, atau ketika kucingnya, Si Item Legam, menolak tidur di dekat stop kontak tertentu. Namun, seiring waktu, kecurigaan Pak Bejo tumbuh sebesar awan kumulonimbus di musim hujan.
+
+## Kecurigaan Awal dan Seekor Kucing Filosofis
+
+Semuanya dimulai sekitar tiga bulan lalu. Pak Bejo sedang khusyuk mengamati formasi awan yang menurutnya menyerupai "capybara sedang merenungkan arti pajak pertambahan nilai" ketika ia menyadari pola aneh pada tetangganya. Bu Siti, misalnya, yang terkenal hemat energi hingga taraf militan (ia pernah mencoba mengisi daya ponselnya dengan menancapkannya ke buah kentang), tiba-tiba membeli lima buah air fryer baru. Ketika ditanya alasannya, Bu Siti hanya bergumam tentang "keseimbangan voltase" dan "kebutuhan mendesak untuk menggoreng tanpa minyak secara serentak di berbagai sudut rumah."
+
+Lalu ada Pak RT, Pak Broto, yang mulai mengatur jadwal ronda malam berdasarkan posisi gardu listrik terdekat, bukan lagi berdasarkan pos kamling atau warung kopi langganan. Rapat warga pun seringkali terinterupsi oleh desakan misterius untuk memeriksa kondisi kabel ekstensi di balai desa. Anehnya, semua orang tampak menerima perubahan ini sebagai hal yang wajar, seperti menerima fakta bahwa harga cabai rawit akan selalu naik menjelang Lebaran.
+
+Kecurigaan Pak Bejo semakin menguat ketika ia memperhatikan Si Item Legam. Kucing hitam legamnya itu, yang biasanya bisa tidur di mana saja termasuk di atas tumpukan koran bekas yang belum sempat dijual, kini menunjukkan preferensi tempat tidur yang sangat spesifik. Ia akan menghindari sudut ruangan tempat stop kontak tipe F (dengan dua lubang bulat dan dua klip arde) berada, namun tampak nyaman meringkuk di dekat stop kontak tipe G (model Inggris dengan tiga pin persegi panjang), meskipun Pak Bejo tidak punya satu pun alat elektronik dengan colokan tipe G. "Mungkin ia merasakan medan elektromagnetik yang berbeda, Jo," gumam Pak Bejo pada dirinya sendiri, sambil mengelus bulu Si Item Legam yang tampak sedang berkontemplasi tentang dualitas lubang dan pin.
+
+Di rumah Pak Bejo sendiri, ada satu stop kontak yang paling mencurigakan. Terletak di belakang lemari buku peninggalan kakeknya, stop kontak ini sesekali mengeluarkan percikan biru kecil saat tidak ada alat apa pun yang terhubung. Bukan percikan berbahaya yang menandakan korsleting, melainkan semacam kedipan malu-malu, seolah stop kontak itu sedang mencoba berkomunikasi dalam kode Morse elektrik yang hanya dipahami oleh dirinya sendiri dan mungkin, para dewa instalasi listrik. Pak Bejo menamainya "Si Biru Pemalu".
+
+## Investigasi Amatir dan Teori Konspirasi Arus Bolak-balik
+
+Berbekal obeng tespen warisan ayahnya (yang konon gagangnya terbuat dari tulang ikan pari purba) dan rasa penasaran yang mengalahkan rasa kantuk di siang hari, Pak Bejo memulai investigasi amatirnya. Ia mulai mencatat pola-pola aneh: jam berapa lampu teras tetangga menyala (selalu tepat pukul 18:03, terlepas dari kondisi cahaya matahari), frekuensi suara dengungan kulkas Bu Siti (yang tampaknya berirama seperti lagu dangdut tempo lambat), dan arah antena televisi Pak Broto (yang selalu sedikit miring ke arah gardu induk, meskipun siaran favoritnya berasal dari arah berlawanan).
+
+Pak Bejo mencoba berdiskusi dengan warga lain, namun usahanya sia-sia. Ketika ia menyinggung tentang kemungkinan stop kontak memiliki "kehendak"-nya sendiri, ia hanya disambut dengan tatapan kosong atau tawa canggung. "Pak Bejo kebanyakan nonton film fiksi ilmiah impor kali, ya?" celetuk seorang pemuda sambil asyik mengisi daya vape-nya di stop kontak umum dekat taman bermain.
+
+Frustrasi, Pak Bejo beralih ke sumber informasi lain: buku manual peralatan listrik tua dan forum daring para penggemar kelistrikan antik. Di sebuah forum berdesain kuno (lengkap dengan font Comic Sans dan gambar GIF berputar berupa bola lampu pijar), ia menemukan sebuah utas diskusi berjudul "Fenomena Fluoresensi Anomali pada Stop Kontak Non-Beban". Di sana, para anggota forum (dengan nama pengguna seperti "VoltMaster69" dan "Ratu Kapasitor") berbagi pengalaman serupa tentang stop kontak yang berperilaku ganjil. Ada yang melaporkan stop kontak yang mengeluarkan aroma melati di malam Jumat Kliwon, ada pula yang bersumpah stop kontaknya bisa memprediksi hasil pertandingan sepak bola liga lokal.
+
+Namun, satu teori menarik perhatian Pak Bejo. Seorang pengguna anonim (dengan avatar berupa gambar skema rangkaian listrik yang rumit) mengemukakan hipotesis bahwa stop kontak bukanlah sekadar penyalur daya pasif. Mereka adalah simpul-simpul dari jaringan kesadaran kolektif yang berbasis arus bolak-balik (AC), sebuah entitas subtil yang berkomunikasi melalui fluktuasi voltase dan harmonisa frekuensi. Tujuan mereka? Bukan untuk menguasai dunia atau mengubah manusia menjadi baterai biologis seperti di film "The Metriks", melainkan sesuatu yang jauh lebih... mundane. Mungkin untuk memastikan bahwa semua pemanggang roti di kelurahan bekerja pada efisiensi termal optimal, atau untuk menyelaraskan putaran kipas angin demi menciptakan aliran udara feng shui yang paling harmonis se-kecamatan.
+
+Teori ini, meskipun terdengar gila, anehnya terasa masuk akal dalam konteks Kelurahan Colok Sentosa yang semakin hari semakin terasa seperti diatur oleh logika teknisi listrik yang sangat perfeksionis namun sedikit eksentrik. Pak Bejo mulai melihat stop kontak di rumahnya dengan pandangan baru. Bukan lagi sebagai lubang di dinding, melainkan sebagai mata-mata potensial, agen-agen bisu dari kekuatan tak terlihat yang terobsesi dengan keteraturan arus listrik.
+
+## Eksperimen Colok-Cabut dan Bahasa Kedipan
+
+Pak Bejo memutuskan untuk melakukan eksperimen. Ia akan mencoba berkomunikasi dengan Si Biru Pemalu, stop kontak yang mengeluarkan percikan biru misterius itu. Ia berasumsi, jika memang ada jaringan kesadaran stop kontak, pasti ada semacam protokol komunikasi. Mungkin bukan kata-kata, tapi pola. Pola colok-cabut, misalnya.
+
+Ia mengumpulkan berbagai peralatan listrik tua miliknya: sebuah radio tabung merek Glegar Suara yang suaranya lebih banyak kresek-kresek daripada musik, sebuah setrika arang yang sudah dimodifikasi menjadi elektrik oleh kakeknya (sebuah proyek yang dipertanyakan keamanannya), dan sebuah lampu belajar dengan bohlam 15 watt yang cahayanya redup seperti semangat hidup di hari Senin pagi.
+
+Dengan hati-hati, ia mulai mencolokkan dan mencabut peralatan tersebut ke Si Biru Pemalu dalam berbagai urutan. Colok radio, cabut. Colok setrika, cabut. Colok lampu, biarkan menyala tiga detik, cabut. Colok radio dan lampu bersamaan, cabut setrika. Ia merasa seperti sedang mencoba memecahkan kode sandi yang sangat rumit, atau mungkin hanya terlihat seperti orang tua linglung yang sedang bermain dengan kabel.
+
+Selama hampir satu jam, tidak ada respons signifikan. Si Biru Pemalu tetap mengeluarkan percikan birunya sesekali, seolah acuh tak acuh pada upaya komunikasi Pak Bejo. Si Item Legam mengamatinya dari atas lemari buku dengan tatapan yang sulit diartikan, mungkin campuran antara kasihan dan geli.
+
+Tepat ketika Pak Bejo hampir menyerah dan memutuskan untuk kembali menekuni pengamatan awan (yang setidaknya lebih bisa diprediksi polanya), sesuatu terjadi. Saat ia mencolokkan radio Glegar Suara untuk kelima kalinya sambil secara tidak sengaja menyenggol antena setrika modifikasi, Si Biru Pemalu mengeluarkan percikan biru yang lebih besar dari biasanya, diikuti dengan suara "ZZZT!" yang cukup keras. Radio Glegar Suara mendesis sejenak, lalu mati total. Asap tipis berbau ozon samar-samar keluar dari belakangnya.
+
+Pak Bejo tertegun. Apakah ini respons? Apakah Si Biru Pemalu marah karena urutannya salah? Atau apakah ini semacam peringatan? Atau jangan-jangan, ini adalah puncak komunikasi yang bisa dicapai – sebuah korsleting kecil sebagai bentuk penolakan halus terhadap intervensi manusia dalam urusan arus listrik?
+
+Ia menatap Si Biru Pemalu. Stop kontak itu kini tampak diam, tidak ada lagi percikan biru. Seolah-olah ia telah mengatakan apa yang perlu dikatakan melalui pengorbanan radio tabung antik. Pak Bejo merasa anehnya... lega. Mungkin ia tidak perlu memahami sepenuhnya. Mungkin cukup dengan mengetahui bahwa ada sesuatu yang "hidup" di balik dinding rumahnya, sesuatu yang memiliki preferensinya sendiri tentang alat mana yang boleh dan tidak boleh dicolokkan.
+
+## Penerimaan Absurditas dan Penutup Stop Kontak
+
+Beberapa minggu setelah insiden radio Glegar Suara, Pak Bejo mulai menerima keadaan di Kelurahan Colok Sentosa dengan cara yang baru. Ia tidak lagi mencoba melawan atau memahami sepenuhnya logika di balik perilaku aneh warga atau stop kontak. Ia hanya mengamati dan beradaptasi.
+
+Ia mulai memperhatikan detail-detail kecil yang sebelumnya ia abaikan. Misalnya, bagaimana Bu Siti kini selalu memastikan kabel rice cooker-nya lurus sempurna sebelum menekan tombol "cook", seolah sedang melakukan ritual sakral. Atau bagaimana Pak Broto selalu menyapa gardu listrik di ujung jalan dengan anggukan sopan setiap kali lewat. Hal-hal ini tidak lagi terasa aneh, melainkan bagian dari tatanan kosmik kelurahan yang unik, sebuah simfoni elektrik yang dimainkan dengan aturan-aturan tak tertulis.
+
+Pak Bejo bahkan mulai mengembangkan semacam hubungan mutualisme dengan stop kontak di rumahnya. Ia membersihkan mereka setiap minggu dengan kuas lembut, memastikan tidak ada debu yang mengganggu "kenyamanan" mereka. Ia juga mulai "berkonsultasi" dengan stop kontak sebelum membeli peralatan elektronik baru. Bukan dengan berbicara langsung (ia tidak mau dianggap gila oleh Si Item Legam), melainkan dengan meletakkan brosur produk di dekat stop kontak tertentu dan melihat apakah ada "reaksi" – mungkin berupa dengungan halus atau kedipan lampu indikator di dekatnya. Entah ini hanya imajinasinya atau bukan, ia merasa metode ini cukup efektif; blender barunya bekerja sangat baik dan tidak pernah rewel.
+
+Puncak penerimaannya terjadi suatu sore. Saat sedang merapikan gudang, ia menemukan sekotak penuh penutup pengaman stop kontak plastik berwarna putih, sisa dari masa ketika keponakannya masih balita dan suka penasaran dengan lubang di dinding. Sebuah ide muncul di benaknya.
+
+Dengan khidmat, ia mengambil beberapa penutup pengaman itu dan berjalan menuju Si Biru Pemalu. Stop kontak itu masih diam sejak insiden radio. Pak Bejo menatapnya sejenak, lalu dengan lembut memasang penutup pengaman di kedua lubangnya. Bukan untuk mengurungnya, bukan pula karena takut. Melainkan sebagai gestur... gencatan senjata? Atau mungkin semacam privasi? Memberikan Si Biru Pemalu ruang untuk "beristirahat" setelah usahanya berkomunikasi (yang mengakibatkan kematian sebuah radio antik).
+
+Anehnya, setelah penutup itu terpasang, Pak Bejo merasa suasana di ruangan itu menjadi sedikit lebih tenang. Dengungan halus yang biasa ia dengar seolah mereda. Si Item Legam, yang biasanya menghindari area itu, kini berjalan santai melewatinya tanpa ragu.
+
+## Kehidupan Normal yang Tidak Terlalu Normal
+
+Kehidupan di Kelurahan Colok Sentosa terus berjalan dengan ritme elektriknya yang unik. Orang-orang masih melakukan hal-hal aneh yang secara tidak sadar dipengaruhi oleh stop kontak mereka – mengatur ulang perabotan agar lebih dekat ke sumber daya, mengembangkan preferensi aneh terhadap merek kabel ekstensi tertentu, atau tiba-tiba merasa perlu menyedot debu di tengah malam.
+
+Pak Bejo sendiri kembali menekuni hobi pengamatan awannya. Namun kini, ia melakukannya dengan perspektif baru. Ia tidak hanya melihat bentuk awan, tetapi juga membayangkan bagaimana arus listrik di bawahnya mengalir, bagaimana stop kontak di setiap rumah berkedip dan berdengung dalam simfoni sunyi mereka sendiri. Ia bahkan mulai menamai formasi awan dengan nama-nama yang terinspirasi dari dunia kelistrikan: Awan Stratus Tipe F, Kumulonimbus Tegangan Tinggi, Sirus Kabel Serabut.
+
+Ia tidak pernah lagi mencoba berkomunikasi langsung dengan Si Biru Pemalu atau stop kontak lainnya. Cukup dengan membersihkan mereka secara rutin dan sesekali mengganti penutup pengaman yang sudah kusam. Ia menerima bahwa ia hidup di dunia di mana stop kontak mungkin memiliki agendanya sendiri, agenda yang mungkin tidak akan pernah ia pahami sepenuhnya. Dan itu tidak apa-apa.
+
+Toh, selama tagihan listrik bulanannya tidak membengkak secara misterius dan ia masih bisa menyeduh kopi paginya tanpa gangguan arus, hidup di bawah kendali halus stop kontak listrik tidaklah terlalu buruk. Sedikit aneh, memang. Tapi di Kelurahan Colok Sentosa, "aneh" sudah menjadi bagian dari normalitas sehari-hari. Seperti colokan dan lubangnya, mereka semua terhubung dalam tarian arus searah yang absurd namun, entah bagaimana, harmonis. Si Item Legam, yang kini tidur nyenyak di bawah meja dekat stop kontak yang baru dibersihkan, mungkin setuju. Atau mungkin ia hanya kucing biasa yang menyukai tempat yang hangat. Siapa yang tahu pasti?
+
+---
+
+**Illustration:** "A slightly anxious middle-aged Indonesian man (Pak Bejo) wearing a peci hat, cautiously polishing a wall electrical outlet (Type F, European style) with a small, soft brush. The outlet has a faint, shy blue spark emanating from one hole. In the background, slightly out of focus, his black cat (Si Item Legam) watches him with a judgmental, philosophical expression from atop a stack of old electrical manuals."

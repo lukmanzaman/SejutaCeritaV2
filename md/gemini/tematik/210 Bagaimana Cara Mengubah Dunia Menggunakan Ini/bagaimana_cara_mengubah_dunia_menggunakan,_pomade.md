@@ -1,0 +1,95 @@
+# Proyek Penataan Ulang Planet Skala Pomade
+
+## Penemuan yang Licin dan Berkilau
+
+Gondo Waskitho bukanlah tipe orang yang Anda harapkan akan memegang nasib tatanan rambut—dan mungkin juga tatanan dunia—di tangannya yang sedikit lembap karena terlalu sering mencuci tangan setelah menyentuh gagang pintu. Gondo adalah seorang pria paruh baya yang menghabiskan dua dekade terbaik hidupnya sebagai Kepala Sub-Bagian Pengarsipan Dokumen Kedaluwarsa di Departemen Pertanian dan Hortikultura Sampingan. Pekerjaan yang, sejujurnya, lebih banyak melibatkan debu daripada pertanian, dan lebih banyak staples berkarat daripada hortikultura.
+
+Kehidupannya berubah bukan karena promosi jabatan (sesuatu yang sama mustahilnya dengan menemukan alpukat yang matang sempurna di hari Senin pagi), melainkan karena sebuah catatan kaki. Catatan kaki nomor 347b di halaman 9.821 sebuah laporan penelitian tahun 1973 tentang "Potensi Lumut Gambut sebagai Pengganti Serat Optik dalam Kondisi Kelembapan Ekstrem". Catatan kaki itu, ditulis tangan dengan tinta yang sudah memudar menjadi warna ambigu antara ungu dan putus asa, tidak menjelaskan apa pun tentang lumut gambut. Sebaliknya, ia merinci formula untuk apa yang disebut penulisnya (seorang peneliti eksentrik bernama Profesor Purnomo Ngawang, yang kemudian menghilang secara misterius saat mencoba membuktikan teori bahwa awan kumulonimbus sebenarnya adalah telur angsa raksasa) sebagai "Emulsi Penyelaras Folikel Universal".
+
+Gondo, yang memiliki rambut ikal yang cenderung memberontak dan menolak segala bentuk otoritas sisir, melihat formula itu bukan sebagai kunci serat optik lumut, melainkan sebagai jawaban atas doa paginya yang penuh frustrasi di depan cermin kamar mandi. Dengan ketelitian seorang arsiparis yang terbiasa menyusun dokumen berdasarkan abjad ketiga dari kata keempat dalam judul, Gondo mengumpulkan bahan-bahannya. Beberapa di antaranya cukup normal (lilin lebah, minyak kelapa murni), beberapa lainnya agak aneh (ekstrak lumut kerak dari sisi utara batu nisan abad ke-18, air mata buaya yang dikumpulkan saat menonton telenovela sedih, dan sedikit bubuk dari batu baterai bekas—catatan kaki itu tidak begitu spesifik tentang jenisnya, jadi Gondo menggunakan AA).
+
+Hasilnya adalah zat kental berwarna kehijauan pucat dengan aroma samar seperti jeruk nipis yang berdebat dengan kaus kaki basah. Gondo menamainya "Pomade Pelaras Semesta", atau PPS. Awalnya, efeknya tampak biasa saja. Rambut Gondo menjadi klimis, rapi, dan patuh. Sangat patuh, bahkan. Terlalu patuh. Rambutnya kini membentuk sudut 90 derajat yang sempurna di pelipisnya dan melengkung di bagian belakang dengan presisi busur derajat.
+
+Namun, efek sebenarnya baru terasa beberapa hari kemudian. Gondo mendapati dirinya secara kompulsif merapikan tumpukan kertas di mejanya hingga sejajar sempurna dengan tepi meja. Dia mulai berbicara dengan artikulasi yang lebih jelas dan menggunakan kalimat baku yang kaku, bahkan saat memesan nasi goreng di warung langganannya ("Mohon disediakan satu porsi nasi goreng dengan tingkat kepedasan medium, tanpa acar timun, dan telur mata sapi dimasak setengah matang dengan kuning telur tepat di tengah").
+
+Keanehan tidak berhenti di situ. Suatu pagi, Gondo secara tidak sengaja menumpahkan sedikit PPS ke kaktus kesayangannya di jendela, seekor Gymnocalycium yang bentuknya selalu sedikit miring ke kiri seperti sedang merenungkan kesalahan masa lalunya. Seminggu kemudian, kaktus itu tidak hanya berdiri tegak lurus, tetapi duri-durinya tumbuh dalam pola spiral Fibonacci yang sempurna dan permukaannya menjadi sangat licin, hampir seperti dilapisi teflon. Seekor lalat yang mencoba mendarat terpeleset dan jatuh dengan suara 'plink' yang menyedihkan.
+
+Saat itulah Gondo mendapatkan Pencerahan Besar (atau setidaknya, Pencerahan Cukup Signifikan Skala Pomade). Jika zat ini bisa meluruskan rambutnya, merapikan kebiasaannya, dan bahkan mendisiplinkan kaktus, mungkinkah ini adalah jawaban untuk kekacauan dunia? Untuk konflik, ketidakteraturan, dan yang paling penting, gaya rambut acak-acakan yang merusak estetika planet ini? Dunia membutuhkan keteraturan. Dunia membutuhkan keselarasan. Dunia membutuhkan Pomade Pelaras Semesta. Gondo Waskitho, mantan arsiparis, kini memiliki misi baru: menata ulang dunia, satu kepala klimis pada satu waktu.
+
+## Operasi Kilau Global dan Oposisi Berantakan
+
+Menyebarkan PPS ke seluruh dunia bukanlah tugas yang mudah bagi seseorang yang puncak pencapaian logistiknya adalah berhasil memesan tinta printer sebelum benar-benar habis. Gondo memerlukan strategi. Rencana awalnya melibatkan penyusupan ke pabrik sampo besar dan mengganti formula mereka, tetapi itu terlalu rumit dan melibatkan potensi interaksi sosial yang tidak diinginkan.
+
+Akhirnya, dia memutuskan pendekatan gerilya. Dia mulai memproduksi PPS dalam skala kecil di dapur apartemennya, menggunakan panci presto warisan neneknya dan alat pengaduk adonan yang dimodifikasi dengan bor listrik. Dia mengemasnya dalam wadah-wadah kecil bekas selai nanas dan mulai mendistribusikannya secara diam-diam. Sampel gratis yang diselipkan di koran pagi, hadiah kejutan di dalam kotak sereal, bahkan disemprotkan tipis-tipis ke pegangan troli di supermarket.
+
+Orang pertama yang menjadi "sukarelawan" tanpa sadar adalah tetangganya, Bu Retno, seorang pensiunan guru senam aerobik yang energik dan memiliki gaya rambut mengembang seperti awan kumulus yang baru saja tersengat listrik. Gondo meninggalkan sebotol kecil PPS di depan pintunya dengan catatan "Pelembap Tangan Organik Gratis!". Keesokan harinya, Bu Retno muncul dengan rambut yang terpangkas rapi, licin, dan membentuk helm aerodinamis di kepalanya. Langkah senamnya menjadi lebih presisi, lebih kaku, dan dia mulai menegur tukang sayur karena menyusun terongnya tidak berdasarkan gradasi warna ungu.
+
+"Gondo, pelembap tanganmu itu aneh," katanya datar, matanya menatap lurus tanpa berkedip. "Tapi tanganku jadi sangat halus. Dan entah kenapa, aku merasa dorongan kuat untuk merapikan koleksi kaset senam jadulku berdasarkan tahun rilis dan durasi."
+
+Gondo mengangguk puas. Eksperimen berhasil. Efek PPS mulai menyebar perlahan. Orang-orang di lingkungan sekitar mulai berjalan dengan langkah yang lebih teratur. Antrean di halte bus menjadi garis lurus yang sempurna. Bahkan grafiti di dinding gang belakang tampak lebih rapi, dengan huruf-huruf yang ditulis dengan spasi dan kemiringan yang konsisten.
+
+Namun, tidak semua orang menyambut era baru keteraturan klimis ini. Muncul perlawanan dari sumber yang tak terduga: Sindikat Rambut Kusut (SRK), sebuah kelompok bawah tanah yang terdiri dari para penata rambut avant-garde, seniman bohemian, dan individu-individu yang percaya bahwa keindahan sejati terletak pada ketidaksempurnaan yang acak-acakan. Dipimpin oleh sosok flamboyan bernama Madame Frou-Frou (yang gaya rambutnya menyerupai sarang burung camar yang baru saja selamat dari badai tropis), SRK melihat PPS sebagai ancaman eksistensial terhadap kebebasan berekspresi folikel.
+
+"Klimis adalah penindasan!" seru Madame Frou-Frou dalam sebuah pertemuan rahasia di salonnya yang remang-remang, dihiasi manekin dengan wig-wig asimetris dan instalasi seni yang terbuat dari sisir patah. "Mereka ingin meratakan individualitas kita! Mereka ingin mengubah dunia menjadi hamparan kepala mengkilap yang membosankan! Kita harus melawan! Demi rambut keriting! Demi rambut acak-acakan! Demi bed-head chic!"
+
+SRK melancarkan kampanye tandingan. Mereka menyebarkan "Serum Anti-Klimis" (yang pada dasarnya adalah campuran gel lidah buaya, bir basi, dan sedikit pasir pantai) dan mengadakan "Flash Mob Rambut Kusut" di tempat-tempat umum, di mana para anggotanya akan tiba-tiba mengacak-acak rambut mereka secara serempak sambil meneriakkan slogan-slogan seperti "Bebaskan Ikalmu!" dan "Katakan Tidak pada Kilau Sintetis!".
+
+Di tengah kekacauan ini, muncullah Djoko Labil, seorang kurir paket ekspres dari perusahaan "Antar Cepat (Mungkin)". Djoko adalah sosok yang membingungkan. Dia selalu berhasil mengantarkan pasokan bahan baku langka Gondo (seperti lumut kerak dari koordinat spesifik atau air mata buaya segar), tetapi seringkali tersesat selama berjam-jam di kompleks apartemen Gondo sendiri. Dia tampak linglung, sering bergumam tentang rute alternatif dan kode pos yang ambigu, dan memiliki kebiasaan aneh memiringkan kepalanya seolah-olah mendengarkan instruksi dari sumber yang tidak terlihat. Gondo menganggapnya hanya sebagai kurir yang tidak kompeten, tetapi Djoko selalu muncul tepat waktu ketika Gondo paling membutuhkannya, atau paling tidak membutuhkannya.
+
+## Birokrasi Mengilap dan Kaktus yang Mengancam
+
+Seolah-olah perlawanan dari SRK belum cukup, Gondo segera menarik perhatian entitas yang jauh lebih menakutkan: birokrasi. Departemen Pengawasan Produk Aneh dan Tidak Perlu (DPPATP), sebuah lembaga pemerintah yang keberadaannya saja sudah merupakan bukti absurditas birokrasi, mencium adanya "ketidaksesuaian standar produk perawatan rambut non-konvensional".
+
+DPPATP dipimpin oleh Bapak Sigit Kaku, seorang pria yang tampaknya dilahirkan dalam setelan jas abu-abu yang terlalu sempit dan memiliki ekspresi wajah permanen seolah-olah baru saja menelan kamus hukum administrasi negara. Kantor DPPATP adalah labirin koridor berwarna krem pucat yang diterangi lampu neon berdengung, dipenuhi tumpukan formulir yang menggunung dan pegawai yang bergerak dengan kecepatan glasial.
+
+Bapak Sigit memanggil Gondo untuk "konsultasi klarifikasi produk". Ruangan Bapak Sigit dipenuhi lemari arsip baja dan sebuah meja mahoni raksasa yang permukaannya begitu bersih dan mengkilap hingga Gondo curiga itu juga telah terkena efek PPS.
+
+"Bapak Gondo Waskitho," kata Bapak Sigit, suaranya datar seperti permukaan mejanya. "Kami menerima laporan mengenai distribusi substansi yang Anda sebut 'Pomade Pelaras Semesta'. Berdasarkan peraturan P-7B/sub-Lampiran-Kuadrat mengenai Produk Penataan Rambut dengan Potensi Mengubah Tatanan Sosial, Anda diharuskan mengisi formulir seri F-12/G Heksagonal rangkap tujuh, melampirkan sertifikat analisis kandungan dari laboratorium terakreditasi (minimal tiga, dengan satu dari negara non-blok), surat keterangan bebas sengketan merek dari Dirjen HAKI, dan surat rekomendasi dari minimal lima pengguna yang tidak memiliki hubungan darah atau ikatan bisnis dengan Anda hingga derajat ketujuh."
+
+Gondo, yang lebih terbiasa mengarsipkan formulir daripada mengisinya, merasa pusing. "Tapi, Pak Sigit, ini hanya pomade. Untuk merapikan rambut. Dan mungkin sedikit merapikan dunia."
+
+"Justru itu masalahnya, Bapak Gondo," sahut Bapak Sigit, mencondongkan tubuh sedikit. "Kata 'merapikan dunia' tidak tercantum dalam daftar fungsi produk yang disetujui dalam Lampiran Omega-Zeta. Apakah Anda sudah melakukan studi dampak lingkungan? Analisis risiko sosial-politik? Bagaimana dengan potensi alergi pada individu dengan jenis rambut tipe 4C yang terpapar sinar matahari sore di atas ketinggian 1.500 meter?"
+
+Pertemuan itu berlangsung selama tiga jam dan melibatkan pembahasan mendalam tentang definisi "klimis", perbedaan antara "pelarasan" dan "penyeragaman", serta apakah aroma jeruk nipis yang berdebat dengan kaus kaki basah dapat diklasifikasikan sebagai "aroma terapi yang menenangkan" atau "polusi olfaktori tingkat rendah". Gondo keluar dari kantor DPPATP dengan kepala berputar dan setumpuk formulir yang cukup tebal untuk menopang meja kopi.
+
+Sementara Gondo terjebak dalam rawa birokrasi, efek PPS terus menyebar dengan cara yang semakin aneh. Di beberapa area, gravitasi lokal tampak sedikit terpengaruh; orang-orang melaporkan bahwa benda-benda yang jatuh meluncur sedikit ke samping sebelum mendarat, seolah-olah lantai itu sendiri menjadi lebih licin. Pola awan menjadi geometris yang kaku, dan burung-burung mulai terbang dalam formasi V yang sempurna, bahkan burung pipit.
+
+Kucing Gondo, Schrödinger, kini bukan hanya berjalan di dinding (berkat lapisan PPS tipis yang entah bagaimana melapisi cakarnya), tetapi juga mulai menggeser perabotan di malam hari untuk menciptakan simetri yang absolut di ruang tamu. Gondo pernah terbangun dan mendapati sofanya telah diputar 1.7 derajat agar sejajar sempurna dengan garis nat keramik lantai.
+
+Dan kaktus Gymnocalycium di jendela? Ia terus tumbuh dengan presisi matematis yang mengerikan. Duri-durinya yang super licin kini memancarkan kilau aneh di bawah sinar matahari. Suatu sore, seekor merpati pos (mungkin salah satu yang dilatih Gondo di awal eksperimennya, atau mungkin hanya merpati biasa yang kurang beruntung) mencoba hinggap di jendela Gondo. Ia mendarat di kaktus itu, terpeleset seketika, meluncur menuruni batangnya yang licin, menabrak pot dengan bunyi 'dung', lalu jatuh pingsan di lantai dengan ekspresi terhina di wajahnya yang berbulu. Gondo mulai curiga bahwa kaktusnya bukan lagi sekadar tanaman hias yang terlalu rapi.
+
+## Klimaks Klimis dan Kesimpulan yang Licin
+
+Situasi memuncak ketika Gondo, frustrasi dengan birokrasi DPPATP dan serangan gerilya SRK, memutuskan untuk mengambil langkah drastis. Dia berencana menggunakan menara pemancar televisi lokal untuk menyiarkan "gelombang pelaras" yang diperkuat oleh energi PPS. Teorinya, yang didasarkan pada interpretasi liberal terhadap catatan kaki Profesor Purnomo Ngawang dan beberapa artikel fisika populer yang dia baca sekilas, adalah bahwa gelombang tersebut akan mengaktifkan partikel PPS yang sudah tersebar luas di atmosfer (berkat penguapan dari kepala-kepala yang sudah klimis dan semprotan rahasia Gondo), menyebabkan efek pelarasan global secara instan.
+
+Malam penyiarannya adalah malam yang aneh. Bulan bersinar dengan cahaya yang tampak lebih terfokus dari biasanya, dan angin bertiup dalam hembusan-hembusan teratur yang membuat dedaunan berdesir dengan ritme metronom. Gondo, mengenakan jas lab putih (yang sebenarnya adalah jas hujan sekali pakai yang dibalik) dan kacamata las (untuk melindungi matanya dari "kilau keteraturan murni"), menyelinap ke stasiun pemancar TV di puncak bukit.
+
+Namun, dia tidak sendirian. Madame Frou-Frou dan pasukan SRK-nya sudah menunggu, bersenjatakan pengering rambut raksasa yang dimodifikasi untuk menembakkan "angin kekacauan" dan botol-botol semprot berisi serum anti-klimis. Di sisi lain, Bapak Sigit Kaku dan tim DPPATP juga hadir, membawa setumpuk formulir "Penghentian Aktivitas Penyiaran Ilegal dan/atau Berpotensi Merusak Tatanan Rambut Nasional" serta meteran untuk mengukur tingkat kilap antena pemancar.
+
+Terjadilah konfrontasi tiga arah yang absurd di bawah bayang-bayang antena.  
+"Hentikan kegilaan klimis ini, Gondo!" raung Madame Frou-Frou, rambutnya berkibar dramatis ditiup angin kekacauan buatannya sendiri. "Dunia butuh sedikit kusut!"  
+"Bapak Gondo, aktivitas Anda ini melanggar setidaknya tujuh belas peraturan dan tiga surat edaran!" seru Bapak Sigit, mencoba menyerahkan formulir sambil menjaga agar dasinya tetap lurus sempurna.  
+"Anda tidak mengerti!" balas Gondo, tangannya gemetar di atas tombol aktivasi. "Ini demi keteraturan! Demi efisiensi! Demi dunia di mana tidak ada lagi rambut yang mencuat aneh!"
+
+Saat Gondo hendak menekan tombol, sesosok figur muncul dari kegelapan. Djoko Labil, si kurir ekspres. Dia tidak membawa paket kali ini. Ekspresinya anehnya tenang, tidak lagi linglung.  
+"Sebenarnya," kata Djoko dengan suara yang jernih dan tidak terduga, "Pomade ini bukan sekadar pelaras. Ini adalah produk sampingan dari upaya peradaban lain untuk menciptakan pelumas universal yang sempurna. Efek 'keteraturan' pada materi organik hanyalah... bug minor."
+
+Semua orang terdiam. Gondo, Madame Frou-Frou, Bapak Sigit, bahkan anggota SRK dan pegawai DPPATP berhenti sejenak dari pertempuran absurd mereka.  
+"Peradaban... lain?" tanya Gondo, bingung.  
+"Bug?" tanya Bapak Sigit, alisnya berkerut (pelanggaran pertama terhadap kekakuan wajahnya sepanjang malam).
+
+"Ya," lanjut Djoko. "Saya bukan kurir. Saya adalah... pengamat. Ditugaskan untuk memantau efek samping tak terduga dari teknologi yang bocor. Dan terus terang, kalian manusia menggunakan pelumas universal ini dengan cara yang paling aneh. Di rambut?" Dia menggelengkan kepalanya dengan ekspresi geli. "Tujuan sebenarnya jauh lebih... licin."
+
+Sebelum ada yang bisa bertanya lebih lanjut, Djoko Labil mengeluarkan sebuah perangkat kecil yang berdengung. Dia menekannya. Tiba-tiba, semua efek PPS mulai terbalik, tetapi tidak kembali normal. Rambut orang-orang tidak hanya menjadi kusut, tetapi mulai melayang sedikit seolah-olah menolak gravitasi. Jalanan tidak hanya kehilangan kelurusannya, tetapi mulai melengkung dengan sudut-sudut aneh. Bapak Sigit Kaku mendapati formulirnya mulai melipat diri menjadi origami bangau yang rumit secara spontan.
+
+Dan kaktus Gondo di jendela apartemennya? Di bawah pengaruh perangkat Djoko, lapisan super licinnya bereaksi hebat. Kaktus itu mulai bergetar, lalu dengan bunyi 'wussshh' yang memekakkan telinga, ia meluncur keluar dari potnya, memantul dari dinding ke dinding apartemen Gondo seperti bola biliar kosmik, sebelum akhirnya menembus atap dan menghilang ke langit malam, meninggalkan jejak kilauan hijau pucat.
+
+Djoko Labil tersenyum tipis. "Sepertinya bug minor itu punya bug minornya sendiri. Selamat tinggal." Lalu, dengan cara yang sama membingungkannya seperti dia selalu muncul, dia menghilang dalam kilatan cahaya redup dan bau samar ozon bercampur formulir pengiriman yang terbakar.
+
+Dunia tidak menjadi teratur sempurna seperti impian Gondo. Dunia juga tidak kembali ke kekacauan normalnya. Dunia menjadi... aneh secara berbeda. Rambut orang-orang kini memiliki tingkat kekusutan semi-levitasi yang butuh produk penataan baru. Birokrasi menjadi lebih membingungkan karena formulir cenderung melipat diri sendiri. Dan entah di mana di luar sana, sebuah kaktus super licin meluncur melintasi tata surya, mungkin menuju pertemuan tak terduga dengan peradaban pembuat pelumas universal.
+
+Gondo Waskitho kembali ke apartemennya, kini tanpa kaktus kesayangannya. Dia menatap cermin. Rambutnya tidak lagi klimis, tetapi juga tidak kusut seperti dulu. Ia mengambang sedikit di atas kepalanya dengan gaya yang sulit dijelaskan. Dia mengambil sisa Pomade Pelaras Semesta miliknya, menatapnya sejenak, lalu mengangkat bahu. Mungkin, pikirnya, dunia tidak perlu diubah. Mungkin dunia hanya perlu sedikit... pelumas. Atau mungkin dia hanya perlu topi baru. Ya, topi baru terdengar seperti rencana yang jauh lebih masuk akal. Dan jauh lebih sedikit melibatkan formulir.
+
+---
+
+**Illustration:** "An absurdly neat, almost geometrically perfect cactus with an incredibly shiny, teflon-like surface, rocketing out of a broken apartment window into the night sky, leaving a faint green trail. Below, a bewildered middle-aged man in a makeshift lab coat (a reversed disposable raincoat) and welding goggles stares up from the window. In the background, visible through the window, furniture inside the apartment is arranged with perfect, unnerving symmetry. Style: Whimsical, slightly retro sci-fi illustration with a humorous tone."

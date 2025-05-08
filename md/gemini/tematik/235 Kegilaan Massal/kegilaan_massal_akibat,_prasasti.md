@@ -1,0 +1,105 @@
+# Batu Bersabda Di Kolam Pak Lurah
+
+## Gondo Wiguno dan Ketidaknormalan yang Normal
+
+Nama saya Gondo Wiguno. Saya adalah Asisten Dokumentasi dan Pengarsipan Tingkat Pratama di Kantor Kelurahan Lempuyang Wangi. Pekerjaan yang terdengar jauh lebih penting daripada kenyataannya, yang sebagian besar melibatkan perjuangan melawan mesin fotokopi yang memiliki dendam pribadi terhadap saya dan memastikan bahwa formulir KTP tidak digunakan sebagai pembungkus gorengan sebelum waktunya. Lempuyang Wangi, bagi mata orang luar, mungkin tampak seperti kelurahan biasa saja di pinggiran kota yang sedikit terlalu bersemangat menanam bunga pukul empat. Tapi bagi kami yang tinggal di sini, 'biasa' adalah konsep yang relatif, seperti tanggal kedaluwarsa pada selai produksi lokal unggulan kami, Selai Cap Jempol Nungging, yang terkenal karena rasanya yang... unik dan efek sampingnya yang sesekali membuat orang ingin berdebat filosofi dengan tiang listrik.
+
+Saya pribadi menganggap diri saya sebagai jangkar kewarasan di tengah lautan eksentrisitas Lempuyang Wangi. Tentu, saya punya hobi mengoleksi tutup botol soda edisi terbatas dari dekade yang berbeda dan menyusunnya berdasarkan gradasi warna dan kandungan karbonasi asli (informasi yang saya dapatkan dari forum daring yang sangat eksklusif), tapi itu normal, bukan? Itu adalah pengejaran intelektual yang terstruktur. Tidak seperti, katakanlah, kebiasaan Pak Lurah Jumantoro yang percaya bahwa ikan koi peliharaannya bisa memprediksi hasil pertandingan sepak bola liga divisi tiga. Atau Bu Parmi, penjual gado-gado legendaris, yang bumbunya konon mengandung ekstrak semangat leluhur dan sedikit terlalu banyak terasi.
+
+Kehidupan di Lempuyang Wangi berjalan dalam ritme yang bisa diprediksi, sebuah simfoni ketidaknormalan kecil yang sudah menjadi latar belakang sehari-hari. Sampai, tentu saja, suatu hari Selasa yang gerimis dan membosankan, ketika Pak Lurah Jumantoro memutuskan untuk melakukan sesuatu yang sangat tidak biasa: membersihkan kolam ikannya sendiri. Biasanya, pekerjaan semacam itu didelegasikan kepada Mang Udin, petugas kebersihan kelurahan yang juga merangkap sebagai peniup terompet tidak resmi untuk acara tujuh belasan. Tapi hari itu, Pak Lurah merasa mendapat panggilan jiwa, atau mungkin hanya bosan menunggu episode terbaru sinetron kesayangannya. Dan dari dasar kolam yang berlumpur itulah, di antara koin seratus perak yang menghitam dan sisa-sisa harapan Mang Udin untuk kenaikan gaji, Pak Lurah mengangkat sebuah batu. Batu yang akan mengubah Lempuyang Wangi dari 'agak aneh' menjadi 'benar-benar lepas kendali'.
+
+Oh, dan sebelum saya lupa, ada satu detail kecil yang mungkin relevan, mungkin juga tidak. Menara pemancar radio lokal, Radio Suara Lempuyang Menggelegar (nama yang ironis mengingat kualitas suaranya yang seringkali mirip kucing terjepit), belakangan ini sering mengeluarkan bunyi dengung aneh di sela-sela siaran dangdut koplo dan tips beternak lele. Kebanyakan orang mengabaikannya, menyalahkan cuaca atau tikus yang menggigiti kabel. Saya sendiri mencatat frekuensi dan durasi dengungan itu di buku catatan koleksi tutup botol saya. Hanya untuk data, tentu saja.
+
+## Penemuan yang Mengguncang Kolam (dan Kewarasan)
+
+Batu itu tidak besar, mungkin seukuran roti tawar yang agak bantat. Warnanya abu-abu kusam, seperti semangat kerja saya di hari Senin. Yang membuatnya luar biasa bukanlah ukurannya atau warnanya, tetapi ukiran-ukiran aneh yang menutupinya. Bukan huruf Latin, bukan aksara Jawa Kuno, bukan pula hieroglif Mesir yang sesekali muncul di teka-teki silang koran lokal. Bentuknya lebih mirip coretan anak TK yang diberi terlalu banyak gula, atau mungkin instruksi perakitan perabot Swedia yang sangat rumit dan ditulis oleh seseorang yang sedang mabuk berat.
+
+Pak Lurah, dengan mata berbinar karena menemukan sesuatu selain lumpur di kolamnya, membawa batu itu ke kantor kelurahan. Tentu saja, benda itu langsung menjadi pusat perhatian, mengalahkan gosip terbaru tentang siapa yang kepergok membeli obat kutu rambut di apotek seberang. Staf kelurahan berkerumun, masing-masing memberikan teori. Bu Retno dari bagian kependudukan berspekulasi itu adalah fosil telur dinosaurus mini. Pak Bejo, satpam yang hobi membaca komik silat, yakin itu adalah jimat sakti dari kerajaan antah berantah. Saya sendiri, Gondo Wiguno, dengan sikap superioritas intelektual yang terasah, hanya mendengus pelan dan bergumam tentang kemungkinan itu hanyalah batu kali biasa yang tergores alat berat saat pembangunan selokan beberapa tahun lalu. Tentu saja, tidak ada yang mendengarkan saya. Kapan mereka pernah?
+
+Berita tentang "Prasasti Kolam Koi" menyebar lebih cepat daripada diskon minyak goreng di supermarket. Dalam hitungan jam, kantor kelurahan dipenuhi warga yang penasaran. Mereka membawa kamera ponsel, kaca pembesar, bahkan ada yang membawa stetoskop, mungkin berharap mendengar denyut jantung batu tersebut. Suasana menjadi hiruk pikuk. Telepon berdering tanpa henti. Mesin fotokopi saya, merasakan kekacauan, mulai mengeluarkan suara-suara mengerikan dan menolak mencetak formulir apa pun kecuali resep puding mangga dari tahun 1987 yang entah bagaimana tersimpan di memorinya.
+
+Di tengah kekacauan itulah, muncul sesosok figur yang sudah lama tidak terlihat di panggung publik Lempuyang Wangi: Profesor Doktor Honoris Causa (gelar yang ia berikan pada dirinya sendiri setelah mengikuti kursus online selama tiga minggu) Zulkifli Merdeka.
+
+## Sang 'Pakar' dan Wahyu Unggas
+
+Profesor Zulkifli Merdeka adalah tipe orang yang penampilannya saja sudah cukup untuk membuat Anda mempertanyakan kredibilitasnya. Ia selalu mengenakan jubah batik yang terlalu besar, kacamata dengan satu lensa retak yang ditahan plester, dan sandal jepit dengan kaus kaki bergaris. Dulu ia pernah mengajar filsafat di universitas swasta kecil di kota sebelah, tapi kariernya berakhir mendadak setelah ia mencoba membuktikan teori bahwa kucing sebenarnya adalah agen rahasia dari dimensi lain yang dikirim untuk memantau konsumsi ikan asin manusia. Sejak saat itu, ia menghabiskan waktunya menulis blog konspirasi dan sesekali muncul di acara pernikahan sebagai "pembaca aura pengantin."
+
+Kedatangannya di kantor kelurahan disambut seperti kedatangan seorang mesias. Kerumunan warga memberinya jalan, menatapnya dengan penuh harap. Pak Lurah, yang sudah mulai pusing dengan perhatian dadakan ini, segera menyerahkan batu prasasti itu kepada Profesor Zulkifli seolah-olah itu adalah kunci keselamatan kota.
+
+Profesor Zulkifli menerima batu itu dengan khidmat. Ia mengeluarkann kaca pembesar antik dari sakunya (yang lensanya juga berkabut), memutar-mutar batu itu, mendekatkannya ke telinga (mungkin mencoba mendengar bisikan kuno), dan bahkan menjilatnya sedikit (tindakan yang membuat saya bergidik ngeri dan langsung mencatatnya sebagai potensi kontaminasi bukti arkeologis). Setelah beberapa menit penuh drama yang menegangkan, di mana satu-satunya suara adalah dengungan samar dari radio di sudut ruangan dan bunyi kertak gigi saya sendiri, Profesor Zulkifli akhirnya angkat bicara.
+
+"Saudara-saudara warga Lempuyang Wangi yang tercerahkan!" suaranya menggelegar, meskipun ruangan itu tidak terlalu besar. "Setelah melakukan analisis semiotika mendalam dan konsultasi lintas-dimensi singkat, saya berhasil memecahkan kode agung ini!"
+
+Kerumunan menahan napas. Bahkan mesin fotokopi saya berhenti berderak sejenak.
+
+"Prasasti ini," lanjut Profesor Zulkifli, mengangkat batu itu tinggi-tinggi, "adalah pesan dari leluhur kita yang paling bijaksana! Sebuah petunjuk menuju kebahagiaan hakiki, kedamaian batin, dan diskon permanen di toko kelontong!" (Bagian terakhir itu mungkin improvisasinya). "Inti pesannya adalah... kita harus menyelaraskan diri dengan... Vibrasi Unggas Supranatural!"
+
+Hening sejenak. Lalu bisik-bisik. Vibrasi Unggas Supranatural? Apa itu semacam band baru?
+
+"Artinya," Profesor Zulkifli menjelaskan dengan sabar, seolah bicara pada sekumpulan anak kecil (yang, jujur saja, tidak terlalu jauh dari kebenaran), "kita harus meniru perilaku, suara, dan cara berpikir para unggas mulia! Ayam, bebek, angsa, bahkan kalkun! Mereka adalah kunci menuju pencerahan!"
+
+Saya, Gondo Wiguno, hampir tersedak air liur saya sendiri. Ini adalah tingkat absurditas baru, bahkan untuk Lempuyang Wangi. Saya ingin berteriak bahwa ini konyol, bahwa Profesor Zulkifli mungkin salah membaca daftar belanjaan tukang batu, atau bahwa batu itu mungkin baru saja jatuh dari truk material. Tapi melihat wajah-wajah penuh harap di sekitar saya, saya tahu pertempuran ini sudah kalah bahkan sebelum dimulai. Mereka ingin percaya. Mereka butuh sesuatu untuk dipercaya, sekalipun itu adalah vibrasi unggas.
+
+## Ketika Lempuyang Wangi Mulai Berkotek
+
+Apa yang terjadi selanjutnya adalah sesuatu yang akan coba dihapus oleh sejarah resmi Kelurahan Lempuyang Wangi, tapi saya, Gondo Wiguno, dengan catatan teliti saya (dan beberapa foto curian yang saya simpan di folder tersembunyi berlabel "Resep Rahasia Selai"), akan memastikan kebenaran yang absurd ini tetap hidup.
+
+Kegilaan tidak datang sekaligus seperti banjir bandang. Ia merayap pelan, seperti lumut di batu prasasti itu. Dimulai dari hal-hal kecil. Keesokan harinya, saya melihat Pak Bejo si satpam mencoba berpatroli dengan gaya berjalan seperti ayam jago, lengkap dengan anggukan kepala ritmis. Bu Parmi mulai menyajikan gado-gadonya sambil sesekali mengeluarkan suara "kukuruyuk" pelan saat memberikan kembalian.
+
+Interpretasi Profesor Zulkifli, yang disebarluaskan melalui selebaran fotokopian (yang ironisnya berhasil dicetak oleh mesin fotokopi saya tanpa masalah, seolah mesin itu pun ikut dalam konspirasi unggas ini) dan grup WhatsApp kelurahan, menjadi Injil baru. Setiap simbol aneh di batu itu diberi makna filosofis yang berhubungan dengan unggas. Goresan melingkar? Itu simbol telur kosmik. Tanda silang? Representasi persimpangan takdir ayam saat menyeberang jalan. Garis bergelombang? Jelas, itu adalah riak air yang dibuat oleh bebek saat berenang menuju pencerahan.
+
+Profesor Zulkifli, yang kini didapuk sebagai "Guru Besar Unggasologi," mengadakan seminar mingguan di balai desa. Saya terpaksa hadir sebagai bagian dari tugas dokumentasi. Seminar itu adalah sebuah tontonan surealis. Warga duduk bersila di lantai, mencoba meniru suara berbagai jenis unggas. Ada sesi "Meditasi Menetas," di mana semua orang meringkuk seperti telur sambil membayangkan diri mereka pecah menuju kesadaran baru. Ada juga lokakarya "Bahasa Bebek Dasar" dan "Filosofi di Balik Kokokan Ayam Jantan."
+
+Kegilaan ini mencapai puncaknya saat Festival Sinkronisasi Vibrasi Unggas perdana diadakan. Alun-alun kelurahan dihiasi bulu ayam warna-warni (sumbernya masih misterius) dan patung angsa raksasa yang terbuat dari kaleng bekas Selai Cap Jempol Nungging. Warga datang mengenakan kostum unggas buatan sendiri yang paling kreatif sekaligus mengerikan. Ada yang memakai paruh kardus, sayap dari sapu ijuk, dan kaki palsu dari pipa paralon. Musiknya adalah remix dangdut koplo dengan suara kotekan ayam dan kwek-kwek bebek. Acara utamanya adalah lomba meniru gaya berjalan unggas paling otentik dan kontes kokokan terkeras. Pak Lurah Jumantoro, entah karena tekanan massa atau benar-benar terpengaruh, memberikan pidato pembukaan sambil sesekali menyelipkan suara "pok pok pok" di antara kalimatnya.
+
+Saya mengamati semua ini dari pinggir lapangan, mencatat dengan rajin di buku catatan tutup botol saya. Sebagian dari diri saya merasa ngeri, sebagian lagi geli, dan sebagian kecil yang memalukan merasa sedikit... iri? Mereka tampak begitu... bahagia dalam kegilaan kolektif mereka. Sementara saya, Gondo Wiguno, sang pengamat waras, hanya bisa merasa terasing dan sedikit pusing karena bau terasi dari stan gado-gado Bu Parmi yang kini berbentuk sarang ayam.
+
+Namun, di tengah hiruk-pikuk festival, saya mulai memperhatikan sesuatu yang aneh. Bukan keanehan unggas, tapi keanehan yang berbeda. Orang-orang yang paling 'unggas'—yang paling keras berkotek, paling meyakinkan berjalan seperti bebek—adalah orang-orang yang sama yang saya lihat hampir setiap hari membeli Selai Cap Jempol Nungging dalam jumlah besar. Dan dengungan aneh dari menara radio itu... sepertinya lebih keras dan lebih sering terdengar akhir-akhir ini, terutama saat festival mencapai puncaknya. Sebuah ide gila, bahkan lebih gila dari vibrasi unggas, mulai terbentuk di benak saya.
+
+## Rapat Desa yang Lebih Kacau dari Kandang Ayam
+
+Tentu saja, tidak semua orang terbawa arus unggasologi. Ada minoritas yang skeptis, termasuk saya, meskipun saya lebih memilih mengamati dari jauh. Ada juga kelompok ibu-ibu PKK yang merasa festival unggas ini "kurang berfaedah" dan lebih memilih mengadakan lomba menghias tumpeng. Konflik mulai muncul. Perdebatan sengit terjadi di grup WhatsApp antara kubu "Pro-Unggas" dan "Anti-Bebekisme."
+
+Pak Lurah, merasakan tekanan dari berbagai pihak (dan mungkin juga karena ikan koinya mulai terlihat stres mendengar suara kotekan terus-menerus), memutuskan untuk mengadakan rapat desa darurat. Tujuannya? Mencapai konsensus tentang bagaimana Lempuyang Wangi harus melangkah maju: sebagai masyarakat unggas yang tercerahkan atau kembali ke... yah, apa pun Lempuyang Wangi sebelumnya.
+
+Rapat itu diadakan di balai desa yang pengap dan penuh sesak. Profesor Zulkifli duduk di depan, diapit oleh para pengikutnya yang paling setia, beberapa masih mengenakan atribut unggas ringan seperti jengger palsu atau syal bulu. Kelompok skeptis duduk di sisi lain, dipimpin oleh Bu Retno dari kependudukan yang membawa setumpuk data statistik tentang penurunan produktivitas kelurahan sejak "era unggas" dimulai. Saya, tentu saja, duduk di belakang, dekat pintu keluar, siap melarikan diri jika situasi berubah menjadi lempar-lemparan kursi (sebuah kemungkinan yang tidak bisa dikesampingkan di Lempuyang Wangi).
+
+Rapat dimulai dengan Pak Lurah membacakan agenda dengan suara monoton, sesekali terbatuk canggung ketika hampir mengucapkan "pok pok pok." Lalu Profesor Zulkifli diberi kesempatan bicara. Ia meluncurkan pidato berapi-api tentang konspirasi anti-unggas, kekuatan penyembuhan dari kokokan subuh, dan bagaimana menolak vibrasi unggas sama saja dengan menolak kebahagiaan itu sendiri. Argumennya didukung oleh testimoni dari beberapa warga. Pak Bejo bersaksi bagaimana gaya berjalan ayamnya telah menyembuhkan sakit pinggangnya. Bu Parmi mengklaim resep gado-gado barunya yang terinspirasi bebek telah meningkatkan omzetnya (meskipun beberapa orang mengeluh rasanya jadi agak terlalu 'amis').
+
+Kemudian giliran kelompok skeptis. Bu Retno memaparkan data tentang meningkatnya jumlah laporan kehilangan sandal jepit (diduga digunakan untuk bahan kostum), menurunnya kehadiran di posyandu karena warga lebih memilih "meditasi menetaskan diri," dan keluhan dari kelurahan sebelah tentang suara berisik di malam hari. Argumennya logis, terstruktur, dan didukung fakta. Tentu saja, itu membuatnya sangat tidak populer di ruangan itu.
+
+Debat memanas. Suara-suara meninggi. Tuduhan dilontarkan. Ada yang menuduh Bu Retno sebagai agen rahasia dari "Federasi Kucing Antar-Dimensi" (sebuah anggukan halus pada teori lama Profesor Zulkifli). Ada yang menuduh Profesor Zulkifli hanya mencari keuntungan pribadi dari penjualan buku panduan "Menjadi Bebek dalam 7 Hari."
+
+Di tengah kekacauan itu, saya, Gondo Wiguno, biasanya seorang pengamat pasif, tiba-tiba merasa dorongan untuk berbicara. Mungkin karena campuran antara kejengkelan, rasa ingin tahu, dan efek samping dari tiga kaleng soda berkafein tinggi yang saya minum sebelumnya. Saya mengangkat tangan dengan ragu.
+
+Ajaibnya, Pak Lurah melihat saya. "Ya, Gondo? Ada masukan?"
+
+Semua mata tertuju pada saya. Hening. Bahkan dengungan radio seolah berhenti sejenak. Saya menelan ludah, buku catatan tutup botol saya terasa berat di saku.
+
+"Eh... Bapak-bapak, Ibu-ibu," saya memulai dengan suara agak bergetar. "Saya hanya... bertanya-tanya. Apakah ada yang memperhatikan... pola konsumsi Selai Cap Jempol Nungging akhir-akhir ini? Atau... dengungan dari menara radio itu?"
+
+Profesor Zulkifli menatap saya dengan pandangan meremehkan. "Anak muda, ini diskusi tentang pencerahan spiritual, bukan tentang selai atau gangguan frekuensi radio!"
+
+"Tapi..." saya mencoba melanjutkan, "Bagaimana jika... bagaimana jika kegilaan ini... maksud saya, pencerahan ini... tidak ada hubungannya dengan batu itu sama sekali?"
+
+Sebelum saya bisa menjelaskan lebih lanjut, terjadi keributan di pintu masuk. Mang Udin, petugas kebersihan/peniup terompet, menerobos masuk dengan napas terengah-engah. "Gawat! Gawat! Pabrik selai... menara radio...!"
+
+## Resolusi yang Mengecewakan (dan Sedikit Lengket)
+
+Ternyata, secara kebetulan yang hanya mungkin terjadi di Lempuyang Wangi, dua peristiwa terjadi hampir bersamaan. Pertama, Pabrik Selai Cap Jempol Nungging tiba-tiba mengumumkan penarikan kembali produk batch terbaru mereka. Alasannya? Kesalahan formulasi yang tidak disengaja, melibatkan penggunaan pemanis eksperimental baru yang diimpor dari negara antah berantah, yang efek sampingnya (tertulis dalam cetakan super kecil di brosur pemasok) adalah "kecenderungan sementara untuk meniru perilaku fauna lokal, terutama unggas, dan keinginan kuat untuk berkumpul dalam kelompok besar."
+
+Kedua, pada saat yang hampir bersamaan, teknisi dari Radio Suara Lempuyang Menggelegar akhirnya datang untuk memperbaiki menara pemancar. Penyebab dengungan aneh itu? Bukan tikus atau cuaca buruk, tapi seekor burung beo peliharaan manajer stasiun yang entah bagaimana berhasil masuk ke ruang kontrol dan secara tidak sengaja menyetel osilator frekuensi ke tingkat yang, menurut teknisi, "secara teoritis bisa mengganggu pola gelombang otak ringan pada individu yang rentan, terutama jika dikombinasikan dengan konsumsi zat psikoaktif tertentu... atau selai yang sangat aneh."
+
+Berita ini menyebar di rapat desa seperti api membakar tumpukan bulu ayam kering. Ada keheningan yang canggung. Lalu, perlahan-lahan, orang-orang mulai saling pandang. Jengger palsu dilepas. Paruh kardus diturunkan. Suara "kukuruyuk" dan "kwek-kwek" menghilang, digantikan oleh gumaman malu dan batuk-batuk kecil.
+
+Profesor Zulkifli Merdeka tampak pucat pasi. "Ini... ini pasti konspirasi! Mereka mencoba membungkam kebenaran unggas!" teriaknya, tapi suaranya kurang meyakinkan. Ia mencoba mengutip beberapa ayat lagi dari "Prasasti Kolam Koi," tapi momentumnya sudah hilang. Perlahan, ia menyelinap keluar dari balai desa, mungkin untuk menulis postingan blog baru tentang konspirasi selai dan radio.
+
+Kegilaan massal mereda secepat datangnya. Festival unggas dibatalkan. Kostum-kostum disembunyikan di bagian terdalam lemari. Orang-orang berhenti berjalan seperti ayam dan berbicara seperti bebek. Mereka kembali ke keanehan normal mereka masing-masing. Pak Lurah kembali fokus pada prediksi sepak bola ikan koinya. Bu Parmi kembali ke resep gado-gado aslinya (meskipun beberapa pelanggan mengaku sedikit merindukan rasa 'amis' yang unik itu). Pak Bejo kembali berpatroli dengan gaya normal, meskipun sesekali saya masih melihatnya menganggukkan kepala secara ritmis saat tidak ada yang melihat.
+
+Dan batu prasasti itu? Setelah kehebohan mereda, batu itu diletakkan begitu saja di sudut kantor kelurahan, di sebelah tumpukan formulir pajak bumi dan bangunan yang belum diurus. Beberapa minggu kemudian, seorang ahli geologi sungguhan (bukan tipe Profesor Zulkifli) kebetulan berkunjung untuk urusan lain. Ia melihat batu itu, memeriksanya sebentar, dan berkata, "Oh, ini menarik. Ini sepertinya batu bekas pemberat jala nelayan dari abad ke-19. Goresan-goresan ini? Mungkin hanya bekas tergores jangkar atau karang. Tidak ada artinya."
+
+Tentu saja, tidak ada yang memberitahu warga. Biarlah mereka mengenang "Wahyu Unggas" sebagai sebuah episode aneh dalam sejarah Lempuyang Wangi. Saya sendiri, Gondo Wiguno, menyimpan catatan lengkapnya, tentu saja. Dan saya masih mengamati menara radio itu. Dan saya tidak pernah menyentuh Selai Cap Jempol Nungging lagi. Beberapa misteri lebih baik dibiarkan tidak terpecahkan, terutama jika melibatkan unggas dan selai yang mencurigakan. Lempuyang Wangi kembali 'normal', setidaknya menurut standar kami. Dan mesin fotokopi saya? Entah kenapa, sekarang ia hanya mau mencetak gambar-gambar bebek.
+
+---
+
+**Illustration:** "A chaotic town square in Lempuyang Wangi during the 'Avian Vibration Synchronisation Festival'. Absurdist scene: villagers in clumsy, homemade chicken and duck costumes (cardboard beaks, broom wings) are doing awkward poultry-like dances. In the center, Mayor Jumantoro nervously gives a speech from a podium made of stacked jam jars, occasionally making 'pok pok pok' sounds. Professor Zulkifli, wearing an oversized batik robe and cracked glasses, gestures wildly towards a mundane-looking stone on a pedestal. In the foreground, Gondo Wiguno, a nerdy clerk, discreetly takes notes in a bottle cap collection book, looking mildly horrified and amused. A radio tower in the background emits a visible 'buzzing' effect. The overall style is whimsical, slightly unsettling, and very colorful in a tacky way."

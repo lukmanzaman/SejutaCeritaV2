@@ -1,0 +1,65 @@
+# Mekik Empat Benua
+
+## Pendahuluan yang Mungkin Tidak Perlu
+
+Laporan ini, yang entah bagaimana berakhir di meja Anda alih-alih di tempat sampah daur ulang atau sebagai alas sangkar burung beo milik Deputi Menteri Urusan Keganjilan Minor, adalah upaya gemilang (atau setidaknya, upaya yang melibatkan kertas dan tinta) untuk merangkum peristiwa Kejuaraan Mengembik Internasional (KMI) ke-73. Jika Anda bertanya-tanya mengapa ada KMI ke-73 padahal sejarah peradaban modern hanya mencatat sekitar, yah, tidak sampai 73 kali periode di mana kompetisi semacam ini tampak sebagai ide bagus, jawabannya tersembunyi dalam labirin birokrasi Kementerian Urusan Peternakan dan Keganjilan (KUPK) yang sama membingungkannya dengan instruksi perakitan perabot murah dari Swedia.
+
+Nama saya Barnaby Buttercup, Staf Junior Divisi Dokumentasi Peristiwa Kurang Penting (Sub-bagian Hewan Berkuku Genap Non-Komersial). Tugas saya biasanya melibatkan pengarsipan formulir permintaan cuti sakit hamster peliharaan para pejabat atau menghitung jumlah staples yang hilang secara misterius setiap kuartal. Namun, minggu lalu, nasib buruk (atau mungkin kesalahan penempatan memo antar-kantor) melemparkan saya ke pusat perhatian—atau setidaknya, ke pinggir lapangan berumput yang berbau seperti kambing basah dan ambisi yang kandas—untuk meliput KMI ke-73. "Ini kesempatan emas, Barnaby!" seru atasan saya, Pak Pustule, dengan antusiasme yang biasanya ia cadangkan untuk menemukan diskon donat di kantin. "Liput dengan semangat!" Semangat saya saat itu lebih condong pada semangat ingin segera pulang dan menonton ulang serial detektif tentang polisi tupai.
+
+KMI, bagi yang belum tahu (dan beruntunglah Anda), adalah ajang adu gengsi empat tahunan di mana bangsa-bangsa mengirimkan perwakilan terbaik mereka dari spesies Capra aegagrus hircus untuk bersaing dalam serangkaian disiplin ilmu yang tampaknya dirancang oleh seseorang yang terlalu banyak minum teh kamomil basi sambil membaca buku panduan pajak. Reputasinya? Campuran antara kekhidmatan Olimpiade yang dibuat-buat dan kekacauan absolut festival keju lokal yang salah urus.
+
+## Arena Kegemparan dan Peserta Berbulu
+
+Lokasi KMI tahun ini dipilih dengan logika yang hanya bisa dipahami oleh panitia penyelenggara: sebuah kompleks pabrik biskuit tua yang ditinggalkan di pinggiran kota industri yang terlupakan. Aroma samar mentega tengik dan harapan yang hancur masih menguar di udara, bercampur dengan aroma khas kambing yang lebih pekat. Lapangan utama adalah hamparan rumput sintetis berwarna hijau mencolok yang tampaknya memancarkan sedikit radiasi rendah—atau mungkin itu hanya ilusi optik yang disebabkan oleh desain seragam panitia yang berwarna oranye dan ungu neon.
+
+Di tengah hiruk-pikuk ini, berdirilah Tuan Placidus P. Plung, Ketua Komite Penyelenggara KMI, seorang pria plontos dengan kacamata setebal dasar botol soda, yang memegang setumpuk formulir rangkap tiga seolah-olah itu adalah kunci menuju pencerahan universal. Obsesinya pada formulir sudah menjadi legenda di KUPK. Ada rumor bahwa ia pernah mencoba membuat formulir untuk meminta izin mengisi formulir. Kehadirannya selalu menandakan satu hal: kerumitan birokratis akan segera meningkat secara eksponensial.
+
+Para kontestan sendiri adalah pemandangan yang patut (atau mungkin tidak patut) disaksikan. Ada Jean-Pierre, kambing Saanen dari Prancis, lengkap dengan baret miring dan tatapan mata yang seolah merenungkan absurditas keberadaan (atau mungkin hanya memikirkan seember dedak). Dikenal karena kemampuan mengembiknya yang puitis, meskipun beberapa curiga itu hanya suara perutnya yang keroncongan. Lalu Helga, seekor kambing Nubian dari Jerman, dengan efisiensi mengunyah yang presisi dan tatapan menilai yang bisa membuat insinyur paling teliti pun merasa minder. Kemudian Dmitri, kambing Angora dari Rusia, yang janggutnya begitu lebat dan misterius hingga dikabarkan bisa digunakan untuk menyelundupkan mikrofilm atau sendok sup berukuran kecil. Tak ketinggalan Chad, seekor kambing Boer dari Amerika Serikat, yang berjalan dengan gaya sombong dan tampaknya percaya bahwa mengembik lebih keras otomatis berarti lebih baik.
+
+Pendukung dari masing-masing negara juga hadir, mengibarkan bendera mini, meneriakkan slogan-slogan dalam berbagai bahasa (yang terdengar sama saja seperti "Mbeeek!"), dan sesekali terlibat dalam perdebatan sengit tentang superioritas jenis rumput lokal mereka. Suasananya tegang, penuh antisipasi, dan sedikit berbau pupuk kandang.
+
+## Babak Aneh Bin Ajaib
+
+Kompetisi dimulai dengan cabang "Mengembik Melodis". Para kambing, satu per satu, dibawa ke podium kecil (yang mencurigakan mirip peti sabun terbalik) dan diharapkan menghasilkan suara embikan yang tidak hanya nyaring tetapi juga memiliki kualitas musikal tertentu. Jean-Pierre menghasilkan serangkaian suara melankolis yang oleh penerjemah kambing resmi (seorang pria gugup bernama Ferdinand yang mengaku belajar bahasa kambing dari kaset kursus korespondensi yang meragukan) diterjemahkan sebagai "Ode untuk Rumput yang Hilang". Chad, sebaliknya, hanya mengembik sekencang-kencangnya hingga beberapa jendela di pabrik biskuit tua itu bergetar. Juri, yang terdiri dari tiga pensiunan peternak yang tampaknya lebih tertarik pada isi termos kopi mereka, memberikan nilai yang tampak acak.
+
+Berikutnya adalah "Mengunyah Efisien". Para kambing diberi seikat rumput yang identik dan dinilai berdasarkan kecepatan, ketelitian, dan "gaya artistik" mengunyah. Helga dari Jerman tampil memukau, mengunyah dengan irama metronomik yang nyaris sempurna, tidak menyisakan sehelai pun. Dmitri, sementara itu, tampaknya lebih tertarik menyembunyikan sebagian rumput di janggutnya, mungkin untuk camilan nanti. Chad mencoba mengintimidasi rumputnya dengan tatapan tajam sebelum melahapnya dalam tiga kunyahan besar, yang membuatnya tersedak sejenak.
+
+Lalu ada cabang yang paling membingungkan: "Tatapan Paling Kosong". Kambing-kambing diminta untuk menatap ke kejauhan dengan ekspresi sedatar mungkin selama lima menit penuh. Ini adalah ujian ketahanan mental dan kemampuan untuk tidak memikirkan apa pun—sebuah keterampilan yang, harus diakui, dimiliki secara alami oleh banyak kambing. Jean-Pierre tampak unggul di sini, tatapannya begitu hampa hingga beberapa penonton melaporkan merasa sedikit pusing. Namun, seekor lalat yang mendarat di hidungnya membuatnya gagal di detik-detik terakhir.
+
+Selama semua ini, saya mencatat dengan tekun (atau setidaknya, berpura-pura tekun sambil diam-diam menggambar seekor naga di margin buku catatan saya). Narasi saya mungkin sedikit melenceng di sana-sini, dipengaruhi oleh kebosanan, aroma pabrik, dan fakta bahwa Ferdinand si penerjemah kambing semakin lama semakin terdengar seperti sedang menirukan suara mesin pemotong rumput rusak.
+
+## Skandal, Formulir, dan Seekor Penyusup
+
+Seperti acara internasional bergengsi lainnya (atau acara apa pun yang melibatkan lebih dari dua orang dan satu opini), KMI ke-73 tidak luput dari skandal. Tim Prancis mengajukan protes resmi, menuduh Jean-Pierre sebenarnya tidak mengonsumsi doping fisik, melainkan "doping filosofis"—diduga ia diam-diam mendengarkan rekaman kuliah Sartre sebelum bertanding, memberinya keunggulan eksistensial yang tidak adil dalam cabang "Mengembik Melodis". Protes ini ditulis dalam formulir setebal 12 halaman yang segera ditambahkan ke tumpukan dokumen Pak Placidus.
+
+Kemudian, Helga dari Jerman didiskualifikasi dari cabang "Mengunyah Efisien" setelah analisis video menunjukkan bahwa rumputnya telah dipotong sebelumnya menggunakan teknologi laser presisi tinggi, memberinya keuntungan aerodinamis saat dikunyah. Tim Jerman membantah keras, mengklaim itu adalah "optimalisasi proses alami".
+
+Di tengah kekisruhan ini, muncullah Pak Placidus P. Plung, melambai-lambaikan formulir baru: "Formulir Klarifikasi Insiden dan Potensi Pelanggaran Kode Etik Hewani (Revisi 3.14b)". Formulir ini begitu rumit hingga membutuhkan formulir pendamping untuk menjelaskan cara mengisinya. Semua orang tampak semakin bingung, kecuali Pak Placidus, yang wajahnya berseri-seri seperti baru saja menemukan kesalahan ketik di peraturan pajak.
+
+Dan tepat ketika situasi terasa tidak bisa lebih absurd lagi, seekor kambing lokal yang kurus dan tampak bandel, yang kemudian dikenal sebagai "Si Badung", menyelinap masuk ke arena. Ia tidak terdaftar, tidak memiliki tim pendukung, dan jelas-jelas tidak peduli pada peraturan apa pun. Ia hanya berkeliaran, mengunyah beberapa bunga plastik dekoratif, dan menatap Pak Placidus dengan ekspresi yang bisa diartikan sebagai campuran antara rasa ingin tahu dan ancaman halus.
+
+## Final yang Lebih Kacau dari Sarapan Pagi di Rumah Sakit Jiwa
+
+Final KMI adalah gabungan dari semua cabang, sebuah pentathlon kambing yang dirancang untuk menguji semua aspek "kambing-ness" yang dianggap penting oleh panitia. Suasana tegang. Para pendukung semakin riuh. Ferdinand si penerjemah tampak di ambang gangguan saraf, terjemahannya kini mencakup suara-suara aneh dan referensi yang tidak jelas tentang teori konspirasi alien kadal.
+
+Jean-Pierre mencoba memberikan pidato filosofis melalui embikan, yang diterjemahkan Ferdinand sebagai, "Mengapa kita di sini? Apakah rumput ini nyata? Mbeeeek!" Helga berdiri kaku, mungkin menghitung sudut optimal untuk serangan mengunyah berikutnya. Dmitri gelisah, sepertinya ada sesuatu yang hilang dari janggutnya (belakangan diketahui itu adalah kunci mobil salah satu juri). Chad hanya berlari berputar-putar, mencoba menarik perhatian.
+
+Di puncak ketegangan, saat Pak Placidus hendak membacakan "Prosedur Penilaian Akhir Sub-ayat 7, Bagian C", Si Badung mendekat. Dengan gerakan cepat dan gesit yang mengejutkan semua orang, ia merebut tumpukan formulir penting dari tangan Pak Placidus dan, tanpa ragu sedikit pun, mulai memakannya. Satu per satu. Formulir rangkap tiga, formulir klarifikasi, bahkan formulir pendamping untuk mengisi formulir. Semuanya lenyap ditelan si kambing penyusup.
+
+Pak Placidus membeku, mulutnya ternganga, matanya di balik kacamata tebal memancarkan kengerian murni. Para juri saling pandang, kebingungan. Para pendukung terdiam, lalu beberapa mulai tertawa terbahak-bahak. Kekacauan pecah. Beberapa kambing peserta lain tampaknya terinspirasi oleh aksi Si Badung dan mulai mencoba memakan apa saja yang ada di dekat mereka—bendera, topi penonton, bahkan sepatu salah satu kameramen.
+
+Menurut catatan saya (yang mungkin sedikit tercoreng saus mustard dari makan siang saya), pada titik ini, seekor merpati entah bagaimana berhasil menerbangkan wig salah satu juri, sementara Ferdinand mulai mengoceh dalam bahasa yang jelas bukan bahasa kambing atau bahasa manusia yang dikenal.
+
+## Kesimpulan yang Sama Sekali Tidak Menyimpulkan Apa Pun
+
+Tanpa formulir penilaian resmi, para juri terpaksa berimprovisasi. Setelah berdebat sengit selama dua puluh menit (yang sebagian besar dihabiskan untuk menyalahkan satu sama lain dan mengeluh tentang kualitas kopi), mereka mengambil keputusan.
+
+Si Badung, si kambing lokal pemakan formulir, secara aklamasi tidak resmi dinobatkan sebagai pahlawan hari itu. Penonton bersorak untuknya. Ia bahkan mendapat tepukan lembut di kepala dari seorang petugas keamanan yang tampaknya terkesan dengan keberaniannya menghadapi birokrasi.
+
+Namun, piala resmi KMI ke-73, sebuah piala emas berbentuk kambing bertanduk spiral yang aneh, secara keliru diberikan kepada perwakilan dari Liechtenstein (negara yang bahkan tidak mengirim kambing, hanya seorang turis yang kebetulan lewat dan terlihat bingung). Kesalahan administrasi, tentu saja. Memo pemenang yang sebenarnya mungkin terselip di antara formulir permintaan staples saya.
+
+Jadi, begitulah laporan saya dari Kejuaraan Mengembik Internasional ke-73. Sebuah acara yang membuktikan bahwa jika Anda mengumpulkan cukup banyak kambing, birokrat, dan rumput sintetis di satu tempat, tingkat absurditasnya bisa mencapai level yang mengkhawatirkan. Saya tidak yakin apakah laporan ini berguna, tetapi setidaknya kertasnya cukup menyerap jika Anda tidak sengaja menumpahkan teh. Saya pribadi merasa sedikit tercerahkan, atau mungkin itu hanya efek sisa dari aroma pabrik biskuit. Kembali ke tugas menghitung staples.
+
+---
+
+**Illustration:** "A chaotic scene at an international goat competition held in an old biscuit factory. In the center, a skinny, mischievous-looking local goat (Si Badung) is gleefully eating a large stack of official-looking forms (triplicate carbon copies visible). A bald man in thick glasses and a neon orange-purple uniform (Pak Placidus) looks on in utter horror, mouth agape. Other goats are causing mayhem in the background: one wearing a beret looks philosophical (Jean-Pierre), another looks sternly efficient (Helga), one has a ridiculously bushy beard (Dmitri), and another looks overly confident (Chad). Confused judges, cheering crowds waving mini flags, and a nervous translator sweating profusely complete the scene. Style: Absurdist cartoon, reminiscent of humorous British sci-fi illustrations, detailed and comical."

@@ -1,0 +1,91 @@
+# Mandat Buih Mengambang
+
+## Proklamasi Pagi yang Licin
+
+Semua bermula pada hari Selasa yang unremarkable, jenis Selasa di mana satu-satunya peristiwa penting yang diharapkan terjadi adalah diskon mingguan untuk acar lobak di supermarket lokal. Namun, alam semesta, dalam kebijaksanaannya yang seringkali membingungkan dan agak lengket, punya rencana lain. Pukul 07:17 pagi, tepat saat Djoko Pangaribuan sedang berjuang untuk membedakan antara kaus kakinya yang berwarna biru tua dan hitam pekat di bawah pencahayaan apartemennya yang terkenal pelit, sebuah pamflet berwarna pastel mendarat dengan bunyi 'plop' basah di balkonnya.
+
+Pamflet itu tidak diantar oleh tukang pos biasa, yang terkenal karena kemampuannya melemparkan surat tagihan dengan akurasi yang menyaingi penembak jitu Olimpiade. Tidak, pamflet ini diantarkan oleh seekor merpati gemuk berwarna abu-abu kusam yang mengenakan seragam miniatur berwarna biru langit dan topi yang terlalu kecil. Merpati itu, setelah menyelesaikan tugasnya, hinggap sejenak di pagar balkon, mematuk-matuk dadanya dengan bangga seolah baru saja menyampaikan Deklarasi Kemerdekaan, lalu terbang dengan gaya yang menunjukkan bahwa ia terlambat untuk rapat penting mengenai strategi distribusi remah roti.
+
+Djoko, seorang pria yang hidupnya diatur oleh spreadsheet dan ketakutan kronis akan audit pajak mendadak, mengambil pamflet itu dengan hati-hati. Kertasnya terasa aneh, sedikit licin, dan beraroma samar seperti... melon dan birokrasi. Judulnya ditulis dengan huruf melengkung yang tampak terlalu ceria untuk sebuah dokumen resmi: **"REGULASI BARU KUALITAS UDARA AMBIEN MELALUI EMISI BUIH TERKONTROL (REVISI 7.2b)"**.
+
+Di bawahnya, dalam font yang lebih kecil tapi tak kalah otoritatif, tertera inti dari pesan tersebut: Mulai pukul 00:01 hari berikutnya, setiap rumah tangga diwajibkan untuk menghasilkan dan memelihara minimal dua puluh (20) gelembung sabun berkualitas standar setiap jam, antara pukul 08:00 hingga 18:00. Kegagalan untuk mematuhi akan dikenakan denda progresif, kemungkinan pencabutan subsidi kupon diskon acar lobak, dan dalam kasus pelanggaran berat, kunjungan dari Inspektorat Jenderal Gelembung Udara Metropolitan (IJGUM).
+
+Djoko membaca ulang kalimat itu. Lalu membacanya lagi, kali ini sambil memutar pamflet untuk memeriksa apakah ada lelucon tersembunyi di baliknya. Tidak ada. Hanya ada daftar spesifikasi teknis untuk "gelembung berkualitas standar": diameter minimal 5 cm, waktu melayang minimal 15 detik sebelum pecah, tingkat iridesensi (kemampuan memantulkan warna pelangi) antara 3.7 hingga 4.5 pada Skala Kilap Popok Bayi (SKPB), dan, yang paling membingungkan, "jejak emosional netral hingga sedikit ceria".
+
+"Jejak emosional?" gumam Djoko pada pot kaktusnya yang selalu tampak menghakimi. "Bagaimana caranya mengukur emosi gelembung?" Kaktus itu, tentu saja, tidak menjawab, hanya terus memancarkan aura superioritas berduri.
+
+Sebuah catatan kaki kecil di bagian paling bawah pamflet, hampir tak terlihat, menyebutkan bahwa sabun merek "Bening Ceria" dengan formula Pro-Kilau™ sangat direkomendasikan untuk mencapai hasil optimal dan kepatuhan yang mudah. Djoko samar-samar ingat pernah melihat iklan sabun itu, menampilkan keluarga yang tertawa histeris sambil dikelilingi gelembung raksasa di taman yang tampak terlalu hijau untuk menjadi nyata. Saat itu ia menganggapnya sebagai puncak keanehan pemasaran. Kini, keanehan itu tampaknya telah meresap ke dalam struktur realitasnya.
+
+## Buih, Peluh, dan Air Mata (Sabun)
+
+Hari-hari berikutnya di kota berubah menjadi pemandangan yang surealis. Pagi tidak lagi disambut dengan kicauan burung atau deru lalu lintas, melainkan oleh suara kolektif tiupan lembut dan letupan kecil yang tak terhitung jumlahnya. Jalanan dipenuhi warga yang membawa alat peniup gelembung darurat – sedotan yang dimodifikasi, gantungan baju yang dibengkokkan, bahkan beberapa orang mencoba menggunakan pipa knalpot tua dengan hasil yang bisa ditebak (yaitu, asap hitam pekat, bukan gelembung).
+
+Antrean panjang mengular di luar toko-toko yang menjual sabun "Bening Ceria", yang harganya naik tiga kali lipat dalam semalam. Rak-rak kosong melompong, memicu kepanikan ringan dan rumor pasar gelap sabun cuci piring yang diencerkan atau sampo anti-ketombe yang diklaim memiliki "potensi iridesensi tersembunyi".
+
+Djoko Pangaribuan, pria yang metodenya dalam menghadapi krisis adalah dengan membuat daftar pro dan kontra yang sangat detail, mendapati dirinya benar-benar tidak siap. Usaha pertamanya menghasilkan gelembung seukuran kacang polong yang langsung pecah dengan bunyi 'pffft' menyedihkan. Usaha kedua menghasilkan busa tebal yang lebih mirip krim cukur daripada sesuatu yang bisa melayang dengan anggun. Ia mencoba berbagai konsentrasi sabun, suhu air, bahkan mencoba meniup dengan sudut bibir yang berbeda berdasarkan diagram aerodinamika yang ia temukan di forum daring pecinta layang-layang. Hasilnya tetap sama: kegagalan yang memalukan dan lantai kamar mandi yang semakin licin.
+
+Sementara itu, tetangganya, Ratmi Ngadirejo, seorang pensiunan guru seni yang antusiasmenya seringkali melampaui kepraktisan, menyambut mandat baru ini dengan semangat membara. "Ini kesempatan kita untuk berkreasi, Djoko!" serunya dari balkon sebelah suatu pagi, sambil dengan bangga mengacungkan alat peniup gelembung yang terbuat dari saringan teh antik dan gagang sapu. "Lihat! Aku hampir berhasil membuat gelembung berbentuk dodekahedron!" Gelembung yang ia maksud lebih mirip amuba yang kejang-kejang sebelum akhirnya menyerah pada gravitasi dan meletus di atas tanaman bugenvilnya.
+
+Ratmi segera bergabung dengan "Klub Apresiator Buih Artistik Metropolitan" (KABAM), sebuah kelompok yang bertemu setiap Rabu sore di taman kota untuk berbagi teknik meniup dan mendiskusikan nuansa filosofis dari gelembung yang pecah terlalu cepat. Dari sudut pandang Ratmi, mandat ini bukan beban, tapi kanvas baru untuk ekspresi diri. Ia mulai bereksperimen dengan menambahkan pewarna makanan (hasilnya: gelembung berwarna lumpur yang menodai trotoar) dan glitter (hasilnya: gelembung berat yang jatuh seperti batu kecil berkilauan). Laporannya di pertemuan KABAM selalu penuh semangat, meskipun bukti visual keberhasilannya selalu kurang meyakinkan.
+
+## Kedatangan Inspektur Blotong
+
+Ketakutan terbesar warga terwujud dalam bentuk Inspektur Blotong dari IJGUM. Pak Blotong adalah perwujudan birokrasi yang berjalan dan berbicara. Ia seorang pria pendek gempal dengan kumis terpangkas rapi yang tampak digambar dengan spidol permanen, kacamata berbingkai tebal yang selalu melorot ke ujung hidungnya, dan seragam biru langit yang sama dengan merpati pengantar pamflet, hanya saja ukurannya lebih besar dan dilengkapi lencana emas berbentuk gelembung sabun.
+
+Inspektur Blotong bergerak dari rumah ke rumah dengan sebuah alat yang tampak seperti persilangan antara pengering rambut era disko dan detektor logam alien. Alat itu mengeluarkan bunyi 'bip' dan 'boop' yang konstan, memiliki layar kecil yang menampilkan grafik garis bergelombang, dan antena yang berputar-putar tak menentu. Namanya, menurut plakat kecil di sisinya, adalah "Analisator Spektrum Kilau dan Durabilitas Buih Udara Versi 3.14 (Beta)".
+
+Kunjungan Inspektur Blotong ke apartemen Djoko adalah peristiwa yang akan menghantui mimpi buruk akuntan itu selama berminggu-minggu. Blotong masuk tanpa banyak bicara, alatnya berbunyi lebih keras di dalam ruangan. Ia mengarahkan nosel alat itu ke beberapa gelembung menyedihkan yang berhasil Djoko ciptakan dan masih melayang ragu-ragu di dekat jendela.
+
+"Hmm," gumam Blotong, menatap layar kecilnya. "Diameter 4.8 cm. Kurang 0.2. Durabilitas... 13.7 detik. Di bawah standar." Ia mengetuk-ngetuk layar dengan jari gemuk. "Tingkat iridesensi 3.1. Terlalu suram. Dan jejak emosionalnya... agak cemas."
+
+"Cemas?" tanya Djoko tak percaya. "Bagaimana bisa gelembung merasa cemas?"
+
+Inspektur Blotong menatap Djoko dari atas kacamatanya. "Partikel sabun, Pak Pangaribuan, sangat sensitif terhadap medan psiko-atmosferik di sekitarnya. Suasana hati Anda tercermin dalam tegangan permukaan gelembung. Terlalu banyak kecemasan membuat molekul air enggan bekerja sama dengan molekul sabun. Sains dasar." Penjelasan itu disampaikan dengan nada datar yang menyiratkan bahwa hanya orang bodoh yang tidak memahami fisika emosional buih sabun.
+
+Djoko hanya bisa melongo.
+
+"Ini peringatan pertama, Pak Pangaribuan," kata Blotong sambil mencetak slip denda kecil dari alatnya. Slip itu beraroma lavender dan sedikit lembab. "Tingkatkan keceriaan ambien Anda dan gunakan sabun yang direkomendasikan. Kami akan kembali." Dengan itu, Inspektur Blotong berbalik dan pergi, meninggalkan Djoko dengan denda sebesar "tiga unit apresiasi estetika udara" (yang menurut catatan kaki setara dengan biaya makan siang sederhana di kantin IJGUM) dan perasaan absurditas yang mendalam.
+
+Dari sudut pandang Inspektur Blotong, pekerjaannya adalah puncak pengabdian sipil. Setiap hari ia berhadapan dengan warga yang lalai, yang gelembungnya kurang berkilau, terlalu cepat pecah, atau, yang paling parah, menunjukkan emosi negatif. Laporan hariannya penuh dengan istilah teknis seperti "fluktuasi tegangan permukaan abnormal", "dispersi cahaya sub-optimal", dan "kontaminasi aura pesimisme". Ia yakin bahwa pekerjaannya penting untuk menjaga moral kota dan, entah bagaimana, mencegah keruntuhan tatanan sosial. Ia tidak pernah mempertanyakan mengapa gelembung sabun menjadi begitu penting; tugasnya adalah menegakkan aturan, bukan memahaminya.
+
+## Efek Samping yang Menggelegak
+
+Minggu-minggu berlalu. Kota itu kini diselimuti lapisan tipis residu sabun yang berkilauan di bawah sinar matahari. Udara terasa lebih bersih, mungkin, tapi juga sedikit lengket. Namun, sesuatu yang aneh mulai terjadi.
+
+Pertama, gelembung-gelembung itu mulai bertahan lebih lama. Jauh lebih lama. Beberapa terlihat melayang selama berjam-jam, bahkan berhari-hari, membentuk kumpulan-kumpulan transparan raksasa di atas gedung-gedung tinggi. Mereka tampak seperti ubur-ubur hantu yang malas berenang di langit biru.
+
+Kedua, warna iridesensinya menjadi semakin intens. Gelembung-gelembung itu kini memantulkan spektrum warna yang belum pernah terlihat sebelumnya – ungu yang berdenyut, hijau limau elektrik, dan biru yang begitu dalam hingga terasa menarik pandangan mata. Beberapa warga melaporkan merasa pusing setelah menatap gelembung-gelembung itu terlalu lama.
+
+Ketiga, dan yang paling meresahkan, adalah efeknya pada satwa liar lokal. Burung-burung terlihat terbang dengan pola yang tidak menentu setelah mematuk gelembung yang melayang, seringkali berakhir dengan menabrak jendela atau tiang lampu dengan ekspresi bingung di wajah kecil mereka. Kucing-kucing kota mulai menunjukkan ketertarikan aneh pada gelembung, mengejar dan menerkamnya dengan obsesif, lalu duduk termenung selama berjam-jam setelahnya. Ada rumor tentang seekor anjing pudel yang, setelah menjilat genangan air sabun "Bening Ceria", mulai mengklaim bisa berkomunikasi dengan tupai melalui telepati (klaim ini belum diverifikasi secara independen).
+
+Pasar gelap, yang awalnya berfokus pada sabun murah non-standar, kini bergeser. Muncul permintaan untuk sabun "Bening Ceria" asli, tetapi dengan modifikasi rahasia. Ada penjual yang menawarkan sabun yang diklaim menghasilkan gelembung yang bisa bertahan seminggu, atau gelembung yang bisa berubah warna sesuai perintah suara, atau bahkan gelembung yang (menurut iklan bisik-bisik) bisa membawa pesan singkat terenkripsi. Djoko, yang putus asa untuk menghindari denda lebih lanjut, nyaris tergoda untuk membeli sebotol "Bening Ceria Super Plus" dari seorang pria mencurigakan di gang belakang yang menjanjikan "gelembung patuh standar tanpa perlu senyum palsu".
+
+Momen pencerahan, atau mungkin lebih tepatnya momen "oh-tidak-apa-yang-telah-kita-lakukan", datang ketika sebuah gelembung raksasa berdiameter sepuluh meter, yang telah melayang stabil di atas Menara Jam Kota selama tiga hari, tiba-tiba mulai memancarkan dengungan rendah. Dengungan itu perlahan meningkat dalam frekuensi, menyebabkan jendela bergetar dan tambalan gigi warga berdenyut tidak nyaman. Sinyal televisi dan radio di seluruh kota mendadak mati, digantikan oleh suara statis yang aneh dan pola geometris berwarna-warni di layar.
+
+## Pecahnya Buih Regulasi
+
+Kepanikan melanda Balai Kota, atau lebih tepatnya, melanda bagian Balai Kota yang tidak terlalu sibuk berdebat tentang warna baru untuk tempat sampah umum. Para ilmuwan (yang sebelumnya ditugaskan untuk mempelajari dampak psikologis warna krem pada produktivitas pegawai negeri) dipanggil dalam rapat darurat.
+
+Ternyata, sabun "Bening Ceria" dengan formula Pro-Kilau™ mengandung bahan rahasia yang tidak tercantum dalam daftar komposisi: ekstrak lumut bioluminesen langka yang hanya tumbuh di sisi gelap kawah meteorit yang jatuh di Siberia seratus tahun lalu. Bahan ini, selain memberikan kilau ekstra pada gelembung, juga memiliki sifat piezoelektrik yang tidak terduga. Ketika gelembung mencapai ukuran dan kepadatan tertentu, terutama setelah menyerap polutan udara tertentu (yang secara ironis coba diatasi oleh regulasi ini), ia mulai beresonansi dengan frekuensi radio dan satelit.
+
+Penumpukan gelembung "Bening Ceria" di atmosfer telah menciptakan semacam medan perisai statis raksasa di atas kota, mengacaukan semua bentuk komunikasi nirkabel. Lebih buruk lagi, dengungan aneh yang dipancarkan oleh gelembung raksasa itu tampaknya bertindak sebagai suar, menarik perhatian sesuatu dari... tempat lain. Laporan awal dari observatorium astronomi lokal (yang biasanya mengamati debu antarbintang dan pergerakan harga komoditas) menyebutkan adanya anomali terbang tak dikenal yang mendekat, berbentuk seperti... ngengat raksasa berkilauan yang tampak terbuat dari energi murni dan mungkin sedikit kecewa karena ini bukan pesta nektar kosmik yang dijanjikan.
+
+Pemerintah, dihadapkan pada pilihan antara gangguan sinyal TV permanen, potensi invasi ngengat interdimensional, dan kemarahan warga yang tidak bisa menonton sinetron favorit mereka, melakukan satu-satunya hal yang bisa dilakukan oleh birokrasi yang panik: mencabut peraturan secepat mungkin dan berpura-pura tidak pernah terjadi.
+
+Sebuah pamflet baru, kali ini dicetak di atas kertas daur ulang berwarna coklat kusam dan diantarkan oleh pegawai pos biasa yang tampak kelelahan, didistribusikan keesokan paginya. Isinya singkat: "MANDAT BUIH SABUN DENGAN INI DICABUT EFEKTIF SEGERA. Terima kasih atas partisipasi Anda dalam program percontohan yang sangat sukses ini. Tingkat kebersihan udara dan moral kolektif telah mencapai target yang ditetapkan." Tidak ada penjelasan lebih lanjut. Tidak ada permintaan maaf atas gangguan tersebut.
+
+Inspektur Blotong dipindahkan secara diam-diam ke Departemen Pengawasan Lalu Lintas Siput Taman. Alat Analisator Buihnya disita dan kabarnya digunakan kembali sebagai pembuat kopi otomatis di kantin IJGUM (dengan hasil yang beragam).
+
+## Setelah Buih Mereda
+
+Kota perlahan kembali normal, atau setidaknya ke tingkat keanehan yang biasa diterimanya. Gelembung-gelembung raksasa di langit perlahan-lahan pecah atau tertiup angin ke tempat lain, meninggalkan residu berkilauan samar di awan. Sinyal TV kembali normal, meskipun beberapa saluran masih sesekali menampilkan gambar ngengat berkilauan selama beberapa detik. Ngengat-ngengat itu sendiri, tampaknya menyadari bahwa mereka salah alamat, sebagian besar telah pergi, meskipun beberapa yang lebih kecil masih terlihat beterbangan di sekitar lampu jalan pada malam hari, menyebabkan gangguan kecil pada jadwal penerbangan kelelawar lokal.
+
+Djoko Pangaribuan merasa lega, meskipun ada sedikit rasa kecewa. Tepat sebelum mandat dicabut, ia akhirnya berhasil – dengan kombinasi sabun "Bening Ceria" sisa, air suling, dan konsentrasi mental yang setara dengan ujian akuntansi tingkat lanjut – menghasilkan gelembung segi delapan yang sempurna melayang selama 18 detik. Kini, keahlian barunya itu sama sekali tidak berguna. Kadang-kadang, saat membuat kopi pagi, ia secara refleks meniup buih di permukaan cangkirnya, menciptakan gelembung kecil yang pecah dengan cepat, sebuah gema singkat dari era kegilaan buih.
+
+Ratmi Ngadirejo, tentu saja, mengambil sudut pandang yang berbeda. Ia melihat pencabutan mandat itu sebagai akhir tragis dari sebuah era artistik. Ia kini sedang menulis memoar berjudul "Hari-Hariku Mengejar Pelangi: Sebuah Ode untuk Buih yang Hilang", dan secara teratur mengirimkan surat protes ke Balai Kota menuntut pengembalian regulasi gelembung, mungkin dengan standar artistik yang lebih tinggi kali ini. KABAM masih bertemu, tetapi sekarang fokus mereka beralih ke seni melipat tisu bekas dan menafsirkan pola awan.
+
+Sabun "Bening Ceria" menghilang dari pasaran secepat kemunculannya, digantikan oleh merek-merek lama yang membosankan dan dapat diandalkan yang hanya menghasilkan gelembung biasa yang pecah dalam hitungan detik dan tidak memiliki ambisi untuk berkomunikasi dengan dimensi lain. Kehidupan kembali pada ritme biasanya, di mana satu-satunya hal yang melayang tak menentu di udara adalah pertanyaan tak terjawab dan, sesekali, seekor merpati pengantar pamflet yang tampak sedikit kehilangan arah. Dan di suatu tempat yang sangat tinggi, di lapisan atmosfer terluar, beberapa gelembung "Bening Ceria" terakhir yang paling keras kepala mungkin masih melayang, berkilauan diam-diam di bawah cahaya bintang, menyimpan rahasia lumut meteorit dan kenangan singkat tentang kota yang pernah terobsesi dengan buih.
+
+---
+
+**Illustration:** "A comically serious, uniformed inspector resembling a slightly deflated balloon, wearing thick glasses perched on his nose and a tiny, official-looking hat, meticulously aims a bizarre, retro-futuristic laser device covered in antennae and blinking lights at a single, perfectly spherical soap bubble floating serenely in a cluttered, dimly lit apartment living room. The bubble shimmers with unnaturally vibrant rainbow colors. In the background, a bewildered, middle-aged man in striped pajamas stares helplessly at the scene, surrounded by damp patches and the sad remnants of popped bubbles on the floor and furniture. Outside the window, unnaturally large, persistent bubbles drift lazily past city buildings."

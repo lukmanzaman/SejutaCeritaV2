@@ -1,0 +1,93 @@
+# Fluktuasi Fobia Finansial
+
+Di kota Megapolisomnipolis, sebuah entitas urban yang lebih merupakan tumpukan beton ambisius daripada tempat tinggal yang nyaman, ekonomi berjalan bukan dengan emas, bukan pula dengan data digital, melainkan dengan sesuatu yang jauh lebih intim dan, terus terang, jauh lebih merepotkan: mimpi buruk. Mata uang tunggal dan universal adalah Kengerian Terkuantifikasi (KT), yang diekstraksi setiap pagi dari tidur gelisah para penduduknya.
+
+Setiap pagi, warga yang baik akan berbaris di depan cabang-cabang Bank Mimpi Sentral (BMS), atau menggunakan aplikasi iNgigau di ponsel pintar mereka, untuk menyetor hasil tidur malam mereka. Mesin-mesin berdengung lembut, menganalisis kompleksitas naratif, intensitas emosional (khususnya spektrum panik hingga teror murni), orisinalitas ancaman, dan tingkat kebasahan bantal akibat keringat dingin. Mimpi buruk berkualitas tinggi—yang melibatkan, katakanlah, dikejar oleh akuntan pajak bersenjatakan stapler raksasa di lorong tak berujung yang terbuat dari formulir pajak kadaluwarsa—bisa bernilai ribuan KT. Sebaliknya, mimpi buruk standar seperti jatuh dari ketinggian atau telat ujian yang sudah lewat dua dekade lalu, nyaris tidak cukup untuk membeli secangkir kopi encer di kedai Kopi Kaget Pagi.
+
+## Kliwon dan Krisis Kengerian Pribadi
+
+Di tengah pusaran finansial berbasis fobia ini, hiduplah Kliwon Sutagangga. Kliwon bukanlah pahlawan, bukan penjahat, bahkan bukan karakter sampingan yang menarik. Dia adalah definisi berjalan dari mediokritas, seorang pegawai rendahan di Departemen Klasifikasi Serangga Fiktif (sebuah badan pemerintah yang keberadaannya terus-menerus dipertanyakan dalam rapat anggaran tahunan, namun selalu selamat karena tidak ada yang benar-benar tahu apa yang mereka lakukan, sehingga terlalu rumit untuk dibubarkan).
+
+Masalah utama Kliwon bukanlah pekerjaannya yang membosankan, melainkan portofolio mimpi buruknya yang menyedihkan. Setiap malam, tanpa gagal, alam bawah sadarnya hanya mampu memproduksi kengerian level rendah. Mimpi andalannya melibatkan dikejar oleh ayam jago yang mengenakan kacamata baca sambil membawa setumpuk koran kemarin, atau kepanikan luar biasa karena lupa di mana ia memarkir sepedanya—padahal ia tidak punya sepeda. Mimpi-mimpi ini, menurut standar Lembaga Valuasi Kengerian Sentral (LVKS), sebuah lembaga yang terkenal karena birokrasinya yang lebih mengerikan daripada mimpi buruk mana pun, hanya bernilai sekitar 2-3 KT per malam. Jumlah yang bahkan tidak cukup untuk membayar iuran keanggotaan Klub Pecinta Lumut Dinding kota.
+
+Situasi finansial Kliwon mencapai titik nadir. Ibu Kosnya, Nyonya Seramti, seorang wanita dengan tatapan yang bisa membekukan lahar dan suara yang terdengar seperti paku berkarat digesekkan ke papan tulis, telah memberikan ultimatum. "Satu minggu, Kliwon! Sewa bulan ini harus dibayar penuh. Minimal setoran 500 KT, atau barang-barangmu akan kujadikan kompos untuk tanaman venus pemakan lalat kesayanganku!" Ancamannya disertai senyum tipis yang membuat bulu kuduk Kliwon berdiri lebih tegak daripada saat ia bermimpi dikejar sisir raksasa.
+
+Di atas meja kerjanya yang berantakan di apartemennya yang sempit, di antara tumpukan formulir klasifikasi ngengat khayalan dan remah-remah biskuit kemarin, tergeletak sebuah benda aneh. Peninggalan kakeknya, seorang penemu eksentrik yang menghilang secara misterius setelah mencoba mematenkan "selai rasa nostalgia". Benda itu adalah "Pengukur Getaran Subkonshius Model Tua", sebuah kotak logam kusam dengan jarum penunjuk, beberapa tombol berlabel tak jelas ("Frekuensi Fobia"? "Amplitudo Ansietas"?), dan antena kecil yang tampak lebih cocok untuk menangkap siaran radio alien daripada mengukur apa pun yang berhubungan dengan tidur. Kliwon jarang memperhatikannya; benda itu lebih sering berfungsi sebagai penahan kertas daripada alat ilmiah.
+
+## Upaya Menaikkan Peringkat Mimpi
+
+Putus asa, Kliwon memutuskan untuk mencari bantuan profesional, atau setidaknya, bantuan yang tersedia di pasar gelap mimpi buruk. Ia mengunjungi Jenggot Resah, seorang pialang mimpi buruk yang kantornya terletak di gang belakang sebuah toko yang menjual исключительно kaus kaki belang sebelah. Kantor Jenggot Resah dipenuhi toples-toples kaca berisi cairan berwarna aneh yang berlabel "Esensi Laba-Laba Raksasa", "Konsentrat Dikejar Badut", dan "Ekstrak Murni Ketinggian Absurd".
+
+"Kliwon, Kliwon, Kliwon," sapa Jenggot Resah, mengelus jenggotnya yang memang tampak gelisah. "Masalah klasik. Produktivitas kengerian rendah. Aku bisa memberimu pinjaman, tentu saja, tapi bunga malamannya akan membuatmu bermimpi tentang rentenir kosmik. Atau," ia merendahkan suaranya, "kau bisa mencoba 'Peningkat Kualitas Mimpi Buruk X-treme 9000' ini. Racikan terbaru. Dijamin mimpi level 8 ke atas. Efek samping? Yah, beberapa pengguna melaporkan sedikit... ehm... transformasi fisik temporer. Menjadi perabotan rumah tangga, misalnya. Tapi hanya sementara!"
+
+Kliwon menolak dengan sopan (dan sedikit gemetar). Transformasi menjadi lemari buku tidak ada dalam rencana karirnya. Ia memutuskan mencoba jalur legal, meskipun membosankan. Selama seminggu berikutnya, ia melakukan segala cara untuk menakut-nakuti dirinya sendiri sebelum tidur. Ia menonton maraton film horor kelas Z tentang sayuran pembunuh. Ia makan sambal paling pedas yang bisa ia temukan, berharap sensasi terbakar di perutnya akan memicu teror malam hari. Ia bahkan mencoba mendengarkan rekaman debat politik tanpa henti selama tiga jam.
+
+Hasilnya? Malam pertama, ia bermimpi dikejar brokoli raksasa yang mengomel tentang kebijakan fiskal. Level 4 KT. Lumayan, tapi tidak cukup. Malam kedua, setelah makan sambal, ia hanya bermimpi perutnya terasa panas dan ia mencari segelas susu raksasa di padang pasir. Level 2 KT. Malam ketiga, setelah mendengar debat politik, ia bermimpi para politisi berubah menjadi ayam jago berkacamata yang mengejarnya sambil membacakan undang-undang perpajakan. Kembali ke level 3 KT. Alam bawah sadarnya tampaknya memiliki selera humor yang buruk dan sangat tidak kooperatif.
+
+## Pertemuan dengan Akademisi Ngigau
+
+Di tengah keputusasaannya, Kliwon tanpa sengaja bertemu dengan Dr. Seraphina Ngigau di perpustakaan kota, tepatnya di bagian "Fenomena Tidur Tak Terjelaskan dan Dampaknya pada Harga Komoditas Pokok". Dr. Ngigau adalah seorang wanita paruh baya dengan rambut berantakan yang tampaknya memiliki medan gravitasinya sendiri, kacamata tebal yang melorot di hidungnya, dan antusiasme yang menular terhadap segala sesuatu yang mengerikan.
+
+"Ah, Kliwon Sutagangga!" seru Dr. Ngigau, setelah Kliwon tanpa sengaja menjatuhkan setumpuk buku tentang "Pola Migrasi Laba-Laba Astral" di kakinya. "Saya mengenali Anda dari data LVKS! Profil mimpi buruk Anda sangat... unik! Secara konsisten tidak efisien dalam menimbulkan kengerian! Ini fenomena langka! Biasanya, orang setidaknya sesekali bermimpi dikejar sesuatu yang benar-benar mengancam!"
+
+Mereka akhirnya terlibat dalam percakapan panjang di kafe terdekat (yang ironisnya bernama "Kafe Mimpi Indah", dan karena itu selalu sepi). Dr. Ngigau menjelaskan teorinya tentang "Ekonomi Kengerian Terapan", sejarah singkat bagaimana mimpi buruk menjadi mata uang (berawal dari sebuah kesalahan birokrasi yang melibatkan formulir yang salah cetak dan seorang menteri keuangan yang terlalu malu untuk mengakuinya), dan desas-desus tentang "Mimpi Buruk Omega"—sebuah mimpi legendaris yang begitu mengerikan hingga konon bisa membeli seluruh planet kecil.
+
+"Tapi yang menarik dari Anda, Kliwon," kata Dr. Ngigau sambil menyeruput teh herbalnya (yang berbau seperti kaus kaki basah dan buku tua), "adalah resistensi bawah sadar Anda terhadap kengerian standar. Seolah-olah pikiran Anda secara aktif menolak untuk... takut dengan cara yang benar. Atau mungkin," matanya berbinar, "pikiran Anda sedang mempersiapkan sesuatu yang lain?"
+
+## Resesi Kengerian Melanda
+
+Sementara Kliwon merenungkan kemungkinan alam bawah sadarnya adalah seorang pemberontak pasif-agresif, berita ekonomi mulai dipenuhi dengan kepanikan. Terjadi "Resesi Kengerian". Nilai tukar KT anjlok drastis. Penyebabnya? Pasar dibanjiri mimpi buruk generik. Rupanya, terlalu banyak orang bermimpi hal yang sama: jatuh, dikejar bayangan tak berbentuk, atau lupa mematikan keran air. Mimpi-mimpi ini, meskipun tidak menyenangkan, kurang memiliki "nilai artistik kengerian" yang dihargai pasar.
+
+Pemerintah dan LVKS segera bertindak. Mereka meluncurkan kampanye kesadaran publik besar-besaran dengan slogan: "Tidurlah Lebih Mengerikan! Imajinasi Anda adalah Aset Nasional!". Ada seminar tentang "Teknik Menakut-nakuti Diri Sendiri Secara Efektif", insentif pajak bagi mereka yang bisa menghasilkan mimpi buruk level 9 ke atas secara konsisten, dan bahkan proposal (yang segera ditolak) untuk menyiarkan suara tawa badut menyeramkan melalui pengeras suara publik pada jam-jam tidur.
+
+Kepanikan ini, bagaimanapun, mengalihkan perhatian dari apa yang sebenarnya terjadi di balik layar. Di sudut-sudut gelap dunia maya dan di ruang rapat mewah yang kedap suara, sebuah organisasi bayangan bernama "Sindikat Tidur Nyenyak" bekerja tanpa lelah. Dipimpin oleh sosok misterius yang hanya dikenal sebagai "Si Penguap", sindikat ini diam-diam membeli mimpi buruk berkualitas tinggi yang langka dengan harga murah selama kepanikan pasar. Lebih jahat lagi, merekalah yang sebenarnya menyebabkan banjir mimpi buruk generik dengan secara terselubung mendistribusikan "permen tidur penenang imajinasi" melalui jaringan toko kelontong dan mesin penjual otomatis yang tidak mencurigakan. Tujuan mereka? Memonopoli pasar kengerian berkualitas tinggi dan, pada akhirnya, mengendalikan seluruh ekonomi global dari balik selimut. LVKS, dalam upaya mereka untuk "menstabilkan pasar" dengan mengeluarkan pedoman kengerian yang semakin ketat, tanpa sadar justru membantu Sindikat dengan membuat pasar lebih mudah diprediksi dan dimanipulasi.
+
+## Pengukur Getaran Beraksi
+
+Dengan tenggat waktu sewa yang semakin dekat dan nilai KT yang terus merosot, Kliwon merasa tidak punya pilihan lain. Malam itu, dengan perasaan campur aduk antara putus asa dan rasa ingin tahu yang konyol, ia membersihkan debu dari "Pengukur Getaran Subkonshius Model Tua" peninggalan kakeknya. Ia menekan beberapa tombol secara acak (tombol "Frekuensi Fobia" mengeluarkan bunyi 'boing' yang aneh) dan meletakkan alat itu di meja samping tempat tidurnya sebelum akhirnya tertidur.
+
+Tidurnya malam itu aneh. Tidak ada ayam jago berkacamata, tidak ada sepeda yang hilang. Hanya perasaan tenang yang ganjil, diselingi dengungan lembut dari arah meja. Ketika ia terbangun, ia tidak merasakan sisa-sisa teror atau kecemasan seperti biasanya. Ia merasa... segar. Dan alat kakeknya bergetar pelan, jarumnya menunjuk ke sebuah simbol aneh yang belum pernah ia lihat sebelumnya. Dari celah kecil di samping alat itu, secarik kertas sempit keluar, seperti struk belanja dari mesin kasir kuno. Kertas itu dipenuhi simbol-simbol geometris yang rumit dan beberapa notasi yang tampak seperti campuran antara resep kue dan diagram sirkuit.
+
+Penasaran, Kliwon membawa kertas itu ke Dr. Ngigau keesokan harinya. Sang doktor memeriksanya dengan kaca pembesar, alisnya berkerut, lalu matanya tiba-tiba membelalak di balik kacamatanya yang tebal.
+
+"Ini... ini bukan rekaman mimpi buruk, Kliwon!" seru Dr. Ngigau, suaranya bergetar karena kegembiraan dan sedikit ketakutan. "Ini luar biasa! Ini... ini adalah formula! Algoritma psiko-akustik! Sepertinya... sebuah penawar! Formula untuk menetralkan resonansi emosional dari jenis mimpi buruk tertentu! Lihat simbol ini? Ini secara matematis membatalkan efek 'jatuh dari ketinggian tak terbatas'! Dan yang ini, ini meredam 'kecemasan dikejar sesuatu yang tak terlihat'! Kakekmu... dia bukan sekadar penemu selai rasa nostalgia. Dia seorang... seorang peretas mimpi!"
+
+Kenyataan itu menghantam Kliwon seperti setumpuk ensiklopedia yang jatuh. Kakeknya, si eksentrik tua, ternyata adalah seorang revolusioner subkonshius yang mencoba menciptakan cara untuk meruntuhkan seluruh sistem ekonomi berbasis rasa takut ini dari dalam. Pengukur Getaran itu bukanlah pengukur, melainkan penganalisis dan pencetak formula penawar.
+
+## Tamu Tak Diundang dan Ayam Jago Penyelamat
+
+Kabar penemuan ini, entah bagaimana caranya (mungkin melalui jaringan informan Sindikat yang menyamar sebagai pengantar pizza atau petugas kebersihan), sampai ke telinga Si Penguap. Dua sosok berjas rapi yang tampak terlalu kaku dan memiliki senyum yang tidak mencapai mata mereka muncul di depan pintu apartemen Kliwon sore itu, mengaku sebagai "petugas survei kepuasan tidur".
+
+"Tuan Sutagangga," kata salah satu dari mereka, suaranya datar dan tanpa emosi. "Kami dari Konsorsium Kualitas Istirahat. Kami mendengar Anda memiliki... perangkat menarik yang berhubungan dengan tidur. Kami ingin memeriksanya untuk tujuan standarisasi."
+
+Kliwon, yang biasanya mudah tertipu, merasakan alarm berbunyi di benaknya (sebuah sensasi baru yang mungkin merupakan efek samping dari tidur nyenyaknya). Ia melihat kilatan aneh di mata mereka saat melirik ke arah Pengukur Getaran di mejanya.
+
+"Maaf, Tuan-tuan," kata Kliwon, mencoba terdengar setegas mungkin (yang hasilnya lebih mirip permintaan maaf). "Alat itu... sedang dalam perbaikan."
+
+Saat itulah pintu didobrak terbuka. Kedua "petugas survei" itu bergerak cepat, mata mereka kini dingin dan fokus. Kliwon panik. Ia meraih benda terdekat—sebuah patung keramik kecil berbentuk ayam jago berkacamata, suvenir dari salah satu mimpi buruknya yang paling sering muncul (ia mulai mengoleksinya sebagai terapi aneh).
+
+Tanpa berpikir, Kliwon melemparkan patung ayam jago itu. Secara absurd, patung itu mengenai saklar lampu utama, memadamkan ruangan dalam kegelapan total. Dalam kebingungan sesaat itu, Dr. Ngigau, yang kebetulan datang untuk membahas penemuan mereka lebih lanjut, mendobrak masuk dari pintu belakang (yang selalu tidak terkunci karena engselnya rusak).
+
+"Lari, Kliwon!" teriak Dr. Ngigau, melemparkan setumpuk jurnal ilmiah tebal ("Dampak Pola Tidur Cacing Tanah pada Pasar Obligasi Global") ke arah para penyusup.
+
+Terjadilah kejar-kejaran paling absurd dalam sejarah Megapolisomnipolis. Kliwon dan Dr. Ngigau berlari menyusuri lorong-lorong apartemen yang remang-remang, dikejar oleh dua agen Sindikat yang sesekali terpeleset tumpukan majalah lama atau tersandung keset berbentuk ikan. Di satu titik, Kliwon tanpa sengaja mengaktifkan alarm kebakaran (yang mengeluarkan suara kuokan ayam panik, bukan sirene), menambah kekacauan. Mereka akhirnya berhasil melarikan diri melalui pintu darurat, Pengukur Getaran terselip aman di bawah lengan Kliwon.
+
+## Reformasi, Bukan Revolusi
+
+Di tempat persembunyian sementara (kantor Dr. Ngigau yang penuh dengan diagram otak dan toples berisi spesimen mimpi buruk yang diawetkan), Kliwon dan Dr. Ngigau berdebat tentang apa yang harus dilakukan. Menghancurkan ekonomi mimpi buruk dengan merilis semua formula penawar? Itu akan menyebabkan kekacauan total, mungkin lebih buruk dari resesi saat ini.
+
+"Kita tidak bisa menghancurkannya begitu saja, Kliwon," kata Dr. Ngigau, sambil mondar-mandir di antara tumpukan buku. "Sistem ini, seburuk apa pun, adalah satu-satunya yang kita miliki. Tapi kita bisa... mengganggunya. Memberinya sedikit kejutan."
+
+Mereka mengambil keputusan berani. Menggunakan printer 3D tua milik Dr. Ngigau dan beberapa bahan kimia rumah tangga (ditambah sedikit "esensi kecemasan ringan" untuk pengikat), mereka berhasil memproduksi sejumlah kecil "Pil Penawar Mimpi Generik" berdasarkan beberapa formula sederhana yang dihasilkan alat kakek Kliwon—khususnya untuk mimpi jatuh, dikejar, dan telat ujian. Mereka kemudian menyebarkannya secara anonim ke seluruh kota, diselipkan di koran gratis, dijatuhkan dari drone mainan, dan ditinggalkan di halte bus.
+
+Efeknya tidak langsung, tapi signifikan. Dalam beberapa minggu, nilai KT untuk mimpi buruk generik anjlok mendekati nol. Orang-orang yang biasanya mengandalkan mimpi buruk standar untuk membayar tagihan mereka tiba-tiba mendapati diri mereka bangkrut secara kengerian. Pasar bergejolak hebat. Namun, ini juga memaksa orang untuk menjadi lebih... kreatif. Mimpi buruk baru yang lebih orisinal dan aneh mulai muncul: dikejar oleh sendok teh raksasa yang menyanyikan lagu opera, terjebak dalam labirin yang terbuat dari struk belanjaan, atau berdebat tentang filsafat dengan seekor wombat yang mengenakan topi fedora. Ekonomi perlahan mulai pulih, meskipun dengan lanskap kengerian yang jauh lebih beragam dan tidak terduga.
+
+Sindikat Tidur Nyenyak mengalami kerugian besar karena investasi mereka pada mimpi buruk generik menjadi tidak berharga. Si Penguap, dari lokasi yang tidak diketahui, dilaporkan sangat marah dan mulai merencanakan skema baru yang melibatkan mimpi indah sebagai alat spekulasi (sebuah ide yang dianggap sangat tidak stabil dan berbahaya oleh para analis mimpi).
+
+Kliwon tidak menjadi pahlawan atau orang kaya. Tapi ia menemukan ceruk pasarnya. Dengan bantuan Dr. Ngigau, ia mulai memproduksi dan menjual secara terbatas "Permen Karet Anti-Cemas Ringan" berdasarkan formula kakeknya. Cukup untuk membayar sewa Nyonya Seramti (yang sekarang sedikit lebih ramah, meskipun masih menatapnya seolah ia bisa meledak kapan saja) dan kadang-kadang membeli kopi yang layak. Apartemennya kini selalu berbau samar belerang dan lavender, efek samping dari eksperimen penawar mimpi.
+
+Malam itu, untuk pertama kalinya dalam waktu yang sangat lama, Kliwon Sutagangga tidur nyenyak. Ia bermimpi sedang berbaring di pantai berpasir putih, dengan suara ombak yang lembut dan matahari yang hangat. Mimpi itu, tentu saja, tidak bernilai satu KT pun di pasar. Tapi saat ia terbangun dengan senyum di wajahnya, ia merasa seperti orang terkaya di dunia. Sementara itu, Dr. Ngigau sudah mulai menyusun proposal penelitian awal: "Potensi Ekonomi Euforia: Menilai Kebahagiaan sebagai Komoditas Masa Depan dan Proyeksi Gelembung Pasar Optimisme". Sejarah, tampaknya, memiliki selera humor yang sangat, sangat kering.
+
+---
+
+**Illustration:** "An absurd, slightly gloomy bank interior labeled 'Bank Mimpi Sentral'. A bored-looking teller with tired eyes stares blankly at Kliwon Sutagangga, a mediocre-looking man nervously presenting a small, shimmering jar supposedly containing his low-quality nightmare (a comical, cartoonish ghost chicken wearing reading glasses is faintly visible inside). Behind the teller, a large digital board shows the 'Indeks Teror Harian' graph plummeting downwards with a red arrow. The overall style is whimsical, slightly surreal, with a touch of bureaucratic despair, reminiscent of Terry Gilliam's visuals mixed with mild corporate dread."

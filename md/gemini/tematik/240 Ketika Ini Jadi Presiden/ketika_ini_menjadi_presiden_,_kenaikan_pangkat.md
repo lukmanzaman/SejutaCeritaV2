@@ -1,0 +1,63 @@
+# Keputusan Tekstur Kasar
+
+## Awal Mula yang Padat dan Merah
+
+Sejarah akan mencatat, atau mungkin lebih tepatnya, seorang juru ketik yang kurang tidur dan terlalu banyak mengonsumsi minuman energi rasa leci akan salah mencatat, bahwa terpilihnya Presiden B.M. Merah bukanlah hasil dari proses demokrasi yang rumit, melainkan sebuah kesalahpahaman birokrasi berskala monumental yang melibatkan formulir pendaftaran rangkap tiga yang tertukar, tinta pulpen yang luntur karena kelembaban tropis yang berlebihan, dan asumsi berbahaya bahwa diam berarti setuju.
+
+Presiden B.M. Merah, bagi yang belum tahu (dan jujur saja, siapa yang benar-benar ingin tahu?), adalah sebuah batu bata merah standar pabrikan lokal, varian "Tahan Banting Plus", yang entah bagaimana namanya—atau lebih tepatnya, deskripsi inventarisnya—berakhir di surat suara. Dalam pemilu yang diikuti oleh kandidat-kandidat yang karismanya setara dengan ubi jalar rebus yang dibiarkan semalaman, keheningan dan soliditas Presiden B.M. Merah (selanjutnya disebut Presiden Bata) secara keliru ditafsirkan sebagai kekuatan, ketegasan, dan keengganan untuk terlibat dalam perdebatan politik murahan. Publik, lelah dengan janji kosong dan retorika berbunga-bunga yang layu sebelum berkembang, secara kolektif mengangkat bahu dan berpikir, "Yah, setidaknya dia tidak akan banyak bicara omong kosong."
+
+Maka, di suatu Selasa pagi yang cerah dan penuh dengan kicauan burung gereja yang terdengar curiga mirip bunyi mesin faks rusak, Presiden Bata dilantik. Upacara itu sendiri merupakan mahakarya kekikukan protokoler. Wakil presiden yang malang, seorang pria bernama Pak Dimas Pasrah yang seumur hidupnya bercita-cita menjadi kolektor perangko langka, harus bersumpah setia pada sebongkah tanah liat bakar sambil menahan keinginan untuk memeriksa keaslian cap pos di amplop undangan.
+
+Penasihat utama Presiden Bata, atau lebih tepatnya, satu-satunya orang yang cukup berani (atau cukup putus asa) untuk mengklaim posisi tersebut, adalah Pak Bambung Sumbing. Sebelum terjun ke dunia politik tingkat tinggi yang melibatkan benda mati, Pak Bambung adalah penjual obat kuat keliling yang legendaris karena kemampuannya meyakinkan orang bahwa ramuan dari ekstrak kumis lele bisa menyembuhkan kebotakan sekaligus memperbaiki hubungan dengan mertua. Kini, keahliannya dalam menafsirkan keheningan dan menjual narasi digunakan untuk 'menerjemahkan' kebijakan-kebijakan diam Presiden Bata.
+
+"Presiden sangat prihatin dengan isu perubahan iklim," ujar Pak Bambung dalam konferensi pers pertamanya, sambil menunjuk ke arah Presiden Bata yang tergeletak anggun di atas bantal beludru di meja mahoni raksasa. "Lihatlah warnanya yang merah membara. Itu jelas simbolisasi dari pemanasan global. Beliau secara implisit memerintahkan kita untuk... eh... lebih banyak menggunakan kipas angin?"
+
+## Birokrasi Berbasis Gravitasi dan Spekulasi
+
+Pemerintahan di bawah Presiden Bata berjalan dengan cara yang unik, kalau tidak mau dibilang kacau balau. Keputusan-keputusan penting seringkali didasarkan pada interpretasi Pak Bambung terhadap perubahan posisi mikro Presiden Bata akibat getaran lalu lintas di luar istana, atau pada pola debu yang menempel di permukaannya setelah badai semalam.
+
+Namun, fenomena paling menonjol di era Presiden Bata adalah sistem kenaikan pangkat yang sepenuhnya absurd dan tampaknya diatur oleh hukum fisika yang belum ditemukan atau sekadar keberuntungan buta. Teori yang paling populer, yang disebarkan secara bisik-bisik di kantin pegawai negeri sipil sambil mengunyah kerupuk udang basi, adalah bahwa kenaikan pangkat terjadi pada siapa saja yang secara fisik paling dekat dengan Presiden Bata pada saat 'momen inspirasi' yang tidak dapat diprediksi.
+
+Contoh kasus pertama adalah Juminten, seorang petugas kebersihan paruh waktu yang tugas utamanya adalah mengelap debu di Ruang Oval (yang anehnya berbentuk persegi panjang, tapi siapa yang berani protes?). Suatu pagi, saat membersihkan lumut tipis yang mulai tumbuh di sisi utara Presiden Bata (akibat kelembaban pendingin ruangan yang disetel terlalu rendah oleh ajudan yang kedinginan), Juminten tanpa sengaja menyenggol Presiden Bata hingga bergeser sekitar tiga milimeter ke kanan.
+
+Pak Bambung, yang kebetulan sedang berada di ruangan itu untuk 'berkonsultasi' mengenai kebijakan impor lobak, terkesiap. "Sebuah Manuver Strategis!" serunya. "Presiden jelas mengindikasikan pergeseran fokus ke sektor... eh... kebersihan dan estetika lingkungan! Ibu Juminten, dengan ini Anda diangkat menjadi Menteri Pertamanan dan Pengelolaan Lumut Nasional!" Juminten hanya bisa melongo, lap pel di tangannya terasa lebih berat dari tanggung jawab barunya.
+
+Kasus lain menimpa Bejo, seorang juru ketik junior di Departemen Korespondensi Antar Dimensi (sebuah departemen peninggalan pemerintahan sebelumnya yang lupa dibubarkan). Bejo dikenal memiliki kebiasaan mengetik dengan ritme yang monoton dan keras di mesin ketik tua warisan kakeknya. Suatu hari, getaran dari ketukan mesin ketik Bejo, yang ruangannya kebetulan berada persis di bawah Ruang Oval, menyebabkan Presiden Bata bergetar dengan frekuensi yang menurut Pak Bambung "sangat harmonis dan penuh wawasan".
+
+"Getaran ini!" Pak Bambung berseru sambil menempelkan telinganya ke lantai marmer yang dingin. "Ini adalah resonansi kebijakan arsiparis! Presiden menginginkan tatanan dokumen yang lebih... berirama! Bejo! Anda sekarang Kepala Arsip Nasional Bidang Sinkronisasi Data Berbasis Perkusi!" Bejo, yang bahkan tidak tahu di mana letak Arsip Nasional, hanya bisa mengangguk pelan, takut suara mesin ketiknya akan memberinya promosi yang lebih aneh lagi.
+
+Kenaikan pangkat semacam ini terjadi hampir setiap minggu. Seorang pengantar surat yang tersandung karpet di depan Presiden Bata diangkat menjadi Duta Besar Keliling Urusan Keseimbangan; seorang teknisi AC yang berhasil membuat suhu ruangan konsisten (sehingga tidak ada lagi lumut) dianugerahi jabatan Kepala Badan Meteorologi, Klimatologi, dan Penjagaan Suhu Stabil. Istana menjadi tempat di mana kompetensi adalah konsep yang samar-samar, sementara keberuntungan spasial dan interpretasi spekulatif Pak Bambung adalah segalanya.
+
+## Semen Kestabilan dan Krisis Perbatasan
+
+Di tengah hiruk-pikuk promosi acak ini, ada satu sosok yang tetap teguh pada tugasnya, tidak terpengaruh oleh godaan jabatan atau interpretasi getaran. Dia adalah Bu Retno Kutilang, Kepala Protokol Istana yang memiliki obsesi tunggal: memastikan bahwa Presiden Bata selalu diletakkan di atas pondasi semen yang sempurna. Bukan sembarang semen, tetapi campuran khusus yang resepnya ia warisi dari kakek buyutnya, seorang ahli bangunan candi legendaris yang konon bisa membuat batu bata melayang hanya dengan tatapan mata.
+
+Bu Retno menghabiskan hari-harinya memeriksa komposisi semen, tingkat kelembaban adukan, dan sudut kemiringan tatakan Presiden Bata dengan ketelitian seorang ahli bedah saraf yang sedang menangani aneurisma otak pada seekor lalat buah. "Stabilitas adalah kunci!" gumamnya berulang kali, sambil mengukur keretakan mikro di semen dengan jangka sorong digital. "Tanpa pondasi yang kokoh, bagaimana negara bisa berdiri teguh?" Detail kecil tentang obsesinya pada semen ini sering diabaikan, dianggap sebagai kebiasaan eksentrik di tengah lautan keanehan lainnya.
+
+Sementara itu, krisis mulai membayangi. Negara tetangga, Republik Agresivia Raya (dikenal karena militernya yang tangguh dan selera humornya yang buruk), menafsirkan keheningan Presiden Bata sebagai penghinaan diplomatik tingkat tinggi. Mereka menganggap diamnya Presiden Bata sebagai bentuk arogansi pasif-agresif yang tak termaafkan. Ultimatum dikirim: "Bicaralah, atau hadapi konsekuensinya!"
+
+Istana panik. Pak Bambung mencoba segala cara untuk 'menafsirkan' tanggapan dari Presiden Bata. Dia menyinari Presiden dengan lampu sorot berwarna-warni, memutarkan musik mars patriotik dengan volume maksimal, bahkan mencoba membacakan puisi tentang persahabatan antar bangsa dengan intonasi yang penuh harap. Presiden Bata, tentu saja, tetap diam membisu, solid, dan merah.
+
+Para menteri yang baru naik pangkat secara acak menawarkan solusi-solusi absurd. Menteri Pertamanan dan Pengelolaan Lumut Nasional mengusulkan pengiriman karangan bunga lumut raksasa sebagai simbol perdamaian. Kepala Arsip Nasional Bidang Sinkronisasi Data Berbasis Perkusi menyarankan pengiriman pesan damai dalam kode Morse menggunakan genderang perang kuno. Situasi tampak genting. Fokus semua orang tertuju pada Pak Bambung dan kegagalannya berkomunikasi dengan atasannya yang padat.
+
+## Senggolan Tak Sengaja dan Pangkat Tak Terduga
+
+Di puncak ketegangan, ketika duta besar Republik Agresivia Raya sudah mengetuk-ngetuk gerbang istana dengan gagang pedangnya, Bu Retno Kutilang sedang melakukan inspeksi rutin pada semen pondasi Presiden Bata. Ia menemukan keretakan halus yang hanya bisa dilihat dengan kaca pembesar dan desahan putus asa.
+
+"Tidak bisa dibiarkan!" bisiknya pada diri sendiri, mengabaikan keributan di sekitarnya. Dengan cekatan, ia mengeluarkan sekop kecil, adukan semen spesialnya, dan mulai memperbaiki pondasi dengan konsentrasi penuh. Dalam prosesnya, saat meratakan semen di sudut yang sulit dijangkau, siku Bu Retno tanpa sengaja menyenggol Presiden Bata. Senggolan itu cukup kuat untuk membuat Presiden Bata sedikit miring ke depan, seolah-olah sedang membungkuk.
+
+Pak Bambung, yang hampir menangis karena frustrasi, melihat kejadian itu. Matanya terbelalak. Sebuah ide (atau lebih tepatnya, sebuah kesempatan untuk menyelamatkan mukanya) muncul. "Tunggu!" serunya, menghentikan para penjaga yang hendak menahan Bu Retno karena dianggap 'mengganggu stabilitas kepala negara'. "Presiden... Presiden memberi isyarat!"
+
+Semua mata tertuju pada Presiden Bata yang kini sedikit condong ke depan. "Itu... itu adalah gestur kerendahan hati!" Pak Bambung mengimprovisasi dengan kecepatan seorang penjual mobil bekas yang dikejar tenggat waktu. "Presiden membungkuk! Beliau menunjukkan rasa hormat yang mendalam kepada Republik Agresivia Raya! Beliau secara non-verbal menyatakan keinginan untuk berdamai dan... eh... bertukar resep semen unggulan!"
+
+Anehnya, interpretasi ini berhasil. Duta Besar Republik Agresivia Raya, yang diam-diam juga seorang penggemar bangunan kokoh, terkesan dengan 'kerendahan hati' Presiden Bata dan ide 'pertukaran resep semen'. Krisis mereda. Perang terhindarkan berkat senggolan tak sengaja dan obsesi seorang kepala protokol terhadap campuran pasir dan perekat.
+
+Bu Retno, yang sama sekali tidak menyadari peran sentralnya dalam mencegah konflik internasional, hanya bisa mengerutkan kening ketika Pak Bambung mengumumkan 'promosi darurat'-nya. "Atas jasa luar biasa dalam menjaga stabilitas pondasi negara dan secara tidak langsung memfasilitasi diplomasi tingkat tinggi melalui gestur struktural," Pak Bambung membacakan dari secarik kertas yang baru saja ditulisnya, "Ibu Retno Kutilang diangkat menjadi Penasihat Keamanan Nasional Ad Hoc Urusan Kestabilan Pondasi dan Diplomasi Berbasis Semen!"
+
+Bu Retno hanya bergumam, "Yang penting semennya tidak retak lagi," sambil kembali fokus pada pekerjaannya, kini dengan tanggung jawab tambahan yang bahkan lebih absurd dari sebelumnya.
+
+Di sudut ruangan, seekor kucing istana bernama Meonggolo, yang digosipkan sebagai satu-satunya makhluk yang benar-benar memahami Presiden Bata (atau setidaknya menikmati kehangatannya saat tidur siang), menguap lebar, meregangkan tubuh, lalu kembali tidur di atas tumpukan dokumen negara yang menunggu 'interpretasi'. Kehidupan di bawah Presiden Bata terus berjalan, solid, hening, dan benar-benar tidak masuk akal. Dan entah kenapa, tidak ada yang tampak terlalu keberatan. Mungkin karena, dibandingkan alternatifnya, pemerintahan oleh batu bata terasa... stabil.
+
+---
+
+**Illustration:** "An absurd political scene inside a grand presidential office. Center stage is a simple red brick (the President) sitting on a plush velvet cushion on a large mahogany desk. A frantic, sweaty man in a cheap suit (Pak Bambung Sumbing) is gesturing wildly towards the brick, seemingly interpreting its silence. Next to the desk, a stern-looking middle-aged woman in a pristine uniform (Bu Retno Kutilang) is meticulously applying cement to the base of the brick's stand with a tiny trowel, completely focused, ignoring the chaos. In the foreground, a fluffy ginger cat (Meonggolo) is sleeping peacefully on a stack of official-looking documents. The overall mood is chaotic yet strangely bureaucratic, with a dry, humorous tone. Style: highly detailed cartoon, reminiscent of political satire illustrations, slightly exaggerated features."

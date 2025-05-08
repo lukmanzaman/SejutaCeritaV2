@@ -1,0 +1,69 @@
+# Misteri Omelet Tengah Malam
+
+## Wabah Oval Tak Terduga
+
+Malam itu dimulai seperti malam-malam lainnya di Kota Gerimis Abadi, sebuah metropolis yang terkenal karena tiga hal: curah hujannya yang konsisten, sistem pembuangan sampahnya yang membingungkan secara artistik, dan populasi unggas piaraan per kapita yang secara statistik tidak mungkin tinggi. Pak Broto, seorang pensiunan filatelis yang kini mengabdikan hidupnya pada budidaya bonsai kaktus, sedang menyeruput teh melati ketiga malam itu ketika keanehan pertama terjadi. Tetangganya, Ibu Laila, seorang wanita yang biasanya hanya terdengar saat memarahi tukang pos karena melipat tagihan listriknya secara asimetris, tiba-tiba terdengar bersenandung lembut di balkonnya. Lagu yang aneh, seperti simfoni desisan panci presto dan dengungan lemari es tua.
+
+Pak Broto mengabaikannya. Mungkin Ibu Laila akhirnya menemukan kedamaian batin, atau sekadar saluran radio baru yang aneh. Namun, lima menit kemudian, suara itu bergabung dengan suara lain. Pak Seno di lantai bawah, seorang akuntan yang ketakutan terbesarnya adalah angka ganjil, terdengar sedang mendeklamasikan puisi untuk sesuatu di apartemennya. Lalu Bu Wati di seberang jalan, yang koleksi patung porselen kucingnya legendaris, mulai memainkan ukulele dengan ritme yang ganjil dan terputus-putus.
+
+Dalam waktu setengah jam, seluruh kota tampaknya dilanda semacam kegilaan musikal yang tenang dan sangat personal. Tapi bukan itu intinya. Inti masalahnya, yang baru disadari Pak Broto ketika dia melihat melalui jendela dapurnya, terletak pada fokus dari semua perhatian aneh ini. Ibu Laila tidak bersenandung ke udara malam; dia bersenandung pada sebutir telur bebek berwarna biru pucat yang dipegangnya dengan khidmat di bawah lampu balkonnya yang berkelip. Pak Seno tidak mendeklamasikan puisi pada dinding; dia membacakan soneta cinta yang penuh semangat pada sebutir telur ayam kampung berbintik coklat di atas bantal beludru. Dan Bu Wati? Ukulelenya mengiringi tarian interpretatif yang dia lakukan di sekitar keranjang berisi selusin telur puyuh mungil.
+
+Di seluruh Kota Gerimis Abadi, dari apartemen mewah di Puncak Harmoni hingga rumah susun sederhana di Lembah Cucuran, fenomena serupa terjadi. Orang-orang, yang sebelumnya menjalani kehidupan urban mereka yang biasa-biasa saja, kini terpaku pada telur-telur yang dihasilkan oleh unggas piaraan mereka. Bukan sekadar melihat, tetapi memuja. Mereka memoles cangkang telur dengan kain mikrofiber, membisikkan rahasia terdalam mereka pada kuning telur yang belum menetas, mengatur telur-telur dalam formasi geometris yang rumit di meja makan mereka, dan bahkan, dalam beberapa kasus yang sangat mengkhawatirkan, mencoba mengajarkan aljabar dasar pada telur-telur tersebut.
+
+Ayam, bebek, angsa, puyuh, bahkan beberapa kalkun apartemen yang dipelihara secara ilegal, tiba-tiba menjadi pusat perhatian, bukan karena diri mereka sendiri, tetapi karena produk oval mereka. Unggas-unggas itu sendiri tampak bingung, berkotek dan berdecak dengan cara yang menunjukkan ketidaknyamanan eksistensial ringan, seolah bertanya-tanya mengapa produk sampingan biologis mereka tiba-tiba menerima perhatian yang biasanya hanya diperuntukkan bagi selebriti atau diskon besar-besaran di toko elektronik.
+
+## Investigasi Departemen Kejanggalan Fauna Urban
+
+Berita tentang "Wabah Oval", demikian julukan yang diberikan oleh satu-satunya stasiun TV lokal yang masih beroperasi (yang lainnya terlalu sibuk menyiarkan liputan langsung kru mereka sendiri yang sedang memoles telur kameramen), akhirnya sampai ke telinga pejabat kota. Secara spesifik, ke telinga Ibu Ratna Puspasari, Kepala Departemen Kejanggalan Fauna Urban dan Fenomena Kuliner Minor (DKFUFKM), sebuah lembaga birokrasi yang keberadaannya sering diperdebatkan bahkan oleh pegawainya sendiri.
+
+Ibu Ratna adalah seorang wanita dengan tekad baja, tatanan rambut yang menentang gravitasi, dan keyakinan teguh bahwa setiap masalah dapat diselesaikan dengan formulir yang tepat (sebaiknya dalam rangkap tiga dan dengan warna kertas yang berbeda). Menerima laporan tentang obsesi telur massal, dia segera membentuk Satuan Tugas Tanggap Darurat Ovoid (STTDO).
+
+"Baiklah, tim," katanya dalam rapat darurat pertama, suaranya setegas lipatan pada celana panjangnya. "Kita menghadapi situasi yang, menurut Formulir 7B-Garis Miring-Alfa, diklasifikasikan sebagai 'Perilaku Kolektif Tak Terjelaskan dengan Fokus Unggas'. Prioritas pertama: data. Kirimkan tim survei. Kita perlu tahu jenis telur apa yang paling populer. Apakah ada preferensi warna? Tekstur cangkang? Potensi aerodinamis?"
+
+Seorang anggota staf junior yang tampak gugup, bernama Dodo, mengangkat tangan. "Maaf, Bu, tapi bukankah kita seharusnya mencari tahu mengapa ini terjadi?"
+
+Ibu Ratna menatapnya seolah-olah Dodo baru saja menyarankan agar mereka mengganti semua formulir dengan puisi haiku. "Dodo," katanya dengan kesabaran yang dibuat-buat, "dalam birokrasi yang efisien, 'mengapa' adalah pertanyaan sekunder. 'Apa', 'berapa banyak', dan 'apakah ini memerlukan memo antar-departemen' adalah yang utama. Sekarang, kembali ke potensi aerodinamis. Saya ingin laporan lengkap di meja saya besok pagi."
+
+Tim survei pun disebar. Mereka kembali dengan data yang membingungkan. Tidak ada pola yang jelas. Telur ayam sama populernya dengan telur bebek. Telur angsa yang besar mendapat perhatian sebanyak telur puyuh yang mungil. Satu laporan bahkan menyebutkan seorang pria yang mencoba berkomunikasi telepati dengan sebutir telur burung unta yang dia pelihara di bak mandinya (keberadaan burung unta itu sendiri merupakan pelanggaran Perda Kota Pasal 11 Ayat 3 tentang 'Fauna Domestik Maksimal Ukuran Kucing Dewasa').
+
+Sementara itu, sebuah teori populer mulai menyebar di kalangan warga: suara dengungan aneh yang terdengar sesaat sebelum wabah dimulai. Beberapa menyalahkan menara 5G baru, yang lain menuduh alien dengan selera humor yang aneh, dan sebagian lagi curiga pada konspirasi pemerintah yang melibatkan tepung tapioka yang dimodifikasi secara genetik. Teori dengungan ini menjadi pengalih perhatian yang sempurna. Semua orang sibuk mencari sumber dengungan, memasang topi aluminium foil, dan memperdebatkan frekuensi sonik di forum online, sementara perilaku memuja telur terus berlanjut tanpa hambatan. Ini adalah umpan palsu klasik, meskipun tidak ada yang menyadarinya saat itu.
+
+## Eskalasi Absurditas dan Telur Kosmik Pak Sugeng
+
+Di tengah kekacauan yang terstruktur ini, hiduplah Pak Sugeng, seorang pustakawan paruh baya yang lembut dengan kecintaan pada novel detektif Skandinavia dan seekor ayam betina bernama Klara. Klara bukanlah ayam biasa. Dia memiliki pandangan mata yang dalam dan bijaksana, dan kecenderungan untuk bertelur hanya saat bulan purnama dan setelah mendengarkan musik gamelan lembut.
+
+Pada malam Wabah Oval, Klara menghasilkan sebuah mahakarya. Sebutir telur yang tidak hanya sempurna bentuknya, tetapi juga memiliki permukaan yang berkilauan seperti nebula jauh, dengan pusaran warna ungu, biru tua, dan percikan emas. Pak Sugeng, yang biasanya adalah lambang ketenangan, mendapati dirinya terpaku pada telur kosmik ini. Dia tidak memolesnya atau membisikinya; dia hanya duduk di sana, menatapnya, merasa seolah-olah telur itu menyimpan jawaban atas pertanyaan-pertanyaan besar kehidupan, seperti mengapa kaus kaki selalu hilang sebelah di mesin cuci dan mengapa plot novel detektif Skandinavia selalu melibatkan salju dan kopi pahit.
+
+Ketertarikan Pak Sugeng pada telur Klara tidak luput dari perhatian. Tetangganya, yang sekarang telah membentuk "Klub Apresiasi Cangkang Telur Sektor 7", mencoba merekrutnya. Mereka terkesan dengan kilauan telur kosmik itu. "Pak Sugeng," kata ketua klub, seorang wanita bernama Ibu Ida yang percaya telur ayamnya bisa meramal cuaca, "telur Anda... luar biasa. Bergabunglah dengan kami. Kami mengadakan sesi meditasi telur bersama setiap Rabu malam."
+
+Pak Sugeng dengan sopan menolak. Dia merasa hubungannya dengan telur Klara bersifat pribadi, hampir sakral. Dia mulai mencatat pengamatannya dalam jurnal kulit tebal, menulis hal-hal seperti: "Hari ke-3: Telur menunjukkan peningkatan kilauan di kuadran selatan. Mungkin merespons perubahan tekanan udara, atau mungkin sedang mempertimbangkan sifat dualitas partikel-gelombang."
+
+Sementara itu, Ibu Ratna dari DKFUFKM, frustrasi oleh kurangnya data yang dapat ditindaklanjuti dan didorong oleh tekanan dari walikota (yang ayam peliharaannya sendiri, Jenderal Kwek Kwek, telah menghasilkan telur berbentuk seperti peta Pulau Jawa), memutuskan untuk mengambil langkah berani.
+
+"Kita perlu menyalurkan energi ini," umum Ibu Ratna dalam konferensi pers yang dihadiri oleh wartawan yang lebih tertarik pada pola bintik telur narasumber daripada pernyataannya. "DKFUFKM dengan bangga mengumumkan 'Festival Agung Ovoid Tahunan Pertama'! Sebuah perayaan harmoni antarspesies dan keajaiban unggas domestik! Akan ada lomba telur paling mengkilap, kontes bisikan telur terindah, dan puncaknya, pemilihan 'Telur Supremasi Kota'!"
+
+Kota menyambut berita itu dengan antusiasme yang aneh. Obsesi telur kini memiliki tujuan, sebuah kompetisi. Ini mengalihkan fokus dari mengapa mereka terobsesi menjadi bagaimana memenangkan festival. Pengalihan fokus yang brilian, meskipun tidak disengaja oleh Ibu Ratna.
+
+## Klimaks di Festival dan Pengakuan Seorang Narator
+
+Festival Agung Ovoid diadakan di alun-alun kota, yang kini dihiasi dengan patung telur raksasa dari styrofoam dan spanduk bertuliskan slogan-slogan seperti "Telur Hari Ini, Kebijaksanaan Esok Hari" dan "Cangkang Kuat, Bangsa Hebat". Suasananya meriah sekaligus sangat aneh. Orang-orang membawa telur-telur kesayangan mereka dalam kotak berpendingin, di atas bantal sutra, atau bahkan dalam gendongan bayi yang dimodifikasi.
+
+Pak Sugeng, di bawah tekanan lembut dari Klara (yang tampaknya mengedipkan mata padanya dengan penuh arti), dengan enggan membawa telur kosmiknya ke festival. Dia merasa seperti membawa artefak suci ke pasar loak. Ibu Ratna, dengan clipboard dan senyum kaku, memimpin dewan juri yang terdiri dari seorang ahli keramik, seorang chef spesialis telur, dan seekor burung beo yang konon memiliki indra keenam untuk kualitas cangkang.
+
+Saat puncak acara, ketika telur kosmik Pak Sugeng dipresentasikan, sesuatu yang tak terduga terjadi. Tepat ketika juri burung beo mendekat untuk memberikan penilaiannya (yang melibatkan ketukan paruh ritmis), telur itu mulai bergetar hebat. Ia melayang beberapa senti di atas bantalnya, memancarkan cahaya lembut, lalu dengan plop kecil, ia menetas.
+
+Namun, yang keluar bukanlah anak ayam. Yang keluar adalah miniatur sempurna dari Kota Gerimis Abadi, lengkap dengan gedung-gedung, jalan-jalan, dan bahkan replika kecil patung telur styrofoam di alun-alun. Kerumunan terdiam, terpana. Bahkan Ibu Ratna lupa sejenak tentang formulirnya.
+
+Dan di sinilah, saya, narator cerita ini, harus membuat pengakuan. Saya menyaksikan semua ini dari jendela apartemen saya, yang menghadap langsung ke alun-alun. Saya telah mengikuti kisah ini dengan minat yang sama bingungnya dengan Anda. Tapi ada satu detail kecil yang saya lupakan.
+
+Mengenai dengungan misterius yang memulai semuanya? Itu... yah, itu kemungkinan besar adalah saya. Malam itu, saya sedang mencoba memperbaiki sikat gigi listrik antik saya yang mengeluarkan suara dengungan bernada tinggi yang sangat aneh. Saya ingat membawanya ke dekat jendela yang terbuka sambil mengutak-atik baterainya, tepat sebelum saya melihat Ibu Laila memulai senandung telurnya. Saya tidak berpikir apa-apa saat itu. Saya pikir sikat gigi itu akhirnya mati total dan saya membuangnya.
+
+Apakah dengungan sikat gigi saya benar-benar menyebabkan histeria telur massal? Logika mengatakan tidak mungkin. Tapi di Kota Gerimis Abadi, logika sering kali mengambil cuti panjang dan digantikan oleh sepupunya yang jauh lebih eksentrik, Absurditas. Mungkin itu hanya kebetulan kosmik yang aneh. Atau mungkin frekuensi sikat gigi saya secara tidak sengaja selaras dengan semacam resonansi unggas laten yang terpendam di kota ini. Saya tidak tahu pasti. Dan sejujurnya, saya lebih suka tidak tahu. Lebih menyenangkan membayangkan ada misteri yang lebih besar.
+
+Obsesi telur tidak hilang seketika setelah penetasan telur kosmik itu (replika kota mini itu dengan cepat disita oleh DKFUFKM untuk 'studi lebih lanjut' dan mungkin berakhir sebagai pajangan meja Ibu Ratna). Namun, intensitasnya perlahan memudar. Mungkin keajaiban telur kosmik itu terlalu sulit untuk ditandingi. Atau mungkin, seperti semua kegilaan massal, orang-orang mulai bosan dan beralih ke hal berikutnya – tren terbaru adalah merajut sweter mini untuk gagang pintu.
+
+Pak Sugeng kembali ke kehidupan tenangnya, meskipun dia kadang-kadang memandang Klara dengan tatapan baru yang penuh hormat. Ibu Ratna menyatakan Festival Agung Ovoid sebagai "sukses besar dalam mempromosikan dialog inter-ovoid". Dan Kota Gerimis Abadi? Ia kembali ke kenormalannya yang aneh, menunggu keanehan berikutnya muncul, mungkin dipicu oleh pemanggang roti yang rusak atau pola awan yang tidak biasa. Karena di kota ini, hal-hal seperti itu memang terjadi.
+
+---
+
+**Illustration:** "A chaotic city square during the 'Grand Ovoid Festival'. People are holding various eggs (chicken, duck, quail, even a large ostrich egg in a baby carrier) with intense reverence. In the center, a slightly panicked middle-aged librarian in glasses (Pak Sugeng) watches as a glowing, cosmic-patterned egg hatches, revealing a tiny, perfect miniature replica of the city inside. A stern-looking woman in a power suit (Ibu Ratna) holds a clipboard nearby, looking momentarily stunned. Banners read 'Egg Today, Wisdom Tomorrow!' in Indonesian. The style is absurd, slightly surreal, and humorous, reminiscent of cartoons mixed with bureaucratic seriousness."

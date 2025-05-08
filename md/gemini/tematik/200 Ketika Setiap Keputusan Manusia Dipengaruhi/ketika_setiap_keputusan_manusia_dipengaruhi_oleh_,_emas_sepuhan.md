@@ -1,0 +1,65 @@
+# Kilau Palsu Di Kota Agak Miring
+
+## Sebuah Pengantar yang Tidak Terlalu Perlu, Sebetulnya
+
+Di Kota Kilauraya, sebuah pemukiman yang entah bagaimana berhasil menempel di peta meskipun sering dilupakan oleh pembuat peta yang lebih tertarik pada kontur pegunungan atau kelokan sungai yang dramatis, sebuah fenomena telah mencengkeram warganya lebih erat daripada lem super pada jari yang kurang beruntung. Fenomena ini berkilauan. Ia mentereng. Ia adalah, dalam terminologi lokal yang membingungkan sekaligus puitis, "Sentuhan Surgawi Sepuhan". Secara teknis, ini adalah obsesi kolektif terhadap apa pun yang dilapisi sesuatu berwarna emas, terlepas dari nilai intrinsik benda tersebut atau fakta bahwa lapisan emasnya seringkali setipis kesabaran pengemudi di jam sibuk.
+
+Narator cerita ini, yang kebetulan adalah saya, dan yang sayangnya memiliki kecenderungan untuk lebih tertarik pada pola awan daripada alur cerita yang koheren, merasa perlu untuk menekankan bahwa di Kilauraya, hal ini dianggap normal. Memilih sereal sarapan berdasarkan kemasan mana yang memiliki foil emas paling reflektif? Standar. Menentukan rute jogging pagi berdasarkan jalan mana yang baru saja dihiasi trotoar berlapis cat emas (yang licin saat basah)? Logis. Mengajukan proposal pernikahan dengan cincin yang terbuat dari tutup botol limun yang disepuh? Romantis, bahkan. Kehidupan berjalan, berkilauan dan sedikit norak, di bawah mantra emas sepuhan. Dan tak seorang pun, tampaknya, yang mempertanyakan kewarasan kolektif ini. Kecuali mungkin, secara tidak sengaja dan sangat enggan, seorang pria bernama Gondo Pangaribuan.
+
+Gondo adalah tipe pria yang keberadaannya seringkali hanya disadari ketika ia tidak ada – biasanya karena tumpukan sampah di sudut jalan mulai mengembangkan ekosistemnya sendiri. Profesinya adalah Petugas Kebersihan Kota, sebuah jabatan yang di Kilauraya terdengar kurang bergengsi dibandingkan, katakanlah, "Konsultan Kilap Profesional" atau "Ahli Aplikasi Sepuhan Artistik". Gondo memiliki alergi yang aneh terhadap debu glitter dan kecenderungan untuk berbicara dengan sapu lidinya (yang bernama Lidiwati) ketika mengira tidak ada yang melihat. Dia adalah anomali berjalan di kota yang terobsesi pada penampilan luar; dia lebih peduli pada substansi – terutama substansi lengket yang harus dia bersihkan dari selokan.
+
+## Penemuan di Saluran Pembuangan yang Mengubah Segalanya (Sedikit)
+
+Suatu Selasa pagi yang cerah dan berkilauan (karena matahari memantul dari begitu banyak permukaan sepuhan), Gondo sedang menjalankan tugasnya yang mulia: membersihkan selokan di dekat Pabrik "Kinclong Jaya Abadi". Pabrik ini, yang dimiliki oleh seorang pria bernama Bronto Hartono yang senyumnya setipis lapisan emas pada produknya, secara resmi memproduksi kenop pintu, gagang laci, dan ornamen logam lainnya yang, bisa ditebak, disepuh emas. Namun, selokan di dekat pabrik ini selalu memiliki aura... berbeda. Hari ini, perbedaannya sangat mencolok. Air selokan tidak hanya keruh, tapi juga berkilauan dengan intensitas yang membuat silau.
+
+Dengan rasa ingin tahu yang biasanya ia simpan untuk misteri mengapa kaus kakinya selalu hilang sebelah di mesin cuci, Gondo menyendok sedikit cairan berkilauan itu dengan botol bekas selai nanas yang selalu ia bawa untuk menyimpan 'temuan menarik' (biasanya kancing unik atau tutup botol langka). Cairan itu kental, berbau seperti campuran nanas dan thinner cat, dan berkilau dengan cahaya keemasan yang hipnotis. Gondo, yang alerginya membuatnya sedikit kebal terhadap pesona visual yang berlebihan, hanya mengernyit. "Aneh," gumamnya pada Lidiwati, yang tampaknya setuju dengan tetap diam secara kaku. Ini jelas bukan emas asli. Ini lebih mirip... cat. Cat emas yang sangat, sangat bersemangat.
+
+Inilah momen krusial itu. Momen yang seharusnya mengguncang Kilauraya sampai ke fondasinya yang mungkin juga sudah disepuh. Gondo telah menemukan sumber 'Sentuhan Surgawi Sepuhan'. Itu bukan berkah dari langit, bukan manifestasi kemakmuran, melainkan limbah industri dari pabrik kenop pintu yang dikelola dengan standar keselamatan yang tampaknya terinspirasi oleh film komedi slapstick. Botol selai nanas berisi cairan emas itu, tersimpan di saku rompi oranye Gondo, adalah bukti yang tak terbantahkan. Setidaknya, begitulah menurut Gondo. Narator, yang kini terganggu oleh seekor kupu-kupu dengan pola sayap yang tidak biasa, agak ragu.
+
+## Upaya Komunikasi yang Sia-sia dan Seekor Ayam Berkilau
+
+Berbekal botol selai nanas dan keyakinan seorang martir yang memperjuangkan kebenaran (atau setidaknya, kebersihan selokan), Gondo memulai misinya. Target pertamanya adalah Pak Ucup, tetangganya, seorang pria yang antusiasmenya terhadap emas sepuhan hanya dilampaui oleh koleksi perangko bergambar unggasnya. Gondo menemukan Pak Ucup di halaman belakang, sedang sibuk mengoleskan cat emas ke ayam jago kesayangannya, Si Jalu.
+
+"Pak Ucup!" seru Gondo, mengacungkan botol selainya. "Saya sudah tahu! Sumber kilauan itu! Itu bukan sihir, itu cuma limbah pabrik!"
+
+Pak Ucup berhenti mengoles, memandang Gondo, lalu ke Si Jalu yang kini separuh tubuhnya berkilauan seperti piala Oscar yang kebingungan. "Limbah pabrik?" tanyanya, alisnya terangkat. "Ah, Gondo, Gondo. Kamu ini ada-ada saja. Ini namanya meningkatkan presence. Lihat Si Jalu, dia jadi lebih berwibawa, kan? Sebentar lagi dia bisa ikut kontes Ayam Paling Berkilau se-Kilauraya."
+
+"Tapi Pak," desak Gondo, "Ini berbahaya! Baunya saja aneh! Mungkin ini yang membuat semua orang bertingkah... berkilauan!"
+
+Pak Ucup tertawa, suara yang terdengar seperti kaleng kerupuk diguncang. "Gondo, Gondo. Kamu hanya iri karena sapumu tidak bisa disepuh. Sudahlah, jangan ganggu proses artistik ini."
+
+Gondo mencoba mendekati orang lain. Kepala RT, yang sedang sibuk menyepuh plang nama jalan. Ibu-ibu arisan, yang sedang membandingkan kilau tas belanja masing-masing. Bahkan petugas polisi lalu lintas, yang seragamnya kini memiliki aksen emas sepuhan di kerah dan manset (yang katanya 'meningkatkan otoritas visual'). Semuanya memberikan reaksi serupa: tatapan kasihan, tawa kecil, atau saran agar Gondo mencoba 'terapi kilau' untuk mengatasi 'negativitasnya'.
+
+Puncaknya adalah ketika Walikota Bling Sudarsono (nama aslinya mungkin Bambang, tapi siapa peduli?) mengumumkan di alun-alun kota (yang air mancurnya kini menyemprotkan air berwarna emas) bahwa untuk merayakan kemakmuran kota, akan diadakan "Pekan Raya Sepuhan Agung", lengkap dengan lomba makan kue berlapis emas (yang bisa dimakan, semoga saja) dan parade kendaraan hias yang wajib hukumnya lebih berkilau dari matahari siang. Gondo, yang berdiri di belakang kerumunan dengan botol selai nanasnya terasa semakin berat, merasa seperti satu-satunya orang waras di pesta kostum raksasa. Atau mungkin, pikirnya getir, dialah yang gila. Narator, yang baru saja selesai mencatat klasifikasi ilmiah kupu-kupu tadi, cenderung setuju dengan kemungkinan kedua.
+
+## Kekacauan Berkilauan dan Krisis Kenop Pintu
+
+Kehidupan di Kilauraya terus berputar di sekitar emas sepuhan. Para ekonom lokal (yang jasnya kini dihiasi benang emas imitasi) mencoba menjelaskan fenomena ini dengan grafik-grafik rumit yang pada dasarnya mengatakan "kilauan itu bagus untuk PDB", meskipun toko-toko kelontong mulai kehabisan beras karena semua orang lebih memilih membeli cat semprot emas. Sistem navigasi bus kota dirombak total; rute kini tidak lagi berdasarkan efisiensi atau tujuan penumpang, melainkan berdasarkan jalan mana yang memiliki 'pemandangan sepuhan terbaik', yang seringkali berarti bus berputar-putar tanpa tujuan di sekitar patung walikota sebelumnya yang baru saja 'ditingkatkan' dengan lapisan emas tebal.
+
+Narator merasa perlu menambahkan detail kecil yang mungkin relevan, mungkin juga tidak: Gondo mulai memperhatikan bahwa semakin banyak orang terpapar kilauan dari pabrik, semakin mereka tampak... linglung. Senyum mereka menjadi sedikit terlalu lebar, tatapan mereka sedikit terlalu kosong, dan percakapan mereka cenderung melompat dari satu topik ke topik lain secepat cahaya memantul dari permukaan yang baru disepuh. Tapi mungkin itu hanya imajinasi Gondo, atau efek samping dari terlalu sering mencium bau selokan bercampur thinner.
+
+Lalu, krisis melanda. Bukan krisis moral atau krisis identitas, tapi krisis yang jauh lebih mendasar bagi Kilauraya: pasokan 'emas sepuhan' dari Pabrik Kinclong Jaya Abadi tiba-tiba berhenti. Rupanya, Pak Bronto, dalam usahanya untuk memenuhi permintaan yang meroket, telah membeli stok cat emas murah dari pemasok yang sangat meragukan di luar negeri, dan pasokan terakhirnya ternyata berisi... cat warna krem pucat.
+
+Kepanikan melanda kota. Orang-orang yang terbiasa memulai hari dengan mengagumi kilauan baru di pagar tetangga kini merasa hampa. Pasar gelap cat semprot emas (yang isinya seringkali hanya cat kuning biasa dicampur glitter) berkembang pesat. Muncul gejala 'penarikan kilau': warga menjadi lesu, mudah marah, dan mengeluh bahwa dunia tampak 'abu-abu dan membosankan'. Walikota Bling Sudarsono mencoba menenangkan massa dengan menjanjikan impor 'emas sepuhan kualitas super' dari negara antah berantah, tapi tidak ada yang percaya. Kilauraya berada di ambang kehancuran eksistensial yang sangat, sangat dangkal.
+
+## Resolusi Nanas dan Sapu Lidi yang Tak Terduga
+
+Di tengah kekacauan, Gondo Pangaribuan berdiri di alun-alun kota, memandangi kerumunan yang gelisah. Dia masih memegang botol selai nanas berisi cairan emas asli (atau setidaknya, limbah asli) dari pabrik. Sebuah ide gila, mungkin terinspirasi oleh keputusasaan atau bau samar nanas dari botol, muncul di benaknya. Dia melihat sistem pengeras suara kota yang baru saja dipasang (dan tentu saja, disepuh emas).
+
+Dengan tekad yang biasanya ia kerahkan untuk mengangkat tempat sampah yang terlalu penuh, Gondo menyelinap ke podium. Dia tidak tahu harus berkata apa. 'Hentikan kegilaan ini'? 'Ini semua hanya cat'? Tak ada yang akan mendengarkan. Saat ia meraih mikrofon, tangannya gemetar, dan botol selai nanas itu terlepas dari genggamannya. Cairan kental berwarna emas itu tumpah, tidak ke lantai, tetapi langsung ke dalam unit kontrol sistem pengeras suara yang terbuka.
+
+Ada bunyi mendesis, percikan api kecil, dan kemudian, dari speaker di seluruh penjuru kota, bukan suara Gondo yang keluar, melainkan bunyi dengungan aneh yang beresonansi. Bunyi itu tidak keras, tapi memiliki kualitas... menenangkan. Seperti dengungan lemari es tua di malam yang sunyi, tapi dengan nada dasar yang sedikit mirip lagu pengantar tidur yang dimainkan dengan kecepatan salah.
+
+Dan sesuatu yang aneh terjadi. Perlahan, kegelisahan di kerumunan mereda. Orang-orang berhenti mondar-mandir. Mereka saling memandang, seolah baru saja terbangun dari mimpi yang sangat panjang dan berkilauan. Pak Ucup menatap ayam jagonya yang setengah emas dengan ekspresi bingung. Walikota Bling Sudarsono menggaruk-garuk kepalanya, melihat lapisan emas di podium seolah itu adalah jamur aneh yang tumbuh di sana.
+
+Entah bagaimana, cairan limbah pabrik yang berinteraksi dengan sistem pengeras suara telah menghasilkan frekuensi suara yang menetralkan efek psikologis aneh dari paparan cat emas berlebihan. Atau mungkin itu hanya kebetulan. Narator, yang sejujurnya lebih tertarik pada bagaimana cairan itu membuat pola menarik di panel kontrol, tidak bisa memastikannya.
+
+Kota Kilauraya tidak langsung kembali normal – konsep 'normal' di sana memang agak fleksibel. Tapi obsesi terhadap emas sepuhan memudar secepat cat murah di bawah sinar matahari. Orang-orang mulai memperhatikan kembali hal-hal lain: warna bunga di taman (yang ternyata bukan emas), rasa kopi (yang lebih enak tanpa glitter), dan fakta bahwa sapu lidi Gondo, Lidiwati, sebenarnya cukup bagus untuk membersihkan daun kering.
+
+Gondo tidak pernah diakui sebagai pahlawan. Faktanya, kebanyakan orang lupa insiden di alun-alun itu. Beberapa teori konspirasi bermunculan (melibatkan alien, medan magnet bumi, atau kualitas air minum), tapi tak ada yang menyalahkan atau memuji Gondo. Dia kembali ke tugasnya, membersihkan sisa-sisa kilauan terakhir dari selokan, sesekali masih berbicara dengan Lidiwati.
+
+Dan botol selai nanas? Benda itu menghilang dari podium. Beberapa minggu kemudian, Gondo melihatnya digunakan sebagai vas bunga di meja kantor walikota, berisi setangkai bunga plastik berwarna perak. Tren baru, mungkin? Siapa tahu. Di Kilauraya, satu-satunya hal yang pasti adalah ketidakpastian – dan kemungkinan besar, obsesi absurd berikutnya sudah di ambang pintu.
+
+---
+
+**Illustration:** "A bewildered-looking man in an orange sanitation worker vest (Gondo Pangaribuan) accidentally spilling a jar of shimmering, thick golden liquid (labeled 'Pineapple Jam') onto a gold-plated public address system console on a podium. Sparks fly from the console. In the background, a crowd of confused townspeople in slightly garish, gold-trimmed clothes are looking around as if waking up, one man (Pak Ucup) staring blankly at a half-gold painted rooster. The overall style is whimsical, slightly chaotic, and absurdly colorful, capturing a moment of accidental resolution."

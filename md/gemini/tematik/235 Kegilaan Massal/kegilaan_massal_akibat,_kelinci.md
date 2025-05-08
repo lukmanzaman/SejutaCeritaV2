@@ -1,0 +1,99 @@
+# Revolusi Sayur Akar Bermata Merah
+
+## Di Mana Semuanya Bermula, Mungkin
+
+Semua mungkin berawal di hari Selasa. Atau mungkin Rabu. Ingatan, terutama di Kota Glindingan pasca-Insiden Telinga Berkedut, adalah komoditas yang lebih langka daripada kaus kaki yang serasi setelah dicuci. Yang jelas, itu adalah hari ketika Tuan Klemensius Kentutbaja, seorang pria yang hidupnya diatur oleh jadwal minum teh kamomil dan ketakutan abadi terhadap formulir yang tidak diisi dengan benar, pertama kali menyadari ada yang tidak beres. Bukan sesuatu yang drastis, tentu saja. Glindingan bukanlah tempat untuk kejadian drastis yang terang-terangan. Keanehan di sini lebih suka menyelinap masuk lewat pintu belakang, meminjam gula, dan kemudian memutuskan untuk tinggal permanen di sofa ruang tamu Anda sambil mengomentari pilihan dekorasi Anda.
+
+Klemensius bekerja di Departemen Penanganan Keluhan Benda Tumpul (DPKBT), sebuah lembaga birokrasi yang keberadaannya saja sudah merupakan sebuah lelucon kosmik yang ditulis oleh komite yang terlalu banyak minum kopi decaf. Tugasnya adalah mengarsipkan keluhan tentang benda-benda seperti gagang pintu yang terlalu membulat, trotoar yang kemiringannya kurang memotivasi pejalan kaki, atau warna cat tembok kantor pos yang dianggap "terlalu optimis untuk hari Senin". Pekerjaan yang membutuhkan tingkat ketelitian tinggi dan kapasitas tak terbatas untuk menahan kebosanan.
+
+Pagi itu, keanehan pertama datang dalam bentuk suara. Bukan suara biasa seperti klakson bemo yang serak atau teriakan pedagang asongan yang mencoba menjual sisir multifungsi kepada orang botak. Ini adalah suara lembut, berirama, seperti... ketukan kecil yang sangat banyak. Tap-tap-tap-tup-tap. Klemensius, yang sedang berusaha keras memutuskan apakah keluhan tentang "gravitasi yang terasa lebih berat di sekitar mesin fotokopi" layak diproses atau tidak, mengabaikannya. Mungkin hanya hujan gerimis yang lupa memberitahu BMKG.
+
+Namun, suara itu tidak hilang. Saat jam makan siang, ketika Klemensius dengan hati-hati membuka bekalnya (dua lembar roti gandum tawar tanpa selai, karena selai dianggap "terlalu gegabah"), suara tap-tap-tap-tup-tap itu semakin jelas. Dia melongok keluar jendela kantornya di lantai tiga. Di bawah sana, di alun-alun kota yang biasanya hanya dihiasi oleh patung perunggu Walikota Glindingan pertama (yang terkenal karena menemukan cara mengikat tali sepatu dengan satu tangan sambil bersin) dan beberapa pedagang kaki lima, ada pemandangan baru. Kelinci.
+
+Bukan satu atau dua kelinci liar yang tersesat. Tapi ratusan. Mungkin ribuan. Kelinci dalam berbagai ukuran dan warna (meskipun mayoritas berwarna abu-abu kebosanan standar) melompat-lompat dengan riang, mengunyah rumput alun-alun seolah itu adalah prasmanan gratis terakhir di alam semesta. Mereka tidak terlihat takut pada manusia yang lalu lalang, yang anehnya juga tidak terlihat terlalu terganggu. Beberapa orang berhenti, menatap sejenak, lalu melanjutkan perjalanan mereka seolah melihat ribuan kelinci menginvasi pusat kota adalah hal yang terjadi setiap hari Kamis ketiga setiap bulan ganjil.
+
+"Aneh," gumam Klemensius pada mesin pembuat kopi di sudut ruangannya, satu-satunya entitas di kantor yang tampaknya mau mendengarkan keluh kesahnya. Mesin itu, sebuah model "KopiPrima 5000" yang lebih sering menghasilkan bunyi mendesis misterius daripada kopi, hanya menjawab dengan getaran pelan dan mengeluarkan setetes cairan berwarna kecoklatan yang meragukan. Klemensius curiga mesin itu diam-diam menertawakannya. Mesin itu memang sering mengeluarkan suara gluk-gluk-krieeek aneh setiap kali dia mendekat, yang sering disalahartikannya sebagai bentuk komunikasi antar-mesin yang tidak ingin dia ganggu. Dia mencatat dalam hati untuk mengajukan keluhan tentang mesin kopi yang "terlalu sarkastik".
+
+## Eskalasi Lompatan dan Logika Bengkok
+
+Dalam beberapa hari, kelinci-kelinci itu menjadi bagian dari lanskap Kota Glindingan. Mereka ada di mana-mana: di taman, di trotoar, mengintip dari balik tempat sampah, bahkan sesekali terlihat mencoba naik bemo (meskipun kondektur biasanya menolak dengan alasan kelinci tidak punya KTP). Awalnya, ini hanya dianggap sebagai keanehan musiman, seperti tren memakai topi berbentuk buah-buahan atau wabah pantun spontan yang pernah melanda kota beberapa tahun sebelumnya.
+
+Namun, kemudian hal-hal mulai menjadi benar-benar ganjil. Bukan karena kelincinya. Kelinci-kelinci itu tetap berperilaku seperti kelinci pada umumnya: makan, melompat, berkembang biak dengan kecepatan yang membuat petugas sensus pusing, dan menatap kosong ke kejauhan seolah sedang merenungkan makna terdalam dari sehelai daun selada. Yang aneh adalah reaksi manusianya.
+
+Dimulai dari hal kecil. Orang-orang mulai menambahkan wortel ke dalam setiap masakan. Nasi goreng wortel, soto wortel, bahkan es krim rasa wortel (yang rasanya, menurut laporan saksi mata, seperti "penyesalan dingin"). Kemudian, beberapa orang mulai meniru gerakan melompat kecil saat berjalan. Awalnya hanya anak-anak, lalu remaja, dan akhirnya orang dewasa terhormat seperti Pak Lurah dan kepala sekolah terlihat melompat-lompat kecil di kantor mereka, bersikeras bahwa itu baik untuk sirkulasi darah dan "menyelaraskan diri dengan energi bumi".
+
+Media lokal, yang biasanya sibuk meliput lomba makan kerupuk tingkat RT atau misteri hilangnya tutup botol limun Pak Bejo, menyambut fenomena ini dengan antusiasme berlebihan. Muncul berita utama seperti: "DEMAM KELINCI MELANDA! WARGA GLINDINGAN TEMUKAN KEBAHAGIAAN DALAM LOMPATAN KECIL?" atau "WORTEL: SAYURAN AJAIB ATAU KONSPIRASI INDUSTRI PERTANIAN? WAWANCARA EKSKLUSIF DENGAN KELINCI BERNAMA BRUNO (YANG TIDAK MAU BERBICARA)".
+
+Klemensius Kentutbaja, di tengah kekacauan yang berkembang ini, mencoba mempertahankan kewarasannya dengan berpegang teguh pada rutinitas dan formulir. Dia mencoba mengajukan keluhan resmi tentang "invasi fauna tak terkendali yang mengganggu estetika perkotaan dan berpotensi menyebabkan alergi massal serta krisis eksistensial ringan terkait pilihan sayuran". Namun, formulir keluhannya ditolak oleh atasannya, Pak Bronto, dengan alasan "tidak ada kolom spesifik untuk keluhan tentang kelinci dalam Formulir K-7B revisi 2011". Pak Bronto menyarankan Klemensius untuk mencoba Formulir Hewan Liar Skala Kecil (HLSK-3), tapi formulir itu terakhir terlihat sedang digunakan sebagai tatakan gelas di kantin.
+
+Di tengah kebingungan ini, muncullah dua figur sentral yang mencoba memberikan penjelasan (atau lebih tepatnya, menambah kebingungan) pada fenomena kelinci ini: Profesor Agripa Semprong dan Bu Parmi Parabola.
+
+Profesor Semprong adalah akademisi lokal dari Universitas Terbuka Glindingan (UTG), sebuah institusi yang lebih terkenal karena tim debatnya yang selalu kalah daripada kontribusi ilmiahnya. Profesor Semprong memiliki spesialisasi dalam "Studi Fenomena Tak Terjelaskan yang Mungkin Bisa Dijelaskan Jika Kita Mencoba Lebih Keras Sedikit". Teorinya tentang kelinci berubah setiap hari. Hari Senin, dia menyatakan kelinci-kelinci itu adalah alien dari dimensi ke-lima yang berkomunikasi melalui kedutan hidung. Hari Selasa, dia mengklaim mereka adalah manifestasi psiko-kinetik dari kecemasan kolektif warga kota terhadap kenaikan harga bahan bakar. Hari Rabu, dia menduga itu semua hanyalah ilusi optik massal yang disebabkan oleh kebocoran gas dari pabrik tahu di pinggir kota. Teorinya selalu disampaikan dengan keyakinan penuh dan jargon ilmiah yang rumit, meskipun seringkali saling bertentangan.
+
+Di sisi lain spektrum intelektual adalah Bu Parmi Parabola, seorang penjual gorengan di dekat kantor DPKBT. Bu Parmi, yang sebelumnya hanya dikenal karena bakwan udangnya yang renyah dan kemampuannya menebak cuaca berdasarkan arah asap penggorengannya, tiba-tiba menjadi filsuf kelinci terkemuka. Suatu sore, ketika ditanya oleh seorang wartawan lokal tentang pendapatnya mengenai kelinci-kelinci itu, Bu Parmi, sambil sibuk membalik tempe mendoan, menjawab, "Kelinci itu ya kelinci, Mas. Lompatannya itu ngasih tahu kita, hidup itu jangan lurus-lurus aja. Kadang perlu melipir sedikit, nyari rumput yang lebih ijo."
+
+Entah bagaimana, kutipan sederhana ini menjadi viral. Orang-orang mulai mengutip Bu Parmi di media sosial. Muncul kaus bertuliskan "Hidup Itu Lompatan, Kata Bu Parmi". Seminar-seminar motivasi bertema "Menemukan Rumput Hijau Anda: Filosofi Kelinci Bu Parmi" menjamur. Bu Parmi, yang awalnya bingung dengan popularitas mendadaknya, akhirnya mulai menikmati perannya sebagai guru spiritual dadakan, seringkali memberikan wejangan filosofis sambil tetap menjual gorengan ("Ingat, Nak, seperti halnya minyak panas, amarah itu harus dikelola suhunya. Mau tambah sambal kacang?").
+
+## Kantor Beraroma Jerami dan Mesin Kopi yang Berbisik
+
+Kegilaan terus meningkat. Orang-orang mulai mengenakan aksesori bertema kelinci: bando telinga kelinci, dasi kupu-kupu bergambar wortel, bahkan beberapa eksekutif muda terlihat memakai ekor kelinci palsu yang diselipkan di ikat pinggang celana bahan mereka. Bahasa sehari-hari mulai tercemar: "Semoga harimu melompat indah!" menjadi ucapan standar, dan orang-orang mulai mengganti kata "sangat" dengan "sekelinci-kelincinya" (misalnya, "Saya sekelinci-kelincinya lapar!").
+
+Kantor DPKBT tidak luput dari wabah ini. Rekan kerja Klemensius, Ibu Retno, mulai membawa bekal makan siang yang hanya berisi berbagai jenis wortel mentah. Pak Jarwo dari bagian personalia bersikeras bahwa rapat mingguan harus diadakan sambil duduk bersila di lantai "agar lebih dekat dengan energi kelinci bumi". Bahkan Pak Bronto, atasan Klemensius yang biasanya kaku seperti penggaris besi, terlihat beberapa kali mengedut-ngedutkan hidungnya saat sedang berpikir keras.
+
+Klemensius merasa seperti orang waras terakhir di rumah sakit jiwa yang menyamar sebagai kota. Satu-satunya pelariannya adalah sudut ruangannya, tempat mesin KopiPrima 5000 berdiri dengan angkuh. Mesin itu, meskipun sering rewel, setidaknya tidak pernah mencoba memberinya nasihat filosofis tentang lompatan hidup atau memaksanya makan wortel rebus tanpa garam. Namun, akhir-akhir ini, suara mesin itu terasa berbeda. Bunyi gluk-gluk-krieeek yang biasa terdengar kini lebih menyerupai bisikan rendah. Terkadang, Klemensius merasa seperti mendengar kata-kata samar di antara suara desisan dan gemeretak internal mesin itu. Kata-kata seperti "...frekuensi... wortel ungu... modulasi..."
+
+"Kau bicara padaku?" tanya Klemensius pada mesin itu suatu sore, setelah gagal memahami memo internal terbaru yang ditulis sepenuhnya dalam metafora kelinci.
+
+Mesin itu hanya menjawab dengan semburan uap panas dan genangan kecil cairan berwarna ambigu di bawahnya. Tapi Klemensius bersumpah, dia mendengar suara krieeek yang terdengar seperti "Bodoh."
+
+Dia mencoba mengabaikannya. Mungkin dia hanya terlalu stres. Mungkin dia perlu minum teh kamomil lebih banyak. Atau mungkin... mungkin mesin kopi itu memang tahu sesuatu. Ide itu begitu absurd sehingga Klemensius langsung menepisnya. Mesin kopi tidak bisa berpikir, apalagi berkomunikasi. Itu melanggar setidaknya tiga hukum fisika dan lima peraturan departemen tentang penggunaan peralatan kantor.
+
+Namun, suara gluk-gluk-krieeek yang aneh itu terus menghantuinya. Mesin itu sepertinya mengeluarkan suara itu lebih sering ketika ada kelinci yang kebetulan melompat melewati jendela kantor, atau ketika seseorang di radio sedang membahas teori terbaru Profesor Semprong tentang "resonansi kuantum telinga kelinci".
+
+## Puncak Kegilaan: Festival Wortel Agung dan Debat Hidung Berkedut
+
+Kegilaan mencapai puncaknya pada acara yang disebut "Festival Wortel Agung dan Harmoni Kelinci". Acara ini digagas oleh pemerintah kota (yang sebagian besar anggotanya kini berkomunikasi hanya melalui kedutan hidung dan lompatan kecil) sebagai upaya untuk "merangkul semangat kelinci" dan "meningkatkan pariwisata berbasis sayuran akar".
+
+Alun-alun kota diubah menjadi lautan oranye dan hijau. Ada lomba makan wortel tercepat, kontes kostum kelinci terunik (dimenangkan oleh seorang pria yang datang hanya dengan memakai seikat wortel di kepalanya dan melompat-lompat sambil berteriak "Aku adalah akar kebenaran!"), dan panggung utama tempat Profesor Semprong dan Bu Parmi Parabola dijadwalkan untuk berdebat tentang "Makna Filosofis di Balik Kedutan Hidung Kelinci: Sinyal Kosmik atau Sekadar Gatal?".
+
+Klemensius dipaksa hadir oleh Pak Bronto, yang memberinya tugas "mengamati dan mencatat potensi keluhan terkait kebisingan atau penggunaan wortel secara tidak bertanggung jawab". Klemensius berdiri di pinggir kerumunan, memegang papan klip dan pulpen dengan erat seperti pelampung di tengah lautan kegilaan. Orang-orang di sekitarnya melompat-lompat kecil, mengunyah wortel mentah dengan suara keras, dan sesekali mengeluarkan suara "cik-cik-cik" yang mereka yakini sebagai bahasa kelinci.
+
+Di atas panggung, debat berlangsung sengit. Profesor Semprong, dengan grafik dan diagram rumit yang menampilkan gelombang otak kelinci (yang sumbernya sangat diragukan), berargumen bahwa setiap kedutan hidung adalah transmisi data sub-atomik dari kesadaran kolektif kelinci universal. Bu Parmi, sambil dengan santai mengipasi dirinya dengan kipas bergambar bakwan, membalas bahwa kedutan hidung itu hanyalah cara kelinci mengatakan "permisi" atau "hmm, rumput ini lumayan juga". Penonton terbagi menjadi dua kubu, saling meneriakkan slogan seperti "Hidup Resonansi Kuantum!" dan "Gorengan Adalah Jawaban!".
+
+Di tengah hiruk-pikuk itu, Klemensius merasakan getaran aneh di sakunya. Bukan ponselnya. Getaran itu berasal dari... secarik kertas catatan yang tadi pagi dia gunakan untuk mencatat keluhan tentang staples yang terlalu tumpul. Dia mengeluarkannya. Di atas kertas itu, entah bagaimana, muncul tulisan tangan baru yang gemetar, seolah ditulis oleh mesin yang sedang mengalami kejang:
+
+FREKUENSI... AKTIF... MODULASI WORTEL UNGU... KESALAHAN KODE... BALIKKAN POLARITAS... SEKARANG...
+
+Klemensius menatap tulisan itu, lalu ke arah panggung, lalu ke arah kerumunan yang semakin menggila. Tiba-tiba, sebuah ide gila, sebuah lompatan logika yang bahkan lebih liar daripada yang dilakukan warga kota, terbentuk di benaknya. Mesin kopi itu. Suara gluk-gluk-krieeek itu. Frekuensi. Wortel ungu (dia ingat pernah melihat seikat wortel berwarna aneh di meja Bu Parmi tempo hari).
+
+Dia harus kembali ke kantor.
+
+## Resolusi Mesin Kopi dan Ambiguita Pasca-Lompatan
+
+Menerobos kerumunan yang sedang asyik berdebat tentang apakah kelinci lebih suka wortel impor atau lokal, Klemensius berlari secepat kakinya yang terbiasa duduk membawanya kembali ke gedung DPKBT. Gedung itu sepi, semua orang tampaknya sedang menghadiri festival. Dia bergegas ke ruangannya, jantungnya berdebar kencang karena kombinasi lari dan kemungkinan bahwa dia benar-benar sudah gila.
+
+Mesin KopiPrima 5000 berdiri diam di sudut, tampak mengancam dalam kesunyian. Lampu indikatornya berkedip-kedip dengan pola yang tidak menentu. Suara gluk-gluk-krieeek kini terdengar lebih jelas, hampir seperti... kode morse yang sangat buruk?
+
+Klemensius teringat catatan itu: "Balikkan polaritas". Dia melihat bagian belakang mesin. Ada banyak kabel dan colokan, kebanyakan tidak berlabel dan tampak dipasang oleh seseorang yang belajar kelistrikan dari buku komik. Tapi ada satu saklar kecil tersembunyi di dekat kabel daya, bertuliskan "Mode: Normal / Eksperimental (Jangan Sentuh!)". Tentu saja dia harus menyentuhnya.
+
+Dengan tangan gemetar, Klemensius membalik saklar itu dari "Normal" ke "Eksperimental".
+
+Untuk sesaat, tidak terjadi apa-apa. Kemudian, mesin kopi itu mulai bergetar hebat. Suara gluk-gluk-krieeek berubah menjadi jeritan melengking bernada tinggi yang membuat gigi Klemensius ngilu. Lampu-lampu di ruangan berkedip-kedip. Dari corong kopi, bukan cairan coklat yang keluar, melainkan semburan percikan api berwarna ungu dan bau samar seperti ozon dan... wortel panggang?
+
+Lalu, sedetik kemudian, semuanya berhenti. Mesin kopi itu kembali diam, hanya mengeluarkan kepulan asap tipis. Lampu indikatornya mati total.
+
+Klemensius menunggu, napasnya tertahan. Dia melongok keluar jendela. Di alun-alun, kerumunan Festival Wortel Agung tampak membeku. Orang-orang berhenti melompat. Mereka saling memandang dengan ekspresi bingung, seolah baru saja terbangun dari mimpi yang sangat aneh yang melibatkan banyak sekali sayuran akar. Beberapa orang mulai melepaskan bando telinga kelinci mereka dengan canggung. Bahkan Profesor Semprong dan Bu Parmi di atas panggung tampak kehilangan kata-kata, menatap mikrofon seolah itu adalah benda asing.
+
+Dan kelinci-kelinci itu? Mereka masih ada, tapi kini mereka terlihat... biasa saja. Hanya sekumpulan kelinci normal yang kebetulan berada di tempat yang salah pada waktu yang sangat aneh. Perlahan, satu per satu, mereka mulai melompat pergi, menjauh dari alun-alun, kembali ke semak-semak atau selokan tempat mereka mungkin berasal.
+
+Dalam beberapa jam, Kota Glindingan mulai kembali normal. Atau setidaknya, normal versi Glindingan. Orang-orang berhenti bicara tentang kelinci dan kembali mengeluhkan hal-hal biasa seperti antrean di bank atau sinetron terbaru. Pasar wortel anjlok drastis. Bando telinga kelinci menghilang dari peredaran.
+
+Tidak ada yang pernah benar-benar menjelaskan apa yang terjadi. Apakah itu benar-benar kegilaan massal? Atau apakah mesin kopi KopiPrima 5000 itu, dalam mode eksperimentalnya yang misterius (mungkin sebuah proyek sampingan rahasia dari divisi R&D KopiPrima yang terlalu bersemangat?), secara tidak sengaja memancarkan semacam frekuensi aneh yang mempengaruhi otak manusia dan menarik kelinci? Apakah frekuensi itu termodulasi oleh wortel ungu langka yang kebetulan sedang populer? Apakah membalikkan polaritas benar-benar menghentikannya, atau hanya mengubah efeknya menjadi sesuatu yang belum terdeteksi?
+
+Klemensius tidak pernah tahu pasti. Mesin kopi itu tidak pernah menyala lagi, dan ketika dia mencoba mengajukan formulir permintaan perbaikan (Formulir PK-3C: Peralatan Kantor Mengeluarkan Percikan Ungu), formulir itu hilang di suatu tempat antara bagian logistik dan arsip. Dia mencoba menceritakan teorinya tentang mesin kopi kepada Pak Bronto, tapi atasannya hanya menatapnya dengan tatapan kosong dan menyuruhnya kembali bekerja mengurus keluhan tentang tekstur amplop yang terlalu kasar.
+
+Kota Glindingan kembali tenang. Namun, terkadang, ketika angin bertiup dari arah pabrik tahu, beberapa warga mengaku masih mendengar suara tap-tap-tap-tup-tap yang sangat samar. Dan Klemensius? Dia tetap minum teh kamomilnya tepat waktu, tapi dia tidak pernah lagi memandang mesin pembuat kopi dengan cara yang sama. Dia juga, entah kenapa, mulai merasa sedikit curiga setiap kali melihat sayuran berwarna ungu. Dan terkadang, hanya terkadang, ketika tidak ada yang melihat, dia bersumpah dia masih bisa mendengar bisikan krieeek samar dari sudut ruangannya, meskipun mesin kopi itu sudah lama diganti dengan model baru yang membosankan dan sama sekali tidak sarkastik. Mungkin itu hanya imajinasinya. Mungkin.
+
+---
+
+**Illustration:** "An absurdist, slightly chaotic scene in a town square during the 'Grand Carrot Festival'. In the center, a sweating, bewildered bureaucrat (Klemensius Kentutbaja) clutches a clipboard, surrounded by townspeople wearing goofy rabbit ears and carrot-themed accessories, some hopping awkwardly. On a stage, a flamboyant professor (Profesor Semprong) gestures wildly at complex diagrams of rabbit brains, while a woman in an apron (Bu Parmi Parabola) calmly fans herself with a fried snack-themed fan, looking unimpressed. Hundreds of ordinary grey rabbits are nonchalantly munching grass amidst the human chaos. In the background, a mundane office building window shows the faint purple sparks emanating from a faulty coffee machine. The overall style is whimsical, slightly cartoonish, reminiscent of Terry Gilliam's animations mixed with bureaucratic drabness."

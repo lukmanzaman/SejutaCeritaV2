@@ -1,0 +1,77 @@
+# Kepanikan Runcing di Kompleks Melati Asri
+
+Guntur Pangaribuan, seorang pria yang mendekati usia di mana punggungnya lebih sering berbunyi daripada telepon genggamnya, pertama kali menyadari ada yang tidak beres bukan melalui berita malam atau peringatan sirine (yang, jujur saja, di Kompleks Melati Asri lebih sering berbunyi karena ada kucing terjebak di tiang listrik daripada karena kiamat). Tidak, Guntur menyadarinya melalui tragedi florikultural pribadi. Pot gerbera jingga kesayangannya, yang baru dibelinya kemarin dengan harapan bisa sedikit meredakan omelan Bu Retno tentang energi negatif yang memancar dari sudut garasinya, telah lenyap dari teras.
+
+Awalnya, Guntur mencurigai angin. Angin di Melati Asri memang terkenal iseng, kadang suka memindahkan keset atau mencuri jemuran kaus kaki sebelah. Namun, setelah investigasi mendalam yang melibatkan pemeriksaan jejak misterius di halaman rumput (yang lebih mirip tapak sepatu bot berlumpur daripada hembusan bayu), Guntur menemukan pelakunya. Seekor rusa jantan, dengan postur angkuh layaknya bangsawan yang sedang inspeksi mendadak, berdiri di tengah halaman, mengunyah rumput dengan khidmat. Dan di salah satu cabang tanduknya yang megah, tersangkut dengan kemiringan yang artistik namun jelas-jelas ilegal, adalah pot gerbera jingga milik Guntur.
+
+"Permisi," Guntur mencoba memulai dialog, berdiri di ambang pintu dengan spatula di tangan (senjata pertama yang berhasil diraihnya dalam kepanikan). "Itu... properti pribadi saya, Tuan Rusa."
+
+Rusa itu mengangkat kepalanya, menatap Guntur dengan ekspresi campuran antara bosan dan sedikit terhina karena interupsi makannya. Ia mengunyah beberapa kali lagi, lalu kembali merumput, pot gerbera di tanduknya bergoyang pelan seperti anting-anting eksentrik.
+
+Ini bukan sekadar pencurian pot bunga biasa. Ini adalah deklarasi. Sebuah pernyataan. Guntur belum tahu pernyataan apa, tapi firasatnya mengatakan ini bukan pertanda baik. Firasatnya, yang biasanya hanya aktif kalau tagihan kartu kredit jatuh tempo, kini berteriak lebih keras daripada alarm mobil tetangga.
+
+## Satgas Anti Tanduk dan Teori Kembang Tahu
+
+Dalam waktu kurang dari dua puluh empat jam, Kompleks Melati Asri berubah dari kantong ketenangan pinggiran kota menjadi zona darurat semi-militer yang agak membingungkan. Istilah "serangan tanduk rusa" mulai beredar seperti gosip terbaru tentang siapa yang memarkir mobilnya miring lagi. Ternyata, Guntur bukanlah satu-satunya korban. Pak Broto di ujung jalan kehilangan topi fedora kesayangannya. Bu Lilis mendapati jemuran sprei motif awannya kini menjadi jubah darurat seekor rusa betina (yang secara teknis tidak punya tanduk, menimbulkan perdebatan sengit tentang keterlibatan gender dalam insiden ini). Dan yang paling tragis, miniatur Menara Eiffel kebanggaan Pak RT, yang terbuat dari tusuk sate bekas, ditemukan remuk di bawah tapak kaki seekor rusa remaja yang tampak kebingungan.
+
+Kepanikan adalah pupuk terbaik bagi inisiatif-inisiatif aneh. Rapat darurat warga diadakan di balai serbaguna, yang biasanya hanya ramai saat pembagian sembako atau lomba karaoke tujuh belasan. Dipimpin oleh Pak RT yang masih berduka atas miniatur Menara Eiffel-nya, rapat tersebut dengan cepat melahirkan "Satuan Tugas Anti Tanduk Melati Asri" (disingkat SATAMA, yang terdengar seperti merek obat nyamuk).
+
+Guntur, sebagai 'saksi mata pertama' (gelar yang membuatnya merasa seperti baru saja melihat piring terbang, padahal hanya rusa dengan selera dekorasi interior yang buruk), didapuk menjadi anggota kehormatan. Posisi ini tidak memberinya wewenang apa pun, tapi memberinya banyak tatapan penuh harap dari tetangga yang kini melihatnya sebagai semacam ahli per-rusa-an dadakan.
+
+Di tengah riuh rendah usulan (mulai dari membangun tembok perbatasan ala Tembok Besar Cina di sekeliling kompleks hingga menyewa pawang hujan untuk membuat rusa-rusa itu masuk angin), muncul dua figur dominan dengan teori mereka masing-masing.
+
+Yang pertama adalah Bu Retno, tetangga Guntur yang fanatik feng shui. Dengan membawa kompas lo pan dan bagan energi chi kompleks yang ia gambar sendiri di belakang kalender bekas, ia mendeklarasikan dengan suara menggelegar, "Ini semua karena aliran energi shar chi yang tercipta akibat posisi gerbang utama yang salah! Tanduk rusa itu adalah manifestasi fisik dari energi negatif yang menusuk harmoni kita! Solusinya jelas: kita harus memutar gerbang utama 37,5 derajat ke arah Tenggara!" Usulannya disambut keheningan canggung, terutama karena memutar gerbang utama beton seberat dua ton terdengar lebih merepotkan daripada sekadar mengusir beberapa ekor rusa.
+
+Yang kedua adalah Pak Dibyo, pria berperut buncit yang sehari-harinya berkeliling kompleks menjual pupuk kompos hasil racikannya sendiri di gerobak reyot. Secara mengejutkan, Pak Dibyo tampil ke depan dengan penuh percaya diri, memegang botol semprot berisi cairan keruh berwarna kecoklatan. "Saudara-saudara," katanya dengan nada seorang ilmuwan yang baru saja menemukan obat kebotakan. "Saya telah melakukan riset mendalam. Rusa, seperti kita ketahui, memiliki indra penciuman yang tajam. Mereka tidak suka bau yang... tidak harmonis dengan alam." Ia mengangkat botolnya. "Ini adalah 'Ramuan Anti-Rusa Aroma Kembang Tahu Basi Super Efektif'. Semprotkan di sekeliling properti Anda, dijamin rusa tidak akan berani mendekat!"
+
+Beberapa warga tampak skeptis, tapi keputusasaan adalah motivator yang hebat. Beberapa botol ramuan Pak Dibyo laku terjual, meskipun menimbulkan efek samping berupa protes dari petugas pengangkut sampah yang mengira ada kebocoran tangki septik massal di kompleks.
+
+Guntur sendiri merasa lebih bingung dari sebelumnya. Ia mencoba menerapkan beberapa tips 'bertahan hidup di alam liar' yang ia temukan di halaman terakhir sebuah brosur asuransi jiwa (anehnya, brosur itu lebih banyak membahas cara membuat perangkap kelinci daripada cara mengklaim polis). Ia mulai menimbun biskuit jahe, memasang kawat jemuran tambahan di depan jendela (dengan harapan bisa menjerat tanduk), dan yang paling penting, mengeluarkan koleksi pemutar kaset tuanya dari gudang.
+
+Koleksi itu adalah warisan dari kakeknya, seorang penggemar berat musik keroncong. Guntur jarang memutarnya, tapi entah kenapa, di tengah kepanikan tanduk rusa ini, memegang kaset-kaset tua berdebu itu memberinya sedikit rasa nyaman yang irasional. Salah satu kaset, labelnya sudah pudar tapi samar-samar terbaca "Bengawan Solo - Gesang (Live at Gedung Kesenian 1958)", terasa sedikit lebih berat dari yang lain. Guntur mengangkat bahu, menaruhnya di tumpukan 'mungkin berguna nanti', lalu kembali memikirkan cara terbaik memasang jebakan lem tikus di pot bunga yang tersisa.
+
+## Birokrasi Fauna dan Suara dari Masa Lalu
+
+Hari-hari berikutnya di Melati Asri dipenuhi dengan pemandangan absurd. Warga berjalan membungkuk-bungkuk, melirik waspada ke setiap semak belukar. Anak-anak dilarang bermain bola di lapangan karena khawatir bola akan disita dan dijadikan aksesori tanduk. Pasar gelap 'Ramuan Anti-Rusa' Pak Dibyo berkembang pesat, dengan varian baru seperti 'Aroma Durian Fermentasi Ekstra Kuat' dan 'Esens Jengkol Murni'. Hasilnya? Kompleks itu kini beraroma seperti campuran antara tempat sampah raksasa dan dapur yang gagal total, tapi rusa-rusa itu tampaknya tidak terpengaruh sama sekali. Mereka malah terlihat lebih nyaman, seolah bau busuk itu adalah penyegar udara alami bagi mereka.
+
+Kegagalan metode-metode lokal akhirnya memaksa Pak RT untuk mengambil langkah drastis: menghubungi pihak berwenang. Setelah melalui serangkaian telepon yang membingungkan, salah sambung ke layanan pengaduan ledeng, dan hampir menyerah, ia akhirnya berhasil terhubung dengan 'Badan Koordinasi Fauna Liar Urban Tak Terduga' (BKFLUTT). Nama lembaga itu saja sudah cukup membuat dahi berkerut.
+
+Dua hari kemudian, sebuah mobil van berwarna krem kusam dengan logo BKFLUTT yang tampak seperti digambar oleh anak TK berhenti di depan balai serbaguna. Keluarlah seorang pria kurus berkacamata tebal dengan setelan safari yang sedikit kebesaran, memperkenalkan dirinya sebagai Agen Zulkifli.
+
+Alih-alih membawa jaring penangkap atau senapan bius, Agen Zulkifli datang bersenjatakan tumpukan formulir setebal kamus dan sebuah clipboard. "Baik," katanya datar, menatap kerumunan warga yang penuh harap. "Mohon isi Formulir Deskripsi Insiden Fauna Tak Terduga (FDFT-01), Lampiran Detail Properti Terdampak (LDPT-02a), dan Surat Pernyataan Tidak Menuntut Kompensasi Emosional (SPTMKE-Alpha)."
+
+Warga saling pandang. "Tapi, Pak," Pak RT memberanikan diri, "Kami butuh bantuan untuk mengusir rusa-rusa ini!"
+
+Agen Zulkifli mengangkat alisnya dari balik kacamata. "Pengusiran? Wah, itu prosedur yang berbeda. Memerlukan pengajuan Proposal Rencana Relokasi Fauna (PRRF), studi dampak lingkungan mini (SDLM), persetujuan dari tiga departemen terkait, dan tentu saja, Formulir Permohonan Tindakan Aktif (FPTA-Beta). Prosesnya bisa memakan waktu enam sampai delapan belas bulan kerja, tergantung siklus kawin rusa dan ketersediaan materai."
+
+Kekecewaan kolektif menyelimuti balai serbaguna seperti kabut pagi yang muram. Birokrasi, tampaknya, adalah predator yang lebih menakutkan daripada tanduk rusa mana pun.
+
+Guntur, merasa putus asa, kembali ke rumahnya. Ia duduk di ruang tamu, dikelilingi oleh tumpukan formulir BKFLUTT yang membingungkan dan aroma samar kembang tahu basi dari halaman. Iseng, ia mengambil salah satu pemutar kaset tuanya, yang modelnya mirip roti tawar raksasa dari plastik coklat. Dipasangnya kaset "Bengawan Solo - Gesang (Live at Gedung Kesenian 1958)" yang terasa agak berat itu.
+
+Ia menekan tombol 'Play'. Alih-alih alunan keroncong yang syahdu, yang keluar dari speaker adalah suara statis yang berisik, diikuti oleh... suara klakson kapal feri? Lalu suara orang tertawa terbahak-bahak, disusul rekaman siaran berita cuaca tahun 1972. Kaset ini jelas bukan berisi lagu Bengawan Solo. Sepertinya kakek Guntur punya kebiasaan merekam ulang hal-hal acak di atas kaset musiknya. Guntur hampir mematikannya ketika tiba-tiba, sebuah melodi aneh mulai terdengar. Bukan keroncong, bukan musik pop, bukan apa pun yang pernah Guntur dengar. Nadanya ganjil, sedikit melengking, tapi memiliki irama yang repetitif dan entah bagaimana... menenangkan? Seperti suara seruling yang dimainkan oleh seseorang yang baru belajar, tapi dengan penuh perasaan.
+
+Guntur terhanyut oleh melodi aneh itu. Ia bahkan tidak menyadari ketika seekor rusa jantan besar – mungkin pemimpin kawanan, dilihat dari ukuran tanduknya yang dihiasi bukan hanya pot bunga tapi juga sebuah sendal jepit sebelah dan sisa-sisa lampion kertas – muncul di jendela ruang tamunya. Rusa itu tidak tampak mengancam. Ia hanya berdiri diam, kepalanya sedikit miring, seolah mendengarkan musik dengan penuh perhatian.
+
+## Resolusi Keroncong dan Misteri yang Tersisa
+
+Penemuan Guntur menyebar lebih cepat daripada gosip Bu Retno. Ternyata, melodi aneh dari kaset tuanya memiliki efek ajaib pada rusa-rusa Melati Asri. Ketika Guntur memutar kaset itu keras-keras (setelah menyambungkan pemutar kaset ke speaker toa masjid yang dipinjamnya secara 'semi-resmi' dari Pak RT), rusa-rusa itu berhenti 'mendekorasi' halaman warga. Mereka berkumpul di lapangan kompleks, duduk dengan tenang, mengunyah rumput dengan damai, seolah sedang menghadiri konser terbuka.
+
+Agen Zulkifli dari BKFLUTT, yang masih sibuk mengurus Formulir Verifikasi Spesies Rusa (FVSR-Gamma), tampak sangat terkejut. "Ini... tidak ada dalam prosedur," gumamnya, mencatat dengan panik di clipboardnya. "Fenomena Audio-Fauna Tak Terklasifikasi."
+
+Pak Dibyo mencoba memanfaatkan situasi dengan meluncurkan 'Ramuan Anti-Rusa Edisi Musik Keroncong', yang pada dasarnya adalah ramuan kembang tahu basi yang sama tapi dengan label baru dan harga dua kali lipat. Tidak ada yang beli. Bu Retno, di sisi lain, mengklaim bahwa melodi itu secara ajaib menyeimbangkan aliran energi chi kompleks, meskipun ia tidak bisa menjelaskan bagaimana caranya.
+
+Selama beberapa hari, Guntur menjadi semacam 'DJ Rusa' dadakan, memutar kaset misterius itu setiap sore. Kompleks Melati Asri berubah menjadi tempat paling tenang dan mungkin paling surealis di seluruh kota. Warga mulai terbiasa dengan pemandangan rusa-rusa yang duduk santai mendengarkan musik antik. Beberapa bahkan mulai meninggalkan wortel atau apel sebagai 'tiket masuk' konser.
+
+Namun, seperti semua hal aneh, ini pun tidak berlangsung selamanya. Suatu pagi, Guntur bangun dan mendapati lapangan kompleks kosong. Rusa-rusa itu telah pergi, semisterius kedatangan mereka. Tidak ada jejak, tidak ada pesan perpisahan, hanya beberapa pot bunga yang kini tergeletak begitu saja di rumput, seolah ditinggalkan karena sudah tidak modis lagi.
+
+Agen Zulkifli menutup kasus ini dengan laporan setebal buku telepon, menyimpulkan bahwa ini adalah "Migrasi Spontan Akibat Stimulus Auditorial Non-Spesifik, Kemungkinan Dipicu oleh Perubahan Tekanan Barometrik Musiman Ringan". Tidak ada yang mengerti apa artinya, tapi kedengarannya resmi dan melegakan.
+
+Kehidupan di Kompleks Melati Asri perlahan kembali normal. Bau kembang tahu basi mulai memudar. Warga tidak lagi berjalan membungkuk. Guntur menyimpan kembali pemutar kaset dan kaset misteriusnya ke gudang, meskipun kini ia menempatkannya di rak yang mudah dijangkau, untuk berjaga-jaga.
+
+Tidak ada yang pernah benar-benar tahu mengapa rusa-rusa itu datang, mengapa mereka terobsesi dengan dekorasi tanduk, atau mengapa mereka begitu terpikat oleh melodi aneh dari kaset tua Guntur. Mungkin Bu Retno benar tentang energi chi. Mungkin Pak Dibyo hampir benar tentang bau-bauan (hanya saja rusa itu suka bau aneh). Mungkin rusa-rusa itu hanya bosan dan mencari hiburan baru.
+
+Guntur sendiri tidak terlalu memikirkannya. Ia sudah cukup sibuk mengoptimalkan tata letak kertas klip daring klien-kliennya. Namun, sesekali, ketika ia melihat pot gerbera jingga barunya di teras (kali ini ia memasangnya dengan lem super kuat), ia tidak bisa menahan diri untuk tidak melirik ke arah hutan kecil di ujung kompleks, setengah berharap, setengah khawatir, akan melihat kilatan tanduk di antara pepohonan. Dan ia bersumpah, kadang-kadang di malam yang sunyi, ia masih bisa mendengar samar-samar suara klakson kapal feri dari arah sana. Atau mungkin itu hanya suara punggungnya lagi. Dengan rusa, seperti halnya dengan birokrasi dan feng shui, beberapa hal memang lebih baik dibiarkan menjadi misteri.
+
+---
+
+**Illustration:** "An absurdly chaotic suburban neighborhood scene. In the foreground, a middle-aged man (Guntur) is cautiously holding an old, large, brown plastic cassette player connected to a mosque's horn speaker via messy wires. In the background, a large group of deer are sitting peacefully on a lawn like an audience, their antlers ridiculously decorated with random suburban objects: flower pots, a flip-flop, garden gnomes, a string of Christmas lights, and even a small bicycle wheel. One deer near the front seems to be intensely focused on the speaker, head tilted. Scattered around are bewildered neighbors peeking from windows, one lady holding a feng shui compass (Bu Retno), and a chubby man holding a spray bottle labeled 'Aroma Kembang Tahu Basi' (Pak Dibyo). A government van labeled 'BKFLUTT' is parked awkwardly on the curb, with an agent in an ill-fitting safari suit frantically taking notes on a clipboard. The overall tone is surreal, humorous, and slightly panicked suburban mayhem being calmed by bizarre music."

@@ -1,0 +1,55 @@
+# Kepulan Asap Penanda Krisis Biskuit
+
+## Titik Tertinggi Kebosanan di Keluk-Mengepul
+
+Keluk-Mengepul adalah sebuah kota yang namanya, sejujurnya, agak terlalu harfiah. Bukan karena penduduknya gemar mengepulkan asap rokok atau sejenisnya – meskipun beberapa melakukannya dengan antusiasme yang patut dipertanyakan – melainkan karena sistem komunikasi darurat resminya, yang entah bagaimana selamat dari gempuran zaman dan teknologi, adalah sinyal asap. Ya, Anda tidak salah baca. Di era ketika pesan bisa melintasi benua dalam sepersekian detik hanya untuk memberitahu seseorang bahwa Anda baru saja melihat kucing melakukan hal lucu, Keluk-Mengepul masih mengandalkan gumpalan karbon teroksidasi yang membumbung ke langit sebagai garis pertahanan terakhirnya terhadap... yah, apa pun yang dianggap darurat oleh Walikota Reginald Wobbly hari itu.
+
+Dan di puncak menara komunikasi reyot kota, yang secara imajinatif dinamai "Menara Asap", duduklah Barnaby Bumblefoot. Barnaby adalah Petugas Sinyal Asap berlisensi penuh, yang terakhir dari jenisnya, sebuah profesi yang tingkat kepraktisannya sering disamakan dengan pemoles gagang pintu kapal selam atau instruktur merajut untuk gurita. Pekerjaan Barnaby pada dasarnya terdiri dari menunggu sesuatu yang buruk terjadi – sesuatu yang cukup buruk untuk memerlukan asap, tetapi tidak terlalu buruk sehingga semua orang sudah panik dan melarikan diri sebelum asapnya sempat terlihat. Ini adalah keseimbangan yang sulit dicapai, yang menjelaskan mengapa sebagian besar hari Barnaby dihabiskan untuk menyusun koleksi tusuk giginya berdasarkan spesies kayu atau mencoba mengajari merpati posnya, Percival, perbedaan antara kantor walikota dan toko roti di seberang jalan (Percival tampaknya memiliki bias yang kuat terhadap aroma roti kayu manis segar).
+
+Narator ini, yang kebetulan memiliki akses tak terbatas pada pikiran Barnaby (dan camilan di lacinya), dapat meyakinkan Anda bahwa Barnaby menganggap pekerjaannya sangat serius. Dia memiliki koleksi kayu bakar yang dikurasi dengan cermat, masing-masing dikatalogkan berdasarkan potensi asap, durasi bakar, dan "karakter aromatik" – sebuah istilah yang dia ciptakan sendiri dan membuat petugas sensus terakhir kali kabur sambil bergumam tentang perlunya liburan panjang. Ada kayu Cemara Cemas untuk berita buruk minor, Mahoni Melankolis untuk pengumuman suram, dan spesimen langka dari pohon Beringin Bingung yang, menurut legenda kantor (yang hanya dihuni Barnaby), hanya digunakan sekali pada tahun 1958 ketika seekor sapi entah bagaimana berhasil terpilih menjadi anggota dewan kota.
+
+## Ketika Teh Menjadi Masalah Negara
+
+Suatu Selasa pagi yang tampak biasa saja, ketika satu-satunya peristiwa menarik adalah Percival yang kembali dari misi pengiriman pesan penting dengan paruh penuh remah croissant almond, bencana melanda Keluk-Mengepul. Bukan gempa bumi, bukan banjir bandang, bukan pula invasi alien yang menyamar sebagai penjual ensiklopedia (meskipun itu pernah hampir terjadi, tapi itu cerita untuk lain waktu). Bencana kali ini jauh lebih mengerikan, setidaknya bagi Walikota Wobbly: pasokan teh celup rasa Earl Grey premium di kantor walikota telah mencapai tingkat kritis. Hanya tersisa tiga kantong. Tiga!
+
+"Barnaby! Barnaby Bumblefoot!" suara Walikota Wobbly melengking melalui interkom antik yang berderak seperti sekantong keripik kentang yang diinjak-injak badak. "Situasi darurat! Kode... kode... ah, ya! Kode Teh Tumpah! Segera kirim sinyal!"
+
+Barnaby, yang sedang berada di tengah-tengah tugas penting mengklasifikasikan debu di ambang jendela berdasarkan tingkat kehalusannya, tersentak kaget. Kode Teh Tumpah! Itu adalah kode yang belum pernah digunakan seumur hidupnya! Kode ini menandakan krisis eksistensial tingkat tertinggi bagi fondasi birokrasi kota. Dia bergegas ke tumpukan kayu bakarnya, melewati Cemara Cemas dan Mahoni Melankolis. Ini memerlukan sesuatu yang lebih... mendesak. Dia meraih beberapa batang kayu dari pohon Jati Jerit, terkenal karena menghasilkan kepulan asap hitam pekat yang tebal dan terlihat berminyak. Sempurna untuk menyampaikan kepanikan yang pantas untuk krisis kafein ini.
+
+Namun, alam semesta tampaknya berkonspirasi melawan upaya heroik Barnaby. Pertama, asap dari Pabrik Kerupuk Garing Gemilang milik Pak Gembul di sebelah menara sedang mengepul hebat hari itu, mengeluarkan aroma udang gurih yang membingungkan dan membuat asap sinyal Barnaby terlihat seperti tambahan bumbu yang aneh. Kedua, angin, menurut peramal cuaca lokal yang metode ramalannya melibatkan pengamatan pola terbang capung dan interpretasi bentuk awan kumulonimbus yang menyerupai sayuran akar, bertiup ke arah yang sama sekali tidak membantu. "Arah Barat Daya Agak Serong Kiri Menuju Kios Majalah Pak Kumis," begitu ramalan resminya pagi itu. Sangat presisi, sangat tidak berguna bagi Barnaby.
+
+"Sialan kau, angin!" gerutu Barnaby, mencoba mengipasi apinya dengan papan klip berisi jadwal pembersihan sarang laba-laba menara. "Dan kau juga, Pak Gembul! Apa kau tidak bisa menggoreng kerupukmu di waktu lain?"
+
+Narator ini merasa perlu menambahkan bahwa keluhan Barnaby, meskipun tulus, mungkin sedikit tidak adil. Pak Gembul hanya mencoba mencari nafkah, dan angin, yah, angin melakukan apa yang biasa dilakukan angin, yaitu bertiup tanpa mempedulikan krisis teh di kantor walikota. Tapi Barnaby, dalam dedikasinya yang buta, melihat ini sebagai ujian pribadi. Dia menambahkan lebih banyak Jati Jerit, mengabaikan protes paru-parunya sendiri.
+
+## Interpretasi Artistik Kepulan Hitam
+
+Di seberang kota, di sebuah bungalow kecil yang dikelilingi oleh taman yang penuh dengan patung gnome yang tampak mencurigakan, tinggallah Agripina Piffle. Agripina adalah Penerima Sinyal Asap resmi, sebuah posisi yang dia warisi dari pamannya yang menghilang secara misterius saat mencoba mengirim sinyal tentang diskon besar-besaran di toko wol lokal (kebanyakan orang menduga dia hanya tersesat di bagian benang akrilik). Tugas Agripina sederhana: melihat ke luar jendela sesekali, dan jika ada asap mencurigakan dari Menara Asap, menerjemahkannya menggunakan buku kode setebal batu bata yang sampulnya dihiasi gambar seekor badger yang mengenakan kacamata baca.
+
+Namun, Agripina memiliki hasrat lain yang seringkali mengalahkan tugas resminya: merajut. Dan bukan sembarang merajut. Dia sedang dalam misi ambisius untuk merajut replika persis langit senja Keluk-Mengepul, lengkap dengan gradasi warna ungu, oranye, dan sedikit semburat magenta yang hanya muncul selama lima menit setiap bulan purnama ketiga jika Merkurius sedang mundur.
+
+Saat kepulan asap hitam pekat dari Jati Jerit Barnaby akhirnya berhasil menembus kabut kerupuk dan melawan angin yang membingungkan, Agripina kebetulan sedang berada pada titik krusial dalam proyek rajutannya. Dia sedang mencoba mencocokkan warna benang "Ungu Gelisah" dengan warna "Jingga Cemas" untuk menciptakan transisi senja yang sempurna.
+
+Dia melirik ke luar jendela, matanya yang sedikit rabun menyipit. "Oh, asap," gumamnya. "Hitam pekat... tebal... agak berminyak... seperti..." Matanya tertuju pada segulung benang hitam legam di keranjang rajutnya. Benang itu diberi label "Hitam Kelaparan Tengah Malam".
+
+Dia meraih buku kode sinyal asap, meniup debu dari sampul bergambar badger. Dia membolak-balik halaman dengan jari-jari yang ternoda pewarna benang. "Hitam pekat... tebal..." gumamnya lagi, matanya melompat antara asap di kejauhan dan benang di tangannya. "Ah, ini dia!"
+
+Menurut interpretasi Agripina, yang sangat dipengaruhi oleh obsesinya pada warna benang dan mungkin sedikit oleh fakta bahwa dia melewatkan sarapannya, sinyal asap hitam pekat itu tidak berarti "Krisis Teh Celup Darurat". Tidak. Itu jelas-jelas berarti: "PERINGATAN! INVASI BISKUIT RAKSASA SUDAH DEKAT! SEMBUNYIKAN SEMUA SELAI!"
+
+## Kekacauan Renyah dan Kesimpulan yang Meragukan
+
+Agripina, sebagai warga negara yang bertanggung jawab (setidaknya dalam pikirannya), segera melakukan apa yang harus dilakukan. Dia menelepon stasiun radio lokal, Radio Keluk Mengudara (slogannya: "Suara yang Mungkin Anda Dengar Jika Angin Bertiup ke Arah yang Benar"), dan dengan napas terengah-engah mengumumkan ancaman biskuit raksasa yang akan datang.
+
+Penyiar radio, seorang pemuda bernama Kevin Klipper yang lebih tertarik pada koleksi kaset musik disko lawasnya daripada berita dunia, menyiarkan peringatan itu tanpa banyak bertanya. Dalam beberapa menit, Keluk-Mengepul dilanda kepanikan massal. Orang-orang berlarian di jalanan, menimbun selai stroberi dan nanas, membarikade pintu mereka dengan bantal sofa, dan dengan curiga memandangi toko roti lokal. Beberapa bahkan mulai membangun benteng darurat dari kardus bekas dan kaleng biskuit kosong – ironisnya.
+
+Di menara asapnya, Barnaby Bumblefoot, yang tidak menyadari kekacauan yang disebabkannya, merasa sangat puas. Asapnya terlihat jelas (setidaknya menurutnya), tebal, dan penuh makna. Dia yakin pesannya telah sampai. Dia bahkan menepuk-nepuk tumpukan Jati Jeritnya dengan penuh kasih sayang. "Kerja bagus, kayu," bisiknya. Mungkin pekerjaannya tidak sia-sia. Mungkin dia adalah pahlawan tanpa tanda jasa di kota ini. Narator ini, bagaimanapun, memiliki keraguan serius tentang bagian 'pahlawan' itu.
+
+Walikota Wobbly, yang masih menunggu pasokan tehnya yang tak kunjung datang, benar-benar bingung dengan laporan tentang kepanikan biskuit. "Biskuit?" tanyanya pada ajudannya yang sama bingungnya. "Sejak kapan biskuit menjadi ancaman eksistensial? Saya pikir kita sepakat itu adalah kekurangan Earl Grey!"
+
+Pada saat kebenaran akhirnya terungkap – bahwa tidak ada invasi biskuit, hanya krisis teh yang dibesar-besarkan dan interpretasi sinyal asap yang sangat kreatif – Barnaby sudah terlanjur menerima plakat penghargaan kecil dari Klub Penggemar Merpati Pos Lokal (yang anggotanya hanya dia dan Percival) untuk "Keberanian dalam Menghadapi Angin yang Membingungkan". Dia menggantungnya dengan bangga di dinding menaranya, tepat di sebelah diagram alir rumit tentang cara terbaik melipat serbet kertas.
+
+Dan begitulah, sinyal asap di Keluk-Mengepul sekali lagi membuktikan dirinya sebagai alat komunikasi yang... yah, ada. Apakah itu berguna? Tergantung siapa yang Anda tanya, dan seberapa serius Anda menanggapi ancaman invasi biskuit raksasa. Satu hal yang pasti, Percival si merpati pos akhirnya kembali sore itu, bukan dengan pesan balasan dari Agripina, melainkan dengan sepotong scone kismis yang dicuri dari piknik seseorang. Setidaknya satu sistem komunikasi di kota itu bekerja, meskipun tidak sesuai harapan.
+
+---
+
+**Illustration:** "A whimsical, slightly chaotic scene in the town square of Keluk-Mengepul. Panicked townspeople are running around, hoarding jars of jam and building flimsy barricades out of cardboard boxes and biscuit tins. In the background, a tall, rickety signal tower emits a thick plume of black smoke that vaguely resembles a giant biscuit. A pigeon wearing a tiny mailbag flies erratically overhead, clutching a stolen scone. The overall style should be cartoonish and absurd, reminiscent of quirky British humor illustrations."

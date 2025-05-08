@@ -1,0 +1,93 @@
+# Bunga Berbau Kejuaraan Dunia
+
+Probo Setyadi, Asisten Junior Dokumentator untuk Kementerian Flora Janggal dan Fauna Meragukan (sebuah departemen yang keberadaannya sering diperdebatkan dalam rapat anggaran tahunan, biasanya kalah suara dengan Departemen Penomoran Awan), menghela napas panjang yang beraroma samar kapur barus dan kekecewaan karier. Ia ditugaskan meliput acara yang terdengar lebih seperti lelucon antar-menteri daripada tugas resmi: Kejuaraan Internasional Bunga Bangkai Spektakuler (KI BBS) ke-3. Acara ini diadakan di Bio-Kubah Transparan Raksasa "Harum Semerbak" (nama yang ironisnya dipilih oleh komite tuli nada) yang didirikan secara semi-permanen di bekas lapangan golf yang gagal karena masalah drainase kronis dan invasi koloni capybara yang sangat teritorial.
+
+Udara di dalam kubah terasa berat, lembap, dan membawa buket aroma kompleks yang membuat hidung Probo berkedut secara independen dari keinginannya. Itu adalah simfoni bau kaus kaki basah yang terlupakan, ditambah sedikit keju Limburger yang dibiarkan berjemur, dengan aftertaste samar harapan yang pupus. Para pejabat tinggi, diplomat, dan botanis berkeliaran dengan canggung dalam pakaian yang Probo juluki "Hazmat Couture"—setelan pelindung modis dengan aksen batik atau tartan, dilengkapi masker respirator yang dihiasi kristal Swarovski palsu. Probo sendiri hanya dibekali masker kertas tipis dan doa. Anggaran untuk Asisten Junior Dokumentator memang tidak mencakup perlindungan pernapasan kelas atas.
+
+## Para Peserta dan Bunga Kebanggaan Mereka
+
+Fokus acara ini, tentu saja, adalah para kontestan flora raksasa itu sendiri, masing-masing ditempatkan di panggung putar berpendingin dengan sistem irigasi pribadi yang lebih rumit daripada sistem perpipaan di Istana Negara. Probo mencatat dengan tulisan tangan yang semakin miring di buku catatannya (tablet kantornya sedang dipinjam tanpa batas waktu oleh keponakan Pak Menteri untuk main game):
+
+  ---Tim Belgia:** Dipimpin oleh Helga Van Der Bloemen, seorang wanita berambut pirang kaku dengan obsesi terhadap kilau. Ia terlihat sedang mengelap kelopak bunga Rafflesia arnoldii-nya, yang diberi nama "Brutus", menggunakan kain mikrofiber dan sesuatu yang tampak mencurigakan seperti lendir siput artisanal dalam botol kecil berlabel "Escarglow™: Pour le Pétale Exigeant". Brutus sendiri tampak agak cemberut, jika bunga raksasa bisa terlihat cemberut.
+
+  ---Tim Jepang:** Kenji Tanaka, seorang pria ramping berkacamata tebal, berdiri diam di samping bunganya, "Yuki". Dia memasang serangkaian emitor bio-akustik mini di sekitar Yuki, mengklaim bahwa frekuensi ultrasonik tertentu dapat "menenangkan jiwa bunga" dan "mengoptimalkan ekspresi aromatik." Yang lebih aneh, Kenji membawa sebuah pot bonsai super-miniatur di sakunya, berisi Rafflesia seukuran kuku jempol. "Untuk dukungan emosional," bisiknya pada Probo, yang hanya bisa mengangguk pelan sambil bertanya-tanya apakah dukungan itu untuk Kenji atau untuk Yuki. Benda kecil ini, pikir Probo sambil lalu, pasti mudah hilang.
+
+  ---Tim Madagaskar:** Ravo Maharavo, sosok eksentrik berjubah tenun warna-warni, memimpin delegasi negaranya. Bunga kebanggaannya, "Mpanjaka" (Sang Raja), tampak lebih liar dan berduri dibandingkan yang lain. Ravo tidak menggunakan teknologi canggih; ia mengandalkan nyanyian monoton dalam bahasa yang tidak dikenali Probo dan sesekali menyiram Mpanjaka dengan cairan keruh dari guci tanah liat. Rumor mengatakan itu adalah fermentasi kotoran lemur pilihan, sebuah praktik yang tidak dianjurkan dalam buku panduan resmi KI BBS (halaman 27, sub-bagian 4b: "Pupuk Non-Konvensional dan Implikasi Diplomatik").
+
+  ---Tim Indonesia (Tuan Rumah):** Diwakili oleh Ibu Siti Rahayu, seorang nenek ramah dengan senyum bijak dan jilbab sederhana. Bunga miliknya, "Kembang Desa," tampak paling biasa di antara kontestan elite ini. Tidak ada kilau lendir siput, tidak ada dengungan ultrasonik, tidak ada aroma kotoran lemur yang eksotis. Kembang Desa hanya duduk di sana, besar dan merah berbintik, memancarkan aura tenang... dan bau bangkai yang cukup standar. Ibu Siti sendiri duduk tenang di kursi lipat di sampingnya, sesekali mengipasi dirinya dengan kipas anyaman sambil memegang sebuah pemukul lalat plastik berwarna hijau cerah. Alat yang tampak aneh di tengah kemewahan teknologi dan ambisi internasional ini. Probo mencatat keberadaan pemukul lalat itu dengan sedikit geli. Sungguh merakyat, pikirnya, atau mungkin dia benar-benar terganggu oleh lalat?
+
+
+
+
+## Kriteria Penjurian yang Membingungkan
+
+Probo mencoba memahami sistem penjurian yang dipaparkan oleh pembawa acara bersuara melengking yang mengenakan setelan hazmat berwarna emas mawar. Kriteria resminya, seperti yang tertera di brosur satin (yang juga berbau samar kapur barus), adalah sebagai berikut:
+
+  1. **Dominasi Aroma:** Pengukuran objektif menggunakan "Olfaktometer Skala Richter Bau™" (OSRB), sebuah mesin rumit dengan banyak selang dan lampu berkedip yang tampak seperti hasil persilangan antara alat penyedot debu industri dan mesin pinball vintage. Semakin tinggi angkanya, semakin "dominan" aromanya. Skalanya, entah kenapa, menggunakan satuan "Hidung Tersumbat Setara" (HTS).
+
+  2. **Estetika Pembusukan:** Penilaian subjektif oleh panel juri internasional (terdiri dari seorang ahli parfum Prancis yang pensiun, seorang kurator seni modern dari Finlandia, dan seorang mantan pegulat sumo Jepang yang beralih profesi menjadi kritikus ikebana) mengenai keindahan visual proses pembusukan bunga. Pola bintik, kelembapan permukaan, dan "kesan dramatis keseluruhan" menjadi faktor kunci.
+
+  3. **Daya Tarik Insektivora:** Jumlah dan keragaman spesies lalat (dan serangga penyerbuk lainnya yang cukup putus asa) yang berhasil ditarik oleh bunga dalam periode pengamatan 10 menit. Bonus poin diberikan jika berhasil menarik spesies lalat yang terancam punah atau lalat dengan nama ilmiah yang sangat sulit diucapkan.
+
+  4. **Potensi Diplomatik Flora:** Kategori paling kabur dan paling banyak diperdebatkan. Dinilai berdasarkan "kontribusi tak terukur bunga terhadap harmoni dan pemahaman antar-flora global." Tidak ada yang benar-benar tahu apa artinya ini, termasuk para juri, yang biasanya hanya saling pandang penuh arti sebelum memberikan skor acak.
+
+
+
+
+Probo merasa pusing. Ini lebih rumit dari formulir pengajuan cuti tahunannya. Dia memutuskan untuk fokus pada aspek manusiawi saja, atau setidaknya, aspek semi-manusiawi yang memakai hazmat.
+
+## Babak Penyisihan dan Drama Bau
+
+Kompetisi dimulai. Olfaktometer berdengung dan berkedip. Para juri mondar-mandir dengan papan nilai digital, hidung mereka tersembunyi di balik filter multi-lapis.
+
+Insiden pertama terjadi saat giliran Brutus dari Belgia. Dalam upaya Helga untuk mendapatkan kilau ekstra dengan semprotan Escarglow™ bertekanan, Brutus tampaknya "bersin"—mengeluarkan kepulan serbuk sari kekuningan yang langsung memicu reaksi alergi berantai di tribun VIP. Duta Besar negara kecil yang baru merdeka (dan sangat sensitif terhadap serbuk sari eksotis) mulai bersin tak terkendali, menyebabkan efek domino diplomatik kecil yang memerlukan intervensi tim penenang dari Kementerian Luar Negeri (yang untungnya juga hadir, selalu siap sedia untuk insiden flora internasional). Brutus kehilangan poin di kategori Potensi Diplomatik. Helga tampak geram, menyalahkan tekanan udara yang tidak stabil di dalam kubah.
+
+Giliran Yuki dari Jepang. Emitor bio-akustik Kenji berdengung merdu, menghasilkan nada rendah yang menenangkan. Namun, ketika sebuah drone pembersih otomatis terbang terlalu dekat, frekuensi drone itu tampaknya berinterferensi dengan sistem Kenji. Yuki tiba-tiba mengeluarkan suara humming bernada sangat tinggi dan tajam, yang secara spektakuler memecahkan kacamata monocle milik juri dari Finlandia. Kenji membungkuk meminta maaf berkali-kali sambil panik mencoba me-reboot sistemnya. Poin Estetika Pembusukan Yuki sedikit menurun karena insiden "getaran tak terduga" tersebut. Probo memperhatikan Kenji dengan gugup menepuk-nepuk saku tempat bonsai Rafflesia mininya berada. Apakah bunga kecil itu juga bergetar? pikirnya.
+
+Mpanjaka dari Madagaskar menjadi pusat perhatian berikutnya. Nyanyian Ravo Maharavo dan aroma khas pupuk lemurnya tampaknya bekerja terlalu baik. Bukan hanya lalat biasa yang tertarik, tapi juga sekawanan lebah raksasa berwarna biru kehijauan—spesies yang belum pernah tercatat sebelumnya dan terlihat sangat agresif. Tim Respons Bio-Hazard (TRBH), yang mengenakan hazmat oranye terang yang kontras dengan Hazmat Couture para tamu, segera dikerahkan. Dengan jaring berteknologi tinggi dan semprotan penenang beraroma lavender (ironisnya), mereka berhasil mengendalikan situasi, meskipun salah satu anggota TRBH sempat disengat dan mengeluhkan sensasi aneh ingin memanjat pohon baobab. Mpanjaka mendapat skor tinggi di Daya Tarik Insektivora, tetapi dikurangi poin karena "mengundang ancaman biologis tak terduga."
+
+Sementara itu, Kembang Desa milik Ibu Siti tetap tenang. Ia tidak memecahkan kacamata, tidak memicu insiden diplomatik, tidak mengundang serangga mutan. Ia hanya... ada di sana. Memancarkan bau bangkai yang solid dan konsisten (skor OSRB stabil di 7.8 HTS, dianggap "kuat tapi tidak berlebihan") dan menarik kerumunan lalat rumah biasa yang tampak sangat puas. Ibu Siti, dengan senyum lembut, sesekali mengayunkan pemukul lalat hijaunya untuk mengusir beberapa yang terlalu dekat dengan nampan kue lapis di sebelahnya. Probo, yang berhasil mendapatkan sepotong kue lapis saat Ibu Siti tidak melihat, merasa simpati yang bias terhadap tim tuan rumah mulai tumbuh di hatinya. Setidaknya dia praktis, pikir Probo sambil mengunyah. Dan kuenya enak.
+
+## Bias Narator dan Kecurigaan di Udara (yang Sudah Bau)
+
+Dalam catatannya, Probo mulai tanpa sadar menulis deskripsi yang kurang menyenangkan tentang Helga ("terlalu banyak hairspray, mungkin menghambat penciuman alaminya") dan lebih memuji Ibu Siti ("aura keibuan yang menenangkan, bahkan di tengah aroma kematian"). Dia mencatat malfungsi singkat OSRB dengan sedikit berlebihan: "Mesin canggih ini, yang mungkin menelan biaya setara APBD provinsi kecil, sempat menyerah pada keagungan bau para kontestan, menampilkan pesan samar 'Aroma Tak Terhingga: Mungkin Keju Biru Kadaluarsa?' sebelum pingsan. Ini menunjukkan betapa luar biasanya fenomena alam yang kita saksikan, atau betapa buruknya kualitas tender pengadaan barang pemerintah." Dia juga tak lupa mengeluhkan lagi tentang air mineral gratis yang suam-suam kuku dan kurangnya camilan gurih di area pers.
+
+Suasana mulai tegang memasuki babak semi-final. Bisik-bisik sabotase mulai terdengar. Helga Van Der Bloemen histeris ketika menemukan botol Escarglow™-nya telah ditukar dengan losion bayi murah beraroma bedak. Brutus tampak kusam dan tidak bersemangat. "Ini skandal!" pekiknya, menatap tajam ke arah Kenji Tanaka, yang sedang sibuk menyetel ulang frekuensi emitornya.
+
+Tak lama kemudian, Kenji Tanaka balas menuduh. Saat giliran Yuki menarik serangga, bukan hanya lalat yang datang, tapi juga kawanan ngengat bulan raksasa yang biasanya hanya aktif di malam hari dan tertarik pada cahaya terang, bukan bau busuk. "Pheromon ilegal!" tuduh Kenji, menunjuk ke arah Ravo Maharavo, yang hanya tersenyum misterius sambil menggumamkan nyanyiannya. Para juri tampak bingung, sementara TRBH kembali beraksi, kali ini dengan jaring penangkap kupu-kupu berukuran industri.
+
+Di tengah kekacauan ini, Probo memperhatikan sesuatu yang aneh. Di area VIP, seorang pria Eropa berperawakan besar dengan setelan hazmat berwarna perak mentereng—yang dikenali Probo sebagai Baron Von Schniffenhagel, CEO GlobOdorAway Corp, sponsor utama acara dan raja industri pengharum ruangan global—tampak sesekali menyemprotkan sesuatu dari kaleng aerosol kecil ke udara di sekitarnya. Semprotan itu mengeluarkan aroma yang samar-samar seperti "Pinus Pegunungan Palsu". Aneh, pikir Probo, kenapa dia butuh pengharum ruangan di acara bunga bangkai? Bukankah itu inti acaranya? Dia mengangkat bahu. Mungkin orang kaya punya kebiasaan aneh. Dia kembali fokus pada Ibu Siti, yang masih tenang mengayunkan pemukul lalatnya. Satu jenis lalat kecil berwarna kehitaman dengan pola sayap aneh tampak sangat gigih mendekati nampan kue lapis Ibu Siti. Ibu Siti mengusirnya dengan gerakan cepat dan tepat sasaran menggunakan pemukul hijaunya. Lalat itu terbang menjauh, berdengung kesal.
+
+## Klimaks yang Tak Terduga dan Peran Pemukul Lalat
+
+Babak final tiba, dengan fokus pada kategori "Potensi Diplomatik Flora" yang penuh teka-teki. Brutus masih tampak murung karena insiden losion bayi. Yuki mengeluarkan dengungan disonan yang membuat gigi para penonton ngilu. Mpanjaka dikelilingi oleh lingkaran penjagaan TRBH untuk mencegah insiden serangga lebih lanjut. Kembang Desa? Tetap tenang, bau seperti biasa, dikelilingi lalat-lalat setianya. Para juri tampak putus asa. Bagaimana menilai "harmoni antar-flora global" dari bunga-bunga ini?
+
+Tiba-tiba, terjadi keributan di tribun VIP. Baron Von Schniffenhagel terhuyung-huyung, mencengkeram lehernya, wajahnya mulai berubah warna menjadi ungu kebiruan yang tidak modis. Dia ambruk di kursinya! Kepanikan melanda. Para ajudan berteriak. Tim medis darurat (dengan hazmat putih berpalang merah) bergegas mendekat. Mereka memeriksa Baron, tampak bingung. Tidak ada tanda-tanda serangan jantung, stroke, atau tersedak canapé.
+
+Di tengah kekacauan itu, Ibu Siti Rahayu berdiri dengan tenang. Dia berjalan mendekati area VIP, melewati penjagaan yang kebingungan. Matanya menyipit, mengamati Baron yang megap-megap, lalu melirik ke arah Kembang Desa miliknya. Dengan ketajaman mata yang luar biasa untuk usianya, dia melihatnya: seekor lalat kecil berwarna kehitaman dengan pola sayap aneh—jenis yang sama dengan yang dia usir dari kue lapisnya tadi—baru saja mendarat di dekat telinga Baron Von Schniffenhagel.
+
+Tanpa ragu, Ibu Siti mengangkat pemukul lalat hijaunya. PLAK!
+
+Dengan satu gerakan cepat dan akurat, lalat kecil itu berhasil dilumpuhkan di sandaran tangan kursi Baron. Seketika, Baron Von Schniffenhagel menarik napas dalam-dalam. Warna ungunya memudar. Dia terbatuk beberapa kali, lalu menatap Ibu Siti dengan bingung bercampur terima kasih.
+
+Apa yang terjadi? Probo, yang berhasil menyelinap lebih dekat, tiba-tiba teringat artikel obskur yang pernah dia baca sambil menunggu giliran fotokopi di kantor. Tentang spesies lalat langka dari hutan pedalaman, Musca allergicola schniffenhagelii (dinamai, ironisnya, berdasarkan penemunya, sepupu jauh Baron yang ahli entomologi), yang gigitannya tidak berbahaya bagi kebanyakan orang, tetapi mengandung neurotoksin ringan yang memicu reaksi anafilaksis parah pada individu dengan alergi sangat spesifik: alergi terhadap senyawa alpha-pinene sintetis, komponen utama dalam pengharum ruangan "Alpine Meadow Supreme" keluaran GlobOdorAway Corp yang baru diluncurkan—dan yang diemprotkan Baron ke sekelilingnya tadi. Lalat itu rupanya tertarik pada kombinasi aroma bunga bangkai dan aroma pinus palsu.
+
+Pemukul lalat Ibu Siti. Itu bukan sekadar alat pengusir serangga biasa. Itu adalah instrumen presisi di tangan yang tepat, di saat yang tepat. Detail kecil yang diabaikan semua orang, kecuali sang nenek yang jeli.
+
+## Resolusi Bau dan Trofi Emas
+
+Para juri, setelah diberi penjelasan singkat (dan agak disederhanakan) oleh seorang ahli entomologi yang kebetulan hadir (lebih tertarik pada lalat langka daripada bunga), segera berunding. Keputusan diumumkan dengan cepat.
+
+Juara Kejuaraan Internasional Bunga Bangkai Spektakuler ke-3 adalah... Ibu Siti Rahayu dan Kembang Desa dari Indonesia! Bukan karena Dominasi Aroma (skornya lumayan tapi tidak spektakuler), bukan karena Estetika Pembusukan (dianggap "terlalu klasik"), bukan pula karena Daya Tarik Insektivora (hanya lalat biasa). Mereka menang di bawah kategori baru yang diciptakan secara ad-hoc: "Intervensi Kritis dalam Krisis Diplomatik-Alergis-Insektivora."
+
+Helga Van Der Bloemen memprotes keras, menuntut penghitungan ulang jumlah lalat Brutus sebelum insiden losion. Kenji Tanaka terlihat sibuk mengetik di laptopnya, mungkin mencoba mengunduh patch firmware pertolongan pertama untuk Yuki. Ravo Maharavo mengklaim nyanyian shamaniknya telah memperingatkan akan bahaya lalat neurotoksik sejak awal, tapi "bahasa roh sulit diterjemahkan ke dalam protokol kesehatan modern."
+
+Baron Von Schniffenhagel, yang sudah pulih sepenuhnya (dan segera memerintahkan penarikan produk "Alpine Meadow Supreme" dari pasar global), secara pribadi menyerahkan trofi kepada Ibu Siti. Trofi itu sendiri adalah sebuah mahakarya absurditas: pemukul lalat raksasa terbuat dari emas murni 24 karat, dengan bagian jaringnya bertatahkan berlian imitasi dan gagangnya dilapisi kulit buaya albino.
+
+Ibu Siti menerima trofi emas itu dengan senyum ramah. Saat memberikan pidato kemenangan singkatnya ("Terima kasih, ini semua berkat Kembang Desa yang selalu tenang dan lalat-lalat yang kooperatif..."), seekor lalat rumah biasa berdengung terlalu dekat ke mikrofon. Tanpa mengubah ekspresinya, Ibu Siti mengangkat trofi emas raksasa itu dan—PLAK!—menggunakannya untuk mengakhiri karir singkat lalat tersebut dengan gaya yang spektakuler.
+
+Probo Setyadi menutup buku catatannya. Dalam laporannya nanti, dia memutuskan akan sangat menekankan "ketenangan agung" Kembang Desa dan "kearifan lokal" Ibu Siti. Dia akan meminimalkan detail tentang lalat neurotoksik dan pemukul lalat plastik hijaunya (yang sekarang tampak seperti prototipe sederhana dari trofi emas itu). Mungkin dia akan menyebutnya "alat intervensi flora-fauna ergonomis." Siapa tahu, laporan yang bagus mungkin bisa membuatnya naik pangkat menjadi Sedikit Lebih Senior Asisten Junior Dokumentator. Setidaknya, dia berhasil membawa pulang tiga potong kue lapis ekstra.
+
+---
+
+**Illustration:** "An absurdly chaotic scene inside a giant transparent biodome: In the center, a calm elderly Indonesian woman (Ibu Siti) wearing a simple hijab uses a giant golden fly swatter trophy to swat a fly near a microphone during her acceptance speech. Behind her is a massive, red, speckled Rafflesia flower ('Kembang Desa'). In the background, a large European man in a silver hazmat suit (Baron Von Schniffenhagel) looks recovered but bewildered. Other bizarre Rafflesia flowers are visible on platforms, one surrounded by beekeeping-style personnel ('Mpanjaka'), another dimly glowing ('Yuki'), and one looking dull ('Brutus'). Dignitaries in fashionable hazmat suits look on amidst general low-level panic and confusion. The style should be detailed, slightly satirical, capturing the weirdness and the smell implicitly. Digital painting."

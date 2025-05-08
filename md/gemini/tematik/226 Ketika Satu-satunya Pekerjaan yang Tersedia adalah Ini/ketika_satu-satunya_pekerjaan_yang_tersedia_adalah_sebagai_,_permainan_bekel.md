@@ -1,0 +1,76 @@
+# Dunia Memantul di Ujung Jari
+
+## Era Keemasan Linoleum
+
+Pargono Getok menatap formulir BKL-7 dengan tatapan yang biasanya hanya diperuntukkan bagi tagihan pajak atau undangan reuni keluarga yang tak terhindarkan. Di kolom "Jumlah Pantulan Valid (JPV)", ia ragu-ragu menulis angka 78. Bukan angka yang buruk untuk sesi latihan pagi, tapi Rumbai Sinar, si duri dalam daging karirnya, pasti sudah mencapai tiga digit sebelum kopi paginya dingin. Sialan Rumbai. Selalu begitu. Aku, Pargono, bersumpah dia curang entah bagaimana.
+
+Di Divisi Bekel Regional IV (DBR-IV), tempat Pargono mengabdikan delapan jam terbaiknya setiap hari (minus istirahat makan siang dan tiga kali ke toilet untuk sekadar menatap cermin dan mempertanyakan pilihan hidup), permainan bekel bukanlah sekadar hiburan masa kecil. Itu adalah satu-satunya pekerjaan. Secara harfiah. Entah bagaimana, dalam putaran sejarah ekonomi yang membingungkan dan melibatkan serangkaian keputusan buruk di tingkat legislatif serta insiden internasional melibatkan seekor walrus dan satelit cuaca yang salah program, industri bekel menjadi tulang punggung perekonomian nasional. Bankir, pengacara, insinyur roket—semua profesi itu kini hanya catatan kaki di buku sejarah. Yang tersisa hanyalah Ahli Bekel Junior, Spesialis Sebaran Biji, Analis Pola Pantul, dan—puncak karir—Pengawas Sinkronisasi Tangan-Mata Tingkat Lanjut.
+
+Pargono, seorang Spesialis Sebaran Biji tingkat menengah, merasa potensinya terhambat. Ia punya bakat alami, feeling untuk ritme bola karet Suprema-X seri terbaru yang memantul di atas lantai linoleum standar DBR-IV. Tapi Rumbai Sinar, dengan teknik textbook-nya yang presisi dan senyumnya yang selalu tampak terlalu lebar dan dibuat-buat, selalu selangkah di depan. Mungkin dua langkah. Dan selalu berhasil membuat Pargono tampak seperti amatir yang baru belajar membedakan biji bekel 'Nirmala' seri 6 dan seri 7 (yang seri 7, konon, punya lapisan anti-gravitasi mikro, meski Pargono curiga itu hanya gimmick marketing untuk menaikkan harga). Jelas sekali dia menyuap bagian pengadaan untuk mendapatkan biji terbaik. Pasti begitu.
+
+"Formulir BKL-7 sudah diisi, Getok?" Suara Ibu Retno Cekatan, Supervisor Divisi, memecah keheningan kantor yang hanya diisi bunyi tik-tok-tik-tok bola bekel yang dipantulkan dengan tempo berbeda-beda dari kubikel lain. Ibu Retno memiliki aura efisiensi yang begitu pekat hingga mampu membuat tanaman plastik layu dan komputer sering hang.
+
+"Sudah, Bu. Sedang saya periksa ulang akurasi datanya," sahut Pargono, buru-buru menambahkan angka imajiner di kolom "Estimasi Koefisien Gesek Biji (EKGB)". Dia tidak pernah benar-benar paham apa maksud kolom itu, tapi angka besar selalu tampak meyakinkan. Setidaknya, itu menurut memo internal nomor 47b/DBR-IV/III/2024 yang sepertinya ditulis oleh seseorang yang mabuk kopi dan ambisi.
+
+Ibu Retno mengangguk singkat, matanya yang tajam menyapu seisi ruangan seperti radar militer mencari pesawat musuh—atau karyawan yang pura-pura sibuk. "Ingat, Turnamen Internal Piala Pantul Abadi tinggal dua minggu lagi. Performa kalian akan dievaluasi secara ketat. Pemenangnya tidak hanya akan mendapat trofi (yang terbuat dari biji bekel emas imitasi berkualitas tinggi yang mulai luntur catnya), tapi juga kesempatan promosi ke posisi Analis Pola Pantul Senior. Posisi yang sangat strategis, mengingat rencana ekspansi divisi ke sektor... permainan kelereng."
+
+Sebuah desahan kolektif terdengar samar di seluruh ruangan. Kelereng. Industri yang kejam dan tak kenal ampun, menurut gosip di pantry. Dengar-dengar tingkat stres di divisi kelereng setara dengan mencoba merakit furnitur Swedia tanpa instruksi, dalam gelap, sambil dikejar lebah. Aku lebih baik tetap di bekel, asal bisa mengalahkan Rumbai.
+
+## Sabotase atau Sekadar Nasib Sial?
+
+Aku, Pargono Getok, tahu ada yang tidak beres. Ini bukan sekadar nasib sial biasa yang sering menghampiriku seperti lalat pada buah busuk, atau seperti kaus kaki yang selalu hilang sebelah di mesin cuci. Ini terencana. Terstruktur. Dan aku cukup yakin siapa dalangnya. Siapa lagi kalau bukan Rumbai Sinar, yang matanya bersinar terlalu terang setiap kali aku gagal mengambil biji terakhir dalam satu putaran? Itu bukan sinar semangat kompetisi, itu sinar licik!
+
+Seminggu sebelum turnamen, bola Suprema-X kesayanganku—bola yang sudah kukalibrasi pantulannya selama berbulan-bulan, bola yang mengerti lekuk telapak tanganku lebih baik dari istriku sendiri (jika aku punya istri)—tiba-tiba terasa... aneh. Pantulannya loyo, seperti baru saja mendengar kabar buruk tentang pasar saham bekel (yang ternyata memang ada dan sama membosankannya dengan pasar saham biasa). Saat kuperiksa, ada lubang kecil tersembunyi di dekat katup udaranya. Lubang yang tampak disengaja. Dibuat dengan jarum halus. Mungkin jarum pentul dari jilbab Ibu Retno? Tidak, tidak mungkin. Tapi jelas ini sabotase. Pasti Rumbai menyelinap ke mejaku saat aku ke toilet!
+
+Aku langsung menatap Rumbai di seberang kubikel. Dia sedang asyik memoles biji bekel 'Nirmala' seri 7 miliknya dengan kain mikrofiber khusus, bersenandung pelan lagu mars perusahaan. Senandungnya terdengar seperti ejekan yang disamarkan dengan buruk. Pasti dia, batinku, sambil mengepalkan tangan di bawah meja. Dia tahu aku sedang di puncak performa, JPV-ku kemarin menembus angka 95! Dia panik. Dia menggunakan cara kotor karena tahu tidak bisa menang secara adil!
+
+Esoknya, giliran Rumbai yang tertimpa musibah. Atau begitulah yang dia klaim. Salah satu biji bekel 'Nirmala' seri 7 miliknya hilang. Bukan biji biasa, tapi biji keberuntungannya, yang katanya diwariskan dari nenek buyutnya yang merupakan Juara Bekel Antar-RT tahun 1958 (cerita yang sangat kuragukan kebenarannya). Rumbai panik bukan kepalang, mondar-mandir seperti setrikaan rusak di atas kain kusut, menuduh semua orang, termasuk petugas kebersihan, tanaman hias di sudut ruangan, dan hantu penunggu mesin fotokopi.
+
+Tentu saja, dia langsung menatapku dengan penuh tuduhan palsu. "Kau, Getok! Aku tahu ini perbuatanmu! Kau iri dengan teknik Sebaran Bintang Laut-ku yang legendaris!"
+
+"Enak saja menuduh!" balasku, berusaha terdengar lebih marah daripada takut akan investigasi internal Ibu Retno. "Justru kau yang menyabotase bolaku kemarin! Aku punya saksi!" Aku menunjuk Kasdut Pelanting, pemain veteran di kubikel sebelah yang biasanya tertidur dengan mata terbuka atau sibuk menyusun menara dari penjepit kertas.
+
+Kasdut tersentak, hampir menjatuhkan menara penjepit kertasnya. "Hah? Saksi apa? Oh, soal tikus yang kemarin lari bawa benda berkilau itu? Lucu sekali tikusnya, gesit seperti pemain bekel junior. Atau soal lantai linoleum yang kadang terasa lengket kalau cuaca lembap? Kemarin sepatuku sampai menempel sebentar."
+
+Aku dan Rumbai mengabaikannya dengan kompak. Kasdut sering bicara ngelantur. Tikus? Lantai lengket? Itu jelas pengalihan isu yang konyol. Ini jelas perang dingin antara aku dan Rumbai, duel kecerdasan dan kelicikan tingkat tinggi. Suasana di DBR-IV semakin tegang, seperti karet bola bekel yang ditarik maksimal. Ibu Retno Cekatan mengeluarkan memo baru: "Pedoman Etika Persaingan Sehat dalam Lingkup Permainan Bekel Profesional (Revisi 3.1)". Isinya setebal buku telepon (jika buku telepon masih ada), penuh jargon birokrasi, dan sama sekali tidak membantu. Malah menambah formulir baru: BKL-8 (Laporan Potensi Kecurangan Antar Rekan). Aku langsung mengisi satu, menuduh Rumbai secara anonim. Aku yakin dia juga melakukan hal yang sama.
+
+## Grand Final yang Memantul Liar
+
+Hari Turnamen Internal Piala Pantul Abadi tiba. Udara di Arena Bekel Gemilang—ruang serbaguna kantor yang lantainya dipoles khusus untuk acara ini hingga mengkilap menyilaukan—terasa berat oleh antisipasi, bau semir sepatu Ibu Retno, dan aroma samar kamper dari lemari penyimpanan properti kantor. Aku berhasil mendapatkan bola Suprema-X pengganti dari gudang, meski rasanya tidak seintim bola lamaku dan sedikit bau apek. Rumbai, dengan wajah masam seperti cuka apel, terpaksa menggunakan biji bekel cadangan standar kantor yang kualitasnya meragukan. Keadilan puitis, pikirku.
+
+Putaran demi putaran berlalu. Pemain lain berguguran, tersingkir oleh tekanan mental atau sekadar kesalahan konyol seperti menjatuhkan semua biji saat mencoba gaya "Lemparan Angsa Mabuk di Atas Es Tipis" yang terlalu ambisius. Akhirnya, tersisa aku dan Rumbai di babak final. Ini dia. Momen penentuan. Saatnya membuktikan siapa ahli bekel sejati dan siapa yang hanya modal tampang (meski Rumbai tidak tampan juga, sih).
+
+Ibu Retno berdiri di tengah arena, memegang stopwatch sebesar piring makan malam keluarga besar. "Babak final! Lima putaran standar, dilanjutkan tiga putaran gaya bebas. Penilaian berdasarkan kecepatan, akurasi sebaran, kebersihan pengambilan, estetika pantulan, dan kepatuhan terhadap formulir BKL-3 tentang postur tubuh ideal saat bermain! Siap?"
+
+Aku mengangguk mantap. Rumbai mengangguk tegang. Kami saling menatap tajam. Ini lebih dari sekadar promosi ke divisi kelereng yang mengerikan. Ini soal harga diri. Soal membuktikan siapa pemain bekel terbaik di divisi terkutuk ini. Soal siapa yang berhak menggunakan mesin kopi premium di pantry.
+
+Putaran pertama dimulai. Aku mengambil napas dalam, mencoba meniru teknik pernapasan yoga yang kulihat di YouTube (tapi malah membuatku sedikit pusing). Aku memantulkan bola. Suaranya terdengar... aneh. Lebih keras dari biasanya, bergema di ruangan. Saat bola turun, aku menyebar biji-biji 'Nirmala'-ku dengan gerakan yang kuharap tampak anggun. Dan saat itulah kekacauan dimulai dengan semangat seorang badut yang lepas dari sirkus.
+
+Bola memantul kembali dengan liar, melenceng jauh dari perkiraanku, terbang seperti peluru nyasar dan hampir mengenai kacamata Ibu Retno yang tebalnya seperti dasar botol soda. Aku mencoba menangkapnya dengan refleks seekor kucing yang terkejut, tapi tanganku terpeleset di lantai yang terasa... licin dan lengket secara bersamaan? Aneh sekali. Aku kehilangan keseimbangan, hampir melakukan split yang tidak pernah ingin kulakukan. Biji-biji bekelku tersebar tak beraturan seperti opini politik di media sosial.
+
+Giliran Rumbai. Dia tampak lebih hati-hati, mungkin belajar dari kesialanku. Tapi saat bolanya memantul, kejadian serupa terulang dengan efek dramatis yang lebih besar. Bolanya melesat ke arah penonton (yang hanya terdiri dari Kasdut Pelanting yang setengah tertidur dan beberapa staf administrasi yang jelas-jelas sedang bermain game di ponsel mereka). Biji-biji bekelnya menggelinding ke segala arah, beberapa bahkan sampai ke bawah kursi Ibu Retno.
+
+"Apa-apaan ini?!" seru Rumbai, menatap lantai dengan bingung dan marah, seolah lantai itu secara pribadi telah menghinanya.
+
+"Lantainya!" teriak Kasdut dari bangku penonton, tiba-tiba terjaga penuh. "Sudah kubilang lantainya aneh! Terutama kalau kena panas lampu sorot dan gesekan bola baru! Itu linoleum KW super murah! Dan tikusnya! Lihat! Tikus kolektor!"
+
+Semua mata (yang tidak sibuk dengan ponsel) mengikuti telunjuk keriput Kasdut. Dari bawah panggung kecil tempat trofi emas imitasi dipajang, seekor tikus gemuk dengan kumis berkedut-kedut berlari melintasi arena, mulutnya penuh dengan... ya ampun... biji bekel 'Nirmala' seri 7 milik Rumbai yang hilang! Tikus itu berlari dengan kecepatan mengejutkan menuju lubang ventilasi di dinding, meninggalkan jejak kaki kecil berminyak di permukaan lantai yang tampak berkilauan aneh di bawah sorotan lampu arena.
+
+Tiba-tiba, semua masuk akal dengan cara yang paling tidak masuk akal dan paling menyebalkan. Bola kempesku? Mungkin bukan sabotase Rumbai, tapi reaksi kimia aneh antara karet Suprema-X baru dengan lapisan pembersih lantai murah yang digunakan departemen kebersihan, menyebabkan keausan mikro di katupnya. Biji Rumbai yang hilang? Dicuri tikus sialan yang rupanya punya selera mahal terhadap alat permainan kantor. Pantulan liar di final? Kombinasi sempurna dari lantai linoleum kualitas terendah yang bereaksi aneh terhadap panas lampu sorot dan gesekan bola, ditambah lapisan semir baru yang diaplikasikan terlalu tebal dan tidak merata oleh petugas kebersihan yang mungkin sedang melamun tentang liburan.
+
+Ibu Retno Cekatan tampak pucat pasi, warna wajahnya kini serasi dengan dinding kantor yang kusam. Ini bencana PR bagi divisinya. Karirnya bisa terancam. "Turnamen... ditunda! Sampai pemberitahuan lebih lanjut! Investigasi menyeluruh akan dilakukan! Semua kembali bekerja! Segera! Isi formulir evaluasi insiden BKL-9 dan formulir laporan kerusakan properti kantor BKL-10!" teriaknya, suaranya bergetar antara panik dan amarah birokratis.
+
+Aku dan Rumbai saling pandang di tengah arena yang kini tampak seperti medan perang miniatur pasca-serangan tikus dan lantai licin. Biji bekel berserakan di mana-mana. Bola kami teronggok tak berdaya seperti harapan kami untuk promosi. Rasa permusuhan sengit di antara kami menguap begitu saja, digantikan oleh rasa absurditas yang sama dan rasa lelah yang mendalam. Kami berdua hanyalah pion dalam permainan birokrasi dan infrastruktur bobrok yang jauh lebih besar dan lebih konyol dari yang kami kira. Semua kecurigaan dan tuduhanku pada Rumbai terasa bodoh sekarang. Mungkin dia juga merasa begitu.
+
+"Jadi," kata Rumbai pelan, nadanya datar, "bukan kau yang mengambil bijiku?"  
+"Dan bukan kau yang melubangi bolaku?" tanyaku, merasa sedikit malu.  
+Kami berdua menggeleng pelan. Ada jeda canggung.  
+"Tikus," gumam Rumbai, menatap lubang ventilasi dengan dendam.  
+"Lantai," tambahku, menendang pelan permukaan linoleum yang mengkilap licik itu.  
+Kami tidak tertawa. Rasanya tidak ada yang lucu lagi. Hanya melelahkan.
+
+Besok, kami akan kembali ke kubikel kami, mengisi formulir BKL-7 (dan BKL-9, dan BKL-10), mendengarkan instruksi Ibu Retno tentang prosedur baru penanganan insiden tikus dan lantai licin, dan mungkin sesekali melirik ke lubang ventilasi, bertanya-tanya apakah tikus itu sudah memulai koleksi kelerengnya atau mungkin sedang merencanakan pencurian stapler. Karena di dunia ini, ketika satu-satunya pekerjaan adalah permainan bekel, kau harus siap menghadapi pantulan tak terduga dari kehidupan. Dan dari lantai linoleum murahan serta fauna kantor yang tak terduga. Setidaknya, itulah versi kejadian yang akan kutulis di laporan BKL-9 ku. Versi Rumbai mungkin sedikit berbeda, tapi siapa yang peduli? Yang penting JPV besok harus naik, atau Ibu Retno akan mulai bicara soal efisiensi lagi.
+
+---
+
+**Illustration:** "An absurdly chaotic scene inside a drab, fluorescent-lit office that's been hastily converted into a makeshift arena for a professional Indonesian jacks game ('bekel'). Two players in rumpled office attire, Pargono Getok (looking utterly defeated and confused) and Rumbai Sinar (looking frustrated and pointing angrily at the floor), stand amidst scattered bekel pieces. The game ball lies deflated nearby. A stern-faced supervisor woman (Ibu Retno Cekatan) in a severe suit looks horrified, clutching a giant stopwatch. The main focus is a fat rat triumphantly scurrying across the overly shiny, almost wet-looking linoleum floor towards an air vent, its cheeks comically stuffed with shiny metal bekel pieces. An elderly employee (Kasdut Pelanting) in the background watches the rat with mild amusement. The overall mood is high-stakes office competition derailed by sheer, mundane absurdity."

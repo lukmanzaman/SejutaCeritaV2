@@ -1,0 +1,117 @@
+# Regulasi Roda Keju dan Protes Kuda Berkepala Birokrat
+
+Baiklah, mari kita luruskan satu hal. Saya, Argus Finukil, hanyalah seorang pencatat junior di Departemen Penyesuaian Realitas Minor (DPReM), Sub-Bagian Keluhan Tak Terklasifikasi. Tugas saya adalah mengamati, mendokumentasikan, dan yang terpenting, memastikan setiap formulir diisi dengan benar, rangkap tiga, menggunakan pulpen biru tinta hitam standar pemerintah (jangan tanya kenapa, itu Peraturan 7B ayat 4c). Jadi, ketika seluruh kekacauan mengenai makhluk-makhluk setengah kuda itu meledak, saya berada di sana bukan sebagai pahlawan, bukan sebagai penjahat, tapi sebagai pria dengan klip kertas yang sangat terorganisir dan kekhawatiran mendalam tentang margin halaman yang tidak konsisten dalam laporan insiden.
+
+Cerita ini, sejujurnya, bukanlah tentang perjuangan hak asasi atau keadilan sosial yang agung, seperti yang mungkin Anda bayangkan dari teriakan-teriakan berlebihan di saluran berita HoloNet lokal. Tidak, ini lebih merupakan studi kasus tentang bagaimana peraturan yang dirancang dengan buruk, ambisi birokratik yang sedikit menyimpang, dan ketidakmampuan kolektif untuk memahami konsep dasar fisika dapat menyebabkan serangkaian peristiwa yang paling baik digambarkan sebagai... membingungkan secara administratif. Dan mungkin sedikit lengket, tapi itu lebih karena insiden sekunder yang melibatkan tumpahan sirup maple dalam jumlah industri di lobi Balai Kota Metropoligado. Jangan khawatir, itu tidak terlalu relevan. Mungkin.
+
+Semua dimulai dengan Memo Internal No. 473/IKKP/STP/20XX, yang mendarat di meja saya dengan bunyi gedebuk lembut yang menandakan potensi lembur dan penggunaan staples yang berlebihan. Memo itu berasal dari Institut Kajian Keramik Perkotaan (IKKP), sebuah badan yang, sejauh yang saya tahu, menghabiskan sebagian besar anggarannya untuk memperdebatkan apakah paving block abu-abu lebih ‘menenangkan secara estetika’ daripada paving block abu-abu sedikit lebih tua. Memo tersebut mengumumkan "Standarisasi Penggunaan Trotoar oleh Entitas Bipedal dan Kuadrupedal Campuran," sebuah judul yang begitu kering sehingga bisa menyerap kelembaban dari ruangan.
+
+Intinya, peraturan baru ini, yang didukung oleh grafik pai yang membingungkan dan kutipan dari studi berjudul "Analisis Dampak Kinetik Hentakan Non-Bipedal terhadap Integritas Struktural Permukaan Pejalan Kaki Mikroskopis", secara efektif melarang centaur—makhluk-makhluk yang, ya, Anda tahu, bagian atas manusia, bagian bawah kuda—menggunakan sebagian besar trotoar utama di Metropoligado. Alasannya? "Risiko kerusakan permukaan akibat hentakan empat kuku yang tidak ritmis" dan, favorit pribadi saya, "potensi kebingungan visual bagi pejalan kaki bipedal murni yang dapat mengakibatkan disorientasi spasial minor dan keinginan mendadak untuk makan wortel." Studi IKKP itu, omong-omong, tampaknya sebagian besar didasarkan pada pengamatan satu centaur tua yang sedang belajar menari salsa di atas trotoar yang baru dipasang. Sangat ilmiah.
+
+## Munculnya Manifesto Rerumputan
+
+Reaksi dari komunitas centaur, yang jumlahnya tidak banyak tapi cukup vokal (terutama saat mereka lapar rumput segar), dapat diprediksi sekaligus aneh. Mereka tidak langsung mengamuk atau melemparkan tapal kuda ke jendela IKKP. Tidak, pendekatan mereka jauh lebih... pastoral.
+
+Pemimpin de facto gerakan ini adalah seorang centaur bernama Korydon Bronkhus. Korydon adalah sosok yang mencolok: tubuh bagian atasnya seperti dosen filsafat yang sedikit kelebihan berat badan dan selalu lupa di mana menaruh kacamatanya, sementara bagian bawahnya adalah kuda Palomino yang gagah tapi agak terlalu sering buang angin di saat-saat yang tidak tepat. Dia adalah mantan kurir paket kilat untuk 'KilatTapal', dipecat bukan karena lambat, tapi karena sering ditemukan sedang ‘menginspeksi kualitas vegetasi’ di taman-taman kota saat seharusnya mengantar paket berisi, katakanlah, organ transplantasi darurat atau pai apel panas. Prioritas, Anda tahu.
+
+Protes pertama mereka sangat pasif-agresif. Sekelompok centaur, dipimpin oleh Korydon, hanya berdiri diam di trotoar terlarang di depan Balai Kota. Mereka tidak berteriak, tidak membawa spanduk (kecuali satu yang bertuliskan "Rumput Juga Perlu Dikunyah Secara Adil"). Mereka hanya... berdiri. Dan mengunyah. Rumput. Yang mereka bawa sendiri dalam kantong-kantong goni ramah lingkungan. Pemandangan itu cukup surealis: deretan makhluk setengah manusia setengah kuda mengunyah rumput dengan khidmat, sementara pejalan kaki bipedal murni berjalan zig-zag di sekitar mereka, tampak bingung secara visual dan mungkin tiba-tiba ingin makan wortel.
+
+"Ini adalah protes diam," Korydon menjelaskan kepada wartawan HoloNet yang kebingungan, sambil dengan hati-hati memetik sehelai dandelion dari kantongnya. "Kami menggunakan kekuatan kontemplasi ruminan untuk menyalurkan ketidaksetujuan kami terhadap marginalisasi tapak kami."
+
+Wartawan itu, seorang wanita muda bernama Lensa Kilap yang tampaknya lebih terbiasa meliput peluncuran lini busana terbaru atau skandal selebriti, hanya bisa mengerjap. "Kontemplasi... ruminan?"
+
+"Ya," kata Korydon dengan serius. "Pikirkan saja: setiap kunyahan adalah metafora untuk setiap langkah yang dilarang. Setiap serat rumput adalah suara yang dibungkam. Setiap..." Dia berhenti, matanya sedikit menerawang. "...setiap sendawa kecil adalah desahan kolektif spesies kami."
+
+Laporan berita malam itu lebih banyak membahas jenis rumput yang dikunyah (rumput gajah vs. rumput Jepang, sebuah debat sengit) daripada inti peraturan trotoar itu sendiri. Dan di DPReM, fokus utama saya adalah memastikan formulir laporan insiden kerumunan diisi dengan benar, dengan kolom "Jenis Entitas Penyebab Kerumunan" dicentang pada "Kuadrupedal Campuran (Non-Standar)".
+
+Oh, dan ngomong-ngomong soal detail yang tampaknya tidak penting. Sekitar waktu yang sama ketika memo IKKP keluar, departemen saya menerima salinan karbon dari nota pengadaan besar-besaran. IKKP telah membeli, dengan harga yang membuat alis bendahara kota terangkat hingga ke garis rambutnya yang mulai menipis, seratus unit "Roda Keju Pengukur Getaran Trotoar" dari sebuah perusahaan bernama "Kejuku Jaya Abadi". Saya ingat berpikir itu aneh. Roda keju? Untuk mengukur getaran? Dan nama perusahaannya terdengar seperti toko makanan ringan gourmet yang gagal. Saya mengangkat bahu, membuat catatan kecil di margin ('Potensi pemborosan? Investigasi jika bosan.'), lalu mengarsipkannya di bawah 'Peralatan Ilmiah Aneh dan Mungkin Tidak Perlu'. Belakangan saya baru tahu kalau pemilik Kejuku Jaya Abadi adalah ipar jauh dari Dr. Rembulan Pecah, kepala peneliti di IKKP. Tapi hei, nepotisme kecil adalah pelumas roda birokrasi, bukan? Siapa saya untuk mempertanyakan aliran keju... eh, dana?
+
+Korydon juga punya kebiasaan aneh membawa-bawa sebuah spatula taman berwarna oranye neon yang mencolok. Bukan sekop, bukan cangkul, tapi spatula, jenis yang biasa Anda gunakan untuk memindahkan bibit bunga petunia. Ketika ditanya, dia hanya akan tersenyum misterius dan berkata, "Ini warisan dari nenek buyut saya. Beliau seorang aktivis hak gulma yang sangat dihormati." Kedengarannya seperti omong kosong sentimental bagi saya saat itu. Betapa naifnya saya.
+
+## Eskalasi Absurditas dan Seni Latte Kuda
+
+Protes rumput diam tidak berlangsung lama. Mungkin karena rumputnya habis, atau mungkin karena para centaur menyadari bahwa mengunyah secara kontemplatif tidak benar-benar mengubah pikiran birokrat yang lebih peduli pada noda kopi di dasi mereka. Jadi, mereka meningkatkan level keanehan.
+
+Muncullah "Pawai Hentakan Sinkron". Pada jam pulang kerja yang paling sibuk, sekitar dua puluh centaur akan berbaris (atau lebih tepatnya, berderap pelan) di jalan-jalan utama, menghentakkan keempat kuku mereka secara serempak. Ritme itu, entah bagaimana, menciptakan resonansi frekuensi rendah yang aneh. Tidak cukup untuk meruntuhkan bangunan, tentu saja, tapi cukup untuk membuat hal-hal kecil yang aneh terjadi. Gelas air di meja kantor bergetar. Alarm mobil yang terlalu sensitif berbunyi tanpa alasan. Dan yang paling terkenal, mesin-mesin kopi canggih di kafe-kafe trendi di pusat kota mulai mengeluarkan latte art yang secara spontan berbentuk... kuda. Atau setidaknya, gumpalan busa yang samar-samar menyerupai kuda jika Anda menyipitkan mata dan memiliki imajinasi yang terlalu aktif. Fenomena 'Latte Kuda' menjadi viral sesaat di media sosial, mengalihkan perhatian lebih jauh dari isu trotoar.
+
+Kemudian datanglah tuntutan hak parkir. Korydon, dalam sebuah konferensi pers yang diadakan di tempat parkir bertingkat (dia harus membungkuk agar kepalanya tidak terbentur langit-langit rendah), menyatakan bahwa centaur didiskriminasi dalam hal ruang parkir.
+
+"Lihat," katanya, menunjuk ke sebuah mobil sedan kompak yang diparkir dengan rapi. "Kendaraan ini menempati sekian meter persegi ruang publik. Kami, sebagai entitas transportasi pribadi yang ramah lingkungan—jejak karbon kami setara dengan empat sepatu kuda, bukan mesin pembakaran internal—juga berhak atas ruang yang setara!"
+
+Walikota Metropoligado, seorang pria bulat bernama Gembira Pangsit yang selalu tampak seolah-olah baru saja memenangkan lotre atau menelan seekor kenari, mencoba bernegosiasi. Dialog mereka, yang terekam oleh HoloNet dan kemudian menjadi meme populer, adalah contoh sempurna komunikasi antar-spesies yang gagal total.
+
+Walikota Pangsit: "Tapi... tapi Anda setengah kuda!"  
+Korydon: (Mendengus pelan) "Dan Anda, Walikota, tampaknya setengah birokrat, setengah... pangsit? Dengan segala hormat. Intinya adalah, kita semua adalah bagian dari ekosistem urban yang kompleks ini. Mengapa ruang trotoar dan parkir harus menjadi hak eksklusif bipedal?"  
+Walikota Pangsit: "Tapi kuda biasanya di kandang! Atau di padang rumput! Bukan di tempat parkir!"  
+Korydon: "Stereotip berbahaya, Walikota. Apakah Anda juga akan menyuruh unggas air untuk kembali ke kolam bebek setiap kali mereka mencoba menyeberang jalan? Di mana batasnya? Apakah tupai harus membayar pajak properti untuk pohon yang mereka tinggali?"  
+Walikota Pangsit: (Memijat pelipisnya) "Saya... saya perlu konsultasi dengan Dinas Pertamanan tentang tupai."
+
+Sementara itu, di DPReM, saya ditugaskan oleh atasan saya, Bapak Pustaka Rongsokan (Kepala Sub-Bagian Keluhan Tak Terklasifikasi, seorang pria yang mejanya lebih mirip situs arkeologi daripada ruang kerja dan berkomunikasi terutama melalui memo yang ditulis di belakang tanda terima belanjaan lama), untuk 'menginvestigasi secara mendalam' akar penyebab kerusuhan centaur ini. Mengapa saya? Karena, menurut Bapak Rongsokan, saya memiliki "kemampuan unik untuk memahami logika birokrasi yang paling berbelit sekalipun" (baca: saya satu-satunya yang bersedia membaca memo setebal 300 halaman tentang prosedur pengarsipan baru tanpa tertidur).
+
+Maka dimulailah 'investigasi' saya, yang lebih terasa seperti tur keliling keanehan kota. Saya mewawancarai Filia Galop, seorang pustakawan centaur di Perpustakaan Pusat yang terobsesi mengkategorikan bentuk awan berdasarkan kemiripannya dengan filsuf abad ke-19. ("Lihat awan cumulonimbus itu, Argus? Profilnya jelas mengingatkan pada Schopenhauer di hari yang buruk.") Saya mencoba berbicara dengan Dr. Rembulan Pecah dari IKKP, seorang wanita pucat yang berbicara secara eksklusif dalam metafora geologi. Ketika saya bertanya tentang studi trotoar, dia menjawab, "Ah, data itu menunjukkan adanya pergeseran lempeng aspal skala mikro, kemungkinan dipicu oleh resonansi tektonik dari aktivitas kuadrupedal atipikal. Seperti gempa bumi kecil di cangkir teh Anda." Sangat membantu.
+
+Saya juga mewawancarai Korydon lagi, kali ini di 'kantor' daruratnya di bawah jembatan layang, yang didekorasi dengan pot-pot berisi berbagai jenis rumput liar. Dia sedang sibuk mencoba mengajari seekor merpati cara menyampaikan pesan tertulis.
+
+"Jadi, Korydon," saya memulai, membuka buku catatan saya (dan memastikan marginnya benar). "Bisakah Anda menjelaskan, dalam istilah yang jelas dan dapat diarsipkan, motivasi sebenarnya di balik protes ini? Apakah ini murni tentang akses trotoar, atau ada isu mendasar yang lebih dalam?"
+
+Korydon berhenti menguliahi merpati itu ("Tidak, Burhan, gulungan pesannya diikat di kaki kiri, bukan paruh! Apakah kamu tidak memperhatikan?"). Dia menatap saya, matanya yang biasanya jenaka kini tampak serius. "Argus, kawan. Ini bukan hanya tentang trotoar. Ini tentang... getaran. Getaran yang salah."
+
+"Getaran?" Saya mengerutkan kening. "Maksud Anda seperti 'vibes' buruk? Atau getaran literal?"
+
+"Getaran literal," katanya. "Sesuatu terasa... tidak benar di bawah kaki kami. Sesuatu yang baru." Dia menepuk-nepuk spatula taman oranye yang terselip di sabuk peralatannya (yang juga berisi gunting rumput dan botol semprot berisi air embun pagi, katanya). "Nenek buyut saya selalu berkata, 'Percayalah pada apa yang kakimu rasakan, bukan apa yang dikatakan oleh mereka yang memakai sepatu kulit mahal'."
+
+Saya mencatat: "Subjek mengeluhkan 'getaran' tak tentu. Potensi halusinasi taktil atau kepekaan berlebih terhadap infrastruktur kota. Atau mungkin sepatunya terlalu ketat." Investigasi saya jelas berjalan mulus. Saya lebih fokus pada fakta bahwa Korydon menggunakan klip kertas berwarna pelangi untuk catatan protesnya, sebuah pelanggaran mencolok terhadap Peraturan 9F tentang Standarisasi Alat Tulis Kantor. Inilah masalah sebenarnya, pikir saya. Anarki alat tulis.
+
+## Spatula Kebenaran dan Keju Konspirasi
+
+Klimaks dari seluruh sandiwara absurd ini terjadi di tempat yang paling tidak terduga: Arena Bowling 'Strike Kanan'. Balai Kota sedang dalam proses renovasi ambisius menjadi spa lumpur mewah (sebuah proyek kesayangan Walikota Pangsit), jadi rapat dengar pendapat darurat antara perwakilan centaur, pejabat kota, dan IKKP diadakan di sana. Bayangkan suasana tegang, bau samar sepatu sewaan dan semir lantai, di bawah kerlip lampu neon dan suara pin bowling yang jatuh sesekali dari jalur sebelah yang masih buka untuk umum.
+
+Perdebatan berlangsung sengit dan tidak fokus. Perwakilan IKKP, dipimpin oleh Dr. Rembulan Pecah, bersikeras pada data 'kerusakan mikro-fraktural' mereka. Para centaur, melalui Korydon, menuntut 'hak fundamental untuk menapak di mana kami mau'. Walikota Pangsit mencoba menengahi dengan menawarkan voucher diskon untuk spa lumpur yang akan datang. Bapak Pustaka Rongsokan, yang secara mengejutkan hadir, tertidur di kursinya, kepalanya bersandar pada tumpukan formulir keluhan.
+
+Saya sendiri sibuk mencoba mencatat risalah rapat di tengah kekacauan, sambil diam-diam mengagumi teknik lemparan seorang wanita tua di jalur tiga yang berhasil mendapatkan turkey tiga kali berturut-turut. Fokus, Argus, fokus.
+
+Tiba-tiba, di tengah argumen panas tentang apakah suara hentakan kuku lebih mengganggu daripada dering ponsel polifonik, Korydon Bronkhus melangkah maju. Dia mengangkat spatula taman oranye neonnya tinggi-tinggi.
+
+Ruangan menjadi sunyi senyap, kecuali suara pin jatuh di kejauhan. Semua mata tertuju pada spatula itu. Saya menahan napas, membayangkan skenario terburuk: Korydon akan menyerang Walikota dengan alat berkebun? Dia akan mencoba menanam peterseli di jalur bowling sebagai bentuk protes? Imajinasi saya, yang biasanya sekering gurun Gobi, tiba-tiba menjadi liar.
+
+Tapi Korydon tidak melakukan itu. Dengan gerakan yang mengejutkan gesit untuk ukurannya, dia membungkuk dan menggunakan ujung spatula untuk mencungkil salah satu panel lantai palsu yang menutupi selokan bola di dekat jalur bowling—panel yang kebetulan terlihat persis seperti panel trotoar di luar. Panel itu terangkat dengan bunyi klik yang memuaskan.
+
+Dan di bawahnya... bukanlah selokan bola. Melainkan jaringan kabel kusut berwarna-warni, beberapa sensor kecil yang berkedip-kedip, dan, yang paling mengejutkan, sebuah benda bulat berwarna kuning pucat dengan lubang-lubang kecil, tampak familier secara samar. Itu adalah salah satu Roda Keju Pengukur Getaran Trotoar dari IKKP. Terpasang di sana, di bawah lantai arena bowling.
+
+"Ini!" Korydon mengumumkan, suaranya menggema di ruangan yang kini sunyi senyap. Spatula oranyenya menunjuk ke roda keju itu. "Inilah alasan sebenarnya di balik peraturan trotoar itu! Bukan kerusakan! Bukan kebingungan visual!"
+
+Semua orang menatap roda keju itu, lalu ke Korydon, lalu kembali ke roda keju. Bahkan Bapak Pustaka Rongsokan terbangun dengan kaget, hampir menjatuhkan tumpukan formulirnya.
+
+Korydon melanjutkan, nadanya kini seperti seorang detektif dalam drama holo-murahan, hanya saja dia setengah kuda dan memegang spatula. "Studi IKKP itu palsu! Roda Keju ini—yang dibeli dengan harga selangit dari perusahaan milik ipar Dr. Pecah—tidak benar-benar mengukur getaran trotoar!"
+
+Dr. Rembulan Pecah melompat berdiri. "Itu fitnah! Alat itu adalah instrumen ilmiah presisi tinggi untuk mendeteksi..."
+
+"Untuk mendeteksi apa, Doktor?" potong Korydon. "Frekuensi hentakan? Tidak! Roda-roda ini, yang diam-diam dipasang di bawah trotoar-trotoar utama kota, sebenarnya memancarkan gelombang! Gelombang frekuensi sangat rendah yang dirancang khusus untuk beresonansi dengan struktur tulang unik kami, para centaur!"
+
+Keheningan total. Bahkan pin bowling di sebelah tampak berhenti jatuh.
+
+"Gelombang ini," lanjut Korydon, "tidak berbahaya secara permanen, setidaknya dalam dosis rendah. Tapi cukup untuk menyebabkan ketidaknyamanan kronis, sakit kepala ringan, perasaan gelisah... cukup untuk membuat kami secara naluriah menghindari area-area di mana alat ini dipasang. Peraturan trotoar itu hanyalah kedok! Cara untuk 'membuktikan' bahwa trotoar menjadi 'lebih aman' dan 'kurang bergetar' setelah kami dilarang melintasinya, sehingga membenarkan pembelian roda-roda keju mahal ini! Ini adalah uji coba teknologi anti-centaur terselubung, dibungkus dalam pita birokrasi dan jargon ilmiah palsu!"
+
+Dia menancapkan spatulanya ke lantai di samping roda keju itu. "Nenek buyut saya, sang aktivis hak gulma, mengajari saya satu hal: selalu gali lebih dalam. Terkadang, masalah sebenarnya terkubur tepat di bawah permukaan."
+
+## Gempa Susulan Birokrasi dan Nasib Keju
+
+Pengungkapan Korydon menyebabkan ledakan kekacauan yang hanya bisa disaingi oleh tumpahan sirup maple di lobi Balai Kota beberapa minggu sebelumnya. Dr. Rembulan Pecah mulai mengoceh tentang "anomali geospasial temporer" dan "interferensi medan kuantum dari mesin pinsetter". Beberapa pejabat IKKP lainnya mencoba menyelinap keluar melalui pintu darurat, hanya untuk dihadang oleh petugas keamanan arena bowling yang mengira mereka mencoba kabur tanpa membayar sewa sepatu.
+
+Walikota Gembira Pangsit, dalam upaya putus asa untuk menyelamatkan citranya, tiba-tiba mengumumkan, "Saya... saya selalu merasa memiliki ikatan batin dengan komunitas centaur! Bahkan, saya menyatakan diri saya sebagai Centaur Kehormatan Kota Metropoligado!" Pengumuman ini disambut dengan tatapan kosong dan suara seekor centaur muda di belakang yang berbisik, "Apakah itu berarti dia akan mulai makan rumput juga?"
+
+Dan saya? Argus Finukil, sang pencatat? Saya mengalami semacam korsleting birokrasi di otak saya. Konspirasi? Teknologi rahasia? Spatula warisan? Ini semua tidak ada dalam formulir! Naluri pertama saya adalah mencoba merasionalisasi semuanya dalam kerangka kerja yang saya pahami. Saya mulai mencoret-coret di buku catatan saya: "Insiden Arena Bowling: Potensi misinterpretasi fungsi alat ukur (Roda Keju Tipe XK-7). Kemungkinan kesalahan kalibrasi sensor frekuensi rendah. Perlu investigasi mendalam terhadap prosedur pengadaan Kejuku Jaya Abadi. Rekomendasi: Pembentukan komite antar-departemen untuk meninjau standar pelaporan getaran non-standar. Lampirkan Formulir B-7 (Keluhan Getaran Non-Antropomorfik) dan Formulir K-19 (Laporan Dugaan Konspirasi Melibatkan Produk Susu Berteknologi)."
+
+Pada akhirnya, kebenaran (atau setidaknya versi kebenaran Korydon yang didukung oleh roda keju yang ditemukan) menang. Peraturan trotoar segera dicabut. IKKP dibubarkan dalam skandal yang dijuluki media sebagai "Cheesegate". Dr. Rembulan Pecah mengundurkan diri dan dilaporkan terakhir terlihat mencoba mengukur aktivitas seismik gunung berapi miniatur di sebuah taman hiburan. Roda-roda keju itu sendiri disita sebagai barang bukti, meskipun sebagian besar kemudian hilang secara misterius dari gudang penyimpanan barang bukti kepolisian. Rumor mengatakan beberapa berakhir sebagai pemberat kertas yang sangat mahal di meja pejabat tinggi, termasuk satu di meja Bapak Pustaka Rongsokan, yang menggunakannya untuk menahan tumpukan memo tentang pentingnya tinta biru hitam.
+
+Korydon Bronkhus menjadi pahlawan lokal sesaat. Dia diundang ke berbagai acara bincang-bincang pagi untuk mendemonstrasikan cara mengunyah rumput yang benar dan menjelaskan filosofi di balik spatula oranyenya. Namun, ketenaran itu tampaknya tidak cocok untuknya. Beberapa bulan kemudian, dia menghilang dari sorotan publik, dikabarkan telah pindah ke pinggiran kota untuk membuka praktik "Konsultasi Penataan Taman Berbasis Empati Antar-Spesies", membantu orang berkomunikasi lebih baik dengan petunia mereka.
+
+Dan bagaimana dengan saya, narator Anda yang rendah hati dan terobsesi formulir? Saya, secara ironis, mendapat promosi kecil. Laporan saya tentang insiden tersebut, meskipun penuh dengan jargon birokrasi yang tidak perlu, interpretasi yang salah kaprah, dan fokus berlebihan pada pelanggaran standar alat tulis Korydon, dipuji oleh petinggi DPReM sebagai "contoh dokumentasi insiden kompleks yang teliti dan tidak memihak". Saya dipindahkan ke Sub-Bagian Analisis Risiko Absurditas Struktural. Pekerjaan baru saya sebagian besar melibatkan tugas yang sama, hanya saja formulirnya sekarang dicetak dengan warna pastel lembut yang menurut saya sangat tidak kondusif untuk pencatatan anomali kuadrupedal secara serius.
+
+Kadang-kadang, ketika saya duduk di meja baru saya, menatap tumpukan formulir berwarna lavender dan mint, saya bertanya-tanya. Apakah cerita Korydon sepenuhnya benar? Apakah roda keju itu benar-benar memancarkan gelombang anti-centaur? Atau apakah itu hanya kebetulan yang aneh, kesalahpahaman teknologi yang dibesar-besarkan oleh paranoia kolektif dan spatula taman yang terlalu dramatis? Apakah 'getaran' yang dirasakan Korydon itu nyata, atau hanya efek samping dari terlalu banyak makan rumput liar di dekat gardu listrik?
+
+Dan mengapa saya begitu terobsesi dengan formulir dan prosedur? Apakah ada sesuatu dalam udara kantor DPReM, atau mungkin dalam teh kamomil basi dari pantry, yang secara perlahan menyesuaikan realitas saya sendiri? Saya melirik pemberat kertas baru saya—benda bulat berwarna kuning pucat dengan lubang-lubang kecil yang saya temukan secara 'kebetulan' di tempat sampah daur ulang IKKP. Mungkin lebih baik tidak terlalu memikirkannya. Cukup isi formulirnya, Argus. Rangkap tiga. Pulpen biru tinta hitam. Itu satu-satunya realitas yang penting. Mungkin.
+
+---
+
+**Illustration:** "An absurdist scene inside a bowling alley. A charismatic centaur leader (half philosophy professor, half Palomino horse) dramatically holds up a bright orange garden trowel. He has just pried open a floor panel, revealing tangled wires, blinking sensors, and a literal wheel of cheese hooked up to electronics. Confused city officials, including a round mayor who looks like a dumpling, and a disheveled bureaucrat (the narrator, Argus) stare in disbelief. Bowling pins are visible falling in the background lane. The overall style should be whimsical, slightly surreal, and reminiscent of Douglas Adams' visual humor."

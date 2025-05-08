@@ -1,0 +1,57 @@
+# Hikayat Baling Baling Penentu Takdir
+
+## Sang Mahakincir dan Keseharian yang Berputar
+
+Di kota kecil bernama Angin-Anginan, konsep "normal" adalah sesuatu yang relatif, seperti kaus kaki yang Anda yakin masukkan sepasang ke mesin cuci tapi hanya keluar sebelah. Pusat kehidupan, pusat gravitasi (secara harfiah, kadang-kadang), dan pusat perbincangan yang tak ada habisnya adalah Mahakincir. Bukan sembarang kincir angin pemompa air atau penggiling gandum yang membosankan, oh tidak. Mahakincir adalah jantung mekanis kota itu, sebuah konstruksi logam dan kayu berderit yang menjulang gagah, dengan empat bilah raksasa yang sapuannya tidak hanya mengaduk udara, tetapi juga realitas itu sendiri.
+
+Narator cerita ini, sebut saja saya—seorang warga biasa yang kebetulan punya waktu luang berlebih dan ketertarikan tak sehat pada benda berputar—menganggap Mahakincir sebagai puncak peradaban. Tanpanya, kami mungkin hanya akan jadi sekelompok orang yang duduk-duduk, bingung mengapa teh pagi rasanya hambar dan mengapa kucing tetangga menolak turun dari atap dengan gaya gravitasi yang benar.
+
+Kehidupan sehari-hari di Angin-Anginan diatur oleh ritme Mahakincir. Kecepatan putarannya menentukan kecepatan percakapan kami. Angin sepoi-sepoi? Kami akan bertukar basa-basi dengan tempo lamban yang menyiksa, seperti menonton cat mengering dalam gerak lambat. Angin kencang dari utara? Dialog menjadi rentetan suku kata cepat yang hanya bisa dipahami oleh kasir lelang yang terlalu banyak minum kopi. Suatu kali, angin begitu kencangnya hingga rapat dewan kota selesai dalam empat puluh lima detik, menghasilkan tiga belas peraturan baru yang tidak ada satupun yang mengerti isinya, termasuk larangan memakai topi berbentuk buah bit pada hari Selasa ketiga setiap bulan ganjil.
+
+Warna langit juga tunduk pada kehendak bilah-bilah raksasa itu. Putaran searah jarum jam menghasilkan gradasi biru ke jingga yang menenangkan. Berlawanan arah jarum jam? Bersiaplah untuk langit berwarna ungu polkadot hijau limau, sebuah pemandangan yang cenderung membuat burung dara mempertanyakan pilihan karir mereka. Dan jangan mulai bicara soal gravitasi. Sedikit melambat, dan Anda akan merasa ringan seperti baru saja membayar semua tagihan tepat waktu. Terlalu cepat, dan Anda akan menempel di trotoar seperti permen karet yang malang.
+
+Tentu saja, ada individu yang hubungannya dengan Mahakincir lebih intim daripada yang lain.
+
+## Teknisi Kumis Berputar dan Teh Peramal Getaran
+
+Barnaby Gilingan adalah Kepala Teknisi Mahakincir. Pria berperawakan sedang dengan overall penuh noda oli misterius dan sepasang kumis lebat yang, entah bagaimana, berputar selaras dengan kecepatan Mahakincir. Ini bukan metafora. Kumisnya benar-benar berputar. Lambat, cepat, kadang sedikit tersendat jika ada gemericik aneh dari bilah nomor tiga – bilah yang selalu tampak sedikit lebih murung dari yang lain. Barnaby sangat bangga pada pekerjaannya, sering kali berbicara pada Mahakincir seolah-olah itu adalah keponakannya yang sedikit bandel tapi berbakat. "Ah, kau sedikit seret pagi ini, ya, Raksasa Kayuku? Mungkin perlu sedikit minyak khusus cap 'Angin Lancar Jaya'?" gumamnya sambil menepuk salah satu tiang penyangga dengan penuh kasih sayang. Gemericik di bilah tiga itu, yang sudah ada sejak minggu lalu, dianggapnya sebagai "karakter" kincir, bukan masalah. Sebuah detail kecil yang, seperti remah roti di saku, mungkin tidak berarti apa-apa... atau mungkin berarti segalanya.
+
+Lalu ada Agnes Puspita Angin, pemilik "Kedai Teh Getaran Jiwa". Agnes mengklaim bisa merasakan mood Mahakincir melalui getaran halus yang merambat ke cangkir porselen antiknya. Setiap resep tehnya disesuaikan dengan kondisi kincir. "Hari ini anginnya agak melankolis dari Barat Daya," katanya suatu pagi sambil menyeduh campuran chamomile dan air mata buaya (sintetis, tentu saja). "Teh 'Pelipur Lara Baling-Baling' paling cocok." Pelanggannya bersumpah demi keakuratan ramalan teh Agnes. Jika tehnya terasa "gembira berlebihan", mereka tahu harus bersiap untuk percakapan super cepat dan kemungkinan kecil melayang saat berjalan pulang. Agnes punya pesaing, kedai kopi bernama "Kafein Kencang" di seberang jalan, yang pemiliknya, Pak Kopi Pahit, selalu memandang sinis pada metode Agnes, bergumam tentang "omong kosong getaran" sambil menyetel mesin espressonya agar mengeluarkan suara lebih keras dari derit Mahakincir.
+
+Sebagai narator yang berdedikasi pada keagungan Mahakincir, saya pribadi menganggap metode Agnes sangat ilmiah. Jelas sekali getaran adalah bahasa universal, terutama jika menyangkut mesin raksasa yang menentukan apakah sarapan Anda akan tetap di piring atau melayang ke langit-langit. Pak Kopi Pahit itu hanya iri karena kopinya tidak bisa memprediksi anomali gravitasi skala kecil.
+
+## Ketika Segalanya Berputar di Luar Kendali
+
+Suatu Selasa pagi (bukan Selasa ketiga, jadi topi bit aman), sesuatu yang aneh terjadi. Dimulai dengan gumaman kolektif warga yang mendapati diri mereka berbicara dengan kecepatan normal sesaat, lalu tiba-tiba melambat seperti rekaman kaset rusak, hanya untuk melesat lagi seperti peluru. Di luar jendela, langit berkedip-kedip antara biru cerah dan hijau lumut kusam, seolah-olah alam semesta tidak bisa memutuskan suasana hatinya. Orang-orang mulai melaporkan insiden kecil: roti panggang yang melayang dari pemanggang, sepatu yang menolak lepas dari lantai, dan seekor anjing pudel yang tiba-tiba berbicara dalam bahasa Swahili fasih (meskipun ini mungkin tidak berhubungan dengan kincir, pudel itu memang terkenal eksentrik).
+
+Di alun-alun kota, Barnaby Gilingan menatap Mahakincir dengan horor. Kumisnya berputar tak menentu, kadang cepat, kadang lambat, kadang satu sisi berputar lebih cepat dari yang lain, memberinya ekspresi kebingungan asimetris yang tragis sekaligus komikal. "Tidak mungkin!" serunya, suaranya bergantian antara bass lambat dan sopran cepat. "Aku baru memberinya pelumas cap 'Angin Lancar Jaya' semalam! Kualitas impor!"
+
+Agnes Puspita Angin berlari keluar dari kedainya, cangkir teh bergetar hebat di tangannya. "Getarannya! Getarannya salah!" pekiknya. "Rasanya... rasanya seperti ada yang menggelitik poros utamanya dengan bulu ayam raksasa!"
+
+Pak Kopi Pahit menyeringai dari kedainya. "Sudah kubilang, itu mesin tua rongsokan," teriaknya, meskipun kata-katanya sedikit terdistorsi oleh fluktuasi kecepatan bicara.
+
+Barnaby, dalam kepanikannya, mulai menyalahkan segala hal. "Pasti burung camar! Mereka bersarang dengan pola yang mengganggu aerodinamika!" Lalu, "Atau mungkin awan kumulonimbus itu! Bentuknya tidak sopan, memprovokasi Mahakincir!" Dia bahkan sempat mencurigai konspirasi dari produsen kincir air di lembah sebelah, yang selalu iri dengan status Mahakincir.
+
+Sebagai narator yang objektif (setidaknya menurut standar saya sendiri), saya punya teori lain. Beberapa hari sebelumnya, saya melihat sesuatu yang aneh di dekat menara Mahakincir saat larut malam. Bayangan kecil, gesit, bergerak di antara roda gigi. Saya yakin itu adalah delegasi tupai antarplanet yang terkenal suka mencuri pelumas berteknologi tinggi untuk pesawat ruang angkasa mereka yang berbentuk kacang. Tentu saja, tidak ada yang percaya pada saya. Mereka lebih suka menyalahkan burung atau cuaca. Manusia memang membosankan.
+
+Kekacauan meningkat. Mahakincir mulai berputar dengan kecepatan yang belum pernah terjadi sebelumnya, lalu tiba-tiba berhenti total, lalu berputar mundur. Selama momen putaran mundur itu, waktu seolah ikut tertarik. Orang-orang mulai berjalan mundur, mengucapkan kalimat terakhir mereka secara terbalik ("!gnay heut nesup ayas nakajarkgnem irah ini taharetsireb ayas akitek ,hu"... terdengar jauh lebih tidak penting saat diucapkan terbalik), dan seorang pria malang yang sedang bersin, malah menarik kembali bersinnya ke dalam hidung dengan bunyi poof yang menyedihkan.
+
+Di tengah kekacauan inilah terjadi momen klimaks bagi Barnaby. Saat Mahakincir tiba-tiba menyentak maju lagi dengan kecepatan penuh, gaya sentrifugal yang dihasilkan terlalu kuat untuk folikel kumisnya yang sudah stres. Dengan bunyi plop kecil yang hampir tak terdengar di tengah hiruk-pikuk, kedua sisi kumis kebanggaannya terlepas dan terbang melayang, berputar-putar anggun di udara seperti sepasang ulat bulu akrobatik sebelum mendarat dengan lembut di atas kepala patung pendiri kota, memberikan sang pendiri penampilan baru yang agak flamboyan. Gemericik di bilah nomor tiga kini terdengar seperti tawa tertahan. Ah, kumis itu. Saya ingat Barnaby pernah membanggakan bagaimana kumis itu ditanam dengan "teknologi adhesi angin kuantum" – detail yang tampak remeh saat itu.
+
+## Resolusi yang Mengejutkan (atau Mungkin Tidak)
+
+Barnaby berdiri terpaku, tangannya meraba-raba wajahnya yang kini terasa anehnya polos. Kehilangan kumisnya tampaknya lebih mengejutkannya daripada prospek Angin-Anginan runtuh menjadi sup primordial anomali fisika.
+
+Dan kemudian, secepat kekacauan itu dimulai, kekacauan itu berhenti. Mahakincir melambat ke kecepatan normalnya yang menenangkan. Langit kembali biru. Gravitasi kembali membosankan seperti biasanya. Orang-orang berhenti berjalan mundur atau berbicara terlalu cepat. Pudel itu kembali menggonggong (meskipun terdengar sedikit kecewa).
+
+Apa yang terjadi? Barnaby, dengan sigap (dan sedikit malu karena kehilangan kumisnya), segera mengumumkan bahwa prosedur darurat super rahasianya yang melibatkan "membalik polaritas medan torsi kinetik" telah berhasil. Dia menunjuk ke sebuah panel kontrol yang tampak rumit, yang kebetulan baru saja ditendang oleh seekor kucing oranye gembul yang mengejar pantulan sinar matahari dari salah satu bilah kincir yang kini berputar normal.
+
+Agnes Puspita Angin merasakan tehnya kembali tenang. "Getarannya damai sekarang," bisiknya lega. "Meskipun... ada sedikit nada geli di sana. Mungkin Mahakincir menertawakan kita."
+
+Pak Kopi Pahit mendengus, kecewa karena kiamat kincir angin tidak terjadi. Bisnisnya selalu lebih laris saat orang panik.
+
+Dan saya, sang narator? Saya tetap pada teori tupai antarplanet saya. Mungkin kucing itu secara tidak sengaja menggagalkan rencana mereka. Atau mungkin, ini semua adalah bagian dari siklus alami Mahakincir – sebuah "pembersihan sistem" berkala yang dirancang untuk menguji ketahanan dan kewarasan penduduk Angin-Anginan. Siapa yang tahu pasti? Yang jelas, Mahakincir kembali berputar, kumis Barnaby (yang cadangan, rupanya dia punya banyak) sudah terpasang kembali, dan kehidupan di Angin-Anginan kembali ke absurditasnya yang biasa. Bilah nomor tiga masih bergemericik sesekali, seperti menyimpan rahasia kecilnya sendiri. Dan kadang-kadang, jika angin bertiup tepat, saya bersumpah saya bisa mendengar tawa pelan dari arah Mahakincir. Atau mungkin itu hanya suara tupai. Sulit dibedakan.
+
+---
+
+**Illustration:** "A whimsical, slightly chaotic town square dominated by a ridiculously large, ornate windmill spinning erratically, its blades blurring. People are floating slightly off the ground, looking confused, while others talk extremely fast with oversized, jumbled speech bubbles. The sky is a bizarre patchwork of clashing colors like purple and green polka dots. In the foreground, a mustachioed technician in greasy overalls (Barnaby Gilingan) watches in horror as his magnificent mustache detaches and flies off his face, spinning in the air like two furry caterpillars. A fat orange cat nonchalantly kicks a lever on a control panel nearby. Absurdist humor illustration style, detailed lines, vibrant and contrasting colors."

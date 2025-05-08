@@ -1,0 +1,61 @@
+# Hari Ketika Dunia Menjadi Hijau dan Lembek
+
+## Invasi Senyap Berwarna Hijau Kecoklatan
+
+Semua dimulai pada hari Selasa. Selasa selalu menjadi hari yang mencurigakan; terlalu jauh dari akhir pekan sebelumnya dan terlalu dekat dengan prospek sisa minggu kerja yang membosankan. Namun, Selasa ini berbeda. Bukan karena hujan meteor permen kapas atau politisi yang tiba-tiba berbicara jujur (keduanya secara statistik lebih mungkin terjadi), tetapi karena Brenda dari bagian Akuntansi membawa bekal makan siang yang berbeda. Alih-alih salad quinoa yang biasa ia banggakan khasiatnya sambil mengunyah dengan keras, ia membawa semangkuk kecil berisi gumpalan hijau kecoklatan yang berlendir.
+
+"Ini?" katanya dengan mata berbinar aneh saat ditanya oleh Kevin dari Pemasaran (yang motif utamanya bertanya adalah menunda pekerjaan), "Ini adalah masa depan, Kev. Ini adalah pencerahan. Ini... Spirogyra. Tingkat spiritualnya luar biasa."
+
+Kevin, yang tingkat spiritual tertingginya adalah menemukan donat terakhir di pantry, hanya bisa mengangguk pelan sambil mundur teratur. Namun, dalam beberapa jam, fenomena Brenda bukan lagi kasus terisolasi. Di seluruh dunia, orang-orang mulai menunjukkan ketertarikan yang tidak wajar pada berbagai jenis ganggang. Berita malam melaporkan antrian panjang di toko-toko yang menjual suplemen spirulina, bukan untuk kesehatan, tetapi untuk "koneksi kosmik". Para influencer media sosial memposting tutorial merangkai "buket alga" yang elegan. Ada desas-desus tentang sebuah kultus baru yang memuja alga merah raksasa yang terdampar di pantai Patagonia.
+
+Pemerintah, seperti biasa, bereaksi dengan kecepatan dan efisiensi seekor kungkang yang baru saja minum obat penenang. Dibentuklah Komite Darurat Internasional Urusan Flora Akuatik Non-Vaskular (KDIUFAKV), sebuah badan dengan akronim yang lebih panjang dari kesabaran rata-rata pembayar pajak. Pertemuan pertama mereka dilaporkan hanya menghasilkan perdebatan sengit selama tiga jam mengenai apakah Chlorella lebih unggul secara metafisik dibandingkan Diatom.
+
+## Sang Profesor, Sang Pengusaha, dan Sang Nenek
+
+Di tengah kekacauan hijau ini, hiduplah tiga individu yang, tanpa mereka sadari, akan terjerat dalam pusaran ganggang global.
+
+Pertama, Profesor Algaenon Brine, seorang ahli biologi kelautan paruh baya yang seluruh karirnya didedikasikan untuk mempelajari pola migrasi diatom yang membosankan di Samudra Hindia. Profesor Brine merasa sangat terhina. Selama bertahun-tahun, proposal penelitiannya tentang potensi alga sebagai biofuel atau sumber protein berkelanjutan selalu ditolak dengan alasan "kurang menarik" atau "terlalu berlendir". Sekarang, dunia tiba-tiba terobsesi dengan subjek penelitiannya, tetapi untuk alasan yang menurutnya bodoh secara spektakuler. "Mereka memujanya?" gerutunya pada koleksi tabung reaksi berisi kultur alga di laboratoriumnya yang suram. "Makhluk-makhluk bersel tunggal ini bahkan tidak punya sistem saraf pusat! Bagaimana bisa mereka memberikan pencerahan spiritual? Paling banter, mereka bisa memberi Anda sakit perut jika salah jenis!" Diam-diam, ia mulai mengumpulkan sampel "ganggang suci" dari berbagai sumber, mencari penjelasan rasional di balik kegilaan ini.
+
+Kedua, Barnaby Flutterwing, seorang pria dengan senyum secerah lampu neon dan moralitas sefleksibel agar-agar. Barnaby melihat tren ganggang bukan sebagai fenomena spiritual, tetapi sebagai tambang emas hijau. Dalam waktu seminggu, ia meluncurkan lini produk "Alga-Mazing!", yang mencakup segala sesuatu mulai dari lilin beraroma "Embun Laut Dalam" (yang sebenarnya berbau seperti kaus kaki basah), perhiasan ganggang yang diawetkan dalam resin (yang cenderung menguning setelah beberapa hari), hingga aplikasi meditasi yang memutar suara gelembung lembut yang direkam dari akuariumnya sendiri. Slogan perusahaannya: "Rasakan Kedamaian primordial, Beli Produk Kami!" Penjualannya meroket.
+
+Ketiga, Agnes Periwinkle, seorang pensiunan pustakawati berusia 87 tahun yang tinggal di pinggiran kota Lumutjaya yang tenang. Selama dua puluh tahun terakhir, Agnes memiliki stoples kaca besar di jendela dapurnya yang berisi gumpalan ganggang hijau berserabut yang ia beri nama Cecil. Cecil bukanlah hewan peliharaan yang disengaja; ia tumbuh dari sisa air kolam ikan yang pernah ia coba selamatkan. Agnes sesekali menambahkan air keran dan membiarkannya berfotosintesis dengan damai. Ketika demam ganggang melanda, seorang tetangga yang terlalu antusias melihat Cecil dan langsung menyatakan stoples itu sebagai "pusat energi spiritual lokal". Dalam semalam, halaman depan rumah Agnes dipenuhi para pemuja yang membawa sesajen berupa pupuk cair dan lampu LED spektrum penuh. Agnes, yang lebih suka ketenangan dan teka-teki silang, merasa sangat terganggu, terutama karena beberapa pemuja mulai mencoba "berkomunikasi" dengan Cecil menggunakan seruling bambu di jam tiga pagi. Stoples Cecil, detail kecil dalam kehidupan Agnes, tiba-tiba menjadi sorotan.
+
+## Keganjilan di Tengah Kehijauan
+
+Pemujaan ganggang terus berkembang dengan cara-cara yang semakin aneh. Bursa saham meluncurkan Indeks Ganggang Global (IGG). Terjadi perpecahan teologis antara "Hijau Murni" (pemuja Chlorophyta) dan "Coklat Emas" (pemuja Phaeophyceae), yang memuncak dalam debat sengit di televisi nasional yang melibatkan lemparan rumput laut kering. Pemerintah, di bawah tekanan KDIUFAKV, mengesahkan undang-undang yang memberikan "hak asasi fotosintesis" kepada semua jenis alga.
+
+Profesor Brine, dalam kesendirian laboratoriumnya, mulai menemukan sesuatu yang aneh. Sampel-sampel "ganggang suci" dari seluruh dunia menunjukkan pola resonansi frekuensi rendah yang tidak biasa ketika terkena jenis musik tertentu – khususnya, musik disko tahun 70-an. Semakin keras bass-nya, semakin kuat resonansinya. Ini sama sekali tidak masuk akal secara biologis. "Ini gila," gumamnya, sambil memutar lagu "Stayin' Alive" untuk kelima kalinya ke arah cawan petri berisi Nostoc. Ganggang itu tampak sedikit berdenyut seirama.
+
+Sementara itu, Barnaby Flutterwing menghadapi krisis kecil. Produk "Alga-Mazing!" miliknya mulai menerima keluhan. Lilinnya ternyata menarik lalat buah dalam jumlah besar. Perhiasan resinnya mulai mengeluarkan bau samar amonia. Dan aplikasi meditasinya secara tidak sengaja menyertakan rekaman suara kucingnya yang sedang batuk bola bulu. Namun, berkat kekuatan pemasaran dan kebodohan massa, penjualannya tetap stabil. Ia bahkan mulai merencanakan "Alga-Land", sebuah taman hiburan bertema ganggang.
+
+Di Lumutjaya, situasi Agnes Periwinkle semakin tak terkendali. Para pemuja Cecil mulai bersaing dalam memberikan "persembahan". Seseorang mencoba memasukkan ikan koi hidup ke dalam stoples (Agnes berhasil mencegahnya). Yang lain mendirikan tenda permanen di trotoar. Agnes mulai curiga ada yang tidak beres bukan hanya dengan para pemuja, tetapi juga dengan Cecil sendiri. Sejak keramaian dimulai, warna hijau Cecil tampak sedikit lebih pudar, dan ada gelembung-gelembung aneh yang muncul di malam hari, terlepas dari apakah ada musik disko yang diputar di dekatnya atau tidak.
+
+## Klimaks yang Lembek dan Tak Terduga
+
+Kebenaran terungkap bukan melalui dekrit ilahi atau penemuan ilmiah besar, melainkan melalui kombinasi ketidaksengajaan, keputusasaan, dan seekor kucing bernama Mr. Fluffernutter.
+
+Profesor Brine, frustrasi karena tidak ada yang mempercayai teori resonansi diskonya, memutuskan untuk menyiarkan temuannya secara langsung di internet dari laboratoriumnya. Ia menyiapkan peralatan, mengarahkan kamera ke mikroskop yang menampilkan ganggang berdenyut, dan memutar "Le Freak" oleh Chic dengan volume penuh.
+
+Pada saat yang sama, Barnaby Flutterwing sedang melakukan siaran langsung untuk meluncurkan produk terbarunya: "Air Mineral Infused Ganggang Kebijaksanaan" (yang sebenarnya hanya air keran dengan pewarna hijau). Ia sedang menjelaskan "vibrasi positif" air tersebut ketika sinyal siaran langsung Profesor Brine secara tidak sengaja membajak frekuensinya karena kesalahan teknis di stasiun relay lokal yang dikelola oleh seorang teknisi yang sedang sibuk mencoba menukar koleksi perangko langka miliknya secara online. Tiba-tiba, jutaan pemirsa Barnaby disuguhi gambar mikroskopik ganggang yang berdenyut mengikuti irama disko.
+
+Di Lumutjaya, Agnes, yang sudah muak dengan keramaian, memutuskan untuk memindahkan stoples Cecil ke ruang bawah tanah. Saat ia mengangkat stoples yang ternyata lebih berat dari biasanya itu, kucingnya, Mr. Fluffernutter, melompat ke meja, mengejar lalat buah yang tertarik oleh salah satu lilin "Alga-Mazing!" yang dibawa seorang pemuja. Kucing itu menabrak stoples, menyebabkannya jatuh dan pecah berkeping-keping di lantai dapur.
+
+Air dan ganggang tumpah ke mana-mana. Tapi bukan itu yang mengejutkan. Di dasar pecahan stoples, di antara serpihan kaca dan gumpalan Cecil yang kini menyedihkan, tergeletak sebuah benda kecil, bulat, berwarna keperakan, dengan lampu kecil yang berkedip-kedip redup. Benda itu tampak seperti... pemutar MP3 tahan air model lama yang sudah usang.
+
+Ternyata, dua puluh tahun yang lalu, keponakan Agnes yang saat itu remaja, seorang penggemar berat disko, secara tidak sengaja menjatuhkan pemutar MP3-nya ke dalam stoples ketika membantu Agnes membersihkan kolam ikan. Pemutar itu, yang baterainya secara ajaib masih berfungsi lemah setelah sekian lama terendam, terus menerus memainkan playlist disko tahun 70-an dengan volume sangat rendah.
+
+Resonansi frekuensi rendah dari musik disko itulah yang secara perlahan tapi pasti memengaruhi struktur molekul air di seluruh planet melalui fenomena kuantum yang belum pernah teramati sebelumnya dan mungkin tidak akan pernah teramati lagi (atau mungkin hanya kebetulan yang sangat, sangat besar). Efek ini, entah bagaimana, memicu respons neurologis ringan pada manusia, menciptakan perasaan tenang dan koneksi yang salah diartikan sebagai pencerahan spiritual dari ganggang itu sendiri. Stoples Agnes, dengan pemutar MP3 di dalamnya, adalah Ground Zero, sumber asli dari "vibrasi" tersebut. Cecil si ganggang hanyalah penumpang tak bersalah dalam kebetulan kosmik yang konyol ini.
+
+Ketika siaran langsung Profesor Brine (yang kini menampilkan rekaman dari dapur Agnes yang dibagikan oleh tetangga yang sigap) dan pengakuan tak sengaja dari keponakan Agnes (yang kebetulan menonton siaran itu dan tiba-tiba teringat MP3 lamanya) menyebar, pemujaan ganggang runtuh secepat dimulainya.
+
+## Setelah Kehijauan Mereda
+
+Dunia kembali normal, atau setidaknya, kembali ke tingkat absurditasnya yang biasa. KDIUFAKV dibubarkan dalam keheningan yang memalukan. Barnaby Flutterwing dengan cepat mengubah merek perusahaannya menjadi "Jamur-Jubilee!", mencoba peruntungannya dengan tren jamur yang baru muncul (dan gagal total). Profesor Brine menerbitkan makalah tentang efek resonansi disko pada molekul air, yang sekali lagi diabaikan oleh komunitas ilmiah, dianggap sebagai lelucon yang rumit.
+
+Agnes Periwinkle membersihkan dapurnya, membuang pecahan stoples dan pemutar MP3 itu. Ia merindukan Cecil sedikit, tapi lebih menikmati kembalinya ketenangan dan waktu untuk teka-teki silangnya. Terkadang, ketika ia mendengar lagu disko lama di radio, ia bersumpah bisa merasakan sedikit getaran aneh di udara, tapi ia memilih untuk mengabaikannya.
+
+Dunia telah melupakan obsesi ganggangnya, menggantinya dengan kegemaran singkat pada pola rajutan sweter untuk hamster, diikuti oleh keyakinan luas bahwa burung dara sebenarnya adalah drone pengintai yang dikendalikan oleh alien dari konstelasi yang berbentuk seperti teko. Selasa kembali menjadi hari Selasa yang biasa, membosankan dan dapat diprediksi, setidaknya sampai kegilaan berikutnya datang. Dan itu, seperti yang diketahui semua orang, hanyalah masalah waktu.
+
+---
+
+**Illustration:** "An elderly woman, Agnes Periwinkle, looking exasperated in her messy kitchen. A large glass jar lies shattered on the floor, spilling green algae and water. Amidst the debris, a small, old, silver waterproof MP3 player with a tiny blinking light is visible. Outside the kitchen window, a crowd of bewildered cultists in green robes can be seen, some holding algae bouquets, looking confused. The scene should feel chaotic, slightly grimy, yet absurdly funny. Style: Cartoonish, reminiscent of quirky British humor illustrations."
