@@ -1,0 +1,47 @@
+# Lembaran Nasib Sang Pengikat Kertas
+
+## Prolog: Tragedi Toner dan Takdir Spiral
+
+Budi Prakoso menjalani hidup yang, bisa dibilang, datar. Sedatar kertas HVS 70 gram yang setiap hari diumpankannya ke rahang-rahang rakus mesin fotokopi di "Kilat Kopi & Kertas", sebuah nama yang ironisnya sama sekali tidak mencerminkan kecepatan layanan maupun kualitas kopinya. Toko yang terjepit di antara warung pecel lele dan bengkel tambal ban di sudut Jakarta yang selalu macet ini adalah semestanya. Dunianya berputar di antara aroma toner yang menyengat, dengungan mesin yang monoton, dan pelanggan yang selalu minta diskon seolah Budi adalah pemilik saham mayoritas pabrik kertas.
+
+Sampai suatu Selasa Kliwon yang lembap, ketika kombinasi antara mesin jilid spiral merek "Naga Terbang" (buatan pabrik antah berantah yang mengklaim teknologi Jerman tapi buku manualnya berbahasa Mandarin yang diterjemahkan Google Translate ke Bahasa Swahili, lalu ke Indonesia) yang baru datang, secangkir kopi luwak sisa kemarin yang Budi panaskan lagi (karena hemat pangkal kaya, atau setidaknya pangkal bisa beli kuota internet), dan seekor cicak naas yang memutuskan bunuh diri di papan sirkuit mesin tersebut, menciptakan sebuah insiden elektrokopi-luwak-reptilian yang mengubah segalanya. Ada percikan api, suara "kzzzt!" yang mencurigakan, dan Budi mendapati dirinya terlempar ke tumpukan kertas daur ulang, sementara mesin jilid itu kini bersinar redup dengan aura kebiruan yang aneh. Cicak itu? Menghilang, mungkin terjilid ke dimensi lain atau sekadar hangus jadi debu.
+
+## Babak Satu: Kekuatan Aneh dan Nama Panggilan yang Memalukan
+
+Keanehan dimulai keesokan harinya. Saat seorang pelanggan mencoba kabur tanpa membayar jilid skripsinya yang setebal kamus Oxford, Budi, dalam refleks panik, mengacungkan stapler lamanya. Alih-alih mengeluarkan suara "cekrek" yang memuaskan, stapler itu malah menembakkan jilid spiral plastik mini yang melesat dan mengikat kaki pelanggan itu ke tiang listrik terdekat dengan kerapian yang akan membuat petugas arsip paling perfeksionis menitikkan air mata haru.
+
+Berita menyebar lebih cepat dari fotokopi KTP gratis. Media massa, yang selalu haus akan cerita aneh, menjuluki Budi "Spiralman". Nama yang menurut Budi terdengar seperti merek obat nyamuk atau alat kontrasepsi. Dia mencoba mengusulkan nama lain seperti "Sang Penjilid Keadilan" atau "Kapten Kertas", tapi "Spiralman" sudah terlanjur viral.
+
+Hidup Budi berubah. Dia masih bekerja di "Kilat Kopi & Kertas" (bosnya menaikkan gajinya lima puluh ribu rupiah, dengan syarat Budi mau jadi model iklan toko), tapi kini dia juga punya pekerjaan sampingan: menghentikan penjambret dengan jilid lakban super lengket, meredakan tawuran pelajar dengan memisahkan mereka menggunakan pembatas dokumen raksasa, dan sesekali membantu ibu-ibu kompleks menjilid proposal 17 Agustusan.
+
+Di tengah kebingungannya, muncul Pak Darsiman, seorang pensiunan petugas Arsip Nasional Republik Indonesia (ANRI) yang tinggal di gang sebelah. Pak Darsiman, dengan kacamata setebal dasar botol kecap dan keyakinan teguh pada "Kosmologi Perjilidan", mendeklarasikan diri sebagai mentor Budi. "Anak muda," katanya suatu sore sambil menyeruput teh tubruk, "Kau telah terpilih oleh Takdir Kertas! Kekuatanmu bukan sekadar spiral dan lem, tapi manifestasi dari Keteraturan Universal! Kau harus belajar menguasai Seni Menjilid Realita!" Budi hanya mengangguk sopan, diam-diam bertanya-tanya apakah teh Pak Darsiman dicampur sesuatu selain gula batu. Pak Darsiman kemudian menghadiahi Budi kostum—sebuah jaket dari sampul buku hardcover bekas, celana dari kertas karton manila, dan topeng dari mika transparan yang membuatnya terlihat seperti mencoba menyelundupkan akuarium di wajahnya.
+
+## Babak Dua: Ancaman Kertas dan Obsesi Kerapian
+
+Namun, di setiap narasi kepahlawanan (sekonyol apapun itu), pasti ada antagonis. Dan antagonis Budi muncul dalam wujud Profesor Albrecht Ordo. Bukan profesor sungguhan, sebenarnya. Dia adalah mantan Kepala Bagian Tata Usaha sebuah universitas swasta ternama yang dipecat setelah insiden memalukan yang dikenal sebagai "Tragedi Penjilidan Terbalik". Gara-gara kesalahannya, ratusan skripsi mahasiswa terjilid dengan urutan halaman acak, menyebabkan kepanikan massal dan beberapa dosen pembimbing mengalami krisis identitas.
+
+Dipecat dan dipermalukan, Ordo menjadi terobsesi dengan keteraturan absolut. Dia percaya bahwa kekacauan dunia—mulai dari kemacetan Jakarta hingga perang—berakar dari satu hal: dokumen yang tidak terjilid dengan benar. Dengan kecerdasannya yang sedikit sinting, dia membangun "Mesin Jilid Ultima" di sebuah gudang ATK bekas di kawasan Glodok. Mesin ini, yang ironisnya adalah versi upgrade dari mesin "Naga Terbang" yang memberi Budi kekuatan, dirancang untuk "menjilid ulang" realitas sesuai standar kerapian Ordo. Rencana gilanya: meretas dan "menjilid" seluruh database kependudukan dan sistem birokrasi digital kota, menciptakan kekacauan administratif yang begitu sempurna terstruktur hingga tak seorang pun bisa berfungsi. Dia sudah mulai dengan mencuri flashdisk berisi data penting dari kantor kelurahan setempat.
+
+"Mereka menyebutku gila!" raung Ordo dalam siaran video ilegal yang dipancarkannya ke layar-layar ATM di seluruh kota. "Tapi lihat saja! Ketika semua formulir, akta, dan sertifikat terjilid sempurna dengan margin kiri 4 cm, kanan 3 cm, atas 4 cm, bawah 3 cm, menggunakan font Times New Roman ukuran 12 dengan spasi ganda, barulah dunia akan mengenal Keteraturan Sejati! Hahahahaha!" (Tawanya terdengar agak serak, mungkin karena terlalu banyak menghirup debu kertas).
+
+## Babak Tiga: Pertarungan Margin dan Filosofi Lem
+
+Spiralman, didampingi Pak Darsiman (yang lebih sibuk mencatat pengamatan untuk buku filsafatnya daripada membantu), melacak Ordo ke pusat data utama kota, sebuah gedung beton tanpa jendela yang dijaga lebih ketat daripada resep rahasia Kolonel Sanders.
+
+Pertarungan pun terjadi. Ordo, dengan sarung tangan yang bisa menembakkan staples ukuran industri dan perisai dari papan clipboard baja, menyerang Spiralman. Spiralman membalas dengan menembakkan gulungan lakban dan mencoba menjerat Ordo dengan jilid kawat. Rak-rak server mulai terjilid secara acak ke dinding, kabel-kabel menyatu dalam ikatan spiral yang mustahil dilepas, dan udara dipenuhi serpihan kertas dan bau ozon dari mesin yang bekerja berlebihan.
+
+Ordo terus mengoceh tentang superioritas jilid benang dibandingkan jilid spiral murahan. "Spiral itu simbol kekacauan!" teriaknya. "Sedangkan benang adalah ikatan abadi, presisi, dan elegan!"
+
+Di tengah kekacauan, Pak Darsiman berbisik kepada Budi, "Ingat, anak muda! Esensi penjilidan bukanlah alatnya, tapi niatnya! Niat untuk menyatukan yang tercerai-berai!"
+
+Entah karena kata-kata Pak Darsiman atau karena kepalanya baru saja membentur unit pendingin server, Budi mendapat pencerahan. Dia berhenti menembakkan spiral. Sebaliknya, dia mulai berbicara. Dengan tenang, runut, dan terstruktur, dia memaparkan argumen mengapa rencana Ordo justru merupakan bentuk kekacauan tertinggi. "Profesor," kata Budi, suaranya menggema di antara dengungan mesin, "Keteraturan yang Anda inginkan adalah keteraturan yang kaku dan mati. Anda ingin menjilid dunia, tapi Anda lupa bahwa halaman-halaman kehidupan perlu ruang untuk dibalik, untuk ditulis ulang, untuk kadang-kadang... sedikit lecek di ujungnya." Argumennya begitu logis, begitu rapi—seperti abstrak skripsi yang sempurna—hingga membuat sirkuit logika Profesor Ordo mengalami overload.
+
+Saat Ordo terpaku bingung, Budi teringat sesuatu yang pernah dikatakan Pak Darsiman tentang kopi luwak dan cicak—sesuatu yang dia anggap omong kosong saat itu. Ternyata, enzim langka dari biji kopi yang difermentasi dalam perut musang pemakan dokumen itu, ketika dikombinasikan dengan residu biologis reptil dan energi mesin jilid, menciptakan kemampuan "Penjilidan Terbalik". Dengan konsentrasi penuh, Budi mengarahkan tangannya ke Mesin Jilid Ultima dan membayangkan semua ikatan paksa itu terlepas. Mesin itu berderak, mengeluarkan asap, lalu mati. Jilidan aneh di seluruh pusat data mulai mengendur.
+
+## Epilog: Kertas Kosong Berikutnya
+
+Profesor Ordo ditangkap, bukan karena kejahatannya, tapi lebih karena dia terus-menerus meminta petugas untuk memastikan borgolnya simetris. Jakarta selamat dari ancaman birokrasi yang terjilid sempurna. Budi kembali ke "Kilat Kopi & Kertas", reputasinya sebagai Spiralman membuatnya mendapat banyak pelanggan baru, meskipun kebanyakan hanya ingin berfoto atau minta dijilidkan tugas sekolahnya secara gratis. Pak Darsiman akhirnya berhasil menerbitkan bukunya, "Menjilid Makna: Sebuah Ontologi Kertas", meskipun dicetak secara independen di toko Budi dan hanya laku tiga eksemplar (dibeli oleh Budi sendiri, ibunya, dan Pak RT). Hidup kembali datar, tapi setidaknya kini ada kemungkinan halaman berikutnya akan lebih menarik.
+
+---
+
+**Illustration:** "A slightly disheveled Indonesian man in a makeshift superhero costume made of cardboard, duct tape, and plastic binder covers (Spiralman), verbally arguing with a stern-looking man in a lab coat holding a giant stapler (Professor Ordo). They are in a chaotic server room with papers flying and server racks haphazardly bound by giant plastic spirals. An old man with thick glasses (Pak Darsiman) is calmly taking notes in the corner amidst the chaos. The style is quirky, detailed, and comically absurd."

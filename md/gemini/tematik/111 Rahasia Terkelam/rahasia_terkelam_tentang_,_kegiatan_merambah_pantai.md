@@ -1,0 +1,43 @@
+# Perihal Regulasi Butiran Pasir Pantai Selatan
+
+## Audit yang Tidak Semestinya Dimulai
+
+Bambang Setyadi, seorang pria yang kariernya di Kementerian Kelautan dan Perikanan cabang Yogyakarta Divisi Manajemen Ombak Skala Kecil lebih banyak dihabiskan untuk memastikan klip kertas tidak berkarat daripada mengelola ombak, tiba-tiba mendapat tugas yang aneh. Bukan aneh dalam artian "menemukan spesies baru ubur-ubur yang bisa merajut", tapi aneh dalam artian birokratis yang membosankan namun mencurigakan. Sebuah pos anggaran bernama "Kegiatan Perambahan Pantai Reguler - Area Selatan" menunjukkan pengeluaran yang setara dengan biaya membeli beberapa pulau kecil yang lumayan bagus, lengkap dengan kelapa dan monyet ramah.
+
+Masalahnya, tidak ada yang tahu apa itu "Kegiatan Perambahan Pantai Reguler". Deskripsinya di buku besar hanya sebaris kalimat samar: "Untuk optimalisasi zona intertidal sesuai standar operasional prosedur yang berlaku." Bambang, yang memiliki imajinasi seorang akuntan (yang berarti dia bisa membayangkan angka nol dalam berbagai ukuran font), langsung mencium bau tidak sedap. Bukan bau amis ikan, tapi bau penyelewengan dana yang lebih menyengat dari kaus kaki basah yang terlupakan di bawah kursi mobil selama seminggu. Rahasia terkelam, pikirnya, pasti melibatkan kapal pesiar pribadi, vila di Swiss, atau setidaknya persediaan kaviar ilegal dalam jumlah industri. Dipersenjatai dengan kalkulator Casio andalannya dan semangat membara seorang pegawai negeri yang baru saja minum kopi ketiga, Bambang berangkat ke Pantai Senggol, lokasi tertera di formulir pengeluaran terakhir.
+
+## Observasi Lapangan dan Fauna Birokratis
+
+Pantai Senggol, pada pandangan pertama, tampak seperti pantai pada umumnya: pasir, air asin, beberapa turis yang terlihat bingung mencari sinyal Wi-Fi, dan pedagang asongan yang menawarkan kacamata hitam palsu dengan kegigihan seorang misionaris. Namun, Bambang tahu ada sesuatu yang lebih. Dia mencari tanda-tanda "perambahan"—mungkin ekskavator tersembunyi, atau fondasi hotel mewah yang disamarkan sebagai batu karang.
+
+Yang dia temukan malah Pak Pardi, Koordinator Lapangan Penataan Fauna Intertidal dan Sinkronisasi Kerang Musiman. Pak Pardi adalah pria paruh baya dengan kulit terbakar matahari hingga menyerupai dompet kulit antik, dan tatapan mata yang seolah-olah baru saja menyelesaikan teka-teki silang paling sulit di alam semesta hanya dengan menggunakan huruf vokal.
+
+"Perambahan pantai?" tanya Pak Pardi, mengernyitkan dahi begitu dalam hingga alisnya nyaris bersatu menjadi satu garis tebal. "Oh, maksud Anda Proyeksi Penyesuaian Densitas Partikulat Kuartalan? Istilah 'perambahan' itu agak... kurang presisi, Mas Bambang. Sudah tidak dipakai sejak memo internal nomor 47B/PK/III/2019."
+
+Bambang, yang merasa IQ-nya menurun setiap detik berbicara dengan Pak Pardi, mencoba bertanya lebih jauh. Jawaban yang dia dapat adalah serangkaian jargon birokrasi yang lebih padat daripada puding sagu yang gagal: "optimalisasi gradien kelembaban pasir", "koefisien gesek statis kerang jenis Anadara granosa", dan "implementasi matriks rotasi penjadwalan kepiting hantu berdasarkan siklus lunar minor". Bambang hanya mengangguk, berpura-pura mengerti, sambil diam-diam mencatat kata kunci "karung goni misterius" dan "aktivitas malam hari" yang tidak sengaja disebutkan Pak Pardi di antara rentetan istilah teknisnya. Ini dia, pikir Bambang. Penyelundupan! Rahasia terkelamnya adalah penyelundupan barang antik atau mungkin organ tubuh eksotis. Karung goni itu pasti isinya!
+
+Dia mencoba mewawancarai beberapa nelayan dan pedagang bakso. Responsnya beragam. Ada yang langsung pucat dan tergagap tentang "urusan orang besar", ada yang menatap kosong seolah Bambang baru saja bertanya tentang teori string dalam bahasa Sansekerta, dan ada satu penjual es kelapa muda yang dengan yakin memberitahunya bahwa pantai itu sebenarnya portal menuju dimensi lain tempat semua kaus kaki yang hilang berakhir. Bambang memutuskan untuk mengabaikan teori terakhir, meskipun kedengarannya lebih masuk akal daripada penjelasan Pak Pardi.
+
+## Malam Bulan Purnama dan Kebenaran yang Lebih Aneh dari Fiksi
+
+Dipandu oleh rasa curiga yang membuncah dan peta kasar yang digambar di belakang struk pembelian lotre (yang secara misterius muncul di sakunya), Bambang menyelinap kembali ke Pantai Senggol saat malam bulan purnama. Udara terasa berat dengan aroma garam dan... antisipasi birokratis? Dia menghindari penjaga pantai yang tampaknya lebih sibuk mengisi formulir laporan aktivitas camar daripada menjaga pantai.
+
+Dia mengikuti suara samar dentingan logam dan gumaman teratur. Bukan suara peti harta karun diseret, tapi sesuatu yang lebih... terukur. Mengintip dari balik gundukan pasir yang strategis (yang belakangan dia sadari memiliki label "Gundukan Observasi Tipe C - Dilarang Diduduki Tanpa Izin Tertulis"), Bambang melihat pemandangan yang membuatnya mempertanyakan kewarasannya sendiri, atau setidaknya kewarasan sistem perpajakan negara.
+
+Di bawah sinar bulan yang pucat, Pak Pardi dan sekitar selusin orang berseragam khaki lengkap dengan helm proyek berwarna kuning cerah sedang sangat sibuk. Bukan menyelundupkan artefak, bukan membangun kasino ilegal. Mereka sedang... menghitung pasir.
+
+Ya, menghitung butiran pasir. Satu per satu. Menggunakan sendok takar kecil berstandar ISO 9001 dan memasukkan datanya ke tablet tahan air dengan aplikasi yang tampak rumit bernama "PasirCounter Pro v.3.14". Beberapa orang dengan hati-hati memindahkan pasir dari satu area berpagar tali ke area lain. Karung-karung goni misterius itu? Isinya pasir "cadangan kualitas premium", rupanya, untuk "menyeimbangkan defisit granulometrik kuartalan". Perahu nelayan yang datang malam-malam? Ternyata hanya kurir yang mengantarkan pasokan kopi instan, baterai tablet, dan salinan terbaru Peraturan Daerah No. 17/SKJ/2005 tentang Klasifikasi Butiran Pasir Berdasarkan Rona Kejiwaan Ratu Laut – dokumen setebal kamus yang menjadi dasar seluruh operasi gila ini.
+
+Rahasia terkelam tentang kegiatan merambah pantai bukanlah korupsi atau kejahatan terorganisir. Rahasianya adalah bahwa kegiatan itu benar-benar ada, menghabiskan dana fantastis, dilakukan dengan keseriusan sebuah peluncuran roket ke Mars, dan tujuannya adalah sesuatu yang begitu absurd hingga membuat konsep pajak penghasilan terasa seperti ide cemerlang. Kegiatan itu dirahasiakan bukan karena ilegal, tapi karena terlalu memalukan untuk dijelaskan kepada publik pembayar pajak bahwa uang mereka digunakan untuk memastikan setiap butir pasir di Pantai Senggol berada di posisi yang tepat untuk menyenangkan entitas mistis laut selatan, sesuai dengan diagram alir dan formulir rangkap tujuh.
+
+## Epilog: Karier yang Berpasir
+
+Laporan audit Bambang Setyadi menjadi sebuah mahakarya diplomasi birokratis. Tidak ada kata "gila", "absurd", atau "pemborosan kolosal". Yang ada adalah frasa seperti "alokasi anggaran yang sangat spesifik", "prosedur operasional dengan kompleksitas tinggi", dan "perlunya peningkatan komunikasi internal mengenai tujuan strategis jangka panjang". Ajaibnya, laporan itu diterima dengan baik.
+
+Atasannya, Bapak Direktur Jenderal Perencanaan Pesisir (yang namanya terlalu panjang dan membosankan untuk diingat), memanggil Bambang ke ruangannya yang luasnya setara lapangan futsal. "Setyadi," katanya, sambil memutar-mutar pulpen emas yang mungkin bisa membiayai seluruh operasi penghitungan pasir selama sebulan, "Saya terkesan dengan pemahaman mendalam Anda tentang kerumitan pekerjaan lapangan kita. Dedikasi seperti Anda jarang ditemukan."
+
+Beberapa minggu kemudian, Bambang Setyadi bukan lagi auditor junior. Dia adalah Asisten Manajer Pengawasan Akurasi Penghitungan Pasir Pantai Selatan. Malam bulan purnama berikutnya, dia berdiri di Pantai Senggol, mengenakan seragam khaki yang agak kebesaran dan helm kuning yang terus melorot menutupi matanya. Di tangannya tergenggam sendok takar standar ISO 9001. Dia mengawasi tim penghitung pasir baru, memberikan instruksi dengan suara yang berusaha terdengar berwibawa. "Pastikan sudut pengambilan sampel 47 derajat, sesuai lampiran C sub-bagian 12!" serunya, sambil bertanya-tanya apakah Ratu Laut Selatan benar-benar peduli pada sudut sendoknya. Dia tidak tahu pasti. Tapi setidaknya, sekarang dia bagian dari rahasia itu. Dan gajinya naik sedikit.
+
+---
+
+**Illustration:** "A team of serious-looking bureaucrats in bright yellow hard hats and khaki uniforms meticulously counting grains of sand on a moonlit beach using tiny measuring spoons and tablets, under the watchful eye of a slightly confused supervisor holding a clipboard labelled 'PasirCounter Pro v.3.14'. In the background, a small fishing boat unloads sacks labelled 'Pasir Cadangan Kualitas Premium'."

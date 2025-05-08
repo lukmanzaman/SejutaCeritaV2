@@ -1,0 +1,95 @@
+# Hari Ketika Bumi Menjadi Agak Lengket
+
+## Laporan Awal yang Diabaikan dan Prioritas Pengarsipan
+
+Semua dimulai, seperti kebanyakan hal penting yang cenderung diabaikan oleh sejarah resmi, bukan dengan ledakan kosmik atau invasi makhluk bersisik dari dimensi ketujuh, melainkan dengan sebuah memo yang salah tik di Departemen Pengelolaan Keluhan dan Ketidaknyamanan Minor (DPKKM). Memo nomor 47B/III/PKM/K-Sub/XI itu, yang seharusnya membahas fluktuasi harga staples ukuran standar, secara tidak sengaja malah mencantumkan keluhan dari seorang warga bernama Ibu Puspita di Kelurahan Mekar Jaya mengenai "tanah di halaman belakang rumahnya yang mendadak menjadi terlalu antusias untuk memeluk sepatu bot berkebunnya".
+
+Pak Juminto, Kepala Sub-Seksi Pengarsipan Data Keluhan Tak Mendesak (jabatan yang terdengar jauh lebih penting daripada kenyataannya, yang sebagian besar melibatkan perjuangan abadi melawan mesin fotokopi yang temperamental dan debu arsip yang memiliki ambisi teritorial), membaca memo itu dengan kerutan di dahi. Kerutan itu bukan karena potensi ancaman geologis yang aneh, melainkan karena penggunaan kata "antusias" untuk menggambarkan tanah. Itu tidak sesuai dengan Formulir Keluhan Standar 7-C, revisi keempat, yang hanya menyediakan kolom untuk "lembek", "becek", atau "berpotensi menyebabkan terpeleset".
+
+"Tidak efisien," gumam Pak Juminto pada tumpukan map berwarna krem di hadapannya. "Bagaimana kita mengkategorikan 'antusiasme tanah'? Ini akan mengacaukan sistem pengkodean." Ia lalu dengan hati-hati menulis catatan pinggir dengan pensil 2B kesayangannya: "Saran: Kirim surat balasan standar K-11 (Ucapan Terima Kasih Atas Laporan Anda dan Pernyataan Bahwa Masalah Sedang Dalam Kajian Umum) dan lampirkan Formulir 8-F (Permintaan Klarifikasi Terminologi Non-Standar)."
+
+Saat itu, Pak Juminto lebih khawatir tentang persediaan penjepit kertasnya yang menipis dan desas-desus pemotongan anggaran untuk pengadaan teh celup berkualitas di pantry. Laporan Ibu Puspita, bersama beberapa laporan serupa lainnya yang mulai merembes masuk dari berbagai penjuru negeri – seorang tukang pos kehilangan sepeda berikut surat-suratnya di trotoar yang tiba-tiba "haus", seorang pegolf amatir melaporkan lubang ke-9 di lapangan golf lokal mengembangkan "nafsu makan yang tidak sehat" terhadap bola golfnya – semuanya berakhir di tumpukan "Untuk Ditindaklanjuti (Jika Ada Waktu dan Anggaran Tersisa Setelah Rapat Evaluasi Kinerja Triwulanan)".
+
+Di sela-sela kesibukannya mengurutkan formulir berdasarkan abjad nama pelapor (sebuah sistem yang ia yakini sebagai puncak efisiensi birokrasi, meskipun sering membuat pencarian berdasarkan lokasi atau jenis keluhan menjadi mimpi buruk logistik), Pak Juminto sesekali melirik ke rak kecil di sudut mejanya. Di sana, tertata rapi dalam wadah beludru yang agak kusam, berdirilah kebanggaan dan satu-satunya pelariannya dari dunia map dan memo: koleksi sendok teh antik dari berbagai negara bagian fiktif Amerika Serikat abad ke-19. Ada sendok dari "West Dakota", "Newer Jersey", dan bahkan satu yang sangat langka dari "Central Arizona (Wilayah Dataran Rendah)". Hobi ini dianggap aneh oleh rekan-rekannya, yang lebih menyukai kegiatan normal seperti mengeluh tentang lalu lintas atau bertukar gosip tentang siapa yang mendapat promosi karena koneksi keluarga. Tapi bagi Pak Juminto, setiap sendok adalah artefak dari dunia yang tertata rapi, dengan sejarah yang jelas dan fungsi yang tidak ambigu – sesuatu yang sangat kontras dengan kekacauan pekerjaannya.
+
+## Pembentukan Komite Ad Hoc Urusan Kelengketan Tanah (KAHUKT) dan Kontroversi Jamur Lendir
+
+Beberapa bulan kemudian, ketika laporan tentang "tanah posesif" dan "paving blok yang membutuhkan pelukan" sudah tidak bisa lagi disembunyikan di bawah tumpukan memo lain (secara harfiah, karena beberapa arsip di ruang bawah tanah mulai menunjukkan tanda-tanda kelengketan yang mencurigakan), pemerintah akhirnya memutuskan untuk bertindak. Atau lebih tepatnya, memutuskan untuk membentuk sebuah komite.
+
+Maka lahirlah Komite Ad Hoc Urusan Kelengketan Tanah (KAHUKT), sebuah nama yang dipilih setelah perdebatan panjang selama dua minggu yang melibatkan presentasi PowerPoint, voting berulang kali, dan satu insiden pelemparan proyektor yang diselesaikan di luar jalur hukum. Komite ini diketuai oleh Ibu Retno Kusumaningtyas, seorang birokrat karier yang terkenal karena kemampuannya memilih warna dasi yang serasi dengan grafik pai dalam rapat dan obsesinya terhadap detail-detail protokol yang paling remeh.
+
+Rapat perdana KAHUKT lebih banyak membahas desain logo komite ("Haruskah kita menggunakan gambar sepatu bot yang tenggelam, atau tangan yang mengulurkan bantuan dari tanah lengket? Bagaimana dengan font? Serif atau sans-serif?"), pemilihan warna seragam resmi ("Biru langit terlalu ceria, coklat tanah terlalu klise, mungkin hijau lumut dengan aksen ungu lavender?"), dan penyusunan jadwal rapat rutin ("Setiap Selasa dan Kamis pukul 10 pagi, dengan jeda kopi dan kue pukul 11.15 tepat"). Masalah kelengketan tanah itu sendiri baru dibahas menjelang makan siang, itupun hanya sebatas pembentukan sub-komite untuk "Mengkaji Terminologi dan Dampak Psikologis Kelengketan".
+
+Di tengah kesibukan KAHUKT merancang kop surat baru, sebuah krisis lain tiba-tiba mencuri perhatian nasional. Muncul laporan tentang jamur lendir berwarna neon yang berpendar di malam hari, menyebar dengan cepat di taman-taman kota dan menyebabkan kepanikan massal. Media meliputnya tanpa henti, ahli-ahli dadakan bermunculan di televisi membahas potensi bahaya spora bercahaya, dan teori konspirasi tentang eksperimen bio-weapon yang gagal menyebar lebih cepat dari jamur itu sendiri.
+
+Semua sumber daya dialihkan untuk mengatasi "Ancaman Lendir Luminosens". KAHUKT bahkan sempat mempertimbangkan untuk mengubah namanya menjadi Komite Ad Hoc Urusan Kelengketan Tanah dan Fenomena Luminosens Sporadis (KAHUKTFLS), namun usulan itu ditolak karena akronimnya terlalu sulit diucapkan dan tidak terlihat bagus di pin kerah.
+
+Belakangan terungkap bahwa jamur lendir berpendar itu hanyalah tumpahan sirup limun rasa kiwi-stroberi dari sebuah pabrik minuman ringan lokal yang mengalami kebocoran pipa pada malam hari. Ketika berita ini muncul, perhatian publik sudah terlanjur beralih ke skandal baru tentang penggunaan dana publik untuk membeli sisir emas bagi hewan peliharaan anggota dewan kehormatan.
+
+Sementara itu, tak ada yang memperhatikan, tanah di bawah kaki mereka terus menjadi semakin… antusias. Pak Juminto, tentu saja, mencatat seluruh saga jamur lendir ini dengan cermat dalam arsipnya, mengelompokkannya di bawah kategori "Insiden Kepanikan Publik Akibat Kesalahpahaman Produk Minuman (Kode: IPPAKMPM-001)". Ia sedikit kecewa karena tidak ada formulir standar untuk kasus seperti ini.
+
+## Eskalasi yang Tidak Nyaman dan Tren Fesyen Darurat
+
+Kelengketan itu tidak lagi terbatas pada halaman belakang rumah atau lapangan golf. Ia mulai merayap ke dalam kehidupan sehari-hari dengan cara yang sangat tidak sopan. Orang-orang mulai mendapati sandal jepit mereka tertelan oleh keset selamat datang. Roda troli belanja menolak meninggalkan tempat parkir supermarket. Mesin fotokopi di kantor Pak Juminto, yang biasanya hanya menolak bekerja sama, kini secara aktif mencoba menahan kertas yang baru dicetak dengan lapisan lendir tipis yang lengket.
+
+"Gangguan signifikan pada alur kerja," tulis Pak Juminto dalam laporan insiden bulanannya. "Mesin fotokopi kini menunjukkan sifat posesif terhadap dokumen. Memo internal nomor 112/DPKKM/XII tentang prosedur pengajuan cuti darurat sekarang secara permanen menempel di baki output. Merekomendasikan pengadaan pinset panjang dan pelatihan teknik pelepasan dokumen tanpa merobek."
+
+Di luar tembok kantor arsip, dunia beradaptasi dengan cara yang hanya bisa dilakukan oleh spesies yang putus asa namun tetap peduli pada penampilan. Lahirlah tren sepatu bot anti-lengket. Awalnya hanya sepatu bot karet tinggi biasa, namun dengan cepat berevolusi menjadi kreasi-kreasi mengerikan: sepatu bot dengan sol setebal kamus, sepatu bot yang dilengkapi pegas mini untuk "melompat" di atas area lengket, bahkan sepatu bot dengan lapisan teflon yang diiklankan sebagai "solusi anti-lengket terbaik, juga cocok untuk menggoreng telur saat darurat". Tentu saja, kebanyakan sepatu ini sangat tidak praktis dan seringkali menyebabkan lebih banyak masalah daripada yang dipecahkan, seperti orang-orang yang terpental tak terkendali oleh sepatu pegas mereka atau tergelincir karena sol teflon yang terlalu licin di permukaan normal.
+
+Gaya berjalan baru juga muncul. Ada "Langkah Bangau Gugup", "Seretan Kaki Pasrah", dan "Lompatan Kepiting Panik". Kelas-kelas yoga mulai menawarkan sesi "Meditasi Keseimbangan di Atas Tanah Tidak Stabil". Media sosial dipenuhi dengan tutorial "Cara Tetap Modis Saat Terjebak Hingga Lutut" dan tantangan #StickySituationSelfie.
+
+Pak Juminto mengamati semua ini dari balik jendela kantornya (yang mulai sulit dibuka karena kusennya menjadi agak lengket) dengan ketidaktertarikan seorang ahli taksonomi yang melihat spesies baru yang merepotkan. Baginya, ini semua hanyalah data baru yang perlu dikategorikan. "Fenomena Adaptasi Perilaku Manusia Terhadap Kondisi Permukaan Tidak Stabil," catatnya. "Memerlukan formulir baru. Mungkin Formulir 15-G?"
+
+## Teori Konspirasi, Solusi Absurd, dan Birokrasi yang Semakin Lengket
+
+Ketika KAHUKT akhirnya berhasil menyepakati warna seragam (hijau lumut dengan aksen oranye terang, sebuah kompromi yang tidak memuaskan siapa pun) dan kembali fokus pada masalah kelengketan, situasinya sudah jauh lebih buruk. Teori konspirasi bermekaran lebih subur daripada jamur lendir sebelumnya.
+
+Ada yang menyalahkan alien dari planet Glarbulon-7 yang mencoba mengubah bumi menjadi rawa kosmik raksasa untuk peternakan amfibi peliharaan mereka. Ada yang menunjuk jari pada perusahaan selai kacang multinasional yang dituduh secara diam-diam membuang produk gagal mereka ke dalam inti bumi. Kelompok pinggiran tertentu bahkan mengklaim ini adalah kutukan dari Ratu Semut Kuno yang marah karena pembangunan jalan tol baru membelah sarang leluhurnya.
+
+KAHUKT, di bawah kepemimpinan Ibu Retno yang penuh semangat (terutama saat memilih jenis biskuit untuk rapat berikutnya), menanggapi dengan serangkaian solusi yang tampaknya dirancang oleh komite yang anggotanya hanya berkomunikasi melalui tebak gambar. Usulan pertama adalah menaburkan bedak bayi raksasa dari pesawat terbang, sebuah ide yang dengan cepat ditinggalkan setelah simulasi komputer menunjukkan bahwa hal itu hanya akan menciptakan lapisan kerak lengket yang lebih sulit ditembus di atas lumpur lengket yang sudah ada.
+
+Usulan berikutnya melibatkan pelatihan pasukan merpati pos khusus untuk membawa tali mini kepada orang-orang yang terjebak, yang juga dibatalkan setelah merpati percobaan pertama hanya berhasil mengantarkan tali ke patung pahlawan lokal dan kemudian terjebak di sana. Yang paling ambisius adalah "Proyek Harmoni Lengket", sebuah program nasional yang mendorong warga untuk "menerima dan berteman" dengan kelengketan melalui seminar motivasi, kelompok dukungan, dan lagu tema yang sangat ceria namun sedikit mengganggu.
+
+Sementara itu, birokrasi itu sendiri menjadi semakin lengket. Formulir pelaporan insiden kelengketan kini memerlukan tiga rangkap, tanda tangan dari dua saksi yang tidak terjebak, dan materai khusus bergambar sepatu bot yang tersenyum. Pak Juminto menghabiskan sebagian besar waktunya berdebat dengan departemen lain tentang yurisdiksi pelaporan ("Apakah trotoar lengket di depan kantor pos masuk wilayah DPKKM atau Departemen Pekerjaan Umum Seksi Perawatan Trotoar?") dan mencoba menguraikan peraturan baru yang tampaknya sengaja ditulis untuk membingungkan.
+
+"Prosedur Operasional Standar untuk Penanganan Fenomena Kelengketan Geologis Tak Terduga (POS-PKGTU), Bab 3, Pasal 7, ayat 4b," gumamnya sambil memijat pelipisnya, "menyatakan bahwa setiap insiden yang melibatkan hilangnya properti pribadi bernilai kurang dari Rp 50.000,- akibat kelengketan harus dilaporkan menggunakan Formulir 9-X, kecuali jika terjadi pada hari Selasa ketiga setiap bulan ganjil, dalam hal ini Formulir 9-Y revisi kedua yang harus digunakan, itupun jika tingkat kelembaban udara di bawah 60%. Ini tidak masuk akal!"
+
+## Insiden Stapler, Keajaiban Sendok Teh, dan Formulir C-12/b
+
+Puncak absurditas pribadi bagi Pak Juminto datang pada suatu sore yang lembap dan, tentu saja, lengket. Saat sedang mencoba menjangkau map di rak paling atas (yang sedikit miring karena lantai kantor mulai menyerah pada gravitasi lengket), ia tidak sengaja menyenggol stapler kesayangannya – sebuah model Swingline klasik berwarna merah ceri yang telah menemaninya selama lima belas tahun. Dengan gerakan lambat yang menyiksa, stapler itu meluncur dari tepi meja dan mendarat dengan bunyi 'plop' yang basah di genangan kecil zat lengket berwarna kecoklatan yang entah bagaimana muncul di dekat kaki mejanya.
+
+Keputusasaan melanda Pak Juminto. Bukan karena ancaman eksistensial dari tanah yang mencoba menelan peradaban, tapi karena kehilangan alat tulis yang paling ia andalkan. Stapler itu bukan sekadar stapler; ia adalah simbol keteraturan, efisiensi, dan kenangan akan masa-masa ketika lantai kantor masih padat dan dapat diandalkan.
+
+Dengan panik, ia mencoba meraihnya. Penggaris plastik terlalu lentur. Penjepit kertas terlalu kecil. Ia bahkan mencoba menggunakan map kosong, yang langsung ikut menempel pada genangan itu.
+
+Dalam keputusasaannya, matanya tertuju pada koleksi sendok teh antiknya. Tanpa berpikir panjang, ia meraih sendok terdekat – sendok dari "Newer Jersey" dengan ukiran miniatur mercusuar di gagangnya. Dengan tangan gemetar, ia mencoba mencongkel stapler kesayangannya dari cengkeraman lengket itu.
+
+Dan sesuatu yang aneh terjadi. Saat ujung sendok perak itu menyentuh zat lengket, zat itu tampak… surut. Mengerut sesaat, seolah terkejut, sebelum kembali ke konsistensi lengketnya yang biasa, namun meninggalkan ruang kecil di sekitar stapler. Dengan satu gerakan cepat, Pak Juminto berhasil menyendok stapler itu keluar.
+
+Ia menatap sendok di tangannya, lalu ke genangan lengket yang kini tampak sedikit lebih kecil, lalu kembali ke stapler merah ceri yang kini aman di genggamannya (meskipun sedikit berlendir). Ia tidak mengerti apa yang baru saja terjadi. Apakah perak antik memiliki sifat anti-lengket? Apakah ukiran mercusuar itu memancarkan semacam frekuensi penolak kelengketan?
+
+Logika birokratisnya mengambil alih. Ia tidak perlu mengerti mengapa. Ia hanya perlu melaporkannya. Dengan hati-hati, ia membersihkan stapler dan sendoknya, lalu mengambil selembar formulir baru – Formulir C-12/b: Laporan Insiden Benda Kantor Tersedot Fenomena Alam Tak Terjelaskan (Revisi Sementara).
+
+Di kolom deskripsi kejadian, ia menulis: "Stapler (merk: Swingline, warna: merah ceri, kondisi: sedikit berlendir) secara tidak sengaja memasuki zona kelengketan lokal (estimasi diameter: 15 cm, konsistensi: mirip selai kacang basi). Upaya penyelamatan menggunakan sendok teh antik (asal: Newer Jersey, bahan: diduga perak) secara tak terduga berhasil. Efek anomali teramati pada interaksi antara sendok dan substansi lengket. Merekomendasikan penelitian lebih lanjut jika anggaran memungkinkan dan tidak bentrok dengan jadwal audit internal." Ia lalu meletakkan sendok itu di atas tumpukan kertas sebagai pemberat sementara, merasa sedikit lebih tenang karena setidaknya prosedur telah diikuti.
+
+## Akhir Dunia yang Lengket, Canggung, dan Belum Selesai Diarsipkan
+
+Waktu berlalu, atau lebih tepatnya, merayap dengan kecepatan glasier yang terjebak macet. Kelengketan itu ada di mana-mana sekarang. Bukan lagi genangan sporadis, tapi lautan dangkal yang menyelimuti jalanan, taman, bahkan lantai dasar gedung-gedung tinggi. Namun, ini bukanlah akhir dunia yang dramatis seperti yang digambarkan film-film bencana. Tidak ada api, tidak ada banjir bandang, tidak ada monster raksasa (kecuali mungkin metafora untuk birokrasi itu sendiri).
+
+Orang-orang hanya… terjebak. Sebagian besar hanya sebatas pergelangan kaki atau lutut. Mereka tidak tenggelam, hanya tidak bisa bergerak dengan bebas. Kehidupan melambat menjadi semacam tableau vivant yang sangat canggung dan sedikit bau.
+
+Ibu Retno Kusumaningtyas, Ketua KAHUKT, ditemukan terjebak sepinggang di ruang rapat utama saat sedang mencoba merapikan lipatan kerah seragam barunya di depan cermin besar. Ironisnya, cermin itu tetap bersih dan tidak lengket, memantulkan ekspresi kebingungan abadinya.
+
+Pak Juminto sendiri terjebak di kursi kantornya. Lantai di sekelilingnya telah menjadi rawa arsip dan kelengketan setinggi mata kaki. Namun, ia tidak terlalu panik. Dengan stapler kesayangannya kini aman dan sendok Newer Jersey di sisinya (ternyata sangat berguna untuk mengaduk kopi instan dan sesekali menahan formulir agar tidak melayang), ia merasa masih memiliki kendali atas dunianya yang semakin menyusut. Ia sedang sibuk mencoba mengarsipkan Formulir C-12/b terakhirnya, bertanya-tanya apakah ia harus membuat sub-kategori baru untuk "Intervensi Alat Makan Antik dalam Fenomena Geologis".
+
+Di jalanan di luar jendela kantornya yang kini permanen tertutup lapisan lengket transparan, pemandangannya surealis. Orang-orang berdiri atau duduk di tempat mereka terjebak, beberapa mencoba membaca buku (yang halamannya seringkali menempel), yang lain mengobrol canggung dengan tetangga lengket mereka.
+
+"Cuacanya cerah hari ini, ya, Pak Budi?" kata seorang wanita yang terjebak di samping halte bus kepada pria di sebelahnya yang memegang tas belanjaan yang isinya mulai menyatu dengan aspal.
+
+"Lumayan, Bu Siti," jawab Pak Budi, berusaha mengabaikan fakta bahwa kakinya terasa seperti dicelupkan ke dalam lem super raksasa. "Semoga nanti malam tidak hujan. Bisa makin becek."
+
+Dunia tidak berakhir dengan ledakan, tapi dengan bunyi 'plop' kolektif yang diikuti oleh desahan panjang ketidaknyamanan. Dan di suatu tempat di kantor arsip yang remang-remang, seorang pria paruh baya bernama Juminto dengan hati-hati menempelkan label baru pada sebuah map, merasa sedikit puas karena, meskipun peradaban mungkin sedang terhenti dalam keadaan lengket permanen, setidaknya sistem pengarsipannya masih, yah, agak berfungsi. Mungkin ia akan memerlukan formulir baru untuk akhir dunia itu sendiri. Formulir Z-99, mungkin?
+
+---
+
+**Illustration:** "An absurdly bureaucratic man, Pak Juminto, stuck waist-deep in sticky, peanut-butter-like quicksand that fills his cluttered archive office. He's frantically but meticulously trying to rescue his beloved red stapler using an antique silver teaspoon with a tiny lighthouse engraving. Outside the grimy, sticky window, a surreal city street scene shows other people awkwardly stuck in various poses in the pervasive goo, some attempting mundane activities like reading a newspaper whose pages are stuck together. The overall atmosphere is one of bizarre mundanity amidst a slow, sticky apocalypse. Style: quirky, detailed cartoon reminiscent of Terry Gilliam's animations."

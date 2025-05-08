@@ -1,0 +1,99 @@
+# Hari Ketika Alfabet Mengambil Alih Kota
+
+## Pagi yang Ganjil di Komplek Melati Asri
+
+Pagi itu dimulai seperti pagi-pagi lainnya di Komplek Melati Asri III, sebuah gugusan rumah identik yang dihuni oleh orang-orang dengan kebiasaan yang sama identiknya. Matahari, yang tampaknya juga mengikuti jadwal ketat, mengintip dari balik Gunung Salak-Salakan (sebuah bukit yang dinamai demikian karena bentuknya yang tidak mirip Gunung Salak sama sekali, sebuah keputusan panitia penamaan lokal yang hingga kini masih menjadi bahan perdebatan sengit di rapat RT). Di rumah nomor 17, Gondo Pangaribuan, seorang pria yang hidupnya diatur oleh algoritma keteraturan yang ia ciptakan sendiri, sedang melakukan ritual paginya: menyeduh kopi dengan presisi 94 derajat Celcius sambil mendengarkan siaran berita radio lokal yang selalu melaporkan cuaca kemarin dengan akurasi yang mencengangkan.
+
+Semua tampak normal, dalam definisi normal menurut Gondo yang melibatkan penghitungan jumlah butir gula yang masuk ke cangkirnya (tiga setengah, jangan lebih, jangan kurang). Lalu, terjadilah. Tepat ketika penyiar radio dengan suara bariton yang terdengar seperti kerikil digerus mengumumkan bahwa "kemarin cerah berawan dengan kemungkinan gerimis lokal yang tidak jadi", Gondo merasakan sensasi aneh. Bukan sensasi ingin buang air besar yang terjadwal pukul 07:15, melainkan sensasi... mengeras.
+
+Ia melirik ke bawah. Kakinya tak lagi berdaging dan berkaus kaki motif argyle favoritnya. Kakinya kini... kayu. Berbentuk persegi. Dengan sebuah huruf tercetak jelas di permukaannya. Huruf 'G'. Tentu saja 'G', pikirnya sekilas, sebelum panik mulai merayapi sisa kesadarannya yang belum mengeras. Kopi di tangannya tumpah, bukan sebagai cairan coklat panas, tapi sebagai serangkaian balok kecil bertuliskan K-O-P-I. Cangkirnya sendiri kini adalah balok 'C' yang besar dan agak sombong.
+
+Gondo, atau apa pun sisa Gondo yang kini berwujud balok kayu maple halus, mencoba berteriak. Tapi yang keluar hanyalah bunyi "klak" yang tumpul saat ia membentur lantai keramik yang, syukurlah, masih berupa keramik. Kepanikan total melanda apa yang tersisa dari sistem saraf Gondo. Ia mencoba bergerak, berguling. Susah payah ia berhasil miring, memperlihatkan angka kecil di sudut kanan bawahnya: 2. Hanya dua poin? Seluruh hidupnya yang penuh keteraturan, dedikasi pada efisiensi, dan kebencian pada kaos kaki belang-belang hanya bernilai dua poin? Ini penghinaan.
+
+Ia mendengar suara "klak-klak-klak" lain dari luar jendela. Penasaran mengalahkan kepanikan sesaat. Dengan upaya herculean (sekuat balok kayu G bernilai 2 poin), ia berhasil berguling ke dekat jendela dan mengintip melalui celah gorden (yang kini menjadi serangkaian balok tipis bertuliskan G-O-R-D-E-N).
+
+Pemandangan di luar sungguh... leksikal. Tetangganya, Bu Retno yang terkenal hobi menggunjing sambil menyiram bunga, kini adalah tumpukan balok kayu membentuk siluet seorang wanita gemuk, dengan balok 'R' besar di tempat kepalanya berada. Kucingnya yang penyendiri, Si Belang, kini adalah komposisi K-U-C-I-N-G yang elegan, tergeletak malas di bawah pohon mangga (P-O-H-O-N M-A-N-G-G-A). Bahkan sepeda Pak Joko, sang ketua RT yang selalu membanggakan sepeda barunya, kini terbujur kaku sebagai S-E-P-E-D-A, minus beberapa huruf karena suku cadangnya memang sering hilang.
+
+Seluruh Komplek Melati Asri III, sejauh mata Gondo (atau sisi depan balok 'G'-nya) memandang, telah berubah menjadi hamparan raksasa permainan Scrabble. Orang-orang, hewan, benda-benda... semuanya kini adalah balok-balok huruf kayu, masing-masing dengan nilai poinnya sendiri. Ini bukan lagi pagi yang biasa. Ini adalah pagi Alfabetikal Absurditas Maksimal. Gondo hanya bisa terdiam (atau lebih tepatnya, berbaring diam), merenungkan nilai poinnya yang menyedihkan dan bertanya-tanya apakah ada bonus poin jika berhasil membentuk kata "TOLONG" di atas keset selamat datang (K-E-S-E-T).
+
+Di tengah kekacauan visual itu, sebuah detail kecil menarik perhatian Gondo. Seekor burung Kutilang Emas, spesies langka yang dikenal gemar mengumpulkan benda-benda mengkilap dan aneh, hinggap di atap rumah Pak Joko. Burung itu tampak normal, tidak berubah menjadi B-U-R-U-N-G. Ia mematuk-matuk genteng (G-E-N-T-E-N-G) dengan santai, lalu terbang pergi membawa sesuatu yang kecil dan berkilau di paruhnya. Gondo tidak bisa melihat jelas apa itu, terlalu sibuk dengan transformasinya sendiri. Detail itu terlupakan seketika, tenggelam dalam absurditas yang lebih besar.
+
+## Birokrasi Leksikal dan Kepanikan Vokal
+
+Berita tentang "Fenomena Transformasi Alfabetikal Spontan" (nama resmi yang diberikan oleh lembaga pemerintah yang baru dibentuk tiga jam setelah kejadian, "Komite Penanggulangan Krisis Leksikografi Nasional" atau KPKLN) menyebar lebih cepat dari gosip Bu Retno di hari normal. Kepanikan melanda, tapi dalam bentuk yang sangat aneh. Orang-orang (balok-balok huruf) tidak bisa berteriak atau berlari. Mereka hanya bisa... tersusun.
+
+Upaya komunikasi pertama adalah bencana. Beberapa kelompok balok mencoba membentuk kata-kata di jalanan. "B-A-N-T-U" muncul di depan kantor kelurahan, tapi segera diblokir oleh sekumpulan balok E-G-O-I-S yang bersikeras membentuk nama mereka sendiri. Argumen terjadi dalam bentuk benturan kayu yang sengit dan pergeseran posisi yang penuh dendam.
+
+KPKLN, dipimpin oleh Direktur Jenderal Aksara dan Semiotika, Profesor Alif Bahtiar (seorang pria yang sebelum transformasi sudah terlihat seperti balok kaku dengan kacamata tebal), segera mengeluarkan serangkaian peraturan. Peraturan nomor 1: Dilarang membentuk kata-kata yang tidak senonoh atau bersifat menghasut. Peraturan nomor 2: Setiap "individu huruf" wajib mendaftarkan diri ke posko KPKLN terdekat untuk pendataan nilai poin dan potensi pembentukan kata. Peraturan nomor 3: Penggunaan "Blank Tile" (orang-orang yang berubah menjadi balok kosong tanpa huruf) diatur secara ketat dan memerlukan izin khusus, karena dianggap memiliki potensi subversif yang tidak terbatas.
+
+Profesor Alif, yang untungnya berubah menjadi balok 'A' yang sangat besar dan mengkilap (nilai 1 poin, tapi ukurannya mengintimidasi), mencoba memberikan konferensi pers. Ini melibatkan staf KPKLN (yang juga balok huruf) susah payah menyusun balok Profesor Alif di atas podium (P-O-D-I-U-M) dan kemudian menyusun kata-kata pidatonya huruf demi huruf di papan tulis raksasa di belakangnya. Prosesnya memakan waktu empat jam hanya untuk kalimat pembuka: "S-A-U-D-A-R-A S-E-B-A-N-G-S-A D-A-N S-E-T-A-N-A-H A-I-R Y-A-N-G K-I-N-I B-E-R-B-E-N-T-U-K H-U-R-U-F". Audiens (kumpulan balok huruf lainnya) sudah kehilangan kesabaran (atau mungkin hanya terguling karena bosan) di pertengahan kata "S-E-B-A-N-G-S-A".
+
+Narator cerita ini, yang kebetulan adalah balok 'N' yang agak pesimis dan cenderung melebih-lebihkan nilai poinnya sendiri (padahal cuma 1), menyaksikan ini semua dengan campuran geli dan putus asa. Tampak jelas bagi sang narator bahwa KPKLN lebih sibuk dengan prosedur daripada solusi. Mereka membentuk sub-komite untuk "Analisis Frekuensi Vokal vs Konsonan", "Dampak Psikologis Menjadi Huruf Jarang", dan "Potensi Ekonomi Ekspor Balok Huruf Berlebih". Ada desas-desus tentang rencana membangun "Zona Triple Word Score" di lapangan kota sebagai pusat rekreasi baru. Prioritas mereka tampak sedikit... miring.
+
+Sementara itu, di Komplek Melati Asri III, Gondo ('G') menemukan dirinya secara tak terduga menjadi pusat perhatian. Sebagai salah satu dari sedikit konsonan bernilai lumayan (2 poin!) di area itu, ia terus-menerus didekati oleh balok-balok vokal ('A', 'I', 'U', 'E', 'O') yang putus asa ingin membentuk kata. Sebuah balok 'A' yang panik terus membentur-benturkan diri padanya, mencoba membentuk "GA", mungkin "GALAU" atau "GANGGU". Gondo hanya bisa berharap ia punya tangan untuk menutup telinga, atau setidaknya sisi kayu yang lebih tebal.
+
+Konflik mulai muncul. Perebutan posisi strategis di "papan permainan" kota terjadi. Balok-balok bernilai tinggi seperti 'J' (8 poin), 'X' (8 poin), 'Z' (10 poin), dan yang paling dicari, 'Q' (10 poin, dan butuh 'U' untuk berfungsi!), menjadi target penculikan atau penguasaan oleh "geng huruf" yang mulai terbentuk. Sebuah balok 'Q' yang malang ditemukan terjepit di antara dua balok 'T' di gang sempit, tidak bisa bergerak tanpa 'U' pendampingnya. Nasibnya tidak jelas, tapi rumor mengatakan ia dipaksa membentuk kata "QIQIQIQI" secara berulang-ulang sebagai bentuk penyiksaan psikologis.
+
+Di tengah kekacauan ini, Inspektur Rengga ('R', 1 poin tapi sangat keras kepala) dari divisi "Ketertiban Leksikal" KPKLN, mencoba menginvestigasi penyebab transformasi ini. Ia mencurigai adanya sabotase linguistik atau mungkin kutukan dari guru Bahasa Indonesia yang tidak puas. Teorinya berubah setiap jam. Satu saat ia mencurigai pabrik tahu lokal (T-A-H-U), di saat lain ia menyalahkan siaran radio pagi Gondo. Fokusnya sering teralih oleh hal-hal sepele, seperti mengapa ada begitu banyak huruf 'N' yang berkeliaran tanpa tujuan jelas.
+
+## Obsesi Poin dan Misteri Lantai Mengkilap
+
+Kehidupan sebagai balok huruf ternyata melahirkan sistem sosial baru yang aneh. Status tidak lagi diukur dari kekayaan atau jabatan, melainkan dari nilai poin. Balok 'Z' (10 poin) dipandang dengan campuran iri dan curiga. Balok 'A' (1 poin) dianggap umum dan mudah tergantikan, meskipun jumlahnya paling banyak. Muncul pasar gelap untuk "peningkatan poin", biasanya melibatkan upaya ilegal mengikis huruf asli dan menggambarnya dengan huruf lain (praktik yang sangat tidak disukai KPKLN dan dihukum dengan "pengamplasan paksa").
+
+Gondo ('G') menemukan dirinya dalam dilema. Di satu sisi, ia merindukan keteraturan hidup lamanya. Di sisi lain, menjadi bagian dari permainan raksasa ini memiliki daya tarik tersendiri. Ia mulai menghabiskan waktunya mengamati pola pergerakan balok lain, menghitung potensi skor kata-kata yang bisa terbentuk di sekitarnya. Ia bahkan mulai merasa sedikit bangga dengan nilai 2 poinnya ketika melihat begitu banyak balok 'L', 'S', 'T', 'R', 'N' yang hanya bernilai satu.
+
+Suatu hari, saat sedang merenungkan kemungkinan membentuk "GIGI" dengan dua balok 'I' yang tampak kesepian di seberang jalan, ia memperhatikan sesuatu yang aneh di lantai teras rumahnya sendiri. Lantai keramik itu berkilau tidak wajar, jauh lebih mengkilap dari biasanya. Ia ingat, kemarin pagi, sebelum transformasi, ia baru saja mencoba produk pembersih lantai baru merek "Kilap Maksimal Plus Alfabet Booster" yang dibelinya karena diskon dan kemasannya yang mencolok. Di kemasan itu ada gambar huruf-huruf alfabet yang menari-nari dengan gembira. Saat itu ia menganggapnya sekadar gimik pemasaran murahan. Sekarang? Ia tidak begitu yakin.
+
+Narator ('N'), yang kebetulan terguling di dekat Gondo saat itu, ikut memperhatikan lantai mengkilap itu. "Aneh," pikir sang narator dalam diam kayu-nya. "Kilapnya seperti... melapisi segalanya. Mungkin ini hanya imajinasiku sebagai balok 'N' yang cenderung melodramatis." Sang narator kemudian tergoda untuk mencoba membentuk kata "NESU" (marah) dengan sebuah balok 'E' dan 'S' di dekatnya, melupakan lantai itu sejenak.
+
+Sementara itu, Inspektur Rengga ('R') mendapatkan petunjuk baru. Salah satu saksi mata (sebuah balok 'M' yang mengaku melihat segalanya dari balik pot bunga) melaporkan melihat "cahaya aneh" tepat sebelum transformasi, berasal dari arah pabrik pembersih lantai di pinggir kota. Pabrik "Kilap Jaya Abadi", produsen "Kilap Maksimal Plus Alfabet Booster". Rengga segera memerintahkan penyelidikan ke pabrik tersebut, mengabaikan laporan lain tentang burung Kutilang Emas yang mencuri tutup botol mengkilap dari tempat sampah di seluruh kota. "Burung itu pengalih perhatian!" geram Rengga (atau setidaknya, begitulah interpretasi getaran kayunya).
+
+Di pabrik "Kilap Jaya Abadi", tim KPKLN menemukan situasi yang lebih aneh lagi. Para pekerja dan mesin-mesin pabrik juga telah berubah menjadi balok huruf. Tangki-tangki besar berisi cairan pembersih lantai kini adalah komposisi huruf raksasa seperti T-A-N-G-K-I C-A-I-R-A-N K-I-L-A-P. Yang lebih membingungkan, formula "Alfabet Booster" yang seharusnya rahasia, ditemukan tercetak jelas di dinding dalam bentuk persamaan kimia yang melibatkan simbol-simbol aneh menyerupai huruf rune kuno dicampur dengan diagram struktur molekul pemutih. Salah satu simbol itu, yang berulang kali muncul, tampak samar-samar seperti... burung Kutilang Emas.
+
+Inspektur Rengga ('R') pusing. Ini tidak masuk akal. Sabotase? Eksperimen gagal? Atau hanya departemen pemasaran yang terlalu bersemangat? Ia memerintahkan penyitaan semua sisa produk "Kilap Maksimal Plus Alfabet Booster", sebuah tugas yang rumit karena produk itu sendiri kini adalah balok-balok kecil bertuliskan K-I-L-A-P.
+
+## Burung Kolektor dan Solusi Sederhana
+
+Kembali di Komplek Melati Asri III, Gondo ('G') semakin yakin bahwa pembersih lantai itu adalah kuncinya. Ia ingat betul sensasi mengeras dimulai dari kakinya yang menyentuh lantai yang baru dipel. Bagaimana jika... bagaimana jika efeknya bisa dibalik? Tapi bagaimana caranya?
+
+Ia mencoba berkomunikasi dengan balok lain. Dengan susah payah, bersama beberapa balok 'A', 'L', 'N', 'T', 'I', ia berhasil membentuk kata "L-A-N-T-A-I". Responnya beragam. Beberapa balok hanya menabraknya, menganggapnya ajakan bermain. Bu Retno ('R') berhasil membentuk "R-E-S-E-H" di dekatnya. Pak Joko ('J') dan sepedanya (S-E-P-E-D-A) tetap diam membisu.
+
+Lalu, Gondo teringat burung Kutilang Emas itu. Burung yang tidak terpengaruh. Burung yang mengambil sesuatu yang berkilau. Apa yang diambilnya? Mungkinkah ada hubungannya?
+
+Narator ('N'), setelah gagal membentuk "NESU" karena balok 'U' -nya menghilang (mungkin diculik geng huruf atau hanya terguling ke selokan), mulai merangkai potongan informasi yang tersebar. Transformasi terjadi serentak. Pembersih lantai "Alfabet Booster" baru saja diluncurkan. Burung Kutilang Emas kebal dan suka benda berkilau. Inspektur Rengga fokus pada pabrik. Semuanya terasa... terhubung, tapi secara acak dan membingungkan. Khas sekali kehidupan, pikir sang narator.
+
+Tiba-tiba, sebuah ide gila (atau mungkin satu-satunya ide logis dalam situasi gila ini) muncul di benak Gondo. Bagaimana jika solusinya bukan membentuk kata-kata kompleks atau mencari formula kimia aneh? Bagaimana jika solusinya adalah... membersihkan? Menghilangkan lapisan pembersih lantai itu?
+
+Tapi bagaimana caranya? Mereka adalah balok kayu. Mereka tidak punya tangan, lap, atau air.
+
+Saat itulah, burung Kutilang Emas itu kembali. Ia terbang rendah di atas komplek, kali ini membawa sesuatu yang lain di paruhnya: sebuah tutup botol air mineral yang masih ada sedikit air di dalamnya. Ia menjatuhkan tutup botol itu tepat di depan Gondo, mungkin karena tertarik pada kilauan samar dari permukaan kayu 'G' Gondo. Air di dalamnya tumpah sedikit ke lantai yang mengkilap.
+
+Dan keajaiban (atau mungkin hanya reaksi kimia sederhana) terjadi. Di area kecil tempat air tumpah, kilauan aneh dari pembersih lantai itu tampak... memudar. Dan di titik itu, sebagian kecil dari balok 'G' Gondo terasa... sedikit lebih lunak? Sensasi kayu yang keras sedikit berkurang.
+
+Gondo ('G') dan narator ('N') saling pandang (sejauh dua balok kayu bisa saling pandang). Inikah jawabannya? Air? Sesuatu yang begitu sederhana?
+
+Kabar menyebar (melalui serangkaian benturan "klak-klak" yang membentuk kode Morse darurat yang baru diciptakan oleh sekelompok balok 'M' yang bosan). Air bisa menetralkan efek pembersih lantai "Alfabet Booster"! Kepanikan leksikal berubah menjadi harapan hidrasi.
+
+Tapi masalah baru muncul: bagaimana cara mendapatkan air dalam jumlah besar dan menyebarkannya ketika semua orang adalah balok kayu?
+
+Jawabannya datang dari sumber yang tak terduga: Pak Joko ('J') dan sepedanya (S-E-P-E-D-A). Ternyata, salah satu bagian sepeda yang tidak hilang adalah pompa ban (P-O-M-P-A). Dan di dekatnya, ada selang air taman (S-E-L-A-N-G) yang entah bagaimana masih terhubung ke keran (K-E-R-A-N). Dengan kerja sama luar biasa yang melibatkan puluhan balok mendorong dan mengarahkan, mereka berhasil mengaktifkan keran dan menggunakan pompa sepeda (yang dimodifikasi secara darurat oleh beberapa balok 'T' yang dulunya insinyur) untuk menyemprotkan air ke seluruh komplek.
+
+Prosesnya lambat, kacau, dan melibatkan banyak balok yang terpeleset di lantai basah. Tapi perlahan, pasti, lapisan "Kilap Maksimal Plus Alfabet Booster" mulai larut. Dan bersamaan dengan itu, sensasi kayu yang keras mulai menghilang.
+
+## Kembali Normal? Semacam
+
+Gondo merasakan kakinya kembali. Lembut, berdaging, dan masih mengenakan kaus kaki argyle-nya. Ia bisa menggerakkan jari-jarinya. Ia bisa berdiri! Ia melihat sekeliling. Bu Retno kembali menjadi Bu Retno, tampak bingung dengan selang air di tangannya. Pak Joko menatap sepedanya yang kini utuh dengan penuh haru. Kucing Si Belang menggeliat, tampak kesal karena tidurnya terganggu.
+
+Komplek Melati Asri III kembali normal. Atau hampir normal.
+
+Berita tentang "Solusi Air Biasa" menyebar ke seluruh negeri. Ternyata, penyebab transformasi massal itu adalah kombinasi formula pembersih lantai yang terlalu ambisius (mengandung partikel nano-linguistik yang tidak stabil) dan peluncuran produk serentak yang didorong oleh kampanye pemasaran viral menggunakan frekuensi radio subliminal (yang menjelaskan mengapa siaran radio pagi Gondo terasa begitu... berpengaruh). Burung Kutilang Emas? Ia hanya seekor burung yang kebetulan kebal terhadap partikel nano tersebut (mungkin karena diet biji-bijian organiknya) dan suka mengumpulkan tutup botol mengkilap yang kebetulan beberapa di antaranya adalah tutup botol "Kilap Maksimal". Ia bukan kunci rahasia, hanya kebetulan yang membingungkan.
+
+Inspektur Rengga ('R') merasa lega sekaligus malu. Solusinya ada di depan mata, tersembunyi di balik kerumitan birokrasi dan teori konspirasi linguistiknya sendiri. Pabrik "Kilap Jaya Abadi" ditutup, Profesor Alif Bahtiar kembali menjadi manusia (meskipun masih terlihat kaku) dan segera membentuk komite baru: "Komite Evaluasi Pasca-Krisis Leksikografi dan Standarisasi Cairan Pembersih".
+
+Kehidupan kembali normal. Tapi ada yang berubah. Orang-orang jadi lebih menghargai kemampuan berbicara dan bergerak. Mereka juga jadi sedikit lebih curiga terhadap produk pembersih lantai dan burung Kutilang Emas. Pasar gelap huruf menghilang, tapi muncul tren baru: mengoleksi balok Scrabble asli sebagai kenang-kenangan "Hari Ketika Alfabet Mengambil Alih".
+
+Gondo Pangaribuan kembali ke rutinitasnya, menyeduh kopi 94 derajat Celcius. Tapi ia tak lagi menghitung butir gulanya. Ia hanya menuangkannya. Dan sesekali, ia melirik ke lantai terasnya, memastikan tidak ada kilauan yang mencurigakan. Ia juga menemukan dirinya sesekali menghitung nilai poin kata-kata di koran pagi. Kebiasaan lama sulit hilang, terutama jika kebiasaan itu melibatkan nilai poin tersembunyi. Dunia mungkin telah kembali normal, tapi sedikit sentuhan absurditas leksikal tampaknya akan selalu membekas. Sang narator ('N'), kini kembali menjadi manusia biasa (yang masih agak pesimis), hanya bisa mengangkat bahu. Setidaknya, ceritanya lumayan menarik. Mungkin bernilai 7 atau 8 poin jika diletakkan di kotak bonus.
+
+---
+
+**Illustration:** "An absurd, slightly chaotic scene in a suburban neighborhood. People and objects are transformed into wooden Scrabble tiles. A large tile 'G' (representing Gondo) is lying on its side near a window, looking out. Outside, a tile-woman ('R') is watering tile-flowers ('B-U-N-G-A'). A tile-cat ('K-U-C-I-N-G') lounges under a tile-tree ('P-O-H-O-N'). In the foreground, spilled coffee has become small 'K-O-P-I' tiles next to a larger 'C' tile (cup). The overall style is whimsical, colorful, and slightly unsettling, capturing the mundane suddenly turned into a bizarre board game reality. A single, normal-looking Golden Bulbul bird is perched on a tile-roof ('A-T-A-P') in the background, holding a shiny bottle cap."

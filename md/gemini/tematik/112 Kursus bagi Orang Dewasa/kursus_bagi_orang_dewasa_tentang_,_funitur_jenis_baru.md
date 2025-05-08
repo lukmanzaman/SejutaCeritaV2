@@ -1,0 +1,47 @@
+# Tentang Dudukan yang Terlalu Peka
+
+## Institut dan Instruktur yang Meragukan
+
+Di sudut kota Jakarta yang lebih terkenal karena genangan airnya daripada inovasi desainnya, terselip sebuah bangunan yang mungkin pernah menjadi toko kelontong atau kantor pegadaian, namun kini menyandang plakat mengkilap (yang sedikit miring) bertuliskan: "Institut Pengembangan Estetika Interior Interaktif Prof. Alistair Bumblewood – Cabang Nusantara". Jangan tertipu oleh namanya yang bombastis; bagian dalamnya lebih mirip gudang yang baru saja disapu seadanya, dengan aroma campuran antara serbuk gergaji, teh melati basi, dan sedikit keputusasaan.
+
+Institut ini menawarkan satu kursus andalan: "Merakit Furnitur Simbiotik Emosional: Menjembatani Ruang Hati dan Ruang Tamu Anda". Kursus ini, menurut brosur digitalnya yang penuh glitch grafis, menjanjikan kemampuan untuk menciptakan perabotan yang tidak hanya mengisi ruang, tetapi juga merasakan dan merespons suasana hati pemiliknya. Sebuah konsep yang, bagi sebagian orang, terdengar revolusioner, sementara bagi yang lain, terdengar seperti resep pasti untuk pertengkaran hebat dengan meja kopi Anda.
+
+Instrukturnya adalah sang Profesor Alistair Bumblewood sendiri, seorang pria paruh baya dengan rambut yang tampak selalu terkejut dan kacamata yang sering bertengger di ujung hidungnya seolah hendak melarikan diri. Asal-usulnya adalah misteri; beberapa rumor mengatakan dia mantan penata panggung opera yang dipecat karena insiden properti yang melibatkan tiga puluh angsa mekanik dan satu set sofa beludru, sementara yang lain bersikeras dia adalah penjual ensiklopedia keliling yang terlalu banyak membaca bagian 'F' (Furnitur, Filsafat, Fiksi Ilmiah). Yang pasti, Profesor Bumblewood berbicara dengan aksen Inggris yang kadang muncul kadang hilang, terutama saat menjelaskan konsep serumit "resonansi frekuensi afektif pada serat mahoni tropis".
+
+## Peserta dan Peralatan yang Tidak Biasa
+
+Peserta kursus kali ini adalah kumpulan individu yang heterogen, dipersatukan oleh rasa ingin tahu atau, lebih mungkin, oleh diskon "daftar awal" yang sangat menggoda. Ada Pak Bambang Sukamaju, pensiunan auditor negara yang meyakini furnitur emosional adalah gelombang investasi berikutnya setelah batu akik dan tanaman hias. Lalu Cecilia Anggraini, seorang lifestyle guru di media sosial yang berharap bisa membuat konten viral berjudul "Unboxing Kursi yang Bisa Nangis Bareng Kamu #EmotionalFurniture #Deep". Dan Raditya "Adi" Wirawan, seorang insinyur perangkat lunak yang terjebak di sini karena algoritma iklan salah mengira pencariannya tentang "kursi ergonomis" sebagai minat pada "kursi empatik". Adi menghabiskan sebagian besar waktunya mencoba menerapkan logika Boolean pada instruksi Profesor Bumblewood, sebuah usaha yang sia-sia seperti mencoba menjelaskan konsep privasi pada kucing.
+
+Proses pembelajaran dimulai dengan pengenalan alat. Bukan palu, paku, atau gergaji biasa. Oh, tidak. Profesor Bumblewood memperkenalkan "Palu Resonansi Sonik" (yang terlihat seperti pengering rambut yang dimodifikasi), "Pengukur Aura Kayu Model Delta" (sebuah kompas tua dengan jarum yang berputar tak menentu), dan yang paling penting, "Katalisator Empati Cair" (sebuah botol berisi cairan berwarna ungu keruh yang berbau samar seperti lavender dan kaus kaki basah).
+
+"Ingat," kata Profesor Bumblewood, sambil mengetuk-ngetukkan Pengukur Aura pada sepotong kayu jati, "Furnitur ini bukan sekadar benda mati! Ia adalah perpanjangan dari jiwa Anda! Anda harus menuangkan esensi Anda ke dalamnya!" Dia kemudian mendemonstrasikan cara "berkomunikasi" dengan kayu menggunakan serangkaian gumaman rendah dan gerakan tangan yang menyerupai orang mencoba mengusir lalat tak terlihat. Pak Bambang mencatat dengan tekun, sementara Cecilia merekamnya untuk story Instagram dengan filter kelinci. Adi hanya mendesah pelan.
+
+## Proses Penciptaan yang Penuh Perasaan (dan Kebingungan)
+
+Minggu-minggu berikutnya dipenuhi dengan serbuk gergaji, instruksi yang membingungkan, dan momen-momen absurditas murni. Para peserta diajari teknik "Pengamplasan Sadar" (mengamplas sambil memikirkan kenangan masa kecil), "Pengecatan Intuitif" (memilih warna berdasarkan mimpi semalam), dan yang paling menantang, "Ritual Penyelarasan Emosional" yang melibatkan menempelkan dahi ke furnitur setengah jadi sambil menyenandungkan lagu pop favorit.
+
+Profesor Bumblewood sering mengeluh tentang "interferensi simpatetik" atau "ketidakstabilan medan bio-furnitur", terutama ketika salah satu peserta menunjukkan emosi yang terlalu kuat. Suatu kali, ketika Pak Bambang frustrasi karena kakinya terpeleset lem, kursi yang sedang dirakitnya tiba-tiba mengeluarkan suara decitan melengking yang aneh. "Ah, lihat!" seru Profesor Bumblewood. "Kayunya merasakan frustrasi Anda! Luar biasa! Sedikit terlalu banyak resonansi negatif, mungkin, tapi tetap saja sebuah kemajuan!" Dia kemudian menyemprotkan Katalisator Empati Cair ke kursi itu, yang membuatnya berhenti berdecit tapi mulai mengeluarkan bau kaus kaki basah yang lebih kuat.
+
+Adi, yang mencoba merakit sebuah lemari buku, mendapati bahwa setiap kali dia merasa bingung (yang terjadi hampir setiap saat), salah satu rak lemari akan miring sedikit ke kiri. Dia mencoba mengakalinya dengan memikirkan hal-hal yang sangat logis dan membosankan saat merakit, tetapi ini hanya membuat lemari itu tampak... kaku dan canggung secara emosional.
+
+## Hari Penghakiman Furnitur
+
+Akhirnya, tibalah hari presentasi akhir. Ruangan institut dipenuhi antisipasi (dan bau Katalisator Empati Cair). Pak Bambang dengan bangga mempersembahkan "Kursi Perenungan", sebuah kursi goyang yang tampak normal, jika sedikit miring. Cecilia memamerkan "Meja Kopi Koneksi", meja bundar rendah dengan permukaan yang berkilauan aneh. Adi, dengan enggan, menunjukkan "Lemari Buku Logika Terapan", yang entah bagaimana berhasil terlihat lebih cemas daripada pemiliknya.
+
+Profesor Bumblewood menggosok-gosokkan tangannya. "Saatnya uji coba! Biarkan furnitur merasakan energi Anda!"
+
+Pak Bambang duduk di Kursi Perenungan, mencoba memikirkan masa pensiun yang damai. Namun, kursi itu tiba-tiba mulai bergoyang liar, lalu entah dari mana, duri-duri kecil dari kayu muncul di seluruh permukaannya. "Astaga!" pekik Pak Bambang, melompat berdiri. "Dia pikir saya landak?"
+
+Cecilia mendekati Meja Kopi Koneksi, mencoba memancarkan aura zen dan ketenangan untuk kontennya. Permukaan meja mulai beriak, lalu perlahan-lahan meleleh seperti keju panas, meneteskan cairan ungu keruh ke lantai. "Kontenku!" ratap Cecilia.
+
+Adi, dengan gugup, membuka pintu Lemari Buku Logika Terapan. Seketika, lemari itu mulai bergetar hebat, rak-raknya berdentang seperti simbal, dan mengeluarkan suara dengungan keras yang diselingi kedipan lampu LED internal yang dipasang Adi (karena dia tidak tahan dengan instruksi yang tidak logis). Lemari itu pada dasarnya sedang berdisko.
+
+Di tengah kekacauan itu, Profesor Bumblewood tampak pucat pasi. Dia mencengkeram kepalanya. "Terlalu banyak... terlalu banyak emosi! Resonansinya... tak tertahankan!" Dia mulai bergumam tentang "sensitivitas serat mahoni" dan "efek samping Katalisator". Ternyata, "resonansi simpatetik" yang sering dia keluhkan bukanlah kemampuan furnitur merasakan emosi, melainkan semacam alergi metafisik Profesor Bumblewood sendiri terhadap luapan perasaan manusia yang terlalu kentara. Alat-alat aneh dan Katalisator Empati itu secara tidak sengaja telah menyalurkan ketidaknyamanan pribadinya terhadap emosi ke dalam furnitur. Kursi itu berduri bukan karena Pak Bambang kesal, tapi karena Profesor Bumblewood tidak nyaman dengan gagasan orang yang kesal. Meja itu meleleh bukan karena Cecilia zen, tapi karena Profesor tidak tahan dengan ketenangan yang dipaksakan. Dan lemari itu berdisko... yah, mungkin karena kebingungan Adi begitu kuat hingga membuat Profesor pusing.
+
+Sebelum ada yang sempat bertanya lebih lanjut, Profesor Alistair Bumblewood mengeluarkan suara melengking mirip peluit kapal, matanya berputar, dan dia ambruk di lantai, pingsan di tengah mahakarya para muridnya yang disfungsional.
+
+Para peserta kursus saling pandang, lalu memandang furnitur mereka yang kini tampak lebih seperti instalasi seni surealis yang berbahaya daripada perabotan rumah tangga. Pak Bambang menghela napas, mungkin menyadari investasi furnitur emosionalnya tidak akan booming. Cecilia mulai memotret meja lelehnya, mungkin berpikir ini bisa jadi tren #EpicFail baru. Adi hanya menatap lemarinya yang masih bergetar samar, bertanya-tanya apakah ada garansi untuk ini. Institut Pengembangan Estetika Interior Interaktif mungkin telah gagal menjembatani ruang hati dan ruang tamu, tetapi setidaknya berhasil menciptakan beberapa anekdot yang sangat aneh untuk diceritakan di pesta makan malam. Jika, tentu saja, Anda bisa menemukan kursi yang tidak mencoba menusuk Anda saat Anda duduk.
+
+---
+
+**Illustration:** "A chaotic workshop scene in a slightly dilapidated room. In the center, a middle-aged man in a tweed jacket (Professor Bumblewood) has fainted dramatically on the floor. Around him, three adults react in confusion: one man jumps away from a rocking chair covered in small wooden spikes, a woman stares in dismay at a coffee table melting into a purple puddle, and another man watches a bookshelf vibrate wildly with disco lights flashing inside it. Tools like a modified hairdryer and a strange compass lie scattered around. The overall mood is brightly lit but utterly absurd and comical."

@@ -1,0 +1,117 @@
+# Memorandum Empat Kaki Berjenggot
+
+Kota Aerodimana bukanlah tempat yang dirancang dengan mempertimbangkan kehadiran makhluk berkaki empat yang lebih besar dari seekor pudel obesitas. Arsitekturnya yang didominasi baja mengkilap, kaca reflektif, dan trotoar yang dipoles setiap tiga jam sekali oleh robot pembersih mini bernama 'Clarence' (nama yang dipilih melalui referendum kota yang sangat sengit), lebih cocok untuk pejalan kaki yang sibuk dan mobil listrik tanpa suara daripada, katakanlah, seekor kambing. Apalagi serombongan kambing. Apalagi serombongan kambing yang tampaknya muncul begitu saja dari udara tipis, atau setidaknya dari celah-celah realitas yang biasanya hanya dihuni oleh kaus kaki yang hilang dan ambisi politisi yang terlupakan.
+
+Bronto Samosir, seorang pegawai rendahan di Departemen Koordinasi Fauna Liar Urban Temporer (DKFLUT) Kota Aerodimana – sebuah departemen yang keberadaannya saja sudah merupakan lelucon birokratis yang kejam, mengingat Aerodimana secara aktif memusnahkan semua bentuk fauna liar yang lebih besar dari kecoa sejak Pembangunan Megah Tahap II – adalah orang pertama yang secara resmi mencatat fenomena ini. Bukan karena dia paling kompeten, tapi karena mejanya kebetulan paling dekat dengan mesin faks yang, entah bagaimana, menjadi saluran komunikasi pilihan bagi warga yang panik melaporkan penampakan kambing.
+
+Laporan pertama datang dari seorang pensiunan guru origami yang histeris, mengklaim seekor kambing jantan dengan "tatapan menghakimi" telah memakan bonsai kesayangannya yang berusia 75 tahun di balkon apartemen lantai 37. Bronto, setelah berkonsultasi dengan manual prosedur setebal batu nisan, dengan sopan meminta sang pensiunan untuk mengisi Formulir LGFNDSCAH (Laporan Gangguan Fauna Non-Domestik Spesies Capra Aegagrus Hircus), Bagian A hingga Q, dengan lampiran bukti foto (minimal tiga sudut berbeda) dan pernyataan saksi mata (jika ada, dan sebaiknya bukan dari hewan peliharaan lain). Sang pensiunan hanya menjawab dengan suara mirip peluit teko mendidih sebelum sambungan terputus.
+
+Bronto menghela napas, aroma samar disinfektan industri dan keputusasaan memenuhi udara kantornya yang remang-remang. Ini baru awal. Firasatnya – firasat yang biasanya hanya aktif saat tanggal gajian semakin dekat atau saat mesin kopi kantor kehabisan biji Kolombia kualitas meragukan – mengatakan bahwa hari ini akan menjadi sangat, sangat panjang. Dan kemungkinan besar, melibatkan lebih banyak kambing daripada yang pernah ia bayangkan dalam mimpi terliarnya sekalipun (yang biasanya melibatkan dikejar oleh tumpukan formulir yang bisa bicara).
+
+## Invasi Senyap Beraroma Jerami
+
+Dalam beberapa jam, laporan membanjir. Seekor kambing betina terlihat sedang merumput dengan damai di tengah taman atap kantor pusat Perusahaan Teknologi Aero-Synapticorp, mengabaikan sepenuhnya drone pengantar paket yang berdengung di sekitarnya. Sekelompok anak kambing ditemukan sedang bermain kejar-kejaran di jalur Stasiun Kereta Bawah Tanah Jalur 7, menyebabkan penundaan massal dan kepanikan ringan di antara komuter yang lebih terbiasa dengan penundaan akibat "gangguan sinyal tak terduga" atau "daun di rel" (meskipun tidak ada pohon dalam radius 5 kilometer dari jalur tersebut). Yang paling meresahkan, seekor kambing tua dengan jenggot putih megah dilaporkan duduk di kursi Ketua Dewan Kota di ruang rapat Balai Kota, tampak tertidur selama presentasi anggaran yang membosankan. Tak ada yang berani mengusirnya, sebagian karena takut dianggap tidak sopan pada pemilih potensial (beberapa anggota dewan mulai curiga kambing-kambing ini memiliki hak pilih), sebagian lagi karena kambing itu tampak lebih kompeten daripada ketua dewan yang sebenarnya.
+
+Kantor DKFLUT berubah menjadi pusat kekacauan yang terorganisir dengan buruk. Telepon berdering tanpa henti. Mesin faks memuntahkan kertas dengan kecepatan mengkhawatirkan, menciptakan tumpukan yang mulai mengancam integritas struktural meja Bronto. Kepala Departemen, seorang pria bernama Pak Wurjanto Bekicot yang gerakannya secepat namanya dan antusiasmenya terhadap pekerjaan setara dengan antusiasme siput terhadap balapan Formula 1, hanya mondar-mandir sambil menggumamkan peraturan obskur tentang "zona eksklusi ruminansia" dan "batas toleransi emisi metana per kapita".
+
+"Bronto!" seru Pak Bekicot, suaranya serak karena panik yang tertahan. "Sudah kau klasifikasikan insiden ini? Apakah ini Invasi Tingkat Alfa, atau sekadar Migrasi Temporer Tak Terkoordinasi Tipe Gamma?"
+
+Bronto menatap tumpukan Formulir LGFNDSCAH yang kini setinggi lututnya. "Pak, saya bahkan belum selesai memverifikasi apakah mereka benar-benar kambing atau hanya ilusi massa akibat kebocoran gas tawa dari pabrik lelucon di Sektor Industri 4B."
+
+"Jangan mengada-ada, Bronto! Ini serius! Walikota menelepon setiap lima menit! Beliau ingin tahu apakah kita perlu mengerahkan Unit Pengendali Hewan Peliharaan Tersesat atau langsung melompat ke Protokol Karantina Fauna Interdimensional!" Pak Bekicot mengipasi dirinya dengan salinan memo tentang efisiensi penggunaan klip kertas.
+
+Bronto menghela napas lagi. Ini akan membutuhkan lebih dari sekadar kopi. Mungkin sesuatu yang lebih kuat. Seperti liburan permanen di pulau terpencil tanpa akses faks.
+
+Di tengah kekacauan itu, Bronto mulai memperhatikan sebuah pola. Dalam beberapa laporan yang disertai foto berkualitas buruk atau deskripsi yang samar-samar koheren, sering muncul satu sosok kambing yang agak berbeda. Seekor kambing jantan, tidak terlalu besar, tapi dengan ciri khas yang mencolok: jenggotnya berwarna ungu neon yang mustahil. Bukan ungu lavender lembut, tapi ungu terang yang biasanya hanya ditemukan pada stabilo murahan atau minuman energi dengan efek samping yang dipertanyakan. Kambing Ungu ini, begitu Bronto menjulukinya dalam hati, tampak selalu berada di dekat pusat insiden paling aneh. Dia terlihat mengintip dari balik pot tanaman saat bonsai dimakan, berdiri di peron stasiun sesaat sebelum anak-anak kambing muncul, dan bahkan tampak dalam pantulan jendela ruang rapat Balai Kota.
+
+Awalnya, Bronto mengabaikannya. Stres, kurang tidur, paparan berlebihan terhadap birokrasi – kombinasi sempurna untuk halusinasi ringan bertema fauna. Tapi saat laporan kelima menyebutkan "kambing dengan jenggot aneh, seperti lampu disko", Bronto mulai berpikir. Mungkin ada sesuatu di balik Kambing Ungu itu. Atau mungkin dia benar-benar perlu mengambil cuti sakit.
+
+## Teori Konspirasi dan Semiotika Hewan
+
+Berita tentang "Invasi Kambing Aerodimana", sebagaimana media mulai menyebutnya dengan antusiasme berlebihan, menyebar lebih cepat daripada gosip di ruang kopi kantor. Kanal berita 24 jam menampilkan segmen khusus, lengkap dengan grafis animasi kambing melompati gedung pencakar langit dan wawancara dengan "saksi mata" yang kredibilitasnya meragukan. Talk show pagi dipenuhi perdebatan sengit antara pendukung teori konspirasi (kambing adalah drone mata-mata yang dikendalikan oleh negara pesaing/perusahaan kopi rival/komunitas rahasia pecinta rajut) dan mereka yang percaya ini adalah fenomena alam yang belum terjelaskan (migrasi akibat perubahan iklim/portal ke dimensi kambing/pertanda kiamat versi agraris).
+
+Di tengah hiruk-pikuk ini, muncul dua figur yang dengan cepat menjadi pusat perhatian, selain kambing itu sendiri. Yang pertama adalah Dr. Zenobia Paprika, seorang akademisi dengan gelar dalam Semiotika Hewan Perkotaan dari universitas online yang reputasinya agak kabur. Dr. Paprika, dengan kacamata besarnya yang selalu melorot dan syal bermotif paisley yang tampaknya memiliki pikirannya sendiri, muncul di setiap acara bincang-bincang, menawarkan penjelasan yang semakin lama semakin rumit dan semakin tidak masuk akal.
+
+"Anda harus memahami," jelasnya kepada pembawa acara yang tampak bingung di acara "Selamat Pagi Aerodimana", "kambing-kambing ini bukanlah sekadar hewan. Mereka adalah teks. Kehadiran mereka di lanskap urban kita adalah sebuah diskursus tentang ketegangan antara alam dan artifisial, antara pastoralisme yang hilang dan modernitas yang mengasingkan. Setiap 'mbeek' adalah sebuah fonem yang kaya makna, sebuah penanda yang menunjuk pada petanda kecemasan kolektif kita."
+
+Ketika ditanya apa sebenarnya makna dari kambing yang tidur di kursi ketua dewan kota, Dr. Paprika tersenyum penuh teka-teki. "Ah, itu jelas sekali. Itu adalah metafora visual yang kuat tentang kekosongan kekuasaan dan kerinduan bawah sadar masyarakat akan kepemimpinan yang lebih... membumi. Atau mungkin dia hanya lelah."
+
+Figur kedua adalah Gandalfus Merapi, seorang pria paruh baya dengan rambut gondrong acak-acakan, jubah tenun tangan yang terbuat dari bahan yang tidak teridentifikasi (kemungkinan besar gorden bekas), dan semangat membara seorang aktivis yang baru saja menemukan kafein. Gandalfus adalah pendiri dan satu-satunya anggota "Aliansi Pembela Hak-Hak Ruminansia Urban" (APHRU). Dia muncul di setiap lokasi penampakan kambing, membawa megafon dan plakat bertuliskan "Kambing Juga Manusia (Secara Metaforis)" atau "Hentikan Diskriminasi Spesies!".
+
+"Mereka datang dengan damai!" seru Gandalfus kepada kerumunan kecil yang penasaran di depan Balai Kota, sementara kambing berjenggot putih di dalam masih tertidur lelap. "Mereka hanya mencari tempat yang aman dari tirani agrikultural dan eksploitasi industri susu! Mereka adalah pengungsi ekologis, dan kita harus menyambut mereka dengan tangan terbuka... dan mungkin seikat rumput segar!"
+
+Kehadiran Dr. Paprika dan Gandalfus Merapi semakin memperkeruh suasana. Birokrasi DKFLUT, yang sudah kewalahan oleh formulir dan prosedur, kini harus berurusan dengan permintaan wawancara dari media yang terinspirasi oleh teori Dr. Paprika dan protes dadakan yang diorganisir oleh Gandalfus. Pak Bekicot mulai menunjukkan tanda-tanda akan segera berhibernasi di bawah mejanya.
+
+Sementara itu, Bronto Samosir, di tengah tumpukan kertas dan kebisingan, terus melihat penampakan si Kambing Ungu. Dia mulai membuat peta kecil di buku catatannya, menandai lokasi kemunculan kambing misterius itu. Sebuah pola mulai terbentuk, pola yang tampaknya tidak berhubungan dengan taman atap, stasiun kereta, atau bahkan Balai Kota. Pola itu mengikuti jalur kabel-kabel fiber optik utama kota. Dan di setiap lokasi, ada laporan samar tentang "gangguan internet sementara" atau "sinyal telepon yang sedikit berisik" sesaat sebelum atau sesudah penampakan kambing.
+
+Bronto merasakan sensasi aneh di perutnya. Bukan lapar, bukan mulas karena kopi basi. Rasanya seperti potongan puzzle yang hampir menyatu, tetapi gambarnya masih kabur dan mungkin menampilkan seekor kambing mengenakan topi bowler. Dia teringat sebuah memo internal yang dia abaikan beberapa minggu lalu, sesuatu tentang "Optimalisasi Higienitas Perkotaan Melalui Gelombang Sonik Sub-Audibel V.3.14". Judulnya begitu membosankan sehingga otaknya secara otomatis mengklasifikasikannya sebagai 'tidak penting/baca nanti (artinya tidak akan pernah dibaca)'. Mungkinkah ada hubungannya? Tapi apa hubungan sistem pengusir tikus dengan invasi kambing? Itu tidak masuk akal. Tapi sekali lagi, tidak ada yang masuk akal lagi di Kota Aerodimana akhir-akhir ini.
+
+## Misteri di Bawah Permukaan Mengkilap
+
+Berbekal firasat yang semakin kuat dan keinginan untuk melarikan diri dari kantornya yang semakin mirip kandang kambing metaforis, Bronto memutuskan untuk melakukan penyelidikan lapangan sendiri. Menggunakan peta coretannya sebagai panduan, dia mulai mengikuti jejak si Kambing Ungu. Ini membawanya ke bagian-bagian Aerodimana yang jarang dia kunjungi: lorong-lorong sempit di belakang gedung perkantoran mewah, ruang bawah tanah pusat perbelanjaan yang berbau lembap dan deterjen murah, bahkan terowongan pemeliharaan di bawah jaringan kereta bawah tanah.
+
+Di setiap lokasi, dia menemukan bukti samar kehadiran kambing – beberapa helai bulu kasar (beberapa berwarna ungu!), jejak kuku di debu, dan bau samar jerami yang anehnya menenangkan di tengah bau kota yang steril. Dia juga menemukan sesuatu yang lain: kotak-kotak logam kecil berwarna abu-abu kusam yang terpasang di dinding atau tiang, seringkali di dekat bundel kabel fiber optik. Kotak-kotak ini mengeluarkan dengungan bernada sangat tinggi, nyaris tak terdengar oleh telinga manusia, tapi cukup untuk membuat giginya terasa sedikit ngilu.
+
+Di sebuah lorong belakang yang gelap di distrik keuangan, dia akhirnya melihatnya lagi. Si Kambing Ungu. Sedang asyik mengunyah sekelompok kabel berwarna-warni yang menjuntai dari salah satu kotak logam abu-abu. Kambing itu tampak sangat fokus, matanya yang biasanya berwarna cokelat kini memancarkan kilau ungu redup yang serasi dengan jenggotnya. Saat melihat Bronto, kambing itu berhenti mengunyah, menatapnya sejenak dengan ekspresi yang sulit diartikan – mungkin rasa bersalah, mungkin keingintahuan, mungkin hanya kebingungan kambing biasa – sebelum akhirnya melompat gesit ke atas tempat sampah besar dan menghilang di balik tembok.
+
+Bronto mendekati kabel yang baru saja dikunyah. Beberapa lapisan isolasi luarnya telah terkoyak, memperlihatkan serat-serat optik halus di dalamnya. Di dekatnya, tergeletak sebuah spidol ungu neon yang tampak familiar, jenis yang sering digunakan oleh para teknisi kota untuk menandai instalasi. Sebuah bohlam imajiner (mungkin bertenaga kambing) menyala di atas kepala Bronto. Warna ungu itu bukan supernatural. Itu hanya... spidol.
+
+Dan kotak logam abu-abu itu? Dengungan bernada tinggi? Kabel fiber optik? Memo tentang "Gelombang Sonik Sub-Audibel"? Potongan-potongan puzzle mulai berjatuhan ke tempatnya dengan bunyi klik yang memuaskan, meskipun gambar yang terbentuk masih sangat absurd.
+
+Sistem pengusir tikus baru. Entah bagaimana, frekuensi ultrasonik yang digunakannya, yang dirancang untuk membuat pengerat lari terbirit-birit, secara tidak sengaja memiliki efek yang sangat berbeda pada kambing. Mungkin frekuensinya mirip dengan suara panggilan kawin spesies kambing langka dari lereng Himalaya yang secara genetik terkait dengan kambing-kambing di peternakan pinggir kota. Mungkin itu adalah frekuensi resonansi sempurna untuk struktur telinga dalam Capra aegagrus hircus. Atau mungkin itu hanya salah satu keisengan kosmik yang sering terjadi di alam semesta yang tampaknya dijalankan oleh komite yang mabuk.
+
+Apapun alasannya, sistem yang dirancang untuk menjaga kebersihan kota malah bertindak sebagai sirene pemanggil massal bagi setiap kambing dalam radius pendengaran. Dan si Kambing Ungu? Dia mungkin hanya seekor kambing dengan selera aneh terhadap alat tulis kantor dan ketertarikan khusus pada tekstur kabel fiber optik. Kebiasaannya mengunyah kabel mungkin secara sporadis mengganggu sinyal ultrasonik di area tertentu, menyebabkan kambing-kambing lain berkumpul atau bubar secara acak, menambah kebingungan.
+
+Penyebab kekacauan itu bukanlah konspirasi antarnegara, bukan portal dimensi, bukan pula pesan semiotik yang kompleks. Itu adalah teknologi yang diterapkan dengan buruk, birokrasi yang tidak kompeten, dan seekor kambing dengan kecanduan spidol. Jawaban itu tersembunyi di depan mata semua orang, di dalam kotak-kotak logam abu-abu yang membosankan dan memo-memo internal yang diabaikan. Hidden in plain sight.
+
+Bronto merasakan gelombang kelegaan bercampur dengan rasa frustrasi yang mendalam. Dia telah memecahkan misteri itu. Sekarang, bagian tersulit: meyakinkan siapa pun, terutama Pak Bekicot dan seluruh aparat birokrasi Aerodimana yang panik. Dan entah bagaimana, mematikan sistem sialan itu.
+
+## Klimaks di Balai Kota: Pertarungan Demi Keheningan Ultrasonik
+
+Balai Kota Aerodimana telah berubah menjadi sesuatu yang menyerupai peternakan eksklusif yang salah urus. Kambing ada di mana-mana. Mereka mengunyah tanaman hias di lobi, meninggalkan 'oleh-oleh' kecil di karpet mahal, dan beberapa bahkan mencoba menggunakan lift (dengan hasil yang beragam dan agak berantakan). Rapat darurat Dewan Kota tentang "Krisis Kaprin" berlangsung di ruang utama, diiringi paduan suara 'mbeek' yang tidak harmonis dari luar.
+
+Bronto, dengan tekad baru yang dipicu oleh penemuannya (dan keinginan kuat untuk pulang dan tidur selama seminggu), bergegas menuju ruang kontrol teknis Balai Kota. Dia ingat pernah melihat diagram instalasi sistem ultrasonik itu dalam lampiran memo yang dia abaikan. Panel kontrol utamanya seharusnya berada di suatu tempat di basement, di ruang utilitas yang jarang digunakan.
+
+Dia menemukannya di belakang tumpukan kursi lipat berdebu dan poster motivasi pudar bertuliskan "Kerja Tim Membuat Mimpi Terwujud (Kecuali Mimpimu Adalah Bekerja Sendirian)". Panel itu sendiri adalah pemandangan yang menakjubkan dari rekayasa berlebihan: deretan tombol warna-warni, layar kecil yang menampilkan grafik gelombang sonik yang membingungkan, dan kabel-kabel yang tampak seperti spaghetti logam. Di tengah semua itu, ada satu tombol merah besar bertuliskan "PANIC (Push And Notice Immediate Cessation)" – atau mungkin seharusnya "SYSTEM OVERRIDE", Bronto tidak yakin karena sebagian hurufnya tertutup kotoran kambing.
+
+Saat Bronto hendak menekan tombol merah itu, sebuah suara menggelegar dari belakangnya. "Hentikan! Jangan sentuh artefak suci itu, wahai agen penindasan anti-ruminansia!"
+
+Bronto berbalik dan mendapati dirinya berhadapan dengan Gandalfus Merapi, yang matanya bersinar dengan semangat fanatik (atau mungkin hanya pantulan dari lampu neon di atas). Di belakangnya, mengintip dengan rasa ingin tahu, adalah Dr. Zenobia Paprika, yang dengan cepat mengeluarkan buku catatan dan pensil.
+
+"Gandalfus? Apa yang kau lakukan di sini?" tanya Bronto, bingung.
+
+"Aku melindungi saluran komunikasi interspesies ini!" seru Gandalfus, menunjuk ke panel kontrol. "Gelombang sonik ini bukanlah pengusir tikus, bodoh! Itu adalah bahasa universal kambing! Cara mereka berbagi kebijaksanaan kuno dan mengoordinasikan gerakan global mereka menuju pembebasan!"
+
+Dr. Paprika mengangguk setuju. "Secara semiotik, tombol merah itu melambangkan godaan untuk membungkam suara 'Yang Lain', penolakan masyarakat teknologi terhadap dialog lintas-spesies. Sangat Foucaultian."
+
+Bronto menatap mereka berdua, lalu ke panel kontrol, lalu ke seekor kambing yang baru saja mulai mengunyah ujung jubah Gandalfus. "Ini bukan komunikasi," kata Bronto lelah. "Ini adalah sistem pengusir tikus yang rusak. Frekuensinya menarik kambing seperti magnet. Aku harus mematikannya."
+
+"Tidak akan kubiarkan!" raung Gandalfus, mengambil posisi kuda-kuda yang tampak goyah. "Demi persaudaraan kambing sedunia!"
+
+Apa yang terjadi selanjutnya mungkin akan dicatat dalam sejarah Aerodimana (jika ada yang repot-repot mencatatnya) sebagai "Pertarungan Basement yang Agak Memalukan". Bronto, yang persenjataan utamanya adalah pengetahuan birokrasi dan kemampuan untuk mengisi formulir dalam tiga salinan, mencoba meraih tombol merah. Gandalfus, didorong oleh keyakinan yang salah arah dan mungkin terlalu banyak minum teh herbal, mencoba menghalanginya dengan gerakan-gerakan yang samar-samar mirip tai chi versi kikuk. Dr. Paprika memberikan komentar langsung, menganalisis setiap gerakan sebagai "tarian ritualistik konflik antara Logos dan Mitos". Beberapa kambing yang tersesat ke basement menonton dengan minat yang tampak sopan.
+
+Di tengah pergumulan yang lebih banyak melibatkan senggolan canggung daripada pukulan sungguhan, Bronto secara tidak sengaja tersandung kabel daya longgar. Dia jatuh ke depan, tangannya terulur, dan telapak tangannya mendarat tepat di atas tombol merah besar bertuliskan "PANIC".
+
+Ada bunyi klik yang keras, diikuti oleh keheningan mendadak. Dengungan bernada tinggi yang samar-samar memenuhi udara lenyap. Layar di panel kontrol menjadi gelap.
+
+Gandalfus membeku. Dr. Paprika berhenti mencatat. Kambing-kambing di sekitar mereka mengangkat kepala, tampak bingung. Di lantai atas, paduan suara 'mbeek' yang konstan mulai mereda.
+
+## Ekor Cerita yang Berjenggot
+
+Keheningan yang menyusul hampir lebih memekakkan telinga daripada kekacauan sebelumnya. Perlahan, dengan keengganan yang nyata, kambing-kambing di seluruh Aerodimana mulai bergerak. Bukan lagi menuju pusat kota, tapi menjauh. Mereka keluar dari lobi Balai Kota, turun dari taman atap, dan dengan enggan meninggalkan jalur kereta bawah tanah. Gerombolan itu menyusut, kembali ke pinggiran kota tempat mereka berasal, meninggalkan jejak kebingungan, beberapa kerusakan kecil, dan aroma jerami yang samar.
+
+Si Kambing Ungu adalah salah satu yang terakhir pergi. Saat melewati pintu basement yang terbuka, dia berhenti sejenak, menatap Bronto Samosir yang masih terduduk di lantai, di antara Gandalfus yang merana dan Dr. Paprika yang tampak kecewa karena klimaks semiotiknya berakhir begitu antiklimaks. Kambing itu mengeluarkan suara 'mbeek' pelan – yang kali ini terdengar kurang seperti panggilan kawin antarspesies dan lebih seperti ucapan terima kasih yang canggung – sebelum berbalik dan berlari kecil menyusul kawanannya, jenggot ungunya bergoyang.
+
+Kota Aerodimana perlahan kembali normal, atau setidaknya versi normal yang baru dan sedikit lebih waspada terhadap fauna berjenggot. Sistem ultrasonik dinonaktifkan secara permanen (dan memo baru diedarkan tentang "Peningkatan Protokol Pengujian Teknologi Pra-Implementasi", yang kemungkinan besar akan diabaikan juga). Formulir LGFNDSCAH diarsipkan di gudang bawah tanah yang kini dijaga oleh mantan aktivis kambing yang kecewa.
+
+Bronto Samosir tidak mendapatkan medali atau kenaikan pangkat. Sebaliknya, dia dipindahkan ke Departemen Pengarsipan dan Reklasifikasi Dokumen Usang, sebuah tempat yang bahkan lebih sunyi dan terlupakan daripada DKFLUT. Namun, dia menemukan kedamaian aneh di sana, di antara tumpukan kertas yang tidak akan pernah menarik perhatian seekor kambing pun. Kadang-kadang, dia melihat spidol ungu dan tersenyum tipis.
+
+Dr. Zenobia Paprika menulis buku laris berjudul "Mbeek!: Membongkar Kode Tersembunyi di Balik Krisis Kaprin Aerodimana", yang sebagian besar berisi teori yang sama sekali salah tapi disajikan dengan sangat meyakinkan.
+
+Gandalfus Merapi memulai kampanye baru: menentang "polusi keheningan ultrasonik" dan menuntut pemulihan "saluran komunikasi kambing" demi "keharmonisan antarspesies". Protesnya biasanya hanya dihadiri oleh beberapa merpati yang kebingungan.
+
+Dan kambing-kambing? Mereka kembali ke kehidupan mereka yang sederhana di pinggiran kota, merumput, mengembik, dan sesekali mengenang petualangan singkat mereka di hutan beton Aerodimana. Si Kambing Ungu, setelah persediaan spidol curiannya habis, kembali memiliki jenggot berwarna normal, meskipun beberapa rekannya bersumpah kadang-kadang masih melihat kilau ungu samar di matanya saat dia menatap ke arah kota. Mungkin dia hanya merindukan rasa kabel fiber optik. Atau mungkin, hanya mungkin, dia benar-benar mencoba mengatakan sesuatu. Tapi kemungkinan besar, dia hanyalah seekor kambing. Seekor kambing yang sangat membingungkan.
+
+---
+
+**Illustration:** "A slightly disheveled office worker (Bronto Samosir) awkwardly wrestling with a man in a hand-woven robe (Gandalfus Merapi) in front of a complex control panel with a large red button labeled 'PANIC'. They are in a dusty basement utility room. Several bored-looking goats are standing around watching them, one of them chewing on the end of Gandalfus's robe. A woman with large glasses (Dr. Zenobia Paprika) is enthusiastically taking notes nearby. The style should be humorous, slightly chaotic, and absurd, reminiscent of illustrations for comedic science fiction."

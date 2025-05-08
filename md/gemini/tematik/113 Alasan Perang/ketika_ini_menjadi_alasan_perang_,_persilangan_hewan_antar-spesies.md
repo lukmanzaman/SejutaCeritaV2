@@ -1,0 +1,45 @@
+# Sengketa Sengit Seputar Satwa Sintetis
+
+## Awal Mula Malapetaka Zoologi
+
+Semua berawal dari sebuah ambisi yang, jika dipikir-pikir, sebenarnya cukup masuk akal dalam konteks ketidakmasukakalan universal. Profesor Alvian Syahbanu, seorang pria yang rambutnya menyerupai sarang burung gereja setelah diterpa angin puting beliung skala kecil dan kacamatanya memiliki ketebalan lensa yang bisa difungsikan sebagai pemberat kertas darurat, memiliki sebuah mimpi. Mimpi itu bukanlah perdamaian dunia atau menemukan obat segala penyakit, melainkan menciptakan persilangan sempurna antara Ayam Kampung dan Kelelawar Buah. Hasilnya, yang ia beri nama dagang "Ayamlawar™", diharapkan mampu menghasilkan telur di pagi hari dan membantu penyerbukan mangga di malam hari. Efisiensi ganda, begitu pikirnya, sambil mengabaikan fakta bahwa ayam tidak punya gigi taring dan kelelawar tidak mengerami telur.
+
+Laboratorium Profesor Alvian, yang lebih mirip gudang perkakas yang mengalami ledakan kecil berisi tabung reaksi dan kabel warna-warni, terletak persis di perbatasan antara Desa Sukamaju dan Desa Sukamundur. Dua desa ini, selama berabad-abad, hidup berdampingan dengan tingkat kedamaian yang hanya bisa disaingi oleh dua kucing yang sedang tidur di bawah sinar matahari yang sama – artinya, damai sampai salah satunya memutuskan ingin merebut tempat yang lebih hangat. Pemicu keretakan hubungan kali ini, ironisnya, bukanlah sengketa tanah warisan atau perbedaan pilihan calon lurah, melainkan Ayamlawar™.
+
+## Eskalasi Ketegangan Unggas-Mamalia
+
+Berita tentang Ayamlawar™ menyebar lebih cepat daripada gosip ibu-ibu arisan. Di Desa Sukamaju, tempat Profesor Alvian dianggap sebagai aset lokal (meski lebih sering dianggap aset yang agak merepotkan), Ayamlawar™ dipandang sebagai simbol kemajuan. "Bayangkan," seru Pak Kardi, ketua RT setempat yang antusiasmenya seringkali melebihi pemahamannya, "Ayam yang bisa terbang malam! Bisa buat ronda otomatis! Hemat biaya hansip!" Argumen bahwa kelelawar tidak terbang setinggi elang dan ayam cenderung berisik di saat yang tidak tepat, diabaikan begitu saja.
+
+Namun, di Desa Sukamundur, responsnya sangat berbeda. Dipimpin oleh Ibu Laksmi Wulandari, seorang wanita paruh baya yang memimpin kelompok pecinta hewan "Kemurnian Fauna Nusantara" dengan semangat baja dan tatapan mata yang bisa membekukan lahar, Ayamlawar™ dianggap sebagai penistaan terhadap alam semesta. "Ini menyalahi kodrat!" pekiknya dalam rapat desa darurat yang diadakan di balai desa yang pengap dan beraroma petai rebus. "Ayam ya ayam! Kelelawar ya kelelawar! Mencampuradukkan mereka itu seperti mencampur sambal terasi dengan es krim vanila! Menjijikkan!"
+
+Argumen Ibu Laksmi mendapat dukungan luas, terutama dari peternak ayam lokal yang khawatir harga telur anjlok jika Ayamlawar™ benar-benar bisa bertelur (sebuah kekhawatiran yang prematur, mengingat prototipe Ayamlawar™ sejauh ini lebih sibuk menabrak dinding daripada bertelur) dan kelompok pecinta kelelawar yang merasa citra anggun hewan nokturnal kesayangan mereka tercoreng oleh asosiasi dengan unggas yang kerjaannya hanya mematuk tanah.
+
+## Diplomasi Gagal dan Perang Dingin Antar Kandang
+
+Upaya mediasi dilakukan. Bonifacius "Boni" Legowo, seorang jurnalis dari koran lokal "Suara Pedalaman" yang lebih sering meliput lomba makan kerupuk daripada konflik geopolitik desa, ditugaskan untuk menjembatani kedua pihak. Wawancaranya dengan Profesor Alvian menghasilkan kutipan seperti, "Secara teknis, DNA mitokondria-nya dominan dari Gallus gallus domesticus, tapi pola ekolokasi sayapnya jelas mengadopsi Pteropus vampyrus. Ini revolusioner!" Sementara wawancaranya dengan Ibu Laksmi menghasilkan pernyataan, "Revolusioner ndasmu! Itu makhluk jadi-jadian! Sebentar lagi pasti minta tumbal darah perawan!"
+
+Ketegangan memuncak. Spanduk-spanduk provokatif mulai bermunculan. Di perbatasan Sukamaju: "Ayamlawar™: Masa Depan Peternakan Cerdas!" Di perbatasan Sukamundur: "Tolak Mutan Terbang! Selamatkan Keaslian Fauna!" Terjadi insiden-insiden kecil: sekelompok pemuda Sukamundur melepaskan puluhan ayam kampung ke halaman laboratorium Profesor Alvian dengan pesan "Ini baru ayam asli!", yang dibalas oleh pendukung Profesor Alvian dengan menerbangkan layang-layang berbentuk kelelawar raksasa di atas alun-alun Sukamundur saat acara senam pagi massal.
+
+Perang dingin pun dimulai. Bukan perang nuklir, tentu saja, tapi perang yang melibatkan sabotase pasokan dedak, penyebaran rumor bahwa telur Ayamlawar™ menyebabkan bulu ketiak tumbuh lebat, dan kompetisi sengit dalam lomba cipta lagu mars desa yang liriknya saling menyindir secara tidak halus.
+
+## Titik Didih Absurditas
+
+Puncaknya terjadi pada Pameran Agro-Inovasi Tahunan Tingkat Kecamatan. Profesor Alvian, dengan bangga, memamerkan tiga ekor Ayamlawar™ generasi terbaru dalam sebuah kandang berlapis kawat harmonika dan lampu sorot. Ayamlawar™ tersebut, harus diakui, tampak membingungkan. Mereka memiliki tubuh ayam, lengkap dengan jengger merah menyala, tetapi juga sayap kulit tipis khas kelelawar yang terlipat kaku di sisi tubuh mereka. Mereka mencoba berkokok, tetapi suaranya lebih mirip decitan frekuensi tinggi yang membuat anjing-anjing di sekitar pameran melolong resah.
+
+Di seberang stan Profesor Alvian, Ibu Laksmi dan kelompok "Kemurnian Fauna Nusantara" menggelar aksi tandingan. Mereka membawa seekor ayam jago gagah bernama "Garuda Perkasa" dan seekor kelelawar buah jinak bernama "Pangeran Malam" dalam kandang terpisah yang dihias pita merah putih. "Lihatlah keindahan ciptaan Yang Maha Kuasa dalam bentuk aslinya!" seru Ibu Laksmi lewat pengeras suara. "Terpisah! Murni! Tidak tercampur!"
+
+Situasi memanas ketika salah satu Ayamlawar™, mungkin karena stres akibat lampu sorot atau jengah mendengar pidato Ibu Laksmi, berhasil menemukan celah di kawat kandang. Makhluk itu tidak terbang tinggi, melainkan melompat-lompat kikuk dengan sayap setengah terbentang, mengeluarkan suara kokok-decit aneh, dan secara tidak sengaja mendarat tepat di atas kepala "Garuda Perkasa".
+
+Kekacauan pun terjadi. "Garuda Perkasa", merasa harga dirinya sebagai ayam jago terinjak-injak (secara harfiah), mengamuk dan mencoba mematuk Ayamlawar™ yang panik. "Pangeran Malam", terkejut oleh keributan itu, terbang tak tentu arah dan menabrak stan penjual es dawet. Pengunjung pameran berteriak. Profesor Alvian mencoba menangkap Ayamlawar™-nya sambil berteriak instruksi teknis yang tidak dipahami siapa pun. Ibu Laksmi pingsan karena shock (atau mungkin karena terlalu bersemangat).
+
+## Resolusi yang Sama Sekali Tidak Memuaskan
+
+Di tengah kekacauan, Boni Legowo berhasil mendapatkan 'scoop'-nya, meskipun isinya lebih mirip catatan seorang psikiater daripada laporan jurnalistik. Ketika debu mulai mereda (bersama tumpahan dawet), terungkap sebuah fakta yang absurdnya melampaui keberadaan Ayamlawar™ itu sendiri.
+
+Ternyata, sumber utama kebencian Ibu Laksmi terhadap proyek Profesor Alvian bukanlah isu kemurnian fauna. Bertahun-tahun lalu, Profesor Alvian, dalam sebuah eksperimen awal yang kurang terdokumentasi, pernah mencoba menyilangkan Kucing Anggora kesayangan Ibu Laksmi (bernama "Snowy") dengan Ikan Mas Koki miliknya (bernama "Goldie"). Hasilnya adalah sebuah makhluk yang, menurut deskripsi samar-samar Profesor Alvian, "agak licin, suka mengeong di dalam air, dan meninggalkan jejak sisik emas di sofa." Eksperimen itu gagal total, Snowy dan Goldie kembali ke habitat masing-masing (meskipun Snowy jadi agak trauma dengan air dan Goldie jadi sering mencoba menggaruk-garuk dasar akuarium), tetapi dendam Ibu Laksmi terhadap "tangan jahil" Profesor Alvian terus membara. Ayamlawar™ hanyalah alasan terbaru untuk menyalurkan ketidaksukaannya.
+
+Perang antar desa pun mereda seketika, digantikan oleh rasa malu kolektif. Ayamlawar™ yang tersisa diadopsi oleh seorang kolektor hewan eksentrik dari kota sebelah. Profesor Alvian, setelah meminta maaf secara resmi kepada Ibu Laksmi (dan secara tidak resmi kepada arwah Snowy dan Goldie), mengalihkan fokusnya pada proyek baru: menyilangkan Tanaman Kaktus dengan Landak Mini untuk menciptakan sistem keamanan rumah yang alami dan berduri. Ibu Laksmi kembali fokus pada kontes merangkai janur. Boni Legowo menulis artikel panjang lebar berjudul "Ketika Sains Bertemu Dendam Pribadi: Pelajaran dari Insiden Ayamlawar™", yang membuatnya dinominasikan untuk penghargaan jurnalistik kategori "Liputan Paling Membingungkan Tahun Ini". Dan kedua desa kembali hidup damai, setidaknya sampai ada yang mencoba menyilangkan Durian dengan Jengkol.
+
+---
+
+**Illustration:** "A chaotic scene at a rural Indonesian agricultural fair. In the center, a bizarre chicken-bat hybrid creature with a red comb and leathery wings is awkwardly perched on the head of a very angry rooster. A professor with wild hair and thick glasses tries to catch the hybrid with a butterfly net. Across from them, a stern-looking woman in traditional Javanese attire faints dramatically amidst a crowd of panicked onlookers and scattered agricultural produce. In the background, a flying fox bat crashes into an ice dawet vendor's stall. The overall mood is slapstick and absurdly Indonesian."

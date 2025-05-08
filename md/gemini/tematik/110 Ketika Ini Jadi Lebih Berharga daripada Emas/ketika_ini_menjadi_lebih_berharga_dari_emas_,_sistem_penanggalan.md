@@ -1,0 +1,51 @@
+# Tarikh Keramat dari Lereng Sumbing
+
+## Ketika Rabu Kliwon Lebih Berharga dari Batangan Logam Kuning
+
+Di kota kecil bernama Ngantukpitu, sebuah tempat yang keberadaannya sering diperdebatkan bahkan oleh penduduknya sendiri (apakah ini masih Jawa Tengah atau sudah masuk dimensi kerupuk rambak?), terjadi sesuatu yang sangat, sangat aneh. Bukan, ini bukan tentang penampakan tuyul berjambul Mohawk atau kompetisi tahunan meniup seruling hidung tingkat kecamatan yang selalu dimenangkan oleh Pak RT yang sama. Ini jauh lebih absurd. Sistem penanggalan lokal, sebuah artefak kertas murah yang biasanya hanya berguna untuk mengingatkan kapan arisan ibu-ibu PKK atau jadwal ronda malam, tiba-tiba menjadi komoditas terpanas di pasar gelap internasional. Ya, Anda tidak salah dengar. Kalender Ngantukpitu, dengan desain bunga sepatu layu dan daftar hari pasaran Jawa yang kadang salah cetak, kini nilainya melampaui emas, plutonium, bahkan tiket konser boyband Korea edisi terbatas.
+
+Semua kegilaan ini bermula dari sebuah artikel di jurnal ilmiah obscure berjudul "Studi Lintas Disiplin tentang Pengaruh Fase Bulan terhadap Pola Migrasi Kelelawar Pemakan Nangka di Lereng Sumbing". Di catatan kaki halaman 347, paragraf keempat dari bawah, terselip kalimat yang tampaknya tidak berbahaya: "Sistem penanggalan unik di wilayah Ngantukpitu, khususnya penambahan hari ‘Rabu Kliwon Istimewa’ setiap siklus purnama kedelapan, menunjukkan anomali temporal yang berpotensi mengganggu kalkulasi kuantum standar."
+
+Normalnya, kalimat seperti itu hanya akan membuat tiga orang di seluruh dunia mengangguk-angguk sambil menyeruput kopi basi: penulisnya, editornya (yang mungkin tertidur saat membacanya), dan seorang mahasiswa doktoral yang salah mengunduh jurnal. Namun, entah bagaimana, kalimat ini diterjemahkan—dengan sangat buruk—oleh algoritma kecerdasan buatan milik sebuah sindikat pialang saham ilegal di Liechtenstein. Algoritma itu menyimpulkan: "Kalender Ngantukpitu = Kunci Memanipulasi Waktu = Untung Tak Terbatas!"
+
+## Bambang dan Tumpukan Harta Karun Kertas
+
+Di tengah pusaran absurditas ini, hiduplah Bambang Sutrisno, seorang pria paruh baya yang pekerjaannya di kantor kelurahan Ngantukpitu bisa diringkas sebagai "Penjaga Tumpukan Kertas Tak Berguna". Secara spesifik, ia adalah Kepala Sub-Seksi Pengarsipan Kalender Bekas dan Dokumen Kadaluwarsa Lainnya. Hidup Bambang berjalan dalam ritme monoton yang hanya bisa disaingi oleh suara tetesan air dari keran bocor di toilet kantor. Sampai suatu pagi, kantor kelurahan yang biasanya sepi seperti kuburan diskon, tiba-tiba diserbu oleh orang-orang berjas mahal yang berbicara dengan aksen aneh dan menawarkan uang dalam jumlah fantastis untuk "kalender bekas tahun berapapun, asal asli Ngantukpitu".
+
+Bambang, yang tadinya mengira ini adalah semacam prank dari acara TV realitas murahan, mulai curiga ketika seorang pria botak dengan kacamata hitam seukuran piring menawarkan mobil sedan Eropa terbarunya hanya untuk kalender dinding bergambar bebek karet dari tahun 1992. "Pak, ini serius?" tanya Bambang, sambil memegang kalender yang sebagian sudah dimakan rayap.
+
+"Lebih serius dari serangan jantung saat rapat anggaran, Bung!" sahut pria itu, matanya berkilat-kilat menatap gambar bebek karet itu seolah itu adalah Monalisa yang bisa bertelur emas.
+
+Di gudang pengap di belakang kantor, di antara tumpukan formulir PBB yang tak pernah terisi dan poster kampanye lurah dari zaman Orde Baru, Bambang menemukan harta karunnya: ratusan kalender Ngantukpitu dari berbagai dekade. Dan di tumpukan paling bawah, tersembunyi di dalam peti kayu lapuk, ada sebuah artefak yang hampir terlupakan: "Tarikh Agung Ngantukpitu", sebuah kalender tulisan tangan di atas kulit kambing yang konon dibuat oleh pendiri desa, Mbah Karto Semprul, seorang tokoh legendaris yang dikabarkan bisa memprediksi kapan hujan akan berhenti hanya dengan mencium bau kaus kakinya. Kalender inilah yang memiliki catatan paling detail tentang "Rabu Kliwon Istimewa".
+
+## Profesor Nyentrik dan Kolektor Eksentrik
+
+Kabar tentang demam kalender ini sampai ke telinga Profesor Agastya Dharmawangsa, seorang akademisi dari Universitas Gajah Duduk (sebuah institusi yang lebih terkenal karena tim debatnya yang selalu kalah daripada risetnya). Profesor Agastya, yang memiliki spesialisasi dalam "Metafisika Terapan pada Pola Tanam Singkong", segera meluncur ke Ngantukpitu dengan sepeda ontel modifikasi bertenaga uap. Ia punya teori sendiri: kalender Ngantukpitu mengandung kode rahasia peninggalan peradaban Atlantis yang tenggelam di Rawa Pening, dan "Rabu Kliwon Istimewa" adalah kunci untuk membuka portal ke dimensi di mana semua singkong rasanya seperti cokelat Belgia. Ia mencoba meyakinkan Bambang dengan presentasi PowerPoint yang melibatkan diagram rumit, foto-foto blur, dan suara latar musik gamelan tekno.
+
+Seolah Profesor Agastya belum cukup merepotkan, muncullah Madam Esmeralda van den Berg, seorang wanita Belanda bertubuh tambun dengan selera busana yang tampaknya terinspirasi dari tabrakan antara toko barang antik dan sirkus keliling. Ia tiba dengan helikopter pribadi (yang mengeluarkan suara seperti mesin jahit rusak) dan langsung menuju kantor kelurahan. Madam Esmeralda adalah kolektor barang-barang aneh, mulai dari bulu ketiak Napoleon hingga koleksi lengkap tutup limun merk "Seger Bener" produksi tahun 1970-an. Ia mengincar Tarikh Agung Ngantukpitu.
+
+"Tuan Sutrisno," katanya dengan aksen Belanda kental yang membuat kata "Sutrisno" terdengar seperti nama penyakit kulit langka, "Saya tawarkan Anda pulau pribadi di Karibia. Atau, jika Anda lebih suka, pasokan keju Gouda seumur hidup dan patung diri Anda terbuat dari mentega."
+
+Bambang, yang pilihan terbesarnya dalam hidup biasanya adalah antara nasi pecel atau soto ayam untuk makan siang, merasa kepalanya pening.
+
+## Hari Rabu yang Menyelamatkan Dunia (Secara Tidak Sengaja)
+
+Sementara Bambang, Profesor Agastya, dan Madam Esmeralda terlibat dalam negosiasi tiga arah yang lebih membingungkan daripada instruksi perakitan perabot Swedia, kebenaran di balik nilai kalender Ngantukpitu mulai terkuak. Bukan karena Atlantis, bukan pula karena manipulasi waktu. Penyebabnya jauh lebih membosankan, namun juga lebih berbahaya.
+
+Sebuah konsorsium perbankan global baru saja meluncurkan sistem perdagangan algoritma super canggih bernama "KronosMax". Sistem ini dirancang untuk memproses triliunan transaksi per detik, menggunakan model prediktif berbasis data kalender dari seluruh penjuru dunia. Sialnya, para programmer jenius di balik KronosMax, dalam kesombongan teknokratis mereka, lupa memasukkan variabel untuk "faktor keisengan manusia". Mereka tidak pernah membayangkan ada orang seperti Mbah Karto Semprul yang iseng menambahkan hari ekstra di kalender hanya karena ia benci kehujanan saat pergi ke sawah pada hari Rabu Kliwon tertentu.
+
+Ketika KronosMax mengolah data kalender Ngantukpitu, ia menganggap "Rabu Kliwon Istimewa" sebagai bug anomali temporal kritis. Sistem itu mulai panik, mengkalkulasi ulang semua transaksi masa depan berdasarkan asumsi bahwa waktu di Ngantukpitu berjalan berbeda. Dalam hitungan jam, ini akan memicu kekacauan pasar global, membuat krisis finansial 2008 terlihat seperti acara obral sandal jepit di pasar malam. Satu-satunya cara untuk menghentikan malapetaka ini adalah dengan memasukkan data override manual dari kalender asli yang memuat catatan pertama tentang "Rabu Kliwon Istimewa"—yaitu, Tarikh Agung Ngantukpitu.
+
+Bagaimana informasi ini sampai ke Ngantukpitu? Melalui serangkaian kebetulan yang sangat tidak mungkin, melibatkan seorang peretas remaja di Slovakia yang sedang bosan, pesan terenkripsi yang salah kirim ke warung internet di dekat kantor kelurahan, dan Pak Lurah yang kebetulan sedang belajar bahasa pemrograman COBOL dari buku bekas.
+
+## Akhir yang Biasa Saja (Tapi Selamat)
+
+Menghadapi potensi kiamat finansial (yang dijelaskan Pak Lurah kepada Bambang sebagai "kemungkinan harga kerupuk rambak naik drastis"), Bambang akhirnya setuju untuk "meminjamkan" Tarikh Agung. Dengan panduan gagap dari peretas Slovakia via webcam berkualitas rendah dan bantuan Profesor Agastya (yang kini punya teori baru bahwa Mbah Karto Semprul adalah agen rahasia penjelajah waktu), data dari Tarikh Agung berhasil dimasukkan ke sistem KronosMax tepat beberapa detik sebelum pasar saham Tokyo dibuka. Dunia selamat. Tidak ada parade. Tidak ada medali. Hanya keheningan canggung di kantor kelurahan.
+
+Tarikh Agung segera "diamankan" oleh orang-orang berjas hitam yang kali ini mengaku dari "Badan Koordinasi Penyelarasan Tarikh Nasional" (sebuah lembaga yang mungkin baru dibentuk lima menit sebelumnya). Madam Esmeralda, sedikit kecewa, berhasil menukar helikopternya dengan resep rahasia sambal pecel Bu Warni di depan kelurahan. Profesor Agastya kembali ke Universitas Gajah Duduk untuk menulis makalah tentang "Implikasi Rabu Kliwon terhadap Stabilitas Ekonomi Makro dan Produksi Singkong".
+
+Ngantukpitu kembali menjadi kota yang tenang dan agak membosankan. Harga kalender bekas kembali normal, meskipun beberapa warga masih menyimpannya dengan harapan nilainya akan naik lagi jika ada sistem komputer global lain yang error. Bambang kembali ke rutinitasnya, mengarsipkan kalender bekas. Namun, kini ia melakukannya dengan sedikit rasa bangga tersembunyi. Ia mungkin hanya pegawai rendahan di kota kecil, tapi ia pernah memegang kunci yang (secara tidak sengaja) menyelamatkan ekonomi dunia. Dan sebagai penghargaan, Pak Lurah memberinya piagam kehormatan, dicetak dengan indah di bagian belakang kalender bekas bergambar bebek karet tahun 1992. Sungguh sebuah kehormatan yang... sesuai dengan absurditas semuanya.
+
+---
+
+**Illustration:** "A chaotic scene inside a dusty Javanese village office. A flustered, middle-aged clerk (Bambang) is holding an ancient-looking scroll (the calendar), while a flamboyant European woman (Madam Esmeralda) offers him a giant wheel of cheese, and an eccentric professor (Agastya) points wildly at a complex diagram of cassava roots and quantum physics drawn on a blackboard. Outside the window, men in black suits nervously try to stuff piles of old calendars into a briefcase. The overall mood is frantic but comical, with chickens possibly wandering through the office."

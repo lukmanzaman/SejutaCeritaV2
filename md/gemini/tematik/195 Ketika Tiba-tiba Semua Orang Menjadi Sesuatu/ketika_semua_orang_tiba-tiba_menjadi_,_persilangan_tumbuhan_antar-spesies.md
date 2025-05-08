@@ -1,0 +1,83 @@
+# Hari Ketika Asparagus Berkantor di Departemen Perizinan Lumut
+
+## Pagi yang Agak Berdaun di Megapolitan Sentosa Raya
+
+Megapolitan Sentosa Raya terbangun pada suatu Selasa pagi dengan perasaan yang agak... berbeda. Bukan jenis perbedaan karena tetangga sebelah memutuskan untuk mengecat pagarnya dengan warna ungu limau pada pukul tiga dini hari (kejadian yang cukup standar di Blok Cendana), melainkan perbedaan yang lebih bersifat... vegetatif.
+
+Warga pertama yang menyadarinya adalah Pak Broto Sulaiman, seorang pria yang dedikasinya pada birokrasi hanya bisa disaingi oleh ketidaksukaannya pada perubahan mendadak dan formulir yang tidak distandarisasi. Rutinitas paginya, yang biasanya melibatkan peregangan ringan, secangkir kopi pahit, dan menggerutu tentang lalu lintas bahkan sebelum ia melihatnya, terinterupsi oleh fakta bahwa kepalanya terasa agak berat dan, terus terang saja, sedikit seperti sayuran rebus. Ketika ia akhirnya berhasil menyeret diri ke cermin kamar mandi, ia mendapati bukan wajahnya yang biasa, yang menampilkan ekspresi kelelahan permanen dan sedikit kekecewaan eksistensial, melainkan sebuah kubis Brussel raksasa yang bertengger dengan gagah di atas lehernya. Tangannya, yang biasanya cekatan dalam memilah dokumen rangkap tiga, kini menyerupai cabang-cabang pohon ara yang ramping, lengkap dengan beberapa tonjolan kecil yang mencurigakan mirip bakal buah.
+
+"Oh, bagus," gumam Pak Broto, bukan pada pantulannya (karena kubis Brussel tidak punya mulut dalam pengertian konvensional, meskipun ia bisa merasakan getaran gumamannya di bagian inti batangnya), tetapi pada alam semesta secara umum. "Pasti gara-gara lembur mengurus izin penebangan pohon mahoni ilegal itu lagi. Aku tahu seharusnya aku tidak minum teh herbal penenang merek 'Ketenangan Klorofil' sebelum tidur." Perlu dicatat di sini, bahwa sebagai narator kisah ini, ingatan Pak Broto mungkin sedikit terpengaruh oleh proses fotosintesis tak terduga yang mulai terjadi di lapisan luar kepalanya yang baru. Ia cenderung mengaitkan segala sesuatu dengan pekerjaannya atau teh herbal aneh, mengabaikan kemungkinan lain yang lebih... fundamental.
+
+Kepanikan, seperti jamur di musim hujan, menyebar dengan cepat ke seluruh Megapolitan Sentosa Raya. Di apartemen mewah di seberang kota, Surtini Binti Kembang Sepatu, seorang sosialita yang tujuan hidupnya adalah menghadiri pembukaan butik dan mengomentari pilihan fesyen orang lain, menjerit (suara jeritannya sekarang lebih mirip desisan serbuk sari yang dilepaskan dengan keras) saat mendapati rambut pirangnya yang mahal telah digantikan oleh kelopak-kelopak kembang sepatu berwarna merah menyala yang mekar dengan agresif. Kulitnya, yang biasanya dirawat dengan krim impor berharga selangit, kini terasa kasar dan ditumbuhi duri-duri halus seperti mawar jenis 'Crimson Fury'. Masalah terbesarnya saat itu bukanlah transformasi itu sendiri, tetapi fakta bahwa warna merah menyala itu sama sekali tidak cocok dengan gaun haute couture berwarna chartreuse yang rencananya akan ia kenakan ke pesta amal "Selamatkan Bekicot Langka".
+
+Di sudut lain kota, di pasar induk yang kini lebih mirip hutan hujan mini daripada pusat perdagangan, Joko "Durio" Purnomo, mantan preman pasar yang reputasinya dibangun di atas tatapan mengintimidasi dan kemampuan menagih uang keamanan tanpa benar-benar mengatakan apa-apa, mendapati dirinya dalam posisi yang... menusuk. Sebagian besar tubuhnya kini tertutup kulit durian yang tebal dan berduri. Kehadirannya, yang dulu hanya membuat orang sedikit waspada, kini membuat mereka menjaga jarak aman minimal lima meter, terutama jika angin bertiup dari arahnya. Namun, ada sisi positifnya: tidak ada yang berani menolak ketika ia meminta 'sumbangan sukarela untuk perawatan taman kota'.
+
+Fenomena ini tidak pandang bulu. Dokter menjadi kaktus saguaro, pengacara berubah menjadi tanaman merambat jenis devil's ivy (yang ironisnya cukup pas), guru taman kanak-kanak menjadi bunga matahari ceria yang selalu menghadap ke sumber cahaya terdekat (yang seringkali adalah lampu jalan), dan bahkan Walikota Megapolitan Sentosa Raya, Bapak Purnomo Adiwijaya, dilaporkan telah bertransformasi menjadi pohon beringin yang sangat besar dan agung, akarnya kini menembus lantai marmer balai kota dan cabangnya memecahkan beberapa jendela di lantai dua. Rapat dewan kota ditunda tanpa batas waktu, terutama karena sebagian besar anggota dewan kini berakar kuat di kursinya masing-masing.
+
+## Birokrasi Botani dan Kekacauan Klorofil
+
+Di tengah kekacauan hijau ini, hanya ada satu orang yang melihat peluang untuk keteraturan: Pak Broto Sulaiman. Dengan semangat birokrasi yang kini ditenagai oleh fotosintesis ringan, ia bergegas (dengan langkah terseok-seok karena kakinya kini lebih mirip akar tunggang) ke kantornya, yang secara kebetulan namanya baru saja diubah dari 'Departemen Tata Kota dan Perizinan Bangunan Minor' menjadi 'Departemen Klasifikasi Flora Urbana Tak Terduga dan Regulasi Penyerbukan Silang'.
+
+"Keteraturan!" seru Pak Broto (suaranya kini mirip gesekan daun kering), sambil membanting sebuah map tebal ke mejanya (yang menyebabkan beberapa daun layu dari kepala kubis Brussel-nya rontok). "Yang kita butuhkan adalah sistem! Formulir! Kodefikasi!"
+
+Stafnya, yang kini terdiri dari campuran hibrida kaktus, pakis, dan beberapa jenis jamur yang tampak murung, hanya menatapnya dengan tatapan kosong (atau, dalam kasus jamur, hanya bergoyang sedikit).
+
+"Saya sudah merancang Formulir F-URT-001: Pernyataan Status Hibridasi Tumbuhan Spontan!" umum Pak Broto, mengacungkan selembar kertas yang ditulis dengan tergesa-gesa menggunakan getah yang keluar dari salah satu jari cabangnya. "Setiap warga wajib mengisi ini rangkap empat, dilampiri foto terbaru ukuran 4x6 yang menunjukkan fitur botanikal dominan, dan surat keterangan tidak sedang dalam proses pembusukan dari Departemen Kesehatan Tanaman Kota!"
+
+Seorang staf, yang bagian atas tubuhnya kini adalah bunga bangkai raksasa (sebelumnya ia bekerja di bagian pengaduan masyarakat, jadi ini mungkin semacam keadilan puitis yang kejam), mengeluarkan suara mendesis pelan yang mungkin berarti setuju, atau mungkin hanya sedang menarik lalat.
+
+Pak Broto, dalam narasinya yang agak bias ini, sering lupa menyebutkan bahwa formulir yang ia rancang memiliki pertanyaan-pertanyaan seperti: "Apakah Anda menghasilkan oksigen atau karbon dioksida pada malam hari?", "Sebutkan tiga jenis hama utama yang mengganggu Anda (kutu daun, ulat bulu, atau tetangga yang suka meminjam pupuk tanpa izin)?", dan "Berikan peringkat skala 1-5 untuk tingkat kebutuhan Anda terhadap sinar matahari langsung (1 = Seperti vampir yang alergi bawang putih, 5 = Seperti kadal gurun di tengah hari bolong)". Ia juga mengabaikan fakta bahwa sebagian besar warga tidak bisa lagi memegang pena, atau bahkan melihat formulir dengan jelas karena mata mereka telah digantikan oleh kuncup bunga.
+
+Sementara itu, Surtini Binti Kembang Sepatu menghadapi krisisnya sendiri. Kelopak rambutnya mulai layu di bawah lampu kantor yang berpendar keras. "Pupuk! Aku butuh pupuk!" ratapnya pada asisten pribadinya, seorang pemuda bernama Bambang yang kini menjadi tanaman bambu hias yang sangat tinggi dan kurus. "Bukan sembarang pupuk, Bambang! Aku butuh pupuk organik artisanal dari lereng gunung berapi yang dipanen saat bulan purnama oleh para biarawan yang bersumpah diam!"
+
+Bambang hanya bergoyang tertiup angin dari AC.
+
+Kabar tentang pupuk super bernama "Klorofil Ekstasi" mulai menyebar seperti spora jamur di pasar gelap. Konon, pupuk ini bisa membuat kelopak paling layu menjadi segar bugar, duri paling tumpul menjadi tajam mengancam, dan bahkan membuat hibrida buah-buahan menghasilkan rasa yang lebih eksotis. Harganya selangit, dan transaksinya dilakukan di gang-gang gelap di bawah naungan pohon-pohon pisang kipas yang baru tumbuh. Joko Durio, dengan insting preman dan kemampuan barunya untuk mendeteksi aroma kompos dari jarak jauh, mulai 'mengamankan' jalur distribusi pupuk ini, mengenakan 'pajak perlindungan klorofil' pada setiap transaksi. Semua orang begitu fokus pada fenomena pupuk ini, melupakan pertanyaan yang lebih mendasar: mengapa ini semua terjadi?
+
+## Laboratorium yang Terlupakan dan Venus Flytrap yang Mencurigakan
+
+Di tengah hiruk-pikuk fotosintesis massal dan perburuan pupuk, ada satu tempat yang relatif tenang: laboratorium Profesor Agastya Lingga, seorang ilmuwan botani yang dikenal karena eksperimennya yang... tidak konvensional dan kecenderungannya berbicara pada tanaman sukulennya seolah-olah mereka adalah rekan risetnya. Profesor Agastya menghilang secara misterius tepat sehari sebelum 'Peristiwa Penghijauan Besar', meninggalkan laboratoriumnya dalam keadaan kacau balau.
+
+Pak Broto, dalam kapasitas barunya sebagai Kepala Sementara Satuan Tugas Investigasi Penyebab Floralisasi Massal (jabatan yang ia ciptakan sendiri), memutuskan untuk menyelidiki laboratorium tersebut. Ia merasa ini adalah kesempatan emas untuk menerapkan Formulir Investigasi Tempat Kejadian Perkara Botanikal (F-ITKPB-001). Ia mengajak serta Surtini (dengan janji akses prioritas ke sumber air murni yang baru ditemukan di bawah gedung arsip) dan Joko Durio (karena tidak ada yang berani menghalangi jalan seseorang yang bisa melempar duri seukuran bola golf).
+
+Laboratorium itu adalah perwujudan mimpi buruk seorang petugas kebersihan dan surga bagi ahli botani gila. Tabung reaksi berisi cairan berwarna aneh bergelembung pelan, tumpukan buku tentang persilangan anggrek dan genetika lumut menggunung di sudut, dan di tengah ruangan, di bawah lampu pertumbuhan ungu yang berkedip-kedip, duduk sebuah pot berisi tanaman Venus Flytrap yang luar biasa besar. Tanaman itu tampak... waspada. Setiap kali seseorang bergerak terlalu dekat, perangkapnya akan membuka dan menutup dengan bunyi 'klak' yang agak mengganggu.
+
+"Lihat catatan ini!" seru Surtini, menunjuk sebuah buku catatan yang terbuka di meja. Kelopaknya sedikit mengembang karena kegembiraan penemuan (atau mungkin karena kelembaban di ruangan itu).
+
+Pak Broto mendekat, cabang-cabang jarinya bergetar sedikit. Catatan itu penuh dengan diagram aneh, rumus kimia yang tampak seperti coretan acak, dan kalimat-kalimat seperti: "Eksperimen #742: Introduksi gen kesadaran kognitif dari Mimosa pudica ke dalam pupuk cair universal. Efek samping: subjek uji (tanaman tomat) mulai mengeluh tentang kualitas tanah." atau "Hipotesis: Jika manusia bisa berfotosintesis, produktivitas kantor akan meningkat 40%, dengan asumsi ada cukup jendela."
+
+"Profesor gila ini..." gumam Joko Durio, durinya sedikit bergetar. "Dia pasti dalangnya."
+
+"Tunggu," kata Pak Broto, menunjuk satu entri terakhir tertanggal sehari sebelum kejadian. "Pupuk 'Harmoni Hijau Total' versi 3.14. Rilis terbatas melalui sistem penyiraman taman kota otomatis dan sampel gratis dalam promosi teh herbal 'Ketenangan Klorofil'. Efek amplifikasi gelombang radio tak terduga pada frekuensi siaran pagi 'Sentosa Ceria FM'. Perlu investigasi lebih lanjut... aduh, telat, harus mengejar diskon pupuk kandang di toko tani."
+
+Sebuah keheningan menyelimuti ruangan, hanya dipecah oleh bunyi 'klak' dari Venus Flytrap dan desisan samar dari Surtini yang menyadari bahwa teh herbal yang ia minum setiap malam sebelum tidur adalah 'Ketenangan Klorofil'.
+
+"Jadi..." Pak Broto memulai, inti kubis Brussel-nya berdenyut karena proses berpikir yang intens. "Bukan pasar gelap 'Klorofil Ekstasi'?"
+
+"Pupuk itu mungkin cuma pupuk biasa yang dijual mahal," kata Joko Durio, menggaruk salah satu durinya dengan hati-hati. "Pengalihan perhatian."
+
+"Dan siaran radio itu..." Surtini bergumam. "Aku selalu mendengarkan 'Sentosa Ceria FM' sambil minum teh... mereka memutar lagu dangdut koplo remix yang sama setiap pagi..."
+
+"Frekuensi spesifik!" Pak Broto berseru, beberapa daunnya rontok karena antusiasme. "Pupuk Profesor Agastya, yang entah bagaimana tersebar luas, bereaksi terhadap frekuensi dangdut koplo itu! Itu menjelaskan semuanya!" Tentu saja, sebagai narator yang tidak bisa diandalkan, Pak Broto mungkin menyederhanakan masalah. Bisa jadi ada faktor lain, seperti fase bulan atau tingkat polusi udara hari itu, tapi penjelasan dangdut koplo terdengar paling... memuaskan secara birokratis.
+
+Saat mereka merenungkan absurditas situasi ini, Venus Flytrap di tengah ruangan tiba-tiba bergerak. Bukan sekadar membuka dan menutup perangkapnya, tetapi seluruh batangnya berputar menghadap mereka. Dari tengah perangkap terbesarnya, sebuah suara kecil, serak, namun jelas terdengar.
+
+"Kalian terlambat," kata suara itu. "Fase kedua baru saja dimulai."
+
+Pak Broto, Surtini, dan Joko Durio saling pandang. Kepala kubis Brussel, kelopak kembang sepatu, dan kulit durian mereka secara kolektif menunjukkan ekspresi yang hanya bisa digambarkan sebagai "Oh, tidak, ada lagi?".
+
+## Fase Kedua dan Kebijaksanaan Asparagus
+
+Ternyata, 'fase kedua' melibatkan kemampuan baru bagi beberapa hibrida untuk berkomunikasi secara telepatik dengan jenis tumbuhan lain, yang menyebabkan kekacauan baru karena tiba-tiba semua orang bisa mendengar keluhan rumput liar tentang dipotong terlalu pendek atau aspirasi politik pohon beringin walikota.
+
+Pak Broto, yang transformasinya tampaknya memberinya semacam afinitas administratif, menemukan dirinya bisa memahami keluhan birokratis dari tanaman asparagus liar yang tumbuh di celah trotoar. Asparagus itu mengeluh tentang kurangnya formulir standar untuk meminta sinar matahari tambahan. Ini memberi Pak Broto ide cemerlang (atau setidaknya, ide yang sangat Broto-sentris).
+
+Ia menghabiskan minggu berikutnya merancang sistem komunikasi antar-spesies berbasis formulir, mengadakan rapat dengar pendapat dengan perwakilan dari faksi Kaktus Berduri, Aliansi Lumut Lembab, dan Serikat Pekerja Akar Serabut. Rapat-rapat ini seringkali berakhir dengan perdebatan sengit tentang hak air, perebutan lahan subur di taman kota, atau siapa yang paling berhak mendapatkan kompos terbaik. Surtini menjadi duta besar tidak resmi untuk komunitas Bunga Hias, menuntut perlakuan khusus dan pupuk berkualitas tinggi. Joko Durio, secara mengejutkan, menjadi mediator yang efektif, menggunakan kombinasi aroma mengintimidasi dan logika sederhana untuk menenangkan perselisihan (misalnya, "Kamu bunga matahari, kamu jamur. Kamu butuh matahari, kamu butuh teduh. Berbagi tempat atau saya jadikan kompos kalian berdua.").
+
+Keberadaan Profesor Agastya tetap menjadi misteri. Beberapa hibrida jamur mengaku telah 'merasakan' kehadirannya di sistem akar bawah tanah kota, sementara beberapa tanaman merambat bersumpah melihatnya berayun dari kabel listrik pada malam hari, menyenandungkan lagu dangdut koplo. Venus Flytrap di laboratoriumnya terus mengeluarkan pernyataan samar dan menuntut lalat yang lebih gemuk.
+
+Kehidupan di Megapolitan Sentosa Raya tidak pernah kembali normal, tetapi sebuah normalitas baru yang aneh mulai terbentuk. Gedung-gedung pencakar langit kini diselimuti tanaman merambat, jalan raya menjadi jalur hijau tempat berbagai hibrida berjemur atau menyerap nutrisi dari genangan air hujan, dan ekonomi lokal bergeser dari layanan jasa ke produksi pupuk dan pengendalian hama. Pak Broto Sulaiman, dari kantornya yang kini lebih mirip rumah kaca daripada ruang kerja, terus mengeluarkan memo dan formulir, mencoba menerapkan keteraturan pada kekacauan botani. Ia mungkin narator yang tidak bisa diandalkan, kepalanya mungkin kubis Brussel, dan ingatannya mungkin terganggu oleh fotosintesis, tetapi dedikasinya pada formulir rangkap empat tetap tak tergoyahkan. Ia bahkan mulai mengerjakan draf awal "Undang-Undang Dasar Republik Flora Megapolitan Sentosa Raya", dimulai dengan pasal pertama: "Setiap hibrida berhak atas sinar matahari, air, dan pupuk yang layak, sesuai dengan formulir pengajuan yang berlaku." Di kejauhan, sayup-sayup terdengar remix dangdut koplo dari radio lokal, dan di seluruh kota, daun-daun bergoyang pelan mengikuti irama.
+
+---
+
+**Illustration:** "A bustling city street in Megapolitan Sentosa Raya, transformed into a bizarre botanical landscape. Skyscrapers are covered in vines. In the foreground, Pak Broto Sulaiman, a man with a giant Brussels sprout for a head and fig tree branches for arms, bureaucratic expression, argues with Surtini Binti Kembang Sepatu, a woman with vibrant red hibiscus petals for hair and rose thorns on her skin, who looks distressed. Nearby, Joko 'Durio' Purnomo, a large man mostly covered in spiky durian skin, intimidatingly mediates a dispute between a sunflower-headed person and a mushroom-capped person over a patch of shade under a newly sprouted banana fan tree. The style is absurdist, slightly surreal, and humorous, reminiscent of quirky sci-fi illustrations, detailed."

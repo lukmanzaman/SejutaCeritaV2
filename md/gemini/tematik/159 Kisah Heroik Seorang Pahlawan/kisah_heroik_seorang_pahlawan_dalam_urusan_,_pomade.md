@@ -1,0 +1,63 @@
+# Minyak Pelicin Menuju Kejayaan
+
+## Balada Rambut yang Berduka
+
+Kota Metropolisyam, sebuah aglomerasi urban yang lebih terkenal karena populasi merpati jalannya yang secara matematis mustahil daripada pencapaian arsitekturalnya, sedang dilanda bencana. Bukan banjir meteor atau invasi alien penjual ensiklopedia antarplanet—meskipun keduanya pernah nyaris terjadi menurut arsip berita lokal yang kredibilitasnya setara dengan ramalan cuaca dari seekor bekicot—melainkan sesuatu yang jauh lebih personal dan menusuk harga diri kolektif: Wabah Ketombe Permanen dan Kekakuan Total, atau yang lebih dikenal dengan akronim mengerikannya, KPDKT.
+
+Narator kisah ini, yang kebetulan memiliki akses istimewa pada pikiran-pikiran terdalam beberapa tokoh kunci (atau setidaknya begitulah klaimnya), bisa memastikan bahwa KPDKT bukanlah lelucon. Dalam semalam, setiap helai rambut di kepala penduduk Metropolisyam—dari jambul walikota yang biasanya berdiri tegak menantang gravitasi hingga poni lempar para remaja emo yang bersembunyi di sudut-sudut kafe temaram—menjadi kaku seperti ijuk sapu yang baru saja dicelupkan ke dalam adonan semen kering. Lebih buruk lagi, serpihan putih seukuran kepingan salju mini mulai berguguran tanpa henti, menciptakan badai ketombe lokal di setiap ruangan ber-AC.
+
+Produk penata rambut, mulai dari pomade kelas atas dengan aroma kayu cendana dan air mata unicorn hingga gel murah meriah yang biasanya bisa membuat rambut punk berdiri lebih kokoh dari monumen nasional, semuanya gagal total. Mereka hanya melapisi kekakuan yang sudah ada dengan lapisan lengket yang tidak menyenangkan, membuat kepala penduduk terlihat seperti baru saja dicelupkan ke dalam toples selai nanas kadaluwarsa. Kepanikan melanda. Bursa saham anjlok karena para pialang terlalu sibuk menggaruk kepala dan meratapi nasib rambut mereka untuk bisa berteriak “Jual!” atau “Beli!”. Produktivitas kantor merosot tajam; rapat-rapat penting dibatalkan karena tidak ada yang berani tampil di depan umum dengan gaya rambut 'sapu ijuk berlumur selai'. Ini adalah krisis eksistensial, setidaknya bagi para penata rambut dan produsen sisir.
+
+Di tengah kekacauan inilah, seorang tokoh muncul dari ketidakjelasan, seorang pria yang namanya berbisik di lorong-lorong salon yang sepi dan di pabrik-pabrik pomade yang menghentikan produksinya. Namanya Barnabas Klimis.
+
+## Sang Ksatria Berjambul Licin
+
+Barnabas Klimis, sejujurnya, bukanlah tipe pahlawan yang akan Anda temukan di sampul majalah atau dalam epik kepahlawanan. Dia adalah pria paruh baya berperawakan sedikit membungkuk, dengan kecenderungan untuk berbicara terlalu banyak tentang viskositas berbagai jenis minyak rambut dan bahaya laten dari penggunaan hairspray berlebihan di ruangan tertutup. Profesinya? Secara resmi, dia adalah 'Konsultan Senior Higienitas Peralatan Tata Rambut' di sebuah perusahaan yang bahkan karyawannya sendiri tidak yakin apa sebenarnya yang mereka lakukan. Namun, dalam hatinya, dan menurut narator yang sangat objektif ini, Barnabas adalah seorang visioner, seorang maestro pomade, seorang ksatria berjambul licin yang ditakdirkan untuk menyelamatkan Metropolisyam dari cengkeraman KPDKT.
+
+Konon, hanya Barnabas yang menyadari gejala awal wabah ini. Beberapa minggu sebelum kekakuan massal melanda, dia sudah mengamati adanya perubahan subtil pada tekstur rambut klien-klien imajinernya (dia sering berlatih di depan cermin dengan manekin bernama Gondrongwati). Dia merasakan adanya "energi negatif statis" yang merayap, sebuah "disonansi folikular" yang mengganggu keseimbangan kosmik penataan rambut. Tentu saja, ketika dia mencoba memperingatkan atasannya, Tuan Pompadori—seorang pria yang gaya rambutnya sendiri tampak seperti tupai yang tersengat listrik—dia hanya disuruh kembali membersihkan sisa-sisa lilin lebah dari sisir nomor tujuh.
+
+Namun, Barnabas tidak menyerah. Di apartemennya yang sempit, yang dindingnya dipenuhi poster-poster gaya rambut era 50-an dan diagram struktur molekul keratin, dia memulai penelitiannya. Senjata utamanya bukanlah mikroskop elektron atau akselerator partikel, melainkan koleksi pomade antik miliknya yang luar biasa banyak dan sebuah sisir perak peninggalan kakek buyutnya. Sisir ini, yang tampak biasa saja kecuali ukirannya yang aneh menyerupai cumi-cumi sedang bermain saksofon, selalu memancarkan sedikit kehangatan saat dipegang. Keluarga Barnabas punya legenda turun-temurun bahwa sisir itu ditempa dari meteorit yang jatuh di kebun belakang saat gerhana bulan total, tapi kebanyakan orang menganggap itu hanya cara kakek buyutnya menjelaskan mengapa dia menghabiskan uang belanja seminggu untuk sebongkah logam mengkilap.
+
+## Komite Darurat dan Jingle yang Terlupakan
+
+Sementara Barnabas berjibaku dengan toples-toples pomade berdebu, Pemerintah Kota Metropolisyam, setelah beberapa hari berdebat sengit tentang apakah krisis ini disebabkan oleh polusi udara, konspirasi alien, atau kutukan dari penata rambut yang dipecat secara tidak adil, akhirnya membentuk Komite Darurat Pengelolaan Rambut (KDPR). Dipimpin oleh Dr. Alisja Kakuwati, seorang birokrat karir yang terkenal karena efisiensinya yang dingin dan gaya rambut cepaknya yang tidak pernah berubah sehelai pun (bahkan sebelum wabah KPDKT), komite ini segera terjebak dalam rapat-rapat tanpa akhir, presentasi PowerPoint yang membosankan tentang pH kulit kepala, dan perdebatan sengit mengenai anggaran untuk pengadaan sisir standar nasional.
+
+Barnabas, dengan naluri kepahlawanannya yang (menurut narator ini) tak tertandingi, tahu bahwa birokrasi tidak akan pernah bisa menyelesaikan masalah sehalus dan sepenting rambut. Dia harus bertindak sendiri. Kejeniusan Barnabas, sekali lagi perlu ditekankan, terletak pada kemampuannya melihat pola di tempat yang tidak terduga. Saat sedang frustrasi mengoleskan Pomade 'Cap Badak Ngamuk' (yang kini tak lebih efektif dari margarin cair) ke rambut Gondrongwati, telinganya menangkap suara samar dari radio tetangga sebelah: jingle iklan tua yang sudah lama tidak terdengar.
+
+"Rambut klimis, hati senang, pakai Cap Jengger Ayam! Berdiri tegak, takkan goyang, sepanjang haaaaariiii... Yaaam!"
+
+Jingle Pomade 'Cap Jengger Ayam' itu! Sebuah produk murah meriah yang identik dengan gaya rambut bapak-bapak kantoran era 80-an. Pomade itu sudah lama hilang dari peredaran, dianggap norak dan ketinggalan zaman. Tapi sesuatu dalam melodi sumbang dan liriknya yang konyol itu menggelitik ingatan Barnabas. Dia teringat pernah membaca sebuah artikel obskur di majalah Folikel Fantastis (edisi kolektor, tentu saja) tentang pendiri Pomade Cap Jengger Ayam, seorang ahli kimia eksentrik bernama Profesor Unggas Prakoso, yang dikabarkan menghilang secara misterius setelah mengklaim menemukan "formula anti-gravitasi rambut universal".
+
+Sebuah bola lampu imajiner—mungkin bertenaga pomade—menyala di atas kepala Barnabas. Dia bergegas ke tumpukan majalah lamanya, mengabaikan debu dan potensi tungau. Di sanalah artikel itu, terselip di antara tips merawat kumis melintang dan panduan memilih sisir sesuai bentuk kepala. Artikel itu menyebutkan rumor bahwa Profesor Unggas menyembunyikan formula rahasianya di tempat yang paling tidak terduga: lirik jingle iklannya sendiri!
+
+## Pertarungan Sisir dan Formula Tersembunyi
+
+Dengan semangat baru, Barnabas memutar ulang jingle itu di kepalanya. Rambut klimis, hati senang, pakai Cap Jengger Ayam! Itu dia! Terlalu jelas! Semua orang fokus pada efeknya (klimis, berdiri tegak), tapi bagaimana jika kuncinya ada pada bahan atau prosesnya? Bagaimana jika... Yaaam di akhir bukanlah sekadar teriakan aneh, tapi sebuah akronim? Atau anagram?
+
+Barnabas mengeluarkan papan tulis kecilnya dan mulai mencoret-coret. Dia mencoba membalik liriknya, membaca setiap huruf ketiga, mengganti vokal dengan konsonan terdekat berdasarkan frekuensi kemunculan dalam tabel periodik (metode standar pemecahan kode dalam dunia tata rambut, tampaknya). Berjam-jam dia bekerja, ditemani aroma samar pomade lavender basi dan suara dengkuran pelan dari Gondrongwati.
+
+Akhirnya, saat fajar menyingsing dan cahaya pucat menerobos jendela apartemennya yang kotor, Barnabas menemukannya. Jika Anda mengambil huruf pertama setiap kata benda dalam lirik (Rambut, hati, Cap, Jengger, Ayam, hari) dan menyusunnya kembali menggunakan sandi Caesar sederhana yang digeser tiga belas langkah (standar enkripsi pomade, tentu saja), lalu menambahkan Yaaam sebagai representasi molekuler dari Ytterbium-Actinium-Americium, Anda mendapatkan formula kasar untuk... sebuah penetralisir polimer statis berbasis lanthanida! Tentu saja! Kenapa tidak terpikirkan dari awal? Itu tersembunyi di depan mata semua orang selama ini!
+
+Namun, mengetahui formula saja tidak cukup. Barnabas membutuhkan katalisator, sesuatu untuk mengaktifkan properti penetralisir pada skala kota. Matanya tertuju pada sisir perak peninggalan kakek buyutnya yang tergeletak di meja. Sisir yang hangat saat disentuh. Sisir yang konon terbuat dari meteorit. Meteorit seringkali mengandung logam tanah jarang, termasuk... Ytterbium!
+
+Saat itulah Dr. Alisja Kakuwati dan dua petugas berjas dari KDPR mendobrak pintu apartemen Barnabas. Rupanya, seseorang (mungkin Tuan Pompadori yang iri) telah melaporkan aktivitas mencurigakan dan aroma kimia aneh dari unitnya.
+
+"Barnabas Klimis," ujar Dr. Kakuwati datar, rambut cepaknya tampak lebih kaku dari beton, "Anda ikut kami. Kami menerima laporan tentang eksperimen tata rambut ilegal."
+
+"Tunggu!" seru Barnabas, mengangkat sisir peraknya. "Saya punya solusinya! Krisis KPDKT ini! Jawabannya ada di jingle Cap Jengger Ayam dan sisir ini!"
+
+Dr. Kakuwati mengangkat alisnya yang nyaris tak terlihat. "Jingle iklan? Sisir tua? Tuan Klimis, saya khawatir stres akibat krisis ini telah mempengaruhi kewarasan Anda."
+
+"Tidak! Dengar!" Barnabas mulai menyanyikan jingle Cap Jengger Ayam dengan nada putus asa, sambil mengacungkan sisir peraknya. Saat dia mencapai bagian "...sepanjang haaaaariiii... Yaaam!" dan menyentuhkan sisir itu ke antena radio tua di sudut ruangan yang kebetulan sedang menyiarkan pengumuman darurat walikota, sesuatu yang aneh terjadi.
+
+Sisir perak itu mulai bersinar redup. Udara di ruangan bergetar. Dari antena radio, bukan hanya suara walikota yang keluar, tetapi juga gelombang energi tak terlihat yang menyebar ke seluruh kota melalui jaringan siaran. Di jalanan, orang-orang yang sedang meratapi rambut kaku mereka tiba-tiba merasakan sensasi geli di kulit kepala. Kekakuan itu mulai melunak. Ketombe berhenti berguguran seperti salju di bulan Juli. Dalam beberapa menit, rambut warga Metropolisyam kembali normal, bahkan mungkin sedikit lebih berkilau dari sebelumnya.
+
+Dr. Kakuwati dan para petugasnya hanya bisa melongo. Barnabas Klimis, sang konsultan higienitas rendahan, berdiri di tengah ruangan, sisir peraknya kini kembali normal, senyum tipis tersungging di bibirnya.
+
+Dunia mungkin takkan pernah tahu pengorbanan sesungguhnya atau kejeniusan murni di balik tindakan Barnabas Klimis hari itu. Laporan resmi KDPR menyebutkan bahwa krisis teratasi berkat "fluktuasi atmosferik yang tidak terduga" dan "penerapan protokol standar kebersihan rambut secara serentak". Sisir perak itu diklasifikasikan sebagai "artefak budaya minor dengan nilai sentimental". Jingle Cap Jengger Ayam kembali dilupakan.
+
+Namun, narator ini tahu yang sebenarnya. Barnabas Klimis, dengan pomade di hatinya dan sisir di tangannya, adalah pahlawan sejati Metropolisyam. Mungkin dia tidak mendapatkan medali atau parade, tapi setiap kali seseorang berhasil menata jambulnya dengan sempurna di pagi hari, mereka secara tidak sadar berterima kasih pada keberanian dan wawasan seorang pria yang melihat kepahlawanan dalam sebotol minyak rambut. Dan mungkin, hanya mungkin, narator ini adalah Barnabas sendiri, yang akhirnya punya waktu untuk menulis memoarnya setelah pensiun dari pekerjaannya yang kini berganti nama menjadi 'Analis Senior Dampak Folikular Akibat Interferensi Gelombang Radio'.
+
+---
+
+**Illustration:** "A slightly disheveled, middle-aged man named Barnabas Klimis, wearing a slightly-too-tight lab coat over a patterned shirt, standing triumphantly in a cluttered apartment filled with pomade jars and vintage hair styling posters. He is holding aloft an ornate, slightly glowing silver comb shaped like a squid playing a saxophone, pointing it towards an old-fashioned radio antenna from which visible, shimmering energy waves are emanating. Outside the dirty window, the city skyline of Metropolisyam can be seen, with tiny figures below looking up in amazement as their stiff, flaky hair visibly softens and returns to normal. The overall mood is absurdly heroic and slightly greasy. Style: retro cartoon with a touch of surrealism."

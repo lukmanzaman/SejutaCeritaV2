@@ -1,0 +1,47 @@
+# Pakaian Pemicu Polemik Perkotaan
+
+## Sebuah Penemuan yang Tidak Direncanakan dan Sedikit Berwarna Aneh
+
+Bambang Prakoso, seorang pria yang eksistensinya di kantor arsip pemerintah daerah lebih sering ditandai oleh bunyi stapler-nya daripada kontribusi signifikannya, menemukan sebuah objek yang akan mengganggu ketenangan relatif hidupnya. Tersembunyi di bawah tumpukan map berwarna krem yang monoton dan formulir permintaan cuti yang ditolak, tergeletak sebuah jaket. Bukan sembarang jaket. Warnanya adalah sebuah perdebatan optik yang sengit; sebagian orang mungkin menyebutnya jingga terbakar matahari, yang lain bersikeras itu ungu terong yang malu-malu, sementara beberapa pengamat dengan pencahayaan yang tepat mengklaim melihat semburat hijau lumut yang samar. Singkatnya, warnanya adalah bencana diplomatik dalam dunia palet.
+
+Jaket itu terasa anehnya nyaman, seolah-olah dirancang oleh seseorang yang benar-benar memahami kontur punggung seorang pegawai rendahan yang menghabiskan sebagian besar harinya membungkuk di atas dokumen berdebu. Yang lebih menarik adalah label kecil yang dijahit dengan agak miring di bagian kerah. Dengan huruf kapital yang tegas namun sedikit gemetar, tertulis: "PROPERTI DEPARTEMEN X - PERINGATAN: MUNGKIN MERUPAKAN PARODI TIDAK RESMI". Bambang, yang naluri kepemilikannya terhadap barang tak bertuan setajam elang yang melihat tikus dari ketinggian lima puluh meter (atau setidaknya setajam orang yang melihat donat gratis di ruang rapat), memutuskan untuk mengadopsi jaket tersebut. Toh, siapa pula Departemen X itu? Mungkin divisi yang mengurusi hal-hal yang tidak cukup penting untuk diberi nama yang jelas.
+
+## Kehidupan Baru di Apartemen Sederhana dan Munculnya Gejala Ganjil
+
+Kembali ke kediamannya yang sederhana di Apartemen Menara Pelangi Senja (nama yang jauh lebih megah daripada kenyataan bangunannya yang didominasi warna abu-abu kusam) di pinggiran Depok, Bambang menggantungkan jaket barunya di belakang pintu. Segera, hal-hal aneh mulai terjadi, meskipun dalam skala yang sangat, sangat domestik. Puspita, kucing anggora milik tetangga sebelah yang biasanya ramah dan suka minta dielus, kini menolak melintasi ambang pintu apartemen Bambang, mendesis dengan curiga ke arah jaket berwarna ambigu itu. Lebih menjengkelkan lagi, sinyal Wi-Fi Bambang, yang biasanya sudah payah, kini mengalami fluktuasi liar setiap kali jaket itu berada dalam radius lima meter dari router. Kecepatan unduhnya turun drastis, seolah-olah jaket itu menyedot bandwidth untuk tujuan misteriusnya sendiri (mungkin mengunduh pembaruan firmware untuk warna berikutnya).
+
+Masalah sebenarnya dimulai ketika Ibu Ratna, Ketua RT yang menganggap posisinya setara dengan kepala negara kecil, melihat jaket itu saat melakukan inspeksi rutin lorong (inspeksi yang tujuannya lebih untuk mengumpulkan gosip daripada memeriksa kebersihan). Matanya menyipit. "Jaket apa itu, Pak Bambang?" tanyanya, nada suaranya menyiratkan bahwa jaket itu mungkin melanggar beberapa peraturan tak tertulis tentang kesopanan tekstil. "Warnanya... tidak kondusif untuk harmoni komunal."
+
+Bambang mencoba menjelaskan penemuannya, tetapi Ibu Ratna sudah terlanjur curiga. Beliau menyatakan bahwa jaket tersebut "tidak sesuai dengan standar estetika kompleks" – standar yang, kebetulan, baru saja ia formulasikan di benaknya detik itu juga. Investigasi pun dimulai.
+
+Sementara itu, Pak Tejo, pemilik warung kelontong "Serba Ada Tapi Kadang Kadaluarsa" di lantai dasar, turut menyumbang kekisruhan. Berbekal informasi dari grup WhatsApp "Paguyuban Bapak-Bapak Kompleks", ia menyebarkan teori konspirasi. "Itu jaket prototipe agen BIN yang gagal," bisiknya pada pelanggan yang membeli sebungkus kopi sachet. "Warnanya itu kamuflase urban, tapi gagal total. Atau," tambahnya dengan nada lebih dramatis, "itu jaket kutukan! Siapa pun yang memakainya bakal apes terus rezekinya, saldo Gopay-nya tiba-tiba nol!"
+
+Bambang sendiri mulai merasa sedikit aneh. Bukan hanya karena tatapan curiga dari tetangga atau sinyal Wi-Fi yang sekarat. Ia mendapati dirinya memiliki keinginan kuat untuk makan keripik singkong rasa balado pedas level 15, sesuatu yang biasanya ia hindari karena pencernaannya yang sensitif. Apakah ini pengaruh jaket? Atau hanya efek samping dari stres menghadapi Ibu Ratna?
+
+Keanehan di kompleks semakin menjadi-jadi. Lampu neon di lorong lantai tiga mulai berkedip-kedip, bukan kedipan biasa tanda mau putus, tapi membentuk pola titik-garis yang rumit. Seorang mahasiswa yang kebetulan hafal sandi Morse mencoba menerjemahkannya, namun hasilnya hanyalah rangkaian huruf acak "ZGQ-XRT-PFF". Mesin cuci umum di ruang laundry tiba-tiba mogok, menolak mencuci apa pun kecuali kaus kaki sebelah kiri. Kecurigaan kolektif, didorong oleh bisikan Pak Tejo dan tatapan tajam Ibu Ratna, mulai mengerucut pada satu tersangka utama: jaket jingga-ungu-hijau milik Bambang.
+
+## Penyelidikan Mencapai Klimaks yang Tidak Terlalu Klimaks
+
+Ibu Ratna, dengan semangat seorang detektif swasta yang dibayar per jam, menggali arsip-arsip lama kompleks yang tersimpan di gudang berdebu di sebelah tempat pembuangan sampah. Di antara tumpukan notulen rapat pemilihan ketua Karang Taruna tahun 1995 dan proposal perbaikan taman bermain yang tidak pernah terwujud, ia menemukan sebuah dokumen krusial: catatan rapat Panitia Perayaan HUT RI ke-53, Agustus 1998.
+
+Dan di sanalah jawabannya terungkap, dalam bentuk yang paling antiklimaks. "Departemen X" ternyata bukanlah divisi rahasia pemerintah. Itu adalah nama seksi perlengkapan panitia lomba menghias gapura tingkat RT tersebut. Jaket berwarna aneh itu adalah salah satu dari tiga prototipe seragam panitia yang diajukan. Prototipe ini ditolak mentah-mentah oleh mayoritas anggota panitia karena warnanya dianggap "terlalu meriah secara ofensif" dan "tidak mencerminkan semangat perjuangan yang khidmat".
+
+Label "PROPERTI DEPARTEMEN X - PERINGATAN: MUNGKIN MERUPAKAN PARODI TIDAK RESMI" ditambahkan oleh sekretaris panitia saat itu, seorang pemuda bernama Suryono yang desain jaketnya (warna krem polos dengan logo garuda kecil di dada) akhirnya dipilih. Suryono, yang merasa kesal karena prototipe warna-warni itu sempat mendapat pujian dari beberapa ibu-ibu PKK, menambahkan label itu sebagai bentuk sarkasme pasif-agresif, menyiratkan bahwa jaket aneh itu adalah parodi dari konsep seragam panitia yang sesungguhnya. Jaket itu kemudian hilang entah kemana, kemungkinan besar terbuang bersama sisa-sisa dekorasi gapura, sebelum akhirnya mendarat di kantor arsip tempat Bambang bekerja bertahun-tahun kemudian melalui serangkaian peristiwa yang terlalu membosankan untuk diceritakan.
+
+Lalu bagaimana dengan semua kejadian aneh? Lampu Morse? Mesin cuci pilih kasih? Kucing fobia jaket?
+
+Dalam rapat RT darurat yang diadakan di balai serbaguna yang pengap, kebenaran lain terungkap. Pak Tejo, di bawah tekanan interogasi Ibu Ratna (yang mengancam akan melaporkan praktik penjualan mi instan yang dua bulan melewati tanggal kedaluwarsa), akhirnya mengaku. Ternyata, dialah dalang di balik semua sabotase kecil itu. Motifnya? Kesal karena pemilik apartemen menaikkan biaya sewa warungnya sebesar lima puluh ribu rupiah per bulan. Ia sengaja merusak saklar lampu, mengutak-atik timer mesin cuci, dan bahkan menyemprotkan sedikit cairan pengusir serangga (yang dibenci kucing) ke arah jaket Bambang saat tidak ada yang melihat, berharap kekacauan itu akan membuat pengelola pusing dan membatalkan kenaikan sewa. Jaket Bambang hanyalah kambing hitam yang sempurna karena warnanya yang memang mencurigakan.
+
+## Resolusi yang Biasa Saja dan Keripik Singkong
+
+Suasana rapat RT yang tadinya tegang berubah menjadi canggung. Misteri besar yang menyelimuti kompleks selama seminggu terakhir ternyata hanyalah kombinasi dari jaket panitia 17-an yang gagal dan aksi balas dendam receh seorang pemilik warung. Jaket itu, yang tadinya dianggap sebagai artefak misterius atau pembawa sial, kini hanya dilihat sebagai sepotong kain berwarna norak dengan sejarah yang agak konyol.
+
+Bambang merasa campuran antara lega dan sedikit kecewa. Bagian dirinya berharap jaket itu benar-benar memiliki kekuatan super atau berasal dari dimensi lain. Tapi di sisi lain, ia senang tidak lagi menjadi pusat perhatian dan kecurigaan.
+
+Pak Tejo dihukum membersihkan selokan kompleks selama sebulan penuh. Ibu Ratna, puas karena berhasil "memecahkan kasus", segera beralih ke masalah berikutnya: menentukan warna cat baru untuk pos satpam.
+
+Dan Bambang? Ia memutuskan untuk tetap menyimpan jaket itu. Mengapa? Karena alasan paling sederhana: jaket itu memang luar biasa nyaman. Selain itu, entah sugesti atau bukan, keripik singkong balado level 15 terasa jauh lebih nikmat saat ia memakainya sambil menonton sinetron di malam hari. Mungkin jaket itu memang memiliki sedikit keajaiban tersendiri, keajaiban sederhana yang hanya bisa dirasakan oleh pemakainya. Atau mungkin ia hanya mulai terbiasa dengan warnanya. Siapa tahu? Dan, sejujurnya, siapa yang peduli? Ada keripik yang harus dihabiskan.
+
+---
+
+**Illustration:** "A slightly overweight Indonesian man in an ill-fitting, absurdly colored jacket (shifting between orange, purple, and hints of green) standing nervously in a chaotic apartment complex meeting. Around him, an angry landlady points accusingly, a shifty shopkeeper tries to look innocent, and a cat glares suspiciously at the jacket from a safe distance. The meeting minutes from 1998 about a failed committee uniform are visible on a table. The overall mood is comically tense and bureaucratic."

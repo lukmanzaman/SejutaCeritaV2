@@ -1,0 +1,56 @@
+# Patung Itu Memutuskan Ganti Baju
+
+## Sebuah Pagi yang Lebih Aneh dari Biasanya
+
+Kota Metropoliville memiliki sebuah monumen kebanggaan, atau setidaknya sesuatu yang diharapkan menjadi kebanggaan oleh komite perencanaan kota beberapa dekade lalu. Namanya Monumen Gerbang Kejayaan Metropolitan, sebuah struktur beton masif yang bentuknya, jika Anda bertanya pada orang yang jujur (dan mungkin sedikit mabuk), agak mirip tumpukan kotak sepatu yang ditinggalkan raksasa pelupa. Ia berdiri megah, atau setidaknya berdiri sangat tinggi, di alun-alun utama, berfungsi sebagai latar belakang swafoto yang membosankan dan tempat burung merpati mendiskusikan urusan penting mereka.
+
+Namun, pada suatu Selasa pagi yang seharusnya berjalan normal seperti selasa-selasa membosankan lainnya, sesuatu yang sangat tidak selasa terjadi. Monumen Gerbang Kejayaan Metropolitan telah... berubah. Bukan perubahan kecil seperti grafiti baru atau tambahan sarang burung merpati. Ini adalah perubahan total. Struktur kotak sepatu raksasa itu lenyap, digantikan oleh sesuatu yang... sulit dideskripsikan. Bayangkan sebuah penyumbat wastafel kuningan raksasa, setinggi gedung tiga lantai, dengan ukiran relief bebek-bebek kecil yang tampak sedang bergosip di sepanjang tepinya. Warnanya perunggu kusam, seolah-olah baru diangkat dari dasar danau tempat peradaban kuno membuang peralatan ledeng mereka yang gagal.
+
+Kepanikan melanda Metropoliville dengan kecepatan gosip di grup ibu-ibu arisan. Telepon darurat berdering tanpa henti. Teori-teori liar bermunculan lebih cepat daripada jamur di musim hujan: invasi alien dengan selera seni yang buruk, lelucon rumit dari mahasiswa fakultas seni rupa yang terlalu banyak waktu luang, atau mungkin efek samping misterius dari pabrik saus tomat di pinggir kota. Bapak Wibawa Luntur, Kepala Dinas Pariwisata dan Kepanikan Publik, terlihat berlarian di alun-alun sambil memegangi kepalanya, sesekali berhenti untuk menatap monumen baru itu dengan ekspresi campuran antara ngeri dan ingin muntah. Media meliputnya seolah-olah kiamat telah tiba dalam bentuk peralatan sanitasi raksasa.
+
+## Investigasi Setengah Hati dan Birokrasi Setengah Matang
+
+Paksi Pradonggo, seorang jurnalis dari koran lokal "Kabar Kemarin Sore" yang terkenal karena skeptisismenya (dan kebiasaannya kehilangan kacamata), ditugaskan meliput fenomena aneh ini. Wawancaranya dengan saksi mata hanya menghasilkan kumpulan deskripsi yang semakin membingungkan. "Saya yakin melihat kilatan cahaya ungu tepat sebelum berubah!" seru seorang wanita paruh baya yang membawa anjing pudel gugup. "Bukan ungu, bodoh! Itu jelas bau seperti roti panggang gosong yang dicampur kaus kaki basah!" bantah seorang pria bertopi fedora yang mengaku sebagai pengamat fenomena independen. Paksi mencatat semuanya dengan tulisan tangan yang hanya bisa dibaca oleh dirinya sendiri (dan itu pun hanya pada hari Kamis ganjil).
+
+Sementara itu, kepolisian membentuk Satuan Tugas Khusus Investigasi Fenomena Arsitektural Tak Terduga (STSIFATU), yang rapat pertamanya lebih banyak dihabiskan untuk memperdebatkan apakah biskuit jahe atau kue keju yang lebih cocok disantap bersama kopi tubruk saat membahas kemungkinan serangan makhluk antar-dimensi. Kesimpulan sementara mereka: "Sesuatu yang aneh telah terjadi. Perlu penyelidikan lebih lanjut. Mungkin kita pesan pizza?"
+
+Di sudut kota yang lain, di sebuah gedung pemerintah berwarna krem pucat yang bahkan tidak disadari keberadaannya oleh Google Maps, Guntur Gemetar sedang berkeringat dingin. Dia adalah Staf Junior Divisi Implementasi Hipotetis di Departemen Pelestarian Retrospektif dan Rekonstruksi Estetika Monumen Non-Eksisten dan/atau Hipotetis (DPRREMNEd/aH), sebuah nama yang sengaja dibuat panjang agar tidak ada yang mau repot-repot menanyakannya. Di mejanya, sebuah mesin seukuran microwave dengan banyak tombol berkedip-kedip dan antena melingkar mengeluarkan suara mendesis pelan. Di layar kecilnya tertulis: "Revisualisasi Krono-Estetika #47B Berhasil Diterapkan pada Koordinat Alun-Alun Utama. Estimasi Kesalahan: Signifikan." Guntur menelan ludah. Sepertinya dia baru saja melakukan sesuatu yang sangat, sangat tidak hipotetis.
+
+## Departemen yang Seharusnya Tidak Pernah Ada
+
+DPRREMNEd/aH adalah buah pikiran Walikota Metropoliville sebelumnya, seorang pria eksentrik bernama Barnabas Bingung, yang percaya bahwa sejarah tidak hanya tentang apa yang terjadi, tetapi juga tentang apa yang mungkin terjadi jika selera arsitekturnya berbeda. Departemen ini didirikan dengan anggaran yang sangat kecil dan tujuan yang sangat kabur: "Untuk secara proaktif mengarsipkan dan membayangkan warisan arsitektural alternatif demi pengayaan perspektif historis masa depan." Dalam praktiknya, ini berarti Guntur dan beberapa pegawai lainnya menghabiskan hari-hari mereka mendesain ulang bangunan-bangunan terkenal dalam gaya Gotik, Art Deco, atau "Gaya Paman Herman yang Suka Membuat Patung dari Tutup Botol", lalu menyimpannya dalam folder berlabel "Jangan Dibuka Sampai Tahun 2525".
+
+Kepala Departemen, Ibu Agni Menggelegar, adalah seorang wanita dengan tatapan tajam dan keyakinan mutlak pada pentingnya "estetika retroaktif imajiner". Pagi itu, sebelum Guntur sempat mengaku, Ibu Agni memanggilnya. "Guntur," katanya dengan suara menggelegar yang membuat pot kaktus di meja Guntur bergetar, "Saya dengar ada sedikit... perkembangan di alun-alun. Ini pasti bagian dari paradigma disrupsi visual yang kita canangkan! Sebuah intervensi berani terhadap kemapanan estetika urban! Jelaskan metodologi Anda!" Guntur hanya bisa mengangguk-angguk seperti boneka pajangan mobil, terlalu takut untuk mengakui bahwa "metodologi"-nya melibatkan rasa bosan, tombol merah besar bertuliskan "JANGAN DITEKAN", dan rasa penasaran tentang seperti apa Monumen Gerbang Kejayaan jika terlihat lebih... vintage.
+
+## Ketika Tombol Merah Lebih Menggoda dari Akal Sehat
+
+Ceritanya begini: kemarin sore, Guntur merasa sangat bosan. Pekerjaannya hari itu adalah membayangkan bagaimana rupa Balai Kota jika dibangun menggunakan sisa material pembangunan stadion sepak bola tahun 1978. Setelah tiga jam menatap denah balai kota dan katalog pipa PVC bekas, Guntur melihat prototipe Mesin Revisualisasi Krono-Estetika yang baru tiba. Mesin itu seharusnya hanya digunakan untuk membuat hologram miniatur dari desain-desain hipotetis mereka. Tapi ada satu tombol merah besar yang tampak sangat menggoda.
+
+"Hanya coba sedikit," pikir Guntur. Dia mengambil replika miniatur Monumen Gerbang Kejayaan dari mejanya, meletakkannya di platform mesin, dan mulai memasukkan parameter. Dia ingin melihat versi "vintage era Depresi Besar dengan sentuhan surealisme Belgia". Entah bagaimana, mungkin karena dia salah mengetik titik desimal atau karena mesin itu memang dirakit oleh orang yang lebih ahli membuat roti lapis daripada sirkuit, koordinat targetnya meleset dari miniatur di depannya ke monumen asli di pusat kota. Ada percikan api kecil, suara bzzzt yang aneh, dan miniatur di depannya tetap berbentuk kotak sepatu. Guntur menganggap mesinnya rusak dan mematikannya, tidak menyadari bahwa di seberang kota, sebuah ikon sedang bertransformasi menjadi sesuatu yang akan membuat para sejarawan seni menangis. Ketika menyadari kesalahannya pagi ini, naluri birokratnya mengambil alih: panik, lalu tutupi jejak. Dia menyiram mesin itu dengan sisa kopi paginya (yang ternyata membuatnya semakin rusak) dan menyembunyikan kabel dayanya di dalam pot tanaman Philodendron yang tampak murung.
+
+## Kebenaran yang Lebih Aneh dari Fiksi (dan Jauh Lebih Bodoh)
+
+Paksi Pradonggo, yang hampir menyerah dan memutuskan untuk menulis berita tentang pola migrasi baru kecoa di selokan kota, tiba-tiba mendapat telepon dari nomor tak dikenal. Suara berbisik memberinya petunjuk tentang sebuah departemen aneh di gedung pemerintah krem. Dengan semangat investigasi yang baru (dan kacamata yang secara ajaib ditemukan di saku jaketnya), Paksi menuju DPRREMNEd/aH.
+
+Konfrontasi pun terjadi. Paksi, dengan buku catatannya siap, berhadapan dengan Pak Wibawa Luntur yang masih pucat, dan Ibu Agni Menggelegar yang tampak bangga. "Jadi, departemen Anda yang bertanggung jawab atas... benda itu?" tanya Paksi.  
+"Bertanggung jawab adalah kata yang negatif," sahut Ibu Agni. "Kami lebih suka menyebutnya 'memfasilitasi dialog estetika lintas waktu'. Ini adalah terobosan!"  
+"Terobosan? Itu penyumbat wastafel raksasa!" seru Pak Wibawa.  
+Saat itulah Guntur, didorong oleh rasa bersalah (dan kemungkinan kehilangan pekerjaannya), menyela dengan gagap. "Sebenarnya... itu salah saya. Saya hanya... saya hanya ingin tahu bagaimana jadinya kalau didesain oleh Paman Herman..."
+
+Keheningan canggung menyelimuti ruangan, hanya dipecah oleh suara mendesis dari mesin kopi di sudut. Kebenaran, ternyata, jauh lebih absurd dan jauh lebih bodoh daripada teori alien atau lelucon mahasiswa. Itu adalah hasil dari seorang birokrat junior yang bosan dan sebuah mesin yang terlalu canggih untuk kebaikannya sendiri.
+
+## Resolusi yang Tidak Menyelesaikan Apa Pun
+
+Upaya mengembalikan monumen ke bentuk aslinya gagal total. Mesin Revisualisasi Krono-Estetika, setelah disiram kopi oleh Guntur, kini hanya bisa menghasilkan hologram roti bakar dan sesekali mengeluarkan bau kaus kaki basah. Manualnya, ternyata, ditulis dalam bahasa Swahili kuno yang hanya dipahami oleh tiga akademisi di Finlandia, yang semuanya sedang berlibur panjang.
+
+Metropoliville terpaksa menerima takdirnya: memiliki monumen paling aneh di belahan bumi selatan. Anehnya, setelah beberapa minggu, turis mulai berdatangan justru untuk melihat "Penyumbat Bebek Perunggu Raksasa" itu. Jumlah swafoto di alun-alun meningkat drastis. Pak Wibawa Luntur, meskipun masih bingung, mulai melihat sisi positifnya (dan potensi peningkatan pendapatan daerah).
+
+Guntur Gemetar tidak dipecat. Sebagai gantinya, dia dipindahkan ke Sub-Bagian Pengarsipan Debu Hipotetis dan Analisis Kelembaban Karpet Kantor, sebuah posisi yang diciptakan khusus untuknya. Ibu Agni Menggelegar segera menulis makalah setebal 200 halaman berjudul "Ketidaksengajaan Birokratis sebagai Katalisator Paradigma Baru dalam Estetika Urban Pascamodern: Studi Kasus Monumen Metropoliville".
+
+Paksi Pradonggo menulis artikel investigasinya yang brilian, mengungkap seluruh kisah absurd itu. Namun, editornya, seorang pria pragmatis bernama Pak Susah Percaya, menolaknya. "Terlalu dibuat-buat, Paksi," katanya. "Pembaca kita lebih tertarik pada kenaikan harga bawang merah. Fokus saja ke sana."
+
+Dan begitulah, kehidupan di Metropoliville kembali normal, atau senormal mungkin di kota yang alun-alunnya kini dijaga oleh penyumbat wastafel raksasa dengan ukiran bebek. Warga kota perlahan mulai terbiasa, bahkan ada yang mengklaim melihat salah satu bebek itu mengedipkan mata padanya. Tapi itu mungkin hanya efek samping dari saus tomat lokal.
+
+---
+
+**Illustration:** "A ridiculously oversized, tarnished brass sink plunger monument, complete with whimsical small duck carvings along its rim, towering over a modern city square. Tiny, bewildered people in bowler hats and overly serious business suits are pointing and scratching their heads below. One official-looking figure is desperately trying to measure the monument with a ridiculously small tape measure. The sky is painted in an unsettling, slightly nauseous shade of beige."

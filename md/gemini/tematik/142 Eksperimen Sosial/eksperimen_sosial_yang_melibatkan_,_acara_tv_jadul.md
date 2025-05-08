@@ -1,0 +1,45 @@
+# Studio Debu Kenangan
+
+### Awal Mula yang Agak Lengket
+
+Semua bermula dari formulir. Bukan sembarang formulir, tentu saja, tapi formulir daring yang menjanjikan "Pengalaman Nostalgia Interaktif Berhadiah Kejutan". Saya, Bambang Eko Purnomo, seorang pria paruh baya yang koleksi perangkonya lebih menarik daripada kehidupan sosialnya, mengkliknya. Lebih tepatnya, saya tidak sengaja mengkliknya ketika mencoba menutup iklan pop-up obat kuat herbal yang entah kenapa selalu muncul saat saya mencari resep gulai kambing. Satu klik ceroboh, beberapa isian data diri yang saya yakin tidak akurat (saya menulis hobi saya "mengamati pola awan kumulonimbus sambil minum es teh manis"), dan tiba-tiba, seminggu kemudian, sebuah van berwarna krem pudar dengan logo ambigu mirip gabungan antara stasiun TV lokal dan koperasi simpan pinjam, menjemput saya.
+
+Van itu membawa saya ke sebuah gedung yang tampak seperti dibangun pada era ketika warna cokelat dianggap sebagai puncak inovasi desain interior. Di dalamnya, bukan lobi modern yang saya harapkan (atau setidaknya, yang saya lihat di brosur digital yang menyertainya, yang menampilkan gambar pantai dan lumba-lumba), melainkan replika studio TV tahun 1980-an yang begitu akurat hingga saya bisa mencium samar-samar bau debu, kapur barus, dan keputusasaan karier presenter yang memudar.
+
+"Selamat datang di Proyek Revitalisasi Memori Kolektif, Sesi Beta!" sambut seorang pria dengan setelan safari krem yang terlalu ketat dan senyum yang membeku permanen. Namanya Pak Anu Wijaya, dan dia berbicara dengan intonasi presenter kuis keluarga jadul yang antusiasmenya terasa sedikit dipaksakan, seolah-olah di belakang punggungnya ada seseorang yang menodongkan pistol berisi cairan pembersih lantai.
+
+### Aturan Main yang Menggelikan
+
+Saya ternyata bukan satu-satunya "peserta". Ada sekitar selusin orang lain, kumpulan individu yang tampaknya sama bingungnya dengan saya. Ada Ibu Ratmi, seorang wanita paruh baya yang membawa tas rajut berisi perlengkapan merenda dan tatapan kompetitif yang mengerikan; Pak Joko, pensiunan guru sejarah yang terus-menerus mengoreksi detail dekorasi studio ("Kursi ini model tahun '87, bukan '85!"); dan seorang pemuda bernama Didit yang matanya bergerak liar, seolah mencari colokan Wi-Fi di antara properti kardus berbentuk pohon kelapa.
+
+Pak Anu menjelaskan "eksperimen sosial" ini. Kami akan hidup di dalam replika studio ini selama periode yang tidak ditentukan, berpartisipasi dalam reka ulang sebuah acara TV jadul legendaris bernama "Riang Gembira Keluarga Sejahtera". Konon, tujuannya adalah untuk mengukur dampak nostalgia terstruktur pada kohesi sosial dan kemampuan pemecahan masalah. Atau semacam itulah. Penjelasan Pak Anu cenderung melompat-lompat antara jargon psikologi sosial dan iklan deterjen bubuk.
+
+Aturannya absurd. Kami harus mengenakan pakaian dari era itu (saya mendapat kemeja batik lengan panjang dengan motif yang tampak seperti peta konstelasi yang digambar oleh anak TK). Kami harus berbicara dengan gaya bahasa formal namun ceria khas masa itu. Dan yang terpenting, kami harus berpartisipasi dalam segmen-segmen "Riang Gembira Keluarga Sejahtera" setiap hari. Hadiahnya? Barang-barang yang tampaknya juga terjebak dalam pusaran waktu: setrika arang (masih dalam kotaknya!), panci aluminium cap Kijang Mas, dan voucher belanja di toko kelontong yang sudah tutup dua dekade lalu.
+
+Sesi kuis pertama adalah bencana komedi. Pertanyaannya berkisar dari "Sebutkan nama-nama ikan air tawar yang populer di pasar induk tahun 1983" hingga "Siapakah nama pemeran antagonis dalam sinetron 'Intrik di Kebun Teh' episode 17?". Ibu Ratmi menjawab setiap pertanyaan dengan kecepatan kilat, meskipun jawabannya seringkali salah dan melibatkan resep masakan. Pak Joko mencoba memberikan konteks sejarah untuk setiap jawaban. Didit mencoba meretas sistem skor menggunakan kalkulator Casio yang dibawanya. Saya? Saya hanya berhasil menyebutkan "ikan lele" sebelum bel tanda waktu habis berbunyi nyaring, memekakkan telinga, dan tampaknya, juga sedikit menggetarkan lampu gantung di atas kami.
+
+### Kejanggalan di Balik Layar Palsu
+
+Hari-hari berlalu dalam kabut nostalgia artifisial. Kami makan makanan katering yang rasanya seperti masakan rumah sakit yang mencoba tampil meriah. Kami tidur di bilik-bilik sempit di belakang set studio yang dindingnya terbuat dari triplek tipis. Kami dipaksa mengikuti segmen "Tantangan Fisik Keluarga" yang melibatkan hal-hal seperti lomba balap karung di lorong sempit atau mencoba menyusun menara dari kaleng biskuit Khong Guan tanpa membuatnya roboh (sebuah tugas yang mustahil secara fisika, saya curiga).
+
+Namun, ada hal-hal aneh. Kadang-kadang saya mendengar suara dengungan rendah dari balik dinding utara studio, tempat yang seharusnya hanya berisi gudang properti. Didit mengklaim melihat bayangan orang-orang berjas hitam bergerak cepat di koridor pada malam hari, meskipun klaimnya sering diabaikan karena dia juga pernah mengklaim bahwa setrika arang itu mencoba berkomunikasi dengannya secara telepatis. Pak Anu Wijaya terkadang menghilang selama berjam-jam, lalu muncul kembali dengan keringat di dahi dan senyum yang lebih kaku dari biasanya.
+
+Saya mulai curiga ini bukan sekadar eksperimen sosial biasa. Mungkin ini semacam reality show bawah tanah? Atau pelatihan untuk program luar angkasa rahasia yang melibatkan adaptasi terhadap lingkungan rendah teknologi? (Teori terakhir ini muncul setelah saya tidak sengaja minum kopi basi). Saya mencoba bertanya pada Ibu Ratmi, tapi dia terlalu sibuk merajut penutup galon air dengan pola yang rumit. Pak Joko hanya mengomel tentang inkonsistensi tahun produksi mikrofon yang digunakan Pak Anu.
+
+### Kebenaran yang Lebih Absurd dari Fiksi
+
+Titik baliknya datang ketika saya, dalam upaya putus asa mencari sekaleng biskuit yang tidak kedaluwarsa, secara tidak sengaja menyenggol panel dinding yang ternyata longgar di belakang replika lemari es dua pintu (yang isinya hanya gabus dan lampu kelap-kelip). Di baliknya, bukan gudang berdebu yang saya harapkan, melainkan sebuah ruangan ultramodern yang dipenuhi monitor, kabel, dan seorang pria gemuk berkacamata tebal yang sedang asyik menonton rekaman kami sambil tertawa terbahak-bahak dan menyuap keripik kentang ke mulutnya.
+
+Pria itu, yang memperkenalkan dirinya sebagai Hartono Megalomanu, seorang taipan real estat yang kekayaannya bisa membeli beberapa negara kecil (lengkap dengan utang-utangnya), menjelaskan semuanya dengan santai yang mengerikan. Ternyata, ini bukan eksperimen sosial. Ini bukan reality show. Ini adalah diorama hidup pribadinya. Hartono terobsesi dengan acara "Riang Gembira Keluarga Sejahtera" yang ditontonnya semasa kecil, masa satu-satunya dia merasa bahagia sebelum mewarisi kerajaan bisnis ayahnya dan tekanan darah tinggi.
+
+Karena uang bisa membeli (hampir) segalanya, dia memutuskan untuk menciptakan kembali acara itu, lengkap dengan studio, presenter (Pak Anu adalah aktor teater pengangguran), dan "peserta" – kami semua adalah orang-orang yang entah bagaimana berhasil dijebak atau dibayar untuk mengisi fantasi pribadinya. Tujuan utamanya? Bukan kohesi sosial atau data ilmiah. Dia hanya ingin menonton ulang acara favoritnya, secara langsung, kapan pun dia mau. Dengungan itu? Sistem pendingin superkomputer yang menjalankan simulasi penonton virtual. Orang berjas hitam? Tim keamanannya.
+
+Saya terpana. Ini lebih absurd dari yang bisa saya bayangkan. Seluruh penderitaan eksistensial ringan saya, kebingungan saya, bahkan kemenangan kecil saya saat berhasil menjawab nama ibu kota provinsi yang benar, semuanya hanya demi hiburan seorang miliarder eksentrik yang rindu masa lalu.
+
+Hartono menawari saya posisi permanen sebagai "Peserta Teladan" dengan gaji yang cukup untuk membeli koleksi perangko langka dari seluruh dunia. Sejenak, saya tergoda. Tapi kemudian saya melihat tatapan kosong di mata Pak Anu di salah satu monitor, senyum bekunya sedikit goyah. Saya menolak. Apa yang terjadi selanjutnya agak kabur, melibatkan banyak teriakan, kejar-kejaran di lorong studio, dan penggunaan panci aluminium cap Kijang Mas sebagai senjata improvisasi. Entah bagaimana, saya berhasil keluar.
+
+Saya tidak yakin apa yang terjadi pada peserta lain, atau pada Hartono dan studio nostalgia pribadinya. Kadang-kadang, ketika saya melihat iklan di TV, saya merasa seolah-olah melihat sekilas wajah Pak Anu atau Ibu Ratmi. Mungkin mereka masih di sana, terjebak dalam putaran waktu yang diciptakan oleh seorang pria kaya yang menolak untuk move on. Atau mungkin, saya hanya terlalu banyak minum kopi lagi.
+
+---
+
+**Illustration:** "A bewildered middle-aged man in an ill-fitting 80s batik shirt peeking through a loose wall panel, revealing a hidden high-tech control room where a ridiculously wealthy tycoon in pajamas is laughing hysterically while watching monitors displaying the man and other confused participants in a cheesy, retro TV game show set. The contrast between the dusty, fake studio and the sleek control room should be stark and comical."

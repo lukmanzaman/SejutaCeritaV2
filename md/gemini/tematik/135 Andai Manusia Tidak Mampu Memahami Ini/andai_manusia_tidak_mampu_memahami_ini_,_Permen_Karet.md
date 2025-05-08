@@ -1,0 +1,45 @@
+# Misteri Benda Lengket Berwarna
+
+## Epidemi Gumpalan Aneh di Kota Gemah Ripah
+
+Semuanya dimulai pada hari Selasa yang cerah dan, sejujurnya, agak membosankan di Kota Gemah Ripah. Briptu Slamet Riyadi, seorang polisi lalu lintas yang dedikasinya hanya disaingi oleh kecintaannya pada kopi tubruk tanpa gula, sedang bertugas di persimpangan Jalan Protokol Utama ketika ia pertama kali menyadari keanehan tersebut. Bukan keanehan biasa seperti pengendara motor yang lupa arah lampu sein atau pejalan kaki yang menyeberang sambil bermain tebak kata di ponselnya. Ini adalah keanehan yang lebih... lengket.
+
+Di tengah aspal yang panas, tersebar beberapa gumpalan kecil berwarna cerah – merah muda, hijau limau, biru elektrik – yang tampak tidak pada tempatnya seperti penguin di rapat dewan direksi. Awalnya, Briptu Slamet mengira itu hanya sampah biasa. Namun, ketika sebuah sepeda motor nyaris tergelincir setelah bannya mengenai salah satu gumpalan merah muda, dan seorang ibu-ibu yang turun dari angkot menjerit histeris karena sol sepatunya menempel erat pada gumpalan hijau, Briptu Slamet sadar bahwa ini bukan sekadar sampah. Ini adalah sesuatu. Sesuatu yang lengket, berwarna, dan entah bagaimana, terasa mengancam eksistensi keteraturan lalu lintas yang rapuh.
+
+Dalam waktu singkat, laporan serupa membanjiri kantor polisi. Gumpalan-gumpalan misterius ini, yang kemudian secara tidak kreatif namun efisien dijuluki "Benda Lengket Misterius" atau BLM oleh media lokal yang kehabisan ide, muncul di trotoar, di bawah bangku taman, bahkan menempel di gagang pintu sebuah kantor pemerintahan (yang menimbulkan kepanikan singkat tentang serangan teroris berbasis perekat). Kota Gemah Ripah, yang biasanya hanya heboh jika tim sepak bola lokalnya menang (yang jarang terjadi), kini dilanda demam paranoia lengket.
+
+## Profesor Arjuna dan Teori Konspirasi Perekat
+
+Pemerintah Kota Gemah Ripah, dalam kepanikannya yang terstruktur, segera membentuk Satuan Tugas Khusus Penanggulangan Ancaman Benda Lengket (STKPABL), sebuah nama yang terdengar lebih mengesankan daripada tugasnya yang sebenarnya hanya mengumpulkan gumpalan-gumpalan itu dengan spatula. Ujung tombak intelektual satuan tugas ini adalah Profesor Arjuna Sastrodimulyo, seorang akademisi paruh baya dengan kacamata tebal dan spesialisasi dalam bidang Linguistik Komparatif, Semiotika Post-strukturalis, dan, entah kenapa, Filateli Zaman Belanda. Mengapa beliau yang dipilih? Karena hanya beliaulah satu-satunya profesor di kota itu yang bersedia dibayar dengan voucher makan siang dan piagam penghargaan.
+
+Profesor Arjuna mendekati masalah ini dengan ketelitian seorang ahli bedah yang mencoba memisahkan kembar siam semut. Ia mengumpulkan sampel BLM dari berbagai lokasi, menganalisis komposisi kimianya di laboratorium universitas yang setengah peralatannya dipinjam dari museum sains anak-anak, dan menghabiskan berjam-jam menatap gumpalan-gumpalan itu melalui mikroskop, berharap menemukan petunjuk tentang asal-usul dan tujuannya.
+
+"Hasil analisis kimia menunjukkan komponen yang cukup banal," lapor Profesor Arjuna dalam konferensi pers yang dihadiri tiga wartawan dan seekor kucing liar. "Gula, karet dasar sintetis, perisa buatan, pewarna makanan... Tidak ada yang secara inheren jahat atau berasal dari luar angkasa." Ia berhenti sejenak, membersihkan kacamatanya. "Namun, pertanyaan fundamentalnya tetap: Untuk apa benda ini ada? Mengapa ia diciptakan dalam bentuk yang begitu menarik namun fungsionalitas utamanya adalah menempel pada alas kaki secara menyebalkan?"
+
+Teori-teori liar mulai bermunculan di kalangan masyarakat. Ada yang menduga BLM adalah limbah rahasia dari pabrik permen ilegal yang beroperasi di bawah tanah. Ada yang yakin ini adalah senjata biologis jenis baru yang dirancang untuk memperlambat mobilitas warga. Bahkan ada kelompok pinggiran yang percaya bahwa BLM adalah telur alien yang menunggu waktu untuk menetas dan mengambil alih kota, dimulai dari sol sepatu.
+
+Sementara itu, Ibu Parmi, pemilik warung kelontong kecil di ujung gang, mendapati dirinya berada di pusat badai. Tumpukan bungkusan kecil berisi BLM berwarna-warni yang biasa ia jual seharga lima ratus perak kini dipandang dengan penuh kecurigaan. Petugas dari STKPABL datang menginterogasinya, menanyakan dari mana ia mendapatkan "zat perekat berbahaya" itu. Ibu Parmi, yang seumur hidupnya hanya mengenal BLM sebagai "permen karet", hanya bisa menggeleng bingung. "Itu... kan buat dikunyah, Pak?" katanya ragu. Petugas itu menatapnya seolah ia baru saja menyarankan agar orang-orang mulai menjilati aki mobil. "Dikunyah? Benda lengket ini? Ibu jangan mengada-ada!"
+
+## Pencerahan yang Tidak Disengaja
+
+Kepanikan mencapai puncaknya ketika sekelompok warga yang menamakan diri "Aliansi Anti-Lengket Gemah Ripah" (AALGR) menggelar demonstrasi di depan balai kota, menuntut agar pemerintah segera memusnahkan semua BLM dan menghukum siapa pun yang bertanggung jawab atas penyebarannya. Mereka membawa spanduk-spanduk bertuliskan "Basmi Ancaman Lengket!" dan "Jangan Biarkan Sepatu Kami Menjadi Korban!".
+
+Di tengah kerumunan demonstran yang marah, seorang anak laki-laki berusia sekitar enam tahun bernama Budi tanpa sengaja menginjak BLM berwarna biru yang tergeletak di trotoar. Sepatu sandalnya langsung menempel. Ia mencoba menarik kakinya, tapi gagal. Frustrasi dan hampir menangis, Budi duduk di trotoar, mencopoti gumpalan biru itu dari sandalnya dengan jari-jarinya. Secara refleks, mungkin karena kebiasaan bawah sadar yang entah bagaimana selamat dari amnesia kolektif, ia memasukkan jarinya yang belepotan zat biru lengket itu ke dalam mulutnya.
+
+Kerumunan terdiam. Semua mata tertuju pada Budi. Ibunya menjerit ngeri. Seorang petugas AALGR hampir pingsan. Profesor Arjuna, yang kebetulan hadir untuk mengamati "fenomena psikologi massa", melebarkan matanya di balik kacamata tebalnya.
+
+Budi mengernyit sejenak, lalu matanya berbinar. Ia mulai menggerakkan rahangnya naik turun dengan ritme yang aneh namun familiar. "Hmm," gumamnya di antara kunyahan. "Ini... lumayan juga." Ia menatap gumpalan biru di tangannya, lalu dengan ragu memasukkan sedikit lagi ke mulutnya. "Manis..."
+
+Hening. Kemudian, seperti gelombang kejut yang lambat, sebuah kesadaran samar mulai merayapi kerumunan. Orang-orang saling pandang. Beberapa mulai bergumam. "Dikunyah?" bisik seseorang. "Saya... seperti ingat pernah... melakukan itu?" kata yang lain ragu. Profesor Arjuna ternganga. Sebuah hipotesis liar, begitu absurd hingga ia tak pernah berani memikirkannya, kini tampak begitu jelas. Benda ini memang dimaksudkan untuk dimasukkan ke mulut dan dikunyah! Fungsi utamanya bukanlah untuk menempel di sepatu, tapi untuk memberikan sensasi rasa dan tekstur di dalam rongga oral!
+
+## Era Baru Interaksi Lengket
+
+Kepanikan BLM mereda secepat ia muncul, digantikan oleh gelombang kebingungan eksistensial yang baru. Orang-orang mulai bereksperimen dengan hati-hati, membeli BLM dari Ibu Parmi (yang kini kembali tersenyum lebar) dan mencoba mengunyahnya. Rasanya aneh pada awalnya, seperti mengunyah sandal jepit rasa buah, tetapi entah bagaimana ada kepuasan tersendiri.
+
+Pemerintah Kota Gemah Ripah, selalu tanggap (setelah terlambat), mengeluarkan "Panduan Sementara Interaksi Aman dengan Benda Lengket Berwarna", yang mencakup saran seperti "Jangan menelan setelah dikunyah" dan "Buanglah pada tempatnya, bukan di bawah kursi atau di rambut teman Anda". Profesor Arjuna Sastrodimulyo, merasa misinya telah selesai (atau setidaknya berubah menjadi sesuatu yang lebih membingungkan), kembali ke universitas dan mulai menulis makalah monumentalnya setebal 783 halaman berjudul, “Dimensi Ontologis Perekat Oral: Sebuah Diskursus Fenomenologis tentang Amnesia Fungsi Kunyah Kolektif dan Rekonstruksi Makna Rasa pada Masyarakat Urban Kontemporer (Studi Kasus: Kota Gemah Ripah)”. Tak seorang pun, tentu saja, yang pernah membacanya lebih dari abstrak.
+
+Kehidupan di Kota Gemah Ripah perlahan kembali normal, meskipun sedikit lebih lengket dari sebelumnya. Orang-orang kini mengunyah BLM di jalanan, di kantor, bahkan saat rapat dewan direksi (meskipun tanpa penguin). Misteri Benda Lengket Berwarna mungkin telah terpecahkan, tetapi meninggalkan pertanyaan yang lebih dalam: bagaimana mungkin seluruh kota bisa melupakan sesuatu yang begitu sederhana dan, sejujurnya, agak tidak penting seperti permen karet? Tapi seperti kebanyakan pertanyaan filosofis yang dalam, warga Gemah Ripah memutuskan untuk tidak terlalu memikirkannya dan kembali fokus pada hal-hal penting, seperti kapan tim sepak bola lokal mereka akan menang lagi.
+
+---
+
+**Illustration:** "A chaotic Indonesian street scene in Kota Gemah Ripah. In the foreground, a small boy (Budi) sits on the sidewalk, curiously chewing a bright blue sticky substance he just peeled off his sandal, while a crowd of horrified and confused adults (including a policeman, a housewife, and a professor in thick glasses) stare at him in disbelief. Scattered around are more colorful sticky blobs (bubble gum) stuck to the pavement and people's shoes. The overall mood is absurdly panicked yet comical."

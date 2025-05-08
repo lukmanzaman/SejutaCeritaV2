@@ -1,0 +1,51 @@
+# Senjakala Etyl Vanillin
+
+## Departemen yang Hampir Tidak Ada Gunanya
+
+Di sudut kota Kembangkuning yang lebih terkenal karena jumlah lubang di jalannya daripada prestasi budayanya, berdiri sebuah gedung pemerintah yang catnya sudah mengelupas seperti kulit bawang bombay yang terlalu lama dijemur. Gedung ini adalah rumah bagi Badan Pengawasan Mutu Huruf Cetak Kemasan Pangan, atau BPMHCKP, sebuah entitas birokrasi yang tujuannya begitu spesifik hingga kebanyakan orang, termasuk para pegawainya, sering lupa apa sebenarnya yang mereka awasi.
+
+Budi Santoso adalah salah satu jiwa malang yang terdampar di BPMHCKP. Pekerjaannya, secara teori, adalah memastikan bahwa daftar komposisi pada setiap keripik singkong, minuman soda rasa buah naga palsu, dan biskuit marie regal di republik ini dicetak dengan jenis huruf yang benar, ukuran yang sesuai standar ISO 2108-subsection B ayat 3, dan yang terpenting, urutan bahan dari yang paling banyak hingga paling sedikit tercantum dengan akurasi matematis. Bagi Budi, urutan "Gula, Tepung Terigu, Minyak Nabati" adalah simfoni keteraturan di tengah kekacauan dunia. Jika urutannya menjadi "Tepung Terigu, Minyak Nabati, Gula", itu bukan sekadar kesalahan cetak; itu adalah retakan pada fondasi peradaban.
+
+Namun, belakangan ini, sebuah fenomena mengerikan mulai merayapi kesadaran kolektif (atau lebih tepatnya, ketidaksadaran kolektif) bangsa: orang-orang mulai tidak peduli lagi dengan daftar komposisi. Mereka tidak lagi memicingkan mata, memutar kemasan di bawah cahaya redup supermarket, dan bergumam, "Ah, ternyata pengawetnya kalium sorbat, bukan natrium benzoat." Tidak, mereka hanya melihat gambar makanan yang menggiurkan di depan, mengecek tanggal kedaluwarsa (kadang-kadang), lalu melemparnya ke keranjang belanja. Bagi Budi, ini adalah awal dari akhir. Kiamat kecil yang dimulai bukan dengan dentuman, tapi dengan gumaman kolektif, "Ah, sudahlah."
+
+## Anomali Tipografi yang Mengganggu
+
+Masalahnya tidak berhenti pada ketidakpedulian massa. Sesuatu yang jauh lebih aneh mulai terjadi pada objek obsesi Budi: daftar komposisi itu sendiri. Awalnya hanya hal-hal kecil. Huruf 'e' pada kata "lemak" di sebungkus wafer cokelat tampak sedikit lebih gemuk dari biasanya. Lalu, pada kemasan mi instan rasa soto legendaris, kata "mononatrium glutamat" tercetak miring, seolah-olah ia malu mengakui keberadaannya.
+
+Budi melaporkan anomali ini kepada atasannya, Direktur Purnomo Wicaksono, seorang pria tambun dengan kumis yang tampaknya memiliki kehidupan sendiri dan cenderung bergerak-gerak saat pemiliknya sedang berpikir keras (atau saat sedang lapar). Pak Purnomo, sambil mengelus kumisnya yang bergetar, hanya mendengus. "Budi, Budi," katanya dengan nada kebapakan yang menyiratkan bahwa Budi mungkin perlu liburan panjang atau pemeriksaan kejiwaan. "Itu cuma variasi cetak. Mesin cetak juga bisa lelah, tahu?"
+
+Tapi Budi tahu ini bukan sekadar mesin lelah. Minggu berikutnya, pada sekotak sereal sarapan impor, daftar komposisinya menampilkan "serpihan harapan palsu" di antara "gula" dan "pati jagung". Di bungkus permen jeli, tercantum "ekstrak kesabaran (0.01%)". Rekan kerjanya, Pak Joko, yang biasanya hanya berkomunikasi melalui suara klik tetikus saat bermain Minesweeper, hanya mengangkat bahu. "Mungkin strategi marketing baru, Bud," katanya tanpa mengalihkan pandangan dari layar monitor yang penuh bendera merah dan angka.
+
+Istri Budi, Bu Wati, malah menganggapnya lucu. "Lihat ini, Pak," katanya suatu malam sambil menunjukkan bungkus biskuit. "Komposisinya ada 'sentuhan nostalgia'. Kreatif, ya?" Budi hanya bisa menatap nanar ke arah daftar bahan yang semakin hari semakin menyerupai puisi surealis daripada informasi pangan. Dia merasa seperti seorang pustakawan di tengah acara pembakaran buku massal yang dilakukan oleh orang-orang yang bahkan tidak bisa membaca.
+
+## Konspirasi Minimalis dan Energi Ketidakpedulian
+
+Dengan putus asa, Budi mulai melakukan penyelidikan sendiri, menghabiskan jam makan siangnya membandingkan ratusan kemasan di gudang arsip BPMHCKP yang berdebu. Dia menemukan pola. Semakin sebuah produk populer dan semakin orang tidak peduli komposisinya, semakin aneh daftar bahannya. Seolah-olah... seolah-olah ketidakpedulian kolektif itu memiliki semacam energi kuantum yang bisa mengacak-acak tinta cetak di tingkat molekuler. Teori ini begitu absurd sehingga Budi sendiri hampir tidak mempercayainya, tapi data (berupa tumpukan kemasan biskuit dan mi instan) ada di depannya.
+
+Lalu, suatu sore, saat mencari dokumen standar ukuran font Helvetica Neue untuk kemasan teh celup (sebuah tugas yang dianggapnya cukup menenangkan), Budi tak sengaja menemukan sebuah map tersembunyi di laci meja Pak Purnomo. Isinya bukan dokumen rahasia negara, melainkan brosur-brosur mengkilap dengan judul seperti: "Bebaskan Dirimu dari Belenggu Informasi!" dan "Menuju Pencerahan Rasa Tanpa Kata". Ternyata, Pak Purnomo adalah anggota – bahkan mungkin pendiri – sebuah kelompok bawah tanah bernama "Sekte Minimalis Informasi Pangan" (SMIP).
+
+Menurut manifesto SMIP yang ditulis dengan gaya campuran antara buku motivasi dan resep masakan gagal, daftar komposisi adalah penghalang utama kenikmatan makan sejati. Mereka percaya bahwa mengetahui kandungan natrium dalam sebungkus keripik hanya akan mengurangi kebahagiaan saat mengunyahnya. Tujuan mereka? Menciptakan dunia di mana orang makan tanpa beban pikiran, tanpa dihantui oleh angka kalori atau nama-nama kimia yang sulit diucapkan. Kampanye "Abaikan Komposisinya, Nikmati Rasanya!" yang viral di media sosial itu? Ternyata adalah ulah mereka. Dan energi ketidakpedulian yang memengaruhi cetakan itu? Entah bagaimana, mereka berhasil memanfaatkannya, mungkin dengan semacam meditasi kolektif sambil makan camilan tanpa melihat bungkusnya. Ini jauh lebih aneh dari sekadar mesin cetak lelah.
+
+## Pertarungan di Festival Jajanan
+
+Puncak dari kegilaan ini terjadi di "Festival Jajanan Nasional Kembangkuning", sebuah acara tahunan yang merayakan segala sesuatu yang bisa digoreng, dibakar, atau direbus dalam minyak yang sama selama seminggu penuh. Pak Purnomo dijadwalkan memberikan pidato kunci bertema "Masa Depan Kuliner Tanpa Label". Budi tahu ini adalah kesempatannya. Berbekal setumpuk grafik statistik yang menunjukkan korelasi antara ketidakpedulian konsumen dan tingkat keanehan daftar komposisi (yang jujur saja, hanya dia yang paham), Budi memutuskan untuk menghadapi bosnya.
+
+Di panggung utama, di antara aroma sate ayam dan durian montong, Budi mencoba menyela pidato Pak Purnomo. "Hadirin sekalian!" seru Budi, suaranya sedikit gemetar. "Kita harus peduli pada daftar komposisi! Ini bukan hanya soal informasi, ini soal... soal keteraturan! Soal font Times New Roman ukuran 8 poin!"
+
+Pak Purnomo, dengan senyum lebar dan kumis yang bergetar penuh karisma, menanggapi dengan tenang. "Saudara Budi," katanya, suaranya menggelegar lewat pengeras suara yang kualitasnya meragukan. "Apakah Anda lebih menikmati simfoni karena Anda tahu persis berapa banyak getaran per detik yang dihasilkan oleh senar biola kedua? Tidak! Anda menikmatinya karena keindahannya! Begitu pula makanan!"
+
+Debat yang terjadi selanjutnya adalah salah satu momen paling membingungkan dalam sejarah festival jajanan. Budi mencoba menjelaskan bahaya "serpihan harapan palsu" dalam sereal, sementara Pak Purnomo berargumen bahwa "sentuhan nostalgia" adalah bahan esensial dalam biskuit yang enak. Penonton, yang lebih tertarik pada promo beli 2 gratis 1 es teh jumbo, hanya menatap kosong, sesekali bertepuk tangan ketika salah satu pembicara berhenti untuk mengambil napas.
+
+## Kedamaian dalam Ketidakjelasan
+
+Budi tidak menang. Pak Purnomo juga tidak kalah. Publik tetap acuh tak acuh, lebih memilih untuk menikmati cilok tanpa bertanya apa komposisi saus kacangnya. Namun, sesuatu yang tak terduga terjadi. Karena daftar komposisi menjadi sangat tidak bisa diandalkan dan kadang-kadang menakutkan ("mengandung jejak penyesalan mendalam"), orang-orang mulai ragu membeli makanan kemasan. Mereka, secara perlahan, mulai kembali ke dapur. Tren memasak di rumah melonjak, bukan karena kesadaran kesehatan, tapi karena ketidakpercayaan absolut pada label makanan.
+
+Ironisnya, BPMHCKP dianggap semakin tidak relevan. Jika daftar komposisi sudah tidak ada artinya, buat apa ada badan yang mengawasinya? Lembaga itu akhirnya dibubarkan dalam sebuah upacara singkat yang dihadiri oleh segelintir pegawai yang lebih sibuk mengemasi barang pribadi mereka.
+
+Budi Santoso, sang penjaga keteraturan tipografi, kehilangan pekerjaannya. Anehnya, dia tidak terlalu sedih. Dengan pesangonnya yang tidak seberapa, dia membuka warung makan kecil di depan rumahnya. Spesialisasinya? Nasi uduk dengan lauk sederhana. Setiap pagi, dia menulis menu dan daftar bahan (dengan urutan yang sempurna, tentu saja) di papan tulis kecil dengan kapur. Pelanggannya tidak terlalu peduli pada daftar itu, tapi mereka menyukai nasi uduknya. Bu Wati senang karena suaminya akhirnya melakukan sesuatu yang "menghasilkan uang, bukan cuma debu kertas".
+
+Adapun Pak Purnomo, dia menghilang setelah pembubaran BPMHCKP. Rumor mengatakan dia mendaki gunung di suatu tempat yang sangat terpencil, mencari pencerahan sambil mengunyah biskuit tawar tanpa merek, tanpa komposisi, hanya dia dan rasa hambar yang membebaskan. Apakah dia menemukannya? Siapa yang tahu. Yang jelas, di supermarket Kembangkuning, daftar komposisi perlahan kembali normal, membosankan, dan sekali lagi, diabaikan oleh hampir semua orang. Kecuali mungkin oleh satu atau dua orang aneh yang masih memicingkan mata, mencoba memastikan apakah itu benar-benar kalium sorbat.
+
+---
+
+**Illustration:** "A slightly overweight, middle-aged Indonesian man in a poorly fitting civil servant uniform (Budi Santoso) standing confused in a supermarket aisle. He's holding a brightly colored snack package, squinting at the ingredients list which is written in nonsensical, glowing, surreal text like 'whispers of regret' and 'essence of forgotten Mondays'. Around him, other shoppers blissfully ignore the labels, pushing carts overflowing with similar bizarrely labeled products. In the background, a poster promotes 'Taste Without Thought!' featuring a smiling man with a large, twitching mustache (Pak Purnomo)."

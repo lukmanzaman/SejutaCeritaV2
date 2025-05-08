@@ -1,0 +1,41 @@
+# Perangko Pembawa Petaka Finansial
+
+## Hari Biasa yang Mendadak Luar Biasa Mahal
+
+Bambang Purbakala, seorang pria yang hidupnya didefinisikan oleh gradasi warna krem pada dinding kantor kelurahan tempatnya bekerja dan aroma samar lem kertas, memiliki satu gairah rahasia: perangko. Bukan perangko langka macam Penny Black atau Inverted Jenny yang hanya bisa ia lihat di katalog pinjaman perpustakaan daerah. Koleksinya lebih ke arah "Perangko Seri Pahlawan Nasional Edisi Kurang Cetak karena Tinta Biru Habis" atau "Fauna Endemik yang Terlihat Agak Kabur". Harta karunnya tersimpan rapi dalam album plastik murah, diurutkan berdasarkan tingkat kebosanan yang ditimbulkannya.
+
+Suatu Selasa pagi, dunia memutuskan untuk ikut campur dalam hobi medioker Bambang. Bukan dengan cara halus, seperti mengiriminya katalog perangko terbaru atau diskon lem. Tidak, dunia memilih pendekatan yang lebih... dramatis. Berita pagi di televisi, yang biasanya hanya menayangkan liputan lalu lintas macet atau debat kusir anggota dewan, tiba-tiba dipenuhi grafik mencengangkan. Harga emas anjlok. Terjun bebas seperti batu bata yang dijatuhkan dari gedung pencakar langit. Sebaliknya, sebuah komoditas baru meroket nilainya, melampaui platinum, uranium, bahkan tiket konser penyanyi dangdut ternama di malam tahun baru. Komoditas itu adalah: perangko.
+
+Ya, perangko. Benda-benda kecil bergambar yang biasa digunakan untuk mengirim surat tagihan atau kartu ucapan selamat Idul Fitri yang terlambat dua minggu. Penyebabnya? Tidak ada yang tahu pasti. Spekulasi liar bermunculan. Ada yang bilang ditemukan unsur logam super langka dalam perekatnya. Ada teori konspirasi tentang kolektor alien dari gugus bintang Barnard yang menganggap perangko bumi sebagai artefak suci. Ada juga yang menyalahkan pengaruh buruk feng shui global. Bambang, setelah memastikan telinganya tidak tersumbat kotoran lebih dari biasanya, merasakan sensasi aneh. Sensasi itu adalah harapan, bercampur dengan kepanikan ringan. Album perangkonyayang tadinya hanya pengisi waktu luang, kini bernilai... yah, dia tidak yakin, tapi mungkin cukup untuk membeli pulau kecil atau setidaknya motor bebek keluaran terbaru.
+
+## Birokrasi Filateli yang Memusingkan
+
+Kegembiraan Bambang berumur pendek. Seperti semua hal baik dalam hidupnya, realitas datang menagih dengan formulir rangkap tiga dan materai yang harganya kini setara gaji setahunnya. Ternyata, mencairkan kekayaan perangko tidak semudah menjual emas di pegadaian. Pemerintah, dalam kebijaksanaannya yang tak terbatas dan kecepatan reaksinya yang menyerupai siput mabuk, membentuk "Badan Regulasi Filateli Moneter" atau BRFM. Sebuah lembaga baru dengan gedung megah (yang pembangunannya dibiayai dengan lelang perangko sitaan), dipimpin oleh Pak Agung Megah, seorang pria yang senyumnya tampak dipahat dari marmer dan jasnya lebih kaku dari papan pengumuman.
+
+Bambang mencoba mendatangi kantor BRFM terdekat. Antreannya mengular, lebih panjang dari ular naga di perayaan Cap Go Meh, dipenuhi orang-orang yang membawa album perangko dengan ekspresi campuran antara euforia dan kebingungan total. Untuk mendapatkan nomor antrean saja, Bambang harus membayar biaya administrasi menggunakan satu lembar perangko "Seri Alat Musik Tradisional - Angklung". Tentu saja, Bambang tidak punya. Perangko angklungnya sudah ia tukar dengan sebungkus keripik singkong minggu lalu.
+
+Ia bertemu dengan Ibu Ratna Permai, rival abadinya di klub filateli kelurahan. Ibu Ratna, yang selalu selangkah di depan, tampak tenang menyerahkan segepok perangko langka, termasuk "Prangko Ayam Berkokok Tengah Malam" yang legendaris, hanya untuk mendapatkan formulir pendaftaran aset. "Zaman sudah berubah, Bambang," desisnya sinis, "Perangko Fauna Endemik Kabur milikmu itu paling banter hanya cukup untuk bayar parkir di sini."
+
+Hidup Bambang menjadi neraka filatelis. Pemilik kontrakan menolak uang sewa, meminta dibayar dengan "Perangko Seri Gerhana Matahari Total 1983". Tukang sayur langganan hanya mau menukar kangkung dengan "Perangko Peringatan Konferensi Asia Afrika". Bahkan untuk membeli pulsa telepon, ia harus menempelkan perangko bergambar Jenderal Sudirman di layar ponselnya. Koleksinya yang dulu membanggakan kini terasa seperti tumpukan kertas tak berguna karena tidak ada yang cukup 'bernilai' untuk transaksi sehari-hari.
+
+## Kebenaran yang Tertempel di Sol Sepatu
+
+Keputusasaan mulai merayapi Bambang. Di tengah kekacauan ekonomi berbasis perangko ini, ia merasa semakin terpinggirkan. Suatu sore, saat berjalan gontai keluar dari kantor BRFM setelah gagal lagi mendapatkan formulir (kali ini dibutuhkan perangko "Seri Bunga Bangkai Mekar Sempurna"), ia merasakan sesuatu menempel di sol sepatunya. Sebuah memo internal BRFM, lengkap dengan kop surat resmi dan cap basah (yang ironisnya, tidak menggunakan perangko).
+
+Memo itu, yang jelas-jelas tidak sengaja terjatuh atau mungkin sengaja dibuang oleh petugas kebersihan yang frustrasi, berisi kebenaran yang jauh lebih absurd dari teori alien mana pun. Ternyata, seluruh kekacauan ini disebabkan oleh Didit, seorang pegawai magang di Bank Sentral Dunia (BSD) divisi algoritma kuantum. Didit, yang dibayar setara upah minimum regional Ulan Bator dan diberi tugas maha penting menginput kode komoditas global, secara tidak sengaja menukar kode 'Gold Bullion' (Au) dengan 'Adhesive Postal Units' (APU). Kode APU ini ia ciptakan sendiri karena sistem komputernya ngotot meminta kode tiga huruf untuk... yah, perangko.
+
+Algoritma super canggih BSD, yang dirancang untuk menjaga stabilitas ekonomi global dengan menyeimbangkan nilai komoditas, mulai bekerja. Mengira APU adalah emas, algoritma itu secara otomatis menggelembungkan nilai perangko setiap kali ada tanda-tanda resesi. Semakin ekonomi dunia goyah, semakin mahal harga perangko. Koreksi tidak mungkin dilakukan; membetulkan kode APU kembali ke nilai nol akan memicu kiamat finansial global seketika. Dunia kini terjebak dalam ekonomi perangko karena kesalahan ketik seorang anak magang yang sedang mengantuk.
+
+## Pelarian dengan Perangko Roti Gosong
+
+Bambang menatap memo itu, lalu menatap langit Jakarta yang berwarna abu-abu polusi. Ia tertawa. Tawa getir yang keluar dari lubuk hati seorang pria yang menyadari bahwa seluruh peradaban manusia kini bergantung pada nilai artifisial secarik kertas bergambar karena seorang Didit salah ketik.
+
+Di hari yang sama, Pak Agung Megah dari BRFM mengadakan konferensi pers. Dengan wajah serius dan suara berwibawa, ia menjelaskan bahwa lonjakan nilai perangko adalah bukti "nilai intrinsik warisan budaya dan kekuatan simbolis komunikasi antarmanusia yang terkandung dalam setiap lembar filateli". Tak sepatah kata pun tentang Didit atau kode APU.
+
+Bambang tahu apa yang harus ia lakukan. Ia mendatangi Ibu Ratna, yang kini sibuk diwawancara stasiun televisi internasional sebagai pakar ekonomi perangko. Dengan sisa-sisa harga dirinya, Bambang menawarkan seluruh koleksi "Fauna Endemik Kabur" dan "Pahlawan Kurang Tinta"-nya. Bukan untuk ditukar dengan kekayaan, tapi untuk satu lembar perangko spesifik: "Perangko Kesalahan Cetak Roti Tawar Gosong 1972". Perangko ini, yang dulu menjadi bahan tertawaan klub filateli, kini menjadi satu-satunya alat pembayaran yang diterima oleh perusahaan otobus antarprovinsi tujuan kampung halamannya.
+
+Ibu Ratna, dengan pandangan kasihan sekaligus jijik, menyetujui pertukaran itu. Bambang mendapatkan tiketnya. Ia meninggalkan kota yang menggila karena perangko, memegang erat memo BSD yang kusut. Mungkin di kampung nanti, ia akan mulai mengoleksi tutup botol limun. Setidaknya, nilai tutup botol lebih stabil. Sementara itu, di suatu tempat, Didit mungkin baru saja mendapat bonus akhir tahun karena dianggap berjasa "menstabilkan perekonomian global".
+
+---
+
+**Illustration:** "An absurdly long queue of people snakes out of a grand, imposing government building labeled 'BRFM'. People in the queue are holding stamp albums with desperate expressions. One man in the foreground, looking defeated, tries to pay a street vendor selling fried bananas with a handful of common-looking stamps, while the vendor points sternly at a sign demanding a specific rare stamp depicting a 'Singing Komodo Dragon'. The overall style is slightly cartoonish and chaotic, capturing bureaucratic madness."

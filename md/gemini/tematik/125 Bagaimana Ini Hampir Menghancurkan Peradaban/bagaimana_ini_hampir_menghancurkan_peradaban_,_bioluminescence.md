@@ -1,0 +1,67 @@
+# Tragedi Birokrasi Berpendar
+
+## Sebuah Pengantar yang Mungkin Sedikit Menyesatkan
+
+Peradaban, seperti yang sering dikatakan oleh orang-orang yang gemar mengatakan hal-hal semacam itu sambil menyesap minuman berwarna ambigu di bar remang-remang, adalah bangunan yang rapuh. Dibutuhkan ribuan tahun untuk membangunnya, namun hanya diperlukan satu sore yang membosankan dan segelas kopi yang tumpah untuk membuatnya nyaris berantakan. Tentu saja, narasi resmi akan menyalahkan meteor, pandemi, atau invasi dari dimensi sebelah yang dihuni oleh makhluk yang berkomunikasi hanya melalui interpretasi tari modern atas puisi Vogon—maaf, maksud saya, puisi yang sangat, sangat buruk. Namun, kebenaran, seperti sepupu jauh yang memalukan, seringkali jauh lebih aneh dan, terus terang, lebih membosankan secara monumental.
+
+Kasus yang akan saya ceritakan ini—dan percayalah, saya berada di sana, atau setidaknya saya membaca memo internal tentangnya, yang hampir sama saja—bermula bukan dengan ledakan kosmik atau bisikan jahat dari kegelapan, melainkan dengan pendaran lembut dari Formulir Pengajuan Cuti Tahunan tipe 7B/Lampiran IV. Di Metropolis Megah Gemilang (MMG), sebuah kota yang bangga akan efisiensi birokrasinya yang legendaris (legendaris karena banyak yang tak percaya itu ada), peristiwa ini pada awalnya dianggap sebagai anomali yang menarik, seperti menemukan stapler yang bisa menyanyikan lagu kebangsaan dengan nada sumbang.
+
+Narator yang lebih bertanggung jawab mungkin akan memulai dengan penjelasan ilmiah tentang jamur Luminosita chartarum, strain mutan yang baru ditemukan yang memiliki afinitas aneh terhadap selulosa olahan dan beberapa jenis tinta cetak. Tapi, mari kita jujur, siapa yang peduli dengan miselium dan enzim luciferase ketika Anda bisa langsung melompat ke bagian di mana Sekretaris Pribadi Walikota, seorang wanita bernama Ibu Lembayung Senja yang terkenal karena koleksi bros berbentuk serangganya, berteriak histeris karena surat undangan rapat penting tentang penanggulangan hama kutu buku tiba-tiba bersinar seperti lampu disko murahan? Jauh lebih dramatis, bukan? Dan bukankah drama, pada akhirnya, yang membuat arsip sejarah layak dibaca, atau setidaknya layak dijadikan serial terbatas di layanan streaming?
+
+## Munculnya Cahaya di Tengah Tumpukan Kertas
+
+Semua bermula, setidaknya menurut catatan kaki nomor 347 dalam laporan investigasi setebal bantal dari Direktorat Jenderal Fenomena Fotogenik Spontan (DJ FFS), di meja Baskoro Pendarpratama. Baskoro adalah arketipe pegawai negeri yang sempurna: tidak terlalu menonjol, tidak terlalu ambisius, dan memiliki kemampuan luar biasa untuk terlihat sibuk tanpa benar-benar menghasilkan apa pun yang signifikan. Spesialisasinya adalah memindahkan tumpukan kertas dari sisi kiri meja ke sisi kanan, sebuah tugas yang ia lakukan dengan dedikasi yang nyaris religius.
+
+Sore itu, Baskoro sedang merenungkan keputusan penting: apakah akan menggunakan sisa kuota cutinya untuk mengikuti lokakarya merajut syal bagi hamster atau sekadar tidur siang panjang di bawah mejanya. Saat itulah ia menyadari Formulir 7B/Lampiran IV miliknya—yang dengan susah payah telah ia isi selama tiga hari terakhir karena kerumitan kolom "Alasan Cuti Selain Kematian Kerabat Tingkat Pertama atau Serangan Mendadak Amuba Pemakan Otak"—memancarkan cahaya kehijauan yang lembut.
+
+"Aneh," gumam Baskoro, menusuk formulir itu dengan ujung pensilnya. "Mungkin efek samping dari makan siang kantin." Dia mengangkat formulir itu. Cahayanya cukup terang untuk membaca judul buku di rak seberang ruangan: "Manajemen Stres Melalui Penataan Ulang Klip Kertas."
+
+Reaksi pertama Baskoro bukanlah panik, melainkan kebingungan birokratis. Formulir mana yang harus dia isi untuk melaporkan formulir yang bersinar? Apakah ini termasuk dalam kategori "Kerusakan Alat Tulis Kantor" atau "Fenomena Paranormal Tingkat Rendah"? Setelah berkonsultasi dengan Buku Panduan Prosedur Operasional Standar setebal kamus (yang ironisnya tidak bersinar), dia memutuskan bahwa tindakan terbaik adalah tidak melakukan apa-apa dan berharap masalah itu hilang dengan sendirinya, sebuah strategi yang telah melayaninya dengan baik selama lima belas tahun karirnya.
+
+Namun, masalah itu tidak hilang. Keesokan harinya, memo internal tentang penggunaan stapler yang benar mulai berkedip-kedip. Tagihan listrik kantor memancarkan cahaya biru redup. Bahkan kertas toilet di kamar mandi eksekutif—yang konon dibuat dari serat sutra dan air mata unicorn—terlihat sedikit berpendar.
+
+## Teori Konspirasi dan Kepanikan yang Tidak Fotogenik
+
+Berita menyebar lebih cepat daripada gosip tentang siapa yang menghabiskan biskuit terakhir di ruang istirahat. Dalam beberapa hari, Metropolis Megah Gemilang dilanda epidemi pendaran kertas. Surat cinta remaja bersinar dengan semangat norak, kontrak bisnis penting berkedip seperti iklan kasino, dan resep dokter memancarkan cahaya yang membuat apoteker sakit kepala.
+
+Teori konspirasi merebak seperti jamur di musim hujan (yang, melihat ke belakang, cukup ironis). Ada yang menyalahkan "Serangan Ngengat Kertas Raksasa" dari dimensi lain, makhluk nokturnal yang tertarik pada tinta dan selulosa. Yang lain menuding "Virus Digital Manifestasi Fisik", sebuah konsep yang bahkan para ahli IT paling imajinatif pun tidak mengerti. Media massa, tentu saja, meniup-niupkan api kepanikan dengan tajuk utama seperti "KERTAS MENYALA! AKHIR ZAMAN SUDAH DEKAT?" atau "Apakah Dokumen Anda Menyimpan Rahasia Gelap... Secara Harfiah?".
+
+Di tengah kekacauan ini, muncullah dua figur kunci, yang entah bagaimana berhasil membuat situasi menjadi lebih membingungkan. Pertama, Dr. Laksana Kilauwan, seorang ilmuwan brilian dari Universitas Teknik Terapan Metropolis (UTTM) yang dipanggil oleh DJ FFS. Alih-alih mencari solusi, Dr. Kilauwan malah terpesona. "Luar biasa!" serunya saat melihat tumpukan laporan keuangan yang bersinar di kantor walikota. "Ini bukan krisis, ini adalah kesempatan artistik! Bayangkan sebuah instalasi seni—'Ode untuk Birokrasi Bercahaya'! Kita bisa memproyeksikan data pajak ke awan!" Usulannya ditolak mentah-mentah, terutama setelah dia mencoba 'meminjam' akta pendirian kota untuk 'eksperimen pencahayaan'.
+
+Figur kedua adalah Wulan Menyala, seorang aktivis lingkungan dan spiritualis paruh waktu yang percaya bahwa dokumen-dokumen berpendar itu adalah cara Alam Semesta (atau Gaia, atau entitas kosmik apa pun yang sedang tren minggu itu) berkomunikasi. Dia terlihat di depan gedung DJ FFS, mencoba melakukan 'dialog antar-spesies' dengan setumpuk formulir keluhan yang menyala terang. "Oh, Formulir Pajak Penghasilan yang Agung," ratapnya, "apa pesanmu untuk kami? Apakah kau ingin kami mengurangi jejak karbon kami, atau hanya mengingatkan batas waktu pembayaran?" Formulir itu, tentu saja, hanya terus bersinar, mungkin karena memang begitulah sifat jamur Luminosita chartarum, bukan karena ingin berdiskusi tentang kebijakan fiskal.
+
+DJ FFS, sementara itu, terjebak dalam lingkaran birokrasi ciptaan mereka sendiri. Mereka membentuk Komite Khusus Penanggulangan Pendaran Dokumen (KKPPD), yang tugas pertamanya adalah merancang formulir baru untuk melaporkan dokumen yang bersinar. Ironisnya, prototipe formulir baru itu sendiri langsung bersinar begitu selesai dicetak. Rapat-rapat KKPPD menjadi semakin sulit karena notulen rapat yang berpendar membuat semua orang silau dan tidak bisa membaca agenda.
+
+## Ambang Kehancuran oleh Cahaya Kertas
+
+Peradaban, ternyata, sangat bergantung pada kemampuan membaca dokumen tanpa memerlukan kacamata hitam di dalam ruangan. Pasar saham MMG jatuh bangun bukan karena berita ekonomi, tapi karena layar monitor para pialang memantulkan cahaya aneh dari slip transaksi yang berserakan di meja mereka. Para pialang panik, mengira itu adalah kode rahasia dari pesaing atau algoritma jahat yang mengambil alih, padahal itu hanya pantulan dari memo tentang jadwal piknik perusahaan.
+
+Arsip Nasional berubah menjadi tempat yang menyerupai klub malam paling norak di galaksi. Dokumen-dokumen bersejarah yang tak ternilai harganya memancarkan cahaya warna-warni, menarik perhatian bukan hanya sejarawan, tapi juga kawanan ngengat berukuran tidak wajar yang tampaknya menikmati suasana pesta pora itu. Menandatangani kontrak menjadi mimpi buruk; cahaya dari kertas membuat tanda tangan sulit dilihat dan diverifikasi. Pernikahan dibatalkan karena akta nikah yang terlalu terang. Proses hukum terhenti karena berkas kasus yang menyilaukan mata hakim.
+
+Peradaban Metropolis Megah Gemilang, yang dibangun di atas fondasi kokoh berupa formulir rangkap tiga dan memo antar-departemen, berada di ambang kelumpuhan total. Bukan karena perang atau wabah, tapi karena ketidakmampuan fundamental untuk melakukan administrasi dasar. Ini adalah kiamat yang paling membosankan namun paling efektif yang bisa dibayangkan.
+
+Narator pada titik ini—yaitu saya, meskipun identitas saya mungkin tidak sepenting yang Anda kira—harus mengakui bahwa ada kemungkinan cerita ini sedikit dibumbui. Mungkin tidak semua kertas toilet bersinar. Mungkin ngengat di Arsip Nasional ukurannya biasa saja. Tapi inti ceritanya tetap sama: situasi kacau balau, dan semua orang terlalu sibuk menyalahkan ngengat raksasa atau pesan kosmik untuk melihat solusi yang sebenarnya.
+
+## Solusi yang Tidak Disengaja dan Berkafein
+
+Di tengah keputusasaan universal, Baskoro Pendarpratama menghadapi krisis pribadinya sendiri. Formulir pengajuan cutinya yang asli—'Pasien Nol' dari epidemi ini, meskipun dia tidak akan pernah mengakuinya—bersinar paling terang dari semua dokumen di kantor. Khawatir ketahuan sebagai sumber masalah (atau setidaknya pemilik dokumen paling terang yang mencurigakan), Baskoro memutuskan untuk menyembunyikannya.
+
+Dalam kepanikan khas pegawai rendahan yang takut kehilangan bonus akhir tahunnya yang setara dengan harga secangkir kopi mahal, Baskoro meraih satu-satunya benda di mejanya yang tampak cukup besar untuk menutupi formulir itu: sebuah kaleng besar berisi kopi instan merek "Padam Seketika", kopi termurah di pasaran yang terkenal karena rasanya yang mengingatkan pada aspal basah dan kemampuannya membuat orang terjaga selama tiga hari berturut-turut.
+
+Saat mencoba menjejalkan formulir bercahaya itu ke dalam kaleng kopi, tangannya tersandung (mungkin karena kurang tidur akibat stres, atau mungkin karena lantai kantor yang licin oleh tumpahan teh herbal penenang milik rekan kerjanya), dan sebagian besar bubuk kopi itu tumpah ke tumpukan dokumen lain di mejanya—laporan bulanan, memo tak penting, dan beberapa gambar kucing yang dia cetak diam-diam.
+
+Dan kemudian, keajaiban terjadi. Atau lebih tepatnya, reaksi kimia yang tidak terduga. Di mana bubuk kopi "Padam Seketika" menyentuh kertas, pendaran itu meredup, berkedip sebentar, lalu padam sama sekali. Baskoro menatap tak percaya. Dia mencoba menaburkan sedikit kopi ke formulir cutinya. Cahayanya lenyap.
+
+Ternyata, jamur Luminosita chartarum yang malang itu memiliki satu kelemahan fatal: ia sangat alergi terhadap saccharin X-tra Murah, pemanis buatan yang digunakan secara berlebihan dalam kopi "Padam Seketika" untuk menutupi rasanya yang mengerikan. Sesuatu dalam struktur molekul pemanis itu mengganggu proses bioluminescence jamur secara permanen.
+
+Penemuan ini, tentu saja, tidak langsung disambut dengan parade. Baskoro, karena takut dituduh melakukan eksperimen tidak sah dengan properti kantor (yaitu, kopi dan formulir), awalnya mencoba merahasiakannya. Namun, ketika atasannya memuji mejanya yang tiba-tiba "normal kembali" dan bertanya bagaimana caranya, Baskoro, di bawah tekanan, akhirnya mengaku sambil tergagap.
+
+Dalam sekejap, Baskoro Pendarpratama berubah dari pegawai tak terlihat menjadi pahlawan tak disengaja. DJ FFS segera mengeluarkan Peraturan Darurat No. 1/MMG/XII/TAHUN YANG ANEH, yang mewajibkan penyemprotan larutan kopi instan "Padam Seketika" ke semua dokumen resmi. Bau kopi murah yang menyengat segera memenuhi gedung-gedung pemerintah, tetapi setidaknya orang bisa membaca lagi.
+
+Peradaban terselamatkan. Bukan oleh sains canggih, bukan oleh dialog spiritual dengan kertas, tetapi oleh kopi instan berkualitas rendah. Metropolis Megah Gemilang perlahan kembali normal, meskipun sekarang semua dokumennya berbau seperti ruang istirahat yang sudah seminggu tidak dibersihkan. Baskoro Pendarpratama mendapat penghargaan—sebuah plakat dan pasokan kopi "Padam Seketika" seumur hidup, yang dengan sopan ia tolak.
+
+Dan begitulah ceritanya, setidaknya versi yang saya dengar dari seorang pria di bar yang mengaku sebagai mantan petugas kebersihan di DJ FFS. Apakah itu benar-benar terjadi persis seperti itu? Siapa yang tahu? Tapi itu adalah pengingat yang bagus bahwa terkadang, ancaman terbesar bagi peradaban bukanlah meteor atau alien, melainkan sesuatu yang jauh lebih banal, seperti jamur yang menyukai kertas dan alergi terhadap pemanis buatan. Dan mungkin, hanya mungkin, kopi murah benar-benar bisa menyelamatkan dunia. Atau setidaknya, menyelamatkan birokrasi dari dirinya sendiri. Untuk sementara.
+
+---
+
+**Illustration:** "A dimly lit, cluttered government office in Metropolis Megah Gemilang. Baskoro Pendarpratama, a comically average office worker, stands amidst overflowing stacks of glowing green and blue documents. He is accidentally spilling a large tin labeled 'Padam Seketika Instant Coffee' onto a particularly bright stack of forms, causing the glow to visibly extinguish where the coffee powder hits. The overall atmosphere is chaotic, absurd, and bureaucratic."

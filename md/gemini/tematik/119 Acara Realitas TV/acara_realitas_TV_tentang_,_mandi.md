@@ -1,0 +1,39 @@
+# Kilau Maksimal Minim Akal
+
+## Episode Perdana yang Agak Lembap
+
+Di sudut kota yang terkenal karena kemacetannya yang legendaris dan sotonya yang lumayan, berdiri sebuah bangunan yang mungkin pernah megah pada zamannya, Pemandian Umum "Tirta Asri Jaya Sentosa Abadi" (nama yang jelas dipilih oleh komite yang tidak pernah sepakat). Kini, tempat itu menjadi lokasi syuting acara realitas TV terbaru yang digagas oleh Pak Sutisna, seorang produser yang keyakinannya pada korelasi antara rating tinggi dan akal sehat rendah tak tergoyahkan. Nama acaranya? "Kilau Maksimal", sebuah kompetisi untuk menemukan "Manusia Paling Bersih Se-Republik". Konsepnya sederhana: kumpulkan sekelompok orang asing di pemandian umum selama sebulan, beri mereka tantangan berbasis kebersihan yang absurd, dan lihat siapa yang mentalnya paling dulu menyerah—atau paling kinclong.
+
+Kontestan musim perdana adalah kumpulan individu yang tampaknya dipilih secara acak oleh generator nama bayi dan daftar fobia aneh. Ada Bambang Perkasa, mantan binaragawan yang ototnya lebih besar dari egonya, namun memiliki ketakutan irasional terhadap busa sabun yang masuk mata. Lalu Cyntia Melodi, seorang selebgram gaya hidup yang membawa koper berisi 27 jenis lulur organik dan alat pengukur pH air pribadi. Dan yang paling membingungkan, Profesor Al Ghozali, seorang akademisi paruh waktu bidang studi tak jelas yang bergabung karena, menurutnya, "mandi adalah mikrokosmos dari perjuangan eksistensial melawan entropi universal, plus hadiahnya lumayan buat bayar cicilan."
+
+Episode pertama dimulai dengan tantangan "Sinkronisasi Guyuran Gayung Berirama". Para kontestan harus mengguyur diri serempak mengikuti irama dangdut koplo yang diputar melalui pengeras suara berkualitas rendah yang lebih banyak mengeluarkan bunyi kresek-kresek daripada musik. Bambang langsung panik karena cipratan air mengenai matanya, Cyntia mengeluh bahwa irama koplo "tidak selaras dengan chakra air"-nya, sementara Profesor Al Ghozali malah asyik mencatat observasi tentang "dampak frekuensi bass dangdut terhadap tegangan permukaan air sabun" di buku catatannya yang tahan air (satu-satunya persiapan matang yang ia lakukan).
+
+## Misteri Sabun Batangan yang Menyusut
+
+Memasuki minggu kedua, ketegangan mulai terasa bukan karena persaingan, tapi karena insiden-insiden aneh. Dimulai dari hilangnya seluruh persediaan sabun batangan aroma melati—sabun termurah yang berhasil didapatkan Pak Sutisna dari grosir yang reputasinya agak meragukan. Kecurigaan langsung tertuju pada Bambang, yang terlihat sering mengendus-endus sudut kamar mandi dengan tatapan bersalah (sebenarnya dia hanya mencari kecoa, fobia keduanya setelah busa sabun).
+
+"Saya yakin Bambang pelakunya!" seru Cyntia, sambil mengoleskan masker alpukat ke wajahnya. "Dia iri dengan kulitku yang selembut sutra hasil rendaman air alkali!"
+
+Profesor Al Ghozali punya teori lain. "Berdasarkan hukum termodinamika kedua," gumamnya sambil menatap keran yang bocor, "sabun, seperti halnya keteraturan di alam semesta, cenderung menuju kelarutan spontan. Mungkin ini bukan pencurian, tapi manifestasi fisik dari kekacauan inheren."
+
+Pak Sutisna, tentu saja, tidak peduli siapa pelakunya. Yang penting, drama ini mendongkrak rating. "Bagus! Bagus! Terus saling tuduh! Kamera, zoom ke ekspresi bingung Bambang! Mas Bejo, siapkan musik menegangkan!" perintahnya dari ruang kontrol yang lembap dan berbau kapur barus. Mas Bejo, teknisi serba bisa yang juga merangkap sebagai petugas kebersihan dan, kadang-kadang, "penampakan hantu lokal" untuk bumbu cerita, hanya mengangguk sambil sibuk mencoba memperbaiki antena TV pakai sendok garpu.
+
+Investigasi mandiri Profesor Al Ghozali, yang melibatkan pengujian sampel air dengan lidahnya (tindakan yang sangat tidak direkomendasikan oleh standar kebersihan manapun), akhirnya menemukan jawaban. Sabun itu bukan dicuri. Sabun itu, karena kualitasnya yang luar biasa buruk dan komposisi kimia yang lebih mirip kapur tulis daripada pembersih, memang larut sendiri dalam kelembapan tinggi pemandian umum yang ventilasinya terakhir berfungsi di era orde baru. Sebuah tragedi kecil tentang kapitalisme dan kontrol kualitas yang buruk, disiarkan langsung ke jutaan pemirsa.
+
+## Puncak Acara yang Berbusa dan Berlendir
+
+Tantangan demi tantangan semakin aneh. Ada "Lomba Memahat Patung dari Sabun Bekas", "Debat Filosofis tentang Keunggulan Shower vs Gayung", dan "Estafet Handuk Basah Melintasi Lantai Licin". Bambang secara mengejutkan unggul dalam estafet handuk, kemampuannya menjaga keseimbangan rupanya terasah saat latihan angkat beban. Cyntia memenangkan lomba memahat, menciptakan replika wajahnya sendiri yang detail, meskipun agak menyeramkan. Profesor Al Ghozali? Dia didiskualifikasi dari hampir semua tantangan karena terlalu banyak berpikir dan kurang bertindak.
+
+Klimaks acara adalah "Tantangan Mandi Maraton 24 Jam" di dalam bak raksasa yang diisi air berwarna biru kehijauan mencurigakan (hasil diskon pewarna kolam renang dari toko sebelah). Tujuannya adalah untuk melihat siapa yang paling tahan berendam sambil tetap menjaga "aura kebersihan".
+
+Namun, beberapa jam sebelum tantangan dimulai, terjadi bencana kecil. Mesin pembuat busa otomatis, sebuah perangkat tua yang diselamatkan Mas Bejo dari tempat barang rongsokan, mengalami korsleting. Alih-alih menghasilkan busa lembut, mesin itu mulai memuntahkan gumpalan lendir berwarna abu-abu yang berbau seperti kaus kaki basah. Pemandian umum sontak dipenuhi substansi lengket tersebut.
+
+Para kontestan panik. Cyntia menjerit histeris, yakin lendir itu akan merusak lapisan kulit epidermisnya. Bambang mencoba meninju lendir itu, sebuah tindakan yang sia-sia dan hanya membuatnya semakin lengket. Hanya Profesor Al Ghozali yang tetap tenang. Ia mengambil sampel lendir, mengamatinya di bawah kaca pembesar darurat (kacamata bacanya), dan menyatakan, "Menarik. Tampaknya ini adalah bentuk primitif dari kehidupan berbasis silikon yang teraktivasi oleh arus listrik tak stabil dan residu sabun berkualitas rendah. Sebuah studi kasus yang sempurna untuk jurnal ilmiah antah berantah!"
+
+Pak Sutisna, melihat potensi rating meledak, justru berteriak girang, "Terus rekam! Ini emas! Judul episode: Invasi Lendir Misterius! Nominasi Panasonic Gobel Awards sudah di tangan!"
+
+Pada akhirnya, acara "Kilau Maksimal" dihentikan sementara oleh Dinas Kesehatan setempat yang datang setelah menerima laporan anonim (kemungkinan dari Mas Bejo yang lelah memperbaiki mesin rusak). Pemenangnya tidak pernah diumumkan secara resmi. Namun, dalam wawancara post-show, Profesor Al Ghozali dianggap sebagai pemenang tak resmi karena berhasil menerbitkan makalah berjudul "Analisis Ontologis Lendir Spontan: Studi Kasus Higienitas dalam Kondisi Ekstrem di Reality Show" di jurnal filsafat yang hanya dibaca oleh tiga orang (termasuk ibunya). Bambang kembali ke gym, kini dengan fobia baru terhadap lendir. Cyntia meluncurkan produk lulur anti-lendir miliknya sendiri. Dan Pak Sutisna? Dia sudah merencanakan musim kedua: "Kilau Maksimal: Edisi Luar Angkasa"—begitu ia berhasil meyakinkan NASA bahwa sabun murah adalah kunci perjalanan antarplanet.
+
+---
+
+**Illustration:** "A chaotic scene inside a rundown public bathhouse. A muscular man (Bambang) is comically terrified by a tiny soap bubble floating near his eye. A glamorous woman (Cyntia) is dipping a pH meter into a bucket with a disgusted look. An academic-looking man (Prof. Al Ghozali) is intently studying a bar of cheap, crumbling soap with a magnifying glass. In the background, a frantic producer (Pak Sutisna) yells into a walkie-talkie next to a malfunctioning foam machine spewing grey sludge, while a clueless technician (Mas Bejo) tries to fix an old TV antenna with a fork. The overall style should be absurdist cartoonish, reminiscent of British humour illustrations."

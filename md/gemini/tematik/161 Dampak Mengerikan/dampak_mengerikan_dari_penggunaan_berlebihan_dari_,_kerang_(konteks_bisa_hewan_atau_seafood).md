@@ -1,0 +1,65 @@
+# Regulasi Remis Mengakibatkan Resonansi Fatal
+
+## Departemen Pengawasan Fauna Bivalvia dan Kegelisahan Umum
+
+Barnaby Klep menghela napas, sebuah proses yang di Kota Kalsium Karbonat membutuhkan waktu sekitar tujuh belas detik dan melibatkan serangkaian bunyi 'klik' samar dari tulang rawannya yang mulai mengeras. Ia menatap formulir di hadapannya, Formulir PKKB-773/c(iv)-Revisi 9: Laporan Investigasi Dugaan Penyalahgunaan Kerang Remis di Luar Jam Operasional yang Diizinkan. Kertasnya, terbuat dari bubur rumput laut yang dipres dengan serpihan cangkang tiram daur ulang, terasa sedikit lembap di bawah jari-jarinya yang bergerak dengan kelambanan yang terhormat.
+
+"Jadi," Barnaby memulai, suaranya serak seperti dua kerang beradu di dasar laut yang dangkal, "Anda menyatakan, Tuan Kerpah, bahwa pada hari Selasa pekan lalu, sekitar pukul 17:03, Anda melihat tetangga Anda, Nyonya Tirami, menggunakan cangkang kerang remis—dan saya kutip dari laporan awal Anda, 'dengan sengaja dan tanpa penyesalan'—sebagai asbak?"
+
+Tuan Kerpah, seorang pria yang bentuk tubuhnya menyerupai kerang kampak raksasa yang canggung, mengangguk perlahan. Sangat perlahan. Anggukannya dimulai saat Barnaby mengucapkan "Selasa" dan baru selesai beberapa detik setelah Barnaby menyelesaikan kalimatnya. "Betul, Inspektur," jawabnya, nadanya datar seperti pantai saat surut. "Warnanya krem pudar. Remisnya. Bukan Nyonya Tirami. Meskipun kulit Nyonya Tirami akhir-akhir ini memang agak pucat seperti bagian dalam cangkang abalon."
+
+Barnaby mencatat dengan cermat di formulirnya menggunakan pensil yang ujungnya terbuat dari gigi ikan buntal yang diasah. "Warna krem pudar. Dicatat. Apakah Anda yakin itu kerang remis, Venerupis philippinarum, dan bukan, katakanlah, kerang dara Anadara granosa yang ukurannya kebetulan mirip?" Ini penting. Pelanggaran Kode Etik Penggunaan Kerang Ayat 7B Bagian 3 sangat spesifik mengenai spesies remis. Menggunakan kerang dara sebagai asbak setelah pukul lima sore hanya merupakan pelanggaran ringan, cukup ditegur dengan surat peringatan bersampul cangkang lokan.
+
+Di Kota Kalsium Karbonat, kerang bukan sekadar hiasan atau sumber makanan. Kerang adalah segalanya. Jalanan dilapisi mozaik kerang simping yang licin saat basah, gedung-gedung pencakar langit menjulang dari cangkang keong raksasa yang dipoles, bahkan sistem perpipaan menggunakan cangkang kerang bambu yang panjang dan ramping. Obsesi ini melahirkan birokrasi yang paling rumit dan lambat di belahan dunia yang dikenal (dan beberapa yang tidak dikenal, tapi mungkin lebih baik begitu). Departemen Pengawasan Fauna Bivalvia dan Kegelisahan Umum (DPFBKG) tempat Barnaby bekerja adalah puncak gunung es birokrasi ini, dengan peraturan yang mengatur setiap aspek interaksi manusia-kerang, mulai dari sudut kemiringan yang benar saat meletakkan kerang hias di rak buku hingga jumlah maksimum kilauan mutiara yang diizinkan pada kancing baju pegawai negeri.
+
+"Saya yakin seratus persen, Inspektur," Tuan Kerpah menegaskan, matanya yang sedikit menonjol berkedip lambat. "Saya ahli kerang amatir. Koleksi saya mencakup tiga ratus tujuh belas jenis kerang lokal. Saya tahu bedanya remis dan dara. Remis punya garis konsentris yang lebih halus."
+
+Barnaby mengangguk puas. Detail kecil seperti ini sangat penting. Dia baru saja akan menanyakan pertanyaan berikutnya—apakah Nyonya Tirami tampak menikmati tindakannya, sebuah faktor pemberat menurut Sub-ayat (f)—ketika sebuah getaran halus mulai terasa di lantai kantornya, yang terbuat dari ubin cangkang kerang hijau. Getaran itu samar pada awalnya, seperti dengungan jauh seekor lebah yang tersesat di dalam botol, tetapi perlahan-lahan menguat. Formulir PKKB-773/c(iv)-Revisi 9 di mejanya mulai bergeser sedikit. Koleksi kerang Conus Geometricus Toxicum miliknya, yang ia gunakan sebagai pemberat kertas karena pola geometrisnya yang menenangkan (dan karena kerang itu sedikit berbahaya jika diganggu, memberinya sensasi risiko yang menggairahkan dalam kehidupan kantornya yang monoton), mulai berdenting pelan di sudut meja. Detail ini, tentu saja, tampak tidak penting saat itu.
+
+## Frekuensi Fatal dan Aktivis Anti-Lendir
+
+Di sudut lain Kota Kalsium Karbonat, di distrik industri yang berbau amis dan garam, Agripina Siputri bergerak dengan kecepatan yang hampir tidak senonoh menurut standar lokal. Dia melesat melewati tumpukan cangkang kerang bekas yang menggunung, gerakannya gesit dan penuh tujuan. Agripina adalah duri dalam daging—atau mungkin pasir dalam tiram—bagi pemerintah kota. Sebagai pemimpin tunggal (dan anggota satu-satunya) dari Gerakan Pembebasan Kota dari Cengkeraman Kalsium Karbonat (GPKCKK), dia percaya bahwa obsesi kota terhadap kerang adalah akar segala masalah, mulai dari kelambanan penduduk hingga kelembapan udara yang konstan.
+
+Malam itu, Agripina punya rencana besar: menyabotase Pembangkit Listrik Tenaga Gelombang Pasang Kerang (PLTGK), sebuah struktur megah berbentuk spiral nautilus raksasa yang konon mengubah energi ombak menjadi listrik dan gumaman kolektif ketidakpuasan kerang. Dia membawa sekaleng semprotan formula anti-lendir buatannya sendiri, campuran cuka, sari lemon, dan sesuatu yang dia temukan di belakang lemari pendingin yang baunya sangat menyengat.
+
+"Ini untuk masa depan yang lebih cepat dan tidak terlalu berlendir!" gumamnya sambil mengendap-endap mendekati panel kontrol utama PLTGK, yang tentu saja, dihiasi dengan kerang mutiara yang berkilauan.
+
+Namun, tanpa sepengetahuannya, tindakannya terjadi pada saat yang paling tidak tepat. Beberapa jam sebelumnya, sebuah truk pengangkut limbah kerang ilegal, mencoba menghindari patroli DPFBKG yang (sangat lambat) mendekat, telah membuang muatan beberapa ton cangkang Conus Geometricus Toxicum yang cacat produksi ke saluran pembuangan tua tepat di bawah distrik industri. Kerang-kerang ini, meskipun cacat, masih memiliki struktur kristal internal yang unik.
+
+Ketika Agripina mulai menyemprotkan formula anti-lendirnya ke panel kontrol (yang ternyata hanya memicu alarm bisu dan lampu peringatan yang berkedip dengan interval tiga puluh detik), getaran dari aktivitas seismik mikro yang disebabkan oleh pembuangan limbah ilegal tadi mulai berinteraksi dengan frekuensi resonansi alami dari jutaan ton kerang yang membentuk infrastruktur kota. Tumpukan Conus Geometricus Toxicum di saluran pembuangan bertindak sebagai katalisator yang tidak disengaja.
+
+Getaran halus yang dirasakan Barnaby Klep di kantornya adalah awal dari fenomena yang oleh para fisikawan (jika saja ada fisikawan di kota itu yang tidak terlalu sibuk mengklasifikasikan pola warna pada cangkang kepah) akan disebut sebagai "Resonansi Kaskade Karbonat Katastrofik". Kota Kalsium Karbonat mulai berdengung.
+
+## Simfoni Lambat Menuju Kekacauan
+
+Kembali di kantor DPFBKG, getaran sudah tidak bisa diabaikan. Gelas berisi air laut steril di meja Barnaby beriak-riak. Tuan Kerpah tampak sedikit hijau di sekitar insangnya—sebuah ekspresi yang mungkin menandakan mual, atau mungkin dia hanya baru saja melihat kerang langka di luar jendela.
+
+"Inspektur," kata Tuan Kerpah, suaranya kini sedikit bergetar, bukan karena emosi tapi karena lantai di bawah kakinya. "Saya rasa ada yang tidak beres. Ini bukan getaran biasa saat truk pengangkut kerang raksasa lewat."
+
+Barnaby mengerutkan kening, sebuah proses yang melibatkan pergeseran lempeng tektonik minor di dahinya. "Tenang, Tuan Kerpah. Mungkin hanya Departemen Pekerjaan Umum sedang melakukan penyesuaian fondasi kerang di Sektor Tujuh. Mereka seharusnya mengirim memo. Formulir Ppk-11/b..."
+
+Getaran semakin kuat. Suara dengungan rendah kini memenuhi udara, seolah-olah seluruh kota sedang mengerang kesakitan. Di jalanan, penduduk yang sedang berjalan (dengan kecepatan glasial seperti biasa) mulai bergerak lebih lambat. Langkah mereka menjadi terseret-seret, percakapan terhenti di tengah suku kata, bahkan kedipan mata pun tampak membutuhkan usaha monumental. Efek "mengerikan" dari penggunaan berlebihan kerang—bukan dalam arti konsumsi, tapi dalam arti eksistensi literal di tengah lautan kerang—mulai terasa. Kota itu sendiri, melalui infrastruktur kerangnya, memaksakan kelambanannya pada penghuninya dengan cara yang jauh lebih intens.
+
+Di tengah kekacauan yang berlangsung sangat lambat ini, hanya satu orang yang tampaknya kebal: Agripina Siputri. Formula anti-lendirnya, secara kebetulan yang paling absurd, mengandung senyawa yang menetralkan efek frekuensi resonansi kerang. Saat alarm PLTGK berbunyi (dengan nada sirene yang turun satu oktaf setiap sepuluh detik), dia menyadari ada sesuatu yang lebih besar sedang terjadi. Dia berlari keluar, menyemprotkan kalengnya ke udara seperti jimat keberuntungan, meliuk-liuk di antara warga kota yang hampir membeku.
+
+Di kantornya, Barnaby merasakan mejanya bergeser hebat. Dalam gerakan refleks yang tidak biasa cepat baginya (mungkin didorong oleh adrenalin atau hanya gravitasi), dia mencoba meraih formulirnya yang meluncur. Tangannya menabrak koleksi Conus Geometricus Toxicum kesayangannya. Kerang-kerang berpola indah itu terlempar ke udara dalam gerakan lambat yang menyiksa, sebelum jatuh berdebam ke lantai ubin kerang hijau dengan bunyi 'KLAK!' yang bergema aneh.
+
+Dan kemudian, sama mendadaknya seperti dimulai, getaran itu berhenti. Dengungan mereda. Udara terasa hening, kecuali suara samar ombak dari kejauhan dan desahan kolektif lega yang membutuhkan waktu sekitar satu menit untuk menyebar ke seluruh kota.
+
+## Akibat dan Formulir yang Hilang
+
+Apa yang terjadi? Jatuhnya koleksi Conus Geometricus Toxicum milik Barnaby di lantai ubin kerang hijau secara tidak sengaja menciptakan frekuensi tandingan yang membatalkan Resonansi Kaskade Karbonat Katastrofik. Itu adalah kebetulan satu banding semiliar, jenis kebetulan yang hanya bisa terjadi di tempat seabsurd Kota Kalsium Karbonat, di mana hukum fisika tampaknya mengambil cuti panjang dan digantikan oleh peraturan kota yang membingungkan.
+
+Barnaby Klep, sang birokrat yang lamban dan terobsesi formulir, secara tidak sengaja telah menyelamatkan kota. Tentu saja, tidak ada yang menyadarinya saat itu. Butuh waktu berhari-hari untuk mengumpulkan kesaksian (yang disampaikan dengan sangat lambat) dan menganalisis data (yang sebagian besar terdiri dari laporan kerusakan properti kerang minor).
+
+Walikota Cangkangtua, setelah tiga hari bermeditasi (atau mungkin hanya mencoba merumuskan kalimat), akhirnya mengeluarkan pernyataan resmi yang memuji "ketenangan dan tindakan tegas yang tidak ditentukan dari seorang pegawai negeri tak dikenal" yang telah "menyetabilkan situasi dengan cara yang belum sepenuhnya dipahami tetapi sangat dihargai." Barnaby menerima kenaikan pangkat menjadi Inspektur Kepatuhan Kerang Tingkat Dua dan sebuah plakat penghargaan berbentuk kerang tiram mutiara (yang segera ia katalogkan sesuai peraturan).
+
+Agripina Siputri ditangkap karena percobaan sabotase, tetapi karena formulir penangkapannya (Formulir TSK-04/x-Alternatif 3) hilang di suatu tempat dalam sistem pengarsipan DPFBKG yang berbasis tumpukan cangkang, kasusnya dibatalkan karena "kekurangan dokumentasi yang signifikan". Dia kembali ke aktivitas anti-kerangnya, sekarang dengan keyakinan baru bahwa lendir (atau ketiadaannya) adalah kunci segalanya.
+
+Tuan Kerpah akhirnya bisa menyelesaikan kesaksiannya tentang Nyonya Tirami seminggu kemudian, tetapi saat itu Barnaby sudah terlalu sibuk dengan formulir baru mengenai prosedur darurat penanganan getaran anomali berbasis kerang. Kasus asbak remis itu ditutup dengan catatan "Pelaku tidak dapat dikonfirmasi secara visual akibat Interferensi Frekuensi Bivalvia Skala Kota."
+
+Kehidupan di Kota Kalsium Karbonat kembali normal, yang berarti sangat lambat, sedikit lembap, dan diatur oleh formulir yang tak ada habisnya. Dampak mengerikan dari penggunaan berlebihan kerang telah dirasakan, bukan sebagai horor fisik, tetapi sebagai ancaman eksistensial yang dihadapi dengan ketidakkompetenan birokratis dan kelambanan yang heroik secara tidak sengaja. Dan di sudut mejanya, Barnaby Klep kini memiliki koleksi Conus Geometricus Toxicum baru, kali ini ditempelkan dengan aman menggunakan lem super berbasis ekstrak teripang. Bagaimanapun, peraturan adalah peraturan.
+
+---
+
+**Illustration:** "A city built entirely of seashells is vibrating chaotically. Buildings made of giant conch shells shimmer precariously, pathways paved with clam shells rattle violently. In the foreground, a comically serious bureaucrat in a slightly-too-small, formal uniform (Barnaby Klep) has accidentally knocked his collection of rare, patterned cone shells off his desk; the shells are frozen mid-air in slow motion as they fall. Panicked citizens move around him in exaggeratedly slow, almost statue-like poses, some appearing partially coated in a pearlescent slime. Nearby, an energetic woman with wild hair (Agripina Siputri) sprays an aerosol can with maniacal glee, seemingly unaffected by the slow-motion chaos. The overall style is whimsical, highly detailed absurdist humor, with a touch of retro sci-fi illustration."

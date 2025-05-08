@@ -1,0 +1,43 @@
+# Drama Duplikasi Dokumen Negara
+
+## Awal Mula Sebuah Kegemparan Karbonik
+
+Anda mungkin berpikir bahwa perang besar biasanya dipicu oleh hal-hal signifikan seperti perebutan wilayah kaya minyak, perbedaan ideologi fundamental, atau mungkin karena seseorang menghina gaya rambut pemimpin negara lain. Namun, sejarah Republik Ketapang Raya, tempat saya, Bambang Sutrisno, mengabdikan diri sebagai Staf Ahli Madya Urusan Penggandaan dan Dokumentasi Tingkat III, mencatat sebuah episode yang jauh lebih... spesifik. Kita nyaris berperang habis-habisan dengan negara tetangga, Republik Jati Luhur, gara-gara sesuatu yang fundamental bagi peradaban birokrasi: kertas karbon biru merek "Cap Jempol Kaki" kualitas super premium.
+
+Ya, kertas karbon. Benda tipis berwarna muram yang menyelip di antara lembaran formulir rangkap lima, memastikan bahwa setiap ketukan tombol mesin tik Olivetti tua di kantor kami terduplikasi dengan tingkat kejernihan yang, terus terang, seringkali tidak diperlukan. Tapi jangan remehkan "Cap Jempol Kaki". Kertas karbon ini bukan sembarang karbon. Ia memiliki aroma khas campuran tinta cumi dan lavender samar, mampu menghasilkan salinan yang nyaris setajam aslinya, dan yang terpenting, meninggalkan noda biru elegan di ujung jari penggunanya, sebuah lencana kehormatan tak resmi bagi para abdi negara sejati.
+
+Semua dimulai pada suatu Selasa pagi yang lembap. Saya sedang menikmati secangkir kopi tubruk ketiga saya sambil merenungkan kompleksitas formulir SPPD/III/B/Lampiran-7 ketika Pak Dibyo dari bagian sebelah berlari tergopoh-gopoh, wajahnya sepucat formulir cuti sakit yang belum ditandatangani. "Gawat, Bambang! Gawat!" serunya, napasnya tersengal seperti kompresor AC rusak. "Stok 'Cap Jempol Kaki' kita habis! Benar-benar ludes!"
+
+Awalnya saya menganggapnya sebagai kepanikan berlebihan khas Pak Dibyo, yang pernah mengira gempa bumi padahal hanya truk sampah lewat di depan kantor. Tapi kemudian, laporan serupa mulai berdatangan dari departemen lain. Departemen Keuangan tidak bisa mencetak slip gaji rangkap tiga. Departemen Perizinan terancam lumpuh karena formulir IMB/PQR/Revisi-2 tidak bisa diduplikasi. Bahkan Departemen Urusan Kebahagiaan Nasional (yang tugasnya masih misterius bagi semua orang) melaporkan krisis formulir survei kepuasan warga rangkap empat. Republik Ketapang Raya berada di ambang kelumpuhan birokrasi total.
+
+## Eskalasi Diplomatik Alat Tulis Kantor
+
+Situasi memanas lebih cepat dari panci presto yang ditinggal nonton sinetron. Teori konspirasi merebak seperti jamur di musim hujan. Sumber paling populer? Tentu saja, Republik Jati Luhur. Negara tetangga yang hubungannya dengan kami selalu diwarnai ketegangan sopan ini tiba-tiba dituduh melakukan sabotase karbonik.
+
+"Mereka iri dengan efisiensi birokrasi kita!" teriak seorang pejabat tinggi di televisi nasional, yang ironisnya terkenal sering terlambat rapat karena mencari kunci mobilnya. "Mereka ingin melumpuhkan sistem administrasi kita dari dalam dengan mencuri pasokan 'Cap Jempol Kaki' kita!"
+
+Saya, sebagai orang yang setiap hari bergelut dengan seni duplikasi, merasa terpanggil. Saya mulai melakukan investigasi pribadi. Saya memeriksa tempat sampah, mewawancarai petugas kebersihan (yang lebih tertarik membahas harga cabai), dan menganalisis pola noda tinta di meja-meja. Dan kemudian, saya menemukannya! Di dekat mesin tik Kepala Bagian Perencanaan Strategis Jangka Pendek, terselip selembar kertas karbon berkualitas rendah, tipis, dan berwarna biru pucat yang jelas-jelas bukan "Cap Jempol Kaki". Itu pasti produk Jati Luhur! Bukti sabotase! (Belakangan saya baru sadar itu adalah pembungkus permen karet mint yang saya buang kemarin).
+
+Penemuan saya (yang saya laporkan dengan nada dramatis dalam memo internal rangkap enam) menjadi bola salju. Media massa, yang selalu haus berita sensasional, meliputnya dengan judul-judul seperti "Perang Karbon di Ambang Pintu?" dan "Jati Luhur Main Kotor dengan Alat Tulis!". Para politisi saling melempar tuduhan. Demonstran turun ke jalan membawa poster bertuliskan "Ganyang Penimbun Karbon!" dan "Kembalikan Jempol Kaki Kami!". Ketapang Raya menarik Duta Besar Urusan Kertas dan Alat Tulisnya dari Jati Luhur, sebuah langkah diplomatik yang belum pernah terjadi sebelumnya. Jati Luhur, yang tampaknya sama sekali bingung dengan semua keributan ini, membalas dengan menarik Atase Kebudayaan Bidang Kerajinan Rotannya. Situasi benar-benar genting.
+
+## Audit yang Mengungkap Kebenaran Absurd
+
+Di tengah hiruk-pikuk ancaman perang dan kelangkaan karbon, muncul sosok yang paling tidak heroik: Ibu Puspita dari Badan Audit Internal. Ibu Puspita adalah wanita paruh baya dengan kacamata tebal dan kecintaan pada prosedur yang melebihi kecintaan orang normal pada oksigen. Dia datang bukan untuk menyelidiki konspirasi internasional, tetapi untuk melakukan audit rutin pengadaan barang dan jasa kuartal ketiga.
+
+Dengan ketelitian seorang ahli bedah saraf yang sedang memisahkan atom, Ibu Puspita menelusuri setiap faktur, nota pesanan, dan tanda terima. Dia tidak peduli dengan intrik politik atau ancaman perang; dia hanya peduli apakah kolom 7b sudah diisi sesuai dengan peraturan MenPAN-RB No. 11/Tahun 1987.
+
+Dan di sanalah dia menemukannya. Tersembunyi di antara tumpukan dokumen pengadaan pupuk organik dan seragam hansip, ada satu formulir pesanan yang janggal. Formulir itu, yang ironisnya diketik menggunakan lembar terakhir kertas karbon "Cap Jempol Kaki" yang sudah sangat tipis, seharusnya berisi pesanan 10.000 rim kertas karbon untuk kebutuhan nasional setahun ke depan. Namun, karena kualitas salinan karbon yang buruk dan tulisan tangan petugas pengadaan yang mirip ceker ayam habis lari maraton, angka "10.000 rim" terbaca sebagai "1 paket prk."
+
+Petugas pengadaan yang bersangkutan, seorang pemuda bernama Agus yang lebih sering melamunkan gebetannya di kantin daripada memeriksa detail pesanan, tanpa pikir panjang menerjemahkan "1 paket prk." sebagai "1 paket perangko". Dan bukan sembarang perangko. Ternyata, menantu Menteri Pengadaan Barang adalah seorang filatelis amatir yang baru saja tergila-gila pada koleksi perangko edisi terbatas bergambar spesies baru katak pohon endemik Ketapang Raya yang perutnya berwarna jingga cerah. Maka, seluruh anggaran kertas karbon nasional untuk setahun dialihkan untuk membeli satu set lengkap perangko katak pohon tersebut, termasuk edisi khusus dengan hologram dan bonus kaca pembesar.
+
+## Resolusi dan Refleksi Karbonik
+
+Ketika temuan Ibu Puspita (yang disajikan dalam laporan setebal 300 halaman dengan diagram alir yang membingungkan) diumumkan, suasana tegang langsung menguap seperti air di gurun. Ancaman perang mengempis lebih cepat dari balon yang tertusuk jarum. Para politisi yang tadinya garang kini tergagap mencari penjelasan, menyalahkan "sistem yang usang", "kesalahan komputer" (meskipun pemesanan dilakukan manual), dan tentu saja, Agus si petugas pengadaan yang malang, yang langsung dimutasi ke bagian pengarsipan dokumen kadaluwarsa di gudang bawah tanah.
+
+Republik Jati Luhur, yang selama ini hanya bisa menggaruk-garuk kepala melihat tingkah tetangganya, mengirimkan ucapan selamat atas "terungkapnya kesalahpahaman internal" dan sebagai tanda itikad baik, mengirimkan satu truk penuh kertas karbon merek lokal mereka, "Cap Kaki Lima". Tentu saja, tawaran ini ditolak dengan sopan oleh pemerintah Ketapang Raya dengan alasan "tidak memenuhi standar kualitas dan aroma lavender yang disyaratkan".
+
+Dan saya, Bambang Sutrisno? Meskipun teori konspirasi saya terbukti salah total, saya tetap merasa memainkan peran penting dalam "Insiden Kertas Karbon Besar" ini. Saya yakin, jika bukan karena kewaspadaan saya (dan penemuan pembungkus permen karet itu), situasinya bisa jadi lebih buruk. Kini, saya mendapat tugas baru yang menantang: mengatalogkan dan mengarsipkan koleksi perangko katak pohon milik menantu menteri. Setidaknya, pekerjaan ini tidak terlalu berisiko memicu perang dunia ketiga. Walaupun, harus saya akui, aroma katak awetan tidak seharum "Cap Jempol Kaki".
+
+---
+
+**Illustration:** "A chaotic government office scene in a slightly retro Southeast Asian setting. An overwhelmed civil servant named Bambang Sutrisno, wearing thick glasses and a slightly-too-tight batik shirt, stares in horror at an empty box labeled 'Kertas Karbon Cap Jempol Kaki'. Around him, other bureaucrats panic amidst stacks of paper, malfunctioning typewriters, and flying forms. In the background, a tiny, absurdly detailed stamp featuring a bright orange-bellied tree frog is prominently displayed on a bulletin board, unnoticed by the panicking staff."

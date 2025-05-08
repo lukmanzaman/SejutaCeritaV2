@@ -1,0 +1,45 @@
+# Ramuan Pemutar Kewarasan Kota Ngantukpuro
+
+## Sebuah Ketakutan Beraroma Kencur
+
+Di kota kecil bernama Ngantukpuro, sebuah tempat yang eksistensinya lebih sering diragukan daripada diakui bahkan oleh penduduknya sendiri, hiduplah seorang pria bernama Setyo Pamungkas. Setyo bekerja sebagai juru arsip di kantor kecamatan, sebuah profesi yang tingkat keseruannya sering disetarakan dengan mengamati cat tembok mengering, hanya saja cat tembok tidak pernah salah menaruh map penting berisi proposal pembangunan taman kota yang—seperti kebanyakan proposal di Ngantukpuro—mungkin juga tidak akan pernah dibangun.
+
+Hidup Setyo berjalan di atas rel monoton yang lurus dan membosankan, kecuali satu hal: ketakutan irasionalnya terhadap jamu tradisional. Ini bukan sekadar tidak suka rasa pahit. Bagi Setyo, jamu adalah perwujudan mimpi buruk cair berwarna coklat kehijauan yang beraroma seperti kaus kaki basah dicampur harapan pupus. Trauma ini berakar dari masa kecilnya, ketika Neneknya yang perkasa—seorang wanita yang percaya bahwa semua penyakit, mulai dari flu hingga patah hati, bisa disembuhkan dengan ramuan kunyit asam dosis tinggi—secara rutin memaksanya menenggak ramuan misterius yang rasanya seperti campuran lumpur sungai dan penyesalan.
+
+Ketakutan laten Setyo ini biasanya aman tersembunyi di balik tumpukan map berdebu. Namun, ketenangan palsunya hancur berkeping-keping pada suatu Senin pagi yang cerah namun penuh firasat buruk. Pak Broto, atasan Setyo yang memiliki kumis barometer—kumisnya akan melengkung ke atas jika senang dan terkulai lemas jika anggaran dipotong—mengumumkan kebijakan baru: "Program Peningkatan Produktivitas Melalui Kearifan Lokal". Intinya, semua pegawai wajib minum "Jamu Super Sehat Anti-Lemas Produktif Jaya" setiap pagi. Jamu ini disediakan oleh Mbok Darmi Gendong Semesta, sosok penjual jamu keliling misterius yang muncul entah dari mana dan gendongannya tampak melanggar hukum fisika karena mampu memuat lebih banyak botol daripada kapasitas logisnya.
+
+## Epidemi Efek Samping yang Meriah
+
+Setyo panik. Keringat dingin bercucuran, bukan karena AC kantor yang lagi-lagi rusak (sebuah kondisi permanen yang dianggap sebagai fitur, bukan bug), melainkan karena bayangan rasa pahit legendaris itu menyeruak kembali. Ia mencoba segala cara untuk menghindar. Hari pertama, ia pura-pura alergi serbuk sari bunga telang, komponen yang ia yakini (tanpa dasar) ada di jamu itu. Hari kedua, ia mencoba menyamar sebagai rak buku, sebuah usaha yang gagal total karena rak buku asli tidak biasanya bersin saat ada yang menyapu di dekatnya. Hari ketiga, ia hampir berhasil meyakinkan Pak Broto bahwa ia adalah keturunan langsung bangsa Viking yang secara genetik tidak bisa memproses rimpang-rimpangan tropis, tapi usahanya digagalkan oleh Larasati, rekan kerjanya yang duduk di seberang kubikel.
+
+Larasati, seorang wanita pendiam yang biasanya berkomunikasi hanya melalui kedipan mata dan memo singkat, justru tampak menikmati jamu tersebut. Bahkan, ia mulai menunjukkan perubahan aneh. Ia kini sering terlihat bercakap-cakap mesra dengan mesin fotokopi tua di sudut ruangan, mengklaim bahwa mesin itu memiliki "jiwa yang sensitif" dan mengeluhkan kualitas kertas daur ulang.
+
+Tak hanya Larasati. Seluruh kantor perlahan tapi pasti berubah menjadi sirkus absurditas. Pak Slamet dari bagian keuangan mulai tertawa terbahak-bahak tanpa henti, bahkan saat membacakan laporan defisit anggaran. Bu Ida, sekretaris Pak Broto yang terkenal kaku, tiba-tiba fasih melantunkan syair-syair dalam bahasa Latin kuno setiap kali telepon berdering. Dan yang paling mengkhawatirkan, Pak Tarno dari bagian kebersihan mulai berjalan merangkak dan mengklaim dirinya adalah reinkarnasi tapir Malaya yang tersesat di era modern.
+
+Teori konspirasi merebak lebih cepat daripada gosip terbaru soal perselingkuhan lurah. Ada yang bilang jamu itu adalah senjata biologis dari negara tetangga yang iri dengan potensi pariwisata Ngantukpuro (yang notabene nol). Ada yang yakin itu ramuan alien untuk mempelajari kelemahan manusia. Yang lain berspekulasi itu resep rahasia dari Kerajaan Majapahit yang ditemukan Mbok Darmi saat menggali ubi di halaman belakang rumahnya. Semua teori ini, tentu saja, sama sekali salah, tapi jauh lebih menarik daripada kebenaran yang membosankan.
+
+Merasa tidak punya pilihan lain—dan didorong oleh Larasati yang kini mengklaim mesin fotokopi memberinya petunjuk samar berupa kode batang aneh—Setyo memutuskan untuk melakukan hal yang paling tidak masuk akal bagi seorang juru arsip: melakukan investigasi.
+
+## Rahasia di Bawah Alun-Alun
+
+Mengikuti "petunjuk" dari mesin fotokopi (yang ternyata adalah nomor seri toner) dan insting Larasati yang kini setajam indra keenam (atau mungkin hanya efek samping jamu), mereka melacak jejak Mbok Darmi. Perjalanan membawa mereka bukan ke gubuk reyot di pinggir desa seperti yang diduga Setyo, melainkan ke sebuah bunker beton tua peninggalan perang yang tersembunyi dengan sangat cerdik di bawah air mancur alun-alun kota Ngantukpuro yang jarang berfungsi.
+
+Di dalam bunker yang remang-remang, bukan suasana mistis yang mereka temukan, melainkan laboratorium biokimia dadakan yang dilengkapi peralatan canggih hasil modifikasi barang-barang rumah tangga. Ada sentrifugal dari blender, inkubator dari penanak nasi, dan spektrometer massa yang tampak mencurigakan mirip oven microwave tua. Dan di tengah semua itu, berdiri Mbok Darmi, tidak sedang mengulek kunyit, melainkan sedang mengkalibrasi sebuah alat yang mengeluarkan bunyi 'ping' secara berkala.
+
+"Selamat datang," kata Mbok Darmi tanpa menoleh, suaranya datar namun berlogat medok kental. "Saya menduga cepat atau lambat akan ada yang penasaran. Mau coba prototipe terbaru? Yang ini efeknya membuat Anda bisa merasakan warna."
+
+Terungkaplah kebenaran yang jauh lebih aneh dari semua teori konspirasi. Mbok Darmi, atau lebih tepatnya Dr. Darmayanti Puspita, Ph.D., adalah mantan ahli biokimia brilian yang dipecat dari sebuah lembaga penelitian prestisius karena dianggap terlalu "berani" dalam bereksperimen. Proyek terakhirnya yang ditolak adalah menciptakan minuman yang memungkinkan manusia merasakan seluruh spektrum emosi secara bersamaan, sebuah upaya mulia untuk mengatasi "kedataran emosional masyarakat modern". Jamu Super Sehat Anti-Lemas Produktif Jaya adalah salah satu hasil eksperimennya yang... yah, belum sempurna.
+
+"Ini bukan jamu tradisional," jelas Dr. Darmi sambil menunjukkan diagram molekuler kompleks di layar tablet retak. "Ini adalah koktail neuro-aktif berbasis enzim rimpang termodifikasi secara genetik. Efek sampingnya acak karena matriks psiko-emosional setiap individu berbeda. Ketakutanmu pada jamu, Setyo, hanyalah manifestasi kecemasan laten yang diperkuat. Tawa Pak Slamet adalah represi kesedihan. Bahasa Latin Bu Ida? Mungkin dia diam-diam penggemar musik Gregorian. Dan Pak Tarno... yah, beberapa kasus memang anomali."
+
+## Akhir yang Tidak Terlalu Berbeda
+
+Tidak ada polisi yang datang. Tidak ada penangkapan dramatis. Sebaliknya, saat berita ini sampai ke telinga Pak Camat (yang kebetulan sedang mengalami fase merasa dirinya adalah alpukat matang berkat jamu tersebut), ia justru melihat potensi. "Pariwisata Emosional!" serunya. Dr. Darmi malah mendapatkan dana hibah untuk "penelitian lanjutan" dengan syarat efek sampingnya bisa lebih "terprediksi dan Instagrammable".
+
+Setyo, dalam kekacauan saat mencoba kabur dari bunker, secara tidak sengaja menyenggol sebuah tabung reaksi berisi cairan berwarna pelangi. Setetes cairan itu mengenai bibirnya. Selama 3,7 detik, Setyo Pamungkas mengalami pencerahan kosmik. Ia memahami struktur rumit birokrasi alam semesta, makna sebenarnya dari formulir SPT Tahunan, dan mengapa kaus kaki selalu hilang sebelah di mesin cuci. Lalu, efeknya hilang. Ia kembali menjadi Setyo si juru arsip, hanya saja kini sedikit lebih bisa mentolerir aroma kencur dan kadang-kadang merindukan pemahaman kosmik 3,7 detik itu.
+
+Ngantukpuro perlahan kembali ke kedatarannya, meski tidak sepenuhnya sama. Pak Broto kini mengklaim kumisnya bisa memprediksi gerhana matahari. Larasati membuka jasa konsultasi "Terapi Mesin Kantor". Pak Tarno masih sesekali mengunyah rumput di taman kecamatan. Dan jamu Mbok Darmi? Kini menjadi minuman resmi acara penyambutan tamu penting, dengan catatan peringatan kecil di labelnya: "Efek samping dapat bervariasi. Konsultasikan dengan kewarasan Anda sebelum mengonsumsi." Mimpi buruk Setyo tentang jamu telah bermutasi menjadi realitas absurd yang, anehnya, terasa sedikit lebih hidup.
+
+---
+
+**Illustration:** "A slightly bewildered man in a civil servant uniform (Setyo) accidentally sipping a drop of glowing rainbow liquid from a test tube inside a makeshift underground bunker lab filled with bizarre contraptions made from household items (blender centrifuge, rice cooker incubator). In the background, an old woman in traditional Javanese attire and a lab coat (Mbok Darmi) calmly adjusts knobs on a microwave-like machine, while a faint outline of a tapir can be seen near the entrance. The overall mood is chaotic yet comically mundane."

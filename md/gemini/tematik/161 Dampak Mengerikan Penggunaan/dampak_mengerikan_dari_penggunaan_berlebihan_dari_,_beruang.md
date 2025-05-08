@@ -1,0 +1,57 @@
+# Insiden Selai Kacang dan Vertebra Beruang
+
+## Prolog yang Sebetulnya Tidak Perlu Tapi Ditulis Juga
+
+Sejarah mencatat, atau setidaknya seharusnya mencatat jika para sejarawan tidak terlalu sibuk memperdebatkan jenis teh terbaik untuk menemani pembacaan arsip yang membosankan, bahwa Kelurahan Semangka Manis pernah mengalami periode yang dikenal secara lokal sebagai "Zaman Garuk Raya". Periode ini, yang berlangsung selama kurang lebih tiga setengah minggu yang terasa seperti tujuh tahun kabisat, ditandai oleh obsesi kolektif terhadap satu solusi spesifik untuk masalah yang, jujur saja, mungkin tidak sepenting itu: punggung yang gatal.
+
+Narator Anda saat ini, yang kebetulan memiliki akses ke beberapa catatan kaki yang sangat diragukan kebenarannya dan sebaskom penuh opini pribadi, merasa perlu meluruskan beberapa hal. Ini bukan kisah kepahlawanan. Ini bukan tragedi epik. Ini adalah kisah tentang bagaimana sebuah kelurahan yang relatif damai (jika Anda mengabaikan perseteruan abadi antara klub penggemar bonsai kerdil dan liga petanque manula) nyaris runtuh gara-gara seekor beruang madu dan permintaan pasar yang tidak terkendali akan jasa cakarnya. Dan selai kacang. Jangan lupakan selai kacang.
+
+## Pak Gunawan dan Dilema Dermatologis Minor
+
+Semua bermula dari Pak Gunawan Kliwir, seorang pensiunan pembuat label peringatan untuk produk-produk yang keberadaannya masih dipertanyakan (seperti "Sisir Listrik Bertenaga Uap" atau "Selai Rasa Penyesalan Pagi Hari"). Pak Gunawan memiliki punggung. Ini fakta biologis yang tidak menarik. Yang menarik adalah punggungnya sering gatal di satu titik spesifik yang secara anatomis mustahil dijangkau oleh tangannya sendiri, tangan istrinya (yang selalu menolak dengan alasan "bukan deskripsi pekerjaan pernikahan"), atau alat garuk punggung standar yang dijual di toko kelontong (yang menurut Pak Gunawan dirancang oleh seseorang yang lengannya terbuat dari spageti matang).
+
+Suatu Selasa pagi yang cerah dan penuh potensi kekecewaan, Pak Gunawan mengeluhkan masalahnya di warung kopi Pak Bejo, tempat solusi-solusi brilian dan ide-ide buruk sering lahir dengan proporsi yang sama. "Gatalnya persis di antara tulang belikat kiri dan vertebra toraks ketujuh," keluhnya, sambil mencoba melakukan manuver akrobatik yang sia-sia dengan penggaris kayu. "Rasanya seperti ada koloni semut rangrang sedang membangun metropolis di sana."
+
+Di sudut warung, Dr. Pradipto Kutilang, seorang pria yang mengklaim sebagai "Ahli Fenomena Pinggiran" dan sering terlihat membawa jaring kupu-kupu di tengah hujan, manggut-manggut penuh pengertian palsu. "Ah, sindrom Pruritus Dorsalis Impossibilis," gumamnya. "Manifestasi ketidakseimbangan energi kinetik subdermal. Atau mungkin Anda hanya butuh mandi."
+
+Saat itulah tercetus ide revolusioner, atau setidaknya ide yang sangat aneh. Seseorang—catatan sejarah tidak konsisten apakah itu Pak Bejo sendiri, seorang pelanggan yang identitasnya hilang dalam kabut asap rokok kretek, atau mungkin seekor cicak yang kebetulan jatuh ke dalam gelas kopi—mengusulkan: "Kenapa tidak pakai beruang?"
+
+## Revolusi Cakar dan Birokrasi Garukan
+
+Usul itu, yang seharusnya ditertawakan dan dilupakan bersama ampas kopi, entah bagaimana mendapatkan momentum. Kebetulan, Kelurahan Semangka Manis memiliki "Aset Biologis Multifungsi" (begitu sebutan resminya di dokumen kelurahan nomor 347/B/SKM/IV/Tahun Entah Kapan) berupa seekor beruang madu bernama Barnaby—meski semua orang memanggilnya "Si Penggaruk"—yang sebelumnya bertugas menjaga gudang arsip kelurahan dari serangan rayap imajiner. Barnaby memiliki cakar yang, menurut pengamatan awal yang sangat tidak ilmiah, memiliki lengkungan dan ketajaman yang "pas" untuk mengatasi gatal di titik-titik punggung paling menyebalkan.
+
+Dalam sekejap, "Garukan Beruang Profesional" menjadi tren terpanas di Semangka Manis. Lebih panas dari gosip perselingkuhan ketua RT dengan pot kaktusnya. Permintaan meroket. Ibu Retno Wigati, Kepala Kelurahan yang enerjik namun cenderung panik, segera membentuk "Unit Pelaksana Teknis Jasa Garukan Beruang" (UPTJGB) dan mengeluarkan serangkaian formulir yang membingungkan, termasuk Formulir PSPGPBMT (Permohonan Sesi Garuk Punggung Beruang Madu Terjadwal) yang terdiri dari 17 halaman dan memerlukan tiga saksi serta fotokopi kartu keluarga yang dilegalisir sampai tingkat kecamatan sebelah.
+
+"Ini untuk menjaga ketertiban!" seru Ibu Retno dalam rapat darurat kelurahan, sambil mengipasi dirinya dengan bundel formulir. "Kita tidak bisa membiarkan penggunaan aset beruang kita menjadi liar! Harus ada prosedur! Harus ada meterai!"
+
+Tentu saja, birokrasi hanya memicu pasar gelap. Di gang-gang sempit, muncullah "calo garukan" yang menawarkan sesi garuk "ekspres" dengan tarif selangit. Bisik-bisik tentang "garukan VIP" di belakang toko bunga Bu Lasmi menyebar seperti jamur di musim hujan. Pak Gunawan, sang pemicu awal, kini harus mengantre berjam-jam hanya untuk mendapatkan jadwal garuk tiga minggu kemudian. Ironisnya, punggungnya kini lebih sering gatal karena stres memikirkan antrean.
+
+Oh, dan narator lupa menyebutkan detail kecil: satu-satunya cara menenangkan Barnaby dan membuatnya kooperatif adalah dengan memberinya selai kacang merek "Nguing Nguing", satu-satunya merek yang ia sukai. Pak Gunawan sempat mengeluhkan kelangkaan merek ini di awal cerita, ingat? Detail yang tampaknya sepele, seperti remah roti di hamparan karpet kosmik. Tapi seperti yang sering terjadi dalam narasi yang ditulis oleh pengamat yang kurang kredibel ini, remah roti bisa berubah menjadi batu sandungan raksasa.
+
+## Dampak Mengerikan (Versi Semangka Manis)
+
+Penggunaan beruang secara berlebihan mulai menunjukkan konsekuensi yang, dalam skala kelurahan, terasa mengerikan. Pertama, krisis selai kacang "Nguing Nguing". Merek itu lenyap dari pasaran. Toko-toko kelontong menaikkan harga selai kacang merek lain, memicu inflasi lokal dan protes dari ibu-ibu yang menganggap harga selai kacang lebih penting dari PDB nasional. Barnaby, yang cadangan "Nguing Nguing"-nya menipis, mulai menunjukkan tanda-tanda kejengkelan. Garukannya menjadi kurang presisi, kadang terlalu keras, kadang malah menggaruk tembok di sebelahnya.
+
+Kedua, muncul epidemi aneh yang oleh Dr. Pradipto Kutilang disebut "Sindrom Punggung Licin Akut" (SPLA). Rupanya, garukan beruang yang konstan telah menghaluskan kulit punggung warga secara berlebihan, menghilangkan semua tekstur alami. Orang-orang mulai kesulitan bersandar di kursi (mereka melorot), tas ransel tidak mau menempel, dan beberapa kasus melaporkan baju yang spontan meluncur turun di depan umum. Kelurahan menjadi zona bahaya licin.
+
+Pak Gunawan, dalam keputusasaannya karena punggung licin dan gatal yang belum teratasi (karena Barnaby mulai mogok), melakukan tindakan drastis. Ia ingat pernah membeli sebotol pelumas industri ukuran jumbo untuk engsel pintu gudangnya yang berderit. Dengan logika yang hanya bisa dipahami oleh seseorang yang sangat putus asa atau baru saja minum kopi Pak Bejo terlalu banyak, ia mengoleskan pelumas itu ke punggungnya. Hasilnya? Ia meluncur tak terkendali di lantai rumahnya selama dua jam sebelum akhirnya menabrak rak koleksi perangko langka milik istrinya. Kabar ini menyebar, dan beberapa warga nekat lainnya mencoba "solusi pelumas", mengakibatkan serangkaian insiden terpeleset yang membuat klinik kelurahan kewalahan.
+
+Ketiga, muncul "Sindikat Penggaruk Alternatif Ilegal" (SPAI). Mereka menawarkan jasa garuk menggunakan alat-alat modifikasi yang mengerikan: garpu taman yang diasah, sikat kawat industri, bahkan seekor landak yang tampak sangat bingung. Kualitas garukan mereka buruk, seringkali menyebabkan luka daripada kelegaan, tapi dalam keputusasaan, beberapa warga tetap menggunakan jasa mereka.
+
+Keadaan memuncak ketika Barnaby, yang sudah berhari-hari tidak mendapatkan selai kacang "Nguing Nguing", akhirnya mencapai batas kesabarannya. Ia kabur dari kandangnya (yang ternyata kuncinya hanya diikat tali rafia) dan mulai menggaruk apa saja yang tampak kokoh: tiang listrik, mobil Pak RT, dan puncaknya, dinding Balai Kelurahan Semangka Manis, meninggalkan bekas cakaran raksasa yang membuat bangunan itu terlihat seperti baru saja bergulat dengan monster mi instan raksasa.
+
+Di tengah kekacauan, Ibu Retno Wigati terlihat mondar-mandir sambil berbisik panik ke telepon genggamnya. "Ya, Tuan Konsultan... Situasinya sedikit... cair... Tidak, tidak, permintaan selai kacang justru melonjak! Strategi Anda brilian! Hanya saja... asetnya sedikit... bersemangat..." Siapa Tuan Konsultan ini? Apakah ia dalang di balik semua ini, memanfaatkan obsesi garukan untuk tujuan tersembunyi (seperti menguasai pasar selai kacang global, mungkin?)? Narator Anda hanya bisa berspekulasi, karena catatannya hanya berupa sobekan bon pembelian selai kacang dalam jumlah absurd.
+
+## Epilog yang Sama Membingungkannya
+
+Bagaimana krisis ini berakhir? Bukan dengan solusi cerdas atau intervensi pemerintah. Suatu pagi, Barnaby menghilang. Bersamaan dengan itu, lenyap pula sebuah truk tangki kosong berlogo perusahaan pelumas industri yang terparkir misterius di belakang Balai Kelurahan semalam sebelumnya. Beberapa hari kemudian, sebuah kartu pos datang dari lokasi liburan tropis yang tidak jelas, bergambar siluet beruang sedang bersantai di pantai dengan stoples selai kacang "Nguing Nguing" raksasa di sampingnya. Tidak ada alamat pengirim.
+
+Warga Semangka Manis, yang punggungnya masih licin dan kini menghadapi kekurangan pelumas industri, secara kolektif memutuskan bahwa garukan beruang adalah ide buruk. Mereka kembali ke alat garuk punggung standar, meskipun masih mengeluh. Dr. Pradipto Kutilang menerbitkan makalah tentang "Dampak Psikologis Selai Kacang pada Ursidae Urban" yang tidak ada yang membaca. Ibu Retno Wigati mengarsipkan semua formulir UPTJGB dan mulai merancang formulir baru untuk "Program Pengembalian Kelicinan Punggung Berbasis Tepung Tapioka".
+
+Pak Gunawan? Punggungnya masih gatal. Tapi ia menemukan solusi baru: ia melatih kucing tetangganya yang pemalas untuk berjalan di punggungnya. Efektivitasnya diragukan, tapi setidaknya tidak melibatkan selai kacang atau pelumas industri.
+
+Dan begitulah "Zaman Garuk Raya" berakhir, bukan dengan ledakan, tapi dengan suara cakaran samar di dinding Balai Kelurahan yang belum diperbaiki dan aroma samar selai kacang yang menghantui udara. Sebuah pelajaran berharga tentang bahaya penggunaan berlebihan, meskipun tidak ada yang yakin pelajaran persisnya apa. Mungkin intinya adalah, jangan pernah meremehkan seekor beruang madu yang kekurangan selai kacang favoritnya. Atau mungkin, beberapa gatal memang lebih baik dibiarkan saja. Narator sendiri masih belum yakin.
+
+---
+
+**Illustration:** "A chaotic scene in a suburban Indonesian village square. In the center, a medium-sized sun bear (Barnaby) is frantically scratching the wall of a small, official-looking building (Balai Kelurahan), leaving giant claw marks. Panicked villagers with comically slippery-looking backs are sliding around uncontrollably, some colliding with market stalls selling bizarre items. One man (Pak Gunawan) is coated in industrial lubricant, sliding across the foreground with a look of sheer terror. In the background, a shady figure in a trench coat talks on a phone next to a huge, suspiciously placed jar of peanut butter labeled 'Nguing Nguing'. The overall style is absurd, cartoonish, and slightly frantic, capturing the Douglas Adams-esque humor."

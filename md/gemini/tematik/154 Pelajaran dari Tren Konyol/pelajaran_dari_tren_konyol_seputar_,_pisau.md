@@ -1,0 +1,39 @@
+# Kegilaan Logam Tumpul Kota Ngelamun
+
+## Dimulainya Sebuah Tren yang Tidak Terlalu Tajam
+
+Semua dimulai, seperti kebanyakan hal penting dalam sejarah peradaban—atau setidaknya dalam sejarah Kota Suka Ngelamun—dengan sebuah kesalahpahaman kolosal yang dibumbui ketidaksengajaan dan sedikit kecerobohan linguistik. Nama saya Sudirman, biasa dipanggil Dirman, dan tugas saya di kantor kelurahan adalah mencatat hal-hal. Biasanya hal-hal membosankan seperti jumlah got tersumbat atau populasi kucing liar yang entah kenapa selalu meningkat setelah musim kawin ikan asin. Namun, beberapa bulan terakhir, catatan saya dipenuhi fenomena yang jauh lebih... berkilau. Dan sedikit tajam. Secara metaforis, tentu saja. Sebagian besar secara harfiah tumpul.
+
+Tren itu adalah pisau. Bukan pisau sebagai alat dapur atau, syukurlah, senjata. Tapi pisau sebagai... pernyataan? Aksesori? Simbol status yang membingungkan? Warga Kota Suka Ngelamun tiba-tiba mulai membawa pisau ke mana-mana dengan cara yang paling tidak praktis dan spektakuler konyol.
+
+Awalnya saya mengira itu hanya ulah beberapa remaja iseng. Seorang pemuda terlihat bersepeda dengan pisau roti antik (milik neneknya, katanya) terikat di setang sepedanya seperti trofi balap sepeda antar-dimensi. Lalu seorang ibu rumah tangga terlihat di pasar, menawar harga kangkung dengan pisau daging raksasa (yang sudah diasah hingga tumpul licin) terselip di sanggul rambutnya yang mengesankan. Kemudian, puncaknya, ketika Pak Broto, pensiunan guru PPKn yang terkenal kalem, datang ke kelurahan untuk mengurus KTP baru sambil mengenakan kalung yang terbuat dari rangkaian pisau buah plastik warna-warni. Saat itulah saya tahu, ini bukan lagi iseng. Ini adalah tren. Tren yang membuat logika mengemasi kopernya dan pergi berlibur ke tempat yang lebih rasional.
+
+## Eskalasi yang Menggelikan dan Birokrasi yang Antusias
+
+Pak Lurah Wibowo, seorang pria yang antusiasmenya terhadap citra kota hanya bisa disaingi oleh ketidaktahuannya tentang apa yang sebenarnya terjadi di kota itu, melihat ini sebagai peluang emas. "Dirman!" serunya suatu pagi, menggebrak meja dengan salinan koran lokal yang menampilkan foto Bu Parmi dengan pisau filet ikan sebagai anting-anting (sebelah saja, karena yang sebelah lagi hilang saat ia mengejar ayam). "Ini dia! Keunikan! Identitas! Kita bisa membranding Suka Ngelamun sebagai 'Kota Berani Tampil Beda dengan Sentuhan Ketajaman'! Bagaimana menurutmu?"
+
+Saya hanya bisa bergumam sesuatu tentang potensi cedera ringan dan kemungkinan tetanus, tapi Pak Lurah sudah melayang dalam visinya. Dalam beberapa minggu, kantor kelurahan mengeluarkan brosur wisata baru (yang desainnya tampak seperti dibuat oleh seseorang yang baru belajar Microsoft Paint sambil mabuk kopi basi) yang menyoroti "Filosofi Pisau Suka Ngelamun: Mengasah Kehidupan Sehari-hari".
+
+Tren ini pun bermutasi lebih liar. Ada yang menggunakan pisau mentega sebagai jepit dasi. Ada komunitas "Pisau Lipat Artistik" yang mencoba membentuk formasi tarian menggunakan pisau lipat (yang bilahnya sudah dilem permanen). Pusat tren ini secara tidak resmi adalah Toko Kelontong Bunda Ratih, yang tiba-tiba menjadi pemasok utama "pisau gaya" setelah secara kebetulan memiliki stok berlebih pisau dapur bermotif bunga matahari dari pabrik yang bangkrut. Bunda Ratih, seorang wanita paruh baya yang biasanya hanya dikenal karena resep sambal terasinya yang legendaris, mendadak menjadi ikon mode lokal. Wawancara dengannya muncul di buletin RT, di mana ia dengan bingung menjelaskan bahwa ia hanya "menjual apa yang orang mau beli".
+
+Saya mencoba melakukan investigasi jurnalistik amatir. Saya bertanya pada Pak Broto mengapa ia memakai kalung pisau plastik. "Oh, ini mengingatkan saya untuk selalu 'memotong' kebiasaan buruk, Nak Dirman," jawabnya dengan bijak, sambil hampir menusuk hidungnya sendiri saat mencoba menggaruk dagu. Saya bertanya pada seorang mahasiswi yang menjepitkan pisau pengupas kentang di tas ranselnya. "Ini simbol perlawanan terhadap kulit kentang yang membosankan," katanya dengan tatapan serius. Jawaban-jawaban itu sama sekali tidak membantu. Mereka hanya menambahkan lapisan kebingungan pada kue absurditas yang sudah terlalu tinggi ini.
+
+## Misteri yang Ternyata Tidak Misterius Sama Sekali
+
+Sempat beredar rumor bahwa ini adalah sekte baru pemuja dewa perkakas dapur, atau mungkin konspirasi terselubung dari produsen plester luka. Saya bahkan menemukan secarik kertas di dekat toko Bunda Ratih yang tampak seperti kode rahasia, penuh dengan daftar kata seperti "bawang", "cabe", "terasi", dan "pisau serbaguna". Ternyata itu hanya daftar belanjaan Bunda Ratih yang terjatuh. Investigasi saya menemui jalan buntu yang sangat biasa saja.
+
+Puncak kegilaan ini terjadi pada Festival Tahunan Kota Suka Ngelamun. Di antara lomba panjat pinang yang diminyaki oli bekas dan lomba makan kerupuk yang selalu berakhir dengan seseorang tersedak, tahun ini ada kategori baru: "Parade Gaya Pisau Terkonyol". Pemenangnya adalah seorang bapak-bapak yang datang dengan topi sombrero yang dihiasi puluhan pisau cukur (plastik, untungnya) dan sebuah pisau pemotong rumput (juga tumpul) yang diikat di punggungnya seperti sayap malaikat maut yang sedang magang.
+
+Pak Lurah memberikan pidato pembukaan yang berapi-api tentang "menemukan ketajaman dalam diri" dan "memotong kebosanan hidup", sementara di belakangnya, salah satu peserta parade secara tidak sengaja menyenggol dekorasi panggung dengan pisau palet raksasa yang dibawanya, menyebabkan rentetan domino kecil yang berakhir dengan sound system mengeluarkan suara seperti kucing terjepit.
+
+## Pelajaran yang Tidak Pernah Ada
+
+Dan bagaimana tren ini berakhir? Sama absurdnya dengan bagaimana ia dimulai. Ternyata, semua berawal dari Bunda Ratih yang menonton acara motivasi di televisi. Sang motivator, dengan semangat membara, berteriak, "Untuk sukses, Anda harus selalu mengasah potensi diri! Bawa pengasah itu ke mana-mana!" Bunda Ratih, yang pendengarannya sedikit terganggu karena suara blender jus alpukatnya, salah dengar. Ia mengira motivator itu menyuruh membawa pisau (sebagai alat yang perlu diasah) ke mana-mana.
+
+Nasihat yang salah dengar ini ia sampaikan dengan polos kepada beberapa pelanggan pertamanya yang kebetulan juga sedang agak melamun. Pelanggan pertama menyampaikannya ke tetangga, tetangga ke teman arisan, teman arisan ke grup WhatsApp keluarga, dan seterusnya. Kesalahpahaman berantai ini, dipicu oleh kombinasi pendengaran buruk, kebiasaan melamun kolektif warga kota, dan antusiasme birokrasi yang salah arah, melahirkan sebuah tren nasional (skala kota) yang tidak masuk akal.
+
+Apakah ada pelajaran yang bisa dipetik? Mungkin tentang bahaya menonton televisi terlalu dekat, atau pentingnya pemeriksaan telinga rutin. Atau mungkin tidak ada pelajaran sama sekali. Karena sebulan setelah Parade Gaya Pisau Terkonyol, tren itu lenyap begitu saja. Digantikan oleh tren baru yang melibatkan penggunaan tutup panci sebagai perisai mini saat berjalan di trotoar. Saya berhenti mencoba memahaminya. Saya hanya mencatat. Karena itulah tugas saya di Kota Suka Ngelamun, kota di mana logika seringkali hanya mampir untuk minum teh lalu pergi lagi.
+
+---
+
+**Illustration:** "A chaotic and funny scene from the 'Silliest Knife Style Parade' in the town square of Kota Suka Ngelamun. A man wearing a sombrero adorned with plastic razors and a blunt grass scythe strapped to his back like wings stands awkwardly on a small stage. Beside him, the mayor is giving a speech, oblivious as another participant accidentally knocks over stage decorations with a giant palette knife, causing the sound system speakers to comically tilt and emit squiggly sound lines. The crowd looks on with a mixture of confusion and mild amusement. The style should be cartoonish and absurd, reminiscent of British humor illustrations."

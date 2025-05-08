@@ -1,0 +1,41 @@
+# Riwayat Aneh Sebutir Pil Putih
+
+## Prolog yang Seharusnya Epilog
+
+Anda mungkin mengenal aspirin sebagai pil putih kecil yang ramah, sahabat setia di kala pusing menyerang atau saat Anda tak sengaja menanduk tiang listrik karena terlalu asyik membaca notifikasi ponsel tentang diskon kaus kaki motif alpukat. Namun, bagi Barnabas Klumpit, aspirin adalah… yah, sesuatu yang lain sama sekali. Kita mendapatinya di halaman belakang rumahnya yang dipenuhi patung-patung taman berbentuk flamingo yang tampak gelisah, sedang berjuang keras memasukkan sebuah tablet aspirin seukuran tutup sumur ke dalam mulutnya. Usahanya sia-sia, tentu saja. Tablet itu terlalu besar, dan rahang Barnabas, meskipun terlatih mengunyah keripik singkong paling keras sekalipun, punya batasnya.
+
+"Ini bukan sekadar obat," ujar Barnabas, setelah menyerah dan menggunakan aspirin raksasa itu sebagai meja kopi darurat. "Ini adalah metafora. Bulat, putih, solid. Seperti kepastian di tengah ketidakpastian kosmik. Atau mungkin hanya sakit kepala saya yang luar biasa parah." Ia kemudian menjelaskan filosofi hidupnya yang kompleks, melibatkan siklus bulan, harga kedelai impor, dan frekuensi ideal menelan aspirin (menurutnya, tiga kali sehari sebelum makan, terlepas Anda sakit atau tidak). Adegan ini, secara teknis, adalah akhir cerita. Tapi mari kita berpura-pura ini awal, karena kronologi adalah konsep yang membosankan, diciptakan oleh orang-orang yang takut terlambat datang ke pesta yang sebenarnya tidak ingin mereka hadiri.
+
+## Dokumenter yang Dipertanyakan Kebenarannya
+
+Selamat datang di "Pil Penebus Semesta: Sebuah Kajian Aspirinologi Modern", sebuah film dokumenter yang didanai oleh hibah misterius dari sebuah yayasan yang alamat kantornya ternyata adalah kedai fotokopi 24 jam di pinggiran Jakarta. Narator kami, dengan suara monoton yang bisa membuat bahkan secangkir kopi paling pekat pun mengantuk, memperkenalkan kita pada fenomena "Aspirinisme". Ini bukan sekadar penggunaan aspirin untuk tujuan medis. Oh, tidak. Aspirinisme adalah gerakan spiritual-filosofis (atau mungkin hanya sekelompok orang aneh dengan terlalu banyak waktu luang) yang memuja aspirin karena alasan-alasan yang, terus terang, membingungkan.
+
+Kami mewawancarai Ibu Ratmi, seorang pensiunan guru SD yang mengklaim bisa meramal cuaca dengan cara menjatuhkan sebutir aspirin ke lantai dari ketinggian tepat 1,7 meter. "Jika retaknya membentuk pola seperti awan kumulonimbus, besok pasti hujan badai," jelasnya serius, sambil menunjukkan koleksi aspirin retaknya yang ia simpan dalam album foto. Lalu ada Budi, seorang programmer muda yang percaya bahwa bentuk bulat sempurna aspirin adalah bukti adanya desain cerdas di alam semesta, mengalahkan argumen tentang kompleksitas mata manusia atau keberadaan brokoli. "Bulat itu sempurna. Tidak ada awal, tidak ada akhir. Seperti tagihan kartu kredit," gumamnya.
+
+## Penemuan yang (Seharusnya Tidak) Mengejutkan
+
+Perjalanan absurd kita membawa kita ke laboratorium Lembaga Riset Farmakologi Terapan (LRFT) di Bandung, sebuah bangunan yang arsitekturnya seperti perpaduan antara bunker era Perang Dingin dan rumah makan Padang. Di sinilah Dr. Eugenia Pusponegoro menghabiskan hari-harinya menatap tabung reaksi dengan ekspresi seseorang yang baru saja menyadari telah salah memesan tiket kereta api ke tujuan yang salah. Bosan dengan riset analgesik standar, suatu malam, didorong oleh kombinasi kafein berlebih dan keputusasaan eks… (maaf, maksudnya keputusasaan biasa), ia melakukan eksperimen iseng.
+
+Ia melarutkan aspirin dalam sebotol air soda rasa sarsaparila cap Badak yang sudah agak kempes, lalu meninggalkannya di ambang jendela laboratoriumnya selama tepat 72 jam, kebetulan saat itu bulan purnama dan tanggalnya ganjil. Hasilnya? Subjek uji (seekor tikus laboratorium bernama Profesor Wiggles yang terkenal apatis) tiba-tiba mulai berkomunikasi menggunakan serangkaian gerakan tangan yang kompleks. Setelah konsultasi darurat dengan seorang ahli antropologi linguistik yang bingung, terungkaplah Profesor Wiggles sedang menggunakan bahasa isyarat kuno suku Yanomami dari pedalaman Amazon, sebuah bahasa yang dianggap punah sejak 150 tahun lalu. Dr. Eugenia mencatat temuannya dengan rapi: "Aspirin + Sarsaparila + Bulan Purnama Ganjil = Kemampuan Bahasa Isyarat Amazon Sementara. Kemungkinan aplikasi komersial: Nihil. Potensi diejek kolega: Sangat Tinggi."
+
+## Asal Usul yang Lebih Meragukan Lagi
+
+Namun, dari mana sebenarnya aspirin berasal? Lupakan Felix Hoffmann dan Bayer. Dokumenter ini (dengan animasi stop-motion yang dibuat menggunakan boneka dari kaus kaki dan plastisin) mengklaim penemu sejati aspirin adalah Pak Bejo, seorang penjual martabak legendaris di Batavia pada tahun 1897. Suatu malam, saat sedang bereksperimen dengan resep martabak telur spesial isi kornet dan keju (sebuah inovasi radikal pada masanya), ia secara tidak sengaja menumpahkan sebotol penuh ekstrak kulit pohon willow (yang ia gunakan untuk mengobati sakit giginya) ke dalam adonan telurnya.
+
+Martabak hasilnya, meskipun rasanya agak pahit dan seperti kayu, secara ajaib menyembuhkan sakit kepala para pelanggannya. Sayangnya, ada efek samping kecil: para pelanggan mulai mengembangkan kecanduan aneh terhadap suara klakson truk tronton dari Pelabuhan Tanjung Priok. Sejarah mencatat ini sebagai "Wabah Klakson Batavia 1897", sebuah epidemi misterius yang membuat penduduk kota tiba-tiba merasa tenang dan damai setiap kali mendengar suara klakson memekakkan telinga. Pak Bejo sendiri tidak pernah mematenkan temuannya, ia terlalu sibuk mencoba menghilangkan rasa pahit dari martabaknya.
+
+## Konferensi Kekacauan Aspirin
+
+Puncak dari eksplorasi aspirin absurd ini adalah Konferensi Aspirin Sedunia ke-3, yang diadakan di sebuah hotel melati di Cirebon yang karpet lobi-nya memiliki pola noda permanen yang menyerupai peta kepulauan Nusantara. Di sinilah dunia Aspirinisme bertabrakan dengan dunia sains yang (relatif) waras. Terjadi perdebatan sengit di sesi "Aspirin dan Spiritualitas": Kelompok Puris (yang percaya aspirin hanya boleh ditelan utuh dengan air putih murni dari mata air pegunungan) berseteru dengan Kelompok Kunyahis (yang bersikeras khasiat maksimal hanya tercapai jika aspirin dikunyah perlahan sambil menyanyikan lagu "Rayuan Pulau Kelapa" secara terbalik).
+
+Dr. Eugenia mencoba mempresentasikan temuan revolusionernya tentang efek bahasa isyarat Amazon. Namun, saat ia mendekati mikrofon, sistem suara hotel mengalami gangguan klasik. Alih-alih suara Dr. Eugenia, yang terdengar hanyalah serangkaian suara "kwek kwek kwek" yang sangat meyakinkan, seolah seekor bebek sedang menyampaikan makalah ilmiah. Para peserta konferensi, yang sudah terbiasa dengan hal-hal aneh, hanya mengangguk-angguk paham, beberapa bahkan mencatat dengan tekun.
+
+## Kesimpulan yang Tidak Menyimpulkan Apa-apa
+
+Jadi, apa itu aspirin? Dokumenter ini, pada akhirnya, tidak memberikan jawaban pasti. Mungkin ia adalah molekul asam asetilsalisilat. Mungkin ia adalah artefak pemujaan bagi mereka yang mencari makna dalam kebulatan. Mungkin ia adalah kunci tersembunyi untuk bahasa kuno yang hilang. Atau mungkin, seperti yang disimpulkan narator kami dengan nada datar, "Aspirin, pada dasarnya, adalah benda putih kecil yang kadang-kadang Anda telan. Sisanya hanyalah kebisingan latar belakang."
+
+Kita kembali ke Barnabas Klumpit. Ia akhirnya berhasil mematahkan aspirin raksasanya menjadi dua bagian bergerigi. Dengan senyum puas, ia mengambil satu bagian dan mulai menggerogotinya perlahan, seolah itu adalah kerupuk udang terenak di dunia. Di latar belakang, patung-patung flamingo tampak sedikit lebih tenang. Mungkin aspirin memang bekerja. Atau mungkin hanya sugesti. Siapa peduli? Yang penting, untuk saat ini, sakit kepala kosmik Barnabas sedikit mereda.
+
+---
+
+**Illustration:** "A chaotic scene at a poorly lit conference hall. On stage, a scientist woman (Dr. Eugenia) speaks into a microphone that emits cartoonish duck quacking sound effects ('QUACK! QUACK!'). In the audience, eccentric people in mismatched clothes argue heatedly: one group meticulously swallows tiny white pills, another group chews pills aggressively while humming. In the background, a banner reads 'KONFERENSI ASPIRIN SEDUNIA KE-3: Menuju Pencerahan Bulat'. The overall style is comically absurd and slightly surreal."

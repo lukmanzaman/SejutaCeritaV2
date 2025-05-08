@@ -1,0 +1,59 @@
+# Buah Masa Lalu Kini Tersedia Kembali
+
+## Sebuah Penemuan yang Mengubah Segalanya (atau Setidaknya Daftar Belanja Saya)
+
+Nama saya Barnabas Prawirodirdjo, dan saya adalah seorang kolektor. Bukan sembarang kolektor, pikiran Anda. Saya tidak mengumpulkan perangko membosankan atau koin yang hanya menarik bagi numismatis dengan gangguan obsesif-kompulsif. Saya mengoleksi pengalaman. Atau lebih tepatnya, artefak dari pengalaman masa lalu. Piringan hitam vinyl yang belum pernah diputar, mesin tik yang tombol 'Q'-nya agak miring, poster film B tahun 70-an yang menampilkan wanita berambut besar dikejar monster karet. Anda paham maksudnya. Sampai suatu hari, horison koleksi saya diperluas secara eksponensial, bahkan mungkin secara interdimensional, meskipun saya diberitahu untuk tidak menggunakan istilah itu oleh terapis saya. Saya menemukan "Nostalgia Nutrisi".
+
+Terletak di sebuah gang sempit yang terjepit di antara toko reparasi AC yang selalu berdebu dan warung kopi yang tampaknya hanya buka saat gerhana bulan, Nostalgia Nutrisi adalah sebuah anomali. Papan namanya terbuat dari kayu jati tua yang dipoles halus, dengan huruf-huruf kuningan yang dieja dengan font yang mengingatkan pada undangan pernikahan kerajaan yang gagal. Tidak ada jendela pajangan, hanya pintu berat yang terlihat seperti dipinjam dari sebuah kastil Skotlandia yang pemiliknya bangkrut karena terlalu banyak membeli buah vintage.
+
+Saya masuk, didorong oleh rasa ingin tahu dan firasat bahwa dompet saya akan segera merasakan penderitaan yang signifikan. Interiornya remang-remang, beraroma campuran antara kayu cendana, ozon sebelum badai, dan sesuatu yang samar-samar seperti... apel? Di rak-rak kayu gelap yang dipoles mengkilap, bukan guci antik atau patung perunggu yang dipajang, melainkan buah-buahan. Tapi bukan sembarang buah. Ini adalah buah yang, konon, memiliki ijazah SMA dari dekade yang berbeda.
+
+## Ibu Surtini dan Kosmologi Apel Fuji
+
+"Selamat datang di Nostalgia Nutrisi," sebuah suara lembut namun tegas menyapa. Dari balik konter mahoni yang tampak lebih tua dari peradaban itu sendiri, muncul seorang wanita paruh baya dengan sanggul ketat dan kacamata berbingkai tanduk yang tebalnya bisa menghentikan peluru kaliber kecil. Dia memperkenalkan dirinya sebagai Ibu Surtini, kurator kepala (dan mungkin satu-satunya staf, atau mungkin dia memiliki klon tak terlihat yang mengurus stok) tempat itu.
+
+"Kami mengkhususkan diri pada buah-buahan vintage," jelasnya, mengamati saya dengan tatapan yang bisa menembus lapisan skeptisisme paling tebal sekalipun, atau setidaknya bisa menebak isi dompet saya dengan akurasi yang mengkhawatirkan.
+
+"Buah... vintage?" Saya mengulang, mencoba membayangkan bagaimana sebuah pisang bisa dianggap 'vintage'. Apakah kulitnya berubah menjadi sepia secara alami? Apakah rasanya seperti debu perpustakaan dan janji-janji politik yang terlupakan? Pikiran saya melayang ke arah selai nanas yang sudah kadaluwarsa di lemari es saya – apakah itu bisa dianggap 'vintage' juga?
+
+Ibu Surtini tersenyum penuh rahasia, senyuman yang mengatakan, "Anda belum tahu apa-apa, Anak Muda, tapi sebentar lagi Anda akan menghabiskan banyak uang di sini." "Ah, bukan sekadar tua, Bapak Barnabas," (bagaimana dia tahu nama saya masih menjadi misteri yang belum terpecahkan; mungkin ada semacam sistem pengenalan pelanggan berbasis aura, atau mungkin dia hanya menebak nama paling rumit yang mungkin dimiliki oleh pria berpakaian seperti saya) "Buah kami berasal dari batch spesifik, momen-momen terpilih dalam sejarah hortikultura. Mereka membawa resonansi kronologis dari era mereka. Semacam... jejak kaki waktu dalam bentuk fruktosa."
+
+Dia menunjuk dengan anggun ke sebuah apel merah mengkilap yang diletakkan sendirian di atas bantalan beludru hitam, diterangi oleh satu sorot lampu kecil, seolah-olah apel itu adalah Bintang Betlehem versi buah. "Contohnya Apel Fuji ini. Edisi Musim Gugur 1978. Dipanen tepat saat demam disko mencapai puncaknya di seluruh dunia, kecuali mungkin di beberapa desa terpencil di Papua Nugini. Anda bisa merasakan energi optimisme pra-krisis minyak kedua di setiap gigitannya. Ada sedikit nada boogie dalam kerenyahannya."
+
+Saya mendekat, merasa seperti Indiana Jones menemukan artefak suci, hanya saja artefak ini bisa dimakan dan mungkin menyebabkan sakit perut jika tidak hati-hati. Apel itu tampak... mencurigakan seperti apel biasa. Mungkin sedikit lebih berkilau, tapi itu bisa jadi karena dipoles dengan semir sepatu Kiwi atau sesuatu yang sama eksotisnya. "Bagaimana Anda... menyimpannya?" tanya saya, membayangkan gudang kriogenik rahasia di bawah tanah Jakarta, dijaga oleh pensiunan agen rahasia yang bosan.
+
+"Teknik Pemeliharaan Temporal Eksklusif," jawab Ibu Surtini, melambaikan tangannya seolah menjelaskan konsep yang terlalu rumit untuk otak fana saya yang sibuk memikirkan apakah cicilan mobil sudah dibayar. "Kami tidak membekukannya, kami mengistirahatkan garis waktunya pada frekuensi sub-partikel yang tepat. Mempertahankan esensi momen panen, termasuk getaran musik pop saat itu."
+
+Ini mulai terdengar seperti fiksi ilmiah yang ditulis oleh seseorang yang baru saja membaca ringkasan buku fisika kuantum di halaman belakang bungkus permen karet. Tapi entah kenapa, saya tertarik. Mungkin itu aura Ibu Surtini yang seperti perpaduan antara guru spiritual dan petugas pajak. Atau mungkin aroma cendana itu mulai mempengaruhi neuron saya, membuatnya lebih reseptif terhadap omong kosong kelas atas.
+
+## Drama Pisang Ambon Pra-Revolusi
+
+Seorang pria lain, yang tampak sama bingungnya dengan saya tetapi berusaha keras untuk terlihat paham (sebuah ekspresi yang saya kenal baik dari rapat kantor), mendekati konter. Namanya Pak Joko, seorang pria berkumis tebal dengan kemeja batik yang motifnya tampak seperti peta lalu lintas jam sibuk Jakarta. Dia sedang bernegosiasi alot dengan Ibu Surtini, seolah sedang membeli pulau pribadi, bukan pisang.
+
+"Jadi, Ibu yakin ini Pisang Ambon Edisi '64? Bukan yang '66?" tanya Pak Joko, menyipitkan mata ke arah setandan pisang yang tampak normal di etalase berpendingin khusus yang suhunya diatur dengan presisi setara peluncuran roket. "Istri saya sangat spesifik soal vintage pisangnya. Katanya yang '66 terlalu 'kontemplatif'."
+
+"Tentu saja, Pak Joko," sahut Ibu Surtini dengan kesabaran seorang guru taman kanak-kanak yang menghadapi anak didiknya yang baru saja memakan krayon warna biru langit. "Lihat sertifikat keasliannya? Ditandatangani oleh kepala kebun saat itu, almarhum Pak Raden Soemanto Wirjohadiningrat III. Perhatikan bintik-bintik coklatnya, ini pola klasik pra-G30S. Agak bergerombol di ujung. Yang edisi '66 bintiknya sedikit lebih menyebar ke kiri, mencerminkan ketidakpastian politik saat itu."
+
+Pak Joko mengangguk perlahan, meskipun jelas dia tidak melihat perbedaan apa pun selain fakta bahwa pisang itu berwarna kuning. "Baiklah, saya ambil yang ini. Tapi kalau rasanya tidak seperti optimisme Demokrasi Terpimpin yang naif namun penuh harapan, saya kembalikan! Dan saya akan menulis ulasan pedas di blog kuliner vintage saya!"
+
+Saya ternganga. Sertifikat keaslian untuk pisang? Analisis pola bintik berdasarkan peristiwa sejarah? Ini lebih gila dari koleksi perangko terbalik edisi terbatas Ratu Elizabeth II dengan dua kepala saya. Tapi bagian dari diri saya, bagian kolektor yang haus akan keunikan dan cerita latar yang absurd, mulai berteriak histeris. Saya harus memiliki buah vintage. Saya membutuhkannya seperti saya membutuhkan lubang lain di kepala.
+
+Saya memutuskan untuk memulai dengan sesuatu yang sederhana, sesuatu yang tidak memerlukan analisis geopolitik. "Saya... saya ambil Apel Fuji 1978 itu," kata saya, mencoba terdengar mantap dan bukan seperti orang yang baru saja memutuskan untuk menukar dana pensiunnya dengan sebiji apel.
+
+Ibu Surtini tersenyum lebar, senyum yang bisa mencairkan gletser atau membekukan rekening bank. "Pilihan yang sangat baik, Pak Barnabas. Pilihan yang mencerminkan jiwa yang menghargai era keemasan tanpa beban, era celana cutbray dan bola disko. Anda akan merasakan dentuman bass Barry White di setiap seratnya." Dia dengan hati-hati mengambil apel itu menggunakan penjepit berlapis beludru (saya bersumpah penjepit itu bermerek Gucci) dan memasukkannya ke dalam kotak kayu kecil yang diukir dengan pola geometris aneh yang mungkin merupakan diagram sirkuit mesin waktu. Harganya? Cukup untuk membeli kebun apel kecil di Malang, lengkap dengan petaninya. Tapi hei, ini bukan sekadar apel, ini artefak temporal yang bisa dimakan. Setidaknya itu yang akan saya katakan pada istri saya.
+
+## Teka-teki Jeruk Sunkist Era Perang Dingin
+
+Saat Ibu Surtini sedang membungkus apel saya (proses yang melibatkan lebih banyak lapisan kertas tisu bebas asam, pita sutra impor, dan mungkin doa-doa dalam bahasa Latin kuno daripada yang saya kira mungkin), mata saya tertuju pada tumpukan jeruk oranye terang di sudut lain yang tampak bersinar dengan cahaya internal yang mencurigakan.
+
+"Itu Jeruk Sunkist Edisi '83," kata Ibu Surtini tanpa menoleh, seolah dia memiliki mata di belakang sanggulnya yang kokoh seperti benteng. "Dipanen selama puncak ketegangan Perang Dingin, tepat setelah insiden KAL 007. Sangat zesty, dengan sedikit undertone kecemasan nuklir yang subtil namun menyegarkan di bagian akhir. Cocok dinikmati sambil menonton film The Day After."
+
+Saya mulai curiga lagi. Apakah ini semua lelucon yang rumit? Apakah saya sedang berada di acara TV realitas tersembunyi berjudul "Orang Kaya Mudah Tertipu"? Tapi melihat keseriusan di wajah Ibu Surtini, yang setara dengan keseriusan hakim Mahkamah Agung, dan antusiasme naif di wajah saya sendiri yang terpantul di permukaan konter mahoni yang mengkilap, saya menepis keraguan itu seperti lalat yang mengganggu. Dunia ini aneh. Mungkin buah vintage memang ada. Mungkin apel ini benar-benar akan memberi saya kilasan tentang lantai dansa remang-remang tahun 1978, lengkap dengan asap rokok dan musik yang meragukan.
+
+Saya membayar sejumlah uang yang membuat kartu kredit saya bergetar ketakutan dan mengirimkan notifikasi panik ke bank saya, menerima kotak kayu saya dengan khidmat seolah itu adalah Piala Dunia, dan berjalan keluar dari Nostalgia Nutrisi, kembali ke gang sempit yang tiba-tiba terasa sangat biasa dan membosankan. Di tangan saya ada Apel Fuji 1978. Apakah itu benar-benar dari tahun 1978? Apakah itu membawa "resonansi kronologis"? Apakah Ibu Surtini sebenarnya alien yang menyamar? Saya tidak tahu.
+
+Tapi saat saya menggigitnya nanti malam, sambil mendengarkan piringan hitam Bee Gees (yang saya beli di toko barang antik lain dengan harga yang juga tidak masuk akal), saya akan memilih untuk percaya. Karena dalam dunia koleksi, seperti halnya dalam hidup, terkadang keyakinan yang absurd itulah yang membuatnya menarik. Dan jujur saja, setelah menghabiskan sebanyak itu, apelnya harus terasa enak. Mungkin ada benarnya juga soal energi optimisme itu. Atau mungkin itu hanya sugesti yang sangat mahal. Siapa yang tahu? Yang pasti, daftar belanja saya tidak akan pernah sama lagi. Saya sudah mengincar Mangga Gedong Gincu Edisi Pembangunan Lima Tahun Pertama. Katanya rasanya penuh semangat pembangunan dan sedikit aroma semen proyek infrastruktur.
+
+---
+
+**Illustration:** "A dimly lit, ridiculously posh grocery store 'Nostalgia Nutrisi'. Barnabas, a man in a slightly too-tight suit, stares in awe at a single, glowing apple on a velvet cushion under a spotlight. Behind the counter, the severe Ibu Surtini, wearing thick horn-rimmed glasses, presents the apple with the reverence of unveiling the crown jewels. In the background, Pak Joko is arguing heatedly with a banana bunch, holding a magnifying glass in one hand and a rolled-up certificate in the other. Tiny, almost invisible labels on fruit bins read things like '1972 Avocado - Pre-Watergate Optimism' and '1989 Grapes - Contains Trace Amounts of Falling Wall Dust'."

@@ -1,0 +1,53 @@
+# Potret Pahlawan Paling Fotogenik
+
+## Ketika Kamera Depan Menjadi Takdir
+
+Bambang "Bams" Sutrisno menjalani hidup yang, jika diibaratkan sebagai warna, kemungkinan besar adalah krem pudar. Bukan putih bersih yang optimis, bukan pula abu-abu muram yang dramatis, tapi krem. Warna map arsip, warna dinding kantor kecamatan tempatnya bekerja selama tujuh tahun terakhir, warna bubur ayam tanpa kerupuk yang sering disantapnya di pagi hari. Satu-satunya percikan warna dalam kanvas krem hidupnya adalah obsesinya yang nyaris patologis terhadap selfie.
+
+Bams bukan sekadar penyuka selfie biasa. Dia adalah maestro kamera depan, seorang virtuoso duck face, seorang filsuf filter. Ponselnya, sebuah gawai merk antah-berantah yang dibelinya bekas dari konter gelap di pojokan Glodok, dipenuhi aplikasi filter foto—banyak di antaranya berasal dari sudut-sudut internet yang bahkan Google pun enggan mengindeksnya. Salah satu aplikasi favoritnya, "Pancaran Persona v.3.14 (Beta Tidak Stabil)", memiliki filter-filter dengan nama-nama ajaib seperti "Aura Kharisma Pejabat Kelurahan", "Kilau Neon Diskotik Era 80-an", dan "Ketampanan Instan (Efek Samping Tidak Diketahui)".
+
+Semua berubah di suatu sore yang gerahnya minta ampun, ketika Bams sedang iseng mencoba filter "Gagah Perkasa Halilintar Menyambar" di atap kantor kecamatan saat langit mulai mendung. Dia memonyongkan bibir, menaikkan alis sebelah, dan menekan tombol rana tepat saat kilat kecil—lebih mirip percikan listrik statis dari karpet murah daripada amukan Zeus—menyambar antena radio tua di dekatnya. Ponselnya bergetar hebat, layarnya berkedip menampilkan serangkaian karakter aneh dalam bahasa yang tampak seperti campuran Sansekerta dan kode biner, lalu kembali normal. Bams, yang sedikit pusing, hanya mengangkat bahu, menganggapnya sebagai bug biasa dari aplikasi beta. Dia belum sadar bahwa hidupnya yang berwarna krem baru saja disiram cat warna-warni yang sangat, sangat aneh.
+
+Keesokan harinya, saat mencoba mengangkat tumpukan map setinggi pinggang yang biasanya membutuhkan dua orang dan doa, Bams iseng membuka galeri foto dan melihat selfie "Gagah Perkasa"-nya kemarin. Tiba-tiba, tumpukan map itu terasa seringan kapas. Dia mengangkatnya dengan satu tangan, bahkan sempat melakukan beberapa gerakan bicep curl sebelum menyadari tatapan heran Pak RT yang sedang mengurus surat keterangan tidak mampu. Kekuatan itu bertahan sekitar tiga menit, lalu lenyap begitu saja, meninggalkan Bams dengan lengan yang pegal dan rasa bingung yang akut.
+
+Setelah serangkaian eksperimen yang melibatkan berbagai filter dan situasi (termasuk insiden di mana filter "Senyum Ceria Matahari Pagi" secara harfiah membuatnya bersinar dalam gelap selama rapat evaluasi kinerja), Bams sampai pada sebuah kesimpulan tentatif: selfie dengan filter tertentu memberinya kekuatan super temporer. Kekuatan "Gagah Perkasa Halilintar Menyambar", misalnya, memberinya kekuatan fisik super. Filter "Lari Cepat Kejar Setoran" (biasanya dipakai untuk selfie saat terjebak macet) memberinya kecepatan kilat. Filter "Otak Encer Ala Profesor Linglung" memberinya akses instan ke informasi acak dari Wikipedia selama sekitar 90 detik. Ada satu kelemahan krusial: kekuatan itu hanya aktif selama baterai ponselnya belum berkurang satu persen pun sejak selfie diambil. Ini berarti dia punya waktu sekitar… yah, tergantung seberapa boros aplikasi yang sedang berjalan. Kadang lima menit, kadang kurang dari satu.
+
+## Debut Sang Pahlawan Filter dan Musuh Bebuyutannya
+
+Debut kepahlawanan Bams terjadi di dalam perut sebuah bus TransJakarta koridor 9 yang penuh sesak dan beraroma campuran parfum murah, keringat, dan keputusasaan jam pulang kerja. Seorang pria bertato naga di leher (naganya tampak kurang gizi) mencoba merogoh tas seorang ibu-ibu. Bams, yang kebetulan baru saja mengambil selfie dengan filter "Tatapan Elang Pemburu Keadilan", merasakan dorongan heroik. Dia mencondongkan tubuh, menepuk pundak si pencopet, dan berkata dengan suara yang entah kenapa terdengar seperti di-dubbing, "Kembalikan dompet itu, wahai insan durjana!"
+
+Si pencopet, kaget karena ada yang berani menegurnya, melotot. Bams balas melotot, dan berkat efek filter, tatapannya terasa menusuk dan sedikit membuat pusing. Dalam kebingungan, si pencopet menjatuhkan dompet curiannya. Sebelum dia sempat bereaksi, Bams, dengan kecepatan super dari sisa efek filter "Lari Cepat Kejar Setoran" yang dia ambil lima menit lalu (dia memang multi-tasking dalam berselfie), menyambar dompet itu dan mengembalikannya kepada si ibu. Semua terjadi begitu cepat sehingga penumpang lain hanya melihat sekilas blur berwarna krem. Tentu saja, setelah itu Bams harus buru-buru minggir ke pojok, pura-pura sibuk, dan mengambil selfie lagi sebelum baterainya turun satu persen. Kali ini dia pakai filter "Wajah Lugu Tak Bersalah" untuk jaga-jaga.
+
+Namun, aksi heroik (atau kebetulan yang spektakuler) ini tidak luput dari perhatian. Parto "Si Raja Copet Mangga Dua", seorang kriminal kelas teri dengan reputasi yang jauh lebih besar dari keahliannya, mulai mendengar desas-desus tentang "Satria Filter" atau "Manusia Jepret" yang menggagalkan aksi anak buahnya. Parto, pria paruh baya dengan wajah yang seolah dipahat oleh seseorang yang sedang marah pada sebongkah batu dan sangat membenci konsep fotogenik, merasa terusik. Dia tidak percaya pada kekuatan super. Paling-paling, pikirnya, orang ini pakai jamu kuat oplosan atau jimat dari dukun palsu. Dia bersumpah akan mencari tahu siapa orang aneh ini.
+
+## Misteri Aplikasi dan Kelemahan Baterai
+
+Bams mulai mengeksplorasi kekuatannya, meskipun lebih sering berakhir dengan kekacauan kecil daripada kepahlawanan. Filter "Tembus Pandang Penasaran" ternyata hanya membuatnya bisa melihat lapisan pakaian pertama orang, yang lebih sering menampilkan gambar kartun di kaus dalam atau merek celana dalam yang memalukan daripada rahasia besar. Filter "Kamuflase Bunglon Kota" membuatnya sulit dilihat, tapi juga membuatnya sering ditabrak orang dan diinjak kakinya.
+
+Satu hal yang konsisten adalah masalah baterai. Ponsel bututnya semakin boros. Kekuatan supernya kadang hanya bertahan 30 detik. Ditambah lagi, aplikasi "Pancaran Persona" mulai sering menampilkan pesan error aneh: ERR_ENTITAS_FOTONIK_TIDAK_STABIL: SINKRONISASI_LIKES_GAGAL. Apa artinya? Bams tidak tahu. Dia mencoba mencari di Google, tapi tidak menemukan apa pun kecuali forum-forum aneh dalam bahasa Rusia tentang cara meretas mesin penjual otomatis menggunakan kentang.
+
+Sementara itu, Parto, dengan keuletan seorang detektif swasta murahan, berhasil melacak pola kemunculan "Manusia Jepret". Dia menyadari bahwa si pahlawan aneh ini selalu muncul di tempat-tempat dengan sinyal ponsel yang bagus dan sering terlihat celingukan mencari colokan listrik. Kecurigaannya beralih dari jamu kuat ke semacam teknologi canggih. Mungkin gadget curian?
+
+## Pertarungan di Gang Senggol dan Filter Pamungkas
+
+Konfrontasi tak terhindarkan terjadi di sebuah gang sempit di belakang pusat perbelanjaan Mangga Dua, tempat yang udaranya terasa seperti campuran debu elektronik, mi instan, dan penyesalan. Parto dan dua anak buahnya yang berwajah mirip (mungkin diskon keluarga dari sang pemahat batu yang sama) menyudutkan Bams yang sedang panik mencari sinyal untuk mengunggah selfie terbarunya (filter "Percaya Diri Meski Dompet Tipis").
+
+"Jadi, kau 'Manusia Jepret' itu, ya?" geram Parto, meludah ke samping. "Mana alatmu? Serahkan!"
+
+Bams gemetar. Baterai ponselnya tinggal 3%. Dia butuh selfie sekarang. Dalam kepanikan, tangannya yang berkeringat salah menekan filter. Bukan "Gagah Perkasa" atau "Lari Cepat", melainkan filter yang belum pernah dia coba: "Realita Kabur Seperti Kenangan Mantan".
+
+Dia menekan tombol rana. Tidak ada ledakan energi. Tidak ada otot yang membesar. Tidak ada kecepatan super. Yang terjadi jauh lebih aneh. Tiba-tiba, seluruh gang, termasuk Parto dan anak buahnya, menjadi sangat kabur. Bukan kabur artistik seperti efek bokeh, tapi kabur total seolah-olah seseorang mengolesi kacamata realitas dengan vaselin. Parto dan anak buahnya berteriak kaget, tersandung-sandung karena kehilangan orientasi spasial total. Pandangan mereka seperti menonton video 144p di koneksi dial-up.
+
+Bams, yang anehnya tidak terpengaruh (mungkin karena dialah pusat efeknya?), menggunakan kesempatan emas ini untuk kabur secepat kakinya yang tidak super membawanya. Saat dia berlari, ponselnya berkedip menampilkan pesan terakhir: MODE_DISTORSI_REALITAS_AKTIF. MEMPROSES_DATA_VISUAL_AMBIEN. KONSUMSI_DAYA_KRITIS. SELAMAT_TINGGAL_DUNIA_KEJAM.... Lalu layarnya mati total. Benar-benar mati.
+
+## Akhir Sebuah Era (dan Awal Menabung)
+
+Bams berhasil lolos, tapi ponsel kesayangannya, sumber kekuatannya (atau mungkin hanya mediumnya?), telah menjadi seonggok plastik dan logam tak berguna. Dia kembali ke kehidupan kremnya, namun kini dengan kesadaran bahwa dunia ini jauh lebih aneh dari yang terlihat di balik tumpukan map arsip. Apakah kekuatannya berasal dari selfie? Aplikasi ilegal? Sambaran petir minor? Atau jangan-jangan dari likes anonim para pengikut akun rahasianya yang secara otomatis mengunggah setiap selfienya? Dia tidak pernah tahu pasti. Narator cerita ini pun ragu-ragu.
+
+Parto, sang Raja Copet, mengalami trauma pasca-kejadian gang senggol. Melihat dunia menjadi blur absolut selama hampir satu menit penuh membuatnya menghargai kejernihan visual. Dia memutuskan pensiun dari dunia kriminal dan, ironisnya, membuka praktik pijat refleksi. Pengalamannya meraba-raba dalam kekaburan ternyata meningkatkan kepekaan ujung jarinya secara signifikan.
+
+Bambang "Bams" Sutrisno kini menabung sedikit demi sedikit dari gaji UMR-nya. Tujuannya satu: membeli ponsel baru. Dia masih menyimpan file .apk "Pancaran Persona v.3.14 (Beta Tidak Stabil)" di sebuah flashdisk tua. Pertanyaannya, apakah dia berani menginstalnya lagi? Mungkin setelah dia berhasil mengumpulkan cukup uang untuk membeli power bank dengan kapasitas setara aki truk. Dunia mungkin membutuhkan Pahlawan Filter lagi suatu hari nanti. Atau mungkin juga tidak. Siapa yang peduli selama masih ada filter "Wajah Tampan Tanpa Usaha"?
+
+---
+
+**Illustration:** "A slightly panicked, nerdy-looking Indonesian man (Bambang) in a civil servant uniform taking a frantic selfie with a ridiculously outdated smartphone in a narrow, grimy Jakarta alleyway. In the background, three tough-looking but comically blurry gangsters (Parto and his men) are stumbling around in confusion, bumping into walls and each other. The phone screen shows a bizarre filter icon labelled 'Reality Blur'. The overall style is cartoonish and absurd, capturing a moment of chaotic escape."

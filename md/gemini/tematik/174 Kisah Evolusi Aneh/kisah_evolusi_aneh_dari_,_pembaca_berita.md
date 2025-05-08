@@ -1,0 +1,89 @@
+# Suara Dari Balik Kaca Berembun
+
+Barnabas Kuncup adalah definisi berjalan dari profesionalisme televisi yang disalahartikan sebagai kekakuan mayat yang baru saja diberi setelan bagus. Selama lima belas tahun mengabdi di stasiun TV 'Kabar Selalu Basah', pita suaranya telah berevolusi menjadi instrumen presisi yang mampu menyampaikan berita tentang jatuhnya pasar saham atau wabah flu burung dengan nada yang sama persis seperti saat mengumumkan pemenang lomba makan kerupuk tingkat kecamatan. Ekspresinya, sebuah mahakarya ketidakberubahan, mampu menyaingi ketenangan patung penjaga taman yang sering dikencingi anjing liar.
+
+Orang-orang di 'Kabar Selalu Basah' menghormatinya, dalam artian mereka lebih suka memutar jalan melewati pantry daripada berpapasan dengannya di lorong sempit dan terjebak dalam percakapan satu arah tentang pentingnya artikulasi yang jelas. Satu-satunya percikan kepribadian yang tampak pada Barnabas adalah dua kebiasaan aneh yang tampaknya tidak berhubungan: pertama, kecintaannya pada teh herbal merek 'Seruni Senja dari Lembah Sunyi yang Jarang Dikunjungi', yang diseduhnya dengan ritualitas seorang biksu yang mempersiapkan pencerahan; kedua, koleksi penjepit kertasnya yang semuanya berbentuk tapir, tertata rapi di mejanya seperti pasukan mini siap menyerbu tumpukan naskah. Tak seorang pun, termasuk narator cerita ini yang mengaku tahu segalanya tapi seringkali salah, menyadari betapa pentingnya kedua hal sepele ini nantinya. Profesionalisme Barnabas, menurut gosip di ruang rias, adalah tameng dari kekosongan jiwa yang dalam, atau mungkin dia hanya sangat, sangat bosan.
+
+## Perubahan Pertama Yang Tak Disengaja
+
+Semuanya dimulai pada suatu Selasa pagi yang gerimis dan membosankan, hari yang sempurna untuk berita tentang kenaikan harga bawang merah yang mencapai tingkat astronomis—atau setidaknya, setinggi lemari es Pak Slamet Hening, teknisi suara veteran yang ukuran tubuhnya sering dijadikan metafora tidak resmi di stasiun. Barnabas, dengan ketenangan seorang filsuf stoik yang baru saja kehilangan kunci motornya, membacakan berita tersebut. Matanya terpaku pada teleprompter yang menampilkan teks dengan kecepatan yang diatur sempurna untuk tidak memicu serangan panik pada penonton lanjut usia.
+
+"Harga bawang merah," intonasinya datar namun tegas, "dilaporkan melonjak tiga ratus persen di pasar induk Kramat Jati, menyebabkan keresahan di kalangan ibu rumah tangga dan koki restoran Padang."
+
+Tepat pada saat kata 'melonjak' diucapkan, di kantin 'Kabar Selalu Basah' yang terletak tiga lantai di bawah studio, terjadi sebuah insiden kecil yang aneh. Sebakul penuh bawang merah yang baru saja dikupas oleh Mbok Darmi, kepala juru masak kantin yang terkenal dengan rendangnya yang bisa membuat orang lupa nama sendiri, tiba-tiba menyusut. Bukan sekadar layu, tapi menyusut secara fisik hingga masing-masing siung berukuran tak lebih besar dari kacang polong. Mbok Darmi, yang sedang mengasah pisaunya, hanya bisa melongo, lalu mengucek matanya, lalu menuduh kucing kantor mencuri bawangnya dan menggantinya dengan kelereng.
+
+Insiden itu menjadi bahan tertawaan selama jam makan siang. Ada yang menyalahkan ilusi optik, ada yang menduga itu ulah iseng tim kreatif yang kurang kerjaan, dan ada pula yang berspekulasi tentang efek samping MSG dosis tinggi dalam 'Nasi Goreng Kemarin Sore' menu andalan kantin. Tak seorang pun menghubungkannya dengan Barnabas Kuncup yang nun jauh di atas sana, terus membacakan berita dengan ekspresi wajah yang sama seperti saat melaporkan perkiraan cuaca atau invasi alien (jika memang pernah terjadi, Barnabas pasti akan melaporkannya dengan nada serupa). Narator ini, dengan kebijaksanaannya yang kadang datang kadang pergi, mencatat bahwa manusia memiliki kapasitas luar biasa untuk mengabaikan hal absurd demi menjaga kewarasan—atau setidaknya, menjaga agar tidak terlambat pulang kerja.
+
+## Obsesi Rating dan Teh Aneh Itu
+
+Anehnya, setelah insiden bawang menyusut itu, rating acara 'Fakta Terkini bersama Barnabas Kuncup' mulai merangkak naik. Bukan lonjakan dramatis, tapi cukup untuk membuat Bachtiar Gelombang, produser eksekutif acara yang rambutnya selalu tampak seperti baru saja tersengat listrik tegangan tinggi, sedikit lebih bersemangat dari biasanya.
+
+"Barnabas, bagus! Pertahankan!" seru Bachtiar suatu pagi, menepuk punggung Barnabas yang kaku seperti papan setrika. "Ada... sesuatu dalam penyampaianmu akhir-akhir ini. Lebih... menggigit? Penonton suka!"
+
+Barnabas hanya mengangguk pelan, ekspresinya tetap sama. Dia sama sekali tidak merasa ada yang berbeda, kecuali mungkin tenggorokannya terasa sedikit lebih kering dari biasanya. Tekanan untuk mempertahankan rating membuat Barnabas semakin sering meraih cangkir kesayangannya, menuangkan air panas ke atas daun-daun kering teh 'Seruni Senja dari Lembah Sunyi yang Jarang Dikunjungi'. Teh itu, menurut labelnya yang ditulis tangan dengan gaya kaligrafi kuno, diramu dari "kelopak bunga bulan sabit, akar pohon bisikan angin, dan sejumput lumut dari kawah Gunung Menari". Deskripsi yang terdengar seperti resep ramuan penyihir dalam dongeng anak-anak, tapi Barnabas menyukainya karena rasanya yang sedikit seperti tanah basah setelah hujan dan efek menenangkannya yang instan.
+
+Fokus Bachtiar dan seluruh tim produksi tertuju pada bagaimana cara 'memoles' citra Barnabas agar lebih menarik—mungkin mengganti dasinya yang monoton, atau memberinya kacamata berbingkai tebal agar terlihat lebih 'intelektual'. Perhatian mereka teralihkan sepenuhnya pada aspek-aspek permukaan industri televisi: citra, rating, iklan. Tak seorang pun, sekali lagi, memperhatikan ritual minum teh Barnabas yang semakin intens, atau bagaimana teleprompter di depannya kadang berkedip dengan pola aneh saat dia menyesap tehnya. Narator ini curiga, ada semacam konspirasi diam-diam antara produser yang haus rating dan produsen teh misterius itu, tapi bukti konkretnya masih sebatas firasat dan sisa ampas teh di tempat sampah Barnabas.
+
+## Manifestasi Yang Semakin Jelas
+
+Keanehan-keanehan kecil mulai sering terjadi, dan semakin sulit diabaikan bahkan oleh orang-orang yang paling skeptis sekalipun. Suatu sore, saat Barnabas melaporkan kemacetan parah di ruas tol dalam kota, lengkap dengan grafis peta berwarna merah menyala, maket miniatur kota yang biasa digunakan untuk ilustrasi di sudut studio tiba-tiba menunjukkan aktivitas aneh. Mobil-mobil mainan di jalur tol miniatur itu mulai bergerak... mundur. Pelan, tapi pasti, melawan arah arus lalu lintas yang seharusnya. Pak Slamet Hening, yang sedang menyesuaikan mikrofon, hanya mendengus dan bergumam sesuatu tentang "listrik statis" atau "hantu iseng".
+
+Di lain hari, saat Barnabas membacakan prakiraan cuaca yang menjanjikan hari cerah berawan tanpa potensi hujan, lampu sorot utama di studio tiba-tiba menyala dengan intensitas luar biasa, membuat semua orang menyipitkan mata dan Bachtiar Gelombang berteriak panik tentang tagihan listrik. Barnabas sendiri, yang terlindung oleh kaca teleprompter, hanya sedikit mengernyit.
+
+Dia mulai merasa ada yang tidak beres. Ada semacam... koneksi aneh antara apa yang dia ucapkan dan apa yang terjadi di sekitarnya. Tapi ide itu begitu absurd, begitu tidak masuk akal, sehingga otaknya yang terlatih untuk fakta dan logika menolaknya mentah-mentah. Itu pasti hanya kebetulan. Rangkaian kebetulan yang sangat, sangat banyak.
+
+Namun, tidak semua orang di 'Kabar Selalu Basah' mudah dibujuk oleh logika kebetulan. Fiona Riuh, presenter acara gosip 'Bisik-Bisik Tetangga Sebelah' yang gaya bicaranya secepat rentetan senapan mesin dan pengetahuannya tentang kehidupan pribadi selebriti mengalahkan data intelijen negara, mulai mengamati Barnabas dengan tatapan curiga. Matanya yang tajam, biasa digunakan untuk membedah kepalsuan senyum artis di karpet merah, kini tertuju pada sang pembaca berita yang tenang namun aneh itu. Fiona mencium adanya scoop besar, sesuatu yang lebih heboh dari skandal perselingkuhan terbaru atau operasi plastik gagal. Dan Fiona Riuh tidak pernah melepaskan scoop.
+
+Narator ini, yang diam-diam adalah penggemar berat acara Fiona (jangan bilang siapa-siapa), merasa perlu mengingatkan bahwa kecurigaan Fiona seringkali didasarkan pada interpretasi kreatif atas fakta yang ada, atau kadang-kadang, tidak ada fakta sama sekali. Namun, kali ini, intuisinya mungkin benar, meskipun alasannya nanti akan terbukti salah total.
+
+## Teori Konspirasi Penjepit Tapir
+
+Fiona, setelah berhari-hari mengamati Barnabas seperti elang mengintai kelinci, akhirnya sampai pada sebuah kesimpulan yang brilian sekaligus benar-benar keliru. Sumber keanehan Barnabas pastilah koleksi penjepit kertas berbentuk tapirnya! Tapir, hewan nokturnal pemalu yang tampak seperti hasil eksperimen genetika yang salah antara babi dan gajah mini, pasti memiliki semacam kekuatan mistis yang tidak diketahui. Penjepit kertas itu, menurut teori Fiona yang dibisikkan kepada penata riasnya saat jeda iklan, adalah jimat keberuntungan, atau mungkin antena mini yang menyalurkan energi kosmik aneh ke dalam studio.
+
+Berbekal keyakinan ini, Fiona melancarkan serangkaian misi rahasia untuk mendapatkan salah satu penjepit tapir Barnabas. Usahanya berkisar dari yang halus (mencoba menukar penjepit tapir dengan penjepit buaya miliknya yang berkilauan) hingga yang terang-terangan konyol (berpura-pura tersandung di dekat meja Barnabas dengan harapan satu penjepit akan 'secara tidak sengaja' jatuh ke dalam tas tangannya). Semua usahanya gagal total, sebagian besar karena Barnabas, tanpa alasan yang jelas, menjadi semakin protektif terhadap koleksinya. Dia akan menghitung penjepit tapirnya setiap pagi dan sore, seolah-olah sedang memeriksa pasukan mainannya.
+
+Tentu saja, sikap protektif Barnabas ini hanya semakin memperkuat kecurigaan Fiona. "Lihat kan?" bisiknya pada kameramen yang kebetulan lewat, "Dia tahu benda itu berharga! Pasti ada hubungannya!" Kameramen itu hanya mengangguk sopan sambil perlahan mundur, tidak ingin terlibat dalam pusaran teori konspirasi Fiona. Perhatian semua orang yang mulai curiga kini terfokus pada penjepit kertas tapir yang tidak bersalah itu, sebuah pengalihan perhatian yang sempurna dari sumber masalah sebenarnya yang bersembunyi di dasar cangkir teh Barnabas.
+
+## Puncak Kekacauan di Siaran Langsung
+
+Malam itu adalah siaran langsung 'Fakta Terkini' edisi spesial. Topik utamanya adalah skandal korupsi yang mengguncang balai kota: Walikota Purnomo Mekar dituduh menggunakan dana bantuan sosial untuk membangun kolam renang pribadi di halaman belakang rumahnya, yang bentuknya—entah kenapa—menyerupai bebek karet raksasa. Suasana di studio tegang. Rating diperkirakan akan meroket. Bachtiar Gelombang mondar-mandir seperti setrikaan gelisah, sementara Barnabas, seperti biasa, duduk tenang di kursinya, menyesap teh 'Seruni Senja' lebih banyak dari biasanya untuk menenangkan sarafnya (atau setidaknya, itulah yang dia pikir teh itu lakukan).
+
+Di tengah acara, Barnabas terhubung langsung melalui video call dengan Walikota Purnomo untuk sesi wawancara eksklusif. Sang Walikota, dengan wajah memerah dan keringat bercucuran, berusaha menyangkal semua tuduhan.
+
+"Itu fitnah! Sama sekali tidak benar!" bantah Walikota Purnomo dengan suara bergetar. "Kolam itu... itu adalah fasilitas umum untuk terapi hidro anak-anak berkebutuhan khusus!"
+
+Barnabas, menatap tajam ke teleprompter yang menampilkan pertanyaan berikutnya, berkata dengan nada datarnya yang khas, "Tapi, Bapak Walikota, saksi mata dan bukti foto menunjukkan bentuk bebek yang sangat spesifik. Apakah bentuk bebek memiliki khasiat terapeutik tertentu?"
+
+Tepat saat Barnabas menyelesaikan kalimatnya, sesuatu yang luar biasa terjadi. Walikota Purnomo membuka mulutnya untuk menjawab, namun yang keluar bukanlah kata-kata pembelaan, melainkan suara "Kwek! Kwek! Kwek!" yang sangat otentik, persis seperti bebek sungguhan.
+
+Keheningan melanda studio selama sepersekian detik, diikuti oleh kekacauan total. Walikota di layar tampak sama terkejutnya, tangannya menutupi mulutnya sendiri. Bachtiar Gelombang menjatuhkan clipboard-nya, matanya melotot antara layar monitor dan Barnabas, ekspresinya campuran antara horor dan kegembiraan liar melihat potensi rating viral. Pak Slamet Hening di ruang kontrol hampir menumpahkan kopinya.
+
+Dan di tengah semua itu, Fiona Riuh melihat kesempatannya. Dengan kelincahan seekor musang yang mengincar ayam, dia melesat ke arah meja Barnabas, tangannya terulur untuk merebut penjepit kertas tapir yang dianggapnya sebagai sumber kekacauan ini. "Itu dia! Jimatnya!" teriaknya, tepat sebelum siaran dipotong paksa ke iklan deterjen.
+
+## Kebenaran di Dasar Cangkir Teh
+
+Kekacauan pasca-siaran bebek membuat Barnabas akhirnya tidak bisa lagi menyangkal keanehan yang mengelilinginya. Didorong oleh kepanikan dan secercah rasa ingin tahu yang langka, dia memutuskan untuk menyelidiki satu-satunya elemen konstan dalam semua insiden aneh ini selain dirinya sendiri: teh 'Seruni Senja dari Lembah Sunyi yang Jarang Dikunjungi'.
+
+Dengan bantuan Pak Slamet Hening, yang ternyata diam-diam memiliki hobi menganalisis komposisi kimia barang-barang aneh menggunakan peralatan audio usangnya ("Frekuensi resonansi bisa memberitahu banyak hal, Nak," ujarnya misterius), mereka memeriksa sampel teh tersebut. Hasilnya sungguh di luar dugaan. Teh itu memang mengandung kelopak bunga dan akar pohon seperti yang tertulis di label, tetapi bahan utamanya adalah spora lumut mikroskopis yang hanya ditemukan di satu tempat di Bumi: dinding bagian dalam kawah Gunung Menari, sebuah gunung berapi semi-aktif yang terkenal karena sering mengeluarkan asap berwarna pelangi dan suara dengungan aneh saat fajar.
+
+Menurut catatan geologi Pak Slamet yang entah didapat dari mana, lumut ini memiliki sifat piezoelektrik yang unik. Ketika terkena gelombang suara frekuensi rendah tertentu—seperti yang dipancarkan oleh teleprompter model lama di studio 'Kabar Selalu Basah'—dan dikombinasikan dengan pola vokal monoton yang terlatih—seperti suara Barnabas Kuncup—lumut tersebut menciptakan semacam medan distorsi probabilitas kuantum skala lokal. Sederhananya, apa pun yang menjadi fokus mental Barnabas saat dia berbicara dengan intonasi pembaca beritanya, memiliki kemungkinan lebih tinggi untuk benar-benar terjadi di dunia nyata, terutama jika menyangkut hal-hal kecil dan sedikit absurd.
+
+Harga bawang melonjak? Probabilitas penyusutan bawang di kantin meningkat. Kemacetan parah? Probabilitas mobil mainan bergerak mundur meningkat. Bentuk bebek yang spesifik? Probabilitas walikota bersuara seperti bebek... yah, Anda tahu kelanjutannya.
+
+Dan penjepit kertas tapir? Sama sekali tidak relevan. Itu hanyalah obsesi acak seorang pria paruh baya yang mungkin sedikit kesepian dan menyukai bentuk tapir. Teori konspirasi Fiona Riuh hancur berkeping-keping, sama seperti harga diri Walikota Purnomo.
+
+## Nasib Seorang Penyampai Fakta Fleksibel
+
+Mengetahui kebenaran—atau setidaknya, versi kebenaran yang melibatkan lumut piezoelektrik dan teleprompter—Barnabas Kuncup dihadapkan pada persimpangan jalan. Di satu sisi, dia bisa berhenti minum teh itu, mungkin mengganti teleprompter-nya, dan kembali menjadi pembaca berita biasa yang membosankan (meskipun 'biasa' adalah konsep yang relatif sekarang). Di sisi lain, dia memiliki kemampuan, betapapun aneh dan tidak dapat diandalkannya, untuk sedikit 'membengkokkan' realitas sesuai dengan berita yang dibacanya.
+
+Bachtiar Gelombang, tentu saja, melihat potensi tak terbatas. "Barnabas, ini revolusioner!" serunya, matanya berbinar membayangkan rating yang melampaui pendaratan di bulan. "Kita bisa melaporkan perdamaian dunia! Kita bisa melaporkan obat untuk kebotakan! Kita bisa melaporkan bahwa acara kita adalah yang nomor satu di galaksi!"
+
+Barnabas, untuk pertama kalinya dalam bertahun-tahun, menunjukkan sedikit emosi di wajahnya: kerutan samar di antara kedua alisnya. Dia menatap cangkir tehnya yang kosong, lalu ke penjepit tapir di mejanya.
+
+Apa yang terjadi selanjutnya? Narator ini, dengan keandalannya yang patut dipertanyakan, mendengar berbagai versi cerita. Ada yang bilang Barnabas pensiun dan membuka toko teh herbal di kaki Gunung Menari. Ada yang bilang dia menerima tawaran Bachtiar dan mencoba melaporkan hal-hal baik, yang mengakibatkan serangkaian konsekuensi membingungkan: hujan cokelat batangan setiap Jumat sore (menyebabkan krisis obesitas dan masalah pipa tersumbat), semua politisi tiba-tiba menjadi jujur secara brutal (menyebabkan pemerintahan runtuh dalam semalam), dan kucing peliharaan mulai memberikan nasihat keuangan yang buruk.
+
+Versi yang paling dipercaya narator ini, meskipun mungkin yang paling tidak masuk akal, adalah bahwa Barnabas Kuncup diam-diam direkrut oleh sebuah badan pemerintah rahasia yang tugasnya 'menyesuaikan' berita utama demi stabilitas nasional. Dia kini bekerja di sebuah bunker bawah tanah, membacakan berita yang telah direkayasa dengan hati-hati ke sebuah teleprompter khusus, sambil ditemani secangkir teh 'Seruni Senja' dan pasukan penjepit kertas tapirnya. Karena pada akhirnya, apa itu 'kebenaran' selain narasi yang paling sering diulang dengan intonasi yang tepat? Terutama jika Anda memiliki teh yang tepat untuk menyeduhnya.
+
+---
+
+**Illustration:** "A bewildered, slightly panicked news anchor (Barnabas Kuncup) sits at his news desk. On the large screen behind him, a sweaty, red-faced politician (Mayor Purnomo) is covering his mouth in shock, with a large comic-style speech bubble above him containing only 'QUACK! QUACK! QUACK!'. In the foreground, another frantic TV personality (Fiona Riuh) is lunging across the desk, trying to grab a small, oddly shaped tapir paperclip from Barnabas's collection. The studio lights are unnaturally bright. The overall style should be humorous, slightly chaotic, and absurd, reminiscent of editorial cartoons."

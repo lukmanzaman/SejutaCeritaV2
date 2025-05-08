@@ -1,0 +1,47 @@
+# Tumpukan Abadi Era Digital
+
+## Validasi Seorang Visioner
+
+Hari itu dimulai seperti hari-hari lainnya di kediaman Puttersworth, yang secara teknis adalah sebuah rumah bertingkat tiga di pinggiran Lower Crumpling, tetapi secara fungsional lebih mirip gudang arsip peradaban yang sedikit basah dan berdebu. Reginald Puttersworth, sang empunya rumah dan, menurut pendapatnya sendiri yang sangat berharga, seorang Kurator Benda-Benda Berpotensi Penting, sedang menyeruput teh paginya. Atau lebih tepatnya, mencoba menemukan cangkir tehnya di antara tumpukan majalah Popular Mechanics edisi 1987 dan koleksi pembungkus permen karet yang desainnya, menurut Reginald, "secara tragis diremehkan".
+
+Biasanya, pagi Reginald diwarnai oleh dengusan menghina dari seberang pagar taman. Mrs. Esmeralda Periwinkle, tetangganya yang hidup dalam kengerian steril minimalisme, sering kali melemparkan pandangan penuh cela pada tumpukan ban bekas yang oleh Reginald dianggap sebagai "instalasi seni kinetik yang sedang berkembang". Namun, pagi ini berbeda. Ada keheningan yang aneh. Keheningan yang hanya bisa berarti dua hal: Mrs. Periwinkle akhirnya pindah ke biara pertapa atau, kemungkinan yang jauh lebih menarik, dunia akhirnya mengejar kearifan Reginald.
+
+Ternyata opsi kedua yang benar. Saat Reginald akhirnya berhasil menggali ponselnya dari bawah tumpukan struk belanjaan berusia satu dekade (dia bersumpah struk itu akan menjadi artefak penting suatu hari nanti), dia disambut oleh banjir notifikasi. Tagar #EternalHoard sedang merajai jagat maya global. Bukan sekadar tren sesaat seperti tantangan menelan kayu manis atau menari dengan gaya burung unta mabuk. Ini, tampaknya, adalah the new normal. Penimbunan, atau seperti yang sekarang disebut dengan anggun oleh para thought leaders digital, "Kurasi Kehidupan Berkelanjutan", telah menjadi puncak gaya hidup aspirasional.
+
+Reginald merasakan gelombang validasi yang hangat dan sedikit lengket (mungkin karena ada sisa selai di ponselnya). Selama bertahun-tahun, dia dicap eksentrik, aneh, bahkan—kata yang paling menyakitkan—"berantakan". Sekarang? Dia adalah seorang pionir. Seorang visioner. Seorang influencer sebelum influencer itu keren, hanya saja tanpa filter foto yang bagus dan sponsor minuman energi yang meragukan.
+
+## Seni Menumpuk Penuh Kesadaran
+
+Tren #EternalHoard ini tidak muncul begitu saja dari kehampaan digital. Ia dipandu oleh sekawanan guru gaya hidup baru yang bermunculan seperti jamur di ruang bawah tanah yang lembap. Yang paling menonjol adalah Chantal St. Clair, seorang wanita dengan rambut seputih salju Arktik dan tatapan mata yang bisa meyakinkan seekor penguin untuk membeli pemanas ruangan. Chantal adalah pendiri gerakan "Zen Hoarding", yang mengajarkan "Seni Menumpuk Penuh Kesadaran".
+
+Menurut Chantal, dalam video-videonya yang direkam dengan pencahayaan lembut di tengah tumpukan barang antik yang tertata secara artistik, menimbun bukanlah soal ketidakmampuan membuang barang. Oh, bukan. Itu adalah tentang "memeluk kelimpahan alam semesta" dan "menciptakan narasi pribadi melalui objek". Reginald menonton salah satu video Chantal yang berjudul "Menemukan Pencerahan di Tumpukan Keempat Kaus Kaki Bolong Anda". Dia mencoba mengikuti instruksi Chantal untuk bermeditasi sambil memegang koleksi tutup botol limunnya, tetapi dia hanya berhasil tertidur dan hampir menelan tutup botol bergambar badut menyeramkan.
+
+Pemerintah Lower Crumpling, yang awalnya bingung dan cenderung mengirim petugas kebersihan dengan penyembur api ke rumah Reginald, kini berputar haluan dengan kecepatan birokratik yang mengagumkan. Mereka melihat peluang! Dalam beberapa minggu, diluncurkanlah "Program Subsidi Tumpukan" (memberikan potongan pajak bagi warga yang bisa membuktikan volume timbunan mereka melebihi standar tertentu) dan didirikan "Zona Akumulasi Publik" di taman kota (tempat orang bisa menyumbangkan atau mengambil barang-barang... yah, apa saja). Puncaknya adalah pengumuman "Kompetisi Penimbun Terbaik Lower Crumpling Tahunan Pertama", dengan hadiah utama berupa voucher belanja tak terbatas di toko barang bekas lokal dan plakat emas bertuliskan "Juara Kurator Kehidupan 78'". Reginald merasa ini adalah takdirnya.
+
+## Gejolak di Lower Crumpling
+
+Namun, tidak semua orang terbawa arus euforia penimbunan ini. Barnaby Crisp, seorang pria yang hidup dengan filosofi "jika Anda tidak bisa memasukkannya ke dalam ransel, Anda tidak membutuhkannya" dan kebetulan adalah mantan teman minum teh Reginald (hubungan mereka berakhir tragis karena perdebatan sengit tentang nilai intrinsik pembuka kaleng berkarat), tampak semakin putus asa. Dia terlihat berkeliaran di jalanan, mencoba secara paksa "merapikan" tumpukan koran di Zona Akumulasi Publik, sambil bergumam tentang "entropi estetika" dan "keruntuhan peradaban di bawah beban pernak-pernik".
+
+Sementara itu, di sudut lain kota, Algernon Finch, seorang arsiparis digital yang bekerja untuk proyek ambisius bernama "OmniArchive", sedang menghadapi krisis eksponensial. OmniArchive bertujuan untuk membuat katalog digital 3D dari setiap objek di planet ini. Dengan meledaknya tren #EternalHoard, server Algernon mulai berasap dan dia dilaporkan terlihat mencoba memindai tumpukan jerami tetangganya dengan pemindai genggam sambil menangis tersedu-sedu.
+
+Reginald, di tengah persiapannya untuk kompetisi (yang melibatkan upaya rumit untuk menyusun menara dari kaset video VHS berdasarkan genre dan potensi aerodinamisnya), mulai memperhatikan beberapa keanehan. Iklan untuk layanan pembersihan super canggih bernama "Oblivion Cleanse" muncul di mana-mana, menjanjikan untuk "menghilangkan jejak keberadaan barang Anda secara permanen", sebuah konsep yang kini dianggap tabu. Dan anehnya, Chantal St. Clair, sang guru Zen Hoarding, terlihat keluar dari markas Oblivion Cleanse dengan senyum penuh kemenangan. Ada juga desas-desus tentang lonjakan misterius dalam jumlah terapis yang berspesialisasi dalam... yah, membantu orang merangkul kecenderungan menimbun mereka. Sesuatu terasa tidak beres, seperti menemukan kaus kaki kiri di laci pisau.
+
+## Wahyu di Antara Debu
+
+Pencerahan, ketika akhirnya datang kepada Reginald, tidak berbentuk kilatan cahaya ilahi atau bisikan bijak dari alam semesta. Itu datang dalam bentuk longsoran kecil majalah National Geographic edisi 1978 hingga 1992 yang menimpanya saat dia mencoba mengambil koleksi perangko langka bergambar jamur berpendar (yang mungkin atau mungkin tidak nyata).
+
+Saat terbaring di bawah tumpukan pengetahuan geografis dan iklan mobil kuno, dikelilingi oleh aroma debu dan kertas tua, Reginald tiba-tiba melihat polanya. Iklan Oblivion Cleanse yang agresif. Chantal St. Clair yang tampak terlalu sempurna. Lonjakan bisnis para terapis pro-hoarding. Ini semua terlalu rapi. Terlalu... terkurasi.
+
+Dengan upaya herkulian (dan bantuan dari gagang sapu yang secara strategis ditempatkan), Reginald berhasil membebaskan dirinya. Dia melakukan sedikit penggalian—bukan di tumpukan barangnya kali ini, tetapi di kedalaman internet yang remang-remang (menggunakan komputer yang dia rakit dari suku cadang yang ditemukan di tiga tempat sampah berbeda). Dan di sanalah dia menemukannya: sebuah memo internal yang bocor dari pertemuan rahasia antara CEO Oblivion Cleanse (yang ternyata, tak lain dan tak bukan, adalah Chantal St. Clair sebelum operasi plastik dan perubahan nama) dan kepala Asosiasi Terapis Proliferasi Properti Pribadi. Mereka menciptakan tren #EternalHoard. Oblivion Cleanse menciptakan masalah (rumah penuh barang), dan para terapis menawarkan "solusi" (merangkul masalah). Itu adalah simbiosis komersial yang brilian dan benar-benar jahat.
+
+## Keseimbangan Baru yang Aneh
+
+Apakah wahyu ini mengubah Reginald menjadi seorang minimalis radikal? Tentu saja tidak. Itu akan terlalu mudah ditebak dan, sejujurnya, akan membuatnya kehilangan banyak barang bagus. Namun, sesuatu dalam dirinya telah bergeser. Dia memandang tumpukan barangnya bukan lagi sebagai koleksi yang menunggu pengakuan dunia, tetapi sebagai taman bermain pribadi yang absurd.
+
+Dia membatalkan keikutsertaannya dalam kompetisi Penimbun Terbaik. Sebagai gantinya, dia memulai proyek baru: mengkategorikan seluruh isi rumahnya berdasarkan "potensi resonansi emosional frekuensi rendah" dan "koefisien keanehan subyektif". Dia mulai membangun patung dari pemanggang roti bekas dan jam alarm rusak, menyebutnya "Monumen untuk Waktu yang Terbuang".
+
+Tren #EternalHoard terus mengamuk di seluruh dunia. Algernon Finch akhirnya menyerah pada OmniArchive dan membuka toko yang menjual awan digital dalam botol. Barnaby Crisp mendirikan komunitas bawah tanah para minimalis yang bertemu secara rahasia untuk saling memuji ruang kosong di lemari mereka. Dan Mrs. Periwinkle? Suatu malam, Reginald melihat sekilas melalui jendela tetangganya. Di sudut ruang tamunya yang biasanya bersih berkilauan, tampak sebuah tumpukan kecil yang mencurigakan. Tumpukan tusuk gigi bekas, disusun rapi berdasarkan ukuran. Dunia mungkin telah gila, tapi setidaknya sekarang kegilaan itu lebih merata. Dan bagi Reginald Puttersworth, itulah semacam keseimbangan.
+
+---
+
+**Illustration:** "A man wearing a tweed jacket, looking bewildered but content, sitting precariously atop a mountain of miscellaneous junk inside a cluttered living room. Outside the window, a perfectly manicured suburban lawn features several neat, geometrically precise piles of random objects labeled 'Public Accumulation Zone'. In the sky, a digital billboard flickers with the hashtag #EternalHoard."

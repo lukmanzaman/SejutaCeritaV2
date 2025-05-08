@@ -1,0 +1,81 @@
+# Ketika Capit Bertaburan Dari Langit Yang Kelabu
+
+Di Kota Rembulan Pecah, sebuah kota yang terkenal karena bulannya yang memang tampak retak seribu bahkan di siang bolong dan peraturan wajib mengenakan kaus kaki polkadot setiap hari Selasa, peristiwa aneh bukanlah hal baru. Namun, hari itu, bahkan standar keanehan kota ini pun terasa sedikit teregang. Tanpa pengumuman, tanpa pamflet, tanpa bisik-bisik dari Dinas Perikanan Lokal yang biasanya sangat cerewet soal kuota tangkap teri, ribuan kepiting berbagai ukuran mulai berjatuhan dari langit, mendarat dengan bunyi 'plok' yang memuaskan di atas atap seng, kap mobil, dan kepala warga yang kebetulan sedang mendongak ke atas sambil bertanya-tanya mengapa awan hari itu berbau amis. Ini bukan hujan biasa; ini adalah hujan krustasea yang sangat spesifik.
+
+## Bab I: Invasi Jepit Pertama
+
+Kekacauan, tentu saja, adalah reaksi pertama. Namun, ini adalah Kota Rembulan Pecah. Kekacauan di sini memiliki coraknya sendiri, lebih mirip tarian massal yang kikuk daripada kepanikan murni. Seorang ibu rumah tangga, Ibu Leni Kipas Angin (nama keluarganya didapat dari warisan leluhur yang konon menemukan kipas angin pertama yang bisa berputar ke kiri dan kanan secara bersamaan), dengan sigap mengeluarkan saringan santan raksasa yang biasa ia gunakan untuk meniriskan cendol, mencoba menangkap kepiting-kepiting udara itu seolah-olah mereka adalah butiran es serut raksasa. Di seberang jalan, Pak Dibyo Peluit, seorang pensiunan petugas keamanan stasiun kereta api yang kini mendedikasikan hidupnya untuk mengoleksi peluit dari berbagai negara (dan beberapa dimensi lain, menurut rumor), meniup peluit kuningan besarnya, bukan untuk mengatur lalu lintas, tetapi tampaknya mencoba menghipnotis kepiting agar berjalan dalam formasi baris-berbaris yang rapi. Usahanya, bisa ditebak, hanya membuat beberapa kepiting menggerakkan capit mereka seirama tiupan peluit selama beberapa detik sebelum kembali pada urusan mereka yang lebih mendesak: mencari tempat berlindung dari manusia-manusia aneh ini.
+
+Di tengah hiruk-pikuk itu, berdiri tegak Pak Bronto Katalogus. Pak Bronto adalah seorang pria paruh baya dengan kacamata setebal dasar botol limun dan hasrat membara untuk mengkategorikan segala sesuatu. Rumahnya bukanlah rumah, melainkan arsip raksasa berisi koleksi tutup botol yang diurutkan berdasarkan tahun produksi dan tingkat keasaman sisa minuman, koleksi debu dari berbagai sudut kota yang diberi label tanggal dan lokasi penemuan, serta koleksi pola retakan pada trotoar yang ia dokumentasikan dalam buku catatan bersampul kulit imitasi. Bagi Pak Bronto, hujan kepiting ini bukanlah bencana atau rezeki nomplok; ini adalah tantangan katalogisasi terbesar dalam hidupnya.
+
+"Perhatikan struktur karapasnya!" serunya pada kerumunan yang lebih tertarik untuk mengamankan makan malam gratis mereka. "Ada variasi pigmen yang signifikan antara spesimen yang mendarat di sisi jalan sebelah timur dan barat! Ini bisa jadi indikasi sub-spesies baru, atau mungkin... perbedaan preferensi diet berdasarkan paparan sinar bulan sabit!"
+
+Tak ada yang menggubrisnya, kecuali seekor kepiting bakau berukuran lumayan besar yang kebetulan mendarat di atas topinya. Kepiting itu, seolah memahami antusiasme Pak Bronto, mengacungkan capitnya sebagai tanda setuju, atau mungkin hanya mencoba mempertahankan keseimbangan di atas permukaan topi yang licin. Pak Bronto dengan hati-hati mengambil kepiting itu, mengabaikan potensi jepitan maut, dan mulai mencatat dalam buku saku kecilnya: "Spesimen 001-RK (Rembulan Krustasea). Warna: Cokelat kemerahan dengan bercak misterius mirip konstelasi Ursa Minor. Kondisi: Tampak sedikit bingung. Hipotesis sementara: Migrasi vertikal tak terencana."
+
+Sementara itu, beberapa blok dari sana, di sebuah gang sempit yang diapit oleh toko reparasi jam tua dan warung yang khusus menjual gorengan berbentuk binatang mitologi, Ibu Susi Penjepit sedang melakukan kontemplasi mendalam. Ibu Susi adalah figur lokal yang mengklaim memiliki kemampuan unik: berbicara dengan makhluk bercapit. Bukan sekadar memahami, tapi benar-benar berbincang. Ia sering terlihat di pasar ikan, berdiskusi alot dengan udang galah mengenai filsafat perairan dangkal atau menenangkan lobster yang resah karena harga pasar yang fluktuatif.
+
+Ketika kepiting pertama mendarat di dekat kakinya dengan bunyi 'gedebuk' pelan, Ibu Susi tidak terkejut. Ia malah berjongkok, mendekatkan telinganya ke arah kepiting itu, dan mulai mendengarkan dengan saksama suara klik-klak halus yang dikeluarkan sang kepiting.
+
+"Ah, begitu," gumamnya setelah beberapa saat, wajahnya serius. "Jadi, ini bukan sekadar pembagian cuma-cuma. Ada... pesan."
+
+Seorang pemuda yang sedang sibuk mengumpulkan kepiting ke dalam karung goni bekas terigu berhenti sejenak. "Pesan apa, Bu Susi? Diskon panci presto di supermarket?"
+
+Ibu Susi menggeleng pelan, matanya masih tertuju pada kepiting di depannya, yang kini sedang sibuk mencoba menggali lubang di aspal. "Bukan. Lebih rumit. Mereka bicara tentang... tekanan atmosfer yang ideal untuk molting, ketidakadilan distribusi plankton di Samudera Hindia, dan... resep rahasia saus padang yang hilang."
+
+Pemuda itu menggaruk kepalanya, memutuskan bahwa mungkin lebih mudah memahami hujan kepiting daripada percakapan Ibu Susi, lalu kembali mengisi karungnya.
+
+## Bab II: Logika Absurd di Balik Hujan Krustasea
+
+Sumber kepiting-kepiting ini tetap menjadi misteri. Tidak ada pesawat kargo yang melaporkan kehilangan muatan berharga (atau aneh). Tidak ada balon udara eksperimental milik ilmuwan eksentrik lokal yang terlihat pecah di angkasa. Teori-teori mulai bermunculan secepat kepiting-kepiting itu berlarian menyamping menghindari injakan kaki.
+
+Teori pertama, yang paling populer di kalangan anak-anak sekolah dasar, adalah bahwa ini ulah alien dari Planet Kepitania yang sedang melakukan studi banding tentang gravitasi bumi menggunakan subjek uji yang paling mereka kenal. Teori kedua, yang dianut oleh para penganut teori konspirasi di warung kopi Pak Kumis Meleleh (nama warungnya demikian karena pendingin ruangannya selalu rusak dan membuat kumis lilin Pak Kumis sering kehilangan bentuk), adalah bahwa ini merupakan program pemerintah yang sangat rahasia untuk meningkatkan konsumsi protein hewani warga, namun terjadi kesalahan logistik fatal di bagian distribusi udara. "Harusnya pakai drone pengantar paket, malah pakai sistem... euh... gravitasi massal," begitu hipotesis seorang pelanggan sambil menyeruput kopi hitamnya.
+
+Teori ketiga, yang hanya dianut oleh Pak Bronto Katalogus, adalah bahwa ini merupakan fenomena alamiah yang belum terklasifikasi, semacam 'presipitasi krustasea' yang terjadi akibat anomali medan magnetik bulan yang retak, menyebabkan portal dimensi mikro terbuka secara sporadis dan 'menumpahkan' isi dari ekosistem pantai dimensi lain ke Kota Rembulan Pecah. Ia bahkan sudah mulai menyusun proposal penelitian untuk diajukan ke Institut Ilmu Pengetahuan Absurd Lokal (IIPAL).
+
+Apapun penyebabnya, dampaknya mulai terasa. Harga kepiting di pasar ikan anjlok drastis, membuat para pedagang kepiting konvensional meratap sambil memandangi tanki-tanki mereka yang penuh kepiting mahal yang kini tak ada harganya. Restoran seafood mendadak menawarkan menu 'All You Can Eat Kepiting Rebus' dengan harga setara semangkuk bakso. Beberapa warga mulai mencoba melatih kepiting sebagai hewan peliharaan, dengan hasil yang beragam (kebanyakan berakhir dengan jari terjepit dan kekecewaan mendalam).
+
+Di tengah semua ini, sebuah detail kecil namun persisten mulai menarik perhatian segelintir pengamat yang jeli, termasuk Pak Bronto dan Ibu Susi. Sebagian kecil dari kepiting yang jatuh – mungkin satu dari seratus – memiliki keunikan. Mereka bukan kepiting biasa. Karapas mereka memancarkan pendar kehijauan yang sangat redup, hanya terlihat jelas dalam kegelapan atau cahaya remang-remang. Dan suara klik-klak yang mereka hasilkan bukan acak; ada pola ritmis yang berulang, hampir seperti kode morse yang sangat lambat dan... agak melankolis.
+
+Pak Bronto, tentu saja, langsung membuat kategori baru: "Spesimen RK-G (Rembulan Krustasea - Berpendar)". Ia mencoba merekam pola klik-klak tersebut menggunakan mikrofon sensitif yang biasa ia gunakan untuk merekam suara gesekan semut di atas daun kering. "Klik... klik-klak... jeda... klik... klik..." catatnya dengan cermat. "Ini bukan komunikasi biasa. Ini... terstruktur. Mungkin semacam... lagu kebangsaan kepiting?"
+
+Ibu Susi, di sisi lain, mengklaim telah berhasil menerjemahkan sebagian dari 'pesan' kepiting berpendar itu. "Mereka bukan sekadar kepiting," bisiknya pada siapa saja yang mau mendengarkan (kebanyakan kucing liar dan tiang listrik). "Mereka adalah... penjaga catatan. Arsiparis dari dasar laut yang sangat dalam. Mereka menyimpan sejarah arus, suhu air purba, dan gosip antar terumbu karang selama ribuan tahun."
+
+"Terus kenapa mereka jatuh dari langit, Bu?" tanya seorang bocah yang sedang mencoba memasangkan topi ulang tahun mini pada seekor kepiting berpendar.
+
+"Ah, itu," Ibu Susi tampak berpikir keras. "Menurut Tuan Jepit Hijau ini," ia menunjuk kepiting berpendar yang sedang khidmat mendengarkannya, "mereka sedang dalam proses 'Unggah Cadangan Data Awan'. Rupanya 'awan' yang mereka maksud sedikit lebih literal dari yang kita bayangkan. Ada... kesalahan sinkronisasi."
+
+## Bab III: Eskalasi Jepit dan Harmoni Tak Terduga
+
+Beberapa hari berlalu, dan hujan kepiting mulai mereda, menyisakan kota yang kini memiliki populasi kepiting liar yang signifikan. Jalanan dipenuhi cangkang kosong dan capit-capit tunggal yang entah bagaimana terlepas. Warga mulai terbiasa dengan kehadiran tetangga baru mereka yang berjalan menyamping. Beberapa bahkan mulai memberi nama kepiting-kepiting yang sering nongkrong di teras rumah mereka, seperti "Si Capit Goyang" atau "Kepiting Hening".
+
+Pak Bronto Katalogus hampir menyelesaikan monograf sementaranya tentang fenomena Presipitasi Krustasea Spontan, lengkap dengan diagram alir yang rumit dan klasifikasi taksonomi tentatif berdasarkan jumlah bulu halus di kaki jalan kelima. Ia menemukan bahwa kepiting berpendar (RK-G) cenderung berkumpul di tempat-tempat yang memiliki tingkat kelembapan spesifik dan medan elektromagnetik rendah, seperti di bawah menara air tua atau di dalam lemari pendingin yang sudah dicabut kabelnya.
+
+Sementara itu, Ibu Susi Penjepit menjadi semacam selebriti lokal. Orang-orang datang kepadanya, membawa kepiting mereka (terutama yang berpendar) untuk 'konsultasi'. Ibu Susi akan mendengarkan klik-klak mereka dengan penuh perhatian, lalu memberikan nasihat yang aneh namun entah bagaimana terasa bijak. "Kepiting Anda ini merasa kurang dihargai potensinya sebagai dekorasi interior," katanya pada seorang wanita yang mengeluh kepitingnya selalu mencoba memanjat tirai. "Coba letakkan dia di atas rak buku, di sebelah vas bunga. Dia menyukai sudut pandang yang lebih tinggi." Anehnya, saran itu sering kali berhasil.
+
+Namun, fenomena kepiting berpendar mulai menunjukkan perkembangan baru. Pola klik-klak mereka yang awalnya lambat dan melankolis, kini menjadi lebih cepat, lebih kompleks, dan... terdengar serempak di seluruh kota pada jam-jam tertentu, biasanya sekitar tengah malam saat bulan retak bersinar paling terang. Bunyinya seperti ribuan mesin ketik kecil yang bekerja bersamaan, menciptakan simfoni perkusi yang aneh namun menenangkan.
+
+Pak Bronto, dengan alat perekamnya, menyadari bahwa pola itu bukan lagi sekadar kode atau lagu kebangsaan. Itu adalah... instruksi. Ia membandingkan rekamannya dengan diagram sirkuit radio tua dan notasi musik eksperimental. "Ini... ini seperti skema perakitan!" gumamnya pada dirinya sendiri suatu malam, dikelilingi oleh tumpukan kertas berisi transkripsi klik-klak. "Tapi merakit apa?"
+
+Ibu Susi memiliki interpretasi berbeda, namun sama anehnya. "Mereka tidak sedang membangun sesuatu," jelasnya kepada kerumunan kecil yang berkumpul di depan gangnya, mendengarkan konser klik-klak malam itu. "Mereka sedang... menyelaraskan. Menyelaraskan frekuensi kota ini dengan... sesuatu yang lain. Sesuatu yang besar dan basah."
+
+Puncaknya terjadi pada malam bulan purnama (yang di Kota Rembulan Pecah berarti retakan di bulan terlihat paling jelas dan bercahaya). Tepat tengah malam, semua kepiting berpendar di seluruh kota mulai mengklik dengan pola yang sama, sangat keras dan sinkron. Pendaran hijau mereka juga menjadi lebih terang, menyelimuti sudut-sudut kota dalam cahaya lembut yang menari-nari.
+
+Dan kemudian, sesuatu yang luar biasa terjadi. Air mancur di alun-alun kota, yang sudah puluhan tahun rusak dan hanya berisi air keruh dan beberapa koin harapan yang terlupakan, tiba-tiba menyala. Bukan dengan air biasa, tapi dengan air laut yang jernih dan berbau segar, lengkap dengan beberapa ikan kecil yang tampak sama bingungnya dengan warga kota. Pipa-pipa ledeng di rumah-rumah warga mulai mengeluarkan air asin selama beberapa menit. Bahkan genangan air hujan di jalanan tiba-tiba terasa asin.
+
+Klik-klak kepiting berpendar perlahan mereda, pendaran mereka kembali redup. Air mancur kembali kering. Air ledeng kembali tawar. Kota kembali normal, kecuali sedikit lebih bersih dan berbau laut.
+
+## Bab IV: Makna di Balik Capit dan Catatan Kaki Absurditas
+
+Tidak ada yang tahu pasti apa yang terjadi malam itu. Apakah kepiting-kepiting itu berhasil 'menyelaraskan' kota dengan lautan? Apakah mereka membuka portal sementara ke dimensi akuatik? Apakah itu hanya halusinasi massal yang disebabkan oleh konsumsi kepiting gratis berlebihan?
+
+Pak Bronto Katalogus merevisi teorinya. Presipitasi Krustasea Spontan kini ia anggap sebagai 'Fenomena Sinkronisasi Hidro-Akustik Antar-Dimensi yang Dimediasi oleh Krustasea Berpendar'. Ia menambahkan catatan kaki panjang yang membahas kemungkinan bahwa kepiting-kepiting itu adalah bio-modem yang dikirim oleh peradaban bawah laut maju untuk memperbaiki 'koneksi spiritual' antara daratan dan lautan yang telah lama putus.
+
+Ibu Susi Penjepit hanya tersenyum penuh arti. "Sudah kubilang," katanya pada kucing liar kesayangannya sambil membelai seekor kepiting berpendar yang kini tertidur pulas di pangkuannya. "Mereka hanya ingin memastikan kita tidak lupa dari mana kita berasal. Dan mungkin, sedikit mengingatkan tentang resep saus padang yang hilang itu. Masih misteri."
+
+Kepiting-kepiting biasa terus menjadi bagian dari lanskap Kota Rembulan Pecah. Beberapa membuka usaha kecil-kecilan (menurut legenda urban setempat) seperti jasa pembersihan lumut atau penjaga malam sukarela (mereka sangat efektif menakut-nakuti maling dengan jepitan tiba-tiba di kegelapan). Kepiting berpendar menjadi lebih jarang terlihat, seolah tugas mereka telah selesai. Kadang-kadang, di malam yang sangat sunyi, samar-samar masih terdengar suara klik-klak ritmis dari sudut gelap, pengingat lembut akan hujan krustasea paling aneh dalam sejarah kota.
+
+Kehidupan di Kota Rembulan Pecah kembali pada ritme absurdnya yang biasa. Peraturan kaus kaki polkadot hari Selasa tetap ditegakkan dengan ketat. Bulan di langit tetap tampak retak. Dan orang-orang, meskipun kini sedikit lebih waspada saat mendongak ke langit, diam-diam menyimpan harapan bahwa mungkin suatu hari nanti, hujan aneh lainnya akan turun. Mungkin kali ini udang lobster, atau bahkan cumi-cumi raksasa yang bisa menyanyikan lagu keroncong. Siapa tahu? Di Kota Rembulan Pecah, segala kemungkinan selalu terbuka, terutama jika melibatkan makanan laut gratis yang jatuh dari langit. Pak Bronto sudah menyiapkan kategori baru di buku catatannya, untuk berjaga-jaga.
+
+---
+
+**Illustration:** "A whimsical, slightly chaotic street scene in the Indonesian city of 'Kota Rembulan Pecah' under a sky from which various crabs are falling like rain. In the foreground, a man with thick glasses (Pak Bronto) carefully examines a large crab that landed on his hat, taking notes in a tiny book. Nearby, a woman (Ibu Susi) is crouched down, seemingly having an intense conversation with a small, faintly glowing green crab on the pavement. In the background, other citizens react with comical surprise and makeshift catching devices (like a giant sieve and a butterfly net), amidst buildings with slightly cracked architectural details, under a daytime sky featuring a visibly cracked moon."

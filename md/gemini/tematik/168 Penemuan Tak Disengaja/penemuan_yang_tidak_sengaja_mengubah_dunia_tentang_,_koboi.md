@@ -1,0 +1,75 @@
+# Sepatu Bot Yang Melawan Logika Praria
+
+## Koboi Yang Terlalu Banyak Menemukan
+
+Jebediah "Jeb" Gurgleton bukanlah koboi yang akan Anda ceritakan pada cucu Anda sebagai legenda penakluk West Texas. Dia lebih mirip legenda tentang bagaimana tidak memperbaiki pagar kawat berduri atau mengapa jangan pernah mencoba menjinakkan bison dengan nyanyian sumbang. Di kota Debu Gundul, sebuah tempat yang namanya lebih jujur daripada ramalan cuaca mana pun, Jeb lebih dikenal karena kemampuannya menemukan hal-hal aneh saat mencoba melakukan hal yang paling membosankan sekalipun. Seingat saya, atau mungkin ini hanya rumor yang beredar bersama debu, Jeb pernah menemukan fosil trilobita di dalam roti lapis selai kacangnya. Jangan tanya bagaimana.
+
+Hari itu, seperti banyak hari lainnya di Debu Gundul, dimulai dengan masalah sepele yang membengkak menjadi kekacauan berskala sedang. Sepatu bot kanan Jeb, sebuah benda kulit usang yang telah melihat lebih banyak kotoran sapi daripada filsuf Yunani kuno, akhirnya menyerah pada entropi dan mengembangkan lubang menganga di solnya. Ini adalah masalah bagi seorang koboi. Kaki yang basah bisa menyebabkan kedinginan, yang bisa menyebabkan bersin, yang bisa menakuti kuda, yang kemudian bisa menendang ember, menumpahkan air, membuat lantai saloon licin, dan menyebabkan perkelahian massal hanya karena seseorang terpeleset ke dalam puding prem milik orang lain. Begitulah rantai peristiwa di Debu Gundul seringkali bergulir.
+
+Untungnya, atau mungkin sayangnya, Jeb baru saja membeli sebotol "Lem Super Rekat Segala Medan Merk Pak Tua Jenggot Putih" dari seorang penjual keliling yang juga menawarkan ramuan penumbuh rambut untuk kaktus. Deskripsi di botolnya menjanjikan daya rekat yang bisa menyatukan kembali benua yang terpisah atau memperbaiki hati yang patah (catatan kecil: tidak direkomendasikan untuk kasus terakhir).
+
+Dalam upaya memperbaiki sepatunya, Jeb membutuhkan ganjalan. Dia mengambil sebongkah batu aneh yang tergeletak di dekat pintu belakang rumahnya. Batu itu agak hangat saat disentuh dan memancarkan pendar hijau samar yang mungkin akan membuat ilmuwan tertarik, tetapi bagi Jeb, itu hanyalah batu dengan ukuran yang pas. Dengan konsentrasi seorang ahli bedah yang mencoba mengeluarkan serpihan dari jari kelingkingnya sendiri, Jeb menuangkan lem. Masalahnya, tutup botol lem itu lebih merupakan saran daripada mekanisme pengontrol aliran. Seluruh isi botol – cairan kental berwarna amber yang berbau seperti kaus kaki dan ambisi – tumpah ruah, membanjiri lubang di sol, melapisi batu ganjalan, dan merekatkan keduanya menjadi satu kesatuan abadi yang tidak suci.
+
+"Ah, kacau," gumam Jeb, sebuah ungkapan yang sering menjadi pembuka babak baru dalam hidupnya. Dia mengangkat bahu, berpikir lem ekstra mungkin hanya akan membuatnya lebih kuat. Dia membiarkan sepatu bot itu mengering di bawah terik matahari Debu Gundul, tidak menyadari bahwa dia baru saja menciptakan artefak yang akan membuat para fisikawan menggaruk-garuk kepala dan para pembuat sepatu bot menangis putus asa.
+
+## Langkah Kecil Seorang Koboi, Lompatan Aneh Bagi Kemanusiaan
+
+Setelah lem mengering dengan kecepatan yang agak mencurigakan (kurang dari waktu yang dibutuhkan untuk merebus telur setengah matang), Jeb memutuskan untuk menguji hasil karyanya. Dia mengenakan sepatu bot kiri, lalu dengan sedikit usaha, memasukkan kaki kanannya ke sepatu bot yang baru diperbaiki. Rasanya agak aneh, seperti ada kerikil permanen di dalamnya, tapi Jeb sudah terbiasa dengan ketidaknyamanan.
+
+Dia melangkah keluar dari pintu belakang. Kaki kiri menapak tanah berdebu seperti biasa. Tapi ketika kaki kanannya turun... dia tidak turun. Sebaliknya, dia mendapati dirinya melayang sekitar sepuluh sentimeter di atas permukaan tanah. Tidak ada sensasi terbang, lebih seperti lantai tiba-tiba memutuskan untuk sedikit menjauh darinya khusus untuk kaki kanannya.
+
+"Wah!" seru Jeb, bukan karena takjub, tapi lebih karena refleks saat hampir kehilangan keseimbangan. Dia mencoba menurunkan kaki kanannya, tetapi sepatu bot itu menolak untuk menyentuh tanah. Rasanya seperti mencoba mendorong dua kutub magnet yang sama. Dia melompat-lompat dengan kaki kiri, terlihat seperti flamingo yang sedang kejang, mencoba melepaskan sepatu bot terkutuk itu. Tapi Lem Super Rekat Segala Medan Merk Pak Tua Jenggot Putih benar-benar memenuhi janjinya. Sepatu itu menempel seperti rumor buruk di kota kecil.
+
+Setelah beberapa menit panik yang tidak menghasilkan apa-apa selain menarik perhatian seekor anjing prairie yang tampak bosan, Jeb mulai berpikir. Atau setidaknya, melakukan sesuatu yang menyerupai proses berpikir. Jika dia tidak bisa melepaskannya, mungkin dia bisa menggunakannya? Ide-ide mulai bermunculan di kepalanya, sebagian besar buruk.
+
+Upaya pertamanya adalah mencoba menangkap seekor sapi liar yang terkenal sulit ditangkap bernama Bessie si Pelari Cepat. Teorinya, dia bisa melayang rendah di atas Bessie dan menjatuhkan laso. Kenyataannya, hembusan angin sepoi-sepoi membuatnya melayang tak terkendali ke samping dan berakhir dengan posisi memalukan, tersangkut di antara lengan berduri kaktus saguaro raksasa, sementara Bessie menatapnya dengan ekspresi yang bisa diartikan sebagai "Sudah kuduga."
+
+Upaya kedua melibatkan Saloon Sally, penyanyi saloon yang suaranya bisa memecahkan kaca jendela pada jarak lima puluh meter. Jeb, dalam upaya romantis yang salah kaprah, mencoba melakukan tarian melayang yang anggun di tengah saloon. Alih-alih mengesankan Sally, dia malah menabrak lampu minyak gantung, menumpahkan minyak panas ke topi seorang penjudi, dan menyebabkan kebakaran kecil yang untungnya berhasil dipadamkan oleh bartender sigap menggunakan seember bir basi yang memang sudah disiapkan untuk keadaan darurat semacam itu. Jeb hanya mendapat tatapan dingin dari Sally dan tagihan untuk lampu baru.
+
+## Fenomena Melayang dan Kesalahpahaman Massal
+
+Berita tentang Jeb yang kadang-kadang melayang menyebar lebih cepat daripada gosip di pesta teh gereja. Namun, seperti biasa di Debu Gundul, detail pentingnya hilang dalam perjalanan. Tidak ada yang benar-benar memperhatikan sepatu bot aneh itu. Batu berpendar yang menempel di solnya? Terlalu biasa untuk diperhatikan di tengah pemandangan seorang koboi yang tiba-tiba melompat sedikit lebih tinggi dari yang seharusnya. Itu tersembunyi di tempat terbuka, sebuah detail krusial yang diabaikan oleh semua orang.
+
+Penduduk kota mengembangkan teori mereka sendiri. Pak Tua Abernathy, penambang emas pensiunan yang kini menghabiskan waktunya berbicara dengan kadal, bersikeras bahwa Jeb telah dirasuki roh angin prairie yang usil. Nyonya Higgins, presiden klub merajut lokal, menduga itu ada hubungannya dengan pola makan Jeb yang tidak biasa (dia memang pernah terlihat mencoba makan acar kaktus). Sheriff Brody, seorang pria yang kepraktisannya hanya dilampaui oleh ketidakmampuannya menemukan kudanya sendiri di kandang yang terang benderang, hanya menghela napas dan menambahkan "melayang tanpa izin" ke daftar panjang pelanggaran kecil yang tidak pernah dia tindak lanjuti.
+
+Kisah Jeb menyebar melalui jaringan telegram yang terkenal tidak akurat. Di kota sebelah, orang-orang mendengar bahwa Jeb bisa terbang sesuka hati. Dua kota kemudian, beritanya menjadi Jeb bisa berbicara dengan burung melalui kakinya. Di pantai timur, surat kabar melaporkan penemuan spesies baru manusia melayang di Wild West.
+
+Kegilaan pun dimulai. Orang-orang di seluruh dunia mulai mencoba meniru 'Fenomena Jeb'. Sekolah-sekolah 'Terapi Melayang Kaki Kanan' bermunculan, menjanjikan pencerahan dan kemampuan menghindari genangan air tanpa harus melompat. Perusahaan-perusahaan mulai menjual 'Sepatu Bot Jebediah' (yang sama sekali tidak mirip sepatu bot Jeb dan tidak memiliki batu anti-gravitasi), 'Helm Pendaratan Darurat', dan polis asuransi yang secara spesifik mencakup "cedera akibat kegagalan melayang yang tidak terduga."
+
+Pemerintah, seperti biasa, bereaksi dengan cara yang paling birokratis. Komite dibentuk, subkomite ditunjuk, formulir-formulir dicetak dalam rangkap tiga. Peraturan baru tentang 'Zona Larangan Melayang Ketinggian Rendah' diberlakukan di taman-taman kota. Departemen Pertanian bahkan mengeluarkan pamflet tentang bagaimana mencegah ternak Anda melayang secara tidak sengaja (tips utamanya adalah "jangan biarkan ternak Anda memakai sepatu bot aneh"). Ilmuwan di seluruh dunia mencoba mereplikasi efeknya, menempelkan segala macam benda ke sepatu bot – pemanggang roti, buku telepon, keju tua, bahkan hamster yang tampak sangat bingung – semuanya tanpa hasil, karena tidak ada yang menyadari kunci sebenarnya: batu hijau berpendar samar yang kini tertutup lapisan debu dan lumpur di sepatu bot Jeb.
+
+## Sang Profesor, Tupai Ninja, dan Kebenaran Yang Lebih Aneh
+
+Di tengah kekacauan global ini, muncullah Profesor Quentin Quibble. Profesor Quibble bukanlah ilmuwan biasa. Laboratoriumnya dipenuhi diagram konspirasi yang rumit, model skala UFO dari tutup botol, dan koleksi lengkap teori tentang mengapa kucing selalu mendarat dengan kakinya (dia curiga ada hubungannya dengan magnetisme bumi dan perjanjian rahasia dengan gravitasi). Teori favoritnya adalah keberadaan pasukan tupai ninja elit yang diam-diam mengendalikan pasar saham global.
+
+Tertarik oleh laporan-laporan aneh dari Debu Gundul, Profesor Quibble melakukan perjalanan berbahaya melintasi negeri (yang melibatkan insiden dengan kereta api yang terlambat, seekor llama yang pemarah, dan hilangnya koper berisi kaus kaki argyle kesayangannya). Dia tiba di Debu Gundul dengan tekad untuk mengungkap kebenaran di balik 'Koboi Melayang'.
+
+Dia mengamati Jeb selama beberapa hari. Dia mencatat pola makannya (banyak kacang kalengan dan dendeng misterius), kebiasaan tidurnya (sering mendengkur dengan nada mirip klakson kapal), dan, tentu saja, momen-momen melayangnya yang sporadis dan tak terduga. Saat sedang mengamati Jeb mencoba memperbaiki kincir angin (yang berakhir dengan Jeb menggantung terbalik di salah satu bilahnya), Profesor Quibble hampir tertimpa piano yang jatuh dari jendela lantai dua saloon. Tidak ada yang tahu mengapa ada piano di lantai dua saloon, atau mengapa piano itu memutuskan untuk terjun bebas saat itu. Itu hanyalah salah satu dari banyak kejadian aneh yang membuat Debu Gundul menjadi Debu Gundul.
+
+Setelah membersihkan debu dari jas tweed-nya, mata Profesor Quibble yang tajam (di balik kacamata setebal dasar botol soda) akhirnya tertuju pada sepatu bot kanan Jeb. Dia melihat tonjolan aneh di solnya. Dia mendekat, mengabaikan protes Jeb yang masih menggantung. Dia mengikis sedikit lumpur dan melihat batu hijau berpendar samar itu.
+
+Momen pencerahan menyinari wajah Profesor Quibble. Tapi bukan pencerahan yang Anda harapkan. Dia tidak menyimpulkan tentang anti-gravitasi atau teknologi alien. Tidak, kesimpulan Profesor Quibble jauh lebih... Quibble.
+
+"Eureka!" serunya, mengejutkan seekor burung gagak yang sedang bertengger di atap. "Ini bukan anti-gravitasi! Ini jelas sekali sebuah... Amplifier Kebetulan Kuantum!"
+
+Jeb, yang masih menggantung, hanya bisa mengerjap. "Apa itu?"
+
+"Benda ini," jelas Profesor Quibble sambil menunjuk batu itu dengan antusias, "secara acak memanipulasi probabilitas di sekitar Anda! Itu tidak membuat Anda melayang, itu hanya sesekali membuat hukum fisika lokal memutuskan untuk mengambil cuti sejenak khusus untuk sepatu bot Anda! Mungkin karena interaksi kompleks dengan medan Higgs dan, kemungkinan besar, pengaruh telepati dari jaringan tupai ninja!"
+
+Profesor Quibble segera menulis makalah ilmiah setebal batu bata, penuh dengan persamaan yang rumit, diagram alir yang membingungkan, dan banyak catatan kaki tentang kebiasaan makan tupai. Makalah berjudul "Investigasi Fenomena Anomali Levitasi Sporadis pada Subjek Koboi Pedesaan: Sebuah Kasus Potensial Amplifikasi Kebetulan Kuantum yang Diinduksi oleh Batuan Tak Dikenal (dan Kemungkinan Keterlibatan Tupai)" secara mengejutkan memenangkan Hadiah Nobel dalam kategori baru yang diciptakan khusus untuk kesempatan itu: "Penjelasan Paling Imajinatif untuk Sesuatu yang Mungkin Sama Sekali Tidak Benar."
+
+## Kembalinya Gravitasi dan Gatal Yang Tersisa
+
+Jeb, yang sekarang secara resmi dianggap sebagai anomali kuantum berjalan, merasa lelah dengan ketenaran barunya. Dia lelah terus-menerus diminta melayang sedikit untuk foto, lelah tersangkut di tempat-tempat tinggi, dan terutama lelah dengan tatapan penuh harap dari orang-orang yang ingin tahu apakah dia bisa memprediksi nomor lotre berikutnya (dia tidak bisa).
+
+Suatu hari, dia teringat pada penjual keliling misterius itu. Dia mencari-cari di antara barang-barang rongsokannya dan menemukan botol kecil lain yang dia beli pada hari yang sama: "Pelarut Universal Anti-Rekat Merk Pak Tua Jenggot Putih (Peringatan: Dapat Melarutkan Hampir Apa Saja, Termasuk Kesabaran)". Dengan hati-hati, dia mengoleskan beberapa tetes ke sol sepatunya. Terdengar desisan pelan, bau ozon memenuhi udara, dan batu hijau berpendar itu terlepas, jatuh dengan bunyi 'plink' ke tanah dan terguling ke selokan terdekat, di mana ia dengan cepat terkubur oleh debu dan dilupakan.
+
+Seketika, Jeb merasakan kaki kanannya kembali menapak bumi dengan soliditas yang melegakan. Dia mencoba melompat. Tidak ada yang aneh terjadi. Dia hanyalah Jebediah Gurgleton lagi, seorang koboi dengan sepasang sepatu bot yang kini memiliki lubang dan bekas lem yang aneh.
+
+Dunia, setelah kehebohan singkat tentang melayang dan kebetulan kuantum (dan tupai ninja), perlahan-lahan melupakan Fenomena Jeb. Sekolah-sekolah melayang bangkrut, helm pendaratan darurat dijual murah sebagai pot bunga, dan peraturan tentang zona larangan terbang kaki kanan menjadi catatan kaki yang aneh dalam buku hukum.
+
+Jeb kembali ke kehidupannya yang relatif normal di Debu Gundul, memperbaiki pagar (dengan lem biasa kali ini), sesekali mencoba menyanyikan lagu untuk kudanya, Si Lamban (yang selalu disambut dengan dengusan skeptis), dan umumnya berusaha untuk tidak menemukan apa pun yang terlalu luar biasa. Meskipun, kadang-kadang, saat tidak ada yang melihat, dia merasakan sedikit gatal di kaki kanannya, dan tanpa sadar, melompat sedikit lebih tinggi dari yang seharusnya. Narator ini, sejujurnya, tidak sepenuhnya yakin apakah semua ini benar-benar terjadi, atau apakah itu hanya efek samping dari makan terlalu banyak cabai kalengan Debu Gundul yang terkenal pedas. Mungkin keduanya benar. Atau tidak sama sekali. Siapa yang tahu di tempat seperti Debu Gundul?
+
+---
+
+**Illustration:** "A goofy-looking cowboy, Jebediah Gurgleton, wearing worn-out cowboy attire, is awkwardly suspended mid-air about a foot off the dusty ground, only his right boot seems to be floating due to a strange, faintly glowing green rock glued haphazardly to its sole. He has a panicked expression, flailing slightly. In the background, the ramshackle, dusty town of Dusty Knoll is visible, with a few confused onlookers scratching their heads, completely ignoring the obvious glowing rock on his boot. One onlooker is pointing towards the sky instead. The style is quirky, cartoonish, with a touch of absurd retro sci-fi."

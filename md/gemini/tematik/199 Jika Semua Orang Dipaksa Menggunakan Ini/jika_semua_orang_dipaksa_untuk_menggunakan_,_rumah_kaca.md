@@ -1,0 +1,50 @@
+# Dekrit Klorofil Nasional
+
+## Pengumuman yang Sedikit Lembap
+
+Semuanya dimulai pada hari Selasa yang sangat biasa, kecuali fakta bahwa langit berwarna ungu kehijauan yang agak mengkhawatirkan dan roti panggang Barnabas Plumptree pagi itu secara misterius berubah menjadi sepotong kecil batu bata saat dia tidak melihat. Barnabas, seorang pria yang kecenderungannya untuk panik hanya dilampaui oleh koleksi tatakan gelas bergambar jamur lumutnya yang luas, bekerja di Departemen Regulasi Hortikultura Absurd (DRHA) – sebuah lembaga pemerintah yang keberadaannya sama membingungkannya dengan namanya.
+
+Hari itu, DRHA mengeluarkan Regulasi Optimalisasi Fotosintesis Perumahan, atau ROFPER 734-Gamma. Intinya, setiap unit hunian, dari penthouse mewah hingga lubang tikus yang disewakan per jam, diwajibkan memasang dan mengoperasikan sebuah rumah kaca pribadi berstandar pemerintah. Pengumuman itu, yang dibacakan melalui sistem pengeras suara nasional yang kualitas audionya setara kaleng sarden yang dilempari kerikil, disambut dengan keheningan kolektif yang hanya bisa dipecahkan oleh suara serangga malam yang bingung karena pengumuman siang bolong.
+
+Barnabas berkeringat dingin di mejanya yang terbuat dari karton press daur ulang (kebijakan efisiensi terbaru DRHA). ROFPER 734-Gamma, dalam segala kerumitan birokratisnya yang menyesakkan, adalah kesalahannya. Beberapa minggu sebelumnya, dalam upaya memahami memo tentang "optimalisasi ruang hijau vertikal untuk efisiensi termal", Barnabas, yang pikirannya sedang melayang ke resep sup jamur baru, secara tidak sengaja menulis draf proposal untuk "kewajiban penanaman terkontrol dalam struktur transparan individual". Memo atasannya yang bertuliskan "Lanjutkan dengan kehati-hatian yang ekstrem!" (yang sebenarnya berarti "Ini ide gila, lupakan saja!") malah diartikannya sebagai lampu hijau penuh semangat. Dan sekarang, seluruh negeri akan segera dipenuhi polikarbonat.
+
+## Kekacauan Polikarbonat dan Perkecambahan yang Meragukan
+
+Logistik pemasangan jutaan rumah kaca dalam semalam, atau setidaknya sebelum audit DRHA berikutnya, terbukti menjadi mimpi buruk berskala nasional. Perusahaan "Pasang Cepat Atap Kaca Kilat" (yang sebelumnya hanya memasang jendela toilet) kebanjiran pesanan. Truk-truk pengangkut panel kaca dan rangka aluminium menyumbat jalan-jalan, menyebabkan kemacetan yang begitu parah sehingga beberapa pengemudi dilaporkan mulai menanam bibit tomat di dasbor mobil mereka karena bosan.
+
+Di pinggiran kota yang tenang bernama Lembah Kembang Sepatu Mengantuk, Agnes Periwinkle menatap nanar pada struktur baru yang kini menempel canggung di dinding ruang tamunya seperti kutil geometris raksasa. Agnes, seorang pensiunan yang puncak ambisi hortikulturanya adalah menjaga agar kaktus plastiknya tidak terlalu berdebu, merasa sangat terganggu. "Untuk apa ini?" gerutunya pada kucingnya, Sir Reginald Fluffington III, yang hanya menguap lebar, tampaknya lebih tertarik pada kemungkinan tidur siang di dalam struktur hangat baru itu.
+
+Rumah kaca itu dilengkapi dengan paket perdana wajib: sekantong tanah berlabel "Substrat Pertumbuhan Universal (Semoga Berhasil)", satu set alat berkebun plastik berwarna pastel yang tampak lebih cocok untuk bermain pasir daripada bertani, dan sebungkus benih misterius bertuliskan "Tanaman Kejutan!". Agnes, dengan semangat pemberontakan khas pensiunan, memutuskan untuk menanam kunci pas tua yang ditemukannya di gudang. "Mari kita lihat apakah peraturan mencakup perkakas," gumamnya.
+
+Sementara itu, di pusat kota yang gemerlap, Flex Nebula, seorang pria yang percaya bahwa klorofil adalah warna cat kuku terbaru, melihat peluang emas. Dengan latar belakang rumah kaca apartemennya yang baru dipasang (dan hampir roboh karena dipasang terbalik), ia memulai siaran langsung. "Hai para Plant-astic People!" serunya ke kamera ponselnya. "Flex di sini, siap membawa kalian dalam perjalanan grow-tastic! Hari ini kita akan menanam... uh..." Ia melirik paket benih "Tanaman Kejutan!". "...sesuatu yang hijau dan luar biasa! Jangan lupa pakai kode FLEXGROWS untuk diskon 10% pupuk 'GlorbGro'!" Tak perlu dikatakan, satu-satunya yang tumbuh di rumah kaca Flex adalah jamur berwarna oranye terang yang mencurigakan dan rasa putus asa yang samar.
+
+## Inspeksi, Hama, dan Memo yang Hilang
+
+Kehidupan di bawah kaca dimulai. DRHA, tidak pernah puas dengan sekadar mengeluarkan peraturan, membentuk divisi baru: Korps Inspeksi Kelembaban dan Klorofil (KIKK). Petugas KIKK, berseragam hijau pupuk yang tidak menarik dan dilengkapi termometer digital raksasa serta alat pengukur "tingkat kehijauan" yang meragukan, mulai melakukan inspeksi mendadak.
+
+"Kelembaban Anda 2% di bawah standar, Nyonya Periwinkle," kata seorang petugas KIKK dengan wajah datar, menunjuk higrometer di rumah kaca Agnes. "Dan... apakah itu kunci pas?"  
+"Itu spesies langka," balas Agnes tanpa berkedip. "Ferrum Wrenchium. Butuh kondisi tanah yang sangat spesifik. Dan sedikit oli." Petugas itu hanya mencatat sesuatu di papan klipnya dengan ekspresi bingung.
+
+Masalah baru bermunculan. Hama jenis baru yang aneh mulai menyerang rumah kaca nasional. Bukan kutu daun biasa, tapi Kutu Catur Pinstripe, serangga kecil berkaki enam yang entah bagaimana belajar bermain catur dan sering terlihat mengatur ulang kerikil di pot menjadi formasi pembukaan Sisilia. Flex Nebula menangis di siaran langsungnya saat tanamannya (yang akhirnya tumbuh sedikit) dimakan habis oleh segerombolan Kutu Catur yang tampaknya sedang bertengkar sengit tentang strategi endgame.
+
+Di kantor DRHA yang suram, Barnabas Plumptree semakin panik. Dia yakin ada sesuatu yang salah, lebih salah dari biasanya. Dia mencoba mencari memo asli tentang "optimalisasi ruang hijau vertikal", berharap menemukan petunjuk tentang apa yang seharusnya terjadi. Dia mengobrak-abrik tumpukan dokumen yang menggunung di mejanya – laporan tentang keasaman tanah rata-rata di Distrik 7, proposal untuk festival lobak tahunan, manual perbaikan mesin fotokopi yang bisa membuat puisi limerick. Di antara semua itu, terselip secarik kertas verge tua berwarna krem. Bukan memo efisiensi termal. Itu adalah resep tulisan tangan yang agak tidak rapi untuk "Bolu Jamur Lumut Kejutan Bibi Mildred". Di bagian bawah, dengan tinta yang sedikit pudar, tertulis: "PS: Mungkin bisa dicoba di rumah kaca untuk kelembaban ekstra?"
+
+Barnabas ternganga. Seluruh Dekrit Klorofil Nasional, kekacauan polikarbonat, Kutu Catur Pinstripe, pupuk GlorbGro yang berbau seperti kaus kaki basah – semuanya didasarkan pada resep kue bolu. Memo yang dia kira adalah perintah strategis tingkat tinggi ternyata adalah saran kuliner dari seorang bibi yang eksentrik kepada keponakannya, yang kebetulan adalah Kepala Birokrasi Tertinggi (KBT) Quentin Quibble.
+
+## Pengungkapan Rasa Bersalah dan Resolusi Beragi
+
+Barnabas, didorong oleh campuran rasa bersalah yang akut dan ketakutan akan audit internal yang melibatkan penggunaan alat penjepit jempol (rumor yang belum terkonfirmasi, tapi cukup menakutkan), memutuskan untuk bertindak. Dia tidak bisa langsung mengaku – birokrasi tidak menyukai pengakuan, mereka lebih suka formulir pengakuan dalam rangkap tiga yang kemudian hilang.
+
+Dia memilih pendekatan yang lebih halus. Menggunakan sistem memo antar-departemen yang terkenal tidak efisien, dia mengirimkan "klarifikasi mendesak" tentang ROFPER 734-Gamma, dengan subjek: "Potensi Kesalahan Interpretasi Terkait Aplikasi Kuliner vs Hortikultura pada Struktur Transparan". Dia melampirkan salinan resep Bibi Mildred, dengan catatan kaki yang sangat panjang dan membingungkan tentang perbedaan antara spora jamur pangan dan klorofil angiosperma.
+
+Di sisi lain kota, Agnes Periwinkle membuat penemuan sendiri. Setelah gagal menumbuhkan kunci pasnya, dia mencoba menanam benih "Tanaman Kejutan!" dengan sedikit pupuk GlorbGro. Hasilnya bukan tanaman, melainkan gumpalan adonan berwarna kehijauan yang mengembang perlahan dan mengeluarkan aroma ragi yang samar. Rupanya, "Tanaman Kejutan!" adalah starter adonan roti instan eksperimental, dan pupuk GlorbGro berfungsi sebagai semacam agen pengembang super. Rumah kacanya kini penuh dengan adonan yang mengancam meluap.
+
+Sementara itu, memo Barnabas, setelah melakukan perjalanan memutar melalui Departemen Penamaan Awan dan Komite Penyelarasan Stapler, akhirnya sampai di meja KBT Quentin Quibble. Quibble, seorang pria yang wajahnya tampak seperti dipahat dari keju cheddar tua, membaca memo dan resep itu. Alisnya terangkat sedikit, ekspresi yang pada Quibble setara dengan ledakan kembang api emosional.
+
+Beberapa hari kemudian, pengumuman baru disiarkan melalui sistem pengeras suara nasional yang sama buruknya. ROFPER 734-Gamma direvisi. Rumah kaca tidak lagi wajib untuk menanam tanaman. Sebaliknya, mereka sekarang diwajibkan sebagai "Unit Fermentasi Domestik Terstandarisasi" untuk produksi massal "Produk Roti Nasional Beragi". Paket perdana baru berisi starter adonan dan instruksi pembuatan roti penghuni pertama yang membingungkan.
+
+Negeri itu menghela napas kolektif, kali ini beraroma ragi. Agnes Periwinkle menemukan bakat terpendam dalam membuat roti berbentuk perkakas. Flex Nebula mencoba membranding dirinya sebagai "Flex Doughmestic God" dengan hasil yang sama kacaunya. Barnabas Plumptree dipindahkan ke Departemen Arsip Bawah Tanah, tempat kesalahannya hanya bisa memengaruhi populasi tungau debu. Dan di suatu tempat, KBT Quentin Quibble akhirnya bisa menikmati roti panggang segar setiap pagi, persis seperti yang diinginkan Bibi Mildred, meskipun melalui jalan memutar birokrasi yang paling absurd. Langit tetap berwarna ungu kehijauan, mungkin karena atmosfer sekarang sedikit beragi.
+
+---
+
+**Illustration:** "An elderly woman, Agnes Periwinkle, wearing gardening gloves, confusedly watering a rusty wrench planted in a pot inside a small, steamy greenhouse attached awkwardly to a suburban house. Next to the wrench pot, a large blob of greenish dough is slowly expanding out of another pot, threatening to fill the greenhouse. Outside the greenhouse window, a tiny insect wearing a pinstripe suit is moving pebbles on the ground like chess pieces."

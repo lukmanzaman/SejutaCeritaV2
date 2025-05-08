@@ -1,0 +1,45 @@
+# Telaga Biru Tempat Rating Berenang
+
+## Episode Perdana yang Mencurigakan
+
+Acara realitas terbaru dari Stasiun TV MegaGlobalVisionPlus, "Survivor Telaga Biru: Mengungkap Yang Tak Terungkap (dan Mungkin Mendapatkan Sponsor Minuman Energi)", dimulai dengan gemuruh yang lebih mirip suara perut keroncongan editor video daripada antusiasme sejati. Lokasinya adalah Telaga Biru Cisoka, sebuah lubang bekas galian pasir yang secara ajaib terisi air dan kini berwarna biru menyala. Begitu birunya, sampai-sampai beberapa ilmuwan lokal berteori bahwa danau itu sebenarnya adalah portal ke dimensi lain yang isinya hanya pabrik pewarna tekstil. Tentu saja, teori ini segera dibantah oleh produser acara, Sandra Wijaya, yang lebih percaya teori bahwa kebiruan itu disebabkan oleh "potensi viral yang belum tergali".
+
+Para kontestan, yang dipilih lebih berdasarkan tingkat keanehan daripada kemampuan bertahan hidup, diperkenalkan satu per satu. Ada Budi Santoso, pria paruh baya yang yakin Telaga Biru adalah tempat pendaratan UFO purba dan selalu membawa topi aluminium foil "untuk menangkal gelombang pikiran alien". Lalu Citra Lestari, seorang influencer gaya hidup yang sepertinya salah alamat dan mengira ini adalah syuting video klip liburan mewah, terbukti dari koper pink raksasanya yang berisi lebih banyak produk kecantikan daripada makanan. Terakhir, ada Pak RT Jumadi, tokoh masyarakat setempat yang setuju ikut hanya karena dijanjikan perbaikan jalan desa (janji yang kemungkinan besar akan menguap secepat embun pagi di bawah sorot kamera).
+
+Sandra Wijaya, produser eksekutif dengan senyum yang bisa membekukan lahar panas dan hati sekeras batu bata Cilegon, memberikan pengarahan. "Selamat datang, para pejuang! Di sini, kalian akan menghadapi alam, menghadapi diri sendiri, dan yang terpenting, menghadapi rating! Ingat, kamera merekam segalanya, kecuali saat baterainya habis atau saat Udin, kameramen kita, ketiduran." Udin, pria kurus dengan lingkaran hitam di bawah mata yang bisa menyaingi kedalaman Telaga Biru itu sendiri, hanya mengangguk lesu. Baginya, ini hanyalah pekerjaan lain untuk membayar cicilan motor.
+
+## Keanehan Mulai Menggenang
+
+Hari-hari pertama di Telaga Biru berjalan seperti yang diharapkan dalam sebuah acara realitas: penuh dengan drama kecil yang dibesar-besarkan. Citra mengeluh karena tidak ada colokan untuk catokan rambutnya. Budi mencoba membangun replika Stonehenge dari ranting pohon untuk "memanggil leluhur antarplanet". Pak Jumadi, dengan bijaksana, lebih memilih mencari singkong liar yang bisa dimakan.
+
+Namun, di sela-sela pertengkaran tentang siapa yang menghabiskan biskuit terakhir atau mengapa topi aluminium foil Budi memantulkan sinar matahari tepat ke mata Citra saat dia sedang mencoba membuat konten 'natural look', hal-hal aneh mulai terjadi. Pertama, peralatan memancing yang disediakan tim produksi menghilang secara misterius, lalu muncul kembali keesokan paginya, terikat rapi dengan tanaman air dan dihiasi beberapa kerikil berkilauan. Budi menuduh ini ulah "Grey" yang iseng. Citra mencurigai peserta lain mencoba menyabotase penampilannya di kamera. Sandra, di ruang kontrol darurat (sebuah tenda pengap dengan AC portabel yang berisik), menggosok-gosok tangannya. "Bagus! Misteri! Konflik! Penonton suka ini!"
+
+Kemudian, Udin, saat sedang merekam pemandangan danau yang 'tenang dan damai' untuk B-roll, tidak sengaja menangkap bayangan gelap berbentuk aneh melintas cepat di bawah permukaan air. Dia mengucek matanya, memeriksa lensa, lalu mengangkat bahu. "Paling alga," gumamnya, lebih tertarik pada sebungkus keripik kentang yang disembunyikan di tas kameranya.
+
+Pak Jumadi, sementara itu, mulai terlihat gelisah. Dia menceritakan legenda lokal tentang 'Si Biru', penunggu danau yang konon tidak suka keributan dan menyukai benda-benda yang berkilauan. "Katanya sih, kalau kita lempar koin ke danau sambil niat baik, Si Biru bakal bantu. Tapi kalau kita berisik atau buang sampah sembarangan, dia bisa marah," jelasnya pada Budi dan Citra yang setengah mendengarkan. Budi langsung menyimpulkan 'Si Biru' adalah nama kode alien penjaga portal. Citra bertanya apakah 'Si Biru' punya akun Instagram.
+
+## Eskalasi Drama dan Benda Mengkilap
+
+Sandra, yang merasa misteri danau kurang 'greget', memutuskan untuk menambahkan bumbu. Dia mengumumkan misi baru: mencari 'Kristal Biru Keberuntungan', sebuah artefak palsu yang dia beli seharga lima puluh ribu rupiah di toko suvenir terdekat, yang dia sembunyikan di suatu tempat di sekitar danau. "Siapa yang menemukannya akan mendapat kekebalan dan... mungkin voucher makan malam," umumnya lewat pengeras suara.
+
+Pencarian berlangsung kacau. Budi menggunakan topi aluminium foilnya sebagai detektor 'energi kristal'. Citra lebih fokus mencari spot foto yang bagus dengan latar belakang danau. Pak Jumadi berjalan pelan, sesekali melemparkan kerikil kecil ke air sambil bergumam pelan. Tentu saja, kristal itu tidak ditemukan. Sandra mulai frustrasi. "Bagaimana bisa hilang? Aku menyembunyikannya di bawah batu besar dekat pohon beringin itu!" gerutunya pada Udin. Udin hanya mengangkat bahu. "Mungkin diambil Si Biru, Bu. Dia kan suka yang berkilau." Sandra mendengus, menganggapnya lelucon kameramen yang kelelahan.
+
+Malamnya, saat semua orang tertidur (kecuali Budi yang sedang mencoba berkomunikasi dengan Pleiadian menggunakan senter), terdengar suara aneh dari arah danau. Seperti suara air diaduk perlahan, diikuti desahan lembut. Udin, yang kebetulan terbangun karena ingin buang air kecil, mengarahkan kameranya ke danau dalam kegelapan. Dia tidak melihat apa-apa, hanya riak air yang aneh di bawah sinar bulan.
+
+## Final yang Basah dan Tidak Terduga
+
+Hari final tiba bersamaan dengan awan gelap yang berkumpul secara mencurigakan tepat di atas Telaga Biru, mengabaikan langit cerah di sekitarnya. Sandra, mengabaikan pertanda alam yang jelas-jelas tidak bersahabat, memaksa syuting tetap berjalan. "Badai kecil ini bagus untuk dramatisasi!" serunya, sambil merapikan poninya yang mulai lepek.
+
+Tantangan terakhir adalah membangun rakit dan mendayung ke tengah danau untuk mengambil bendera kemenangan. Saat para peserta berjuang dengan bambu dan tali (Citra mencoba mengikatnya dengan pita rambut satin), badai benar-benar mengamuk. Angin bertiup kencang, hujan turun deras, dan petir menyambar-nyambar dengan intensitas yang membuat Budi yakin ini adalah serangan dari konfederasi galaksi saingan.
+
+Anehnya, peralatan elektronik mulai bertingkah liar. Mikrofon menangkap suara-suara aneh yang bukan berasal dari peserta atau kru. Kamera Udin tiba-tiba mati, lalu hidup lagi, tapi menolak merekam gambar Citra yang sedang berteriak histeris, seolah-olah kamera itu punya standar estetika sendiri. Pak Jumadi, di tengah kekacauan, mulai melakukan semacam tarian aneh sambil memegang daun talas lebar di atas kepalanya.
+
+Tepat ketika Sandra hendak memerintahkan evakuasi (karena rating tidak sebanding dengan risiko tersambar petir), badai berhenti. Secepat ia datang, secepat itu pula ia pergi, meninggalkan langit biru bersih dan keheningan yang canggung. Dan di tengah danau, terapung dengan tenang di atas selembar daun teratai raksasa, adalah 'Kristal Biru Keberuntungan' yang hilang, kini berkilauan jauh lebih terang dari sebelumnya. Di sebelahnya, tergeletak jepit rambut mutiara milik Citra yang hilang dua hari lalu.
+
+Acara berakhir dengan kemenangan yang membingungkan. Tidak ada yang bisa menjelaskan badai lokal yang aneh atau kemunculan kembali kristal dan jepit rambut itu. Sandra, tentu saja, mengklaim semuanya adalah bagian dari "kejutan produksi yang dirancang dengan brilian". Budi yakin ini adalah campur tangan alien baik hati. Citra senang jepit rambutnya kembali, meskipun sedikit basah. Pak Jumadi hanya tersenyum simpul.
+
+Di ruang editing, berminggu-minggu kemudian, Udin menemukan rekaman dari kameranya yang sempat 'mati' saat badai. Gambarnya buram dan bergoyang, tetapi selama beberapa detik, terlihat siluet samar di bawah permukaan air Telaga Biru, meletakkan kristal dan jepit rambut di atas daun teratai. Dan sebelum menghilang ke kedalaman biru, siluet itu tampak seperti... melambaikan sesuatu yang mirip tangan berselaput tipis ke arah kamera. Udin menatap layar, lalu mengangkat bahu. "Pasti efek lensa kena air," gumamnya, lalu menekan tombol hapus dan kembali fokus pada bungkus keripik kentangnya. Rating acara meroket, dan tak seorang pun, terutama para penonton, benar-benar peduli apa yang sebenarnya terjadi di telaga biru tempat rating berenang itu.
+
+---
+
+**Illustration:** "A bewildered TV reality show crew (a stressed producer, a bored cameraman, eccentric contestants including one wearing a tinfoil hat and another overly glamorous one) standing by a ridiculously blue lake. In the foreground, a ridiculously fake-looking 'crystal artifact' is floating serenely on a giant lily pad next to a lost, sparkly hair clip. The overall mood is sunny yet absurdly strange, with a subtle hint of something odd lurking beneath the blue water, perhaps a faint, webbed hand-like ripple."

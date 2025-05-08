@@ -1,0 +1,67 @@
+# Konspirasi Kompres Ketimun
+
+## Episode Perdana Kegagalan Spektakuler Barnabas
+
+Barnabas Klopstok menatap ciptaan terbarunya dengan ekspresi yang sulit didefinisikan, campuran antara harapan seorang ayah pada bayi brontosaurusnya dan kepasrahan nelayan yang jaringnya baru saja menangkap sepatu bot bekas sebelah kiri. Di hadapannya, di atas meja kerja yang lebih mirip medan perang antara komponen elektronik dan remah biskuit kelapa, teronggok sepasang sandal jepit yang dimodifikasi secara radikal. Kabel-kabel tipis berwarna pastel menjalar dari sol karetnya, terhubung ke sebuah kotak logam seukuran kotak bekal anak SD yang mengeluarkan dengungan lembut dan aroma ozon yang samar-samar mencurigakan.
+
+"Sandal Anti-Puyeng Elektromagnetik V.3.7b," gumam Barnabas pada seekor cicak yang kebetulan sedang melintas di dinding, tampaknya sama sekali tidak terkesan. "Kali ini pasti berhasil. Teorinya sempurna: getaran frekuensi rendah disalurkan melalui titik akupresur telapak kaki untuk menetralisir gelombang nyeri di korteks serebral."
+
+Tentu saja, 'teori sempurna' versi Barnabas seringkali memiliki hubungan yang agak renggang dengan hukum fisika yang dianut oleh alam semesta pada umumnya. Versi 3.7a sebelumnya, misalnya, secara tak terduga malah membuat penggunanya memiliki keinginan kuat untuk berbicara hanya dalam format pantun selama dua belas jam. Versi 3.6 malah menyebabkan gangguan ringan pada siaran ramalan cuaca lokal setiap kali sandal itu diaktifkan di dekat antena televisi.
+
+Di dunia tanpa aspirin, atau obat penghilang rasa sakit generik serupa yang membosankan dan efektif itu, umat manusia terpaksa menjadi jauh lebih kreatif—dan jauh lebih putus asa—dalam menghadapi sakit kepala, nyeri otot, demam ringan, dan segala ketidaknyamanan fisik minor yang mengganggu eksistensi sehari-hari. Kota Riang Gembira Walau Sedikit Pening, tempat Barnabas tinggal, adalah mikrokosmos dari adaptasi absurd ini. Setiap sudut jalan dihiasi oleh "Pos Pijat Refleksi Keliling Ekspres" yang menggunakan alat-alat dari bambu yang bentuknya meragukan. Iklan layanan masyarakat secara rutin mengingatkan warga tentang teknik pernapasan segitiga sama kaki yang benar untuk meredakan migrain. Dan tentu saja, ada dengungan konstan berfrekuensi rendah yang dipancarkan dari menara-menara tersembunyi di seluruh kota, sebuah inisiatif pemerintah yang dikenal sebagai "Program Harmonisasi Saraf Urban" – yang menurut sebagian besar penduduk lebih berfungsi sebagai pengingat konstan bahwa mereka mungkin sedang sedikit pusing.
+
+Barnabas menghela napas, menyeka keringat di dahinya dengan punggung tangan yang ternoda oli. Kegagalan adalah teman akrabnya, seperti tetangga sebelah yang suka meminjam gula tapi tidak pernah mengembalikan. Namun, hari ini berbeda. Hari ini ia merasa ada secercah harapan. Ia meraih sebuah kunci Inggris aneh, warisan dari Pamannya Tejo, seorang tukang ledeng legendaris yang berspesialisasi dalam pipa-pipa yang memiliki opini kuat tentang tekanan air. Kunci Inggris itu bentuknya tidak lazim, gagangnya melengkung seperti tanda tanya yang menyerah, dan kepalanya memiliki gerigi ekstra yang tampak tidak perlu. Barnabas sering menggunakannya bukan karena fungsinya, tapi lebih karena memegangnya terasa menenangkan, seperti memegang jimat keberuntungan yang agak berat dan berkarat. Ia menggunakannya untuk mengencangkan baut terakhir pada kotak kontrol sandal itu.
+
+"Baiklah, Cicak," katanya pada teman reptilnya. "Saksikanlah momen pencerahan umat manusia."
+
+Ia menyelipkan kakinya ke dalam sandal dan menekan tombol merah besar bertuliskan "AKTIVASI?". Dengungan dari kotak kontrol meningkat sedikit, lampu indikator berkedip hijau... lalu berubah menjadi ungu... lalu oranye... lalu kembali hijau dengan ragu-ragu. Sandal mulai bergetar lembut. Terlalu lembut. Barnabas mengerutkan kening. Getarannya lebih mirip dengkuran kucing kekenyangan daripada terapi elektromagnetik revolusioner. Ia membungkuk, memeriksa kabel. Semua tampak terpasang. Mungkin frekuensinya terlalu rendah? Ia meraih kunci Inggris Paman Tejo lagi, bermaksud menyetel sesuatu—apa saja—di dalam kotak kontrol.
+
+## Birokrasi Irisan Mentimun dan Kaos Kaki Lembab
+
+Sementara Barnabas berjibaku dengan sandal getarnya, di gedung pemerintahan yang megah namun membosankan—didesain dengan estetika "semua sudut 90 derajat dan warna krem"—Agnesia Pumble memimpin rapat Komite Nasional Pengelolaan Pusing Tujuh Keliling (KNKPTK). Agnesia adalah seorang wanita paruh baya dengan tatanan rambut helm yang kokoh dan kecintaan fanatik pada formulir rangkap tiga. Baginya, masalah paling mendesak di dunia bukanlah kelaparan atau perang, melainkan ketidakseragaman dalam penerapan irisan mentimun dingin di dahi penderita demam.
+
+"Saya ulangi, Bapak-bapak, Ibu-ibu," kata Agnesia dengan nada datar yang bisa membekukan lahar panas. "Standar Operasional Prosedur nomor 47B/Lampiran III/Revisi 2 jelas menyatakan: ketebalan irisan mentimun tidak boleh kurang dari 3 milimeter dan tidak boleh lebih dari 3.5 milimeter. Dan harus dari mentimun jenis Kyuri Jepang, bukan Acar lokal. Ini menyangkut efikasi pendinginan optimal!"
+
+Seorang anggota komite yang tampak lelah, Pak Dibyo dari Departemen Statistik Ketidaknyamanan, memberanikan diri mengangkat tangan. "Tapi, Bu Agnesia, laporan dari lapangan menunjukkan adanya peningkatan signifikan... eh... 'pasar gelap' kompres alternatif. Terutama... ehm... kompres kaos kaki lembab."
+
+Wajah Agnesia mengeras. "Kaos kaki lembab? Barbar! Tidak higienis! Tidak terstandardisasi! Apakah kaos kakinya dari katun? Wol? Campuran sintetis? Tingkat kelembabannya berapa persen? Ini mimpi buruk birokrasi!"
+
+Kompres kaos kaki lembab adalah salah satu solusi akar rumput paling populer—dan paling dibenci oleh KNKPTK—untuk demam. Asal-usulnya hilang ditelan waktu, meskipun legenda urban paling populer mengaitkannya dengan seorang pujangga abad ke-19 yang terkenal linglung. Konon, sang pujangga sedang demam tinggi ketika asistennya yang kikuk secara tidak sengaja menjatuhkan sekeranjang cucian basah tepat di kepalanya. Ajaibnya (atau mungkin karena kebetulan semata), demam sang pujangga turun drastis keesokan harinya. Kisah ini, yang awalnya dimaksudkan sebagai anekdot lucu tentang kecerobohan, entah bagaimana bertransformasi menjadi resep medis alternatif selama beberapa generasi.
+
+"Kita harus menindak tegas praktik ini!" seru Agnesia, memukul meja dengan telapak tangannya (tepat pada sudut 90 derajat). "Saya akan membentuk sub-komite baru untuk merumuskan peraturan tentang penggunaan tekstil non-standar dalam aplikasi terapeutik informal. Kita butuh formulir baru!"
+
+Rapat berlanjut dengan pembahasan alot mengenai sudut ideal menempelkan plester demam bergambar karakter kartun populer dan apakah suara gemericik air mancur mini benar-benar dapat mengurangi tinnitus akibat stres pekerjaan kantor. Tak seorang pun di ruangan itu yang menyadari bahwa solusi—atau setidaknya, distraksi besar—untuk masalah pusing dan nyeri sedang tidak sengaja diracik di sebuah apartemen sempit di seberang kota.
+
+## Frekuensi Polka Tak Terduga
+
+Kembali di bengkel Barnabas. Frustrasi karena sandal getarnya yang loyo, ia mengayunkan kunci Inggris Paman Tejo dengan kesal. Benda itu terlepas dari genggamannya, memantul sekali di lantai beton, dan mendarat dengan bunyi 'klang!' yang memuaskan tepat di atas sebuah panel logam kusam di dinding dekat lantai. Panel itu sedikit penyok.
+
+Awalnya, tidak terjadi apa-apa. Barnabas baru saja akan memungut kunci Inggrisnya ketika dengungan 'Program Harmonisasi Saraf Urban' yang biasa terdengar di latar belakang tiba-tiba berubah nada. Sedikit lebih tinggi, sedikit lebih... berirama?
+
+"Aneh," gumam Barnabas. Ia mengangkat bahu. Mungkin hanya perawatan rutin menara.
+
+Namun, di luar jendela apartemennya, sesuatu yang jauh lebih aneh mulai terjadi. Di jalanan Kota Riang Gembira Walau Sedikit Pening, orang-orang yang kebetulan memakai pakaian berbahan nilon atau poliester tiba-tiba merasakan dorongan yang tak tertahankan. Kaki mereka mulai mengetuk-ngetuk aspal, tangan mereka terangkat, dan tanpa peringatan, mereka mulai menari polka dengan antusiasme yang membingungkan. Sopir angkot berbaju kemeja sintetis menghentikan kendaraannya di tengah jalan untuk melakukan putaran ceria. Ibu-ibu yang baru pulang dari pasar dengan daster berbahan rayon mendadak membentuk formasi dansa spontan di trotoar. Bahkan patung perunggu Jenderal Sudirman yang kebetulan dilapisi lapisan anti-karat berbahan dasar polimer tampak sedikit bergoyang di alasnya.
+
+Kekacauan merebak dengan tempo cepat dan ceria. Klakson mobil bersahutan, bukan karena marah, tapi karena pengemudinya terlalu sibuk melompat-lompat di kursi mereka. Penjual es goyobod langganan Barnabas, Pakde Slamet, yang selalu memakai kaus katun lusuh, hanya bisa melongo menyaksikan pelanggannya tiba-tiba menari sambil memegang gelas esnya. Dagangannya, "Es Goyobod Rasa Ambyar," mendadak laku keras—bukan untuk mengobati sakit hati, tapi untuk mendinginkan para penari polka dadakan yang kepanasan.
+
+Di gedung pemerintahan, rapat KNKPTK terhenti ketika Pak Dibyo, yang mengenakan dasi poliester mengkilap, tiba-tiba melompat dari kursinya dan mulai melakukan gerakan hop-skip-jump ala Eropa Timur di sekitar meja rapat. Agnesia Pumble membelalak. Ini jelas tidak ada dalam SOP manapun.
+
+"Pak Dibyo! Kendalikan diri Anda! Ini pelanggaran serius terhadap kode etik rapat!" serunya, meskipun suaranya sedikit bergetar—rok span katunnya membuatnya kebal terhadap efek polka, tapi pemandangan itu tetap saja mengganggu keteraturan yang ia junjung tinggi.
+
+## Sang Penemu Tak Sengaja dan Kunci Rahasia Jamu
+
+Barnabas Klopstok, yang sama sekali tidak menyadari perannya dalam wabah polka massal ini (karena ia sendiri hanya memakai celana pendek katun dan kaus oblong bekas), akhirnya berhasil membuat sandal getarnya berfungsi. Bukan untuk menyembuhkan pusing, tentu saja. Sandal itu sekarang mengeluarkan suara mirip peluit kapal feri setiap tiga detik dan memijat telapak kaki dengan kekuatan yang cukup untuk melonggarkan baut roda truk. Satu kegagalan lagi.
+
+Namun, ketika ia melihat ke luar jendela dan menyaksikan simfoni polka yang absurd di bawah, sebuah ide cemerlang (menurut standarnya) mulai terbentuk. Ia melihat panel logam yang penyok di dinding, lalu ke kunci Inggris Paman Tejo di tangannya. Sebuah koneksi—kemungkinan besar salah, tapi tetap sebuah koneksi—terbentuk di benaknya.
+
+Berita tentang "Frekuensi Polka Pembebas Stres" menyebar cepat. Agnesia Pumble, setelah kepanikan awalnya reda, dengan cepat melihat peluang birokrasi. Ia mendeklarasikan fenomena tersebut sebagai "Program Latihan Kardiovaskular Spontan Terstimulasi Audio" dan mulai menyusun panduan keselamatan (wajib mengenakan sepatu bersol karet, menjaga jarak aman antar penari, formulir izin menari di tempat umum). Barnabas, yang secara anonim mengklaim (melalui surat kaleng yang ditulis dengan buruk) bahwa ia 'secara tidak sengaja menemukan frekuensi tersebut saat bereksperimen dengan alat pijat kaki', mendadak dipuja sebagai pahlawan kesehatan masyarakat yang misterius. Ia bahkan berhasil menjual paten untuk 'Alat Pemicu Tarian Kolektif Berbasis Kunci Inggris' kepada sebuah perusahaan mainan.
+
+Kota Riang Gembira Walau Sedikit Pening tidak pernah benar-benar sembuh dari masalah pusingnya. Sakit kepala masih datang dan pergi. Tapi sekarang, setidaknya, mereka punya cara baru yang aneh untuk melupakannya sejenak, asalkan mereka memakai baju yang salah. Pasar gelap kaos kaki lembab? Sekarang mereka juga menjual 'Kaos Kaki Anti-Polka' berbahan katun murni dengan harga selangit.
+
+Barnabas Klopstok tidak pernah menjadi penemu hebat yang ia impikan. Sandal anti-puyengnya berakhir di museum kegagalan teknologi lokal. Namun, ia cukup puas dengan ketenaran barunya yang aneh. Ia sering memandangi kunci Inggris Paman Tejo, bertanya-tanya keajaiban apa lagi yang tersembunyi di dalamnya.
+
+Ia tidak pernah tahu bahwa gerigi ekstra yang tampak tidak perlu di kepala kunci Inggris itu sebenarnya adalah kunci miniatur. Kunci yang pas dengan kompartemen rahasia di bagian bawah kotak peralatan tua Paman Tejo. Di dalam kompartemen itu, bukan cetak biru pipa revolusioner atau peta harta karun ledeng, melainkan berbotol-botol jamu Tolak Angin buatan sendiri dengan resep rahasia keluarga yang luar biasa mujarab. Alasan sebenarnya mengapa Paman Tejo tidak pernah terlihat pusing atau mengeluh sakit sedikit pun sepanjang hidupnya. Sebuah solusi sederhana yang tersembunyi di depan mata, terkunci oleh alat yang menyebabkan kekacauan polka nasional. Tapi Barnabas terlalu sibuk mencoba mematenkan celana yang bisa berganti warna sesuai irama musik. Beberapa misteri memang lebih baik dibiarkan tidak terpecahkan, terutama jika solusi sebenarnya terlalu membosankan.
+
+---
+
+**Illustration:** "An absurd, chaotic street scene in a slightly stylized Indonesian city. People in various brightly colored synthetic clothes (nylon shirts, polyester dresses) are uncontrollably dancing the polka with confused but enthusiastic expressions. A street food vendor (Pakde Slamet) wearing plain cotton looks on bewildered as his customers dance while trying to drink his colorful ice dessert. In the background, a slightly bewildered man (Barnabas) wearing simple clothes looks out from an apartment window, holding a strangely shaped wrench (spanner). A stern-looking woman in a beige suit (Agnesia) is trying to direct the dancing chaos using official-looking forms."

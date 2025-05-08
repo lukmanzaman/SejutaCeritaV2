@@ -1,0 +1,51 @@
+# Gelombang Mati Rasa Kota Getas
+
+## Kota yang Agak Lain
+
+Kota Getas bukanlah tempat yang akan Anda temukan di brosur pariwisata yang mengilap, kecuali jika brosur tersebut secara spesifik menargetkan demografi orang-orang yang tertarik pada keanehan arsitektur tahun 70-an yang gagal, tingkat kelembapan yang secara konsisten menentang hukum fisika, dan, tentu saja, populasi mayat hidupnya yang terkenal jinak. Ya, Anda tidak salah baca. Zombi. Tapi bukan jenis zombi Hollywood yang berlari cepat dan punya dendam kesumat terhadap pintu kayu. Zombi Kota Getas, yang secara lokal dikenal sebagai "Warga Plus", bergerak dengan kecepatan dan antusiasme rata-rata orang yang mencoba merakit perabotan IKEA tanpa instruksi. Mereka cenderung berkumpul di alun-alun, kadang-kadang menatap kosong pada air mancur yang sudah dua dekade tidak berfungsi, seolah merenungkan makna keberadaan pasca-kematian atau sekadar menunggu diskon terbaru di toko kelontong terdekat.
+
+Entah bagaimana, melalui serangkaian keputusan komite kota yang melibatkan terlalu banyak kopi basi dan kurang tidur, kondisi unik ini tidak dilihat sebagai bencana kesehatan masyarakat, melainkan sebagai... peluang ekonomi. Lahirlah cabang olahraga ekstrem paling tidak masuk akal di abad ini: Selancar Kerumunan Zombi.
+
+## Perkenalan dengan Sang Akuntan Gelombang
+
+Bambang "Bam" Sujarwo sama sekali tidak terlihat seperti atlet olahraga ekstrem. Dengan kacamata berbingkai tebal yang selalu sedikit miring, postur tubuh yang terbentuk dari bertahun-tahun membungkuk di atas spreadsheet Excel, dan kecintaan mendalam pada ketertiban serta formulir pajak yang diisi dengan benar, Bam adalah antitesis dari adrenalin. Namun, di dunia Selancar Kerumunan Zombi Kota Getas, Bam adalah legenda yang sedang naik daun.
+
+Olahraga ini, dalam kesederhanaannya yang membingungkan, melibatkan atlet yang meluncur di atas papan selancar yang dimodifikasi (lebih mirip nampan makan siang raksasa berbahan titanium ringan) di atas kerumunan Warga Plus yang sengaja dikumpulkan di arena khusus yang disebut "Palung Pasrah". Tujuannya adalah mencapai ujung lain palung secepat mungkin tanpa: a) jatuh ke dalam kerumunan yang baunya seperti kaus kaki basah dan penyesalan, b) digigit (meskipun gigitan Warga Plus lebih mirip dicubit oleh nenek ompong daripada serangan fatal), atau c) kehilangan martabat sepenuhnya di depan kamera televisi lokal.
+
+Bam mendekati olahraga ini seperti dia mendekati audit akhir tahun: dengan perencanaan cermat, analisis risiko yang mendalam, dan keyakinan mutlak pada kekuatan perhitungan sudut dan momentum. Sementara atlet lain mengandalkan keberanian buta dan teriakan perang yang memekakkan telinga, Bam membawa catatan kecil berisi diagram vektor dan analisis kepadatan kerumunan.
+
+## Persaingan, Sponsor, dan Ilmuwan yang Menyesal
+
+Tentu saja, tidak ada olahraga tanpa rivalitas. Musuh bebuyutan Bam adalah Leticia "Leti" Megawati, seorang atlet yang tampaknya lebih tertarik pada jumlah pengikut Instagram-nya daripada teknik selancar yang sebenarnya. Leti selalu berbalut pakaian olahraga berwarna neon menyilaukan yang disponsori oleh segala hal mulai dari minuman energi "Mati Rasa" (slogan: "Rasakan Bedanya, atau Tidak Sama Sekali!") hingga salep anti-gigitan "Kulit Badak" (yang ironisnya membuat kulit terasa seperti amplas). Gayanya adalah kebalikan dari Bam: impulsif, mencolok, dan sering kali melibatkan pose dramatis di tengah luncuran yang hampir selalu berakhir dengan dia nyaris terjatuh.
+
+Di sela-sela hiruk pikuk ini adalah Dr. Ibrahim Al-Ghiffari, ilmuwan lokal yang secara tidak sengaja bertanggung jawab atas kondisi Warga Plus setelah eksperimen pupuk kompos supernya berjalan... yah, sedikit di luar rencana. Dr. Ibrahim menghabiskan sebagian besar waktunya menulis surat keluhan yang sopan namun tegas kepada dewan kota dan mencoba menjelaskan kepada wartawan bahwa subjek penelitian pasca-kehidupannya lebih suka ketenangan dan mungkin musik klasik lembut, bukan menjadi matras hidup untuk tontonan publik. Sesekali, dalam wawancara yang jarang terjadi, dia bergumam tentang kepekaan aneh Warga Plus terhadap frekuensi suara tinggi tertentu, sebuah detail yang umumnya diabaikan karena dianggap kurang menarik dibandingkan kemungkinan seseorang tersandung dan wajahnya mendarat di ketiak zombi. Detail ini, seperti banyak hal penting dalam hidup, tenggelam dalam kebisingan latar belakang.
+
+Sementara itu, Pak Lurah Eko menggosok-gosok tangannya dengan gembira. Pendapatan Asli Daerah (PAD) dari tiket penonton, hak siar TV kabel lokal, dan penjualan merchandise (gantungan kunci berbentuk zombi mini yang bisa bergoyang sangat populer) telah melampaui semua ekspektasi. Birokrasi pun tak mau kalah; kini ada formulir Pendaftaran Atlet Selancar Zombi (Form Z-01), Izin Keramaian Mayat Hidup (IKMH-4B), dan bahkan wacana pembentukan PSSI cabang Zombie (Persatuan Selancar Seluruh Indonesia cabang Zombie).
+
+## Kejuaraan Tahunan dan Kekacauan Frekuensi Tinggi
+
+Hari Kejuaraan Tahunan Selancar Kerumunan Zombi Kota Getas tiba dengan kemeriahan yang hanya bisa disaingi oleh diskon tengah malam di pusat perbelanjaan. Udara dipenuhi aroma popcorn, keringat gugup, dan bau khas Warga Plus yang samar namun persisten. Komentator olahraga legendaris, Dadang Maung, siap di posnya, melontarkan komentar seperti, "Dan Leti memulai dengan gaya! Lihat putaran itu! Sedikit goyah di sana, nyaris mengenai tonjolan perut Warga Plus nomor 73! Tapi dia berhasil mempertahankannya! Sungguh semangat!"
+
+Leti meluncur lebih dulu, papan selancarnya berkilauan di bawah lampu sorot, meninggalkan jejak glitter yang mungkin atau mungkin tidak aman bagi lingkungan. Dia melakukan beberapa manuver pamer yang tidak perlu, hampir kehilangan keseimbangan dua kali, tetapi berhasil mencapai garis finis dengan catatan waktu yang mengesankan, disambut sorak-sorai penonton dan kilatan kamera ponsel.
+
+Kemudian giliran Bam. Dia melangkah ke tepi Palung Pasrah, menyesuaikan kacamatanya, dan melirik catatan kecilnya untuk terakhir kali. Dia mengambil napas dalam-dalam, membayangkan dirinya sedang menyeimbangkan neraca keuangan yang rumit, dan meluncur. Gerakannya halus, terukur, nyaris tanpa suara. Dia tidak melawan kerumunan; dia membaca alirannya, memanfaatkan celah-celah kecil di antara bahu-bahu yang terkulai dan kepala-kepala yang mengangguk pelan.
+
+Saat itulah bencana – atau lebih tepatnya, keanehan sonik – terjadi. Tim promosi minuman "Mati Rasa", dalam upaya brilian mereka untuk membangkitkan semangat penonton, memutuskan untuk memutar jingle promosi baru mereka melalui sistem pengeras suara arena dengan volume maksimal. Jingle itu, sebuah karya musik elektronik yang memekakkan telinga dan sarat dengan suara synthesizer frekuensi tinggi yang menusuk, memiliki efek yang tidak terduga pada Warga Plus.
+
+Mereka tidak menjadi beringas. Mereka tidak menyerang. Sebaliknya, mereka mulai... bergetar. Sedikit. Dan kemudian mereka semua, serempak, mulai memiringkan kepala mereka ke kiri dengan sudut tepat 33 derajat, menciptakan pola permukaan yang sama sekali baru dan tidak dapat diprediksi di bawah papan selancar Bam. Kerumunan yang tadinya seperti bubur gandum yang lamban kini beriak seperti permukaan air yang diganggu oleh bass yang terlalu keras.
+
+Leti, yang menonton dari samping, tertawa terbahak-bahak. Penonton menahan napas. Dadang Maung tergagap, "Apa... apa yang terjadi di sana, pemirsa? Tampaknya para Warga Plus sedang... melakukan semacam tarian kepala yang tersinkronisasi? Sungguh fenomena yang membingungkan!"
+
+Namun, di tengah kekacauan sonik itu, otak akuntan Bam bekerja. Dia melihat pola baru itu, ketidakteraturan yang tiba-tiba muncul. Dia teringat gumaman Dr. Ibrahim tentang frekuensi suara. Ini bukan lagi tentang meluncur lurus; ini tentang navigasi mikro, tentang mengantisipasi getaran berikutnya, tentang menemukan jalur melalui medan yang terus berubah. Dia sedikit menekuk lututnya, menggeser berat badannya dengan presisi sepersekian milimeter, menggunakan tepi papannya untuk mengarahkan dirinya melalui labirin kepala miring yang bergetar.
+
+## Kemenangan yang Tenang dan Kesimpulan yang Absurd
+
+Bam melintasi garis finis. Tidak ada sorak-sorai kemenangan yang meledak-ledak darinya, hanya helaan napas lega yang nyaris tak terdengar dan gerakan cepat untuk meluruskan kembali kacamatanya. Catatan waktunya, secara ajaib, mengalahkan Leti dengan selisih 0,7 detik.
+
+Pak Lurah bersorak, meskipun dia tidak yakin mengapa para zombi tiba-tiba melakukan gerakan kepala aneh itu. Leti menggerutu tentang sabotase sonik. Dr. Ibrahim menghela napas panjang dan membuat catatan di buku notesnya tentang "potensi aplikasi musik tekno dalam manajemen kerumunan pasca-kehidupan". Dadang Maung mengakhiri siarannya dengan, "Dan itulah dia, pemirsa! Bambang Sujarwo, sang akuntan yang tenang, sekali lagi membuktikan bahwa dalam olahraga Selancar Kerumunan Zombi, otak mengalahkan otot... dan rupanya juga mengalahkan jingle promosi yang buruk! Sampai jumpa tahun depan di Kota Getas, di mana hal yang tidak mungkin hanyalah masalah waktu... dan mungkin formulir yang tepat!"
+
+Olahraga itu terus berlanjut, kini dengan tambahan aturan baru tentang tingkat desibel maksimum dan frekuensi yang diizinkan selama kompetisi. Bam tetap menjadi juara bertahan, mendekati setiap perlombaan dengan ketenangan seorang auditor yang menghadapi tumpukan kuitansi. Dan Warga Plus? Mereka terus berkumpul, menatap kosong, sesekali bergetar jika ada suara yang terlalu melengking, menjadi latar belakang yang sempurna untuk absurditas manusia yang tak ada habisnya. Bahaya sesungguhnya, seperti yang disadari Bam dalam diam, bukanlah gigitan zombi, melainkan kemungkinan tak terbatas dari hal-hal tak terduga yang muncul dari kombinasi antara keputusasaan ekonomi, sains yang sedikit ceroboh, dan selera musik yang buruk.
+
+---
+
+**Illustration:** "A nerdy accountant wearing thick glasses and a helmet, meticulously surfing on a giant metal tray over a densely packed crowd of bored-looking, slow-moving Indonesian zombies in an arena. Some zombies are randomly tilting their heads at a weird angle due to a nearby giant speaker blasting awful techno music. In the background, a flamboyant rival athlete in neon clothes is pouting, and a worried scientist is taking notes."

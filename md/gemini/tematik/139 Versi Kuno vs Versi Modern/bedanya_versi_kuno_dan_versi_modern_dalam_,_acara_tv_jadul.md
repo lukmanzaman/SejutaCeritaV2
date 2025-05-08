@@ -1,0 +1,46 @@
+# Televisi Menggugat Waktu
+
+## Birokrasi Temporal dan Gunting Kebajikan
+
+Di lantai tujuh Gedung Pelayanan Publik Sektor Cawang-Cawang, sebuah divisi pemerintah yang keberadaannya seringkali lebih merupakan bahan gosip daripada fakta keras, beroperasi Lembaga Sensor Retrospektif dan Proyektif (LSRP). Tujuan resminya? Sungguh mulia: memastikan bahwa tayangan televisi dari masa lalu tidak melukai perasaan generasi masa kini yang entah bagaimana lebih rapuh, sekaligus menjaga agar tayangan masa kini tidak terlalu liar dan melupakan “akar budaya” yang definisinya berubah setiap kali rapat direksi.
+
+Di jantung operasi ini, duduklah Pak Bambang Sutisna. Pria paruh baya ini telah mengabdikan tiga dekade hidupnya untuk LSRP, memulai karirnya ketika sensor masih melibatkan gunting sungguhan dan rol film yang berbau cuka. Pak Bambang adalah penganut setia metode lama. Baginya, menekan tombol ‘delete’ pada file digital terasa kurang memuaskan dibandingkan sensasi memotong adegan tak senonoh (seperti dua orang berpegangan tangan lebih dari tiga detik) dari pita seluloid dengan gunting baja warisan kakeknya. Kantornya adalah museum pribadi kekacauan analog: tumpukan kaset Betamax menjulang seperti candi yang terlupakan, rol film berserakan bagai ular logam yang kelelahan, dan beberapa hardisk eksternal berlabel samar seperti "Konten Berpotensi Meresahkan Era Milenial Awal - Buka Setelah Konsultasi Psikiater".
+
+Suatu Senin pagi yang mendung, sama seperti Senin-Senin lainnya kecuali kali ini awannya berbentuk seperti tapir yang sedang merenung, Pak Bambang menerima tugas baru dari atasannya, Ibu Direktur Laksmi Wulandari. Ibu Laksmi adalah wanita yang berkomunikasi hampir seluruhnya melalui metafora kuliner yang meragukan.
+
+"Bambang," ujar Ibu Laksmi, suaranya terdengar seperti seseorang mencoba menelan onde-onde utuh, "Ada dua hidangan di meja kita hari ini. Yang satu, sup kaldu jadul dari tahun '78, 'Cerdas Cermat Antar Kampung'. Rasanya mungkin hambar untuk lidah modern, perlu kita beri sedikit micin kekinian tanpa membuatnya jadi junk food. Yang kedua, ini hidangan fusion baru, 'Influencer Mengguncang Dunia'. Terlalu banyak busa dan saus artifisial, Bambang. Kita perlu memastikan masih ada rasa 'nusantara'-nya, mungkin sedikit terasi tersembunyi di balik kilau filter Instagram itu."
+
+Pak Bambang mengangguk pelan, otaknya berusaha mencerna analogi tersebut sambil membayangkan terasi di dalam smoothie kale. Tugasnya jelas: tonton episode pilot "Cerdas Cermat Antar Kampung" dan sensor bagian yang "tidak sesuai zaman" (misalnya, hadiah utama berupa satu karung beras dan seekor kambing), lalu tonton episode terbaru "Influencer Mengguncang Dunia" dan cari elemen "kearifan lokal" (yang kemungkinan besar tidak ada).
+
+## Pergulatan Antara Kambing dan Konten
+
+Menjalankan dua tugas kontradiktif ini membuat kepala Pak Bambang terasa seperti diaduk mixer adonan kue. Saat menonton "Cerdas Cermat Antar Kampung", ia mendapati dirinya berdebat dengan rekaman video. "Tertawa terbahak-bahak karena jawaban salah? Itu bullying verbal!" gumamnya, sambil mengacungkan gunting ke arah layar monitor tabung tua yang berdengung. Ia juga menandai adegan ketika pembawa acara memegang pundak kontestan wanita sebagai "potensi pelecehan visual mikro-agresi". Hadiah kambing? Jelas tidak bisa diterima di era hak-hak hewan. Bagaimana jika kambing itu stres karena sorotan lampu studio?
+
+Kemudian, ia beralih ke "Influencer Mengguncang Dunia". Sebuah reality show di mana sekelompok anak muda dengan jumlah pengikut lebih banyak dari populasi Selandia Baru dikirim ke desa terpencil untuk "merasakan kehidupan nyata". Pak Bambang menonton dengan kening berkerut saat seorang influencer menangis histeris karena tidak ada sinyal 5G untuk mengunggah foto selfie-nya dengan kerbau. "Mana kearifan lokalnya?" keluh Pak Bambang. "Apakah mengeluh tentang Wi-Fi sekarang dianggap sebagai bagian dari budaya adiluhung?" Satu-satunya momen yang mendekati "akar budaya" adalah ketika salah satu influencer, kehabisan ide konten, mencoba melakukan ritual pemanggilan sinyal dengan menata sesajen berupa power bank, tiga jenis kabel USB, dan sebungkus kuaci di bawah pohon beringin. Upayanya gagal total, tentu saja, tapi setidaknya ada unsur ritualnya, pikir Pak Bambang getir.
+
+Konflik batin Pak Bambang memuncak saat rapat evaluasi mingguan. Tim LSRP, yang terdiri dari individu-individu dengan tingkat kebingungan setara, berdebat sengit.  
+"Gaya rambut kribo di 'Cerdas Cermat' itu apropriasi budaya atau ekspresi kebebasan era disko?" tanya seorang staf junior yang baru lulus jurusan Studi Meme Komparatif.  
+"Dan apakah filter 'kulit porselen' yang dipakai influencer itu melanggengkan standar kecantikan yang tidak realistis atau sekadar seni digital?" timpal yang lain.  
+Ibu Laksmi mencoba menengahi, "Anggap saja seperti memilih sambal, rekan-rekan. Ada sambal terasi klasik, ada sambal matah modern. Keduanya pedas, tapi cara pedasnya berbeda. Tugas kita adalah memastikan kepedasannya pas, tidak membuat sakit perut massal!" Metaforanya kali ini sama sekali tidak membantu.
+
+## Memo dari Masa Lalu dan Kebenaran yang Absurd
+
+Di tengah kekacauan mental dan tumpukan formulir evaluasi rangkap tujuh, mata Pak Bambang secara tidak sengaja tertumbuk pada sebuah map kusam berwarna krem yang terselip di antara kaset-kaset U-matic. Map itu berlabel "PROYEK KRONOS - SANGAT RAHASIA - JANGAN DIBACA KECUALI ANDA BOSAN LUAR BIASA". Tentu saja, Pak Bambang sedang bosan luar biasa.
+
+Dengan tangan gemetar karena campuran kafein dan kebingungan eksistensial ringan, ia membuka map itu. Isinya bukan laporan sensor, melainkan serangkaian memo dari departemen yang bahkan lebih absurd dari LSRP: Departemen Studi Ketidakpastian Kronologis (DSKK). Memo tertanggal tahun 1975 itu menjelaskan tujuan sebenarnya dari LSRP. Ternyata, lembaga ini didirikan bukan untuk menjaga moral bangsa, melainkan sebagai eksperimen sosial jangka panjang DSKK untuk mengukur "Indeks Kebingungan Temporal Masyarakat". Tujuannya adalah melihat seberapa besar kekacauan mental yang bisa ditimbulkan dengan menerapkan standar nilai yang saling bertentangan dari era yang berbeda pada populasi yang sama. Memo itu bahkan menyertakan grafik proyeksi tingkat stres kolektif yang diharapkan meningkat 0.5% per dekade.
+
+Kepala Pak Bambang berdenging. Jadi, pekerjaannya selama 30 tahun memotong adegan jabat tangan dan mengkhawatirkan perasaan kambing hanyalah bagian dari eksperimen gila untuk membuat orang bingung? Dunia terasa jungkir balik. Informasi baru ini seperti kaleidoskop yang diputar paksa; semua potongan gambar pekerjaannya yang dulu tampak penting kini membentuk pola baru yang menggelikan dan sedikit menyedihkan.
+
+Lebih jauh lagi, lampiran memo mengungkap fakta yang lebih aneh. Episode "Cerdas Cermat Antar Kampung" yang sedang ia evaluasi ternyata diam-diam didanai oleh sebuah perusahaan rintisan teknologi tahun 2010-an yang mencoba menyisipkan iklan subliminal tentang cloud computing melalui pertanyaan kuis tentang pola awan – sebuah upaya yang gagal total karena penonton tahun '78 hanya menganggapnya pertanyaan meteorologi biasa. Sebaliknya, naskah "Influencer Mengguncang Dunia" yang super modern itu, ironisnya, ditulis berdasarkan ramalan mingguan seorang ahli nujum terkenal yang menentukan tantangan dan eliminasi berdasarkan perhitungan weton para kontestan.
+
+## Pemberontakan Kecil Seorang Sensor
+
+Malam itu, Pak Bambang tidak langsung pulang. Diterangi cahaya monitor tabung yang memancarkan gambar statis, ia merenung. Kebenaran tentang LSRP tidak membuatnya marah, hanya... lelah dan geli. Ia mengambil kaset Betamax "Cerdas Cermat Antar Kampung" dan label resminya. Lalu, dari laci paling bawah mejanya, ia mengeluarkan harta karun pribadi: sebuah kaset VHS berisi rekaman audisinya untuk kontes menyanyi di TV swasta tahun 2004. Ia menyanyikan lagu "Bento" milik Iwan Fals dengan penuh semangat, meskipun sedikit fals.
+
+Dengan senyum tipis yang jarang terlihat, Pak Bambang menukar label kaset tersebut. Kaset audisinya kini berlabel "Cerdas Cermat Antar Kampung Eps. 1 - Materi Arsip Nasional". Ia memasukkannya ke dalam amplop internal menuju Divisi Arsip. Di formulir pengiriman, di kolom catatan, ia menulis: "Bukti Kebingungan Kronologis Tingkat Tinggi. Mohon dianalisis dengan hati-hati, mungkin mengandung nada sumbang."
+
+Ia mematikan monitor tabung, meninggalkan gunting warisannya di meja, dan berjalan keluar dari Gedung Pelayanan Publik Sektor Cawang-Cawang. Sambil berjalan menuju halte bus, ia mulai bersenandung pelan. Bukan lagu "Bento", melainkan jingle ceria dari "Cerdas Cermat Antar Kampung". Ia mungkin masih bingung, tapi setidaknya malam ini, kebingungannya terasa sedikit lebih merdu.
+
+---
+
+**Illustration:** "A middle-aged Indonesian man, Pak Bambang, sitting in a cluttered, absurdly bureaucratic office filled with stacks of Betamax tapes, film reels, and dusty computers. He's holding giant scissors menacingly towards an old cathode-ray tube TV showing a blurry black-and-white quiz show, while simultaneously looking confused at a sleek tablet displaying a crying influencer next to a water buffalo. The office has a sign that reads 'Lembaga Sensor Retrospektif & Proyektif - Menjaga Masa Lalu dari Masa Depan, dan Sebaliknya'. The lighting is dim and slightly surreal."

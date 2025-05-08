@@ -1,0 +1,89 @@
+# Aroma Sabun Cuci dan Kepunahan Yang Tertunda
+
+## Lorong-Lorong Keputusasaan Birokratis dan Wangi Tak Terduga
+
+Kementerian Pelestarian Flora Fauna Aneh dan Jarang Mekar (KPFF AJM) bukanlah tempat yang dirancang untuk efisiensi, apalagi kegembiraan. Lorong-lorongnya, dilapisi linoleum warna krem kusam yang entah bagaimana selalu berhasil menangkap debu lebih cepat daripada teori konspirasi di internet, berkelok-kelok tanpa tujuan yang jelas. Beberapa orang berbisik bahwa arsiteknya dibayar per tikungan, sementara yang lain bersumpah bahwa denah bangunan itu sebenarnya adalah diagram instruksi perakitan rak buku Swedia yang sangat rumit dan gagal total. Jam dinding di lobi utama terkenal karena kebiasaannya berjalan mundur setiap Selasa ketiga bulan ganjil, sebuah fenomena yang oleh bagian personalia secara resmi diklasifikasikan sebagai "fitur peningkatan kesadaran temporal karyawan".
+
+Di tengah labirin keputusasaan birokratis inilah Ganjar Pranoto (bukan, bukan yang itu, ini Ganjar yang nasibnya jauh lebih absurd dan kurang terkenal) menjabat sebagai Kepala Sub-bagian Perencanaan Strategis Bunga Berbau Tak Lazim. Jabatan yang terdengar mengesankan ini sebenarnya lebih banyak melibatkan pengisian formulir rangkap tujuh untuk pemesanan pupuk kompos daripada menyusun strategi brilian. Namun, Ganjar adalah pria dengan ambisi. Ambisinya mungkin tidak sebesar bunga terbesar di dunia yang menjadi tanggung jawab divisinya, tetapi cukup besar untuk membuatnya sering terjaga di malam hari, memikirkan cara mengubah bau busuk menjadi peluang emas karir.
+
+Peluang itu datang dalam bentuk memo antar-departemen yang mendarat di mejanya dengan bunyi gedebuk lembut, seolah-olah kertas itu sendiri sudah lelah menempuh perjalanan melalui sistem pneumatik kuno kementerian yang sering salah alamat. Memo itu, bernomor SK/KPFF-AJM/VII/PB/2024/003-b (revisi 4.2), berisi perintah sederhana namun sarat potensi bencana: "Meningkatkan Citra Publik Amorphophallus titanum dan Spesies Serumpun dalam Rangka Mendukung Target Pariwisata Berkelanjutan Berbasis Aroma Menyengat."
+
+Bagi Ganjar, ini bukan sekadar tugas. Ini adalah panggilan jiwa. Bunga bangkai, si raksasa bau dari Sumatera, adalah kanvasnya. Dan ia akan melukis mahakarya birokrasi di atasnya. Sebuah rencana yang begitu rumit, begitu berlapis, begitu penuh jargon teknokratis, sehingga atasannya tidak akan berani mempertanyakannya karena takut terlihat bodoh.
+
+Di sudut lain ruangan, duduk Surtini Binti Sukiman, staf administrasi senior yang telah melihat cukup banyak kepala sub-bagian datang dan pergi, masing-masing dengan rencana "revolusioner" mereka sendiri yang biasanya berakhir dengan pemesanan teh celup merek baru untuk pantry. Surtini sedang sibuk dengan tugas yang jauh lebih penting: menyortir koleksi perangko langka miliknya yang ia simpan di laci meja paling bawah, di antara tumpukan formulir cuti yang belum diproses dan sebungkus biskuit jahe sisa kemarin. Hari ini fokusnya adalah pada seri "Serangga Punah Nusantara", khususnya perangko bergambar Meganeura nusantaraensis, capung raksasa prasejarah yang konon sayapnya selebar elang Jawa. "Setidaknya capung ini tidak perlu diurus citra publiknya," gumam Surtini pelan, cukup keras untuk didengar oleh lalat buah yang kebetulan melintas.
+
+Di ujung koridor, di laboratorium yang lebih mirip gudang barang antik daripada fasilitas ilmiah, Dr. Pustaka Widjatmoko, sang botanis residen KPFF AJM, sedang asyik meneliti fenomena yang jauh lebih mendesak: mengapa lalat hijau yang hinggap di replika bunga bangkai model 3D buatannya selalu memilih mendarat di kelopak bagian barat daya antara pukul 14:07 dan 14:11 WIB. "Ini pasti ada hubungannya dengan rotasi bumi atau, mungkin, kualitas udara kantin siang ini," gumamnya pada toples berisi kecoa mati yang ia gunakan sebagai pemberat kertas. Dr. Pustaka adalah seorang jenius botani yang tak terbantahkan, hanya saja fokusnya seringkali tersesat di belantara detail mikroskopis yang tidak relevan dengan gambaran besar. Informasi darinya seringkali akurat secara teknis, namun disampaikan dengan cara yang begitu berbelit dan penuh catatan kaki verbal sehingga lebih membingungkan daripada mencerahkan.
+
+Ganjar memanggil rapat darurat. "Tim," serunya dengan semangat yang dibuat-buat, memandang Surtini yang sedang meniup debu dari perangkonya dan Dr. Pustaka yang tampak terkejut menyadari dirinya berada di ruang rapat, bukan di depan mikroskopnya. "Kita punya misi! Misi untuk merevolusi cara dunia memandang... bau!"
+
+## Fase Satu: Psikologi Lalat, Drone Feromon, dan Kegagalan Multi-Platform
+
+Rencana Ganjar, yang kemudian diberi kode sandi "Proyek Titan Wibawa", adalah sebuah simfoni kerumitan yang absurd. Tujuannya bukan sekadar membuat orang menyukai bunga bangkai, tetapi membuat mereka merindukan aromanya, menganggapnya sebagai simbol ketahanan ekologis dan, entah bagaimana, kemajuan bangsa.
+
+"Langkah pertama," jelas Ganjar sambil menunjuk diagram alir rumit yang lebih mirip sirkuit elektronik rusak daripada rencana kerja, "adalah memahami target audiens utama kita. Bukan manusia, tentu saja. Tapi lalat! Kita perlu analisis psikografis mendalam tentang preferensi olfaktori Musca domestica dan kerabatnya."
+
+Dr. Pustaka mengangguk pelan. "Menarik. Saya pernah membaca studi tentang korelasi antara pola terbang lalat rumah di sekitar tempat sampah organik dan indeks kebahagiaan nasional. Tapi datanya agak... fragmentaris. Dan ditulis dalam bahasa Esperanto."
+
+Ganjar mengabaikannya. "Kita akan kembangkan feromon sintetis generasi baru. Bukan untuk menarik lalat ke bunga, tapi untuk membuat mereka merasa bahagia saat berada di dekat bunga. Kita sebut 'Eau de Corpse Couture'. Lalu kita sebarkan menggunakan armada drone mini berteknologi AI yang bisa mendeteksi mood lalat secara real-time."
+
+Surtini mengangkat alis. "Drone? Bukankah anggaran kita terakhir kali hanya cukup untuk membeli staples baru, itu pun setelah diskon?"
+
+"Detail teknis!" sergah Ganjar. "Fase dua: kampanye media sosial viral. Tagar #BauItuIndah, #TitanTakTertandingi. Kita rekrut influencer ternama untuk berfoto selfie di dekat spesimen 'Si Titan' di kebun raya. Kita buat filter Instagram yang membuat wajahmu mirip kelopak bunga bangkai."
+
+"Influencer terakhir yang kita undang untuk acara peluncuran pupuk kompos super itu," Surtini mengingatkan dengan datar, "ternyata punya alergi akut terhadap kompos. Dan serbuk sari. Dan udara pagi."
+
+"Itu karena perencanaannya kurang rumit!" bantah Ganjar. "Kali ini berbeda. Kita juga akan pasang hologram bunga bangkai raksasa di pusat-pusat perbelanjaan. Lengkap dengan fitur semprotan aroma 'Eau de Corpse Couture' setiap jam."
+
+Dr. Pustaka tiba-tiba menyela, matanya berbinar. "Berbicara soal aroma, Ganjar, tahukah Anda bahwa senyawa dimetil trisulfida, salah satu komponen utama bau bunga bangkai, juga ditemukan dalam jumlah kecil pada... brokoli yang dimasak terlalu lama?"
+
+"Sangat relevan, Doktor," kata Ganjar tanpa sedikit pun minat. "Sekarang, Surtini, tolong siapkan draf permintaan anggaran untuk drone, feromon, influencer, hologram, dan... mungkin beberapa penyegar udara untuk ruang rapat ini."
+
+Implementasi "Proyek Titan Wibawa" berjalan persis seperti yang bisa diduga dari sebuah rencana yang lahir di KPFF AJM. Drone feromon pertama langsung menabrak jendela kantor Kepala Biro Keuangan dan menyemprotkan cairan berbau aneh yang membuat sang Kepala Biro bersin selama tiga hari. Analisis psikografis lalat menghasilkan laporan setebal 500 halaman yang kesimpulannya adalah: lalat suka sampah. Influencer yang berhasil direkrut (seorang vlogger makanan yang sedang sepi job) pingsan saat didekatkan ke Si Titan, bukan karena baunya, tapi karena kilatan blitz kamera wartawan yang disewa Ganjar terlalu terang. Hologram di mal sempat populer selama lima menit, sampai seorang anak kecil menyemprotnya dengan minuman soda dan menyebabkan korsleting yang mematikan sistem pendingin udara seluruh mal di hari terpanas tahun itu.
+
+Di tengah semua kekacauan itu, Dr. Pustaka terus menyuplai data yang semakin aneh. "Hasil observasi terbaru saya menunjukkan korelasi negatif antara kelembaban udara di atas 78% dan keinginan lalat hijau untuk terbang searah jarum jam," lapornya dalam rapat evaluasi mingguan. "Juga, saya menemukan partikel mikroplastik berwarna ungu muda di sampel tanah dekat akar Si Titan. Mungkin dari... mainan anak-anak?"
+
+Ganjar semakin frustrasi. Rencananya yang brilian dan rumit tidak berjalan mulus. Birokrasi menghambat di setiap tikungan. Formulir XYZ-7B untuk izin terbang drone kedua terselip entah di mana. Dana untuk feromon dialihkan untuk perbaikan mesin fotokopi yang kini hanya mau menyalin halaman ganjil dari buku resep masakan Padang.
+
+Sementara itu, Surtini tetap tenang di mejanya. Ia menerima kiriman rutin pasokan kantor, termasuk sekardus besar deterjen bubuk aroma lavender yang jelas-jelas salah alamat. Seharusnya dikirim ke Divisi Kebersihan dan Sanitasi Gedung, bukan ke Sub-bagian Bunga Berbau Tak Lazim. Surtini mengangkat bahu, menumpuk kardus itu di sudut dekat tempat sampah daur ulang, tepat di sebelah tumpukan katalog perangko bekas. Sesekali, ia melirik ke luar jendela, ke arah taman kecil di belakang gedung, tempat beberapa capung dengan ukuran sedikit lebih besar dari biasanya tampak beterbangan dengan kikuk.
+
+## Misteri Deterjen Lavender dan Capung Prasejarah
+
+Bulan berganti. "Proyek Titan Wibawa" resmi dinyatakan mandek oleh komite evaluasi internal yang terdiri dari orang-orang yang sama bingungnya dengan Ganjar tentang apa sebenarnya tujuan proyek itu. Ganjar merasa karirnya berada di ujung tanduk, atau lebih tepatnya, di ujung kelopak bunga bangkai yang layu. Ia menghabiskan hari-harinya menatap diagram alirnya yang kini tampak seperti coretan orang putus asa.
+
+Dr. Pustaka, sementara itu, sedang sibuk dengan teori barunya: bahwa partikel mikroplastik ungu itu mungkin berasal dari jenis jamur tanah baru yang bermutasi akibat paparan gelombang radio dari menara seluler terdekat. Ia bahkan mulai merancang eksperimen untuk menguji hipotesis ini, melibatkan pemutar MP3 tua dan beberapa pot tanah liat.
+
+Surtini, seperti biasa, tetap menjadi pulau ketenangan di tengah badai birokrasi. Suatu sore yang gerah, saat sedang membersihkan mejanya, ia tak sengaja menyenggol salah satu kardus deterjen lavender yang salah kirim itu. Kardus itu jatuh, dan sebagian isinya tumpah di lantai dekat pintu belakang yang menuju taman. Mengomel pelan tentang kecerobohan pengantar barang, Surtini menyapu sebagian bubuk deterjen itu, tetapi sebagian kecil tertinggal di celah ubin dan di dekat ventilasi udara yang mengarah ke luar. Aroma lavender yang kuat namun agak sintetis memenuhi sudut ruangan itu.
+
+Beberapa hari kemudian, sesuatu yang aneh mulai terjadi. Pertama, petugas kebersihan melaporkan melihat "capung-capung raksasa" beterbangan di sekitar taman belakang, terutama di dekat ventilasi udara dekat kantor Sub-bagian Bunga Berbau Tak Lazim. "Ukurannya hampir sebesar burung gereja, Bu Surtini!" lapor Pak Bejo, petugas kebersihan veteran yang biasanya hanya tertarik pada puntung rokok bekas.
+
+Surtini hanya mengangguk, matanya tertuju pada perangko Meganeura nusantaraensis di mejanya. Ia ingat pernah membaca artikel lama di jurnal entomologi obskur tentang bagaimana beberapa senyawa kimia modern secara kebetulan dapat meniru feromon serangga purba yang telah lama punah. Ia melirik tumpukan kardus deterjen lavender di sudut. Sebuah senyum tipis, nyaris tak terlihat, tersungging di bibirnya.
+
+Lalu, keajaiban yang sesungguhnya terjadi. Si Titan, spesimen Amorphophallus titanum kebanggaan KPFF AJM yang jadwal mekarnya masih dua tahun lagi menurut perhitungan cermat Dr. Pustaka (yang didasarkan pada algoritma kompleks melibatkan fase bulan, harga cabai di pasar induk, dan rating acara kuis televisi), tiba-tiba menunjukkan tanda-tanda akan mekar. Kuncup raksasanya membengkak dengan kecepatan yang tak terduga, mengeluarkan aura antisipasi yang bahkan lebih kuat dari bau khasnya yang belum sepenuhnya muncul.
+
+Ganjar panik. Ini tidak ada dalam rencananya. Ini di luar diagram alirnya. "Bagaimana mungkin?" tanyanya pada Dr. Pustaka.
+
+Dr. Pustaka, yang baru saja kembali dari mengukur tingkat keasaman embun pagi di daun talas, tampak sama bingungnya. "Secara teoritis, ini mustahil. Kecuali... kecuali jika ada faktor eksternal tak terduga yang memicu respons hormonal prematur. Mungkin... getaran dari pembangunan jalan tol baru di seberang sungai? Atau... mungkin Si Titan hanya ingin memberi kita kejutan?" Ia memeriksa catatannya yang penuh coretan. "Atau mungkin ini ada hubungannya dengan anomali magnetik minor yang saya deteksi kemarin di dekat pot nomor tiga?"
+
+Surtini, yang sedang menyeduh teh melati di pantry, hanya mengangkat bahu ketika ditanya pendapatnya. "Bunga kan memang suka mekar kalau sudah waktunya, Pak. Mungkin dia bosan menunggu rencana Bapak selesai."
+
+## Mekar Tak Terduga dan Kesimpulan yang Licin
+
+Si Titan mekar dengan spektakuler. Kelopaknya yang berwarna merah marun keunguan membuka dengan megah, melepaskan aroma khasnya yang menusuk hidung – campuran antara ikan busuk, kaus kaki kotor yang terlupakan, dan sedikit aroma keju matang yang dibiarkan terlalu lama di bawah sinar matahari. Namun, kali ini ada yang berbeda. Selain bau busuk yang familiar, tercium juga samar-samar... wangi lavender?
+
+Berita tentang mekarnya Si Titan yang di luar jadwal menyebar seperti api. Media berdatangan. Turis berbondong-bondong. KPFF AJM mendadak menjadi sorotan. Ganjar, dalam sekejap mata, berubah dari birokrat gagal menjadi pahlawan pelestarian.
+
+Dalam konferensi pers dadakan, Ganjar, dengan setelan jas terbaiknya (yang sedikit kekecilan di bagian bahu), berdiri dengan bangga di depan Si Titan yang sedang mekar penuh. "Ini," katanya dengan suara bergetar karena gugup dan kemenangan, "adalah puncak dari 'Proyek Titan Wibawa'. Melalui pendekatan multi-platform yang sinergis dan analisis data prediktif yang kompleks, kami berhasil mengakselerasi siklus alami bunga ini demi kepentingan ilmu pengetahuan dan pariwisata!" Ia sama sekali tidak mengerti apa yang baru saja dikatakannya, tapi kedengarannya sangat impresif.
+
+Para wartawan mencatat dengan antusias. Tak ada yang bertanya tentang drone yang jatuh, influencer yang pingsan, atau hologram yang korslet.
+
+Di belakang kerumunan, Dr. Pustaka sedang menjelaskan teorinya kepada seorang reporter televisi lokal. "Kami menduga kuat ini adalah kombinasi unik dari fluktuasi medan geomagnetik lokal dan... kemungkinan adanya interaksi kuantum antara klorofil bunga dengan partikel eksotis dari sabuk Van Allen yang dipicu oleh siklus bintik matahari. Tentu saja, kami masih memerlukan data lebih lanjut. Dan mungkin beberapa sampel tanah lagi."
+
+Sementara itu, Surtini berdiri di dekat pintu belakang, diam-diam mengamati beberapa capung raksasa – Meganeura nusantaraensis yang hidup kembali, tertarik oleh aroma deterjen lavender yang secara kimiawi mirip dengan feromon pasangan mereka dari zaman Pleistosen – beterbangan di sekitar Si Titan, secara tidak sengaja melakukan penyerbukan yang telah lama hilang dari ekosistem modern. Salah satu capung bahkan hinggap sebentar di kardus deterjen lavender yang kini isinya tinggal separuh. Surtini mengambil sapu dan mulai membersihkan sisa-sisa bubuk deterjen yang tumpah tempo hari, seolah-olah sedang menghapus barang bukti. Apakah ia sengaja menumpahkannya? Apakah ia tahu persis apa yang akan terjadi? Narator cerita ini, yang sejujurnya agak bias terhadap kejenakaan situasi, memilih untuk tidak berspekulasi terlalu jauh. Cukuplah dikatakan bahwa senyum tipis itu kembali muncul.
+
+Beberapa minggu kemudian, Ganjar Pranoto dipromosikan menjadi Kepala Biro Perencanaan Strategis Flora Fauna Seluruh Nusantara. Ia masih sering membawa diagram alir "Proyek Titan Wibawa" kemana-mana, menunjuknya sebagai bukti kejeniusannya. Dr. Pustaka menerbitkan sebuah makalah di jurnal Botani Absurditas Terapan berjudul "Pengaruh Aroma Deterjen Lavender pada Pola Migrasi Serangga Prasejarah Hipotetis: Sebuah Studi Kasus Awal". Makalah itu langsung ditolak, tetapi ia tetap bangga.
+
+Dan Surtini Binti Sukiman? Ia mendapat promosi tak terduga menjadi Kepala Bagian Manajemen Limbah Deterjen dan Pasokan Kantor Salah Alamat. Tugas pertamanya adalah memesan lebih banyak deterjen lavender. Bukan untuk mencuci, tentu saja. Tapi untuk jaga-jaga, kalau-kalau ada spesies lain yang perlu diselamatkan dari kepunahan melalui kebetulan yang beraroma wangi. Atau mungkin, ia hanya suka wangi lavender. Di KPFF AJM, kebenaran seringkali lebih licin daripada lantai linoleum yang baru dipel. Yang pasti, bunga bangkai itu selamat, setidaknya untuk sementara waktu, berkat kombinasi antara rencana yang terlalu rumit, ilmuwan pelupa, birokrat ambisius, dan sekardus sabun cuci yang salah alamat. Sebuah konsep yang mungkin memang terlalu rumit untuk dipahami sepenuhnya, bahkan oleh bunga bangkai itu sendiri.
+
+---
+
+**Illustration:** "A giant, foul-smelling Rafflesia flower ('Si Titan') is unexpectedly blooming in a drab, linoleum-floored government office hallway. A panicked bureaucrat in a slightly-too-tight grey suit (Ganjar) waves his arms frantically at reporters just out of frame. Nearby, a cynical middle-aged secretary (Surtini) nonchalantly sweeps spilled lavender-scented laundry detergent powder near the flower's base with a broom, a knowing smirk on her face. An elderly, forgetful botanist (Dr. Pustaka) wearing a lab coat over a batik shirt is kneeling beside the flower, ignoring the commotion, meticulously examining a prehistoric-looking giant dragonfly perched on a stray cardboard box labeled 'LAVENDER DETERGENT - WRONG DELIVERY'. Papers with overly complex flowcharts are scattered on the floor. Style: Absurdist humor, detailed bureaucratic clutter, slightly retro Indonesian office aesthetic."

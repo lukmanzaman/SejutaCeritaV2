@@ -1,0 +1,57 @@
+# Wabah Bersin Aroma Melati di Republik Awan Mengambang
+
+Di Republik Awan Mengambang, sebuah negara kepulauan yang terkenal karena awan rendahnya yang bisa disendok dan pasar terapungnya yang menjual kaus kaki rajutan untuk flamingo, sebuah keresahan baru mulai merebak, lebih lengket dari permen karet rasa durian yang terkenal di sana. Ini bukanlah keresahan politik atau ekonomi, melainkan sebuah mitos kesehatan yang aneh, sebuah penyakit karangan yang dikenal sebagai "Sindrom Bersin Aroma Melati" atau SBAM. Penyakit ini, konon, membuat penderitanya bersin tak terkendali, namun setiap bersin mengeluarkan aroma melati yang semerbak, disertai keinginan kuat untuk berbicara hanya menggunakan pantun selama 24 jam setelah bersin terakhir.
+
+## Asal Usul yang Meragukan dan Teh Basi
+
+Legenda urban paling populer menyebutkan bahwa SBAM pertama kali didokumentasikan oleh seorang filsuf eksentrik bernama Profesor Tertidur Pulas pada abad ke-18. Profesor Pulas, yang lebih dikenal karena koleksi tutup botol limun antiknya daripada kontribusi akademisnya, diduga menulis tentang penyakit ini dalam catatan kakinya yang paling tidak penting di sebuah buku tentang "Teori Kemungkinan Kucing Bisa Merajut". Catatan kaki tersebut, yang ditulis dengan tinta cumi-cumi yang hampir pudar, berbunyi kira-kira: "...dan subjek mengeluhkan bersin-bersin tak biasa, diikuti aroma bunga yang aneh, mungkin melati, atau mungkin juga teh basi yang kuminum semalam. Subjek kemudian mulai berpantun tentang harga lobak."
+
+Entah bagaimana, catatan kaki yang ambigu dan kemungkinan besar disebabkan oleh teh basi sang profesor ini, menyebar dari mulut ke mulut, dari warung kopi ke salon perawatan kumis kucing, hingga akhirnya menjadi sebuah "fakta" medis yang tak terbantahkan di kalangan tertentu. Generasi berikutnya menambahkan detail-detail baru: bersinnya harus berjumlah ganjil dalam satu jam, aroma melatinya harus cukup kuat untuk membuat lebah madu kebingungan, dan pantunnya harus memiliki rima A-B-A-B yang sempurna, atau itu bukan SBAM sejati.
+
+Tentu saja, komunitas medis resmi Republik Awan Mengambang—yang dipimpin oleh Dokter Menguap Lebar, seorang pria yang selalu terlihat baru bangun tidur—secara konsisten menyatakan bahwa SBAM tidak lebih dari produk imajinasi kolektif yang terlalu banyak mengonsumsi keripik singkong rasa petasan. Namun, bantahan resmi ini hanya dianggap sebagai upaya pemerintah untuk menutupi "kebenaran", sebuah narasi klasik yang selalu laku di kedai-kedai jus pare.
+
+## Profesor Linglung dan Diagnostik Sendok Es Krim
+
+Di tengah kebingungan ini, muncullah sosok Profesor Alih Fungsi Linglung. Profesor Linglung bukanlah seorang dokter medis. Gelar profesornya didapat dari Universitas Terbuka Bagian Belakang Truk Es Krim untuk bidang studi "Apresiasi Pola Es Batu Mencair". Namun, karena namanya mengandung kata "Profesor", banyak warga Republik Awan Mengambang yang menganggapnya sebagai otoritas tertinggi dalam segala hal, termasuk SBAM.
+
+Profesor Linglung mengembangkan metode diagnostik SBAM yang unik dan, terus terang, membingungkan. Ia mengklaim dapat mendeteksi "getaran melati laten" dalam aura seseorang menggunakan sendok es krim kayu bekas. Pasien diminta memegang sendok tersebut selama tepat tiga menit sambil memikirkan bunga melati dan hutang cicilan panci. Jika sendok itu kemudian terasa sedikit lebih hangat atau sedikit lebih dingin (tergantung interpretasi Profesor Linglung pada hari itu), maka pasien positif menderita SBAM tahap awal.
+
+"Ilmu di baliknya sangat kompleks," jelas Profesor Linglung dalam sebuah seminar yang diadakan di balai desa yang atapnya bocor tepat di atas podiumnya. "Sendok kayu memiliki memori getaran alami. Ketika bersentuhan dengan aura yang terinfeksi SBAM, partikel-partikel melati sub-atomik—yang tak terlihat tapi sangat wangi—bereaksi dengan lignin dalam kayu, menyebabkan perubahan suhu mikro yang hanya bisa dideteksi oleh jari telunjuk saya yang terlatih." Ia kemudian mendemonstrasikan dengan seorang sukarelawan, Pak Bejo Tukang Ledeng, yang dinyatakan positif SBAM setelah sendoknya "terasa sedikit lebih... sendok-kayu-ish." Pak Bejo kemudian mulai mencoba berpantun, "Air mengalir sampai jauh... duh, apa ya lanjutannya... pokoknya pipa Anda bocor, Pak Profesor."
+
+Klinik Profesor Linglung, yang bertempat di garasi rumahnya di antara tumpukan ban bekas dan seekor ayam kalkun peliharaan bernama Aristoteles, selalu ramai dikunjungi warga yang cemas. Antreannya mengular sampai ke tikungan jalan, sering kali diselingi penjual obat herbal dadakan yang menawarkan ramuan "Anti-Melati" berbahan dasar lumut tembok dan air rendaman sandal jepit.
+
+## Gejala Sosial dan Pantun Nasional
+
+Dampak SBAM tidak hanya terbatas pada individu yang "terdiagnosis". Penyakit karangan ini mulai meresap ke dalam struktur sosial Republik Awan Mengambang. Muncul kelompok-kelompok dukungan SBAM di media sosial, tempat para "penderita" berbagi pengalaman bersin mereka dan bertukar pantun. Tema pantunnya beragam, mulai dari keluhan tentang harga bawang merah hingga pujian untuk serial drama televisi lokal yang dibintangi seekor kapibara.
+
+Pemerintah, yang awalnya mengabaikan fenomena ini, mulai merasa terganggu ketika beberapa pejabat tinggi mulai menunjukkan gejala "pseudo-SBAM"—mereka bersin biasa, tapi karena takut dianggap ketinggalan zaman atau tidak peka, mereka buru-buru menambahkan aroma melati artifisial dari pengharum ruangan dan mencoba berpantun, biasanya dengan hasil yang canggung. Seorang menteri keuangan pernah mencoba membuka rapat anggaran dengan pantun: "Ada uang di dalam peti... mari kita bahas defisit fiskal kuartal ketiga." Keheningan canggung yang mengikuti hanya dipecahkan oleh suara dengkuran halus Dokter Menguap Lebar dari sudut ruangan.
+
+Ketakutan akan SBAM juga melahirkan industri baru. Masker wajah dengan filter aroma melati (untuk menyamarkan jika Anda tidak menderita SBAM), semprotan tenggorokan rasa pandan (konon untuk menetralkan keinginan berpantun), dan bahkan kursus kilat "Berpantun Spontan Saat Darurat SBAM" menjamur di mana-mana. Sebuah perusahaan rintisan teknologi bahkan meluncurkan aplikasi "Detektor Bersin Melati" yang menggunakan mikrofon ponsel untuk menganalisis frekuensi dan "profil aromatik" bersin pengguna, meskipun akurasinya setara dengan melempar koin.
+
+Yang paling absurd adalah usulan dari Partai Oposisi Paling Nyentrik (POPN) untuk mengubah lagu kebangsaan Republik Awan Mengambang menjadi serangkaian pantun. "Ini akan membuat kita menjadi bangsa pertama di dunia yang lagu kebangsaannya siap SBAM!" seru pemimpin POPN, Ibu Seruling Bambu, dalam sebuah konferensi pers yang diadakan di atas rakit bambu yang bergoyang-goyang. Usulan ini, untungnya, ditolak mentah-mentah setelah percobaan pertama menyanyikannya dalam sidang parlemen berakhir dengan kekacauan rima dan beberapa anggota parlemen yang secara tidak sengaja malah menyanyikan lirik lagu iklan sabun colek.
+
+## Momen Pencerahan Rasa Lobak
+
+Titik balik dalam saga SBAM ini datang dari tempat yang paling tidak terduga: sebuah gerobak siomay di sudut Kota Bantal Empuk. Pemiliknya, Bang Jampang Kumis Melintang, seorang pria bertubuh gempal dengan kumis yang bisa digunakan untuk menyapu lantai, secara tidak sengaja menemukan "penawar" SBAM.
+
+Seorang pelanggan tetapnya, Mpok Nori Penjual Cerita, adalah salah satu "penderita" SBAM paling vokal di lingkungannya. Setiap kali datang membeli siomay, ia akan bersin dengan dramatis, mengipas-ngipaskan tangannya seolah ada aroma melati (meskipun yang tercium hanyalah aroma kuat bumbu kacang Bang Jampang), dan kemudian mulai berpantun tentang betapa enaknya siomay tersebut.
+
+Suatu hari, Bang Jampang kehabisan bumbu kacang andalannya. Dengan panik, ia meracik bumbu darurat menggunakan bahan apa saja yang ada di gerobaknya: sisa sambal pecel kemarin, sedikit terasi udang, beberapa buah lobak mini yang hampir layu, dan sejumput bubuk mesiu (ia bersumpah itu hanya garam kasar yang menggumpal). Hasilnya adalah saus dengan rasa yang... unik. Pedas, sedikit pahit, dengan aftertaste yang mengingatkan pada ban dalam sepeda.
+
+Ketika Mpok Nori datang dan menyantap siomay dengan saus baru tersebut, sesuatu yang aneh terjadi. Ia tidak bersin. Ia tidak mencium aroma melati. Dan yang paling penting, ia tidak merasa ingin berpantun. Ia hanya berkata, "Bang, ini sausnya kok rasanya kayak abis ngunyah karpet ya? Tapi anehnya... nagih."
+
+Berita tentang "Saus Lobak Anti-SBAM" Bang Jampang menyebar lebih cepat dari gosip terbaru tentang perselingkuhan walikota dengan patung merpati di taman kota. Orang-orang berbondong-bondong datang, bukan hanya untuk membeli siomay, tetapi juga untuk membeli saus lobaknya dalam botol-botol bekas sirup. Profesor Linglung mencoba menganalisis saus tersebut dengan sendok es krimnya, tetapi sendoknya malah meleleh sedikit, mengeluarkan asap tipis beraroma terasi. Ia menyimpulkan bahwa saus itu memiliki "energi anti-melati yang terlalu kuat untuk instrumentasi kayunya."
+
+## Akhir dari Sebuah Era (dan Munculnya Masalah Baru)
+
+Perlahan tapi pasti, demam SBAM mulai mereda. Orang-orang yang tadinya yakin mereka bersin melati, kini lebih sibuk mencari Saus Lobak Bang Jampang atau mencoba meniru resepnya di rumah (biasanya dengan hasil yang mengerikan). Kelompok dukungan SBAM di media sosial berubah menjadi forum berbagi resep saus aneh. Pantun masih sesekali terdengar, tetapi lebih karena kebiasaan atau sekadar iseng, bukan karena dorongan misterius pasca-bersin.
+
+Dokter Menguap Lebar, dalam konferensi pers terakhirnya mengenai SBAM, hanya berkata, "Sudah saya bilang kan? Itu cuma... menguap lebar ...imajinasi. Sekarang kalau permisi, saya mau tidur siang."
+
+Namun, Republik Awan Mengambang tidak pernah benar-benar bebas dari keanehan. Saat mitos SBAM memudar, sebuah rumor baru mulai beredar: efek samping dari Saus Lobak Bang Jampang. Konon, mereka yang terlalu banyak mengonsumsinya akan mulai melihat warna-warna baru yang belum pernah ada sebelumnya (seperti "biru kehijauan yang agak ungu tapi berbau kayu manis") dan memiliki kemampuan untuk berkomunikasi telepati dengan perabotan rumah tangga.
+
+Bang Jampang sendiri hanya tersenyum simpul sambil terus mengaduk saus lobaknya yang kini legendaris. Di belakang gerobaknya, seekor ayam kalkun bernama Aristoteles menatap sebuah kursi lipat dengan intens, seolah sedang terlibat dalam percakapan mendalam tentang filsafat dan harga pakan ternak. Mitos lama mungkin telah mati, tetapi di Republik Awan Mengambang, absurditas selalu menemukan cara baru untuk bersemi. Dan mungkin, hanya mungkin, kursi itu benar-benar membalas tatapan Aristoteles. Tapi siapa yang tahu pasti? Mungkin itu hanya efek samping dari terlalu banyak mencium aroma saus lobak yang aneh itu.
+
+---
+
+**Illustration:** "A bustling street scene in the fictional Republik Awan Mengambang. Low, fluffy clouds drift just above colourful floating market stalls shaped like giant teacups. In the foreground, a panicked crowd queues outside a makeshift clinic in a garage (Profesor Linglung's), identifiable by a sign showing a melting ice cream spoon. Some people in the queue are dramatically sniffing the air or holding handkerchiefs scented with fake jasmine. In the background, a street vendor (Bang Jampang) serves steaming dumplings with a suspiciously dark, lumpy sauce (the radish sauce) from his cart, while his pet turkey, Aristoteles, stares intently at a nearby folding chair."

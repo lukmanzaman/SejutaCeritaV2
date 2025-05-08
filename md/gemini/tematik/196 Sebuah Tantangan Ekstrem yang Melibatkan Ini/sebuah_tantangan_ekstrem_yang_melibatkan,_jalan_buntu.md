@@ -1,0 +1,111 @@
+# Lomba Mengakali Kebuntuan Tertentu
+
+## Prolog: Antusiasme yang Dipertanyakan
+
+Di sudut kota yang terlupakan oleh para perencana tata ruang dan hanya diingat oleh petugas sensus yang paling gigih, terdapat sebuah tradisi tahunan yang absurditasnya hanya bisa disaingi oleh tingkat keseriusan para pesertanya. Ini adalah Lomba Menaklukkan Jalan Buntu Tahunan ke-42, sebuah ajang yang, menurut brosur resminya (dicetak miring di atas kertas daur ulang berwarna krem pudar), merupakan "ujian tertinggi bagi ketahanan mental, kecerdikan spasial, dan kemampuan untuk mengabaikan saran masuk akal."
+
+Tentu saja, saya, narator Anda yang rendah hati dan—boleh saya tambahkan—sangat objektif, hadir di sana. Bukan sebagai peserta, oh tidak. Usia dan kecenderungan saya untuk lebih memilih secangkir teh hangat serta teka-teki silang yang tidak terlalu menuntut membuat partisipasi langsung menjadi prospek yang kurang menarik. Namun, sebagai pengamat ahli, analis kebuntuan veteran (gelar yang saya ciptakan sendiri, tapi terdengar cukup resmi, bukan?), saya merasa berkewajiban mendokumentasikan peristiwa monumental ini. Perlu dicatat bahwa beberapa orang mungkin menyebut pengamatan saya 'subjektif' atau 'penuh prasangka', tapi itu hanya karena mereka tidak memahami nuansa halus dari seni interpretasi kebuntuan.
+
+Panggung utama dari drama tahunan ini adalah Jalan Buntu Gang Merpati VI. Ini bukanlah jalan buntu biasa yang berakhir dengan tembok atau pagar yang membosankan. Oh, jauh dari itu. Gang Merpati VI adalah anomali urban, sebuah kerutan dalam kain realitas lokal yang tampaknya sengaja dirancang oleh komite perencanaan kota yang sedang mabuk atau mungkin oleh kekuatan kosmik dengan selera humor yang sangat, sangat kering. Panjangnya tidak pernah bisa dipastikan secara konsisten, cuacanya bisa berubah tanpa peringatan dari cerah menjadi gerimis lokal hanya di separuh jalan, dan rumor mengatakan bahwa hukum fisika kadang-kadang mengambil cuti di tikungan tertentu. Menaklukkannya bukan sekadar berjalan sampai ujung dan kembali; itu adalah perjalanan melalui labirin psikologis dan fisik yang membingungkan. Hadiahnya? Sebuah piala berbentuk flamingo plastik berlapis emas imitasi dan hak membual yang sangat spesifik dan hampir tidak berguna. Sungguh menggoda, bukan?
+
+## Peserta Beraneka Ragam, Motivasi Meragukan
+
+Tahun ini, lapangan pesertanya sama beragam dan eksentriknya seperti biasanya. Di garis start, tampak jelas beberapa kontestan utama yang menarik perhatian (dan, dalam kasus saya, penilaian yang mungkin sedikit bias).
+
+Pertama, ada Agam Pramudya. Jika Anda harus menebak profesinya, Anda mungkin akan mengatakan 'akuntan pajak yang baru saja mengalami krisis paruh baya ringan' dan Anda akan seratus persen benar. Dengan kemeja lengan pendek yang disetrika rapi (terlalu rapi untuk acara seperti ini, jujur saja), kacamata berbingkai persegi, dan sebuah clipboard yang dipegangnya erat seolah-olah itu adalah rakit penyelamat di lautan irasionalitas, Agam adalah perwujudan dari keteraturan yang tersesat. Dia memutuskan untuk mengikuti lomba ini setelah membaca artikel motivasi berjudul "Keluar dari Zona Nyaman Anda: Bahkan Jika Zona Itu Memiliki Jalan Buntu Literal". Dia membawa spreadsheet yang dicetak rapi berisi analisis SWOT (Strengths, Weaknesses, Opportunities, Threats) dari Gang Merpati VI, lengkap dengan grafik pai tentang kemungkinan jenis rintangan. Di sakunya, terselip senjata rahasianya: sebuah spidol permanen warna ungu neon. "Untuk menandai titik-titik penting," gumamnya pada siapa saja yang cukup dekat untuk mendengar, meskipun tidak ada yang bertanya. Saya pribadi merasa spidol itu agak mencolok dan kurang berkelas. Tapi siapa saya untuk menghakimi pilihan alat tulis seseorang? (Saya diam-diam menghakiminya.)
+
+Berikutnya adalah Profesor Algebrius Kromolek. Dengan rambut putih acak-acakan yang menentang gravitasi, jas lab yang ternoda zat tak dikenal, dan tatapan mata yang seolah sedang merenungkan misteri alam semesta atau sekadar lupa di mana ia memarkir sepedanya, Profesor Kromolek adalah perwakilan dari dunia akademis yang… yah, unik. Spesialisasinya, menurut kartu namanya yang agak lecek, adalah "Topologi Terapeutik dan Dinamika Kebuntuan Kuantum". Dia percaya Gang Merpati VI bukan sekadar jalan buntu, melainkan "singularitas spasio-temporal minor yang mengandung kunci pemahaman tentang sifat dasar realitas… atau setidaknya bisa menjadi studi kasus menarik untuk jurnal yang kurang terkenal." Dia membawa serangkaian alat yang tampak seperti gabungan antara peralatan dapur dan suku cadang radio rusak, termasuk sebuah higrometer (pengukur kelembaban) yang sangat sensitif yang diklaimnya dapat mendeteksi "distorsi realitas berbasis kelembaban". Saya curiga dia lebih tertarik pada data daripada piala flamingo. Orang aneh.
+
+Dan tentu saja, ada Brenda "Si Beton" Sulastri. Juara bertahan tiga kali berturut-turut. Seorang wanita dengan postur tegap, tatapan mata setajam baja, dan reputasi menyelesaikan lomba dengan cara yang seringkali melibatkan kerusakan properti minor dan penjelasan yang sangat singkat. Motivasinya tampak sederhana: mencapai ujung (yang definisinya masih diperdebatkan) secepat mungkin. Dia tidak membawa clipboard, tidak membawa alat ilmiah. Dia hanya membawa sebotol air besar dan tekad yang tampaknya mampu meruntuhkan tembok (secara metaforis, biasanya). Pendekatannya yang langsung dan tanpa basa-basi membuatnya menjadi favorit banyak orang, meskipun saya pribadi merasa kurangnya apresiasi terhadap aspek filosofis kebuntuan agak mengecewakan. Dia hanya… berjalan. Sangat tidak puitis.
+
+Selain trio ini, ada beberapa peserta lain: seorang pemuda yang mengira ini adalah lomba lari biasa dan memakai sepatu lari mahal, seorang wanita paruh baya yang membawa keranjang piknik penuh kue jahe ('untuk energi', katanya), dan Pak Udin, penjual lotre lokal yang tampaknya ikut serta karena iseng. Mereka, terus terang, tampak seperti kandidat kuat untuk tersesat, menyerah, atau secara tidak sengaja menemukan portal ke dimensi lain (yang menurut rumor pernah terjadi pada tahun 1987).
+
+## Start yang Kurang Spektakuler
+
+Upacara pembukaan, seperti biasa, adalah perpaduan antara formalitas yang canggung dan antusiasme yang dipaksakan. Bapak Walikota Pengganti Sementara (jabatan yang terdengar sama sementaranya dengan harapan para peserta) memberikan pidato panjang lebar tentang pentingnya "semangat pantang menyerah dalam menghadapi jalan kehidupan yang… yah… buntu," sambil sesekali melirik catatannya dengan bingung. Puncak acara seharusnya adalah penembakan pistol start oleh juara tahun lalu, Brenda. Namun, setelah beberapa kali percobaan menarik pelatuk yang hanya menghasilkan bunyi klik yang menyedihkan, panitia dengan sigap menggantinya dengan kentongan ronda yang dipukul tiga kali oleh petugas keamanan setempat. Tong… tong… tong… Lomba pun resmi dimulai.
+
+Para peserta melangkah ragu ke mulut Gang Merpati VI, yang tampak lebih sempit dan lebih gelap dari yang diingat. Agam segera mengeluarkan clipboard-nya, mulai mencatat kondisi pencahayaan awal dan sudut masuk. Profesor Kromolek mengaktifkan alat-alatnya, yang mulai berdengung dan berkedip dengan cara yang tidak terlalu meyakinkan. Brenda, tanpa sepatah kata pun, langsung melangkah maju dengan langkah mantap, seolah-olah jalan buntu ini hanyalah trotoar biasa yang sedikit lebih menyebalkan. Saya, dari posisi pengamatan saya yang nyaman di kedai kopi di seberang jalan, hanya bisa menggelengkan kepala. Strategi awal mereka sangat bisa ditebak. Kecuali Brenda. Strateginya adalah tidak punya strategi, yang ironisnya mungkin strategi paling efektif di tempat ini.
+
+## Rintangan Pertama: Flamingo Filosofis dan Birokrasi Tak Terhindarkan
+
+Belum seratus meter melangkah, rintangan pertama muncul dalam bentuk yang sangat… merah muda. Sekawanan flamingo plastik, jenis yang biasanya menghiasi halaman depan rumah suburban yang terlalu bersemangat, berdiri tegak di tengah gang. Yang aneh adalah, mereka tampak bergerak sedikit, kepala mereka berputar perlahan seolah mengamati para peserta. Salah satu flamingo, yang memakai topi fedora kecil miring, melangkah maju (dengan cara tersentak-sentak yang tidak wajar) dan berdehem (bunyinya lebih seperti gesekan plastik).
+
+"Selamat datang, para pencari ujung," kata flamingo itu dengan suara monoton yang aneh. "Untuk melanjutkan, Anda harus menjawab teka-teki kami: Jika sebuah pohon tumbang di hutan dan tidak ada yang mendengarnya, apakah warnanya masih tetap hijau selama musim kemarau?"
+
+Keheningan menyelimuti para peserta. Agam segera membuka spreadsheet-nya, mencari kolom 'Teka-Teki Filosofis Tak Terduga'. Dia mulai bergumam tentang teori persepsi warna dan validitas pengamatan empiris. Profesor Kromolek mengeluarkan alat lain, sebuah 'psiko-analisator material inert', dan mulai memindai flamingo itu. "Plastik polietilena densitas tinggi," lapornya. "Tidak ada indikasi kesadaran sejati, tapi ada anomali kuantum minor di sekitar area topi fedora."
+
+Brenda, tampaknya tidak tertarik pada perdebatan ontologis warna pohon atau anomali kuantum topi, hanya mendengus. "Minggir," katanya, lalu dengan hati-hati namun tegas menyingkirkan flamingo berfedora itu ke samping. Anehnya, flamingo-flamingo lain tidak protes, hanya kembali ke posisi semula, seolah menunggu korban berikutnya.
+
+Namun, sebelum mereka bisa melangkah lebih jauh, sesosok figur muncul dari balik bayangan sebuah tempat sampah yang meluap. Mengenakan seragam khaki kusam dan membawa setumpuk formulir, dia memperkenalkan diri sebagai Pak Djatmiko, Petugas Verifikasi Progres Kebuntuan (PVKB).
+
+"Selamat siang," katanya datar. "Sesuai dengan Peraturan Daerah No. 17, Ayat 3b tentang Navigasi Area Kebuntuan Terstruktur, setiap individu yang berniat melanjutkan perjalanan melampaui titik Flamingo Filosofis wajib mengisi Formulir JB-42B, Permohonan Melanjutkan Kebuntuan." Dia mengangkat setumpuk formulir. "Rangkap tujuh, mohon diisi dengan tinta biru langit spesifik, kode pantone 2975U. Tanda tangan di setiap lembar."
+
+Keputusasaan mulai tampak di wajah Agam. "Rangkap tujuh? Tinta biru langit 2975U? Di mana kami bisa mendapatkannya?"
+
+Pak Djatmiko mengangkat bahu. "Itu bukan bagian dari deskripsi pekerjaan saya. Saya hanya memverifikasi. Ada pena?"
+
+Kekacauan pun terjadi. Para peserta mulai menggeledah tas mereka. Profesor Kromolek hanya memiliki pena bocor berwarna hitam. Brenda tidak membawa pena sama sekali. Agam, oh ironi, hanya memiliki spidol ungu neonnya. Pak Udin si penjual lotre ternyata membawa pulpen biru biasa, tapi bukan 2975U. Setelah negosiasi yang alot dan hampir melibatkan pertukaran kue jahe dengan Pak Djatmiko (yang ternyata menyukai jahe), entah bagaimana mereka berhasil mendapatkan beberapa lembar formulir dan sebuah pulpen biru yang 'cukup mendekati' dari seorang warga yang kebetulan lewat (dan tampak sangat ingin segera pergi dari situ). Mengisi formulir rangkap tujuh di tengah jalan buntu yang aneh, diawasi oleh flamingo plastik dan seorang birokrat yang tabah, adalah pengalaman yang cukup untuk membuat siapa pun mempertanyakan pilihan hidup mereka. Termasuk saya, yang mulai bertanya-tanya mengapa saya tidak memilih meliput lomba merajut di balai desa saja. Jelas lebih sedikit formulir yang terlibat.
+
+## Anomali Waktu dan Filateli Tak Terduga
+
+Setelah urusan birokrasi selesai (dengan Pak Djatmiko menyimpan satu salinan, memberikan satu salinan kepada Agam 'untuk arsip', dan menggunakan lima salinan lainnya sebagai tatakan gelas tehnya), perjalanan dilanjutkan. Namun, segera para peserta menyadari sesuatu yang aneh. Jam tangan mereka tampak tidak sinkron. Beberapa menunjukkan waktu maju lebih cepat, yang lain melambat.
+
+"Menurut perhitungan saya," kata Agam, sambil menatap jam digitalnya dengan cemas, "kita seharusnya sudah berjalan selama 45 menit, tapi jam saya baru bertambah 38 menit. Ini akan mengacaukan jadwal proyeksi saya!"
+
+Profesor Kromolek mengacungkan higrometernya. "Fascinating! Ada lonjakan kelembaban temporal yang signifikan di area ini! Jam internal realitas lokal tampaknya mengalami sedikit cegukan. Mundur sekitar lima menit setiap jamnya, jika pembacaan awal saya benar." Dia mulai mencatat dengan antusias di buku catatan kumalnya.
+
+Brenda hanya mengangkat bahu. "Waktu itu relatif," katanya singkat, dan terus berjalan. Filosofi dadakan darinya? Mengejutkan. Atau mungkin dia hanya pernah membaca itu di kalender motivasi.
+
+Kekacauan waktu ini menyebabkan beberapa disorientasi. Peserta piknik mulai menyiapkan makan siangnya terlalu awal. Pemuda pelari mulai melakukan peregangan pendinginan padahal baru setengah jalan. Kemudian, mereka sampai di sebuah genangan air yang tampak biasa saja, sisa dari gerimis lokal misterius yang baru saja berhenti. Pak Udin, sambil mencoba mengecek nomor lotre di sakunya, terpeleset. Dia tidak jatuh, melainkan seolah tersedot ke dalam genangan itu dengan bunyi plop yang lembut.
+
+Semua orang terdiam ngeri. Agam memeriksa spreadsheet-nya lagi, kolom 'Portal Dimensi Air Tergenang' masih kosong. Profesor Kromolek mendekat dengan hati-hati, mengukur 'tegangan permukaan interdimensional' genangan itu. Tiba-tiba, dengan bunyi plop yang sama, Pak Udin muncul kembali dari genangan, tampak sedikit basah dan sangat bingung. Di tangannya tergenggam sebuah brosur berwarna cerah.
+
+"Aneh," gumam Pak Udin. "Tadi saya seperti… di tempat lain. Ada pameran perangko baru, 'Seri Serangga Langka Nusantara'. Mereka punya diskon untuk anggota klub filateli." Dia menyerahkan brosur itu kepada Agam.
+
+"Filateli?" Profesor Kromolek tampak tertarik. "Apakah ada hubungan antara kebuntuan, anomali temporal, dan koleksi perangko? Ini bisa membuka cabang penelitian baru!"
+
+Saya, dari kedai kopi, hanya bisa menduga-duga. Mungkin Gang Merpati VI hanyalah lorong belakang kantor pos yang sangat, sangat buruk pengelolaannya. Atau mungkin alam semesta memang punya selera humor yang aneh dan menyukai perangko. Siapa tahu? Yang jelas, genangan air itu sekarang dihindari oleh semua peserta dengan sangat hati-hati.
+
+## Dinding di Ujung Jalan (Atau Bukan?)
+
+Setelah melewati zona waktu yang aneh dan portal filateli dadakan, akhirnya mereka melihatnya: ujung Gang Merpati VI. Berbeda dengan ekspektasi beberapa orang (terutama Profesor Kromolek yang berharap menemukan lubang cacing atau setidaknya mesin penjual otomatis yang rusak), ujung jalan itu hanyalah sebuah tembok bata merah yang tinggi dan tampak sangat kokoh. Tampak solid. Tampak definitif. Tampak… buntu.
+
+"Ini dia!" seru Agam, sedikit antiklimaks. "Menurut denah kota yang saya unduh, seharusnya tidak ada tembok di sini. Ini anomali struktural!"
+
+Brenda mendekati tembok itu. Dia memeriksanya sejenak, mengetuknya beberapa kali, lalu mengambil ancang-ancang. Dengan teriakan singkat, dia menabrakkan bahunya ke tembok. Terdengar bunyi BRAK! yang keras, diikuti oleh erangan pelan dari Brenda. Tembok itu tetap berdiri kokoh, meskipun sekarang ada retakan kecil berbentuk bahu di permukaannya. "Lebih keras dari yang terlihat," gumam Brenda sambil memijat bahunya.
+
+Profesor Kromolek segera mengeluarkan alat pemindai lainnya. "Menarik! Komposisi bata standar, tapi ada medan energi residual yang tidak biasa. Saya menduga ini bukan sekadar tembok, melainkan 'anomali spasial terkondensasi' yang memanifestasikan dirinya sebagai penghalang fisik." Dia mulai membuat diagram rumit di udara dengan jarinya.
+
+Agam menatap spreadsheet-nya dengan putus asa. "Tidak ada kolom untuk 'anomali spasial terkondensasi'. Logika saya gagal di sini."
+
+Sementara yang lain terpaku pada tembok bata yang membingungkan itu, saya, sebagai pengamat yang jeli (dan sedikit bosan), memperhatikan sesuatu yang lain. Di dinding salah satu bangunan tua di samping mereka, agak tersembunyi di balik poster iklan obat kuat 'Jamu Perkasa Pak Kumis' yang sudah pudar dan sobek, ada sesuatu yang tampak seperti… pintu? Pintu kayu kecil yang kusam, tanpa gagang yang jelas, dan tampak menyatu dengan dinding batu bata di sekitarnya. Sangat mudah untuk diabaikan. Tentu saja, para peserta terlalu sibuk dengan tembok 'resmi' di ujung jalan. Klasik. Manusia selalu fokus pada rintangan yang paling jelas, mengabaikan solusi yang tersembunyi di depan mata. Atau mungkin itu hanya pintu gudang tua yang tidak penting. Sulit untuk memastikan dari sini.
+
+## Momen Kunci yang Terabaikan dan Spidol Ungu
+
+Frustrasi mulai menjalari Agam. Rencananya, spreadsheet-nya, logikanya, semuanya berantakan di hadapan absurditas Gang Merpati VI. Dia menghela napas panjang, bersandar pada dinding bangunan di sampingnya, tepat di dekat poster Pak Kumis yang meragukan itu. Tanpa sadar, dia mengeluarkan spidol ungu neonnya dan mulai mencoret-coret tanpa tujuan di clipboard-nya. Garis-garis ungu tebal menutupi kolom proyeksi waktu dan analisis risiko.
+
+Saat itulah jarum jam di menara gereja terdekat (yang secara ajaib masih berfungsi normal) menunjukkan pukul 14:37. Entah kebetulan atau bagian dari desain aneh tempat ini, tepat pada saat itu, siku Agam yang sedang bersandar menyenggol sesuatu yang keras di balik poster Pak Kumis. Terdengar bunyi klik yang sangat pelan, hampir tidak terdengar di tengah dengungan alat Profesor Kromolek dan gerutuan Brenda.
+
+Agam, terganggu dari aksi corat-coretnya, menoleh. Dia melihat ujung spidol ungunya secara tidak sengaja telah membuat coretan kecil di permukaan kayu kusam tepat di sebelah sikunya. Dan di sebelah coretan ungu itu, sebuah garis vertikal tipis kini terlihat jelas di dinding – garis yang sebelumnya tersembunyi oleh kotoran dan poster. Itu adalah celah pintu. Pintu kayu kecil yang saya perhatikan tadi, kini sedikit terbuka, memperlihatkan kegelapan di dalamnya.
+
+Agam membeku. Dia menatap coretan ungu di pintu, lalu ke spidol di tangannya. Dia menoleh ke tembok bata merah besar yang masih menjadi pusat perhatian Profesor Kromolek dan Brenda. Lalu kembali ke pintu kecil yang terbuka. Sebuah kerutan kebingungan muncul di dahinya. Spidol ungu neonnya, benda yang dia bawa hampir sebagai lelucon, alat untuk keteraturan di tengah kekacauan, secara tidak sengaja menjadi kunci? Atau setidaknya penunjuk arah? Absurditas situasi ini bahkan melampaui kolom 'Risiko Tak Terduga' di spreadsheet-nya.
+
+Saya, dari kejauhan, hampir tersedak kopi saya. Apakah ini dia? Apakah mantan akuntan ini akan secara tidak sengaja memenangkan lomba paling absurd di kota ini karena bersandar pada waktu yang tepat sambil memegang spidol warna norak? Sungguh sebuah antiklimaks yang puitis. Atau mungkin pintu itu hanya menuju toilet umum yang sudah lama tidak digunakan. Kemungkinannya selalu ada di Gang Merpati VI.
+
+## Penaklukan yang Absurd dan Kesimpulan yang Meragukan
+
+Dengan keraguan yang jelas terlihat di wajahnya, Agam mendorong pintu kayu kecil itu lebih lebar. Tidak ada suara menyeramkan, tidak ada kepulan asap misterius. Hanya lorong sempit dan agak berdebu yang remang-remang. Dia melangkah masuk, setengah berharap menemukan dimensi lain atau setidaknya Pak Djatmiko yang meminta Formulir Izin Masuk Lorong Gelap.
+
+Ternyata, lorong itu hanya beberapa meter panjangnya. Di ujungnya, cahaya terang dan suara keramaian. Agam melangkah keluar dan mendapati dirinya berada di… gang belakang sebuah warung mi ayam yang sangat ramai. Aroma kaldu ayam dan kecap asin menyambutnya. Beberapa pengunjung warung menoleh sekilas, lalu kembali sibuk dengan mangkuk mi mereka. Dia telah keluar dari Gang Merpati VI. Bukan dengan menaklukkan tembok bata, bukan dengan memecahkan teka-teki kosmik, tapi melalui pintu samping tersembunyi yang terbuka pada pukul 14:37, yang dia temukan karena spidol ungu neonnya.
+
+Sementara itu, di dalam Gang Merpati VI, Profesor Kromolek masih sibuk mengukur 'fluktuasi kuantum' di permukaan tembok bata, sementara Brenda sedang mempertimbangkan untuk mencoba menabrak tembok itu lagi dari sudut yang berbeda. Mereka sama sekali tidak menyadari bahwa Agam telah menghilang.
+
+Beberapa menit kemudian, seorang panitia lomba yang tampak sama bingungnya menemukan Agam sedang duduk di warung mi ayam, menatap kosong ke piala flamingo plastik berlapis emas imitasi yang baru saja diserahkan kepadanya, bersama dengan sebuah voucher bertuliskan "Selamat! Makan Mi Ayam Gratis Seumur Hidup (Syarat & Ketentuan Berlaku)". Dia dinyatakan sebagai pemenang Lomba Menaklukkan Jalan Buntu Tahunan ke-42.
+
+Tentu saja, cerita resmi yang beredar kemudian sangat berbeda. Tidak ada yang menyebutkan pintu tersembunyi atau spidol ungu. Laporan resmi (yang entah bagaimana saya dapatkan salinannya) memuji "kekuatan pikiran analitis Agam Pramudya yang berhasil menemukan celah logis dalam struktur kebuntuan" dan "kemampuannya menavigasi anomali temporal-spasial dengan ketenangan seorang akuntan berpengalaman". Profesor Kromolek mendapat penghargaan khusus untuk 'kontribusi ilmiah dalam pemetaan medan energi residual', sementara Brenda dipuji atas 'semangat pantang menyerah yang menginspirasi'.
+
+Saya? Saya tahu yang sebenarnya. Kemenangan itu adalah campuran dari kebetulan murni, birokrasi yang tidak efisien, poster obat kuat yang sudah usang, dan sebuah spidol ungu neon. Tapi siapa yang akan percaya cerita itu? Jauh lebih memuaskan untuk percaya pada kekuatan pikiran atau intervensi kosmik, bukan? Dan sejujurnya, saya memang melihat pintu itu dari awal. Saya hanya tidak ingin merusak kesenangannya. Sungguh.
+
+---
+
+**Illustration:** "An absurdly long and bizarre cul-de-sac street named 'Gang Merpati VI'. At the very end, a sturdy red brick wall stands imposing. Focused intently on the wall are an eccentric, wild-haired scientist (Professor Kromolek) fiddling with strange gadgets, and a tough-looking woman (Brenda) contemplating charging the wall. Completely ignored by them, slightly to the side against a building wall with a faded 'Jamu Perkasa Pak Kumis' poster, a small, unassuming wooden door is slightly ajar, revealing darkness within. Standing hesitantly before this small open door is a bewildered-looking man in a neat short-sleeved shirt (Agam Pramudya), holding a clipboard and a bright neon purple marker, a purple streak visible near the door handle. The overall style is whimsical, slightly surreal, detailed, cartoonish yet grounded, reminiscent of humorous sci-fi illustrations."

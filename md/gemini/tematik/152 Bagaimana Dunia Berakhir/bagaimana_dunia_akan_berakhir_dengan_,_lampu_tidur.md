@@ -1,0 +1,42 @@
+# Kegelapan Total Berkat Satu Watt Saja
+
+## Seorang Pria dan Ambisinya yang Bercahaya Samar
+
+Pak Budi Santoso adalah pria yang hidup untuk keteraturan, secangkir teh melati hangat di pukul lima sore, dan, yang paling penting, pencahayaan kamar tidur yang sempurna. Bukan terang benderang yang menyilaukan, bukan pula gelap gulita yang mencekam, melainkan nuansa remang-remang spesifik yang menurutnya—setelah riset intensif selama tiga minggu di forum daring bernama ‘Pecinta Suasana Kamar Tidur Ideal’—adalah kunci menuju tidur nyenyak dan mimpi-mimpi yang tidak melibatkan dikejar badak bercula satu yang mengenakan topi fedora.
+
+Untuk mencapai nirwana pencahayaan ini, Pak Budi baru-baru ini mengakuisisi sebuah artefak teknologi modern dari situs belanja daring yang reputasinya sedikit… cair. Namanya ‘Lampu Tidur Harmoni Kosmik ZX-81’, sebuah benda plastik berbentuk jamur kancing berwarna jingga pucat yang menjanjikan “penyelarasan frekuensi alfa otak dengan getaran universal melalui spektrum foton yang diatur secara kuantum”. Deskripsi produknya juga menyertakan peringatan dalam bahasa Inggris yang diterjemahkan mesin secara serampangan: “Hindari penyesuaian kenop ‘Resonansi Realitas’ melewati skala 7 kecuali Anda siap untuk pengalaman yang sangat tidak biasa dan berpotensi membatalkan garansi alam semesta Anda.” Pak Budi, yang menganggap ini hanya jargon pemasaran berlebihan, mengabaikannya.
+
+Lampu itu memiliki satu kenop putar misterius dengan skala 1 sampai 10, tanpa label yang jelas selain simbol-simbol aneh yang tampak seperti campuran huruf hieroglif Mesir dan coretan anak TK. Malam itu, merasa pencahayaan level 4 sedikit terlalu ‘optimis’ dan level 5 agak ‘muram’, Pak Budi memutuskan untuk mencoba keberuntungannya di antara dua angka tersebut. Dengan presisi seorang ahli bedah saraf yang mencoba mengeluarkan kacang polong dari hidung pasien, dia memutar kenop itu. Jarumnya bergetar sejenak, lalu berhenti tepat di posisi—katakanlah—4.78. Lampu itu berkedip sekejap, mengeluarkan bunyi ‘plink’ yang nyaris tak terdengar, lalu kembali memancarkan cahaya jingga pucatnya yang menenangkan. Pak Budi tersenyum puas, merasa Harmoni Kosmiknya akhirnya tercapai. Dia tidak tahu bahwa bunyi ‘plink’ itu adalah notifikasi pengiriman formulir ‘Permintaan Pembatalan Eksistensi Skala Penuh’ ke Departemen Administrasi Realitas Antar-dimensi (Sub-seksi Keluhan Benda Murah).
+
+## Keanehan Pagi yang Sedikit Mengganggu Rutinitas Teh
+
+Keesokan paginya, beberapa hal terasa janggal, meskipun sulit untuk dijelaskan secara spesifik. Pertama, ketika Pak Budi menuangkan teh melatinya, warna tehnya tampak sedikit… kurang cokelat. Lebih ke arah… beige keabu-abuan, seperti warna kaus kaki yang sudah terlalu sering dicuci. Kedua, koran pagi yang biasa diantar tepat pukul 06:15, hari itu datang pukul 06:15:00.000000001, sebuah keterlambatan yang secara teknis tidak signifikan namun cukup untuk membuat alis Pak Budi berkedut tidak nyaman.
+
+Di luar, keanehan berlanjut dengan cara yang lebih halus. Pak Karman, tetangga sebelah yang terkenal fanatik dengan rumput halamannya, terlihat sedang memandangi petak rumputnya dengan ekspresi bingung. Ketika Pak Budi menyapa, Pak Karman hanya bergumam, “Aneh, Bud. Semalam saya yakin rumput ini hijau. Sekarang kok warnanya jadi… magenta transparan?” Pak Budi hanya mengangguk sopan, berpikir mungkin Pak Karman terlalu banyak menghirup pupuk kompos lagi.
+
+Namun, insiden paling membingungkan terjadi saat sarapan. Pak Budi sedang menikmati roti bakar selai kacangnya ketika dia menyadari sesuatu yang fundamental salah. Roti itu, ketika tidak sengaja terjatuh dari piringnya, mendarat dengan sisi polos di atas. Bukan sisi ber-selai kacang. Pak Budi mengulanginya beberapa kali, seperti ilmuwan gila yang menguji hukum alam yang baru ditemukan. Setiap kali, roti itu mendarat dengan sisi polos di atas. Hukum Murphy tentang roti bakar telah dilanggar secara terang-terangan. Ini bukan lagi sekadar keanehan; ini adalah anomali fisika tingkat dasar. Di suatu tempat di kantor pusat alam semesta, seorang petugas magang mungkin baru saja salah mencentang kotak pada formulir ‘Konstanta Fundamental Roti Jatuh’.
+
+## Eskalasi Birokrasi Kosmik yang Tak Terhindarkan
+
+Dalam beberapa jam berikutnya, realitas mulai terurai dengan cara yang sangat membosankan dan birokratis. Bukan ledakan dahsyat atau invasi alien, melainkan serangkaian ‘penyesuaian administratif’ skala kosmik. Warna-warna mulai memudar menjadi gradasi abu-abu yang monoton. Suara kicau burung digantikan oleh dengungan frekuensi rendah yang konstan, mirip suara kulkas tua yang sedang sekarat. Gravitasi menjadi sedikit ‘negosiabel’, menyebabkan orang-orang sesekali melayang beberapa senti di atas tanah sebelum mendarat kembali dengan kikuk.
+
+Di televisi, siaran berita melaporkan fenomena aneh di seluruh dunia: Jam Big Ben di London tiba-tiba berputar mundur, Sungai Nil mengalir ke hulu, dan tim sepak bola nasional Antartika (yang keberadaannya saja sudah dipertanyakan) secara mengejutkan memenangkan Piala Dunia melawan tim gabungan Brazil-Jerman-Argentina dengan skor 78-0, meskipun pertandingan itu sendiri tidak pernah dijadwalkan atau dimainkan. Penyiar berita membacakan laporan ini dengan nada datar yang sama seperti saat melaporkan harga bawang merah terbaru. Tampaknya antusiasme juga termasuk dalam daftar hal-hal yang sedang ‘disesuaikan’.
+
+Pak Budi, kini dilanda kepanikan yang samar-samar (karena kepanikan yang intens juga tampaknya telah dihapus dari daftar emosi yang diizinkan), teringat pada lampu tidur berbentuk jamur itu. Dia berlari ke kamar tidurnya. Lampu itu masih menyala, memancarkan cahaya jingga pucatnya yang kini terasa sangat mengerikan. Di sampingnya, secarik kertas baru saja muncul entah dari mana, seperti tagihan kartu kredit yang selalu datang di saat yang paling tidak tepat. Kertas itu berkop ‘Departemen Administrasi Realitas Antar-dimensi’ dan berisi pesan singkat:
+
+“Yth. Penghuni Realitas 7-Gamma-Sigma,  
+Terima kasih atas pengajuan formulir #8876-B (Pembatalan Eksistensi Skala Penuh). Permohonan Anda telah diterima dan sedang diproses. Estimasi waktu penyelesaian: sekitar 15 menit terestrial. Mohon maaf atas ketidaknyamanan yang mungkin timbul selama proses transisi menuju Ketiadaan Absolut. Untuk pertanyaan lebih lanjut, silakan abaikan saja, karena layanan pelanggan akan dihentikan secara permanen.  
+Hormat kami,  
+Bagian Penyesuaian Akhir”
+
+## Sebuah Akhir yang Remang-Remang
+
+Dengan tangan gemetar, Pak Budi mencoba memutar kenop ‘Resonansi Realitas’ kembali ke angka 4. Tapi kenop itu macet. Dia mencoba mencabut stekernya, tetapi kabelnya seolah menyatu dengan stopkontak. Lampu itu sekarang berdenyut lembut, cahayanya semakin redup, seolah ikut mengantuk menjelang akhir segalanya.
+
+Di luar jendela, dunia tidak berakhir dengan ledakan atau rengekan, melainkan dengan semacam pemudaran bertahap. Warna magenta transparan di halaman Pak Karman kini telah memudar menjadi ketiadaan warna sama sekali. Dengungan frekuensi rendah semakin keras, bukan sebagai suara, tapi sebagai getaran yang meresonansi di tulang-tulang Pak Budi. Dia melihat rumah tetangganya perlahan-lahan menjadi transparan, lalu lenyap, meninggalkan kekosongan abu-abu.
+
+Pak Budi duduk di tepi tempat tidurnya, memandangi lampu tidur sialan itu. Ironis, pikirnya. Dia menginginkan suasana remang-remang yang sempurna, dan sekarang seluruh alam semesta akan menjadi remang-remang permanen menuju kehampaan total. Setidaknya, dia berhasil mencapai ambisinya, dalam skala yang jauh lebih besar dari yang pernah dia bayangkan. Cahaya terakhir yang dilihat Pak Budi sebelum semuanya menjadi abu-abu total adalah pendaran jingga pucat dari Lampu Tidur Harmoni Kosmik ZX-81, sebuah monumen kecil untuk akhir dunia yang paling antiklimaks dan paling tidak disengaja dalam sejarah kosmik. Bunyi ‘plink’ terakhir terdengar, kali ini menandakan bahwa formulir telah selesai diproses. Semuanya menjadi sunyi, gelap, dan sangat, sangat membosankan. Persis seperti yang mungkin diinginkan oleh seorang birokrat kosmik yang kelelahan.
+
+---
+
+**Illustration:** "A slightly panicked middle-aged Indonesian man in pajamas (Pak Budi Santoso) stares wide-eyed at a small, cheap-looking, orange mushroom-shaped night light plugged into the wall. Outside his window, houses and trees are fading into a dull grey void, and a single piece of toast floats inexplicably upwards, plain side facing down. The overall mood is absurdly mundane despite the cosmic apocalypse unfolding."

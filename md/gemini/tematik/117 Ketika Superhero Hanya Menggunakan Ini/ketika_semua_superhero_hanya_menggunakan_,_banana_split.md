@@ -1,0 +1,47 @@
+# Serangan Minggu Manis di Kota Gado Gado Raya
+
+## Fenomena Pencuci Mulut Pahlawan
+
+Di Kota Gado-Gado Raya, sebuah metropolis yang lebih terkenal karena jumlah pedagang kaki lima per kapita-nya yang memecahkan rekor dunia daripada tingkat kejahatannya (yang sebenarnya juga cukup tinggi, hanya saja kalah populer), terjadi sebuah fenomena yang membuat para kriminolog garuk-garuk kepala dan para ahli gizi menulis kolom opini yang sangat panjang dan membingungkan. Semua, dan ini benar-benar semua, aksi kepahlawanan di kota itu dilakukan dengan menggunakan satu senjata pamungkas: Banana Split.
+
+Ya, Anda tidak salah baca. Bukan sinar laser dari mata, bukan jaring laba-laba super lengket, bukan pula palu godam dari dimensi lain. Tapi sebuah kombinasi surgawi dari pisang yang dibelah dua, tiga sendok es krim (wajib vanila, coklat, stroberi), sirup coklat, krim kocok, taburan kacang, dan sebuah ceri merah menyala di puncaknya.
+
+Saya, Slamet, penjual Es Krim "Pelangi Senja" yang mangkal di sudut jalan protokol utama (yang ironisnya sering macet total tepat saat jam makan siang), telah menyaksikan keajaiban ini berkali-kali. Kemarin sore saja, saya melihat Kapten Laju, pahlawan super kebanggaan kota yang bisa berlari lebih cepat dari tagihan kartu kredit jatuh tempo, menghentikan sebuah mobil perampok yang melaju kencang. Bukan dengan membuat barikade atau melempar ban serep. Tidak. Dia berlari di samping mobil itu, menyamakan kecepatan (yang cukup impresif mengingat mobilnya jenis pick-up tua yang knalpotnya bocor), lalu dengan senyum menawan menyodorkan sebuah Banana Split ukuran jumbo lewat jendela pengemudi.
+
+Perampok itu, seorang pria bertato naga di leher yang tampak sangar, mengerem mendadak. Bukan karena takut, tapi karena terkejut dan, sejujurnya, sedikit tergiur. "Ini... buat saya?" tanyanya, nada sangarnya lenyap digantikan keraguan polos. Kapten Laju mengangguk. Si perampok mengambil Banana Split itu, mencicipi sedikit krim kocoknya, lalu menghela napas panjang. "Baiklah, Kapten," katanya sambil mematikan mesin mobil. "Anda menangkap saya. Tapi boleh saya habiskan ini dulu?" Kapten Laju memberinya acungan jempol sebelum si perampok dengan sukarela menunggu polisi datang sambil menikmati hidangan penutupnya. Aneh? Tentu saja. Tapi di Kota Gado-Gado Raya, ini adalah pemandangan Selasa sore yang normal.
+
+## Investigasi Rasa Vanila Coklat Stroberi
+
+Budi Prakoso, seorang jurnalis muda penuh semangat dari "Koran Kemarin Sore" (surat kabar dengan tingkat akurasi yang, yah, setara dengan ramalan cuaca jangka panjang), mencoba menginvestigasi fenomena ini. Dia menduga ada konspirasi besar di baliknya. Mungkin ada lobi kuat dari Serikat Petani Pisang Ambon atau Konglomerat Pabrik Es Krim Tiga Rasa.
+
+Dia mencoba mewawancarai beberapa pahlawan. Ratu Sendok, yang kekuatannya adalah kemampuan telekinetik terbatas pada peralatan makan, hanya berkomentar, "Kombinasi rasa dan teksturnya itu lho, Mas. Dingin, manis, lembut, ada renyahnya kacang. Sungguh perpaduan sempurna untuk menghentikan niat jahat." Pria Lakban, yang bisa mengeluarkan lakban super kuat dari ujung jarinya (berguna untuk mengikat penjahat, atau sekadar memperbaiki keran bocor), menambahkan, "Dan jangan lupakan cerinya! Itu simbol harapan di tengah kekacauan kriminalitas!" Jawaban mereka lebih mirip ulasan kuliner daripada penjelasan taktis.
+
+Situasi menjadi genting ketika muncul penjahat super baru: Profesor Intoleran. Namanya mungkin terdengar seperti keluhan umum setelah makan malam prasmanan, tapi dia sangat berbahaya. Dia menciptakan serum yang membuatnya kebal terhadap... ya, Anda bisa tebak, produk susu. Serangan Banana Split para pahlawan mental begitu saja. Kapten Laju menyodorkan Banana Split, Profesor Intoleran hanya tertawa sambil berkata, "Maaf, Nak, pencernaan saya tidak sekuat itu!" Kekacauan terjadi. Para pahlawan kalang kabut. Mereka seperti koki yang kehabisan garam, seperti politisi yang kehabisan janji.
+
+Sementara kota panik, Budi Prakoso, dalam keputusasaannya mencari berita utama, menggali arsip Balai Kota (yang arsitekturnya tampak seperti gabungan antara candi Borobudur dan tumpukan kardus mi instan). Dia menemukan sebuah artikel usang dari tahun 1982 tentang "Kebocoran Manis Besar-besaran" di Pabrik Gula Cair "Manis Menggigit". Artikel itu menyebutkan kebocoran zat aneh bernama "Sukrosium-7" yang menyelimuti separuh kota dengan lapisan tipis sirup coklat beraroma artifisial. Detail ini tampak sepele, seperti remah kacang di dasar mangkuk Banana Split. Tapi Budi merasa ada sesuatu di sana.
+
+## Rahasia di Balik Sendok Es Krim
+
+Di sinilah saya, Slamet si penjual es krim, harus angkat bicara. Budi mungkin menemukan artikelnya, tapi saya... saya ada di sana. Bukan sebagai ilmuwan seperti yang mungkin Anda duga dari plot twist murahan. Saya hanyalah seorang Slamet muda yang kebetulan sedang menikmati Banana Split di warung seberang Pabrik "Manis Menggigit" ketika ledakan kecil itu terjadi dan Sukrosium-7 tumpah ruah.
+
+Saya tidak terkena ledakannya secara langsung, tapi saya menghirup uap manis aneh itu sambil, dan ini penting, menyendok es krim vanila yang sudah bercampur sedikit lelehan pisang dan sirup coklat bawaan warung. Saya pingsan sebentar, lalu bangun dengan perasaan aneh dan keinginan kuat untuk memastikan semua orang mendapatkan pencuci mulut yang layak.
+
+Ternyata, Sukrosium-7 adalah isotop eksperimental yang gagal. Ia memiliki properti aneh: ketika terpapar enzim spesifik dari pisang matang dan protein kasein dari produk susu dalam kondisi dingin (seperti es krim), ia menciptakan medan energi kinetik berskala mikro yang bisa dimanipulasi oleh pikiran. Semakin lengkap komponen Banana Split (pisang, tiga rasa es krim, sirup, krim kocok, kacang, ceri), semakin stabil dan kuat medan energi tersebut. Ledakan itu secara tidak sengaja memberi kekuatan super kepada beberapa orang yang, seperti saya, kebetulan sedang berada di dekat sumber Sukrosium-7 dan mengonsumsi atau berinteraksi dekat dengan Banana Split pada saat itu. Kapten Laju sedang mengantar pesanan Banana Split, Ratu Sendok sedang mencuci mangkuk bekas Banana Split, Pria Lakban sedang mencoba merekatkan kembali pisang yang patah untuk Banana Split adiknya. Kekuatan kami terikat pada hidangan penutup itu. Tanpanya, kami hanyalah warga biasa dengan selera fashion kostum yang dipertanyakan.
+
+Profesor Intoleran? Dia adalah anak dari kepala bagian kebersihan pabrik yang dipecat karena dianggap lalai pasca insiden itu. Dia mendedikasikan hidupnya untuk membalas dendam pada segala hal yang berhubungan dengan susu dan, secara tidak langsung, Banana Split.
+
+## Solusi Non-Laktosa Taktis
+
+Mengetahui kebenaran ini, para pahlawan putus asa. Bagaimana mereka bisa melawan Profesor Intoleran? Saya, dengan pengetahuan 'orang dalam' (atau lebih tepatnya, 'orang yang kebetulan makan es krim di waktu yang salah'), punya ide. Sukrosium-7 bereaksi dengan protein susu, bukan laktosanya.
+
+Maka, dimulailah "Proyek Sundae Strategis". Kami bekerja sama dengan beberapa kedai es krim vegan paling hipster di kota untuk menciptakan "Banana Split Non-Laktosa Taktis". Pisang tetap sama, tapi es krimnya dibuat dari susu almond, sirup coklatnya dimodifikasi secara kimiawi untuk meniru tanda energi Sukrosium-7 tanpa properti alergenik, krim kocok dari kelapa, kacang almond panggang, dan ceri organik bebas pestisida. Rasanya... sedikit berbeda, tapi secara teoretis medan energinya sama.
+
+Pertarungan klimaks terjadi di Alun-Alun Kota, tepat di depan patung pendiri kota yang sedang memegang sendok raksasa. Para pahlawan menyerbu Profesor Intoleran dengan nampan-nampan berisi Banana Split Non-Laktosa Taktis. Profesor Intoleran tertawa terbahak-bahak, mengira itu serangan putus asa. Tapi ketika Ratu Sendok melemparkan sendok es krim almond coklat yang melaju seperti peluru dan Pria Lakban menjeratnya dengan lakban rasa kelapa, tawa sang profesor berubah menjadi pekikan kaget.
+
+Akhirnya, dalam sebuah momen anti-klimaks yang sangat khas Kota Gado-Gado Raya, Profesor Intoleran tidak dikalahkan oleh serangan energi spektakuler, melainkan terpeleset genangan sirup coklat sintetis yang tidak sengaja ditumpahkan Kapten Laju saat dia mencoba melakukan manuver lari sambil menyeimbangkan tiga Banana Split di satu tangan.
+
+Kota kembali aman. Para pahlawan kini memiliki varian senjata baru yang lebih ramah pencernaan. Budi Prakoso menulis artikel berjudul "Konspirasi Laktosa Terbongkar: Bagaimana Es Krim Menyelamatkan Kota!", tapi editornya menggantinya dengan berita tentang kucing yang bisa bermain angklung. Saya kembali ke gerobak "Pelangi Senja", sesekali memberi diskon "Pahlawan Bebas Laktosa" kepada pelanggan berkostum. Hidup di Kota Gado-Gado Raya memang tidak pernah membosankan, terutama saat melibatkan pencuci mulut.
+
+---
+
+**Illustration:** "A chaotic but funny scene in a city square resembling Jakarta, featuring superheroes in slightly ill-fitting costumes awkwardly wielding large, elaborate non-dairy Banana Splits against a comically evil scientist who is slipping dramatically on a puddle of synthetic chocolate syrup. One superhero, maybe Captain Laju, is mid-run, desperately trying to balance three melting sundaes. In the background, a street vendor (Pak Slamet) calmly serves regular ice cream from his colorful cart, observing the mayhem with a knowing smile. The style should be vibrant, slightly exaggerated, reminiscent of comic book art but with a Douglas Adams-esque absurdity."

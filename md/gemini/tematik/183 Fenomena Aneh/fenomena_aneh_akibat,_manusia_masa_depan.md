@@ -1,0 +1,73 @@
+# Kucing Berbulu Statis Menggugat Walikota
+
+Purnomo Klembak adalah pria yang hidupnya ditopang oleh pilar-pilar keteraturan yang kokoh, atau setidaknya, itulah yang ia yakini dengan sepenuh hati dan separuh jadwal hariannya. Pilar utamanya adalah jadwal bus kota Rute 7B. Bukan sembarang jadwal, tetapi jadwal yang terpatri di otaknya dengan presisi seorang pembuat jam tangan Swiss yang sedikit neurotik. Pukul 07:13, Bus Biru Langit akan tiba di Halte Melati. Pukul 17:42, Bus Kuning Kenari akan membawanya pulang. Penyimpangan satu menit saja sudah cukup untuk membuat sistem pencernaan Purnomo bergejolak dan alisnya berkerut membentuk pola yang menyerupai peta topografi pegunungan terjal.
+
+Namun, selama tiga minggu terakhir, pilar-pilar itu mulai goyah seperti gigi susu yang dipaksa copot oleh benang dan gagang pintu. Kegoyahan ini dimulai bukan dengan bus, melainkan dengan sisir. Suatu pagi yang cerah dan sama sekali tidak mencurigakan, Purnomo meraih sisir plastiknya yang setia berwarna hijau lumut, hanya untuk mendapati bulu sikatnya terasa aneh di kulit kepala. Setelah inspeksi lebih dekat di bawah lampu kamar mandi 75 watt (yang untungnya masih berfungsi sebagai lampu), ia menyadari bahwa sisirnya kini memiliki bulu sikat nilon halus dan kepala sikat yang ergonomis, persis seperti sikat gigi merek 'Gigi Cemerlang' yang baru dibelinya kemarin. Di tempat sikat gigi seharusnya berada, kini tergeletak sebuah sisir plastik hijau lumut. Mereka telah bertukar fungsi, identitas, dan mungkin, diam-diam, bertukar cerita tentang ketombe dan sisa pasta gigi semalam.
+
+Purnomo, meskipun terguncang, mencoba rasional. Mungkin ia salah ambil dalam kantuk. Mungkin semalam ia tidak sengaja menyikat giginya dengan sisir. Pikiran itu cukup mengerikan untuk membuatnya menelan ludah dengan susah payah. Ia memutuskan untuk mengabaikannya, sebuah keputusan yang nantinya akan ia sesali seperti keputusannya membeli celana korduroi berwarna jingga terang tahun lalu.
+
+## Fenomena Substitusi dan Jadwal yang Berdansa Liar
+
+Kejadian sisir-sikat gigi hanyalah pembuka dari sebuah opera absurditas yang tampaknya ditulis oleh dramawan yang sedang mabuk berat jus belimbing wuluh. Seminggu kemudian, remote televisi Purnomo mulai menunjukkan kecenderungan aneh untuk mengontrol kipas angin di apartemen Bu Rengganis, tetangganya di lantai atas. Hal ini menyebabkan beberapa pertukaran verbal yang canggung di tangga darurat, di mana Bu Rengganis menuduh Purnomo sengaja membuat kipas anginnya menyala di tengah malam untuk mendinginkan 'agen-agen reptilian' yang ia yakini bersembunyi di saluran ventilasi Purnomo. Purnomo, di sisi lain, hanya ingin menonton ulang episode serial detektif favoritnya, "Inspektur Kumis Melintang".
+
+Yang lebih meresahkan Purnomo daripada potensi invasi reptilian adalah apa yang terjadi pada Rute 7B. Jadwalnya tidak lagi bisa diandalkan. Bus tidak datang terlambat atau terlalu cepat secara acak; oh, itu terlalu sederhana untuk alam semesta yang tampaknya baru saja menemukan tombol ‘acak semua’. Bus-bus Rute 7B kini tiba pada waktu-waktu yang ditentukan oleh persamaan matematika yang tampaknya melibatkan konstanta Pi, jumlah burung dara yang hinggap di atap halte dalam lima menit terakhir, dan harga saham perusahaan pembuat acar bawang bombay di pasar internasional.
+
+Purnomo, dalam upayanya yang putus asa untuk mempertahankan kewarasannya, mulai mencatat waktu kedatangan bus dengan cermat di buku catatan kecil bersampul kulit imitasi buaya. Ia menghabiskan malam-malamnya mencoba memecahkan kode jadwal baru ini, mengabaikan tumpukan dokumen arsip di kantornya yang semakin meninggi dan mengancam akan menelan mejanya hidup-hidup. Ia menemukan pola, tentu saja ia menemukan pola. Pola itu rumit, elegan dalam keabsurdannya, tetapi sama sekali tidak berguna untuk tujuan praktis mencapai kantor tepat waktu.
+
+"Hari ini bus datang pada pukul akar kuadrat dari 713 dikali logaritma natural dari jumlah ubin pecah di trotoar depan," gumamnya pada suatu pagi sambil menatap nanar ke arah halte yang kosong. Seekor kucing oranye dengan bulu mencuat ke segala arah menatapnya balik, seolah mengerti dan bersimpati, sebelum menggosokkan badannya ke tiang halte dan menghasilkan percikan listrik statis kecil yang membuat lampu neon halte berkedip sesaat.
+
+Ah, ya. Kucing-kucing. Mereka adalah bagian lain dari teka-teki yang semakin rumit ini. Kucing-kucing di lingkungan Purnomo, biasanya makhluk-makhluk malas yang hanya tertarik pada tidur siang dan isi mangkuk makanan mereka, mulai menunjukkan perilaku yang sangat tidak lazim. Mereka sering terlihat berkumpul di taman pada malam hari, duduk dalam formasi geometris yang presisi—terkadang segitiga sama sisi, terkadang heksagon, dan pada satu kesempatan yang sangat membingungkan, sebuah dodekahedron yang hampir sempurna jika saja si Putih Belang tidak memutuskan untuk mengejar ekornya sendiri di tengah-tengah formasi.
+
+Lebih aneh lagi, bulu mereka tampaknya mengakumulasi listrik statis dalam jumlah yang tidak masuk akal. Mengelus seekor kucing kini menjadi aktivitas berisiko tinggi, setara dengan menjabat tangan belut listrik yang sedang bad mood. Beberapa warga melaporkan bisa menyalakan lampu LED kecil hanya dengan menempelkannya ke punggung kucing mereka. Ada desas-desus tentang kompetisi lingkungan informal untuk "Kucing Paling Elektrik Tahun Ini", dengan hadiah utama berupa satu kaleng tuna premium dan kupon diskon untuk jasa penangkal petir rumahan.
+
+## Mencari Jawaban di Labirin Birokrasi dan Jamu Gendong
+
+Purnomo Klembak bukanlah tipe orang yang mudah menyerah pada kekacauan. Obsesinya pada keteraturan kini telah bermetamorfosis menjadi obsesi untuk memahami ketidakteraturan ini. Ia memutuskan untuk mengambil tindakan. Tindakan pertamanya, seperti biasa bagi warga negara yang baik dan sedikit naif, adalah melapor ke pihak berwenang.
+
+Kunjungannya ke kantor kelurahan adalah sebuah studi kasus dalam kesia-siaan birokratis. Pak Lurah Jumanto, seorang pria paruh baya dengan kumis yang tampak sama lelahnya dengan pemiliknya, lebih tertarik pada koleksi perangko langka bergambar jamur kuping edisi terbatas daripada keluhan Purnomo tentang "anomali domestik multifaset".
+
+"Jadi, remote TV Anda mengontrol kipas angin tetangga?" tanya Pak Lurah sambil mengoleskan lem perangko dengan konsentrasi seorang ahli bedah otak. "Sudah coba ganti baterainya?"
+
+"Bukan itu masalahnya, Pak," Purnomo mencoba menjelaskan dengan sabar. "Dan kucing-kucing itu, mereka berlistrik! Dan jadwal bus..."
+
+"Ah, kucing berlistrik," potong Pak Lurah, matanya berbinar sesaat. "Saya dengar ada yang bisa menyalakan radio kecil. Mungkin bisa hemat listrik PLN, ya? Inovasi." Ia kembali fokus pada perangkonya. "Untuk remote itu, coba isi Formulir Keluhan Gangguan Properti Lintas-Fungsional nomor 3B-Omega. Rangkap tujuh, ya. Nanti akan diproses oleh divisi terkait. Mungkin butuh waktu beberapa bulan kabisat."
+
+Purnomo meninggalkan kantor kelurahan dengan perasaan lebih bingung dan segepok formulir yang tampak lebih rumit dari persamaan jadwal bus baru. Di luar, ia berpapasan dengan Bu Rengganis yang sedang menjajakan jamu gendongnya.
+
+"Sudah saya duga, Mas Purnomo!" seru Bu Rengganis, matanya menyipit penuh konspirasi. "Ini pasti ulah mereka! Reptilian dari dimensi Zeta Reticuli! Mereka mencoba mengacaukan frekuensi realitas kita dengan teknologi kontrol pikiran berbasis objek! Kucing-kucing itu adalah sensor bio-organik mereka!"
+
+Purnomo menghela napas. "Saya tidak yakin ini reptilian, Bu..."
+
+"Tentu saja tidak yakin! Mereka pandai menyamar!" Bu Rengganis menyodorkan sebotol cairan berwarna ungu keruh. "Ini, jamu 'Penangkal Interferensi Temporal dan Pembasmi Sisik Halus'. Minum tiga kali sehari sebelum jadwal bus yang tidak pasti. Akan melindungi medan aura Mas dari manipulasi kuantum."
+
+Purnomo membeli sebotol, lebih karena tidak ingin berdebat daripada percaya pada khasiatnya. Rasanya seperti kaus kaki basah yang direndam dalam air cuka, tapi setidaknya itu memberinya sesuatu untuk dilakukan selain menatap formulir 3B-Omega.
+
+Dalam keputusasaannya, Purnomo mulai memperhatikan detail-detail kecil yang sebelumnya ia abaikan. Salah satunya adalah sebuah brosur iklan berwarna norak yang sering ia temukan terselip di bawah pintu atau tergeletak di trotoar. Brosur itu menawarkan jasa "Pembersihan Selokan Kuantum Kilat: Mengatasi Sumbatan Dimensi dan Endapan Paradoks". Gambarnya menampilkan seorang pria tersenyum lebar mengenakan helm aneh sambil mengarahkan selang penyedot debu raksasa ke lubang selokan yang mengeluarkan cahaya pelangi. Purnomo selalu menganggapnya sampah iklan konyol dan membuangnya begitu saja. Tapi entah kenapa, kali ini ia menyimpan satu lembar, mungkin karena warnanya yang mencolok cocok dengan pola kerutan di dahinya.
+
+## Sang Narator yang Sedikit Tidak Fokus
+
+Harus diakui, mengikuti alur pikiran Purnomo Klembak bisa jadi melelahkan. Obsesinya pada detail-detail kecil seringkali membuatnya melupakan gambaran besar, seperti fakta bahwa sementara ia sibuk menghitung frekuensi kedipan lampu halte akibat gesekan kucing, tagihan listriknya sendiri membengkak karena ia lupa mematikan pemanas air yang kini, entah bagaimana, juga berfungsi sebagai pemancar radio gelombang pendek yang menyiarkan lagu-lagu keroncong tahun 70-an.
+
+Narator cerita ini pun, sejujurnya, sedikit terdistraksi. Apakah penting untuk diceritakan bahwa Pak Lurah Jumanto sebenarnya diam-diam menggunakan perangko jamurnya sebagai alat komunikasi rahasia dengan kelompok kolektor perangko bawah tanah yang berencana merebut kekuasaan filateli global? Mungkin tidak. Atau bahwa jamu Bu Rengganis sebenarnya memiliki efek samping ringan berupa kemampuan melihat warna-warna baru yang tidak ada dalam spektrum cahaya normal? Bisa jadi relevan, tapi sulit untuk dijelaskan.
+
+Intinya adalah, Purnomo merasa semakin dekat dengan jawaban, meskipun jawaban itu mungkin tersembunyi di balik lapisan-lapisan kesalahpahaman dan informasi yang tidak lengkap. Ia mulai mengembangkan teorinya sendiri. Mungkin ada kebocoran gas aneh dari pabrik kimia terdekat yang memengaruhi fungsi saraf objek mati? Atau mungkin ini adalah efek samping dari menara pemancar 7G baru yang dipasang secara diam-diam oleh pemerintah untuk mengontrol pola pikir warga melalui resep masakan yang disiarkan langsung ke otak? Teori terakhir ini terasa paling masuk akal baginya saat itu, terutama setelah ia mendapati dirinya tiba-tiba sangat ingin membuat gulai kambing padahal ia seorang vegetarian.
+
+## Brosur Penyelamat dan Kalibrasi Ulang yang Aneh
+
+Puncaknya terjadi pada suatu sore yang mendung, ketika Purnomo, dalam keadaan frustrasi maksimal karena busnya terlambat tepat 3,14159 menit (sebuah penghormatan matematis yang keterlaluan), memutuskan untuk mencoba 'mengkalibrasi ulang' halte bus itu sendiri. Ia mengeluarkan buku catatannya, kalkulator ilmiahnya, dan sebatang kapur tulis yang ia pinjam (tanpa izin) dari sekolah dasar terdekat. Ia mulai menggambar diagram-diagram rumit di trotoar, mencoba memprediksi kedatangan bus berikutnya berdasarkan teorinya tentang rotasi bumi, siklus kawin capung, dan rating acara memasak di televisi lokal.
+
+Saat itulah ia tidak sengaja menjatuhkan brosur "Pembersihan Selokan Kuantum Kilat" yang ia simpan. Brosur itu mendarat tepat di tengah diagram kapurnya, dengan gambar pria berhelm aneh menunjuk langsung ke simbol Pi yang baru saja ia gambar. Tiba-tiba, Purnomo memperhatikan sesuatu yang aneh pada brosur itu. Di sudut kanan bawah, tercetak dengan huruf sangat kecil dan hampir tak terlihat, ada serangkaian simbol aneh yang tampak seperti instruksi lipat origami yang sangat rumit.
+
+Didorong oleh intuisi putus asa atau mungkin efek samping jamu Bu Rengganis, Purnomo mulai melipat brosur itu mengikuti simbol-simbol aneh tersebut. Kertasnya terasa aneh, kaku namun lentur, tidak seperti kertas brosur biasa. Setelah beberapa lipatan yang membingungkan, brosur itu membentuk sebuah objek kecil berbentuk seperti kumbang metalik yang tidak aerodinamis.
+
+Begitu lipatan terakhir selesai, objek kertas itu bergetar sesaat dan mengeluarkan dengungan rendah. Lampu halte di atasnya berkedip cepat, lalu stabil. Kucing oranye yang sedang tidur di bangku halte tiba-tiba melompat, bulunya tidak lagi mencuat statis, melainkan licin dan normal. Dan tepat pada saat itu, Bus Biru Langit Rute 7B muncul di tikungan, tiba tepat... yah, tidak tepat waktu menurut jadwal lama, tetapi setidaknya waktunya tampak lebih waras, hanya terlambat lima menit standar yang bisa ditoleransi.
+
+Di dalam bus, Purnomo memperhatikan bahwa remote AC kini hanya mengontrol AC, bukan jendela otomatis. Ia mencoba menyisir rambutnya dengan sisir (yang kini kembali menjadi sisir) dan tidak merasakan sensasi bulu sikat gigi. Fenomena substitusi objek tampaknya telah mereda.
+
+Apakah masalahnya selesai? Tidak sepenuhnya. Keesokan harinya, Purnomo menemukan bahwa keran air di dapurnya kini mengeluarkan jus jeruk nipis encer setiap hari Selasa antara pukul 9 dan 10 pagi. Dan kucing-kucing, meskipun tidak lagi berlistrik, kini memiliki kemampuan kolektif untuk memprediksi hasil pertandingan catur tingkat kelurahan dengan akurasi yang mengkhawatirkan.
+
+Purnomo, entah bagaimana, merasa lebih tenang. Kekacauan itu tidak hilang, hanya berubah bentuk menjadi jenis kekacauan baru yang mungkin sedikit lebih mudah dikelola. Ia menyimpan kumbang kertas dari brosur itu di laci mejanya, di samping formulir 3B-Omega yang belum terisi dan sebotol jamu ungu yang setengah kosong. Ia menyadari bahwa keteraturan mungkin hanyalah ilusi yang nyaman, dan hidup di dunia yang terus-menerus dikoreksi oleh algoritma ceroboh dari masa depan memiliki keunikannya sendiri. Setidaknya, ia tidak perlu lagi membeli jus jeruk nipis setiap hari Selasa. Dan siapa tahu, mungkin prediksi catur kucing-kucing itu bisa berguna untuk taruhan kecil-kecilan. Pilar-pilar keteraturan Purnomo Klembak mungkin telah runtuh, tetapi di atas reruntuhannya, ia mulai membangun fondasi baru yang lebih fleksibel, lebih absurd, dan entah kenapa, sedikit lebih menarik.
+
+---
+
+**Illustration:** "An absurd, slightly chaotic scene in a drab urban neighborhood street. Purnomo Klembak, a neurotic-looking man in slightly rumpled office attire, stands defeatedly at a bus stop, holding a complex mathematical diagram drawn in chalk on the pavement. Beside him, an orange cat glows faintly with static electricity, its fur standing on end, causing the bus stop light above to flicker erratically. In the background, a woman (Bu Rengganis) offers a murky purple potion to another confused passerby. The overall style should be reminiscent of quirky, humorous illustrations with a touch of mundane weirdness."

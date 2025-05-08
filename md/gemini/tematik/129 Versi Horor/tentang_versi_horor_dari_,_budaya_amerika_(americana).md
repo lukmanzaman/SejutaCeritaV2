@@ -1,0 +1,53 @@
+# Roti Panggang Terakhir di Perempatan Absurd
+
+## Ketika Ban Mobil Memutuskan untuk Berfilsafat
+
+Bartholomew "Barty" Bumble, seorang pria yang dedikasinya pada penyebaran pengetahuan melalui penjualan ensiklopedia cetak di era digital hanya bisa disaingi oleh ketidakberuntungannya yang konsisten, mendapati dirinya terdampar. Bukan terdampar di pulau tropis dengan kelapa melimpah (yang setidaknya akan berguna untuk hidrasi), melainkan di pinggiran kota yang paling sempurna, paling steril, dan paling mencurigakan yang pernah diciptakan oleh imajinasi seorang perencana kota yang mungkin terlalu banyak minum limun merah muda: Pleasantville Gulch.
+
+Penyebab keterdamparannya adalah fenomena otomotif yang membingungkan. Keempat ban mobil station wagon kesayangannya, yang diberi nama 'The Knowledge Wagon', secara bersamaan memutuskan untuk mengadopsi filosofi kempes total. Dan yang lebih aneh, penyebabnya tampak seperti bekas gigitan. Bukan gigitan anjing atau hewan pengerat biasa, melainkan sesuatu yang secara anatomis sangat mirip dengan... gigi geraham manusia dewasa yang agak terlalu antusias. Barty mencoba mengabaikan kemungkinan logis terakhir ini, memilih menyalahkan kombinasi yang tidak mungkin antara gravitasi lokal yang anomali dan kualitas karet ban yang meragukan.
+
+Pleasantville Gulch menyambutnya dengan hamparan halaman rumput yang dipotong sempurna, pagar kayu putih yang seragam menyilaukan, dan aroma samar pai apel yang seolah meresap ke dalam molekul udara itu sendiri. Setiap rumah tampak seperti replika persis dari rumah sebelahnya, hanya dibedakan oleh warna keset selamat datang (yang pilihannya terbatas pada 'Ceria', 'Sangat Ceria', dan 'Secara Agresif Ceria'). Dan penduduknya... oh, penduduknya. Mereka semua tersenyum. Bukan senyum sopan atau senyum ramah biasa, tapi senyum lebar permanen yang meregang hingga ke batas kewajaran anatomis, seolah otot wajah mereka telah menandatangani kontrak jangka panjang tanpa membaca klausul kecilnya.
+
+"Selamat datang di Pleasantville Gulch, tempat senyum adalah kebijakan standar!" sapa seorang wanita berpakaian apron motif ceri, mendorong kereta bayi kosong dengan antusiasme yang biasanya diperuntukkan bagi penemuan obat penyembuh segala penyakit. Barty, mencoba membalas senyum namun hanya berhasil menghasilkan kedutan gugup di sudut bibirnya, bertanya tentang bengkel terdekat.
+
+"Bengkel? Oh, tentu! Tapi apakah Anda sudah mencoba pai apel Nyonya Periwinkle? Resepnya legendaris! Konon menggunakan ekstrak kebahagiaan murni," jawab wanita itu, matanya berkilat aneh. Barty mulai curiga bahwa 'ekstrak kebahagiaan murni' mungkin adalah nama lain untuk sesuatu yang kurang legal atau setidaknya sangat aneh.
+
+## Ensiklopedia vs Pai Apel Sebuah Pertarungan yang Tidak Seimbang
+
+Upaya Barty untuk menjual Ensiklopedia Britannica edisi terbaru (lengkap dengan volume suplemen tentang Sejarah Peniti yang Mengejutkan) di Pleasantville Gulch terbukti lebih sulit daripada mencoba menjelaskan teori relativitas kepada seekor hamster. Setiap pintu yang diketuknya disambut dengan senyum yang sama lebarnya dan topik percakapan yang secara misterius selalu kembali ke dua hal: keunggulan pai apel buatan lokal dan teknik pemotongan rumput diagonal versus vertikal.
+
+"Ensiklopedia?" tanya seorang pria berjaket kardigan rajut warna pastel yang sedang memoles gnome tamannya hingga berkilau membutakan. "Apakah ada bab tentang varietas apel terbaik untuk isian pai? Granny Smith agak terlalu asam, menurut saya, tapi Golden Delicious kurang memiliki 'gigitan' eksistens... maksud saya, 'tekstur'."
+
+"Tentu saja tidak, Tuan," jawab Barty dengan kesabaran yang menipis. "Ini adalah ringkasan komprehensif tentang pengetahuan manusia, bukan katalog buah nenek Anda! Ada entri tentang fisika kuantum, sejarah Kekaisaran Ottoman, bahkan diagram terperinci sistem pencernaan cacing tanah!"
+
+Pria itu tampak kecewa. "Oh. Sayang sekali. Tapi tahukah Anda, jika Anda memotong rumput secara diagonal, ilusi optiknya membuat halaman terlihat 2% lebih luas? Fakta menyenangkan!" Dia kemudian menutup pintu dengan lembut, meninggalkan Barty merenungkan absurditas eksistensinya sendiri di teras yang sempurna itu.
+
+Barty terpaksa menginap di satu-satunya motel di kota, 'The Gingham Inn', yang kebersihannya mencapai tingkat yang hampir bersifat klinis. Tidak ada setitik debu, tidak ada noda samar di karpet, bahkan udara terasa telah disaring melalui lapisan kapas dan optimisme paksa. Malam harinya, Barty mulai memperhatikan keanehan lain. Suara dengungan rendah yang konstan, hampir tak terdengar, seolah berasal dari bawah tanah. Semua saluran televisi, setelah jam berita lokal yang ceria (yang sebagian besar melaporkan tentang kontes taman dan resep pai terbaru), hanya menayangkan iklan berulang untuk pai apel 'Periwinkle's Pies' dan pemotong rumput 'GleamCut 5000'. Dan yang paling meresahkan, tidak ada suara anak-anak bermain di luar setelah matahari terbenam. Seolah-olah mereka semua secara kolektif memutuskan untuk tidur tepat pukul enam sore, atau mungkin... sesuatu yang lain.
+
+Dia mencoba melaporkan kekhawatirannya kepada Sheriff Brody Grumbles, satu-satunya penduduk yang senyumnya tampak lebih seperti ringisan kesakitan daripada kebahagiaan murni. Sheriff, yang sedang sibuk memerangi serangan asam lambung dengan sebotol antasida seukuran termos kecil, hanya mendengus. "Dengungan? Anak-anak? Pai apel? Tuan, Anda hanya turis yang kelelahan. Mungkin Anda butuh tidur. Atau sepotong pai Nyonya Periwinkle. Itu bisa memperbaiki apa saja," katanya, sambil menepuk perutnya dengan sedih. Barty mulai merasa bahwa mungkin dirinya yang mulai gila. Mungkin udara Pleasantville Gulch mengandung semacam halusinogen ringan yang berasal dari serbuk sari bunga petunia yang terlalu bersemangat.
+
+## Misteri di Ruang Bawah Tanah Pai
+
+Didorong oleh campuran antara rasa ingin tahu yang tidak sehat dan keputusasaan murni untuk memahami tempat aneh ini (dan mungkin sedikit paranoia yang disebabkan oleh kurang tidur dan terlalu banyak spekulasi tentang gigi geraham di bannya), Barty memutuskan untuk melakukan investigasi kecil-kecilan. Sasarannya: rumah Mildred Periwinkle, sang Ratu Pai Apel yang senyumnya paling lebar dan tatapannya paling kosong, tepat pada malam Kontes Pai Apel Tahunan.
+
+Menyelinap melalui pintu belakang yang secara mencurigakan tidak terkunci (mungkin karena konsep kejahatan terlalu tidak menyenangkan untuk dipikirkan di Pleasantville Gulch), Barty mengikuti suara dengungan yang semakin keras menuju ruang bawah tanah. Dia mengharapkan menemukan sesuatu yang mengerikan – laboratorium rahasia, sekte penyembah pai, atau setidaknya koleksi gnome taman yang sangat besar.
+
+Apa yang dia temukan jauh lebih aneh dan, dalam cara yang sangat birokratis, lebih mengerikan. Ruang bawah tanah itu dipenuhi deretan manekin seukuran manusia, semuanya mengenakan pakaian rapi ala tahun 50-an dan tersenyum dengan senyum lebar yang identik dengan penduduk kota di atas. Di tengah ruangan, sebuah mesin besar yang rumit berdengung keras, memancarkan cahaya biru lembut. Panel kontrolnya penuh dengan tombol berlabel samar seperti "Tingkat Ketenangan Optimal", "Frekuensi Senyum Wajib", dan "Supresi Keluhan Ringan". Di sudut, Mildred Periwinkle duduk di meja kecil, bukan sebagai dalang jahat, tetapi lebih seperti petugas operator yang bosan, sedang merajut penutup teko berbentuk pai apel.
+
+"Oh, halo," kata Mildred tanpa mengalihkan pandangan dari rajutannya, senyumnya tetap terpaku. "Anda pasti tersesat mencari toilet. Lurus saja, lalu belok kiri di dekat generator sinkronisasi senyum."
+
+Ternyata, 'horor' Americana di Pleasantville Gulch bukanlah monster atau hantu, melainkan paksaan absolut untuk menjadi bahagia, normal, dan konformis, yang ditegakkan oleh sebuah mesin peninggalan pendiri kota – seorang visioner eksentrik bernama Jedediah Pleasant – yang terobsesi dengan citra pinggiran kota yang sempurna hingga ke tingkat patologis. Mesin itu memancarkan "Gelombang Ketenangan Suburban" yang membuat semua orang tersenyum, terobsesi pada hal-hal sepele, dan melupakan masalah nyata mereka. Penduduknya tidak jahat; mereka hanya korban dari utopia yang salah arah. Jedediah sudah lama wafat karena overdosis pai apel (ironisnya), tetapi mesinnya terus berjalan, dioperasikan oleh Mildred yang tampaknya tidak terlalu peduli.
+
+## Kebebasan yang Tidak Disengaja dan Akhir dari Senyum Paksa
+
+Dalam keadaan panik dan kebingungan total, Barty tersandung kabel listrik yang longgar. Untuk menjaga keseimbangan, dia menggapai-gapai dan secara tidak sengaja menjatuhkan tas berisi ensiklopedia kesayangannya tepat ke atas panel kontrol mesin yang berdengung itu. Volume 'H' (dari Herodotus hingga Hidrolika) menghantam tombol merah besar berlabel "JANGAN PERNAH DITEKAN KECUALI DALAM KASUS INVASIS ALIEN KOMUNIS".
+
+Mesin itu tersedak, mengeluarkan suara seperti kucing tersedak bola wol raksasa, lalu mati. Dengungan berhenti. Cahaya biru memudar.
+
+Di atas, di tengah Kontes Pai Apel, sesuatu yang luar biasa terjadi. Senyum serempak warga kota mulai goyah. Beberapa orang mengerutkan kening untuk pertama kalinya dalam beberapa dekade. Seorang wanita tiba-tiba mengeluh tentang tagihan pajaknya yang tinggi. Pria berjaket kardigan mulai berdebat sengit tentang politik lokal. Kekacauan ringan yang indah dan normal meletus. Sheriff Grumbles bersendawa keras dan mengumumkan bahwa asam lambungnya terasa jauh lebih baik sekarang karena dia tidak perlu berpura-pura menikmati pai apel rasa hambar itu.
+
+Di tengah kebingungan yang menyenangkan itu, Barty menyelinap keluar. Ajaibnya, ban mobilnya sudah terpasang kembali – tampaknya Sheriff Grumbles, dalam momen kejernihan pasca-mesin, menyadari bahwa gigi geraham di ban itu milik tupai lokal yang terlalu ambisius bernama Cyril yang telah diterornya selama bertahun-tahun. Barty masuk ke 'The Knowledge Wagon' dan melaju pergi secepat mungkin, meninggalkan Pleasantville Gulch yang kini bebas, bingung, sedikit marah, dan jauh lebih menarik. Dia tidak berhasil menjual satu pun ensiklopedia, tetapi setidaknya dia membawa pulang cerita yang jauh lebih aneh daripada sejarah peniti.
+
+---
+
+**Illustration:** "A wide-eyed, slightly disheveled salesman in a cheap suit (Barty Bumble) frantically driving away in a beat-up station wagon labeled 'The Knowledge Wagon', looking back in horror/confusion. In the rearview mirror, the town of Pleasantville Gulch is visible, with formerly Stepford-like citizens now looking confused, slightly grumpy, arguing mildly, or shrugging, amidst perfect lawns and white picket fences. A single, oversized apple pie sits forlornly on a pedestal in the town square."

@@ -1,0 +1,47 @@
+# Revolusi Kain Penyerap Air
+
+## Senja Kala Peradaban Penyerap
+
+Di Kota Basahkuyup, sebuah metropolis yang ironisnya lebih sering dilanda kemarau debu daripada hujan lebat, terjadi sebuah fenomena sosial yang merayap pelan namun pasti: orang-orang mulai melupakan fungsi hakiki dari handuk mandi. Bukan karena amnesia massal atau dekrit pemerintah yang melarang kepemilikan kain penyerap air berlebih, melainkan sebuah pergeseran nilai yang subtil, seperti pergeseran lempeng tektonik yang baru terasa getarannya ketika rumah Anda sudah miring 15 derajat.
+
+Handuk, benda persegi panjang berbahan katun atau serat mikro yang selama berabad-abad setia menemani manusia pasca-pembilasan diri, kini dianggap sebagai artefak masa lalu. Relik kuno yang hanya layak dipajang di museum kebersihan atau digunakan oleh generasi tua yang keras kepala menolak kemajuan zaman. Penyebabnya? Munculnya teknologi Pengering Tubuh Ultrasonik seri Mark VII, iklan masif dari korporasi Tisu Sekali Usap "Lembab No More!", dan yang paling berpengaruh, gerakan gaya hidup minimalis ekstrem yang menganggap memiliki lebih dari satu lap multifungsi adalah tanda kelemahan karakter.
+
+Akibatnya, pagi hari di Kota Basahkuyup dipenuhi pemandangan orang-orang yang keluar kamar mandi dalam kondisi setengah kering, mengibaskan anggota badan seperti anjing baru tercebur got, atau menggosokkan diri ke tirai jendela dengan harapan sisa air terserap oleh debu yang menempel di sana. Tingkat kelembaban rata-rata di dalam lift perkantoran meningkat 30%, menciptakan ekosistem mikro bagi lumut jenis baru yang oleh para ahli botani diberi nama Muscus bureaucraticus.
+
+## Birokrasi Lembab dan Teori Konspirasi Kering
+
+Di tengah kelesuan apresiasi terhadap handuk, hadirlah Bambang Suwiryo, seorang pegawai negeri sipil tingkat III/b di Departemen Kelembaban Nasional (DKN). DKN adalah lembaga pemerintah yang didirikan dengan tujuan mulia untuk mengatur tingkat kebasahan udara, namun dalam praktiknya lebih sering menghabiskan anggaran untuk membeli alat tulis kantor yang tidak pernah dipakai dan merencanakan studi banding ke negara-negara kering yang selalu batal karena alasan "kurangnya kelembaban dana".
+
+Bambang, pria paruh baya dengan tingkat antusiasme serendah permukaan air di musim kemarau, tiba-tiba diberi tugas maha penting: memimpin Gugus Tugas Penanggulangan Dampak Defisit Apresiasi Handuk (GTPDDAH). Tugas ini diberikan bukan karena kompetensinya, melainkan karena ia satu-satunya yang tidak berhasil menghindar saat rapat pembentukan gugus tugas berlangsung.
+
+Pekerjaan pertama GTPDDAH adalah mengidentifikasi akar masalah. Teori pun bermunculan bak jamur di dinding kamar mandi yang jarang dibersihkan. Ada yang menyalahkan perusahaan Pengering Ultrasonik yang dituduh menyebarkan rumor bahwa handuk adalah sarang kuman pemakan otak. Teori lain menuding Kering Kilat, seorang influencer gaya hidup dengan 10 juta pengikut di platform TikTuk, yang mempopulerkan tagar #HidupTanpaSerat dan mengklaim bahwa mengeringkan badan secara alami meningkatkan aura positif (meskipun para pengikutnya lebih sering terlihat menggigil kedinginan). Ini adalah umpan palsu yang sempurna, mengalihkan perhatian dari masalah sebenarnya: ketidakpedulian kolektif.
+
+Bambang, dengan sumber daya terbatas (dua staples, sebundel kertas buram, dan seorang staf magang yang lebih sibuk memilih filter untuk swafoto), merasa tugas ini lebih mustahil daripada mengeringkan lautan dengan spons cuci piring.
+
+## Partikel Ketenangan yang Hilang dan Demo Sia-sia
+
+Di tengah kebingungan birokrasi, muncul secercah harapan (atau mungkin hanya pantulan cahaya dari genangan air) dari dunia akademis. Profesor Tirta Angin, seorang ilmuwan eksentrik dari Universitas Basahkuyup jurusan Fisika Terapan dan Metafisika Kelembaban, mengajukan teori revolusioner. Menurutnya, serat handuk, terutama yang terbuat dari katun Mesir pilihan, memancarkan "Partikel Ketenangan Serat Handuk" (PKSH) yang tak terlihat. Partikel ini, saat bersentuhan dengan kulit basah, tidak hanya menyerap air tetapi juga menstabilkan medan bio-elektromagnetik tubuh, menghasilkan perasaan nyaman dan damai. Hilangnya interaksi rutin dengan handuk, klaim Profesor Tirta Angin, menyebabkan defisit PKSH dalam masyarakat, yang menjelaskan peningkatan kasus iritabilitas, kecemasan ringan, dan keinginan mendadak untuk berdebat tentang hal-hal sepele di media sosial.
+
+Teori Profesor Tirta Angin disambut dengan skeptisisme luas, terutama oleh mereka yang lebih percaya pada kekuatan kristal penyembuh atau horoskop harian. Namun, teorinya menginspirasi seorang aktivis bernama Mbak Sri Pengering. Mbak Sri, mantan pedagang handuk keliling yang bisnisnya bangkrut, memutuskan untuk memperjuangkan kembalinya kejayaan handuk. Ia menggelar aksi demo tunggal di depan gedung DKN, membawa spanduk bertuliskan "Kembalikan Hak Kami untuk Kering dan Tenang!" sambil mengibar-ngibarkan handuk bergambar karakter kartun populer tahun 90-an. Aksi ini tidak banyak menarik perhatian, kecuali beberapa anjing liar yang tertarik pada gambar kartun tersebut dan seorang wartawan lokal yang salah mengira demo itu sebagai promosi produk deterjen baru.
+
+Sementara itu, dampak ketiadaan handuk semakin terasa. Lantai stasiun kereta menjadi arena seluncur es impromptu setiap pagi. Dokumen-dokumen penting di kantor pemerintahan sering kali memiliki cap air tambahan dari tangan pegawai yang belum kering sempurna. Penjualan obat masuk angin meroket. Kota Basahkuyup secara kolektif menjadi lebih licin, lebih lembab, dan lebih mudah marah. Lapisan-lapisan masalah terus terkuak, membentuk sebuah mosaik kekacauan berskala mikro.
+
+## Puncak Kelicinan Massal
+
+Klimaks dari krisis handuk ini terjadi pada hari peresmian patung monumental "Manusia Mengering Sendiri" di alun-alun kota. Patung perunggu setinggi 15 meter itu menggambarkan sosok manusia abstrak yang sedang mengibaskan tangannya dengan gaya dramatis. Acara ini dihadiri oleh seluruh pejabat penting, selebritas lokal (termasuk Kering Kilat yang datang dengan pakaian anti-air), dan ribuan warga yang berharap mendapat camilan gratis.
+
+Namun, alam semesta, dengan selera humornya yang kadang kejam, memutuskan untuk mengirim hujan deras tepat saat walikota hendak memotong pita (yang terbuat dari bahan anti-air, tentu saja). Dalam hitungan menit, alun-alun berubah menjadi kolam lumpur raksasa. Orang-orang basah kuyup. Pengering Ultrasonik portabel yang dibawa beberapa orang kaya langsung korslet. Tisu Sekali Usap terbukti tidak efektif melawan guyuran air sebesar itu. Kepanikan melanda. Orang-orang terpeleset, saling bertabrakan, dan menyadari betapa menyedihkannya kondisi mereka tanpa sehelai kain penyerap pun. Kering Kilat, ironisnya, terpeleset genangan air dan jatuh tersungkur ke dalam lumpur, merusak citra anti-lembabnya secara permanen.
+
+Di tengah kekacauan itu, Bambang Suwiryo, yang terjebak di belakang panggung, secara tidak sengaja bersandar pada dinding palsu yang ternyata adalah pintu menuju gudang tua DKN yang terlupakan. Di dalamnya, bertumpuk-tumpuk, tersimpan ribuan handuk promosi DKN dari program kampanye "Satu Rumah Satu Handuk Cadangan" tahun 1987 yang gagal total. Handuk-handuk berwarna krem kusam dengan logo DKN yang sudah pudar.
+
+Dengan dorongan keputusasaan yang sering disalahartikan sebagai keberanian, Bambang mulai melemparkan handuk-handuk itu ke kerumunan. Awalnya, orang-orang bingung. Tapi kemudian, satu per satu, mereka mulai mengambil handuk itu, mengeringkan wajah, rambut, dan badan mereka. Desahan lega kolektif terdengar samar di antara derasnya hujan. Ada sesuatu yang primitif dan menenangkan dalam tindakan sederhana menggosokkan kain ke kulit basah. Mungkin Profesor Tirta Angin ada benarnya.
+
+## Epilog Berbahan Katun
+
+Hujan akhirnya reda. Acara peresmian gagal total, tapi sebuah kesadaran baru (atau mungkin kesadaran lama yang bangkit kembali) mulai menyebar. Orang-orang pulang dengan membawa handuk DKN tua sebagai suvenir tak terduga. Penjualan handuk di toko-toko sedikit meningkat minggu berikutnya, meskipun tidak sampai level pra-krisis. Pengering Ultrasonik masih laku, tapi kini sering disertai pembelian handuk "untuk jaga-jaga". Kering Kilat menghilang dari media sosial, kemungkinan besar sedang sibuk mencuci lumpur dari pakaian anti-airnya.
+
+DKN, dalam sebuah manuver birokrasi klasik, mengklaim keberhasilan GTPDDAH dalam "mengatasi krisis kelembaban akut" dan segera membubarkan gugus tugas tersebut untuk menghemat anggaran. Bambang Suwiryo kembali ke mejanya yang lembab, kini dengan sebuah handuk DKN tua yang selalu ia lipat rapi di laci. Ia tidak yakin apakah dunia sudah benar-benar belajar menghargai handuk, tapi setidaknya, ia pribadi tidak akan pernah lagi keluar kamar mandi tanpa sesuatu untuk mengeringkan badan. Kota Basahkuyup kembali ke tingkat keabsurdan normalnya, sedikit lebih kering, namun tetap menyimpan potensi untuk tergelincir kapan saja.
+
+---
+
+**Illustration:** "A chaotic scene in a city square during a heavy downpour. A giant bronze statue of a figure flailing its arms stands awkwardly. People are slipping and sliding in the mud, looking miserable and soaked. In the middle of the chaos, a bewildered-looking office worker in a slightly-too-large suit (Bambang Suwiryo) is standing on a makeshift stage, awkwardly tossing old, faded beige towels into the frantic crowd below. The overall mood is absurdly comical and damp."

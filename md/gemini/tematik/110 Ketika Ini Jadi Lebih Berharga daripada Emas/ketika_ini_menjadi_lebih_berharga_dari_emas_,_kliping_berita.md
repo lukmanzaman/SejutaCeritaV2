@@ -1,0 +1,53 @@
+# Kegilaan Kertas Kemarin Sore
+
+## Awal Mula yang Terlihat Biasa Saja (Tapi Tentu Saja Tidak)
+
+Bambang Sutrisno adalah definisi berjalan dari kata ‘rutinitas’. Setiap pagi, tepat pukul 07:13 (karena bus nomor 42 selalu terlambat tiga menit, dan dia butuh sepuluh menit ekstra untuk meyakinkan dirinya bahwa hari itu layak dijalani), dia tiba di Gedung Arsip Nasional Sektor VII, sebuah bangunan beton brutalist yang tampak seperti seseorang mencoba membangun benteng pertahanan menggunakan terlalu banyak semen dan terlalu sedikit imajinasi. Pekerjaannya? Mengelola tumpukan koran bekas yang menggunung, sebuah profesi yang tingkat keglamorannya berada sedikit di bawah pengumpul debu profesional. Bambang menghabiskan hari-harinya di tengah aroma khas kertas tua, debu milenial, dan keputusasaan ringan, memastikan bahwa berita tentang kenaikan harga cabai tahun 1998 tersimpan dengan aman untuk generasi mendatang yang mungkin… atau mungkin tidak… peduli.
+
+Kehidupan Bambang yang monoton, bagaimanapun, akan segera terganggu oleh kekuatan yang jauh lebih besar dan tidak dapat diprediksi daripada kenaikan harga cabai: seorang influencer gaya hidup. Namanya Eleonora Puspita Sari, seorang wanita yang berhasil membangun karir dengan memotret sudut-sudut rumahnya yang berwarna krem dan memberikan nasihat filosofis tentang cara melipat kaus kaki. Suatu Selasa sore yang membosankan, Eleonora, dalam upaya mencari konten baru (atau mungkin karena kehabisan sudut rumah berwarna krem untuk difoto), mengunggah gambar tumpukan kliping berita tua yang menguning di atas meja kayu mahoni palsunya. Captionnya berbunyi: "Menyusuri kembali fragmen jiwa masa lalu, setiap kata adalah bisikan sejarah personal yang terabaikan. #EstetikaArsip #JiwaVintage #KertasLebihBerhargaDariEmasBatanganMungkin"
+
+Normalnya, unggahan seperti itu hanya akan menghasilkan beberapa emoji hati dan komentar basa-basi. Namun, alam semesta, dalam kebijaksanaannya yang tak terbatas dan sering kali membingungkan, memutuskan bahwa inilah saatnya untuk sedikit kekacauan. Entah bagaimana, tagar #KertasLebihBerhargaDariEmasBatanganMungkin (yang jelas-jelas dimaksudkan sebagai ironi hiperbolik oleh Eleonora) menjadi viral. Orang-orang, yang mungkin bosan dengan tren roti sourdough atau merajut, mulai melihat tumpukan koran bekas di sudut garasi mereka dengan cara baru. Mereka mulai menggunting.
+
+## Eskalasi Menuju Absurditas Total
+
+Dalam beberapa minggu, apa yang dimulai sebagai tren iseng berubah menjadi epidemi kegilaan kolektif. Harga kliping berita meroket. Kliping tentang peresmian jembatan layang tahun 1985 kini dihargai setara dengan sepeda motor bekas. Iklan sirup obat batuk anak-anak dari era Orde Baru diperdagangkan di forum-forum gelap daring dengan harga yang bisa membeli apartemen studio di pinggiran Jakarta. Orang-orang mulai menggali tempat sampah dengan semangat arkeolog yang menemukan makam Firaun. Perpustakaan daerah melaporkan peningkatan kasus pencurian mikrofilm. Pasar loak yang tadinya sepi kini dipenuhi kerumunan yang saling sikut, mencari edisi langka koran ‘Sinar Pagi’ tahun 1972 yang katanya memuat resep rahasia rendang terenak sepanjang masa (sebuah klaim yang sama sekali tidak berdasar).
+
+Teori konspirasi bermunculan lebih cepat daripada jamur di musim hujan. Ada yang percaya kliping-kliping itu berisi kode tersembunyi menuju harta karun Yamashita. Yang lain yakin bahwa pola iklan baris di halaman tertentu bisa digunakan untuk memprediksi hasil lotere. Muncul pula aliran pemikiran yang menyatakan bahwa tinta cetak dari periode tertentu memiliki frekuensi resonansi yang selaras dengan chakra kekayaan. Ini adalah contoh sempurna dari apa yang terjadi ketika terlalu banyak orang memiliki terlalu banyak waktu luang dan akses internet.
+
+Di tengah hiruk-pikuk ini, muncullah Profesor Doktor Ignatius Wibowo, seorang akademisi terhormat yang biasanya menulis makalah setebal bantal tentang dekonstruksi semiotika dalam iklan layanan masyarakat. Tiba-tiba, Profesor Ignatius menjadi bintang media, tampil di acara bincang-bincang pagi dengan kaca pembesar antik, menjelaskan dengan penuh semangat "nilai historis intrinsik dan tekstur naratif tak ternilai" dari sebuah kliping berita tentang lomba panjat pinang 17 Agustus di sebuah desa antah berantah. Dia bahkan menciptakan istilah baru: "Klipingologi", studi ilmiah tentang artefak kertas berita.
+
+Sementara itu, Bambang Sutrisno mendapati dirinya dalam posisi yang sangat aneh. Gudang arsip tempatnya bekerja, yang tadinya hanya tempat penyimpanan kertas lapuk, kini dianggap sebagai Fort Knox versi selulosa. Pemerintah mengerahkan satuan pengamanan khusus, lengkap dengan anjing pelacak (yang dilatih khusus untuk mengendus aroma kertas terbitan sebelum tahun 2000). Nilai koleksi arsip itu, setidaknya di atas kertas (ironis, bukan?), melonjak hingga angka yang membuat kalkulator Bambang mengeluarkan asap. Dia tidak tahu harus merasa senang atau takut, jadi dia memilih kombinasi keduanya: panik yang membingungkan.
+
+## Birokrasi Mengambil Alih (Karena Tentu Saja)
+
+Di mana ada tren massal yang aneh, di situ pasti ada birokrasi yang mencoba mengaturnya dengan formulir. Pemerintah, melalui entitas yang baru dibentuk bernama Dinas Percetakan dan Kearsipan Nasional (Perkarsinas) – sebuah nama yang terdengar seperti hasil rapat komite yang terlalu lama – memutuskan untuk turun tangan. Kepala dinasnya, Bapak Jumadi, seorang pria dengan kumis tebal dan kecintaan pada prosedur yang rumit, segera mengumumkan pembentukan "Standar Nasional Kliping Indonesia" (SNKI).
+
+SNKI adalah sebuah mahakarya birokrasi. Kliping diklasifikasikan berdasarkan tingkat kekuningan kertas (Skala Kuning Jumadi, dari K1 ‘Krem Muda’ hingga K5 ‘Coklat Renta’), kelengkapan tepi (utuh, sobek sedikit, sobek parah, digerogoti tikus), dan bahkan "profil aromatik debu" (dengan kategori seperti ‘Lembab Perpustakaan’, ‘Loteng Nenek’, dan ‘Sentuhan Kapur Barus’). Untuk memperdagangkan kliping secara legal, seseorang harus mengisi Formulir PERKARSINAS-KLIP-001/A/Rev.3, melampirkan salinan KTP, Kartu Keluarga, Surat Keterangan Bebas Tunggakan PBB, dan sampel debu dari kliping itu sendiri (dalam kantong ziplock bersegel).
+
+Hasilnya bisa ditebak: kekacauan total. Antrean di depan kantor Perkarsinas mengular hingga ke jalan raya, menyebabkan kemacetan terburuk sejak kunjungan terakhir sebuah boyband Korea. Terjadi perkelahian kecil karena perebutan nomor antrean formulir. Pasar gelap kliping ilegal (tanpa SNKI) berkembang pesat di gang-gang sempit.
+
+Di tengah semua ini, Bambang Sutrisno menerima surat resmi berkop Perkarsinas. Dia ditawari posisi prestisius sebagai "Konsultan Ahli Kliping Nasional Tingkat Madya". Gajinya setara dengan manajer bank, tunjangannya termasuk mobil dinas (yang anehnya berbau kapur barus) dan jatah makan siang harian berupa nasi kotak standar PNS. Tugas utamanya? Menandatangani ratusan dokumen setiap hari yang berisi istilah-istilah seperti "validasi keaslian serat selulosa" dan "analisis komparatif titik tinta", yang sama sekali tidak dia pahami.
+
+## Jarum Meletus, Balon Kempis
+
+Puncak kegilaan kliping datang dan pergi secepat tren fidget spinner. Penyebab keruntuhannya, seperti penyebab awalnya, adalah Eleonora Puspita Sari. Dalam sebuah wawancara eksklusif dengan majalah gaya hidup mewah (yang ironisnya, kliping wawancaranya langsung menjadi barang koleksi paling dicari selama sekitar 45 menit), Eleonora membuat pengakuan yang menggemparkan.
+
+Ditanya tentang inspirasi di balik unggahan viralnya, dia terkikik pelan dan berkata, "Oh, itu? Sebenarnya saya baru saja didiagnosis alergi debu parah oleh dokter. Tumpukan kliping tua suami saya itu bikin saya bersin-bersin terus. Saya tidak tega membuangnya begitu saja, jadi saya foto yang bagus, tulis caption puitis, berharap ada follower yang mau mengadopsinya. Saya tidak menyangka malah jadi begini." Dia kemudian melanjutkan cerita tentang betapa leganya dia sekarang karena rumahnya bebas debu, sementara pewawancara menatapnya dengan mulut ternganga.
+
+Berita itu menyebar seperti api di tumpukan kertas kering. Dalam semalam, pasar kliping runtuh. Orang-orang menatap koleksi mereka yang berharga – kliping iklan, berita olahraga, obituari orang tak dikenal – dan menyadari bahwa mereka telah menukar tabungan pendidikan anak, dana pensiun, bahkan ginjal (menurut rumor yang belum terkonfirmasi) demi tumpukan kertas bekas karena seorang influencer sedang bersih-bersih rumah. Rasa malu kolektif menyelimuti bangsa.
+
+Profesor Doktor Ignatius Wibowo menghilang dari peredaran. Beberapa mengatakan dia mengasingkan diri di sebuah gua di Himalaya untuk merenungkan kebodohan manusia. Yang lain berspekulasi dia sedang sibuk menulis disertasi doktoral keduanya, berjudul "Disonansi Kognitif dan Fenomena Klipingonisasi Post-Milenial: Sebuah Studi Kasus tentang Ketiadaan Makna".
+
+## Kembali ke Titik Nol (Yang Sedikit Berbeda)
+
+Bambang Sutrisno kehilangan pekerjaan barunya secepat dia mendapatkannya. Perkarsinas dibubarkan, Bapak Jumadi dipindahtugaskan untuk mengepalai divisi baru yang menangani regulasi koleksi tutup botol limun (sebuah tren yang diprediksi akan segera meledak). Bambang kembali ke Gedung Arsip Nasional Sektor VII, ke tumpukan koran bekasnya yang kini kembali tidak bernilai apa-apa kecuali sebagai bahan daur ulang atau pembungkus gorengan.
+
+Suatu sore, saat sedang membereskan tumpukan koran dari tahun 1992, mata Bambang tertumbuk pada sebuah kliping kecil di pojok halaman. Itu adalah ramalan cuaca. Dengan detail yang luar biasa akurat, kliping itu memprediksi akan turun hujan deras disertai angin kencang pada tanggal, bulan, dan tahun hari ini. Bambang melihat ke luar jendela. Awan gelap menggantung rendah, dan tetes-tetes hujan pertama mulai jatuh.
+
+Dia menatap kliping di tangannya, sebuah ramalan akurat dari masa lalu yang terlupakan. Sejenak, dia merasakan getaran signifikansi kosmik. Mungkin ada sesuatu yang ajaib di kertas-kertas tua ini. Mungkin Profesor Ignatius benar. Mungkin…
+
+Kemudian perutnya berbunyi. Dia mengangkat bahu, melipat kliping ramalan cuaca itu dengan hati-hati, dan menggunakannya untuk membungkus tahu isi yang baru dibelinya dari warung sebelah. Rasanya tetap sama saja.
+
+---
+
+**Illustration:** "A bewildered man in a dusty archivist uniform (Bambang Sutrisno) sits atop a mountain of yellowed newspapers inside a gloomy, cavernous archive building. He looks confusedly at a single clipping in his hand. Around the base of the newspaper mountain, several stern-looking security guards in crisp uniforms and sunglasses stand guard with exaggerated seriousness, one holding a german shepherd sniffing suspiciously at a pile of papers. The overall mood is absurdly bureaucratic and slightly melancholic."

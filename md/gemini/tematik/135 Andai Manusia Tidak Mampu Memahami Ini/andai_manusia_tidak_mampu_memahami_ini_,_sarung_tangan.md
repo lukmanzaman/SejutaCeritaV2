@@ -1,0 +1,47 @@
+# Misteri Lima Tonjolan Lembut
+
+## Fenomena Yang Menggenggam Peradaban
+
+Di planet yang sebagian besar dihuni oleh makhluk-makhluk yang (secara umum) mampu mengikat tali sepatu, mengoperasikan pemanggang roti, bahkan sesekali mengingat di mana mereka memarkir kendaraan, ada satu konsep yang terus-menerus lolos dari genggaman kolektif mereka: sarung tangan. Bukan karena benda itu langka. Oh, tidak. Sarung tangan ada di mana-mana – terselip di laci barang hilang, teronggok di pinggir jalan raya layaknya fosil peradaban yang gagal, bahkan kadang muncul dalam paket hadiah ulang tahun dari bibi yang niatnya baik tapi pemahamannya tentang dunia nyata agak goyah.
+
+Masalahnya adalah, tak seorang pun, dari filsuf pemenang Nobel hingga balita yang baru belajar merangkak, yang benar-benar mengerti apa fungsi benda-benda aneh berbentuk tangan dengan lima tonjolan lembut ini. Mereka terlihat. Mereka bisa disentuh. Mereka bahkan memiliki bau khas (campuran antara karet samar dan keputusasaan). Tapi untuk apa? Ini adalah pertanyaan yang telah melahirkan ribuan tesis doktoral, memicu perdebatan sengit di warung kopi, dan menyebabkan setidaknya satu kerusuhan kecil di Departemen Perindustrian Tekstil Lokal.
+
+## Profesor Lumut dan Teori Rumah Siput Jemari
+
+Di garis depan pertempuran intelektual melawan kebingungan sarung tangan ini berdiri Profesor Barnabas Lumut, kepala departemen Sarungtanganologi Terapan (sebuah bidang studi yang entah bagaimana berhasil mendapatkan dana penelitian lebih besar daripada departemen fisika kuantum) di Universitas Negeri Entah Dimana. Profesor Lumut adalah pria dengan janggut yang tampaknya memiliki kesadarannya sendiri dan kacamata yang selalu melorot, memberinya ekspresi terkejut permanen, seolah-olah dia baru saja menyadari bahwa celananya dipakai terbalik (sesuatu yang, menurut catatan, pernah terjadi tiga kali selama konferensi internasional).
+
+Teori terbaru Profesor Lumut, yang diterbitkan dalam "Jurnal Ketidaktahuan Benda Jemari" (sirkulasi: 12, termasuk ibunya), adalah bahwa sarung tangan sebenarnya merupakan semacam cangkang portabel yang dirancang untuk spesies siput mikroskopis yang hidup di ujung jari manusia. "Lima tonjolan itu," jelasnya dalam sebuah seminar yang dihadiri oleh tiga mahasiswa yang salah masuk ruangan dan seorang petugas kebersihan yang sedang istirahat, "jelas merupakan kompartemen individual, memungkinkan setiap siput jemari memiliki privasi saat, yah, melakukan apa pun yang dilakukan siput jemari." Ketika ditanya mengapa tidak ada yang pernah melihat siput-siput ini, Profesor Lumut hanya tersenyum penuh teka-teki dan bergumam tentang "kamuflase kuantum" dan "konspirasi pemerintah untuk menyembunyikan kebenaran siput."
+
+## Percobaan Gagal Seorang Warga Biasa
+
+Sementara para akademisi berdebat di menara gading mereka, orang biasa seperti Joko "Jo" Purnomo harus menghadapi misteri sarung tangan dalam kehidupan sehari-hari. Jo, seorang penjual martabak yang gerobaknya sering menjadi tempat peristirahatan terakhir bagi sarung tangan yang dibuang sembarangan, suatu hari menemukan sepasang sarung tangan karet berwarna kuning cerah tergeletak di dekat roda gerobaknya.
+
+Didorong oleh rasa ingin tahu (dan mungkin sedikit kebosanan karena pelanggan sedang sepi), Jo memutuskan untuk melakukan eksperimen. Pertama, ia mencoba memakainya di kakinya. Hasilnya: tidak nyaman dan membuatnya terlihat seperti bebek yang sedang mengalami krisis identitas. Kedua, ia mencoba menggunakannya sebagai saringan teh darurat. Hasilnya: teh beraroma karet yang samar-samar tidak menyenangkan. Ketiga, terinspirasi oleh teori Profesor Lumut yang entah bagaimana sampai ke telinganya melalui gosip pasar, ia mencoba berbicara dengan sarung tangan itu, menanyakan apakah ada siput mikroskopis di dalamnya yang ingin memesan martabak. Sarung tangan itu, seperti yang diduga, tetap diam membisu. Tetangganya, Pak Bejo, seorang pensiunan guru yang kini menghabiskan waktunya memberi nasihat yang tidak diminta, menyarankan agar Jo mencoba menggunakannya sebagai topi untuk kucingnya. Kucing Jo, seekor makhluk bijaksana bernama Meongsky, hanya menatap Pak Bejo dengan pandangan menghina sebelum berjalan pergi.
+
+## Bisikan Sang Ilmuwan Pragmatis
+
+Di laboratorium steril yang terletak di seberang kota, Dr. Seruni Wulandari, seorang ahli biokimia dengan kesabaran setipis wafer, diam-diam mengamati kegilaan sarung tangan ini dengan campuran antara geli dan frustrasi. Dia telah membaca makalah Profesor Lumut (dan hampir tersedak kopinya), menyaksikan Jo mencoba berkomunikasi dengan sepasang karet kuning (melalui teropong yang dia klaim untuk "mengamati pola migrasi burung perkotaan"), dan mendengarkan teori-teori liar lainnya (sarung tangan adalah alat komunikasi alien? Pembungkus buah eksotis? Pakaian renang untuk hamster?).
+
+Secara pribadi, Dr. Seruni memiliki teorinya sendiri, teori yang begitu sederhana, begitu jelas, sehingga dia hampir malu memikirkannya: mungkin sarung tangan hanyalah... penutup tangan? Semacam topi untuk tangan? Dia membayangkan memakainya saat cuaca dingin, atau saat memegang sesuatu yang kotor. Konsep itu terasa begitu masuk akal, namun begitu radikal dalam konteks ketidakpahaman universal ini. Dia pernah mencoba menyuarakan ide ini secara samar dalam sebuah pertemuan komite, hanya untuk disambut dengan tatapan kosong dan saran halus agar dia mungkin perlu mengambil cuti panjang. Sejak saat itu, dia menyimpan teori "topi tangan"-nya untuk dirinya sendiri.
+
+## Insiden Kontainer Kuning
+
+Kekacauan mencapai puncaknya ketika sebuah kontainer pengiriman raksasa, yang seharusnya berisi suku cadang mesin pembuat onde-onde, secara misterius terguling di jalan tol utama, menumpahkan muatannya: ribuan pasang sarung tangan taman berwarna-warni. Jalanan macet total. Orang-orang keluar dari mobil mereka, menatap lautan sarung tangan dengan campuran rasa takut dan takjub. Teori konspirasi menyebar lebih cepat dari diskon akhir tahun. Apakah ini invasi? Senjata biologis? Dekorasi pesta yang sangat aneh dari sekte pemuja jari?
+
+Profesor Lumut segera tiba di lokasi kejadian, mengumumkan kepada wartawan yang berkumpul bahwa ini jelas merupakan "Manifestasi Ekstraterestrial Tingkat Lanjut," mungkin sebuah upaya komunikasi dari ras alien yang berkomunikasi melalui kode warna sarung tangan. Dia mulai mencoba menguraikan "pesan" tersebut, mengklaim bahwa kombinasi warna hijau limau dan merah muda terang jelas berarti "Serahkan semua alpukat Anda atau hadapi pemusnahan." Kepanikan ringan pun terjadi di pasar buah terdekat.
+
+## Sebuah Pencerahan yang Sia-sia
+
+Di tengah kekacauan itu, Jo Purnomo, yang terjebak macet dalam perjalanan pulang, merasakan perutnya keroncongan. Dia mengeluarkan bekal martabak telurnya yang masih panas dari gerobaknya. Saat hendak mengambilnya, tangannya tersentak karena panas. Dia melihat ke sekeliling, matanya tertuju pada sepasang sarung tangan karet kuning – bukan yang dia temukan sebelumnya, tapi salah satu dari ribuan yang berserakan di jalan. Dalam momen yang bukan didorong oleh pemikiran logis melainkan refleks putus asa untuk melindungi tangannya dari panas dan kecintaannya pada martabak, Jo menyelinapkan tangannya ke dalam salah satu sarung tangan itu. Dan kemudian... dia mengambil martabak panas itu. Tanpa rasa sakit. Tanpa melepuh.
+
+Jo terdiam. Dia menatap tangannya yang bersarung tangan, lalu ke martabak, lalu kembali ke tangannya. Dia mencoba melepas sarung tangan itu dan menyentuh martabak lagi. Panas. Dia memakainya kembali. Tidak panas. Sebuah bola lampu metaforis yang sangat terang, mungkin setara 100 watt, meledak di atas kepalanya. Dia mengerti. Benda ini... untuk melindungi tangan!
+
+Dengan semangat seorang nabi yang baru menerima wahyu, Jo mencoba menjelaskan penemuannya kepada orang-orang di sekitarnya. "Lihat! Ini untuk tangan! Supaya tidak panas! Atau kotor!" teriaknya, sambil melambai-lambaikan martabaknya.
+
+Orang-orang menatapnya seolah dia baru saja menyarankan agar mereka mencoba terbang dengan mengepakkan telinga. Seorang wanita dengan sopan bertanya apakah dia baik-baik saja. Seorang pria menawarinya air mineral, menduga dia dehidrasi. Profesor Lumut, yang kebetulan berada di dekatnya, menepis penemuan Jo sebagai "halusinasi akibat paparan uap aspal yang berlebihan" dan melanjutkan analisis kode warna aliennya.
+
+Jo menghela napas. Dia melihat martabaknya, lalu ke lautan sarung tangan yang membingungkan dunia. Dia mengenakan sarung tangan keduanya, mengambil martabaknya dengan nyaman, dan mulai makan dalam diam. Mungkin, pikirnya, beberapa misteri memang lebih baik dibiarkan tak terpecahkan oleh orang banyak. Setidaknya tangannya tidak melepuh. Dan martabaknya masih enak. Dunia terus berputar, sama bingungnya seperti biasa, mungkin besok mereka akan mulai mempertanyakan fungsi sebenarnya dari penjepit kertas.
+
+---
+
+**Illustration:** "A chaotic street scene in Jakarta, overflowing with thousands of brightly colored garden gloves spilling from an overturned shipping container. In the foreground, a man wearing a street vendor apron (Joko) is calmly eating a 'martabak' while wearing one yellow rubber glove, looking slightly exasperated. In the background, a professor with wild hair and slipping glasses (Professor Lumut) is dramatically gesturing at the gloves, explaining his alien communication theory to confused reporters and onlookers. The overall style should be absurdist cartoonish realism, reminiscent of Douglas Adams' book covers."

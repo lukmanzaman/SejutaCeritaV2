@@ -1,0 +1,37 @@
+# Lompatan Keberuntungan Menuju Kolam Mi Instan
+
+## Fenomena Finansial yang Memacu Adrenalin
+
+Di era ketika orang bersedia melompat dari tebing hanya demi konten media sosial yang akan dilupakan dalam tiga hari, kemunculan Manifestasi Kekayaan Ekstrem (MKE) seharusnya tidak terlalu mengejutkan. Namun, tetap saja mengejutkan. Bayangkan perpaduan antara kursus motivasi finansial yang terlalu bersemangat, katalog peralatan olahraga bekas, dan buku panduan ritual kuno yang diterjemahkan secara serampangan oleh aplikasi gratisan. Itulah MKE. Olahraga ekstrem terbaru ini tidak menjanjikan patah tulang atau gegar otak (meskipun keduanya tetap merupakan risiko yang signifikan), melainkan kekayaan instan. Atau setidaknya, kemungkinan kekayaan instan yang dikemas dalam formulir pelepasan tanggung jawab sepanjang dua belas halaman.
+
+Pelopornya adalah sosok flamboyan yang menamakan dirinya Profesor Raden Mas Cahyo "Bling-Bling" Adiwijoyo. Pria ini memiliki senyum selebar layar bioskop dan koleksi batik sutra yang tampaknya mampu menyerap cahaya sekitar dan mengubahnya menjadi aura kesuksesan yang meragukan. Profesor Bling-Bling mengklaim telah menyempurnakan "sinergi kinetik-spiritual", sebuah metode yang, menurut brosurnya yang dicetak di atas kertas mengkilap yang terlalu tipis, "memanfaatkan energi benturan fisik untuk membuka portal kemakmuran kuantum." Dalam bahasa awam, ini berarti melakukan hal-hal berbahaya sambil berharap rekening bank Anda tiba-tiba membengkak.
+
+## Kursus Singkat Menuju Kemakmuran (dan Potensi Cedera)
+
+Bambang "Bam" Prasetyo, seorang pria yang baru-baru ini menemukan dirinya memiliki terlalu banyak waktu luang setelah kariernya di bidang akuntansi berakhir secara mendadak (sesuatu tentang kesalahan pembulatan desimal yang melibatkan anggaran makan siang kantor selama satu dekade), tertarik pada MKE bukan karena keserakahan, melainkan kebosanan absolut. Ia menemukan iklan MKE terselip di antara pamflet kursus merajut dan diskon pijat refleksi di papan pengumuman kelurahan.
+
+Sesi orientasi MKE diadakan di sebuah gelanggang olahraga tua yang berbau campuran kapur barus dan keputusasaan samar. Profesor Bling-Bling, berdiri di atas tumpukan matras yoga yang sudah kempes, menjelaskan prinsip dasar. "Saudara-saudara pencari kemakmuran!" gemanya melalui sistem pengeras suara yang sesekali mengeluarkan bunyi mendengung. "Lupakan afirmasi membosankan di depan cermin! Lupakan visualisasi sambil minum teh herbal! Kekayaan sejati menuntut... getaran!"
+
+Getaran yang dimaksud, ternyata, melibatkan serangkaian aktivitas yang semakin absurd. Tingkat pemula dimulai dengan "Lari Visualisasi Aset"—berlari sprint di tempat sambil meneriakkan merek mobil mewah atau kode saham acak. Tingkat menengah memperkenalkan "Meditasi Gravitasi Finansial", yang pada dasarnya adalah panjat tebing di dinding yang licin karena sengaja dilumuri minyak kelapa, sambil menggumamkan mantra tentang arus kas positif. Peralatannya pun tak kalah aneh: helm sepeda yang dimodifikasi dengan antena kecil ("Untuk menangkap frekuensi kekayaan," jelas Profesor), sepatu roda dengan sol yang dilapisi kristal kuarsa imitasi, dan "Rompi Resonansi Rupiah" yang bergetar secara acak dan membuat pemakainya merasa seperti ponsel raksasa.
+
+Bambang, dengan skeptisisme alaminya yang diasah selama bertahun-tahun memeriksa klaim biaya perjalanan dinas, mengamati para peserta lain. Ada seorang ibu rumah tangga yang mencoba melakukan wall flip sambil meneriakkan, "Deposito! Deposito!" Ada seorang pemuda berambut gondrong yang melakukan parkour di atas tumpukan ban bekas, sesekali berhenti untuk berkonsultasi dengan aplikasi "Djinn Digital 7.0" di ponselnya. Aplikasi itu, menurut deskripsinya, menggunakan algoritma berbasis lokasi untuk mendeteksi "hotspot energi moneter laten". Sejauh ini, hotspot terdekat yang terdeteksi adalah warung kopi sebelah.
+
+## Puncak Perjuangan Kuantum
+
+Puncak dari kurikulum MKE adalah "Ritual Sinkronisasi Akuatik Alfamart". Ini adalah acara eksklusif, hanya untuk anggota Platinum Plus (yang keanggotaannya setara dengan uang muka KPR sederhana), dan dianggap sebagai jalur tercepat menuju kekayaan tak terhingga. Ritual ini, seperti yang dijelaskan Profesor Bling-Bling dengan mata berbinar, melibatkan "penyelarasan chakra finansial melalui medium cair yang diperkaya karbohidrat."
+
+Tempatnya adalah kolam renang anak-anak yang telah dikosongkan airnya dan diisi dengan—Bambang harus memeriksa catatannya dua kali—ribuan bungkus mi instan rasa kari ayam yang telah diseduh dengan air hangat suam-suam kuku. Di tengah kolam mi itu, para peserta (mengenakan pakaian selam lengkap dengan Rompi Resonansi Rupiah di luarnya) harus melakukan gerakan renang indah tersinkronisasi sambil menatap layar kedap air yang menampilkan grafik naik turunnya harga bawang merah secara real-time. Konon, kombinasi aroma kaldu ayam sintetis, gerakan ritmis, dan volatilitas pasar agrikultur akan menciptakan "lubang cacing finansial" langsung ke brankas Bank Swiss imajiner.
+
+Bambang, entah bagaimana berhasil meyakinkan dirinya (atau mungkin hanya terhipnotis oleh aroma MSG yang pekat) untuk ikut serta. Saat ia mencoba melakukan gerakan "Putaran Kemakmuran Camar" di antara gumpalan mi dan sayuran kering yang mengambang, ia tidak bisa tidak bertanya-tanya bagaimana hidupnya sampai pada titik ini. Di sebelahnya, seorang pria paruh baya dengan kumis tebal tampak hampir tenggelam saat mencoba meneriakkan, "Obligasi! Berjangka! Reksa Dana!" melalui snorkelnya.
+
+Tiba-tiba, Rompi Resonansi Rupiah milik Bambang bergetar hebat, jauh lebih kuat dari biasanya. Layar kedap air di depannya berkedip-kedip liar sebelum menampilkan pesan: "SELAMAT! ANDA TELAH MEMENANGKAN PASOKAN TAHUNAN TISU BASAH AROMA MELATI!"
+
+## Epilog yang Agak Lembab
+
+Tidak ada kekayaan instan yang muncul hari itu, kecuali bagi Profesor Bling-Bling yang segera menghilang setelah mengumpulkan biaya keanggotaan Platinum Plus terakhir. Para peserta MKE ditinggalkan dalam keadaan basah, berbau kaldu ayam, dan memegang berbagai macam hadiah hiburan yang tidak jelas—voucher diskon 10% untuk jasa sedot WC, langganan majalah perikanan selama tiga bulan, dan dalam kasus Bambang, tisu basah yang cukup untuk membersihkan seluruh stadion.
+
+Fenomena Manifestasi Kekayaan Ekstrem memudar secepat kemunculannya, digantikan oleh tren berikutnya: Yoga Kambing Metafisik, yang melibatkan meditasi bersama kambing yang (konon) dapat membaca aura negatif dan mengubahnya menjadi pupuk organik premium. Bambang Prasetyo kembali ke kehidupannya yang tenang, meskipun sekarang ia memiliki persediaan tisu basah yang membingungkan dan keengganan permanen terhadap mi instan rasa kari ayam. Kadang-kadang, ketika ia membersihkan mejanya dengan salah satu tisu basah kemenangannya, ia bersumpah bisa mencium aroma samar keputusasaan dan MSG. Atau mungkin itu hanya imajinasinya. Sulit untuk membedakannya akhir-akhir ini.
+
+---
+
+**Illustration:** "A slightly overweight man in a full scuba suit (with a ridiculous vibrating vest over it) attempting synchronized swimming moves in a shallow pool filled entirely with soggy instant noodles and floating vegetable packets. He looks confused and slightly panicked, staring at a waterproof tablet displaying wildly fluctuating graphs of onion prices. Another participant nearby is flailing comically. The setting is a dilapidated indoor sports hall under fluorescent lights. Whimsical, absurd, slightly pathetic."

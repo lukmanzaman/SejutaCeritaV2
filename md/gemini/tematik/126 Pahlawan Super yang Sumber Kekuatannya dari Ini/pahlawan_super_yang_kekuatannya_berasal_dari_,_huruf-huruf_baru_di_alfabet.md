@@ -1,0 +1,49 @@
+# Alfabet yang Merepotkan Bambang
+
+### Sebuah Hari Biasa yang Kurang Ajar
+
+Bambang Alfabetiawan, seorang pria yang namanya terdengar seperti hasil komite yang terlalu banyak minum kopi luwak, menjalani hidup yang sebagian besar dihabiskan untuk memastikan bahwa koma diletakkan di tempat yang benar dan titik tidak berkeliaran tanpa pengawasan. Ia adalah korektor aksara di "Kabar Senja", sebuah surat kabar lokal di Bandung yang oplahnya terus menurun seiring dengan meningkatnya minat masyarakat pada video kucing bermain piano di internet. Pekerjaannya, sejujurnya, tidak terlalu mendebarkan, kecuali mungkin saat ia menemukan salah ketik epik seperti "Presiden meresmikan jamban negara" padahal seharusnya "jembatan".
+
+Kehidupan Bambang yang teratur dan penuh prediktabilitas—bangun, sarapan bubur ayam tanpa kerupuk (karena remahannya mengganggu), bekerja, makan siang nasi timbel, bekerja lagi, pulang, menonton berita lokal yang menampilkan wawancara dengan pedagang kaki lima yang mengeluhkan harga cabai, lalu tidur—mendadak mengalami guncangan seismik linguistik pada suatu Selasa pagi yang lembap. Saat sedang mengoreksi artikel tentang festival layang-layang internasional yang entah kenapa diadakan saat musim hujan, pensil merah 2B kesayangannya tergelincir dan secara tidak sengaja menambahkan beberapa goresan aneh di antara huruf 'P' dan 'Q'. Goresan itu membentuk simbol yang belum pernah ia lihat: sesuatu yang mirip gabungan antara pretzel yang menyerah pada hidup dan tanda tanya yang kebingungan, katakanlah kita sebut itu **Þłøp**.
+
+Saat itulah hal aneh terjadi. Kertas di mejanya tiba-tiba terasa licin seperti belut yang dilumuri oli. Setumpuk draf artikel tentang "Pentingnya Menjaga Kebersihan Selokan" meluncur jatuh dengan bunyi 'plop' yang menyedihkan, persis seperti suara kekecewaan yang membentur beton basah. Bambang, yang mengira ini hanyalah efek samping kurang tidur atau bubur ayam yang kurang segar, mengabaikannya. Setidaknya, begitulah yang ia ingat. Ingatan Bambang, harus diakui, terkadang seandal ramalan cuaca di musim pancaroba.
+
+### Munculnya Vokalisasi yang Meresahkan
+
+Masalahnya tidak berhenti di situ. Seminggu kemudian, saat mencoba menulis catatan pengingat untuk membeli terasi, Bambang tanpa sadar menggambar simbol lain yang aneh: deretan empat huruf 'Z' yang berdempetan dengan aksen keriting di atasnya (**Жжжж**). Seketika, ruangan redaksi dipenuhi suara dengungan rendah yang ganjil, mirip suara kulkas tua yang sedang merenungkan tagihan listriknya. Beberapa rekan kerjanya mengeluh pusing, sementara editor, Pak Hardiman, yang sedang berusaha keras memahami meme terbaru, tiba-tiba tertidur pulas di depan komputernya, dagunya menempel di keyboard menghasilkan serangkaian huruf acak yang kemudian, ironisnya, diterbitkan sebagai tajuk rencana keesokan harinya ("Ghjkl;dfs Pembangunan Infrastruktur Melesat").
+
+Kejadian-kejadian sporadis ini terus berlanjut. Sebuah huruf yang terdengar seperti orang menginjak Lego tanpa alas kaki (**Œügh**) muncul saat Bambang mencoba menulis resep sambal, menyebabkan Pak Hardiman (lagi-lagi dia) merasakan sengatan tajam nan singkat di jempol kakinya, membuatnya melompat sambil meneriakkan kata-kata yang tidak layak cetak. Lalu ada **§kωïrrl** , simbol yang menyerupai tupai dalam kepanikan eksistensial (maaf, maksudnya kepanikan biasa), yang muncul saat Bambang mengisi formulir cuti. Akibatnya, mesin fotokopi di sudut ruangan mulai mencetak ratusan salinan formulir cuti Bambang, semuanya dengan tanggal yang salah dan tanda tangan yang terlihat seperti ceker ayam mabuk.
+
+Bambang mulai curiga bahwa ini bukan sekadar kebetulan atau efek samping terasi. Huruf-huruf baru ini—Þłøp, Жжжж, Œügh, §kωïrrl, dan beberapa lainnya yang muncul secara sporadis dan lebih sulit dideskripsikan—tampaknya memiliki... efek. Efek yang aneh, tidak berguna, dan sangat merepotkan. Ia, Bambang Alfabetiawan, korektor aksara yang hidupnya didedikasikan pada keteraturan linguistik, entah bagaimana telah menjadi wadah bagi anarki alfabetis. Ia adalah pahlawan super yang kekuatannya seremeh typo, selicin kulit pisang, dan seberisik kulkas tua. Sebuah kombinasi yang, terus terang, lebih cocok untuk komedi situasi daripada menyelamatkan dunia.
+
+### Sang Antagonis Tata Bahasa
+
+Tentu saja, di dunia yang terobsesi dengan aturan, penyimpangan sekecil apa pun pasti menarik perhatian pihak-pihak tertentu. Dalam kasus ini, pihak tersebut adalah Profesor Askara Purwana, kepala departemen "Pemberantasan Polusi Linguistik" di Kementerian Bahasa dan Ejaan Nasional (sebuah lembaga yang keberadaannya hanya diketahui oleh pegawainya sendiri dan mungkin beberapa pustakawan yang terlalu rajin). Profesor Askara adalah pria yang percaya bahwa inovasi terakhir dalam alfabet terjadi pada abad ke-15 dan segala sesuatu setelahnya adalah dekadensi murni. Baginya, huruf-huruf baru Bambang bukan sekadar keanehan, melainkan ancaman langsung terhadap kesucian Bahasa Indonesia Yang Baik dan Benar™.
+
+"Huruf-huruf barbar ini," Profesor Askara berpidato di depan komite penilai anggaran yang tampak bosan, "adalah virus yang menggerogoti struktur bahasa kita! Mereka tidak memiliki etimologi! Tidak ada aturan pelafalan yang konsisten! Mereka... mereka bahkan tidak ada di kamus!" (Argumen terakhir ini agak lemah, mengingat huruf-huruf itu memang baru).
+
+Profesor Askara, dengan dana riset yang entah bagaimana berhasil ia dapatkan (kemungkinan dengan mengisi formulir rangkap delapan yang sangat rapi), mulai melacak sumber "anomali linguistik" ini. Penyelidikannya, yang melibatkan analisis mendalam terhadap laporan keluhan tentang suara dengungan aneh dan insiden terpeleset misterius di sekitar kantor "Kabar Senja", akhirnya mengarah pada Bambang.
+
+Sementara itu, Bambang sendiri sedang menghadapi dilema yang lebih mendesak: bagaimana cara mengisi formulir BPJS tanpa sengaja membuat petugasnya merasakan Œügh atau menduplikasi formulirnya menjadi ribuan lembar dengan §kωïrrl. Ia juga mulai memperhatikan sebuah detail kecil yang aneh: setiap kali ia menggunakan salah satu huruf barunya, simbol ampersand (&) di papan nama toko kelontong di seberang kantornya tampak berkedip sejenak. Mungkin hanya korsleting, pikirnya. Atau mungkin ampersand itu sendiri adalah entitas kuno yang mengawasi keseimbangan alfabetis alam semesta. Bambang lebih condong pada teori korsleting.
+
+### Pertarungan di Festival Ejaan
+
+Puncak dari kekacauan ini terjadi di acara tahunan "Festival Ejaan Yang Disempurnakan" (FEYD), sebuah acara yang dihadiri oleh para puritan bahasa, guru Bahasa Indonesia yang berdedikasi, dan beberapa siswa yang dipaksa datang oleh sekolah mereka. Profesor Askara, bersenjatakan "Penghapus Fonologis Model VII" (yang tampak mencurigakan seperti penyedot debu industri yang dimodifikasi dengan banyak kabel dan lampu berkedip), menyudutkan Bambang di dekat stan lomba cerdas cermat ejaan.
+
+"Berhenti merusak bahasa, wahai agen kekacauan!" seru Profesor Askara, menyalakan alatnya yang mengeluarkan suara mendengung lebih keras dari Жжжж.
+
+Bambang, dalam kepanikannya, melakukan satu-satunya hal yang terpikirkan. Ia mengambil spidol permanen dari meja panitia dan menulis sebesar-besarnya di papan skor: **ЖжжжŒügh‽**
+
+Kombinasi itu ternyata luar biasa efektif. Dengungan rendah yang membingungkan dari Жжжж, digabung dengan sensasi nyeri tajam namun membingungkan dari Œügh (karena Bambang, dalam kejeniusan sesaatnya, menambahkan interrobang [‽] yang menyiratkan pertanyaan), menciptakan gelombang "Kebingungan yang Menyakitkan" yang membuat Profesor Askara terdiam. Otaknya yang terstruktur rapi tidak mampu memproses sensasi kontradiktif tersebut. Ia hanya berdiri mematung, mulutnya menganga, sementara Penghapus Fonologisnya mulai menyedot brosur-brosur FEYD dengan rakus.
+
+Namun, bukan itu klimaks sebenarnya. Dalam kekacauan itu, Bambang tanpa sengaja menumpahkan tinta spidolnya, membentuk simbol §kωïrrl di atas tumpukan formulir pendaftaran ulang peserta. Seketika, ribuan formulir identik bermunculan, memenuhi aula festival seperti longsoran kertas birokrasi. Para panitia menjerit, bukan karena takut pada Bambang atau Profesor, tetapi pada prospek harus memilah-milah semua formulir itu. Inilah ancaman sebenarnya: bukan pahlawan super atau penjahat super, melainkan potensi kekacauan administratif.
+
+### Kembali ke Keteraturan (yang Relatif)
+
+Profesor Askara akhirnya diamankan oleh panitia, bukan karena mencoba menghapus huruf dari eksistensi, tetapi karena dianggap bertanggung jawab atas kekacauan formulir (Penghapus Fonologisnya secara keliru dianggap sebagai mesin duplikasi ilegal). Huruf-huruf baru Bambang dinyatakan "dalam peninjauan mendalam" oleh Kementerian, sebuah status yang setara dengan menguburnya hidup-hidup di bawah tumpukan memo dan laporan tak berujung.
+
+Bambang kembali ke pekerjaannya di "Kabar Senja". Hidupnya kembali normal, atau setidaknya senormal mungkin bagi seseorang yang sesekali tanpa sengaja membuat secangkir kopi terasa sedikit licin (efek Þłøp yang samar) atau menyebabkan lampu neon berkedip dengan ritme yang aneh (sisa-sisa §kωïrrl). Ampersand di seberang jalan berhenti berkedip. Mungkin memang hanya korsleting. Atau mungkin ia hanya lelah. Menjadi simbol yang terjepit di antara kata-kata memang bukan pekerjaan mudah. Bambang bisa memahaminya. Terkadang, menjadi bagian dari sistem yang lebih besar, bahkan sistem seaneh alfabet, sudah cukup merepotkan.
+
+---
+
+**Illustration:** "A slightly bewildered Indonesian man in a batik shirt (Bambang) standing amidst a chaotic avalanche of bureaucratic forms inside a festival hall. In the background, a stern-looking professor in a lab coat is frozen mid-pose, holding a ridiculously modified vacuum cleaner spewing sparks. Weird, newly invented alphabet symbols (like Þłøp, Жжжж, Œügh, §kωïrrl) are faintly glowing around Bambang. The overall mood is comedic bureaucratic panic."

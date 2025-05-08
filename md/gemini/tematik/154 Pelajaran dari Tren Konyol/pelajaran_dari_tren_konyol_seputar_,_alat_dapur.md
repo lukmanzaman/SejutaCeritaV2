@@ -1,0 +1,41 @@
+# Perihal Pemecah Telur Otonom dan Keruntuhan Akal Sehat Dapur
+
+## Gelombang Sonik di Pagi Hari
+
+Semua ini dimulai, seperti kebanyakan bencana domestik skala kecil, dengan sebuah keinginan tulus untuk menjadi lebih baik. Dalam kasus saya, Barnabas Sudiro, penduduk Kompleks Perumahan Harmoni Sejahtera III Blok C nomor 7 (catat, Blok C, bukan Blok D yang drainasenya sering mampet), keinginan itu termanifestasi dalam bentuk AeroWhisk 5000. Benda ini, jika Anda percaya brosur digital yang dibagikan berantai di grup WhatsApp kompleks, bukan sekadar pengocok telur. Oh, bukan. Ia adalah sebuah disruptor sarapan pagi, sebuah perangkat presisi yang menggunakan gelombang sonik termodulasi untuk menyelaraskan molekul albumin dan globulin dalam telur hingga mencapai tingkat kegebuan yang sebelumnya hanya bisa diimpikan oleh koki-koki Michelin bintang tiga yang mungkin bahkan tidak ada.
+
+Tentu saja, Prudence Wiguna di nomor 9 sudah punya dua. Satu untuk telur ayam kampung, satu lagi khusus untuk telur bebek, karena menurutnya, "frekuensi resonansinya berbeda secara signifikan, Barnabas, kau harus membaca jurnal terbaru Pak Herman soal ini." Pak Herman, seorang sosok misterius yang ulasan gadget dapurnya di blog TeknoDapurNusantara.web.id dianggap setara dekret kerajaan di lingkungan kami, adalah sumber utama kegilaan ini. Tak ada yang pernah bertemu Pak Herman, tapi fotonya—seorang pria berkumis dengan kacamata tebal memegang spatula seolah itu adalah tongkat sihir—memancarkan aura otoritas yang tak terbantahkan. Jika Pak Herman bilang sebuah sendok sayur bisa meningkatkan IQ, kami mungkin akan membelinya dalam tiga varian warna.
+
+AeroWhisk 5000 bukanlah tren konyol pertama yang melanda Harmoni Sejahtera III. Kami telah melalui fase Pemotong Pisang Presisi Otomatis (yang ternyata hanya kompatibel dengan pisang Cavendish impor dengan kelengkungan 37.4 derajat, membuatnya tidak berguna untuk pisang ambon lokal kami yang bentuknya lebih anarkis), Toaster Berkata Sandi Ganda (yang lebih sering menghasilkan roti hangus karena lupa password daripada sarapan), dan Panci Pengaduk Mandiri Agresif (yang bertanggung jawab atas tiga insiden saus tomat meledak dan satu misteri hilangnya kaus kaki Pak RT yang terakhir terlihat di dekat kompor saat demo masak rendang). Setiap kegagalan ini, tentu saja, kami anggap sebagai "kurva pembelajaran" menuju efisiensi dapur nirwana.
+
+## Eskalasi Absurditas dan Misteri Pisang Ambon
+
+Tren AeroWhisk 5000, bagaimanapun, terasa berbeda. Ia lebih… fundamental. Mengocok telur adalah tindakan purba, sebuah ritual pagi yang menghubungkan kita dengan nenek moyang kita yang pertama kali menyadari bahwa cairan kuning dan bening itu lebih enak jika sedikit diaduk sebelum dipanaskan. Mengotomatisasinya dengan gelombang sonik terasa seperti langkah evolusioner berikutnya, setara dengan penemuan api atau roda, hanya saja sedikit lebih berisik dan membutuhkan colokan listrik.
+
+Prudence, tentu saja, memimpin serangan. Foto-foto telur dadar hasil AeroWhisk 5000-nya (yang, jujur saja, tampak persis seperti telur dadar biasa, mungkin sedikit lebih pucat) membanjiri grup WA, disertai komentar seperti, "Teksturnya luar biasa ringan! #AeroWhiskLife #PakHermanApproved #NoManualWhisking". Tekanan sosial menjadi tak tertahankan. Istri saya mulai menatap pengocok telur manual kami yang terbuat dari baja tahan karat dengan pandangan jijik, seolah benda itu adalah artefak Zaman Batu yang memalukan.
+
+Saya pun menyerah. AeroWhisk 5000 tiba dalam kotak minimalis yang menjanjikan masa depan cerah penuh kegebuan telur. Instruksinya rumit, melibatkan kalibrasi berdasarkan kelembapan udara dan tingkat kematangan telur (ada bagan warna yang harus dicocokkan). Penggunaan pertamanya menghasilkan suara mendengung tinggi yang membuat kucing tetangga melolong dan telur dadar yang… yah, rasanya seperti telur dadar. Tapi saya meyakinkan diri sendiri bahwa saya bisa merasakan penyelarasan molekulnya. Itu pasti ada di sana, tersembunyi di balik rasa telur yang familiar.
+
+Kegilaan mencapai puncaknya pada hari Minggu pagi, ketika hampir setiap rumah di Blok C serempak mencoba membuat sarapan sonik mereka. Mungkin karena beban kolektif dari begitu banyak AeroWhisk 5000 yang beroperasi bersamaan, atau mungkin hanya karena Perusahaan Listrik Negara sedang iseng, tiba-tiba… klik. Listrik padam.
+
+## Kegelapan, Kebenaran, dan Pengocok Manual
+
+Keheningan yang menyusul terasa aneh. Suara dengungan sonik yang sudah menjadi latar belakang pagi kami lenyap. Diikuti oleh kepanikan halus. Bagaimana cara membuat telur dadar tanpa AeroWhisk 5000? Beberapa tetangga terlihat mondar-mandir di teras, memegang telur dengan ekspresi bingung, seolah baru pertama kali melihat benda oval tersebut.
+
+Di dapur saya, setelah beberapa saat ragu, saya meraih pengocok manual kuno itu. Tangan saya terasa kaku saat mulai mengocok. Swish, swish, swish. Anehnya, gerakan itu terasa… alami. Dalam beberapa menit, telur sudah terkocok sempurna. Saat saya menuangkannya ke wajan (yang untungnya masih berfungsi di kompor gas), sebuah notifikasi muncul di ponsel saya—baterainya masih tersisa sedikit. Pesan darurat di grup WA kompleks. Seseorang telah meneruskan tautan berita: "Bocor! Memo Internal Ungkap Teknologi 'Sonik' AeroWhisk 5000 Hanyalah Suara Hair Dryer Murahan!"
+
+Artikel itu, lengkap dengan salinan memo internal yang tampaknya ditulis oleh seorang staf magang bernama Kevin ("Bagaimana kalau kita sebut saja 'penyelarasan molekuler'? Kedengarannya ilmiah, kan?"), menjelaskan bahwa gelombang sonik itu hanyalah rekaman suara pengering rambut berkualitas rendah yang diputar melalui speaker piezoelektrik kecil. Tidak ada penyelarasan molekul. Tidak ada teknologi canggih. Hanya tipuan marketing murahan. Lebih jauh lagi, investigasi susulan mengungkapkan bahwa TeknoDapurNusantara.web.id milik Pak Herman ternyata sepenuhnya dihasilkan oleh kecerdasan buatan tingkat rendah yang tugasnya hanya merangkai kata kunci populer ("inovatif", "efisien", "wajib punya") menjadi kalimat-kalimat bombastis tanpa makna. "Pak Herman" bahkan tidak nyata; fotonya dibeli dari situs stok foto dengan kata kunci "pria paruh baya antusias".
+
+Kebenaran itu menghantam Blok C lebih keras daripada pemadaman listrik. Ada semacam rasa malu kolektif yang menggantung di udara, lebih pekat dari asap telur gosong dari rumah nomor 11 yang mencoba memanggang telur utuh di atas lilin.
+
+## Pelajaran yang (Mungkin) Dipetik
+
+Ketika listrik kembali menyala beberapa jam kemudian, dunia terasa sedikit berbeda. Orang-orang mulai mengeluarkan peralatan dapur manual mereka dari dasar lemari. Prudence terlihat diam-diam memasukkan kedua AeroWhisk 5000-nya ke dalam kantong sampah daur ulang (meskipun saya curiga dia kemudian mengambilnya lagi saat tidak ada yang melihat).
+
+Saya sendiri duduk merenung sambil menyantap telur dadar manual saya, yang rasanya—jujur saja—persis sama enaknya. Pelajaran apa yang bisa dipetik dari semua ini? Bahwa kita mudah terbuai oleh jargon teknologi? Bahwa tekanan sosial bisa membuat kita membeli pengocok telur seharga motor bebek? Bahwa Pak Herman adalah konstruksi digital?
+
+Mungkin. Tapi saat saya sedang merenung, sebuah notifikasi baru muncul di grup WA. Kali ini tentang sendok kayu ukir tangan dari desa terpencil di Kalimantan yang diklaim memiliki "energi penyelarasan aura" dan bisa membuat masakan terasa lebih "berjiwa". Harganya? Cukup untuk membeli AeroWhisk 5000 bekas. Saya menghela napas. Sepertinya pelajaran sebenarnya adalah bahwa selalu ada tren konyol berikutnya yang menunggu di tikungan, dan akal sehat adalah barang langka yang tidak termasuk dalam paket penjualan. Dan saya sudah mulai bertanya-tanya, apakah sendok kayu itu benar-benar bisa meningkatkan cita rasa nasi goreng?
+
+---
+
+**Illustration:** "A suburban Indonesian kitchen scene during a power outage. A man, Barnabas, looks confusedly at a high-tech egg whisk (AeroWhisk 5000) that isn't working, while holding an egg. Outside the window, neighbors are similarly bewildered. In the foreground, an old-fashioned manual wire whisk lies gleaming slightly on the counter, looking smug. The lighting is dim and slightly chaotic, emphasizing the absurdity of relying on silly gadgets."

@@ -1,0 +1,45 @@
+# Riwayat Getir Si Pahlawan Lembek
+
+### Prolog yang Tidak Perlu Tapi Tetap Ditulis
+
+Di kota Ronggeng Selatan, sebuah permukiman yang eksistensinya hanya terkonfirmasi oleh keluhan kolektif warganya tentang sinyal ponsel yang lebih mistis daripada penampakan Nyi Roro Kidul di Pantai Selatan, hiduplah seorang pria bernama Bambang Sukamto. Bambang bukanlah tipe orang yang fotonya akan Anda pajang di dompet, kecuali jika dompet itu digunakan untuk menakut-nakuti tikus. Dia adalah pegawai rendahan di Dinas Tata Kota Bagian Pengelolaan Keluhan Aspal Berlubang (DTKBPAKB), sebuah departemen yang namanya lebih panjang dari rata-rata usia harapan hidup politisi lokal. Hidupnya monoton, dipenuhi tumpukan formulir keluhan yang ditulis dengan tinta luntur dan kadang-kadang bekas sambal pecel. Semuanya berjalan biasa saja, sampai insiden itu.
+
+Insiden itu melibatkan sebuah truk pengangkut—bukan limbah nuklir atau meteorit alien seperti yang mungkin Anda harapkan dari cerita semacam ini—tetapi tahu busuk. Ya, tahu busuk. Dalam jumlah yang secara saintifik tidak masuk akal. Truk itu terguling persis di depan warung kopi langganan Bambang, menciptakan tsunami ampas tahu yang aromanya bisa membuat malaikat pencabut nyawa berpikir dua kali. Bambang, malangnya, sedang berada di episentrum bencana tahu tersebut. Dia tidak hanya basah kuyup, tetapi juga sempat tergigit oleh… sesuatu. Sesuatu yang lembek, pucat, dan anehnya, memiliki gigi taring yang tidak proporsional untuk seonggok tahu busuk. Atau mungkin itu bukan tahu? Bambang tidak yakin, kepalanya pusing oleh aroma fermentasi tingkat lanjut.
+
+### Evolusi yang Tidak Diinginkan dan Sedikit Menjijikkan
+
+Bambang tidak mati. Ini adalah bagian yang mengejutkan, mengingat paparan tahu busuk dalam dosis setinggi itu biasanya berakibat fatal, atau setidaknya membuat orang bersumpah tidak akan pernah makan tahu lagi seumur hidup. Alih-alih, Bambang mulai mengalami perubahan. Kulitnya yang sawo matang berubah menjadi warna yang mengingatkan pada adonan bakpao yang dibiarkan terlalu lama di suhu ruang. Kecepatannya tidak bertambah, malah melambat seperti koneksi internet di jam sibuk. Namun, anehnya, dia menjadi luar biasa kuat. Dia bisa membuka tutup botol kecap yang macet tanpa bantuan doa dan bisa mengangkat motor bebek tetangga yang parkir sembarangan hanya dengan satu tangan (meskipun dia melakukannya dengan gerakan sangat lambat sehingga lebih mirip adegan slow-motion yang gagal).
+
+Yang lebih aneh lagi adalah selera makannya. Dia tiba-tiba kehilangan minat pada nasi uduk favoritnya dan mulai mengidam acar bawang atau kimchi basi. Suatu malam, dia bahkan tertangkap basah oleh istrinya sedang mencoba mengunyah sandal jepit bekas yang tergeletak di teras, sebelum akhirnya sadar dan menggantinya dengan acar lobak sisa seminggu lalu. "Rasanya... bernostalgia," gumamnya, membuat istrinya mempertimbangkan untuk mendaftarkannya ke acara realitas "Pasangan Aneh Tapi Nyata".
+
+Kekuatan barunya ini—kekuatan super lambat, kulit pucat kehijauan, dan selera makan aneh—jelas berasal dari gigitan misterius di tengah tsunami tahu busuk itu. Dia telah menjadi sesuatu yang... lain. Sesuatu yang seharusnya hanya ada di film horor kelas B atau mimpi buruk seorang vegetarian. Dia adalah, mau tidak mau, Pahlawan Super Berbasis Fermentasi Tingkat Lanjut.
+
+### Invasi Makhluk Serupa Tapi Tak Sama
+
+Tak lama setelah transformasi Bambang, Ronggeng Selatan mulai diganggu oleh serangkaian kejadian aneh. Beberapa warga dilaporkan berjalan sangat lambat di tengah jalan, mengerang pelan (bukan karena lapar otak, tapi lebih karena mengantuk atau bosan), dan menunjukkan ketertarikan yang tidak wajar pada tempat sampah umum. Mereka tidak agresif, hanya… merepotkan. Mereka sering kali memblokir antrean di kantor pos atau mencoba "meminjam" remot TV tetangga tanpa izin. Media lokal, dengan sensasionalisme khasnya, menyebut mereka "Zombie Pekerja Kantoran" atau "Mayat Hidup Kurang Tidur".
+
+Pemerintah daerah, dalam kebijaksanaannya yang tak terbatas, membentuk gugus tugas baru: "Unit Reaksi Cepat Penanganan Individu Berperilaku Absurd" (URCPIBA), yang lebih sibuk merancang logo dan seragam daripada benar-benar menangani masalah. Teori konspirasi bermunculan. Ada yang bilang ini ulah pesaing bisnis tahu lokal, ada yang menyalahkan radiasi ponsel 5G (meskipun sinyal di Ronggeng Selatan nyaris tidak mencapai 2G), dan seorang dukun lokal mengklaim ini adalah kutukan akibat warga lupa memberi sesajen pada pohon beringin angker di alun-alun (dukun ini kemudian ditangkap karena mencoba menjual "Air Suci Anti-Loyo" dengan harga selangit). Ini adalah umpan palsu klasik yang membuat semua orang sibuk mencari kambing hitam, sementara penyebab sebenarnya tersembunyi di depan mata.
+
+### Debut Sang Pahlawan Enggan
+
+Kekacauan memuncak saat acara tahunan "Festival Jajanan Pasar Ronggeng Selatan" digelar. Sekelompok "Zombie Kurang Tidur" tiba-tiba muncul, bukan untuk menyerang, tapi untuk mencoba menukar kupon diskon makanan basi yang jelas-jelas palsu. Kepanikan terjadi. Orang-orang berlarian (dengan kecepatan normal, untungnya), menjatuhkan cilok dan es cendol mereka.
+
+Di sinilah Bambang, yang kebetulan sedang mencari acar mentimun, merasa terpanggil. Dengan gerakan lambat namun pasti, dia mengenakan sarung batik favoritnya sebagai jubah darurat dan topi proyek usang sebagai helm. Dia melangkah maju, menghadapi para "zombie" itu. "Saudara-saudara sekalian," katanya dengan suara serak khas orang kurang tidur (atau setengah mati), "Antrean diskon ada di sebelah sana. Harap tertib."
+
+Anehnya, para "zombie" itu tampak mengerti. Mereka berhenti mengerang, melihat ke arah yang ditunjuk Bambang, lalu berjalan (sangat lambat) menuju tenda diskon palsu yang kebetulan didirikan oleh panitia sebagai dekorasi. Kerumunan terdiam, lalu bertepuk tangan (agak ragu). Seorang wartawan lokal yang kebetulan ada di sana (untuk meliput lomba makan otak-otak) menjepret foto Bambang dan memberinya julukan: "Si Lamban Penyelamat" atau kadang "Manusia Acar".
+
+### Pengungkapan yang Tidak Terlalu Mengejutkan
+
+Sebagai Si Lamban Penyelamat, Bambang mulai menyelidiki asal-usul wabah aneh ini. Penyelidikannya membawanya kembali ke sumber segala masalah: pabrik tahu yang sekarang ditinggalkan, tempat truk tahu busuk itu berasal. Di dalam, dia tidak menemukan laboratorium rahasia dengan tabung reaksi berpendar hijau. Dia hanya menemukan tumpukan dokumen keuangan yang menunjukkan bahwa pabrik itu sebenarnya adalah kedok perusahaan farmasi gagal bernama "BioAwet Muda Jaya" yang mencoba menciptakan suplemen anti-penuaan dari jamur yang tumbuh di kompos tahu basi. Eksperimen itu jelas gagal total, menghasilkan efek samping berupa semi-zombifikasi dan keinginan tak terkendali untuk makan makanan fermentasi. Gigitan yang dialami Bambang kemungkinan berasal dari salah satu subjek tes pertama yang kabur dan tersesat di dalam truk tahu.
+
+Para "Zombie Kurang Tidur" lainnya hanyalah korban tak sengaja, mungkin warga yang penasaran mendekati pabrik atau minum air sumur yang terkontaminasi limbah jamur tahu. Mereka tidak jahat, hanya bingung dan sedikit... terfermentasi. Identitas ganda Bambang sebagai pegawai DTKBPAKB dan pahlawan super membuatnya berada dalam posisi unik untuk memahami kedua sisi—sisi manusia yang panik dan sisi "zombie" yang hanya ingin kupon diskon.
+
+### Resolusi yang Biasa Saja
+
+Bambang, dengan bantuan beberapa "zombie" yang berhasil dibujuk dengan janji pasokan kimchi gratis seumur hidup, menghadapi pemilik BioAwet Muda Jaya, seorang pengusaha licik bernama Pak Hartono Licin, yang bersembunyi di ruang pendingin pabrik. Konfrontasi itu tidak epik. Tidak ada pertarungan spektakuler. Pak Hartono terpeleset kulit durian (sisa makan siang Bambang) dan menyerah begitu saja ketika Bambang (dengan sangat lambat) mengancam akan melaporkannya ke Dinas Kesehatan Bagian Pengawasan Makanan Fermentasi Ilegal.
+
+Wabah mereda setelah sumber kontaminasi dibersihkan. URCPIBA mengklaim kemenangan dan membubarkan diri setelah menghabiskan sisa anggaran untuk pesta perpisahan. Bambang kembali ke pekerjaannya, formulir-formulir keluhan aspal berlubang menantinya. Dia tetap setengah zombie, tapi warga Ronggeng Selatan sudah terbiasa. Mereka hanya memastikan untuk tidak meninggalkan acar sembarangan di dekatnya. Kadang-kadang, di malam hari, Si Lamban Penyelamat masih terlihat berpatroli, memastikan tidak ada lagi eksperimen aneh, sambil mengunyah asinan bogor dengan khidmat. Hidup mungkin aneh, tapi setidaknya, acar selalu tersedia.
+
+---
+
+**Illustration:** "A slightly green-skinned, very tired-looking Indonesian man in a civil servant uniform (khaki shirt, dark trousers) awkwardly wearing a batik sarong as a cape and a yellow construction helmet. He's standing heroically (but very slowly, mid-stride) in front of a chaotic street food festival scene, holding up a hand to stop a group of equally slow-moving, confused-looking 'zombies' who are more interested in a stall selling pickled vegetables than causing mayhem. The overall mood is absurdly mundane yet bizarre."

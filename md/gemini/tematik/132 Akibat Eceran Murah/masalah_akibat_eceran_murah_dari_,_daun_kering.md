@@ -1,0 +1,43 @@
+# Opera Sabun Seresah Murah
+
+## Awal Mula Kegemparan Rontokan Flora
+
+Semua bermula di suatu Selasa pagi yang, sejujurnya, tidak ada bedanya dengan Senin atau Rabu pagi di Kompleks Perumahan Griya Tentram Asri Sentosa Jaya Abadi—sebuah nama yang dipilih oleh komite perumahan yang jelas lebih mementingkan jumlah suku kata daripada efisiensi komunikasi. Hari itu, Pak Bronto, seorang pensiunan akuntan yang kini mendedikasikan hidupnya untuk memastikan sudut kemiringan pot bugenvil di terasnya selalu tepat 17 derajat, merasakan getaran anomali dalam tatanan kosmik lingkungannya. Bukan gempa bumi, bukan pula invasi alien (meskipun opsi kedua ini kadang terasa lebih mungkin di kompleks tersebut), melainkan kemunculan mendadak seorang pria bernama Pak Tikno yang mendorong gerobak reyot penuh berisi… daun kering.
+
+Ini bukan sembarang daun kering. Ini adalah daun kering yang dijual dengan harga yang secara matematis tidak masuk akal. Lima ribu rupiah untuk satu kantong plastik besar yang menggembung penuh seresah—cukup untuk membuat kompos skala industri kecil atau menyelenggarakan pesta api unggun paling membosankan sedunia. Warga kompleks, yang biasanya hanya bersemangat jika ada diskon minyak goreng atau gosip terbaru tentang perselingkuhan Pak RT (yang selalu dibantah dengan argumen geometris yang rumit), tiba-tiba berebut daun kering ini seolah-olah itu adalah tiket emas terakhir menuju pabrik cokelat Willy Wonka.
+
+"Tidak logis," gumam Pak Bronto sambil mengukur ulang jarak antara tanaman lidah mertuanya. "Biaya plastiknya saja mungkin sudah tiga ribu. Belum tenaga mengumpulkan daunnya. Ini melanggar hukum dasar ekonomi mikro dan akal sehat." Obsesinya pada keteraturan terusik. Ada sesuatu yang salah, sesuatu yang mengganggu harmoni debit dan kredit alam semesta versinya.
+
+## Eskalasi Absurditas Domestik
+
+Dalam beberapa hari, efek dari "Seresah Super Murah Pak Tikno" mulai terasa, namun bukan dalam bentuk kompos yang subur atau taman yang lebih rapi. Tidak, efeknya jauh lebih… aneh. Bu Menik, tetangga sebelah Pak Bronto yang terkenal karena suara melengkingnya yang mampu memecahkan kaca nako dari jarak dua puluh meter, mengeluh bahwa koleksi panci stainless steel kesayangannya—yang ia poles setiap hari dengan campuran cuka dan doa—tiba-tiba penyok dengan pola geometris yang membingungkan. "Seperti ada yang main tetris pakai panciku, Pak!" serunya histeris pada suatu pagi.
+
+Lain lagi cerita dari Pak Lurah sementara (karena Pak RT asli sedang mengikuti seminar 'Peningkatan Kapasitas Komunikasi Non-Verbal Melalui Bahasa Isyarat Burung Dara' di luar kota). Kucing anggora kesayangannya, Si Manis, yang biasanya berwarna putih salju murni, suatu pagi ditemukan telah bertransformasi menjadi mahakarya seni avant-garde berwarna ungu dengan motif polka-dot hijau neon. Si Manis tampak tidak terganggu, namun Pak Lurah sementara jelas di ambang krisis identitas kehewanan.
+
+Teori-teori liar mulai beredar lebih cepat daripada diskon di supermarket. Ada yang bilang daun kering itu berasal dari pohon keramat yang ditebang secara ilegal, membawa kutukan. Ada yang menduga itu adalah bagian dari konspirasi perusahaan pupuk kimia besar untuk menjatuhkan industri kompos rumahan. Pak Bronto, dengan naluri akuntannya, mencoba mencari penjelasan rasional. Dia mengumpulkan sampel daun, menganalisisnya di bawah mikroskop mainan cucunya, bahkan mencoba merebusnya (yang hanya menghasilkan aroma seperti kaus kaki basah yang terlupakan di dasar lemari). "Mungkin ada kontaminan," pikirnya. "Atau ini spesies invasif dari planet lain yang menyamar jadi daun mahoni." Hipotesis terakhir ini ia simpan sendiri.
+
+Dia mencoba menginterogasi Pak Tikno, sang penjual misterius. Namun, Pak Tikno adalah enigma berjalan. Jawabannya selalu samar, tidak fokus, dan sering kali diselingi komentar tentang pola awan atau resep rahasia membuat keripik singkong yang renyahnya bisa membangunkan orang dari koma. "Daun ya daun, Pak," katanya sambil tersenyum lebar, memperlihatkan gigi yang susunannya menentang segala hukum ortodonti. "Dari pohon. Jatuh. Dikumpulin. Dijual. Murah." Logika yang brutal dalam kesederhanaannya, namun sama sekali tidak membantu.
+
+## Penyingkapan Plastikonium
+
+Pak Bronto hampir menyerah. Mungkin dunia memang sudah gila. Mungkin panci penyok dan kucing ungu adalah kenormalan baru. Namun, saat sedang merapikan tumpukan kantong daun kering yang dibelinya 'untuk keperluan riset', sesuatu menarik perhatiannya. Bukan daunnya, tapi kantong plastiknya. Kantong berwarna coklat kusam itu terasa aneh di tangannya, sedikit licin, dan mengeluarkan bau samar yang mengingatkannya pada permen karet rasa durian yang pernah ia coba sekali dan langsung sesali seumur hidup.
+
+Di sudut bawah kantong, tercetak logo kecil yang hampir tak terlihat: sebuah lingkaran dengan tiga gelombang asimetris di dalamnya, diapit tulisan mikro "Plastikindo Jaya Makmur Sentosa - Divisi Eksperimen Gagal". Pak Bronto tertegun. Plastikindo adalah pabrik plastik lokal yang terkenal karena dua hal: harga murah dan produk yang kualitasnya sering kali setara dengan harapan hidup seekor lalat capung.
+
+Sebuah teori mulai terbentuk di benak Pak Bronto, begitu absurd namun begitu sempurna dalam ketidakmasukakalannya. Dia mengeluarkan kaca pembesar andalannya (yang biasa ia gunakan untuk memeriksa tanggal kedaluwarsa biskuit). Kantong itu bukan plastik biasa. Permukaannya memantulkan cahaya dengan cara yang aneh. Baunya semakin menyengat saat terkena sinar matahari.
+
+"Bukan daunnya!" seru Pak Bronto pada pot bugenvilnya, yang tampak tidak terkesan. "Tapi kantongnya!"
+
+Investigasi lebih lanjut (melibatkan menyogok satpam pabrik dengan sebungkus rokok kretek dan janji tidak akan melaporkan taman kaktus ilegalnya) mengungkap kebenaran yang lebih aneh dari fiksi. Plastikindo, dalam upaya menciptakan plastik super murah yang bisa terurai dalam hitungan jam (atau setidaknya sebelum garansinya habis), secara tidak sengaja menciptakan senyawa bernama 'Plastikonium-X7'. Senyawa ini tidak stabil, reaktif terhadap kelembaban udara tropis, dan memiliki efek samping minor seperti memancarkan gelombang frekuensi rendah yang dapat membengkokkan logam tipis (panci Bu Menik) dan bereaksi dengan pigmen bulu mamalia tertentu (kucing Pak Lurah sementara).
+
+Karena tak mungkin menjual produk gagal ini secara resmi, seorang manajer tingkat menengah yang panik memutuskan untuk 'membuangnya' dengan cara paling tidak mencurigakan: mengisinya dengan sesuatu yang tidak berharga seperti daun kering dan menyuruh Pak Tikno (yang ternyata adalah paman dari istri OB kantor) untuk menjualnya semurah mungkin di kompleks-kompleks perumahan terpencil. Pak Tikno, yang hanya tahu bahwa ia dibayar untuk mendorong gerobak dan tersenyum, sama sekali tidak menyadari muatan kimia aneh yang ia edarkan.
+
+## Resolusi yang Agak Lembek
+
+Pak Bronto, berbekal bukti kantong plastik berbau aneh dan kesaksian satpam yang sedikit gemetar, melaporkan temuannya ke pihak berwenang—dalam hal ini, Pak Lurah sementara, yang menyambutnya dengan Si Manis ungu polka-dot di pangkuannya. Proses birokrasi selanjutnya berjalan seperti yang bisa diduga: lambat, penuh formulir rangkap tujuh, dan diakhiri dengan denda ringan untuk Plastikindo (yang kemungkinan besar dibayar dengan kantong plastik cacat produksi lainnya).
+
+Kantong-kantong Plastikonium-X7 ditarik dari peredaran. Perlahan, panci-panci berhenti penyok, dan warna Si Manis mulai kembali normal, meskipun menyisakan semburat ungu samar di ujung ekornya sebagai pengingat akan episode absurd tersebut. Kehidupan di Griya Tentram Asri Sentosa Jaya Abadi kembali seperti semula—atau setidaknya, versi 'semula' yang melibatkan perdebatan sengit tentang jadwal ronda dan sudut kemiringan pot bugenvil Pak Bronto. Daun kering kembali menjadi sekadar daun kering, sesuatu yang jatuh dari pohon dan diabaikan, sebagaimana mestinya. Dan tak seorang pun pernah lagi melihat Pak Tikno atau gerobak seresah super murahnya. Mungkin dia sudah menemukan pekerjaan baru, menjual udara segar dalam kemasan atau keheningan dalam botol. Siapa tahu? Di dunia ini, kadang yang paling murah justru membawa masalah paling mahal.
+
+---
+
+**Illustration:** "An elderly Indonesian man wearing thick glasses (Pak Bronto) peers intently through an oversized magnifying glass at a cheap brown plastic bag filled with dry leaves. In the slightly chaotic background of a suburban Indonesian neighborhood, a fluffy white cat with vibrant purple and green polka dots leaps in surprise away from a dented cooking pot that is inexplicably floating a few inches off the ground. The overall style is a quirky, slightly surreal cartoon."

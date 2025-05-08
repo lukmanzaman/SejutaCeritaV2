@@ -1,0 +1,39 @@
+# Komunikasi Cahaya Koma
+
+## Sebuah Era Baru Komunikasi (Yang Sedikit Mengecewakan)
+
+Dunia, seperti yang sering terjadi tanpa alasan jelas, memutuskan untuk mengganti seluruh kerumitan bahasa lisan dan tulisan dengan sistem yang jauh lebih... efisien? Atau mungkin hanya lebih menyilaukan. Entah bagaimana, tanda baca koma (,) yang diproyeksikan oleh proyektor presentasi standar—jenis yang biasa Anda temukan di ruang rapat membosankan atau kelas kuliah yang membuat mengantuk—telah menjadi bahasa universal. Ya, koma. Bukan titik, bukan tanda seru yang penuh semangat, apalagi tanda tanya yang menggugah rasa ingin tahu. Koma. Yang secara tradisional hanya berfungsi sebagai jeda singkat atau pemisah daftar belanjaan.
+
+Dr. Arminius Pangsit, seorang pria yang mendedikasikan hidupnya untuk mempelajari dialek semut api Kalimantan (sebuah bidang yang, sejujurnya, tidak terlalu diminati pasar kerja), tiba-tiba menemukan dirinya didapuk sebagai pakar terkemuka dunia dalam bidang Linguistik Proyeksi Koma. Ini adalah gelar yang ia terima dengan campuran kebingungan dan sedikit kepanikan, terutama karena ia bahkan tidak memiliki proyektor di rumahnya. Proyektor kantornya, sebuah model uzur bermerek "SorotJaya 3000", lebih sering digunakan sebagai penahan pintu daripada alat komunikasi canggih.
+
+"Ini adalah lompatan kuantum dalam evolusi komunikasi!" seru Dr. Pangsit dalam sebuah wawancara dengan saluran berita lokal yang sepertinya lebih tertarik pada noda kopi di dasinya. "Bayangkan kompleksitas emosi yang bisa disampaikan hanya dengan variasi ukuran, intensitas cahaya, dan durasi kedipan sebuah koma yang diproyeksikan! Koma besar yang bersinar terang jelas berarti 'Saya sangat setuju dan mungkin sedikit lapar', sementara koma kecil yang berkedip cepat bisa diartikan sebagai 'Bahaya! Ada diskon besar di toko sepatu seberang jalan!'" Tentu saja, tidak ada bukti ilmiah yang mendukung klaim ini, tapi Dr. Pangsit mengatakannya dengan keyakinan seorang pria yang baru saja menemukan kunci alam semesta di dasar cangkir kopinya.
+
+## Kurikulum Silau di Universitas Negeri Entah Dimana
+
+Perguruan tinggi di seluruh dunia dengan cepat beradaptasi. Departemen bahasa Inggris dan sastra digusur, digantikan oleh Fakultas Proyeksi Koma Terapan. Mata kuliah seperti "Sejarah Singkat Koma Sebagai Metafora Kehidupan" dan "Teknik Fokus Lensa Proyektor untuk Penekanan Makna" menjadi primadona. Ruang kelas yang dulunya dipenuhi papan tulis kini dijejali layar proyektor dan mahasiswa yang memakai kacamata hitam, bukan karena gaya, tapi karena paparan cahaya konstan dari ratusan koma yang diproyeksikan.
+
+Ujian akhir semester melibatkan sesi presentasi di mana mahasiswa harus menyampaikan tesis kompleks mereka—misalnya, "Analisis Dampak Perubahan Iklim terhadap Pola Migrasi Burung Camar Pantai Utara"—hanya menggunakan satu proyektor dan variasi koma. Seorang mahasiswa bernama Budi hampir gagal karena proyektornya kehabisan baterai tepat saat ia hendak memproyeksikan 'koma kesimpulan' yang dramatis. Pengujinya, Profesor Sinarwati (yang namanya ironisnya berarti 'cahaya'), memberinya nilai C minus, dengan catatan: "Ekspresi koma menjanjikan, namun daya tahan proyektor perlu ditingkatkan. Beli power bank."
+
+Dialog sehari-hari menjadi pertunjukan cahaya minimalis. Lamaran pernikahan kini dilakukan dengan memproyeksikan koma berbentuk hati (sebuah teknik yang sangat sulit dikuasai) ke dinding kamar pasangan. Debat politik berubah menjadi duel proyektor, di mana para kandidat saling menyinari lawan dengan koma berintensitas tinggi, mencoba 'membutakan' argumen lawan secara harfiah. Hasilnya seringkali berakhir dengan kedua belah pihak mengeluh sakit kepala dan penonton yang benar-benar tidak tahu siapa yang menang.
+
+## Insiden Konferensi Linguistik yang (Secara Tidak Sengaja) Mengubah Segalanya
+
+Bagaimana semua ini dimulai? Sejarah resmi (yang ditulis oleh komite yang berkomunikasi via proyeksi koma, sehingga detailnya agak kabur) menunjuk pada Konferensi Linguistik Internasional ke-42 di Puncak Pass. Pembicara utama, seorang profesor tua dari Belgia bernama Dr. Jean-Pierre Waffle (spesialis bahasa Isyarat Kucing Siam), mengalami serangan panik tepat sebelum naik panggung. Dalam kepanikannya, ia menumpahkan sekaleng minuman energi rasa durian ke laptop dan proyektornya.
+
+Ketika tiba gilirannya, Dr. Waffle yang gemetar hanya bisa menyalakan proyektornya. Alih-alih menampilkan slide berjudul "Fonologi Meong: Sebuah Analisis Komparatif", proyektor itu hanya menampilkan satu koma putih besar yang berkedip-kedip di tengah layar dengan ritme yang tidak menentu. Dr. Waffle sendiri, terlalu panik untuk berbicara, hanya bisa berdiri di podium, menatap koma itu, dan sesekali tergagap, "Euh... , ... , ...".
+
+Para peserta konferensi, yang terdiri dari akademisi paling cerdas (dan mungkin paling mudah bosan) di dunia, terpaku. Mereka mulai berbisik. "Lihat intensitasnya! Ini pasti metafora untuk jeda eksistensial dalam diskursus modern!" kata seorang profesor dari Jerman. "Tidak, tidak! Perhatikan kedipannya! Ini jelas merujuk pada teori kekacauan dalam komunikasi non-verbal!" sahut pakar semiotika dari Argentina. Entah bagaimana, dalam kebosanan kolektif mereka, para linguis ini meyakinkan diri sendiri bahwa mereka sedang menyaksikan revolusi bahasa. Berita menyebar seperti virus (atau lebih tepatnya, seperti cahaya proyektor). Dalam beberapa minggu, 'Bahasa Koma Proyeksi' atau 'Komatografi' menjadi tren global. Dr. Waffle sendiri pensiun dini dan membuka toko wafel di Bruges, tidak pernah mengerti mengapa ia tiba-tiba dianggap sebagai nabi linguistik modern.
+
+## Kehidupan Sehari-hari di Bawah Cahaya Koma
+
+Adaptasi berjalan... canggung. Rambu lalu lintas diganti dengan proyektor mini yang menampilkan koma hijau (jalan), koma kuning (hati-hati, mungkin ada promo kopi di tikungan), dan koma merah (berhenti, atau hadapi konsekuensi koma hukum). Pengumuman di bandara kini berupa serangkaian koma yang diproyeksikan ke langit-langit, menyebabkan banyak penumpang salah naik pesawat karena salah menginterpretasikan 'koma boarding' dengan 'koma toilet darurat'.
+
+Muncul pula 'Komatografer' profesional—orang-orang yang dibayar untuk menerjemahkan novel klasik atau dokumen hukum ke dalam rangkaian proyeksi koma. "Menerjemahkan 'Perang dan Damai' ke dalam Komatografi adalah tantangan," ujar seorang Komatografer terkemuka, "terutama bagian perangnya. Saya menggunakan banyak koma tebal berkedip cepat."
+
+Tentu saja, ada kelompok penentang. Gerakan "Kembalikan Kata-Kata" (atau GKK) mencoba mengadakan demonstrasi, membawa spanduk bertuliskan huruf-huruf alfabet yang kini dianggap kuno. Aksi mereka biasanya dibubarkan oleh polisi yang memproyeksikan koma raksasa bertuliskan (secara metaforis, tentu saja) "Bubarlah dengan Tertib, atau Kami Akan Menurunkan Intensitas Cahaya Ini Sampai Kalian Sakit Mata."
+
+Dr. Arminius Pangsit, sang pakar dadakan, terus menikmati ketenaran barunya. Ia baru saja menerbitkan buku bestseller-nya, "Memahami Pasangan Anda Melalui Pola Kedipan Komanya", meskipun ia sendiri masih lajang dan satu-satunya 'pasangan' yang ia pahami adalah proyektor SorotJaya 3000-nya, yang kini hanya bisa menampilkan koma miring ke kiri. Mungkin itu artinya 'butuh servis', pikirnya suatu sore, sambil memproyeksikan koma kecil ke dinding, berharap itu berarti 'pesan martabak'. Dunia mungkin telah berubah, tapi beberapa hal mendasar—seperti keinginan untuk martabak—tetap abadi.
+
+---
+
+**Illustration:** "A chaotic university lecture hall where students wearing sunglasses are staring intently at multiple projectors casting various sizes and brightnesses of commas onto screens and walls. The professor, Dr. Arminius Pangsit, stands beaming proudly beside an ancient, overheating projector labeled 'SorotJaya 3000' which is precariously projecting a lopsided comma onto his own forehead. In the background, a janitor sweeps up discarded alphabet letters."

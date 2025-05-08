@@ -1,0 +1,59 @@
+# Revolusi Berbaling-baling Tak Terhindarkan
+
+## Dekrit yang Mengubah Segalanya (Kecuali Mungkin Arah Angin)
+
+Semua bermula pada hari Selasa yang biasa-biasa saja, hari yang biasanya hanya terkenal karena letaknya yang canggung di antara Senin yang penuh penyesalan dan Rabu yang penuh harapan palsu. Namun, Selasa kali ini berbeda. Selasa kali ini adalah hari di mana Departemen Optimalisasi Rotasi Terapan (DORT), sebuah lembaga pemerintah yang keberadaannya sebelumnya hanya diketahui oleh para pembuat stempel karet dan mereka yang secara tidak sengaja salah sambung telepon, mengeluarkan Dekrit 7-Sigma-Alfa-Baling-Baling. Isi dekrit itu sederhana, namun dampaknya, bisa dibilang, cukup memutar. Intinya: setiap warga negara, tanpa kecuali usia, profesi, atau preferensi terhadap arah putaran jarum jam, diwajibkan menggunakan kincir angin.
+
+Bukan sekadar memiliki kincir angin sebagai hiasan halaman atau sumber energi alternatif yang tampak keren di brosur properti. Tidak. Mereka harus menggunakan kincir angin. Untuk apa? Pertanyaan itu, seperti sebagian besar pertanyaan bagus dalam hidup, tidak memiliki jawaban yang memuaskan. Dekrit tersebut hanya menyatakan "untuk segala keperluan yang relevan dengan peningkatan efisiensi kinetik universal dan harmonisasi aliran udara personal."
+
+Barnaby Gumpalan, seorang pria yang deskripsi pekerjaannya melibatkan pemindahan angka dari satu kolom spreadsheet ke kolom lain dengan tingkat antusiasme yang mendekati nol mutlak, membaca pengumuman itu tiga kali. Pertama dengan ketidakpercayaan, kedua dengan kebingungan yang mendalam, dan ketiga dengan kepasrahan yang hanya bisa dicapai oleh seseorang yang pernah mencoba merakit furnitur Swedia tanpa instruksi.
+
+"Menggunakan kincir angin?" gumamnya pada cangkir kopinya yang mulai mendingin. "Untuk apa? Mengaduk kopi?"
+
+Seolah menjawab pertanyaannya, paragraf berikutnya dalam dekrit, yang dicetak dengan huruf lebih kecil dan jargon yang lebih padat, menyarankan aplikasi potensial: "optimalisasi pengeringan rambut pasca-mandi," "peningkatan aerodinamika saat berjalan melawan angin," "stimulasi sonik frekuensi rendah untuk menenangkan hewan peliharaan yang gelisah," dan yang paling membingungkan, "fasilitasi pembukaan kemasan makanan kaleng melalui torsi terarah."
+
+Narator cerita ini, yang kebetulan memiliki akses ke beberapa memo internal DORT (jangan tanya bagaimana), dapat meyakinkan Anda bahwa seluruh ide ini berasal dari Dr. Aurelia Kincirwati, kepala DORT. Dr. Kincirwati adalah seorang wanita yang keyakinannya pada kekuatan transformatif kincir angin hanya bisa disaingi oleh keyakinannya pada warna beige sebagai puncak evolusi palet warna. Konon, ia pernah mencoba mengganti roda mobilnya dengan kincir angin mini, sebuah eksperimen yang berakhir dengan tiga ban kempes dan seekor kucing tetangga yang sangat trauma. Namun, kegagalan kecil seperti itu tidak pernah menyurutkan semangatnya. Baginya, dunia tanpa putaran baling-baling konstan adalah dunia yang tidak efisien dan, terus terang, agak membosankan.
+
+## Kehidupan di Bawah Bayang-bayang Baling-baling
+
+Dalam beberapa minggu, lanskap perkotaan berubah secara drastis. Kincir angin bermunculan di mana-mana. Ada kincir angin mini yang dipasang di topi, kincir angin ukuran sedang yang diikat di ransel, bahkan kincir angin lipat yang bisa diselipkan di saku (meskipun membukanya sering kali membutuhkan bantuan tiga orang dan pelumas industri). Model yang paling populer, karena ukurannya yang relatif ringkas dan klaim pemasarannya yang bombastis ("Rasakan Efisiensi Siklon di Genggaman Anda!"), adalah Kincir Angin Pribadi Model "Siklon Saku". Barnaby, seperti kebanyakan orang, akhirnya membeli satu. Warnanya oranye cerah, pilihan warna yang menurutnya paling tidak ofensif di antara hijau limau neon dan ungu terong berkedip.
+
+Kehidupan sehari-hari menjadi serangkaian tantangan aerodinamis baru. Masuk melalui pintu putar menjadi mimpi buruk logistik. Berdiri terlalu dekat dengan orang lain di dalam lift bisa mengakibatkan pertukaran baling-baling yang tidak disengaja dan permintaan maaf yang canggung. Membuat kopi di pagi hari menjadi latihan kesabaran, karena Siklon Saku Barnaby, yang dipasang di tali bahunya, bersikeras meniup uap panas kembali ke wajahnya.
+
+"Ini konyol," keluh Barnaby kepada rekannya, Felicity Puddlewick, saat makan siang di kantin kantor. Kantin itu sendiri sekarang menyerupai taman kincir angin miniatur, dengan dengungan rendah konstan dari ratusan baling-baling yang berputar.
+
+"Oh, aku tidak tahu, Barnaby," kata Felicity, sambil dengan hati-hati mencoba menyuap sesendok sup ke mulutnya tanpa terhalang oleh Kincir Angin Topi Model "Angin Semilir"-nya. "Aku merasa sirkulasi udara di sekitar kepalaku jauh lebih baik. Dan kemarin aku berhasil mengeringkan cat kukuku dalam waktu kurang dari lima menit."
+
+"Tapi apakah itu benar-benar perlu?" desak Barnaby, menunjuk Siklon Sakunya yang berputar riang. "Aku menghabiskan sebagian besar hariku duduk di depan komputer. Apa gunanya benda ini? Menakut-nakuti debu?"
+
+"Menurut memo DORT terbaru," Felicity membaca dari tabletnya, mengabaikan sedikit getaran dari kincir anginnya, "putaran konstan menghasilkan 'medan energi harmonis' yang dapat 'meningkatkan fokus kognitif' dan 'mengurangi radiasi layar berbahaya' sebesar... oh, maaf, ini iklan pop-up untuk pelumas baling-baling."
+
+Sementara itu, Profesor Quentin Gerigi, seorang ilmuwan terhormat yang sebelumnya menghabiskan karirnya mempelajari perilaku sosial lumut kerak, dipaksa oleh DORT untuk memimpin divisi "Aplikasi Kincir Angin Non-Tradisional." Presentasi pertamanya di depan komite DORT adalah demonstrasi bagaimana kincir angin berukuran kepalan tangan, jika dipegang pada sudut yang tepat dan dengan kecepatan angin minimal 15 knot (yang harus dihasilkan oleh asistennya menggunakan pengering rambut industri), secara teoritis bisa membantu membuka toples selai kacang yang membandel. Demonstrasi berakhir prematur ketika kincir angin itu terbang dari genggaman Profesor Gerigi, memantul dari kepala Dr. Kincirwati (yang tampaknya tidak terpengaruh), dan bersarang di dalam mangkuk besar puding tapioka yang disajikan sebagai penyegar. Insiden ini, anehnya, dilaporkan sebagai "uji coba sukses dengan hasil yang renyah" dalam laporan resmi.
+
+## Pasar Gelap dan Kekacauan Terstruktur
+
+Tak butuh waktu lama bagi pasar gelap untuk berkembang. Bukan menjual kincir angin ilegal, tapi justru modifikasi ilegal. Orang-orang mulai membayar mahal untuk kincir angin yang baling-balingnya sengaja dibuat tidak efisien, atau bahkan tidak berputar sama sekali, hanya untuk memenuhi persyaratan visual dekrit tanpa harus berurusan dengan angin buatan yang mengganggu. Ada juga rumor tentang "peredam putaran" canggih yang bisa membuat kincir angin tampak berputar padahal sebenarnya tidak. DORT, tentu saja, menanggapi ini dengan membentuk Satuan Tugas Penegakan Putaran (STPP), lengkap dengan seragam khusus (dengan kincir angin bahu kecil, tentu saja) dan alat pendeteksi putaran ilegal yang tampak mencurigakan seperti pengocok telur yang dimodifikasi.
+
+Puncak dari kegilaan kincir angin ini datang dalam bentuk "Festival Harmoni Kinetik Tahunan Pertama," sebuah acara besar yang diselenggarakan oleh DORT di alun-alun kota. Tujuannya adalah untuk merayakan "era baru efisiensi personal" dan memberikan penghargaan untuk kategori-kategori seperti "Kincir Angin Paling Inovatif untuk Kebersihan Gigi" dan "Penggunaan Kincir Angin Paling Kreatif dalam Seni Memasak Telur."
+
+Barnaby Gumpalan hadir, bukan karena keinginan, tapi karena memo kantor mewajibkan kehadiran semua karyawan ("sebagai demonstrasi solidaritas rotasional"). Dia berdiri di tengah kerumunan, Siklon Sakunya berputar dengan malas di sampingnya. Dr. Kincirwati naik ke panggung, disambut oleh suara dengungan ribuan kincir angin yang menciptakan efek akustik yang aneh, seperti sekumpulan lebah logam raksasa yang sedang bermeditasi.
+
+"Warga yang terhormat, penggiat putaran!" serunya melalui mikrofon, suaranya nyaris tidak terdengar di atas dengungan. "Hari ini kita merayakan... kita merayakan..."
+
+Apa yang terjadi selanjutnya sulit dijelaskan secara koheren. Mungkin itu adalah kombinasi dari kepadatan kincir angin yang belum pernah terjadi sebelumnya di satu lokasi, getaran harmonik yang tak terduga, atau mungkin hanya cacat desain bawaan pada model Siklon Saku yang populer itu. Tiba-tiba, Siklon Saku Barnaby mulai berputar lebih cepat. Jauh lebih cepat. Kemudian, Siklon Saku orang di sebelahnya. Lalu yang lain. Dalam hitungan detik, ribuan Siklon Saku di alun-alun itu berputar dengan kecepatan gila, menciptakan angin puyuh mini yang mengangkat topi, menerbangkan pamflet, dan membuat rok serta dasi berkibar tak terkendali.
+
+Kekacauan meletus. Orang-orang mencoba mematikan kincir angin mereka, tetapi tombolnya macet. Yang lain mencoba melepaskannya, tetapi talinya kusut. Panggung tempat Dr. Kincirwati berdiri mulai bergetar hebat. Profesor Gerigi, yang berada di barisan depan, terlihat mencoba melindungi puding tapioka pengganti (kali ini rasa mangga) dari badai buatan manusia.
+
+Narator ini, yang mengamati dari jarak aman (di balik jendela toko roti terdekat, sambil menikmati éclair), harus mengakui bahwa pemandangannya cukup spektakuler, dalam artian bencana yang terorganisir dengan baik. Angin buatan itu bahkan berhasil meniup wig salah satu pejabat tinggi DORT, mengungkapkan kepala botak yang mengkilap di bawahnya – sebuah pemandangan yang, entah mengapa, tampak sebagai puncak absurditas hari itu.
+
+## Setelah Badai (Buatan)
+
+Ketika akhirnya semua Siklon Saku kehabisan tenaga atau berhasil dimatikan secara paksa (seringkali dengan cara dibanting ke tanah), alun-alun tampak seperti medan perang setelah pertempuran bantal raksasa. Orang-orang merapikan pakaian mereka, mencari barang-barang yang hilang, dan menatap kincir angin mereka dengan tatapan baru yang penuh kecurigaan.
+
+Anehnya, Dekrit 7-Sigma-Alfa-Baling-Baling tidak pernah dicabut. DORT mengeluarkan pernyataan resmi yang menyalahkan insiden itu pada "lonjakan energi atmosfer yang tidak terduga" dan "kemungkinan sabotase oleh elemen anti-rotasi." Mereka bahkan meluncurkan model kincir angin baru, "Badai Tenang," yang diklaim "150% lebih aman dan 200% lebih harmonis," meskipun tampak mencurigakan mirip dengan Siklon Saku dengan tambahan beberapa stiker hologram.
+
+Barnaby Gumpalan pulang ke rumah hari itu, Siklon Sakunya rusak dan teronggok di dasar tasnya. Dia membuat secangkir kopi, kali ini tanpa gangguan angin buatan. Saat dia duduk di sana, menatap ke luar jendela ke arah kincir angin tetangganya yang masih berputar dengan patuh di halaman, dia tidak bisa menahan senyum tipis. Mungkin hidup di bawah bayang-bayang baling-baling itu konyol, tidak praktis, dan benar-benar tidak perlu. Tapi, entah bagaimana, itu membuat hari Selasa yang biasa terasa sedikit... berbeda. Narator ini, bagaimanapun, curiga bahwa mungkin saja seluruh skema kincir angin ini hanyalah pengalihan perhatian yang sangat rumit dari fakta bahwa pemerintah telah secara tidak sengaja menjual seluruh pasokan sendok teh nasional ke peradaban asing yang hanya berkomunikasi melalui sendok. Tapi itu hanya teori. Mungkin.
+
+---
+
+**Illustration:** "A bewildered office worker named Barnaby Gumpalan trying to drink coffee at his desk. A small, brightly colored 'Siklon Saku' toy windmill attached to his shoulder strap is spinning wildly, blowing the hot steam directly into his face, causing his glasses to fog up. In the background, the office is filled with other employees awkwardly navigating their day with various absurd personal windmills attached to their hats, backpacks, or briefcases, creating a low, constant hum. The style should be whimsical and slightly chaotic, reminiscent of humorous science fiction illustrations."

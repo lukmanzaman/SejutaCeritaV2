@@ -1,0 +1,39 @@
+# Hari Ketika Buah Berduri Itu Terlupakan
+
+## Kejatuhan Imperium Nanas yang Tak Terhindarkan (Menurut Saya)
+
+Dunia, atau setidaknya bagian dunia yang saya tinggali di Tanjung Karang Khayalan yang dulunya gemilang ini, telah secara kolektif memutuskan untuk melupakan nanas. Bukan sekadar mengabaikan, tapi secara aktif membencinya. Anda tahu, seperti cara orang tiba-tiba membenci gaya rambut tertentu dari dekade lalu, tapi ini menimpa buah. Buah tropis yang dulu diagungkan, kini dianggap setara dengan kaus kaki basah atau politisi yang mengingkari janji kampanye. Saya, Bronto Wibisono, mantan raja kecil perkebunan nanas (sebelum kejatuhan besar yang mereka sebut 'Insiden Penciuman Kolektif'), menyaksikan semua ini dengan campuran antara ngeri, bingung, dan keinginan kuat untuk berteriak ke langit, "Tapi kan enak dicampur rujak!"
+
+Semua dimulai dengan cara yang paling absurd. Bukan perang nuklir, bukan invasi alien berkulit licin, tapi sebuah tren di media sosial yang dipicu oleh—percayalah—kucing. Ya, kucing. Sekelompok kucing liar di alun-alun kota, yang biasanya cuek terhadap segalanya kecuali kaleng sarden dan belaian dagu, tiba-tiba menunjukkan kebencian kolektif terhadap aroma nanas matang yang dibawa oleh seorang pedagang buah. Mereka mendesis, melengkungkan punggung, dan kabur seolah baru saja melihat hantu penagih utang. Video kejadian itu viral dengan tagar #KucingAntiNanas dan #AromaKiamat. Dalam hitungan minggu, para influencer kesehatan (yang kredibilitasnya seringkali setipis kertas tisu) mulai mengklaim nanas memancarkan "vibrasi negatif" atau menyebabkan "ketidakseimbangan aura pencernaan". Omong kosong, tentu saja, tapi publik menelannya bulat-bulat seperti menelan pil vitamin berbentuk lucu.
+
+## Hidup di Era Pasca-Nanas
+
+Sejak saat itu, hidup menjadi... aneh. Restoran pizza yang berani menyajikan Hawaiian pizza didemo oleh massa yang membawa spanduk bertuliskan "Jauhkan Serat Kuning dari Keju Kami!". Koktail Piña Colada menjadi minuman terlarang, hanya disajikan secara sembunyi-sembunyi di bar-bar bawah tanah dengan kata sandi konyol seperti "Kelapa kesepian mencari teman". Bahkan motif nanas pada kemeja pantai dianggap sebagai tindakan subversif. Saya pernah melihat seorang turis malang hampir digiring ke kantor Satpol PP hanya karena memakai celana pendek bermotif nanas ceria. Petugas itu berkata dengan nada datar, "Pak, motif ini bisa memicu keresahan sosial dan gangguan ketertiban umum." Keresahan sosial! Karena gambar buah!
+
+Pemerintah lokal, yang tidak pernah mau ketinggalan kereta tren populer (sekaligus ingin mengalihkan perhatian dari skandal korupsi dana pembangunan jembatan gantung yang ambruk sebelum diresmikan), membentuk "Komite Pengawasan dan Eliminasi Pengaruh Nanas" atau KPENANAS. Tugas mereka? Menghapus semua jejak nanas dari ruang publik. Patung nanas raksasa di pintu masuk kota, yang dulunya menjadi ikon kebanggaan, kini diganti dengan patung abstrak berbentuk... entahlah, seperti gumpalan logam kusut yang mungkin terinspirasi dari mimpi buruk seorang pematung. Nama jalan seperti "Jalan Nanas Madu" diubah menjadi "Jalan Buah Tropis Alternatif No. 3". Ini birokrasi dalam bentuknya yang paling menggelikan.
+
+## Musuh dalam Selimut (atau Kebun Durian?)
+
+Di tengah kekacauan ini, muncullah Ibu Seruni Wulandari, seorang sosialita lokal dengan ambisi politik sebesar egonya. Sebelum 'Insiden Penciuman Kolektif', bisnis utamanya adalah produk kecantikan berbahan dasar lendir siput yang gagal total. Kini, ia tampil sebagai pahlawan era baru, mempromosikan "Durian Hibrida Super" hasil rekayasa genetiknya yang diklaim sebagai pengganti nanas yang sempurna. Rasanya? Bayangkan kaus kaki bekas dicelupkan ke dalam parfum murah lalu difermentasi. Tapi anehnya, banyak yang menyukainya, atau setidaknya berpura-pura suka agar dianggap modern dan anti-nanas.
+
+Saya curiga Ibu Seruni punya andil lebih besar dalam gerakan anti-nanas ini. Mungkin dia yang menyebarkan rumor awal? Mungkin dia yang membayar influencer kesehatan abal-abal itu? Dia selalu tersenyum licik setiap kali melihat saya di pasar, seolah berkata, "Lihat, Bronto, duniamu runtuh dan aku membangun istana di atas puing-puingnya dengan durian anehku." Dia adalah umpan palsu yang sempurna, target empuk untuk semua teori konspirasi saya yang semakin liar.
+
+Lalu ada Joni "Nanas Palsu" Prakoso, seorang "ahli kimia otodidak" (baca: orang yang hampir meledakkan garasinya sendiri saat mencoba membuat soda kue) yang melihat peluang bisnis. Dia menciptakan serangkaian produk "Esens Nanas Sintetis" yang diklaim aman dari "vibrasi negatif". Saya pernah mencoba permen rasa nanas buatannya. Rasanya seperti campuran pembersih lantai lemon dan keputusasaan. Joni sering mendekati saya, menawarkan kerjasama. "Pak Bronto," katanya dengan mata berbinar gila, "kita bisa kuasai pasar! Nanas tanpa nanas! Ini revolusi!" Saya biasanya hanya mengusirnya dengan sapu lidi.
+
+## Kebenaran yang Mengecewakan
+
+Saya menghabiskan waktu berbulan-bulan mencoba mengungkap konspirasi besar di balik kejatuhan nanas. Saya mengumpulkan potongan-potongan informasi: artikel koran lama tentang alergi aneh, catatan rapat KPENANAS yang bocor (isinya kebanyakan tentang pemilihan warna seragam komite), kesaksian dari pedagang buah yang trauma. Saya yakin Ibu Seruni adalah dalangnya, menggunakan Durian Hibrida Super sebagai senjata pemusnah massal cita rasa.
+
+Namun, kebenaran, seperti seringkali terjadi dalam hidup, jauh lebih banal dan mengecewakan daripada teori konspirasi paling menarik sekalipun. Melalui serangkaian kebetulan yang melibatkan seorang pustakawan eksentrik, seekor burung beo yang bisa menirukan suara desisan kucing, dan nota pembelian makanan kucing dalam jumlah besar atas nama asisten pribadi Ibu Seruni (yang ternyata diam-diam memelihara semua kucing liar di alun-alun kota), saya akhirnya menemukan jawabannya.
+
+Tidak ada konspirasi besar. Ibu Seruni hanya memanfaatkan situasi. Joni hanya opportunis gila. Penyebab sebenarnya? Benar-benar hanya karena kucing-kucing itu. Asisten Ibu Seruni, dalam usahanya memberi makan kucing-kucing itu secara diam-diam, tidak sengaja menumpahkan sebotol parfum durian eksperimental (produk gagal lain dari Ibu Seruni) di dekat tempat pedagang nanas biasa mangkal. Kucing-kucing itu membenci bau parfum durian tersebut, mengasosiasikannya dengan nanas yang kebetulan ada di sana, dan sisanya adalah sejarah viralitas media sosial yang bodoh. Tidak ada vibrasi negatif, tidak ada agenda tersembunyi, hanya sekelompok kucing yang sensitif terhadap parfum durian gagal dan kebodohan manusia yang mudah tertular.
+
+## Epilog di Dunia Tanpa Mahkota Emas
+
+Jadi, di sinilah saya sekarang, duduk di teras rumah reyot saya yang dikelilingi oleh ladang nanas yang terlantar. Dunia terus berputar, melupakan rasa manis asam segar buah tropis favorit saya. Orang-orang dengan senang hati mengunyah keripik rasa Durian Hibrida Super Ibu Seruni. KPENANAS sedang merencanakan festival tahunan "Bebas Nanas" pertama. Joni "Nanas Palsu" baru saja meluncurkan produk pasta gigi rasa nanas sintetis.
+
+Saya memandang sekaleng nanas terakhir yang saya simpan di lemari, sisa kejayaan masa lalu. Saya meraih pembuka kaleng tua berkarat. Mungkin sudah saatnya membuka harta karun terakhir ini. Atau mungkin, lebih baik membiarkannya tetap tertutup, sebagai pengingat bisu akan dunia yang waras, dunia di mana buah hanyalah buah, dan kucing hanyalah kucing yang tidak menentukan nasib industri agrikultur. Saya meletakkan kembali kaleng itu. Pembuka kalengnya sepertinya macet. Sama seperti dunia ini.
+
+---
+
+**Illustration:** "A chaotic town square scene where people are comically fleeing in terror from a single, innocent-looking pineapple sitting on a fruit stand. In the background, several cats are lounging nonchalantly, looking extremely smug. A politician nervously unveils a bizarre, twisted metal sculpture meant to replace a former pineapple statue."

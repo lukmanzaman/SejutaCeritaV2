@@ -1,0 +1,39 @@
+# Visi Kolektif Mengakhiri Senin Sore
+
+## Awal Mula Ketidaknyamanan Optik Global
+
+Semua bermula, seperti kebanyakan bencana skala peradaban yang benar-benar merepotkan, bukan dengan ledakan dahsyat atau invasi makhluk intergalaksi berjubah beludru, melainkan dengan peluncuran produk teknologi konsumen yang sedikit terlalu ambisius. Namanya SpectaSphere 9000. Dan benda ini, sejujurnya, hanyalah sepasang kacamata. Oke, mungkin kacamata yang sedikit lebih canggih daripada yang biasa Anda temukan tercecer di laci meja samping tempat tidur, tapi tetap saja, kacamata.
+
+Barnabas Pudyatmoko, seorang pria yang kariernya di Dinas Pengarsipan Keluhan Lampu Jalan Kota Megapolitan XYZ mencapai puncak mediokritas yang stabil, adalah salah satu dari miliaran orang yang tidak terlalu peduli pada awalnya. Pekerjaannya melibatkan pengarsipan formulir keluhan rangkap tiga tentang lampu jalan yang berkedip-kedip dengan pola Morse yang mengganggu (biasanya berarti "Ganti Bohlam Saya, Bodoh") atau yang cahayanya terlalu kuning sehingga membuat kucing lokal terlihat sakit kuning secara permanen. Ini bukan pekerjaan yang membutuhkan visi augmented reality definisi tinggi.
+
+Namun, takdir, dalam kemurahan hatinya yang seringkali salah alamat, memutuskan bahwa Barnabas harus memiliki SpectaSphere 9000. Bukan versi ritel yang mengkilap, tentu saja. Melainkan sebuah prototipe awal yang ia temukan terjepit di antara tumpukan formulir keluhan tahun 1987 dan sebuah mumi tikus yang tampak sangat puas dengan tempat peristirahatan terakhirnya. Kacamata itu memiliki label tulisan tangan "Proyek Chimera - JANGAN DISINKRONKAN KECUALI ANDA INGIN BERBAGI MIMPI BURUK DENGAN TETANGGA". Barnabas, yang kemampuan membacanya terganggu oleh debu arsip dan kebosanan kronis, hanya melihat "Proyek Chimera" dan berpikir, "Oh, keren, edisi terbatas."
+
+## Sinkronisasi yang Meragukan dan Tetangga yang Semakin Aneh
+
+SpectaSphere 9000 menjanjikan "integrasi mulus antara dunia nyata dan digital," yang dalam praktiknya berarti Barnabas sekarang bisa melihat label harga virtual melayang di atas setiap objek di apartemennya yang sempit (ternyata sofanya bernilai lebih rendah dari biaya pengirimannya) dan menerima notifikasi pop-up tentang cuaca setiap tiga puluh detik, bahkan saat ia berada di kamar mandi.
+
+Fitur andalannya, yang dipromosikan secara agresif oleh influencer digital seperti Shinta "Spekta" Larasati (yang senyumnya lebih augmented daripada reality), adalah "Realitas Bersama™". Fitur ini memungkinkan pengguna untuk menyinkronkan apa yang mereka lihat dengan pengguna lain. Tujuannya, menurut brosur pemasaran yang penuh dengan jargon korporat, adalah untuk "menumbuhkan empati global" dan "memfasilitasi pengalaman kolektif".
+
+Barnabas mencoba fitur ini sekali dengan tetangganya, Pak Dibyo, seorang pensiunan guru fisika yang menghabiskan hari-harinya mencoba membuktikan teori bahwa kucingnya adalah agen rahasia dari dimensi lain. Selama lima menit yang menegangkan, Barnabas melihat dunia melalui mata Pak Dibyo: filter sepia yang bergetar, persamaan kuantum melayang di sekitar kepala si kucing, dan keyakinan mutlak bahwa tukang pos adalah reptilian yang menyamar. Barnabas memutuskan "Realitas Bersama™" mungkin lebih cocok untuk orang-orang dengan tetangga yang tidak terlalu… menarik.
+
+Namun, dunia tidak setuju. Dalam beberapa bulan, SpectaSphere 9000 ada di mana-mana. Orang-orang menggunakannya untuk bekerja, bermain, bahkan tidur (dengan mode "Analisis Mimpi Bersama", yang kebanyakan menghasilkan laporan tentang dikejar monster spageti). Penggunaan fitur "Realitas Bersama™" meroket. Orang-orang berbagi matahari terbenam virtual, konser holografik, dan bahkan pengalaman membosankan seperti menunggu di kantor pos, hanya untuk merasa terhubung.
+
+Di sinilah Dr. Alistair Bingkil, seorang ilmuwan yang dipecat dari Institut Teknologi Terapan Lokal karena bersikeras bahwa teorema Pythagoras sebenarnya adalah resep kue lapis yang disamarkan, mulai menyuarakan keprihatinannya di blognya yang hanya dibaca oleh tiga orang (ibunya, dirinya sendiri dengan nama samaran, dan bot spam Rusia). Dr. Bingkil berteori bahwa sinkronisasi visual konstan pada skala besar dapat memiliki efek samping yang tidak terduga pada… yah, pada pikiran. "Ini seperti menyetel semua radio di dunia ke stasiun yang sama!" tulisnya. "Awalnya hanya musik latar yang sama, tapi bagaimana jika penyiar radio itu tiba-tiba memutuskan semua orang harus mengenakan topi yang terbuat dari aluminium foil?" Tentu saja, tidak ada yang mendengarkan.
+
+## Senin Sore yang Terlalu Sinkron
+
+Hari Kiamat, atau lebih tepatnya, Hari Senin Sore yang Sangat Merepotkan, tiba tanpa pengumuman surgawi atau retakan di langit. Itu terjadi selama siaran langsung global "Megapolitan Mencari Bakat Menyeimbangkan Sendok di Hidung". Jutaan, mungkin miliaran, orang di seluruh dunia menyalakan SpectaSphere 9000 mereka dan mengaktifkan "Realitas Bersama™" untuk merasakan ketegangan kolektif saat kontestan terakhir, seorang akuntan paruh baya bernama Sugeng, mencoba menyeimbangkan tiga belas sendok sup secara bersamaan.
+
+Barnabas Pudyatmoko melewatkan momen bersejarah ini. Prototipe SpectaSphere 9000 miliknya, yang memang tidak dirancang untuk menangani beban emosional dari kompetisi menyeimbangkan sendok tingkat tinggi, memilih momen itu untuk kehabisan baterai dengan bunyi bip yang menyedihkan. Ia melepas kacamatanya, mengucek mata, dan mendapati dunia di luarnya… berubah.
+
+Bukan perubahan drastis. Tidak ada api atau belerang. Hanya saja… semua orang di jalanan, di kantor seberang, bahkan pengemudi ojek online yang biasanya melaju sembarangan, tiba-tiba berhenti. Mereka semua berdiri diam, menatap ke arah yang sama – Barat Daya – dengan ekspresi konsentrasi yang tenang, seolah-olah mereka semua baru saja menerima instruksi telepati yang sangat spesifik.
+
+Kemudian, serempak, mereka semua mulai bergerak. Bukan dengan panik, tapi dengan tujuan yang aneh dan terkoordinasi. Beberapa mulai memindahkan pot tanaman di trotoar. Yang lain mulai mengatur ulang posisi mobil yang diparkir. Sekelompok pegawai kantor keluar membawa kursi dan meja mereka, menatanya dalam formasi spiral yang rumit di tengah persimpangan. Pak Dibyo terlihat sedang menginstruksikan kucingnya (yang tampaknya tidak terpengaruh) cara menggeser tempat sampah agar sejajar dengan garis lintang tertentu.
+
+Melalui jendela kantornya yang berdebu, Barnabas menyaksikan Kota Megapolitan XYZ, dan mungkin seluruh dunia, secara kolektif dan sukarela menata ulang dirinya sendiri. Tidak ada kekerasan, tidak ada teriakan. Hanya efisiensi yang mengerikan dan sunyi saat miliaran orang, disinkronkan oleh kacamata mereka, bekerja sama dalam sebuah proyek besar yang tujuannya tidak dapat dipahami oleh satu-satunya orang yang tidak memakai kacamata: menata ulang peradaban sesuai dengan prinsip estetika yang tampaknya hanya dipahami oleh SpectaSphere 9000.
+
+Dunia tidak berakhir dengan ledakan, tetapi dengan penataan ulang furnitur berskala global yang sangat rapi. Barnabas menghela napas. Setidaknya, pikirnya sambil melihat formulir keluhan lampu jalan yang menumpuk, pekerjaannya mungkin akan sedikit lebih menarik besok. Mungkin ada formulir baru tentang lampu jalan yang dipindahkan ke atap gedung karena "alasan feng shui digital". Senin sore memang selalu menyebalkan.
+
+---
+
+**Illustration:** "A slightly bewildered Indonesian man in a drab office uniform (Barnabas Pudyatmoko) looking out of a dusty window. Outside, a bizarrely calm cityscape unfolds: people in business attire meticulously rearranging parked cars into a perfect spiral pattern on a street intersection, while others carry office furniture outside. Everyone except Barnabas wears glowing SpectaSphere 9000 glasses and stares blankly in the same direction. The overall mood is absurdly serene chaos under a hazy afternoon sun."

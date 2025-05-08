@@ -1,0 +1,37 @@
+# Dekrit Pembersih Diri Pahlawan
+
+## Di Mana Sabun Batangan Beristirahat dengan Tenang
+
+Fakta bahwa seluruh pahlawan super berlisensi di seantero negeri—dan mungkin juga di beberapa negara tetangga yang kurang ketat administrasinya—hanya diperbolehkan menggunakan shower gel untuk keperluan mandi mereka, adalah salah satu keanehan modern yang diterima begitu saja oleh publik, seperti halnya kemacetan lalu lintas atau kenyataan bahwa acara realitas televisi masih diproduksi. Ini bukanlah hasil dari lobi industri sabun cair yang licik, atau perintah dari entitas kosmik yang alergi terhadap alkali padat. Penyebabnya, seperti kebanyakan hal penting dalam sejarah peradaban, jauh lebih membosankan dan melibatkan formulir yang salah diisi.
+
+Bapak Ignatius Permana, Kepala Sub-Bagian Dokumentasi Peralatan Kebersihan Superhero di Departemen Urusan Meta-Manusiawi (dikenal dengan akronim DUMM, yang entah bagaimana terdengar lebih suram dari kepanjangannya), sering merenungkan hal ini sambil menyeruput kopi instan ketiga sebelum jam makan siang. Arsipnya, yang terletak di ruang bawah tanah gedung departemen yang lembap dan berbau seperti harapan yang terlupakan, penuh dengan dokumen mengenai regulasi aneh ini. Ada memo, surat edaran, lampiran, revisi lampiran, dan bahkan lampiran untuk revisi lampiran, semuanya membahas satu topik: larangan penggunaan sabun batangan bagi individu berkemampuan super.
+
+Konsekuensi praktisnya lebih merupakan gangguan kecil daripada bencana eksistensial. Kapten Halilintar Cepat, misalnya, yang kecepatan supernya sering meninggalkan jejak aroma khas (sebelumnya mirip hutan pinus sehabis hujan), kini harus puas dengan aroma generik "Embun Laut Tropis" atau "Kesegaran Arktik Buatan" tergantung promo mingguan di supermarket. Ini sedikit mengurangi kesan dramatis saat ia tiba menyelamatkan warga dari perampokan bank. Sulit terlihat mengancam ketika Anda beraroma seperti pelembut pakaian.
+
+Lalu ada Nyonya Tameng Pelangi, yang perisai energinya bisa menahan tembakan artileri ringan. Ia menghabiskan waktu lebih lama di kamar mandi bukan karena durasi mandi, tetapi karena dilema memilih shower gel yang warnanya tidak bentrok dengan spektrum pelangi perisainya. "Apakah biru laut cocok dengan ungu nila?" gumamnya suatu pagi, menatap deretan botol plastik warna-warni dengan kerutan di dahi yang biasanya mulus karena serum anti-gravitasi (yang untungnya tidak diatur oleh DUMM).
+
+## Teori Konspirasi dan Musuh Bebuyutan yang Bersih
+
+Tentu saja, ketiadaan penjelasan resmi yang memuaskan (penjelasan resmi yang ada melibatkan jargon birokrasi tentang "optimalisasi residu epidermal pasca-aktivitas super" yang tidak dipahami siapa pun, termasuk penulisnya) melahirkan berbagai teori konspirasi. Yang paling populer adalah bahwa sabun batangan mengandung elemen jejak langka yang dapat menetralkan kekuatan super tertentu, sebuah rahasia yang dijaga ketat oleh sindikat penjahat global. Teori lain menyebutkan intervensi alien—spesies Vlargon dari Nebula Kaus Kaki Hilang, konon, memiliki fobia kolektif terhadap benda padat yang licin saat basah.
+
+Ironisnya, satu-satunya pihak yang benar-benar diuntungkan dari Dekrit Shower Gel ini adalah Profesor Kotoran, seorang penjahat kelas teri yang kekuatan supernya adalah kemampuan menghasilkan dan mengendalikan debu, daki, dan kotoran umum dalam jumlah yang mengkhawatirkan. Sebelumnya, para pahlawan bisa dengan mudah menggosok bersih lapisan lengketnya dengan sabun batangan antiseptik yang keras. Sekarang, dengan shower gel yang lembut dan berbuih meriah, dibutuhkan setidaknya tiga kali bilasan untuk menghilangkan efek serangan "Bom Debu Rumah Tangga"-nya. Karier Profesor Kotoran menanjak pesat. Ia bahkan baru-baru ini membeli apartemen dengan pemandangan kota, sesuatu yang mustahil di era sabun batangan.
+
+Bapak Ignatius, dalam misinya yang sunyi untuk merapikan arsip (dan mungkin menemukan alasan sebenarnya di balik dekrit aneh ini), suatu hari tersandung pada sebuah folder berlabel "Regulasi Higiene Tambahan - Draf Awal - SANGAT Mendesak Sekali (Jangan Dibaca Nanti)". Folder itu terjepit di antara laporan tentang dampak penggunaan spandex pada populasi kutu dan studi kelayakan jubah anti kusut.
+
+Di dalamnya, ia tidak menemukan cetak biru konspirasi alien atau memo dari kartel sabun cair. Ia menemukan salinan memo dari seorang mantan pejabat tinggi DUMM, Bapak Purnomo Adiwijaya, yang terkenal karena dua hal: antusiasmenya yang berlebihan terhadap standarisasi dan tulisan tangannya yang mirip resep dokter yang sedang gemetar. Memo itu ditujukan kepada stafnya, berisi daftar hal-hal yang perlu distandarisasi segera untuk "meningkatkan citra departemen". Daftar itu berisi poin-poin seperti "warna map laporan", "jenis pulpen untuk tanda tangan", "tinggi hak sepatu staf wanita", dan... "pembersih diri pasca-tugas".
+
+Di sebelah poin terakhir itu, terdapat coretan yang hampir tidak terbaca. Bapak Ignatius, dengan bantuan kaca pembesar dan imajinasinya, berhasil menguraikan: "Saran Bpk. Purnomo: mungkin shower gel saja? Lebih modern. Kemarin lihat promo di toko X, beli 2 gratis 1. Lumayan. Tolong diformalkan." Di bawahnya, ada catatan kaki kecil: "P.S. Sabun batangan sering jatuh, licin, bahaya terpeleset di kamar mandi markas. Kurangi potensi klaim asuransi."
+
+## Kebenaran yang Mengecewakan dan Berbusa
+
+Jadi, begitulah. Alasan mengapa para pelindung Bumi, para benteng keadilan, para manusia super perkasa hanya bisa menggunakan shower gel bukanlah karena konspirasi jahat atau ancaman kosmik. Itu karena seorang birokrat paruh baya ingin memanfaatkan promo supermarket dan sedikit khawatir tentang potensi gugatan hukum akibat terpeleset sabun. Kebenaran, seperti sering terjadi, jauh lebih absurd dan mengecewakan daripada fiksi.
+
+Bapak Ignatius menutup folder itu perlahan. Ia mempertimbangkan untuk membocorkan penemuannya ke publik. Tapi kemudian ia membayangkan kerumitan birokrasi yang akan timbul: rapat antar-departemen, komite peninjau, studi dampak lingkungan dari kembalinya sabun batangan, potensi protes dari Asosiasi Produsen Shower Gel Nasional (yang kini sudah terlanjur terbentuk dan memiliki lobi yang kuat). Belum lagi Profesor Kotoran mungkin akan sangat kecewa.
+
+Ia memutuskan untuk menyimpan rahasia itu. Ia mengembalikan folder itu ke tempatnya, di antara studi tentang kutu dan jubah anti kusut. Beberapa misteri lebih baik dibiarkan tak terpecahkan, atau setidaknya, dibiarkan tersembunyi di bawah tumpukan kertas.
+
+Di luar, di jalanan Kota Megapolitan Sentosa, Kapten Halilintar Cepat melesat menyelamatkan seekor kucing dari atas pohon, meninggalkan jejak samar aroma "Anggur Musim Panas". Di kamar mandinya, Nyonya Tameng Pelangi akhirnya memutuskan bahwa shower gel hijau limau mungkin bisa diterima jika ia sedikit memodifikasi warna perisainya. Dan di markas rahasianya (yang kini ber-AC sentral), Profesor Kotoran sedang merencanakan serangan berikutnya, bersiul riang sambil memoles koleksi botol shower gel kosong yang ia kumpulkan sebagai trofi. Semuanya berjalan seperti biasa, dalam dunia yang sedikit lebih bersih, lebih cair, dan jauh lebih aneh dari yang seharusnya.
+
+---
+
+**Illustration:** "A slightly paunchy, middle-aged bureaucrat in a drab office, looking utterly bewildered as he holds up a very official-looking government document in one hand and a brightly colored bottle of shower gel labeled 'Ocean Breeze Blast!' in the other, amidst towering stacks of dusty files under a flickering fluorescent light."

@@ -1,0 +1,41 @@
+# Manual Definitif Kehancuran Alfabetis
+
+## Sebuah Pengakuan yang Sama Sekali Tidak Perlu Tapi Tetap Dibuat
+
+Mari kita jujur satu sama lain, meskipun kejujuran adalah konsep yang definisinya seringkali diperdebatkan sengit di lantai empat Institut Leksikografi Nasional (ILN) Kota Kembang Kertas, tempat saya dulu mengabdikan sebagian kecil masa muda saya yang berharga untuk hal-hal seperti menentukan perbedaan semantik antara "agak" dan "sedikit". Anda mungkin memegang benda ini – Kamus – dengan anggapan naif bahwa ia hanyalah kumpulan kata-kata netral yang disusun rapi secara alfabetis, sebuah alat bantu tak berdosa untuk memenangkan perdebatan Scrabble atau sekadar memastikan Anda tidak salah menulis "sinkronisasi". Salah besar. Fatal. Mungkin bahkan sedikit tragis, tergantung pada definisi "tragis" edisi keberapa yang Anda pegang.
+
+Saya, Purnomo Wigglestep, mantan Leksikografer Junior Tingkat II (sebuah jabatan yang kedengarannya jauh lebih penting daripada kenyataannya, yang sebagian besar melibatkan penyeduhan teh herbal untuk Leksikografer Senior Tingkat IVb), merasa terpanggil untuk menyusun panduan sebenarnya tentang kamus. Bukan panduan cara mencari kata atau memahami etimologi – hal-hal membosankan yang bisa Anda pelajari dari brosur perpustakaan. Ini adalah panduan tentang bahaya laten yang mengintai di antara entri "aardvark" dan "zymurgi", tentang konspirasi sunyi yang dijalankan oleh orang-orang yang terlalu banyak minum kopi dan terlalu serius menanggapi tanda baca.
+
+## Selamat Datang di Arena Pertumpahan Tinta
+
+Hari pertama saya di ILN disambut dengan pemandangan yang akan selamanya terpatri dalam ingatan saya: seorang pria paruh baya menangis tersedu-sedu di sudut ruangan sambil memeluk erat Kamus Besar Kota Kembang Kertas Edisi Revisi Ketujuh. Belakangan saya tahu dia adalah Dr. Bramantyo Spasi, kepala Divisi Adverbia Langka, yang baru saja kalah dalam perdebatan sengit mengenai penggunaan kata "sangat" dalam konteks pujian terhadap masakan berbahan dasar jengkol. Rupanya, ada kuota penggunaan "sangat" harian di ILN (maksimal tiga kali per orang, empat jika Anda bisa memberikan justifikasi tertulis sepanjang minimal 250 kata), sebuah aturan yang, menurut memo internal yang bocor, dirancang untuk "mencegah inflasi makna dan menjaga stabilitas emosional leksikografer".
+
+Lingkungan kerja di ILN adalah perpaduan unik antara perpustakaan yang sangat sunyi dan rumah sakit jiwa yang dikelola dengan buruk. Rekan-rekan saya adalah spesialis-spesialis aneh: ada Ibu Ratna Koma, yang menderita PTSD setiap kali melihat tanda koma Oxford; Pak Djoko Titikdua, yang hanya mau berkomunikasi menggunakan kalimat yang diawali dengan titik dua; dan tentu saja, sang legenda, Profesor Alistair Von Huruf, Kepala Departemen Kata Benda Abstrak Tak Terjamah, yang kabarnya belum pernah terlihat keluar dari ruangannya selama tujuh tahun terakhir dan hanya berinteraksi melalui catatan kaki yang diselipkan di bawah pintu.
+
+Tugas awal saya sederhana: memverifikasi silang referensi untuk kata "kucing". Tampaknya mudah, bukan? Tapi di ILN, tidak ada yang mudah. Saya harus menelusuri arsip berdebu setinggi tiga meter, membaca disertasi tentang pengaruh dengkuran kucing terhadap produktivitas penyair abad ke-19, dan bahkan menghadiri seminar darurat tentang "Implikasi Ontologis Kumis Kucing dalam Wacana Post-strukturalis". Setelah tiga minggu, saya berhasil menyimpulkan bahwa kucing, memang, adalah sejenis mamalia berkaki empat. Sebuah pencapaian yang dirayakan dengan secangkir teh chamomile hangat (tanpa gula, karena gula dianggap "terlalu emotif").
+
+## Departemen Kata Berpotensi Bahaya dan Seekor Bebek Karet
+
+Keanehan sesungguhnya baru dimulai ketika saya secara tidak sengaja menemukan sebuah pintu tanpa tanda di ujung koridor lantai empat, diapit oleh dua pot tanaman plastik yang tampak sangat mencurigakan. Karena rasa ingin tahu (dan kebosanan akut setelah seharian mendefinisikan ulang kata "dan"), saya menyelinap masuk.
+
+Di dalamnya bukanlah gudang sapu seperti yang saya duga, melainkan sebuah ruangan berdinding empuk yang dipenuhi layar monitor dan beberapa orang berseragam aneh yang tampak seperti kru film fiksi ilmiah anggaran rendah. Ini adalah markas rahasia Departemen Kata Berpotensi Bahaya (KBB). Tugas mereka? Memantau dan menetralisir kata-kata yang, jika definisinya diubah sedikit saja, dapat menyebabkan kekacauan massal.
+
+Saya menyaksikan dengan ngeri ketika salah satu operator KBB, seorang wanita dengan kacamata setebal dasar botol soda, berteriak panik, "Kode Merah! Ada yang mencoba menambahkan 'secara harfiah' pada definisi 'terbang' di entri burung unta! Segera isolasi server!" Sirene berbunyi lirih, lampu berkedip-kedip, dan seekor bebek karet di atas meja mulai bergetar hebat. Rupanya, bebek karet itu adalah sistem peringatan dini untuk anomali semantik. Jangan tanya saya bagaimana cara kerjanya. Penjelasan yang saya dapat melibatkan fisika kuantum, teori chaos, dan resep rahasia sup buntut Ibu Kepala Departemen.
+
+Di sinilah saya menyadari bahwa kamus bukanlah sekadar catatan bahasa. Ia adalah panel kontrol realitas yang sangat sensitif dan mudah rusak. Satu definisi yang salah, satu koma yang keliru, bisa mengubah persepsi kolektif, memicu tren aneh, atau bahkan, seperti yang akan saya alami, hampir menyebabkan insiden diplomatik skala kelurahan.
+
+## Insiden Koma Pembawa Petaka dan Akhir Karir Leksikografi Saya
+
+Puncaknya terjadi saat revisi kata "damai". Sebuah kata penting, tentu saja. Tim kami bekerja siang malam, didorong oleh kafein dosis tinggi dan ancaman revisi tanpa akhir dari Profesor Von Huruf (yang mengirimkan catatan kakinya melalui sistem pipa pneumatik yang rumit). Pak Djoko Titikdua, yang saat itu sedang stres berat karena mesin kopi favoritnya rusak, secara tidak sengaja menempatkan koma di tempat yang salah dalam draf final definisi.
+
+Definisi yang seharusnya berbunyi, "Keadaan tenteram, tanpa perang, atau perselisihan," menjadi, "Keadaan tenteram tanpa perang, atau perselisihan,". Perhatikan koma setelah "perang". Perubahan kecil ini, secara linguistik, menyiratkan bahwa kedamaian bisa dicapai tanpa perang, atau bisa dicapai melalui perselisihan.
+
+Efeknya hampir seketika. Keesokan paginya, warga Kota Kembang Kertas mulai berdebat sengit tentang hal-hal sepele. Antrian di warung bubur ayam berubah menjadi debat kusir tentang tekstur kerupuk yang ideal. Rapat RT membahas pemilihan warna cat gapura berakhir dengan adu argumen filosofis tentang eksistensi warna itu sendiri. Kota yang biasanya tenang mendadak dipenuhi perdebatan sengit, semua orang tampak yakin bahwa cara terbaik mencapai kedamaian adalah dengan berselisih paham sekeras mungkin. Bebek karet di ruang KBB bergetar seperti sedang mengalami kejang epilepsi.
+
+Saya, yang pertama kali menyadari kesalahan fatal ini (karena saya satu-satunya yang tidak terlalu kecanduan kopi untuk bisa membaca lurus), mencoba melaporkannya. Namun, dalam kepanikan, saya menggunakan terlalu banyak metafora (membandingkan situasi dengan "orkestra sumbang yang dimainkan oleh monyet mabuk") dan tiga kali melampaui kuota kata "sangat" dalam satu email. Keesokan harinya, saya menemukan surat pemecatan di meja saya, dengan alasan "ketidakstabilan semantik" dan "kecenderungan menggunakan analogi yang meresahkan".
+
+Jadi, inilah panduan jujur saya. Kamus di tangan Anda itu lebih dari sekadar buku. Ia adalah artefak berbahaya, sebuah bom waktu linguistik yang terus berdetak. Gunakan dengan hati-hati. Jangan pernah membacanya setelah tengah malam. Dan demi Tuhan, perhatikan koma-komanya. Anda tidak pernah tahu kapan sebuah tanda baca kecil bisa mengubah hidup Anda, atau setidaknya, menyebabkan perdebatan sengit tentang tekstur kerupuk. Percayalah pada saya. Saya sangat, sangat, sangat serius. Oh, sial.
+
+---
+
+**Illustration:** "A frantic, wide-eyed man in a slightly-too-small suit (Purnomo Wigglestep) nervously holding a ridiculously thick dictionary, while behind him, inside a dimly lit, padded room (KBB headquarters), several technicians in lab coats panic around flashing monitors displaying nonsensical definitions, and a single rubber duck vibrates violently on a console under a flashing red light. The overall mood is chaotic bureaucratic absurdity."

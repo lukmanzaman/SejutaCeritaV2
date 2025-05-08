@@ -1,0 +1,41 @@
+# Manifesto Melawan Mengantuk
+
+## Selamat Datang di Kelurahan Anti-Ngorok
+
+Kelurahan Matahari Terbit adalah tempat yang, secara teori, seharusnya penuh dengan orang-orang ceria yang bangun pagi dengan senyum merekah. Kenyataannya sedikit lebih rumit, atau lebih tepatnya, jauh lebih terjaga. Di sini, konsep "tidur nyenyak" dianggap setara dengan mengakui kekalahan di depan umum atau memakai sandal jepit beda warna ke acara kondangan. Tidur, bagi kami, adalah musuh bebuyutan nomor satu, sebuah kelemahan biologis yang memalukan, sesuatu yang hanya dilakukan oleh orang-orang lemah atau, lebih buruk lagi, para pemalas yang tidak punya kontribusi nyata pada Produk Domestik Bruto Kelurahan (PDBK) yang selalu kami banggakan, meski tak ada yang benar-benar tahu cara menghitungnya.
+
+Saya Sinta, dan sejujurnya, saya kadang merasa sedikit… mengantuk. Tapi ini adalah rahasia kelam yang harus saya kubur dalam-dalam, di bawah lapisan kafein dosis tinggi dan senyum kaku yang saya latih setiap pagi di depan cermin kamar mandi yang retak. Di Kelurahan Matahari Terbit, menguap di depan umum bisa membuat Anda dijauhi lebih cepat daripada penjual panci yang datang saat tanggal tua. Moto kami, yang terpampang besar di gerbang kelurahan (dicat dengan cat anti-luntur dan diterangi lampu sorot 24 jam), berbunyi: "Matahari Terbit Tidak Pernah Tidur, Begitu Pula Warganya!"
+
+Rutinitas harian kami dimulai pukul 04.00 pagi dengan "Senam Kewaspadaan Massal" yang dipimpin oleh Pak Bronto, sesepuh kelurahan yang matanya merah permanen tapi semangatnya menyala-nyala seperti kompor gas bocor. Gerakannya aneh, lebih mirip orang kesetrum yang mencoba menari poco-poco. Tujuannya, kata Pak Bronto, adalah untuk "mengusir setan kantuk" dari tulang sumsum kita. Setelah itu, kami semua menenggak "Kopi Badak Ngamuk" racikan khusus Dokter Alamsyah, ilmuwan lokal kami yang laboratoriumnya lebih mirip gudang rongsokan daripada pusat riset. Kopi ini rasanya seperti campuran aspal panas dan penyesalan, tapi efeknya luar biasa. Anda bisa merasa kelopak mata Anda dipaksa terbuka oleh kekuatan tak terlihat selama berjam-jam.
+
+## Misteri Bantal dan Bupati yang Hiperaktif
+
+Ada sesuatu yang aneh di balik obsesi anti-tidur ini, lebih dari sekadar semangat kerja keras atau ketakutan menjadi tidak produktif. Saya mulai curiga ketika menemukan catatan-catatan usang di perpustakaan kelurahan (yang buka 24/7, tentu saja, dan dijaga oleh pustakawan yang tampak seperti baru saja bergulat dengan beruang). Catatan itu menyebut-nyebut "Insiden Bantal Besar" yang terjadi puluhan tahun lalu. Setiap kali saya mencoba bertanya pada Pak Bronto, wajahnya langsung sepucat kain pel bekas dan dia mengalihkan pembicaraan ke topik aman seperti harga cabai atau pola migrasi burung gereja yang membingungkan.
+
+Bupati kami, Pak Kodok—nama yang ironis mengingat reputasinya yang anti-tidur—adalah motor penggerak utama gerakan ini. Beliau adalah pria gempal dengan energi meluap-luap yang membuatnya tampak seperti bola bekel yang diberi terlalu banyak gula. Kebijakannya selalu ekstrem: jam kerja minimal 20 jam, lomba begadang tahunan dengan hadiah utama pasokan Kopi Badak Ngamuk setahun penuh, dan yang terbaru, proyek mercusuar "Menara Anti-Kantuk" yang katanya akan memancarkan gelombang frekuensi khusus untuk menjaga seluruh kelurahan tetap terjaga. Proyek ini, tentu saja, dibiayai dari "Pajak Tidur" yang dikenakan pada siapa saja yang ketahuan tertidur, bahkan sedetik pun.
+
+Dokter Alamsyah, di sisi lain, terus sibuk di laboratoriumnya. Belakangan ini dia sangat bersemangat mempromosikan penemuan terbarunya: "Serum Kejap Abadi". Katanya, serum ini bisa menghilangkan kebutuhan tidur selamanya. Banyak warga yang antusias, melihatnya sebagai solusi akhir untuk masalah memalukan ini. Saya agak ragu. Efek samping Kopi Badak Ngamuk saja sudah membuat saya kadang melihat sendok teh melayang dan berbisik tentang teori konspirasi pemerintah. Apa jadinya dengan serum ini? Ini terasa seperti umpan palsu, solusi yang terlalu mudah untuk masalah yang terasa begitu dalam.
+
+## Rahasia di Bawah Balai Desa
+
+Kecurigaan saya memuncak saat Festival "24 Jam Tanpa Kedip" tahunan. Di tengah keriaan yang dipaksakan—orang-orang mencoba tersenyum lebar sementara mata mereka berkedut tak terkendali—saya menyelinap pergi. Saya mengikuti Pak Bronto yang berjalan terhuyung-huyung ke belakang balai desa, tampak lebih gelisah dari biasanya. Dia membuka sebuah pintu tersembunyi di bawah panggung tempat Bupati Kodok sedang berpidato tentang pentingnya terjaga demi kemajuan bangsa (sambil sesekali hampir jatuh tertidur).
+
+Saya mengikutinya masuk ke sebuah ruangan bawah tanah yang lembap dan berbau aneh, seperti campuran kapur barus dan rasa malu yang terpendam. Di tengah ruangan, ada sebuah proyektor tua dan layar kusam. Pak Bronto duduk di depan layar, memutar sebuah film bisu hitam-putih yang goyang.
+
+Dan di sanalah kebenaran terungkap, lapisan demi lapisan misteri terbuka seperti bawang busuk. "Insiden Bantal Besar" bukanlah bencana alam atau serangan alien. Itu adalah… mimpi. Mimpi kolektif yang dialami seluruh penduduk Kelurahan Matahari Terbit pada malam yang sama, puluhan tahun silam.
+
+Film itu menunjukkan rekonstruksi mimpi tersebut, dibuat berdasarkan kesaksian warga yang trauma. Ternyata, semua orang, dari bayi hingga lansia, bermimpi hal yang sama persis: mereka semua menjadi ayam geprek. Bukan ayam geprek biasa, tapi ayam geprek filosofis yang duduk melingkar di atas cobek raksasa, berdebat sengit tentang makna kehidupan, kebebasan kehendak, dan apakah sambal level 10 benar-benar diperlukan untuk mencapai pencerahan spiritual. Mereka semua merasa sangat, sangat konyol dan terekspos dalam mimpi itu. Rasa malu kolektif itu begitu dahsyat, begitu membekas, sehingga keesokan paginya, mereka bersumpah bersama untuk tidak akan pernah tidur lagi, agar tidak perlu menghadapi kemungkinan mengalami mimpi absurd itu lagi. Kebencian terhadap tidur bukanlah soal produktivitas; itu soal menghindari rasa malu menjadi ayam geprek yang mempertanyakan eksistensinya.
+
+## Resolusi Ayam Geprek
+
+Saya keluar dari ruangan itu dengan perasaan campur aduk antara geli dan ngeri. Pak Bronto hanya menatap saya dengan mata lelah. "Sekarang kau tahu, Nak," desahnya. "Harga diri kami lebih penting daripada istirahat."
+
+Kabar tentang penemuan saya menyebar seperti gosip terbaru di grup WhatsApp ibu-ibu. Terjadi kekacauan. Warga terbagi dua: mereka yang ingin terus hidup dalam penyangkalan kafein, dan mereka yang berpikir mungkin menjadi ayam geprek filosofis sesekali tidak seburuk bekerja 20 jam sehari. Bupati Kodok panik, mencoba menyalahkan kualitas bantal saat itu. Dokter Alamsyah akhirnya mengakui bahwa Serum Kejap Abadi punya efek samping kecil: halusinasi visual dan auditori tentang unggas yang digeprek.
+
+Setelah perdebatan panjang yang hampir sama sengitnya dengan debat ayam geprek dalam mimpi itu, sebuah kompromi dicapai. Mereka akan mencoba tidur lagi, pelan-pelan. Dimulai dengan tidur siang 15 menit yang diawasi ketat. Mereka juga menciptakan "Ritual Pengusir Mimpi Aneh", yang melibatkan menyanyikan lagu anak-anak dengan nada sumbang sambil memegang sendok sayur sebagai jimat. Entah berhasil atau tidak, tapi setidaknya mereka mencoba.
+
+Kelurahan Matahari Terbit kini sedikit lebih tenang, meski masih agak aneh. Kopi Badak Ngamuk masih populer, tapi dosisnya dikurangi. Menara Anti-Kantuk mangkrak, menjadi sarang burung walet yang ironisnya suka tidur. Dan saya? Saya masih kadang mengantuk, tapi sekarang saya tahu alasannya. Dan sejujurnya, membayangkan Pak Bronto sebagai ayam geprek yang berfilsafat membuat saya lebih mudah untuk tetap terjaga sambil menahan tawa. Mungkin tidur tidak seburuk itu, tapi menjadi ayam geprek yang terlalu banyak berpikir? Itu cerita lain.
+
+---
+
+**Illustration:** "A surreal dreamscape where dozens of cartoonish 'ayam geprek' (Indonesian smashed fried chicken) with philosophical expressions are sitting in a circle on a giant stone mortar (cobek), engaged in a heated debate under a spotlight. Some chickens are wearing tiny spectacles, one is holding a tiny book titled 'Nietzsche for Poultry'. The background is a swirling vortex of chili sauce colors. The overall style is absurd and comical, reminiscent of Douglas Adams' book covers."

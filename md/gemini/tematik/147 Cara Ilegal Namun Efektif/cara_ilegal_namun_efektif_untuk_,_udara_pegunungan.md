@@ -1,0 +1,63 @@
+# Perburuan Oksigen Ketinggian Rendah
+
+Barnaby Plintir adalah pria yang meyakini bahwa peradaban modern, terutama yang berlokasi kurang dari 500 meter di atas permukaan laut rata-rata (yang, sejujurnya, mencakup sebagian besar peradaban modern yang layak dihuni), secara aktif berkonspirasi untuk menyumbat pori-pori jiwanya. Bukan pori-pori kulit, pikiran Anda, itu masalah dermatologis biasa yang bisa diatasi dengan krim berbahan dasar lendir bekicot yang meragukan. Tidak, ini pori-pori jiwa, entitas yang jauh lebih halus dan, menurut Barnaby, sangat rentan terhadap polutan metafisik seperti iklan televisi yang terlalu ceria dan aroma samar keputusasaan dari kantor akuntan publik di seberang jalan apartemennya.
+
+Solusinya, ia memutuskan setelah sesi meditasi yang intens (yang sebagian besar melibatkan menatap langit-langit dan bertanya-tanya apakah laba-laba punya cita-cita), adalah udara pegunungan murni. Bukan udara pegunungan dalam botol semprot yang dijual di toko kesehatan holistik dengan harga setara ginjal pasar gelap. Bukan pula udara yang disaring melalui tujuh lapis filter arang aktif dan bulu flamingo (produk yang anehnya ada). Barnaby menginginkan yang asli, yang otentik, yang baru saja turun dari puncak bersalju, membawa bisikan angin dan mungkin sedikit serbuk sari pohon pinus langka yang bisa membuatnya bersin dengan cara yang elegan.
+
+Masalahnya, gunung itu tinggi. Dan jauh. Dan kemungkinan besar dihuni oleh makhluk-makhluk seperti pendaki gunung lain yang ceria secara berlebihan di pagi hari, sesuatu yang Barnaby anggap lebih buruk daripada polusi udara tingkat sedang. Pergi ke gunung secara fisik adalah pilihan terakhir, sejajar dengan mencabut gigi gerahamnya sendiri menggunakan tang multifungsi.
+
+Jadi, Barnaby memulai pencarian untuk "cara ilegal namun efektif" mendapatkan udara pegunungan. Kata "ilegal" di sini harus dipahami dalam konteks Barnaby: bukan melanggar hukum pidana yang membosankan, tetapi lebih kepada melanggar hukum alam, konvensi sosial, atau setidaknya, aturan tak tertulis tentang bagaimana udara seharusnya berperilaku.
+
+## Departemen Urusan Atmosfer Minor dan Formulir Tujuh Bravo Kilo Tango Zulu
+
+Pencariannya membawanya ke sudut-sudut internet yang remang-remang, melewati forum diskusi tentang teori konspirasi bentuk bumi datar (terlalu mainstream), kelompok dukungan bagi orang-orang yang percaya kaus kaki mereka dicuri oleh entitas dimensi keempat (terlalu spesifik), hingga akhirnya ia menemukan sebuah utas samar di papan buletin online yang didedikasikan untuk "Anomali Atmosfer Lokal dan Solusi Non-Ortodoks". Di sana, terselip di antara keluhan tentang hujan asam yang terasa seperti lemon basi dan perdebatan sengit mengenai pola terbang burung gereja yang tidak menentu, ada sebuah iklan baris kriptik:
+
+"Butuh Perubahan Udara? DUAM Divisi Spesial siap membantu. Diskresi absolut. Efektivitas… cukup memadai. Hubungi Agnez M. via jaringan pipa pneumatik internal kota (saluran 7G)."
+
+Jaringan pipa pneumatik internal kota? Barnaby samar-samar ingat pernah membaca tentang sistem tabung vakum kuno yang dibangun pada awal abad ke-20 untuk mengirim surat dan paket kecil antar gedung pemerintahan, sebelum akhirnya ditinggalkan karena penemuan email dan fakta bahwa sesekali kucing tersesat di dalamnya. Tapi saluran 7G? Dan DUAM? Departemen Urusan Atmosfer Minor? Kedengarannya seperti birokrasi yang sengaja dibuat agar terdengar tidak penting. Sempurna.
+
+Dengan sedikit penggalian di arsip kota digital (yang ironisnya lebih sulit dinavigasi daripada sistem pipa pneumatik fisik), Barnaby menemukan lokasi terminal 7G terdekat: sebuah lubang menganga yang tampak mencurigakan di dinding belakang toko roti yang menjual roti tawar dengan tingkat kekerasan setara batu bata. Setelah menyogok pemilik toko dengan janji ulasan bintang lima palsu dan sebungkus permen karet rasa durian, Barnaby berhasil mengirim pesan singkat yang ditulis di selembar kertas tisu ("Perihal: Akuisisi Udara Pegunungan Non-Standar. Urgent.") ke dalam tabung pneumatik, berharap yang terbaik.
+
+Ajaibnya, beberapa jam kemudian, sebuah kapsul logam kecil melesat keluar dari lubang yang sama, nyaris mengenai kepala seorang pelanggan yang sedang mengeluhkan kepadatan roti. Di dalamnya ada balasan, ditulis dengan tulisan tangan rapi namun sedikit miring, di atas formulir resmi dengan kop surat DUAM yang menampilkan gambar awan kecil yang tampak cemberut.
+
+"Permintaan diterima. Mohon isi Formulir 7-Bravo-Kilo-Tango-Zulu (terlampir, 12 rangkap) dan kembalikan via saluran yang sama. Lampirkan sampel udara lokal Anda (minimal 5cc) untuk analisis kontras. Pertemuan dapat diatur setelah verifikasi awal (proses memakan waktu 3-7 siklus bulan, tergantung pada fase pasang surut birokrasi). Hormat kami, Agnez Mozaik, Staf Ahli Paruh Waktu, Divisi Intervensi Atmosfer Lokal."
+
+Formulir 7BKTZ adalah sebuah mahakarya absurditas birokratis. Selain pertanyaan standar seperti nama dan alamat (yang diminta dalam tiga format berbeda, termasuk satu dalam sandi morse), formulir itu menanyakan hal-hal seperti: "Warna preferensi awan Anda (lingkari salah satu: Putih Kapas, Abu-abu Murung, Jingga Senja Dramatis, Ungu Misterius)?", "Tingkat kelembaban yang diinginkan (skala 1-10, di mana 1 adalah Gurun Gobi dan 10 adalah handuk basah)?", "Aroma pinus spesifik (pilih dari daftar terlampir, termasuk 'Pinus Kesepian', 'Pinus Optimis', dan 'Pinus yang Baru Saja Bertengkar Dengan Tupai')?", dan yang paling membingungkan, "Apakah Anda bersedia menanggung risiko efek samping minor seperti hujan katak sementara atau gangguan medan magnet lokal tingkat rendah (Ya/Tidak/Mungkin, tergantung suasana hati)?"
+
+Barnaby mengisi formulir itu dengan campuran antara kekesalan dan harapan yang aneh. Untuk sampel udara lokal, ia hanya membuka jendela apartemennya dan menangkap sedikit udara dalam toples selai bekas. Baunya seperti campuran knalpot bus, bunga melati layu, dan sedikit keputusasaan Senin pagi.
+
+## Mesin Penggerak Udara Antik dan Perspektif Birokrat
+
+Beberapa minggu kemudian (yang secara mengejutkan cepat menurut standar birokrasi DUAM), Barnaby dipanggil untuk bertemu Agnez Mozaik di kantor pusat DUAM. Kantor itu terletak di lantai basement sebuah gedung pemerintahan yang tampak penting namun jelas sudah melewati masa jayanya. Lorongnya remang-remang, berbau debu dan kebijakan yang terlupakan.
+
+Kantor Agnez sendiri adalah sebuah ruangan kecil yang penuh sesak dengan tumpukan berkas, peta cuaca yang sudah ketinggalan zaman, dan sebuah mesin aneh di sudut ruangan. Mesin itu tampak seperti persilangan antara penyedot debu industri era Victoria dan alat penyulingan alkemis gila, dengan selang-selang tembaga melilit dan beberapa tombol besar berlabel samar seperti "Vorteks Udara", "Inversi Tekanan Halus", dan "Jangan Ditekan Kecuali Hari Selasa". Barnaby, yang perhatiannya teralihkan oleh tumpukan Formulir 7BKTZ di meja Agnez, hanya melirik mesin itu sekilas.
+
+Agnez Mozaik adalah seorang wanita paruh baya dengan rambut dikepang ketat dan kacamata tebal yang membuatnya tampak seperti sedang mengamati dunia melalui dasar botol. Dia berbicara dengan nada datar yang menyiratkan bahwa memindahkan massa udara antar zona elevasi adalah pekerjaan sepele, seperti menyortir klip kertas.
+
+"Ah, Tuan Plintir," sapanya tanpa basa-basi. "Formulir Anda… menarik. Pilihan 'Pinus Optimis' agak tidak biasa, tapi bisa diatur. Sampel udara Anda menunjukkan tingkat keputusasaan perkotaan standar, sedikit di atas rata-rata untuk hari Rabu."
+
+Dari sudut pandang Agnez, pekerjaan ini adalah rutinitas yang membosankan, diselingi oleh sedikit sensasi melanggar peraturan internal DUAM pasal 1138-C ayat 4b: "Pemindahan Udara Lintas Elevasi Tanpa Persetujuan Tiga Rangkap dari Komite Awan Kumulonimbus dan Sub-komite Arah Angin". Komite-komite itu terkenal lamban, sering terjebak dalam perdebatan filosofis tentang sifat alami angin (apakah angin itu 'mendorong' atau 'menarik'?), sehingga Agnez sering mengambil jalan pintas. Mesin di sudut itu, sebuah Penggerak Udara Diferensial Model 3 (dijuluki 'Si Pengisap Tua'), adalah kunci operasinya. Dihubungkan ke jaringan pipa pneumatik tua, mesin itu bisa, secara teori, 'menukar' volume udara antara dua titik yang terhubung. Tentu saja, ada efek samping, tapi selama tidak ada yang melaporkan hujan ikan teri secara resmi, Agnez menganggapnya aman.
+
+Sementara itu, di lantai tiga gedung yang sama, Pak Bronto Saurus, Kepala Sub-bagian Verifikasi Arah Angin (sebuah posisi yang sebagian besar melibatkan melihat keluar jendela dan bergumam), mengerutkan kening pada anemometer digitalnya. Ada anomali kecil, lonjakan tekanan udara mikro di sektor 7G jaringan pipa pneumatik. "Aneh," gumamnya. "Seperti ada yang baru saja menyedot napas dalam-dalam dari pipa ledeng tua." Dia memutuskan untuk membuat laporan, yang berarti mengisi Formulir 9-Delta-Echo-Foxtrot (Laporan Anomali Tekanan Udara Minor, Tidak Mendesak), sebuah proses yang akan memakan sisa sore harinya.
+
+## Pengiriman Spesial dan Konsekuensi Aroma Pinus
+
+"Jadi, prosedurnya sederhana," jelas Agnez kepada Barnaby, mengabaikan dengungan samar dari 'Si Pengisap Tua' yang mulai bergetar pelan. "Kami akan 'menukar' volume udara setara dengan apartemen Anda dengan volume udara setara dari lokasi pegunungan yang telah Anda spesifikasikan – Puncak Pinus Optimis, ketinggian 2.347 meter. Akan ada sedikit suara mendesing dan mungkin perubahan suhu sementara. Jangan khawatir jika tirai Anda tiba-tiba menempel ke langit-langit."
+
+Barnaby bertanya, "Apakah ini… ilegal?"
+
+Agnez menatapnya dari balik kacamatanya. "Secara teknis, ini adalah 'penyesuaian atmosfer non-standar yang tidak terjadwal'. Istilah 'ilegal' terlalu dramatis, Tuan Plintir. Anggap saja ini… pelayanan eksklusif di luar jalur birokrasi normal."
+
+Dengan sebuah gerakan teatrikal, Agnez menekan tombol berlabel "Inversi Tekanan Halus". 'Si Pengisap Tua' berdengung lebih keras, selang-selang tembaganya bergetar. Di apartemen Barnaby, beberapa blok jauhnya, ventilasi udara di dinding mulai mengeluarkan suara siulan aneh. Tiba-tiba, udara di ruangan terasa berubah. Lebih dingin, lebih segar, dan membawa aroma samar… pinus? Ya, pinus yang jelas-jelas bersemangat menjalani hari.
+
+Barnaby menghirup dalam-dalam. Pori-pori jiwanya terasa… sedikit lebih lega? Sulit dikatakan. Tapi udaranya jelas berbeda. Misi berhasil.
+
+Namun, ada beberapa hal yang tidak disebutkan Agnez. Pertama, 'Si Pengisap Tua' tidak terlalu presisi. Sebagian udara pegunungan itu tercampur dengan sedikit aroma knalpot tua dari dalam pipa pneumatik yang berkarat, memberikan aroma 'Pinus Optimis dengan sedikit sentuhan nostalgia industri'. Kedua, proses 'penukaran' itu menyebabkan efek riak kecil di atmosfer lokal. Di Puncak Pinus Optimis, seorang pendaki gunung yang sedang menikmati pemandangan tiba-tiba mencium aroma samar roti panggang dan keputusasaan Senin pagi, membuatnya mempertanyakan pilihan hidupnya. Beberapa burung pipit di taman kota dekat apartemen Barnaby terlihat terbang mundur selama beberapa detik sebelum melanjutkan arah normal mereka, tampak bingung.
+
+Dan Pak Bronto Saurus? Laporannya tentang anomali tekanan udara (Formulir 9DEF) ditolak karena ia salah melampirkan memo tentang kebijakan penggunaan staples kantor (Memo 34B). Ia memutuskan untuk mengabaikan anomali itu dan fokus pada tugas yang lebih mendesak: memutuskan apakah angin hari itu lebih terasa 'mendorong' atau 'menarik'.
+
+Barnaby Plintir, sementara itu, duduk di apartemennya yang kini beraroma pinus-knalpot, merasa sedikit pusing karena kemurnian udara yang baru ditemukannya (atau mungkin karena kekurangan oksigen ringan akibat proses pertukaran yang tidak sempurna). Ia tidak yakin apakah pori-pori jiwanya benar-benar bersih, tapi setidaknya ia telah menemukan cara yang benar-benar absurd dan cukup efektif untuk mendapatkan apa yang diinginkannya. Dan dalam dunia yang semakin masuk akal secara membosankan, sedikit absurditas adalah udara segar tersendiri.
+
+---
+
+**Illustration:** "A whimsical, slightly steampunk contraption resembling an antique vacuum cleaner mixed with an alchemist's still (labeled 'Si Pengisap Tua'), humming in a cluttered, dusty basement office. Copper pipes snake out from it, connected to an old pneumatic tube network visible on the wall. A middle-aged woman with tight braids and thick glasses (Agnez Mozaik) nonchalantly presses a large button labeled 'Subtle Pressure Inversion'. In a small window view outside the basement, several sparrows are momentarily flying backwards in confusion. The overall style should be humorous, absurd, and detailed, reminiscent of Terry Gilliam's animations."

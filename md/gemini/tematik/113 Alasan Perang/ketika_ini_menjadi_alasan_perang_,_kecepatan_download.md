@@ -1,0 +1,45 @@
+# Konflik Kabel Optik Kencana
+
+## Prolog Ketidakstabilan Digital
+
+Di metropolis megah nan sedikit semrawut bernama Citarum Megapolitan Raya (CMR), sebuah kota yang lebih terkenal karena sistem angkutan umumnya yang optimis secara filosofis (meyakini suatu saat akan tiba tepat waktu) daripada pencapaian teknologinya, benih perselisihan antar-kecamatan sedang disemai. Bukan karena sengketa batas wilayah, perebutan sumber daya alam, atau bahkan perbedaan ideologi politik yang fundamental. Tidak. Akar masalahnya jauh lebih mendasar, lebih personal, lebih... menyebalkan di era modern ini: kecepatan unduh internet.
+
+Dua kecamatan bertetangga, Giriloka yang ambisius dan Lembah Sunyi yang tenteram (setidaknya menurut papan namanya), mendapati diri mereka terjebak dalam perang dingin digital. Sumber ketegangan? Perusahaan penyedia layanan internet semi-negara yang namanya terdengar seperti janji palsu: Koneksi Nusantara Kilat (KNK). Warga Giriloka, dipimpin oleh lurah mereka yang terhormat, Bapak Suparmin bin Paimo, yakin seyakin-yakinnya bahwa Lembah Sunyi, entah bagaimana caranya, telah mencuri sebagian besar megabit per detik (Mbps) mereka.
+
+## Eskalasi Serat Optik
+
+Pak Suparmin bukanlah orang yang menganggap enteng fluktuasi bandwidth. Setiap pagi, sebelum menyeduh kopi tubruknya, ia akan melakukan ritual sakral: menjalankan tiga aplikasi tes kecepatan yang berbeda secara bersamaan, mencatat hasilnya dalam buku catatan bersampul kulit imitasi, dan membandingkannya dengan data historis yang ia kumpulkan selama enam bulan terakhir. "Lihat ini!" serunya suatu pagi kepada sekretarisnya yang tampak kurang antusias, menunjuk grafik yang ia gambar dengan spidol merah. "Penurunan 1.78 Kbps rata-rata setiap pukul 19:03! Ini sabotase terencana! Lembah Sunyi pasti memasang semacam... penyedot bandwidth di perbatasan!"
+
+Di seberang perbatasan imajiner yang ditandai oleh selokan yang agak mampet, Ibu Lurah Melati Suryaningrum dari Lembah Sunyi memiliki teorinya sendiri. Ia adalah wanita pragmatis yang percaya pada solusi praktis, seperti memasang kawat berduri di sekitar kotak sambungan fiber optik KNK dan melatih hansip lokal untuk mengenali suara ping yang mencurigakan. "Penyedot bandwidth?" cibirnya saat mendengar rumor dari Giriloka. "Omong kosong. Jelas-jelas mereka yang di Giriloka itu menggunakan repeater Wi-Fi ilegal berbentuk patung kurcaci taman untuk mencuri sinyal kita. Saya lihat sendiri ada tiga kurcaci baru muncul di halaman Pak RT sebelah!"
+
+Ketegangan memuncak ketika Aji "Sang Provokator" Santoso, seorang influencer lokal dari Giriloka yang spesialisasinya adalah konten makan-makan ekstrem, mengunggah video berjudul "BUFFERING SAAT MAKAN ULAR KOBRA REBUS?! KNK & LEMBAH SUNYI HARUS TANGGUNG JAWAB!". Video tersebut, yang menampilkan Aji membeku dengan mulut penuh reptil setengah matang sementara ikon lingkaran berputar muncul di layar, menjadi viral. Tagar #GirilokaButuhBandwidth dan #LembahSunyiCurang merajai linimasa lokal selama 48 jam penuh.
+
+Upaya diplomatik gagal total. Rapat mediasi daring berakhir ricuh ketika Pak Suparmin menuduh Ibu Melati menggunakan virtual background pantai palsu untuk menyembunyikan pusat komando pencurian sinyal di ruang tamunya. Balasan dari Lembah Sunyi adalah serangkaian meme pasif-agresif yang menggambarkan warga Giriloka sebagai siput yang mencoba mengunduh film definisi tinggi. Perang dingin berubah menjadi hangat suam-suam kuku. Beberapa insiden kecil dilaporkan: perang lempar router bekas antar kelompok pemuda karang taruna di jembatan perbatasan, dan kompetisi pamer hasil speed test di grup WhatsApp RT/RW yang semakin memanas.
+
+## Teknisi di Garis Depan
+
+Di tengah kekacauan ini, muncullah Bambang "Si Teknisi" Wicaksono. Bambang adalah pegawai KNK tingkat rendah yang impian terbesarnya dalam hidup adalah menyelesaikan hari kerjanya tanpa harus memanjat tiang listrik saat hujan atau menjelaskan untuk kelima kalinya mengapa restart modem adalah langkah pertama yang valid. Ia dikirim oleh kantor pusat KNK (yang berlokasi strategis di gedung tanpa jendela di pinggiran kota) untuk "menginvestigasi dan menenangkan situasi".
+
+Tugas Bambang terbukti lebih rumit dari sekadar mencolok dan mencabut kabel. Di Giriloka, ia harus mengisi formulir tiga rangkap untuk izin memeriksa tiang PJU yang dicurigai sebagai lokasi repeater ilegal. Di Lembah Sunyi, ia diinterogasi oleh tim hansip mengenai apakah sepatunya membawa "frekuensi asing" yang dapat mengganggu kestabilan jaringan lokal.
+
+Namun, di antara tumpukan birokrasi dan paranoia lokal, Bambang mulai menemukan anomali. Pembacaan sinyalnya aneh, tidak konsisten. Gangguan muncul dan menghilang tanpa pola yang jelas, terkonsentrasi di area perbatasan, tetapi tidak selalu di lokasi yang sama. Semakin ia menyelidiki, semakin ia yakin ini bukan sabotase kurcaci taman atau penyedot bandwidth. Ini sesuatu yang lain. Sesuatu yang... ganjil.
+
+## Pencerahan di Bawah Beringin
+
+Puncaknya terjadi pada suatu sore yang lembap. Bambang sedang melacak kabel serat optik yang tampak sangat bermasalah di bawah pohon beringin keramat yang tumbuh tepat di garis perbatasan kedua kecamatan. Pohon itu besar, tua, dan menurut legenda setempat, dihuni oleh entitas tak kasatmata yang menyukai sesajen berupa kopi hitam tanpa gula dan pulsa data internet. Sambil bergumam tentang ketidakpraktisan menanam pohon keramat di atas infrastruktur telekomunikasi, Bambang menyibak akar-akar gantung yang lebat dan melihat sesuatu yang tidak seharusnya ada di sana: sebuah panel logam tua, berkarat, dengan logo yang samar-samar ia kenali dari buku sejarah teknologi era Orde Lama.
+
+Dengan jantung berdebar sedikit lebih cepat dari biasanya (kombinasi kafein dan rasa ingin tahu), Bambang berhasil membuka panel itu. Di dalamnya, bukan akar pohon atau sarang kelelawar, melainkan serangkaian tabung vakum antik, kabel berwarna pelangi yang sudah getas, dan sebuah unit pusat yang berdengung pelan dengan energi yang terasa aneh. Ada plakat kecil bertuliskan: "Proyek Angkasa Raya - Unit Penyaring Data Atmosfer Eksperimental No. 7 - Departemen Riset dan Teknologi Non-Konvensional (DIHENTIKAN)".
+
+Sebuah bola lampu metaforis (mungkin jenis LED hemat energi) menyala di atas kepala Bambang. Ini bukan sabotase. Ini bukan perang bandwidth. Ini adalah peninggalan teknologi masa lalu yang terlupakan! Unit kuno ini, yang mungkin dirancang untuk menyaring polusi udara atau memata-matai siaran radio negara tetangga (siapa yang tahu?), secara acak memancarkan pulsa elektromagnetik. Dan entah karena kebetulan kosmik atau desain insinyur yang terlalu bersemangat, pulsa ini secara spesifik mengganggu pita frekuensi 5.8 GHz yang digunakan oleh router premium KNK. Gangguan ini hanya signifikan ketika router sedang memproses paket data besar, seperti streaming video definisi tinggi. Dan karena pola menonton warga Giriloka (yang gemar sinetron pukul 19:00) sedikit berbeda dengan warga Lembah Sunyi (yang lebih suka acara realitas pukul 20:00), puncak gangguan terjadi pada waktu yang berbeda, menciptakan ilusi bahwa satu pihak memiliki internet lebih cepat dari yang lain. Seluruh "perang" ini didasarkan pada gangguan acak dari mesin tua yang bersembunyi di dalam pohon.
+
+## Resolusi yang Agak Mengecewakan
+
+Bambang, dengan bersenjatakan hasil cetak data pembacaan sinyal yang tampak seperti grafik EKG pasien yang sangat bingung, mempresentasikan temuannya dalam rapat darurat gabungan kedua kecamatan. Awalnya, Pak Suparmin dan Ibu Melati tampak tidak percaya, lalu bingung, kemudian perlahan-lahan merasa malu. Aji Sang Provokator mencoba mengklaim bahwa mesin tua itu adalah bukti konspirasi KNK yang lebih dalam, tetapi audiensnya sudah terlalu lelah untuk peduli.
+
+Perang Kabel Optik Kencana berakhir bukan dengan ledakan, tetapi dengan desahan kolektif dan tumpukan formulir baru. Masalahnya sekarang bergeser: kementerian mana yang bertanggung jawab untuk membongkar mesin penyaring atmosfer eksperimental dari dalam pohon keramat tanpa mengganggu entitas tak kasatmata yang mungkin sudah kecanduan kuota data gratis?
+
+Bambang menerima penghargaan dari KNK berupa mug keramik dengan logo perusahaan yang sedikit miring dan segera mengajukan permintaan mutasi ke cabang terpencil di pegunungan, berharap di sana pohon-pohonnya hanya berisi tupai dan tidak ada perangkat keras era Perang Dingin. Kecepatan internet di Giriloka dan Lembah Sunyi tetap sedikit tidak stabil, tetapi setidaknya sekarang mereka punya kambing hitam bersama: pohon beringin misterius itu. Dan mungkin, hanya mungkin, itu sudah cukup.
+
+---
+
+**Illustration:** "An absurdly complex and rusty retro-futuristic machine filled with vacuum tubes and tangled wires, visibly crammed inside the hollowed-out trunk of a giant, ancient banyan tree. Two miniature figures in Indonesian Lurah uniforms (one male, one female) are arguing intensely below the tree, pointing accusatory fingers at each other, oblivious to the humming machine above. A tired-looking technician in a KNK uniform sits defeated on the ground nearby, holding a confusing technical chart."

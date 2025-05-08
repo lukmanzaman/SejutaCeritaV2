@@ -1,0 +1,51 @@
+# Tatapan Tajam Pengubah Nasib
+
+## Awal Mula yang Agak Bau Amis
+
+Baskoro Prakoso bukanlah tipe pria yang Anda harapkan menyelamatkan dunia, atau bahkan menyelamatkan seekor kucing dari pohon mangga tetangga. Sehari-hari, Baskoro adalah seorang auditor junior di sebuah firma akuntansi yang namanya begitu membosankan sehingga sering dilupakan oleh karyawannya sendiri saat mengisi formulir cuti. Hidupnya berputar di sekitar angka, pajak penghasilan, dan secangkir kopi instan yang rasanya seperti air bekas cucian kaos kaki. Namun, takdir, dalam keisengannya yang tak terbatas, punya rencana lain untuk Baskoro. Rencana yang melibatkan seekor kucing bernama Combro, sekaleng sarden kadaluwarsa, dan fenomena cuaca lokal yang sangat spesifik.
+
+Semua berawal pada suatu sore yang lembap khas Jakarta, ketika suara mengeong panik memecah keheningan kompleks perumahan tempat Baskoro menyewa paviliun mungil. Combro, kucing belang tiga milik Bu Retno sebelah rumah, entah bagaimana berhasil memanjat pohon mangga tertinggi di jalan itu dan kini terlihat menyesali keputusannya. Baskoro, didorong oleh rasa kasihan (dan mungkin sedikit rasa bersalah karena pernah tak sengaja menginjak ekor Combro minggu lalu), memutuskan untuk bertindak heroik. Dengan bersenjatakan galah jemuran dan sekaleng sarden yang sudah berbulan-bulan mendekam di pojok dapurnya (ia berniat membuangnya, sungguh), Baskoro mendekati pohon itu.
+
+Di sinilah segalanya menjadi aneh. Tepat ketika Baskoro berhasil menyodok Combro dengan ujung galah (yang disambut dengan cakaran protes) dan kaleng sarden terlepas dari genggamannya, langit yang tadinya cerah tiba-tiba mengeluarkan satu kilatan petir tunggal. Petir itu tidak menyambar pohon, tidak menyambar tiang listrik, melainkan menyambar tepat ke arah Baskoro dan kaleng sarden yang sedang melayang di udara. Ada ledakan kecil beraroma amis yang menyengat, dan Baskoro mendapati dirinya terbaring di rumput, sedikit hangus, dengan Combro mendarat mulus di perutnya sambil menatapnya dengan intensitas yang tak biasa. Kaleng sarden itu? Lenyap, mungkin terdisintegrasi menjadi atom-atom berbau ikan.
+
+## Manifestasi Pupil dan Keinginan Mengejar Laser
+
+Keesokan paginya, Baskoro terbangun dengan perasaan... berbeda. Kepalanya tidak pusing, badannya tidak pegal. Malah, ia merasa luar biasa segar. Ketika berjalan ke kamar mandi yang remang-remang karena lampu 5 watt-nya mulai redup, ia terkejut mendapati bisa melihat setiap detail ubin pecah dan noda sabun dengan jelas. Lebih aneh lagi, saat ia menyalakan lampu terang di atas wastafel, pupil matanya menyempit menjadi segaris vertikal tipis, persis seperti mata Combro. Ketika lampu dimatikan lagi, pupilnya melebar memenuhi hampir seluruh iris.
+
+"Ini pasti efek samping sarden basi dan setruman," gumam Baskoro pada bayangannya di cermin, yang kini menatap balik dengan sepasang mata yang tampak terlalu waspada untuk ukuran seorang auditor.
+
+Keanehan tidak berhenti di situ. Sepanjang hari, Baskoro menemukan dirinya memiliki refleks secepat kilat (ia berhasil menangkap gelas yang jatuh sebelum menyentuh lantai), kemampuan melompat yang impresif (ia tanpa sengaja melompati meja kerjanya saat kaget oleh dering telepon), dan kecenderungan aneh untuk mendarat dengan luwes setelah terpeleset kulit pisang di kantin kantor (sebuah kejadian yang membuatnya jadi bahan tertawaan, tapi setidaknya tidak berakhir di UGD). Ia juga merasakan dorongan kuat untuk mengejar cahaya merah dari laser pointer yang digunakan Pak Manajer saat presentasi dan keinginan tidur siang di spot paling cerah dekat jendela. Sumber kekuatannya jelas: entah bagaimana, insiden kemarin telah memberinya proporsi tertentu dari... kemata-kucingan. Atau sesuatu dari , mata kucing, jika kita ingin lebih spesifik dan sedikit membingungkan.
+
+## Lahirnya Seorang Pahlawan Enggan Bernama... Yah, Belum Jelas
+
+Baskoro tidak berniat menjadi pahlawan. Ia hanya ingin kembali menghitung PPN dan melupakan soal pupil matanya yang aneh. Namun, Jakarta adalah kota yang penuh kejutan, seringkali dalam bentuk kriminalitas jalanan. Suatu malam, saat pulang lembur dan mencoba menggunakan penglihatan malamnya untuk mencari warung nasi goreng legendaris yang konon hanya buka setelah tengah malam, ia tanpa sengaja melompat ke atap sebuah toko emas, tepat di tengah-tengah aksi perampokan.
+
+Para perampok, yang menamakan diri "Geng Bedak Bayi" karena metode mereka yang unik (dan agak bodoh) dalam menghilangkan sidik jari, terkejut melihat sesosok pria berkemeja kusut mendarat tanpa suara di antara mereka. Baskoro, yang lebih kaget lagi, bereaksi secara naluriah: ia mendesis keras dan melompat-lompat tak tentu arah di dalam toko yang sempit itu, secara tak sengaja menjatuhkan etalase berisi perhiasan ke arah para perampok dan membuat mereka tersandung kabel alarm.
+
+Keesokan harinya, koran-koran (terutama kolom gosip yang ditulis oleh wartawati ambisius bernama Winda Kecipir) heboh memberitakan tentang "Manusia Kucing Misterius" yang menggagalkan perampokan. Beberapa saksi mata menyebutnya "Kapten Cakar", yang lain "Si Mata Malam". Baskoro sendiri lebih suka dipanggil... yah, Baskoro saja. Tapi kota sudah memutuskan. Dia adalah pahlawan baru, entah dia suka atau tidak.
+
+## Ancaman dari Bawah Tanah (Secara Harfiah)
+
+Kemunculan pahlawan baru ini tidak luput dari perhatian Dr. Alimin Tikusmono, seorang ilmuwan jenius yang dipecat dari perusahaan pestisida karena ide-idenya dianggap "terlalu ambisius dan berbau selokan". Kini, dengan nama alias Dr. Siluman Tikus Putih, ia mendedikasikan hidupnya untuk menciptakan serum pengendali tikus got, dengan tujuan akhir menguasai jaringan pembuangan limbah kota—sebuah rencana jahat yang skalanya mungkin agak kurang megah, tapi setidaknya fokus.
+
+Dr. Tikus Putih, yang secara alami membenci kucing dan segala manifestasinya, melihat Manusia Kucing sebagai penghalang utama rencananya. "Makhluk nokturnal ini mengancam supremasi rodensia!" pekiknya di laboratorium bawah tanahnya (yang sebenarnya adalah basement apartemennya yang lembap). Ia pun mulai merancang rencana untuk menyingkirkan sang pahlawan berkumis tipis itu.
+
+Pertemuan pertama mereka terjadi di sebuah pasar malam kumuh di pinggir kota. Dr. Tikus Putih mencoba memancing Baskoro dengan ikan asin raksasa yang dikendalikan dari jarak jauh dan bola benang wol seukuran bola sepak yang diisi gas tidur. Pertarungan yang terjadi kemudian lebih mirip pertunjukan sirkus yang salah arah. Baskoro, dengan kelincahan barunya, menghindari ikan asin terbang dan melompat-lompat di antara wahana kincir ria dan rumah hantu, sementara Dr. Tikus Putih, dalam balutan jas lab putihnya yang kini kotor, berteriak-teriak memberikan perintah pada tikus-tikus peliharaannya yang tampak sama bingungnya. Pertarungan berakhir ketika Baskoro tanpa sengaja menendang mesin arum manis, menyebabkan ledakan gula berwarna pink yang membuat Dr. Tikus Putih lengket dan mudah ditangkap oleh hansip pasar malam.
+
+## Rahasia Sarden dan Pupil
+
+Setelah beberapa kali lagi pertemuan tak sengaja dengan kejahatan (dan Dr. Tikus Putih yang selalu berhasil kabur dari tahanan dengan cara-cara yang melibatkan banyak terowongan tikus), Baskoro mulai merenungkan asal-usul kekuatannya. Apakah murni dari tatapan Combro saat tersambar petir? Atau ada hubungannya dengan sarden kadaluwarsa itu? Mungkin kombinasi aneh antara medan bio-elektrik felin, asam deoksiribonukleat ikan yang terfermentasi, dan muatan ion negatif dari petir lokal? Teorinya semakin rumit dan semakin tidak masuk akal, persis seperti laporan audit yang sering ia periksa.
+
+Winda Kecipir terus menulis artikel spekulatif, salah satunya menduga bahwa sang pahlawan sebenarnya adalah alien kucing yang menyamar atau hasil eksperimen genetika rahasia pemerintah yang melibatkan DNA kucing dan pegawai pajak rendahan. Baskoro hanya bisa menghela napas membaca berita itu sambil mengunyah kerupuk ikan (kebiasaan baru yang sulit dihilangkan).
+
+Klimaks terjadi ketika Dr. Tikus Putih melancarkan serangan terakhirnya: melepaskan ribuan tikus got hasil rekayasa genetika ke sistem kontrol utama Pusat Pengelolaan Sampah Terpadu Bantargebang. Baskoro, dengan enggan, harus turun ke terowongan-terowongan gelap dan bau itu. Penglihatan malamnya sangat berguna, tapi ia harus berjuang melawan fobia air (warisan kucing lainnya) dan dorongan konstan untuk berhenti sejenak dan bermain dengan tikus-tikus yang berlarian (yang secara teknis adalah musuhnya). Pertarungan final melawan Dr. Tikus Putih tidak dimenangkan oleh lompatan super atau cakaran maut, melainkan ketika sang doktor, dalam kegembiraannya melihat rencananya hampir berhasil, terpeleset kulit pisang yang tergeletak entah dari mana di lantai terowongan. Sungguh anti-klimaks.
+
+## Kehidupan Normal yang Tidak Terlalu Normal
+
+Dengan Dr. Tikus Putih akhirnya mendekam di penjara (kali ini dengan penjagaan ekstra terhadap lubang tikus), Baskoro mencoba kembali ke kehidupan normalnya sebagai auditor. Namun, sesekali, ketika malam tiba dan ia melihat sinar laser dari presentasi tetangga atau mendengar suara kaleng jatuh di kejauhan, naluri kucingnya mengambil alih. Ia masih menjadi pahlawan enggan kota itu, meskipun ia bersikeras menolak nama "Manusia Kucing" dan mencoba mempopulerkan "Auditor Nokturnal" (yang tentu saja tidak laku).
+
+Combro si kucing tetap menjadi misteri, kadang menatap Baskoro dengan tatapan yang seolah berkata, "Aku tahu apa yang kau lakukan tadi malam," sebelum kembali tidur di bawah sinar matahari. Dan Winda Kecipir? Ia baru saja menerbitkan buku terlarisnya: "Pupil Pelebar Semesta: Kisah Nyata Pahlawan Kucing Jakarta dan Obsesinya pada Ikan Asin". Baskoro hanya bisa pasrah. Setidaknya, ia kini bisa menemukan remot TV dalam gelap tanpa masalah. Itu sudah cukup heroik baginya.
+
+---
+
+**Illustration:** "A slightly overweight Indonesian man in a rumpled office shirt and glasses, awkwardly perched atop a pile of garbage bags in a dimly lit alleyway. His pupils are dilated like a cat's, glowing faintly. He's holding a half-eaten 'kerupuk ikan' (fish cracker) in one hand and nervously swatting at a laser pointer dot on the wall with the other, while a sinister-looking white rat wearing a tiny lab coat peeks from behind a overflowing dumpster."

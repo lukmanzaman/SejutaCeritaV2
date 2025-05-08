@@ -1,0 +1,43 @@
+# Misteri Umbi yang Mengguncang Fondasi Nalar
+
+## Ketika Dunia Kehilangan Arah Gara-gara Akar
+
+Semua bermula pada suatu Selasa pagi yang seharusnya biasa saja di Pasar Cipaganti, sebuah tempat yang biasanya hanya heboh karena tawar-menawar harga cabai atau gosip terbaru tentang lurah setempat. Namun, Selasa itu berbeda. Ibu Surtini, pedagang sayur paling senior yang konon ingat kapan persisnya jalan aspal pertama kali diletakkan di depan pasar, berdiri termangu di depan lapaknya. Di sana, di antara tumpukan bayam segar dan kentang yang bulat sempurna, tergeletak sesuatu yang... membingungkan.
+
+Benda itu panjang, coklat kehitaman, berakar serabut tipis, dan terasa keras seperti kayu tapi jelas bukan kayu. Beberapa tampak lebih gemuk, beberapa lebih kurus. Ibu Surtini, yang hafal bentuk setiap jenis sayuran dari Sabang sampai Merauke (meskipun belum pernah ke Sabang maupun Merauke), tidak mengenali benda ini. "Ini apa toh, Le?" tanyanya pada kuli panggul langganannya, Gofar, yang hanya bisa mengangkat bahu sambil menggaruk kepalanya yang tidak gatal. "Wah, kurang tahu, Bu. Baru lihat juga. Mungkin jenis baru?"
+
+Berita tentang 'umbi misterius' menyebar lebih cepat daripada diskon minyak goreng. Dalam hitungan jam, seluruh pasar berdengung. Para pedagang lain ikut bingung. Pembeli yang datang mengerumuni lapak Ibu Surtini, bukan untuk membeli, tapi untuk menatap benda aneh itu dengan campuran rasa ingin tahu dan curiga. Ada yang bilang itu akar pohon purba. Ada yang menduga itu fosil telur dinosaurus jenis baru. Seorang pria paruh baya dengan kacamata tebal bahkan berspekulasi itu adalah komponen pesawat alien yang jatuh semalam—teori yang langsung populer meskipun tidak ada laporan pesawat jatuh di sekitar sana. Narator ini sendiri (yang kebetulan sedang membeli kangkung saat itu) sempat berpikir, mungkinkah ini semacam alat komunikasi antar-tumbuhan yang gagal terkirim? Entahlah. Fakta adalah komoditas langka hari itu.
+
+## Upaya Klasifikasi yang Sia-sia
+
+Kabar ini akhirnya sampai ke telinga pemerintah daerah. Pak Rahmat, Kepala Dinas Ketahanan Pangan, Pertanian, Perikanan, dan Kehebohan Lokal (dinas ini baru saja berganti nama minggu lalu setelah insiden panik massal akibat isu siput raksasa pemakan sandal jepit), segera membentuk Tim Satuan Tugas Investigasi Umbi Tak Dikenal (TS-TIUTD). Tim ini dipimpin oleh Profesor Linglung Baskoro, seorang ahli botani yang reputasinya sedikit ternoda setelah keliru mengidentifikasi pohon pisang sebagai spesies kaktus langka dalam sebuah jurnal ilmiah internasional.
+
+Profesor Baskoro mendekati tugas ini dengan semangat ilmiah yang membara, setidaknya di awal. Dia membawa sampel 'umbi' ke laboratoriumnya yang penuh dengan mikroskop canggih, tabung reaksi beraneka warna, dan tumpukan buku tebal yang sepertinya belum pernah dibuka. Setelah tiga hari tiga malam mengurung diri, dia keluar dengan lingkaran hitam di bawah mata dan ekspresi wajah seseorang yang baru saja mencoba memahami pajak penghasilan.
+
+"Hasilnya... ambigu," gumam Profesor Baskoro pada konferensi pers darurat yang dihadiri lebih banyak wartawan daripada saat pengumuman pemenang lotre nasional. "Secara struktural, ini menyerupai akar penyimpanan. Kandungan patinya tinggi, sangat tinggi. Ada serat kasar. Tapi... spesiesnya? Genusnya? Keluarganya? Semuanya buntu. Seolah-olah benda ini muncul begitu saja, menolak untuk diklasifikasikan. Ini... ini seperti alam semesta sedang mempermainkan kita!"
+
+Teori Profesor Baskoro bahwa alam semesta sedang iseng dengan mengirim umbi misterius menjadi headline di koran lokal, mengalahkan berita tentang kenaikan harga tahu bulat. Pak Rahmat, yang duduk di sebelah Profesor Baskoro, hanya bisa menghela napas panjang. Tugasnya sekarang adalah membuat Standar Operasional Prosedur (SOP) untuk menangani 'umbi' ini. Hasilnya adalah dokumen setebal 300 halaman berjudul "Panduan Sementara Penanganan, Penyimpanan, dan Pengacuhan Objek Bawah Tanah Bertepung Tak Teridentifikasi (OBBTT)", yang isinya begitu rumit dan kontradiktif sehingga tidak ada yang benar-benar memahaminya, termasuk Pak Rahmat sendiri. Pasal 1 menyatakan umbi itu harus diperlakukan sebagai bahan pangan potensial, sementara Pasal 2 menyarankan untuk menganggapnya limbah berbahaya sampai ada pemberitahuan lebih lanjut.
+
+## Kegilaan Kuliner dan Teori Konspirasi
+
+Sementara para ilmuwan dan birokrat garuk-garuk kepala, masyarakat mulai berkreasi. Karena tidak ada yang tahu apa itu, orang-orang mulai mencobanya dengan cara-cara paling aneh. Ada yang merebusnya dan mengklaim rasanya seperti campuran kentang dan kertas karton. Ada yang menggorengnya dan bersumpah itu adalah kunci menuju pencerahan spiritual (meskipun efek sampingnya sakit perut hebat). Seorang food blogger terkenal bahkan meluncurkan resep "Tumis Umbi Misterius Saus Kecap Asin Rasa Penasaran", yang menjadi viral meskipun tidak ada yang yakin apakah mereka memasaknya dengan benar.
+
+Di sudut-sudut gelap internet (dan warung kopi), teori konspirasi berkembang biak lebih cepat daripada jamur di musim hujan. Ada yang yakin umbi itu adalah senjata biologis dari negara tetangga. Ada yang percaya itu adalah bagian dari rencana reptilian untuk mengambil alih dunia dengan membuat manusia bingung soal makanan pokok. Yang paling populer adalah teori bahwa umbi itu sebenarnya tidak ada; itu hanyalah halusinasi massal yang disebabkan oleh sinyal 5G atau kebocoran gas dari pabrik sebelah. Narator ini cenderung setuju dengan yang terakhir, karena kadang-kadang memang mencium bau aneh dari pabrik itu, meskipun mungkin itu hanya bau durian.
+
+## Konferensi yang Lebih Membingungkan
+
+Puncak kebingungan terjadi saat diadakannya "Konferensi Internasional Pertama tentang Fenomena Umbi Tak Terklasifikasi" (KIFTUT). Ilmuwan, filsuf, ahli teori konspirasi, dan pedagang pasar dari seluruh dunia (yang entah bagaimana berhasil mendapatkan visa) berkumpul di aula balai kota yang pengap. Presentasi demi presentasi disajikan, masing-masing lebih membingungkan dari sebelumnya. Seorang ahli fisika kuantum dari Jerman berteori bahwa umbi itu adalah manifestasi fisik dari ketidakpastian Heisenberg. Seorang antropolog dari Brazil mengklaim itu adalah artefak dari peradaban bawah tanah yang hilang. Ibu Surtini, yang diundang sebagai 'saksi mata pertama', hanya bisa berkata, "Ya pokoknya barangnya gitu, Pak. Keras, coklat. Mau dibikin apa juga saya nggak tahu."
+
+Di tengah kekacauan, seorang anak kecil berusia delapan tahun, yang entah bagaimana menyelinap masuk, tiba-tiba naik ke panggung, merebut mikrofon, dan berkata dengan polos, "Itu kan singkong? Nenekku suka bikin getuk dari itu."
+
+Hening sejenak. Semua mata tertuju pada anak itu. Lalu, tawa meledak. Bukan tawa lega karena misteri terpecahkan, tapi tawa geli meremehkan. "Singkong? Hahaha, anak kecil ini lucu sekali!" kata seorang delegasi. "Konsep yang terlalu sederhana untuk fenomena serumit ini," komentar Profesor Baskoro sambil menggelengkan kepala. Anak itu diantar keluar panggung, dianggap sebagai interupsi yang menggemaskan tapi tidak relevan. Konferensi dilanjutkan dengan perdebatan sengit tentang apakah umbi itu lebih mirip wortel raksasa atau lobak yang kurang beruntung.
+
+## Warisan Ketidakpahaman
+
+Hingga hari ini, 'umbi misterius' itu tetap menjadi teka-teki. Orang-orang masih menemukannya di pasar, kadang membelinya karena penasaran, lalu membiarkannya membusuk di sudut dapur karena tidak tahu harus diapakan. Profesor Baskoro masih mencoba memecahkan kode genetiknya. Pak Rahmat sedang merevisi SOP OBBTT menjadi 500 halaman. Dan Ibu Surtini? Dia sekarang menjualnya dengan label "Dekorasi Rumah Organik Rustik" dengan harga tiga kali lipat. Anehnya, laku keras.
+
+Mungkin anak kecil itu benar. Mungkin itu memang hanya singkong atau ubi. Tapi entah bagaimana, dalam kerumitan dunia modern yang penuh informasi dan disinformasi, manusia tampaknya telah kehilangan kemampuan untuk mengenali hal-hal paling mendasar di depan hidung mereka sendiri. Atau mungkin, seperti yang kadang-kadang dipikirkan oleh narator ini, kita semua hanya menikmati kebingungan ini sedikit terlalu banyak. Siapa tahu? Yang jelas, dunia jadi sedikit lebih... absurd.
+
+---
+
+**Illustration:** "A highly confused scientist resembling Professor Linglung Baskoro, wearing a lab coat and thick glasses, peering intensely at a large cassava root (singkong) through an overly complicated scientific instrument with blinking lights and wires, while in the slightly out-of-focus background, a market woman resembling Ibu Surtini shrugs helplessly in front of a large pile of the same roots labeled 'Dekorasi Rumah Organik Rustik?' The overall mood is whimsically chaotic and perplexing, rendered in a slightly cartoonish, Adams-esque style."

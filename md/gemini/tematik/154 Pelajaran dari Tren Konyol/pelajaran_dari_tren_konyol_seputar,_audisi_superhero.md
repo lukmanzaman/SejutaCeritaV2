@@ -1,0 +1,72 @@
+# Ketika Sendok Sup Bercita-cita Menjadi Tameng Keadilan
+
+Di Kota Meteorit, sebuah metropolis yang secara harfiah dibangun di lekukan kawah bekas jatuhnya benda angkasa seukuran kerbau bunting, sedang merebak tren yang lebih aneh dari biasanya. Tren ini melibatkan spandex warna-warni, pose dramatis di atap warung tegal, dan audisi terbuka untuk menjadi... pahlawan super lokal. Ya, Anda tidak salah baca. Rupanya, inflasi tidak hanya mempengaruhi harga cabai rawit, tapi juga persepsi tentang kualifikasi minimum penjaga keamanan lingkungan.
+
+## Bab Satu: Konsultan Kosmik dan Klien Kurang Kalsium
+
+Figur sentral dalam pusaran kegilaan ini adalah Bapak Komet Wiryodiningrat, seorang mantan pengamat cuaca yang banting setir menjadi "Konsultan Pengembangan Potensi Kepahlawanan". Kantornya, yang terletak di lantai tiga sebuah ruko penjual obat kuat ilegal (yang anehnya selalu ramai), dipenuhi diagram bintang yang digambar asal-asalan dan sebuah akuarium berisi ikan cupang yang dinamainya "Destiny". Bapak Komet memiliki keyakinan teguh bahwa setiap individu, bahkan yang alergi terhadap debu rumah dan sinar matahari pagi, memiliki potensi heroik terpendam. Tentu saja, potensi ini perlu diasah dan, yang lebih penting, dimonetisasi melalui biaya konsultasi yang tidak murah.
+
+Salah satu klien regulernya adalah Jeng Sri Rejeki, seorang ibu rumah tangga paruh baya yang menemukan "kekuatan super"-nya secara tidak sengaja saat mencari kaus kaki suaminya yang hilang di tumpukan cucian. Kekuatannya: kemampuan telekinetik untuk menemukan kaus kaki yang hilang, tetapi spesifik hanya untuk kaus kaki sebelah kiri dan hanya yang berwarna pastel. "Ini panggilan jiwa, Pak Komet," ujarnya suatu sore, sambil tanpa sadar membuat sepasang kaus kaki bayi berwarna biru muda melayang-layang di atas meja konsultasi. "Saya merasa Kota Meteorit membutuhkan... spesialisasi saya."
+
+Bapak Komet mengangguk serius, menyesuaikan letak kacamata bacanya yang salah satu gagangnya diikat dengan karet gelang. "Tentu saja, Jeng Sri. Kemampuan Anda unik. Kita hanya perlu memoles branding-nya. Bagaimana dengan 'Ratu Kaus Kaki Kiri'? Atau 'Pengendus Serat Sintetis'?" Di sudut ruangan, Destiny si ikan cupang tampak meniup gelembung dengan ritme skeptis.
+
+Klien lain yang tak kalah unik adalah Mas Gantole Perkasa – nama panggung, tentu saja; nama aslinya Agus Susanto, seorang petugas parkir minimarket. Kekuatan Mas Gantole adalah melayang. Bukan terbang gagah perkasa seperti Kapten Bintang atau Manusia Besi KW Super, tapi lebih seperti... jatuhnya daun kering yang tertiup angin sepoi-sepoi. Ia hanya bisa melayang turun dari ketinggian rendah, dengan kecepatan terminal yang menyamai kecepatan siput mabuk, dan idealnya mendarat di permukaan empuk. "Saya sudah latihan mendarat di tumpukan karung beras di gudang Bulog," jelasnya bangga. "Tapi kata Pak Komet, untuk audisi nanti, target pendaratan saya adalah replika raksasa onde-onde wijen." Bapak Komet memang terkenal dengan ide-ide pendaratan strategisnya yang inovatif dan kaya karbohidrat.
+
+Selain itu, Bapak Komet selalu membawa sebuah payung lipat berwarna pelangi yang tampak usang ke mana-mana. Bukan payung biasa, menurutnya. "Ini adalah instrumen meteorologi presisi tinggi," klaimnya pada siapa saja yang bertanya (atau tidak bertanya). "Dapat mendeteksi perubahan tekanan udara mikro dan potensi hujan lokal skala sangat kecil, seperti gerimis di atas satu pot bunga kaktus." Kebanyakan orang hanya menganggapnya eksentrik, bagian dari persona "konsultan kosmik"-nya.
+
+## Bab Dua: Audisi Akbar dan Kriteria Absurditas Tingkat Tinggi
+
+Hari audisi pun tiba. Diadakan di Alun-alun Meteorit, tepat di bawah bayangan batu angkasa raksasa yang kadang mengeluarkan suara mendengung misterius (oleh warga dianggap sebagai tanda bahwa batu tersebut sedang 'mengantuk'), panggung sederhana didirikan. Panitia Seleksi Pahlawan Ultra Lokal (disingkat PS PUL, sebuah akronim yang terdengar seperti merek obat kumur) duduk di meja panjang, tampak lebih tertarik pada gorengan bakwan di piring mereka daripada potensi kepahlawanan di depan mata.
+
+Juri kehormatan terdiri dari: Kepala Dinas Kebersihan Kota (yang prihatin dengan potensi sampah kostum), seorang selebgram lokal yang terkenal karena tutorial makeup "glowing walau dompet kering", dan seekor kucing belang tiga bernama Belanglicious yang konon memiliki intuisi tajam terhadap "aura kepahlawanan" (atau mungkin hanya tertarik pada bau amis kostum peserta). Sebagai alat uji kebohongan, panitia menggunakan sebuah pemanggang roti tua yang dimodifikasi; jika lampu indikatornya menyala merah terang saat peserta berbicara, artinya dia berbohong (atau pemanggangnya memang sudah waktunya masuk museum).
+
+Audisi dimulai dengan serangkaian demonstrasi yang... yah, unik. Ada seorang pria berkostum ketat hijau lumut yang mengklaim bisa berbicara dengan kecoak, namun saat diuji, kecoak yang disediakan panitia malah kabur ketakutan. Ada pula seorang wanita muda yang mampu mengubah air mineral menjadi air rasa leci, tapi hanya jika bulan purnama dan suhu udara tepat 27.3 derajat Celcius.
+
+Kemudian tibalah giliran Jeng Sri Rejeki, alias Ratu Kaus Kaki Kiri. Dengan penuh percaya diri, ia berkonsentrasi. Di sudut panggung, sebuah kotak berisi puluhan kaus kaki berbagai warna dan ukuran diletakkan. Dalam hitungan detik, semua kaus kaki kiri berwarna pastel melayang keluar dari kotak dan menari-nari di udara seperti balerina kelebihan berat badan. Penonton terkesima sesaat, lalu bingung. "Luar biasa!" seru Bapak Komet dari pinggir panggung. "Praktis untuk mengatasi krisis kehilangan kaus kaki nasional!" Para juri saling pandang. Kepala Dinas Kebersihan mencatat sesuatu di buku notesnya, kemungkinan tentang potensi serat mikro yang mencemari udara. Belanglicious si kucing mendengkur, entah setuju atau hanya mengantuk. Pemanggang roti tetap diam, mungkin bingung harus bereaksi apa terhadap kaus kaki terbang.
+
+Selanjutnya, Mas Gantole Perkasa. Ia naik ke atap sebuah replika gapura selamat datang setinggi tiga meter yang terbuat dari kardus bekas. Dengan teriakan perang yang lebih mirip pekikan kaget, ia melompat. Tubuhnya melayang turun dengan anggun... dan sangat lambat. Angin sepoi-sepoi sore itu sedikit menerbangkannya ke samping, membuatnya melenceng dari target onde-onde wijen raksasa dan mendarat dengan bunyi "buk" lembut di atas tumpukan brosur promosi properti syariah yang ditinggalkan panitia. "Pendaratan terkontrol!" klaim Bapak Komet. "Menunjukkan kemampuan manuver dalam kondisi angin tak terduga!" Selebgram juri tampak lebih tertarik mengabadikan momen itu untuk konten Instagram-nya.
+
+Salah satu peserta mencoba meniru aksi pahlawan impor terkenal, "Manusia Kelelawar Gelap". Mengenakan kostum hitam yang jelas kepanasan dan topeng yang membuatnya sulit bernapas, ia mencoba melemparkan "Bumerang Kelelawar"-nya (yang terbuat dari tutup ember plastik). Bumerang itu terbang lurus sekitar dua meter sebelum jatuh tanpa daya di depan kaki juri. Usaha keduanya untuk menembakkan "Tali Panjat Kelelawar" (seutas tali jemuran dengan pengait jemuran di ujungnya) berakhir dengan tali itu melilit kakinya sendiri, membuatnya tersandung dan jatuh dengan tidak heroik sama sekali. Pemanggang roti menyala merah terang, mungkin mendeteksi adanya kebohongan dalam klaim "Kelelawar" tersebut.
+
+## Bab Tiga: Krisis Miniatur dan Payung Pelangi Penyelamat
+
+Audisi berjalan alot dan semakin absurd. Skor sementara menunjukkan bahwa kandidat terkuat adalah seorang bapak-bapak yang kekuatannya adalah mampu menirukan suara semua jenis burung di kecamatan tersebut secara akurat, dan seorang remaja yang bisa meniup gelembung sabun berbentuk limas segitiga sama sisi. Kota Meteorit tampaknya akan dilindungi oleh spesialis aviary vokal dan ahli geometri busa.
+
+Namun, di tengah kemonotonan audisi, sebuah krisis kecil tapi menyebalkan melanda. Entah bagaimana, sekawanan penyedot debu otomatis model terbaru yang dipamerkan di toko elektronik sebelah alun-alun mengalami malfungsi massal. Mereka tiba-tiba menjadi "sadar" (atau setidaknya sangat agresif) dan mulai bergerak liar, menyedot apa saja yang ada di jalan mereka – debu, sampah, sandal jepit penonton, bahkan beberapa potong bakwan juri. Kepanikan skala mikro pun terjadi. Orang-orang berlarian menghindari serangan mesin pembersih yang kini bergerak dalam formasi menyerupai kawanan serigala lapar.
+
+Para kandidat pahlawan super yang "lebih meyakinkan" tampak tak berdaya. Si peniru suara burung hanya bisa menirukan suara elang panik. Si ahli gelembung sabun mencoba meniupkan gelembung limas ke arah penyedot debu, yang tentu saja tidak berpengaruh apa-apa selain membuat lantai sedikit lebih licin. Manusia Kelelawar KW masih sibuk melepaskan lilitan tali jemuran di kakinya.
+
+Di tengah kekacauan itulah, Bapak Komet melihat peluang. "Jeng Sri!" teriaknya, matanya berbinar aneh. "Fokuskan kekuatanmu! Tapi bukan pada kaus kaki!"  
+"Tapi... tapi saya hanya bisa kaus kaki kiri pastel!" sahut Jeng Sri panik.  
+"Lupakan pastel! Lupakan kiri! Pikirkan... kabel! Kabel daya penyedot debu itu!" desak Bapak Komet. "Anggap saja itu kaus kaki elektronik yang sangat panjang dan tidak modis!"
+
+Ajaibnya, sugesti absurd itu berhasil. Jeng Sri memejamkan mata, berkonsentrasi penuh. Satu per satu, kabel daya penyedot debu yang menggeliat liar itu mulai terangkat dari stopkontak atau terlepas dari badan mesinnya, seolah ditarik oleh tangan tak terlihat. Para penyedot debu itu pun mati mendadak, berhenti di tengah aksi destruktif mereka.
+
+Tapi masalah belum selesai. Satu penyedot debu super besar, mungkin prototipe atau pemimpin kawanan, masih bergerak liar menggunakan baterai cadangan. Mesin itu kini mengarah ke panggung juri.  
+"Mas Gantole!" seru Bapak Komet lagi. "Naik ke gapura kardus itu! Cepat!"  
+Mas Gantole, walau bingung, mematuhi. Ia naik lagi ke gapura reyot itu.  
+"Sekarang, lompat! Tapi arahkan dirimu ke penyedot debu raksasa itu!"
+
+"Tapi saya hanya bisa mendarat di permukaan empuk!" protes Mas Gantole.  
+"Anggap saja mesin itu onde-onde metalik raksasa!" balas Bapak Komet tanpa ragu.  
+Mas Gantole menarik napas dalam, lalu melompat. Seperti daun kering yang pasrah, ia melayang turun, kali ini dengan sedikit bantuan dorongan dari Bapak Komet menggunakan payung pelanginya (yang entah bagaimana mengeluarkan hembusan angin kecil). Dengan presisi yang mengejutkan (atau keberuntungan murni), Mas Gantole mendarat tepat di atas tombol 'power' penyedot debu raksasa itu. Bunyi "klik" terdengar, dan mesin itu pun mati seketika.
+
+Alun-alun menjadi hening sesaat, lalu tepuk tangan meriah terdengar. Bukan untuk kepahlawanan yang gagah berani, tapi lebih karena kelegaan kolektif bahwa mereka tidak akan disedot oleh peralatan rumah tangga yang mengamuk.
+
+## Bab Empat: Pelajaran yang (Mungkin) Dipetik
+
+Keesokan harinya, koran lokal "Suara Meteorit Pagi" memuat berita utama: "Invasi Penyedot Debu Gagal Total Berkat Kolaborasi Ahli Kaus Kaki dan Penerjun Kardus". PS PUL, dalam konferensi pers dadakan yang diadakan di depan tumpukan penyedot debu yang kini tak berdaya, mengumumkan hasil audisi.
+
+Secara mengejutkan, tidak ada satu pun "pahlawan super" yang dinyatakan lolos kualifikasi standar. Namun, Jeng Sri Rejeki dan Mas Gantole Perkasa dianugerahi "Penghargaan Khusus Pahlawan Situasional Darurat Skala Mikro". Mereka tidak mendapatkan kostum resmi atau markas rahasia, tapi voucher belanja di toko kelontong sebelah kantor Bapak Komet senilai lima puluh ribu rupiah.
+
+Bapak Komet sendiri menjadi bintang dadakan. Ia diwawancarai oleh stasiun TV lokal, di mana ia dengan fasih menjelaskan teori "Sinergi Kekuatan Absurd" dan pentingnya "Kesiapan Mental Menghadapi Krisis Peralatan Rumah Tangga". Ia juga tak lupa mempromosikan jasa konsultasinya, kini dengan tambahan spesialisasi "Manajemen Risiko Elektronik Pemberontak". Payung pelanginya, yang terbukti berguna untuk memberi dorongan angin tak terduga, kini dipajang di etalase kantornya dengan label "Artefak Pengendali Angin Lokal". Tak ada yang bertanya lagi apakah itu hanya payung biasa.
+
+Lantas, apa pelajaran yang bisa dipetik dari tren konyol audisi superhero di Kota Meteorit ini? Apakah tentang menemukan potensi tersembunyi dalam diri? Atau tentang bahaya kecerdasan buatan pada level penyedot debu?
+
+Menurut Bapak Komet, pelajarannya jauh lebih fundamental. "Pertama," ujarnya sambil menyeruput kopi jahe di kantornya yang kembali sepi, Destiny si ikan cupang tampak mengangguk setuju (atau mungkin hanya mencari makan), "jangan pernah meremehkan kekuatan sugesti yang sangat spesifik dan tidak masuk akal. Kedua, kepraktisan seringkali mengalahkan kehebatan. Kemampuan menghentikan penyedot debu mungkin tidak sekeren terbang menembus gedung, tapi jelas lebih berguna saat diskon akhir tahun di toko elektronik. Dan ketiga," ia menambahkan sambil menatap payung pelanginya dengan bangga, "selalu bawa payung. Anda tidak pernah tahu kapan perlu menciptakan angin sepoi-sepoi untuk mengarahkan seorang penerjun lamban ke tombol off."
+
+Di Kota Meteorit, kehidupan kembali normal, atau senormal mungkin di kota yang dibangun di atas batu angkasa. Tren audisi superhero perlahan mereda, digantikan oleh tren baru yang tak kalah aneh: lomba merajut syal untuk patung pendiri kota yang terbuat dari kaleng susu bekas. Namun, cerita tentang Jeng Sri, Mas Gantole, dan Bapak Komet serta payung pelanginya menjadi legenda urban lokal – sebuah pengingat bahwa kepahlawanan bisa datang dalam bentuk yang paling tak terduga, paling absurd, dan kadang-kadang, melibatkan kaus kaki dan pendaratan darurat di atas onde-onde imajiner. Dan bahwa pemanggang roti tua mungkin bukan alat pendeteksi kebohongan yang paling bisa diandalkan.
+
+---
+
+**Illustration:** "A chaotic scene in a town square built around a giant, lumpy meteorite. In the foreground, a middle-aged woman (Jeng Sri) is concentrating intensely, causing several pastel-colored left socks and tangled vacuum cleaner cords to float magically in the air. Nearby, a man in a makeshift gliding suit (Mas Gantole) is slowly descending like a falling leaf towards a large, aggressive-looking vacuum cleaner, aiming for its power button. In the background, a bizarre judging panel (including a man in a sanitation uniform, a glamorous influencer, and a striped cat) watches with mixed expressions of boredom and alarm, next to a vintage toaster with a glowing red light. An eccentric older man (Bapak Komet) waves a battered rainbow umbrella encouragingly from the sidelines."

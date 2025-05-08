@@ -1,0 +1,67 @@
+# Fenomena Penguapan Massal di Distrik Tujuh Belas
+
+## Pagi yang Sedikit Lebih Mengepul dari Biasanya
+
+Hari Selasa di Kota Gerimis Permanen dimulai seperti biasanya: dengan gerimis permanen. Ini bukan metafora puitis; kota itu memang secara konsisten diselimuti lapisan tipis kelembapan atmosferik yang membuat payung menjadi aksesori wajib sepanjang tahun dan bisnis cuci mobil nyaris bangkrut karena kesia-siaan usahanya. Barnabas Pringgodigdo, seorang pria yang hidupnya diatur oleh sistem pengarsipan Dewey Decimal yang dimodifikasi secara pribadi untuk koleksi kaus kakinya, menyesap kopinya yang suam-suam kuku, kopi yang temperaturnya sama persis dengan antusiasmenya terhadap prospek hari itu.
+
+Ia sedang dalam proses mental mengklasifikasikan remah roti bakar terakhirnya (Kategori 791.43: Objek Sarapan Minor, Sub-kategori Karbohidrat Gosong Sedikit) ketika sensasi aneh mulai menjalari tubuhnya. Bukan sensasi butuh ke kamar kecil atau sensasi lupa mematikan setrika (yang selalu ia periksa tiga kali sebelum berangkat), melainkan sensasi seperti... yah, seperti menjadi uap. Seperti seluruh kepadatan atomiknya memutuskan untuk mengambil cuti panjang dan digantikan oleh sesuatu yang jauh lebih ringan, lebih... berasap.
+
+Dalam hitungan detik, Barnabas Pringgodigdo, pria solid berjas abu-abu praktis, lenyap. Di tempatnya duduk, melayang sekitar tiga puluh sentimeter di atas kursi makan yang sedikit reyot, adalah gumpalan asap berwarna abu-abu pucat, persis warna jasnya, dengan aroma samar kertas tua dan keputusasaan birokratis. Kesadarannya, untungnya atau sayangnya, tetap utuh. Ia bisa "melihat" (meskipun konsep optik kini terasa kabur) dan "berpikir" (meskipun prosesnya terasa seperti ditiup angin sepoi-sepoi). Kepanikan, dalam bentuk getaran halus pada partikel asapnya, mulai muncul. Bagaimana ia akan mengarsipkan ini? Tidak ada kategori untuk 'Transformasi Spontan Menjadi Entitas Gas Sadar'. Ini mimpi buruk organisasional.
+
+## Jalanan Berubah Menjadi Pesta Asap Dadakan
+
+Di luar jendela apartemen Barnabas, pemandangan serupa terungkap dalam skala yang jauh lebih besar dan lebih berwarna. Jalanan yang biasanya dipenuhi pejalan kaki terburu-buru dan mobil-mobil yang terjebak macet kini menjadi kanvas surealis dari kepulan-kepulan asap beragam bentuk, warna, dan aroma.
+
+Klarisa Kleptomania, yang baru saja keluar dari butik haute couture dengan tas berisi sesuatu yang mungkin belum ia bayar, mendapati dirinya berubah menjadi pusaran asap merah muda menyala, lengkap dengan kilauan halus dan aroma parfum "Esensi Kemewahan yang Dipertanyakan No. 5". Bukannya panik karena kehilangan bentuk fisiknya, kekhawatiran utamanya adalah apakah bentuk asapnya cukup chic. "Oh, sayang," pikirnya, berputar-putar dengan cemas, "Apakah siluet ini membuat pinggulku terlihat... lebar? Dan apakah warna ini cocok dengan musim?" Ia mencoba meraih tas belanjaannya, tetapi "tangannya" hanya melewati pegangan kulit imitasi itu. Tas itu jatuh ke trotoar yang basah dengan bunyi plop yang menyedihkan. Ini bencana fashion.
+
+Sementara itu, Pak Bejo, penjual gorengan legendaris yang gerobaknya selalu dikerumuni pelanggan setia, kini menjadi awan coklat keemasan yang menguarkan aroma menggoda bakwan udang dan tempe mendoan. Gerobaknya masih berdiri kokoh, minyak di wajannya masih mendesis pelan, tetapi Pak Bejo sendiri melayang tak berdaya di atasnya. "Waduh," getar suaranya, terdengar seperti desisan lembut udara panas. "Bagaimana ini jualannya? Pelanggannya juga pada terbang semua! Siapa yang mau beli kalau nggak bisa dipegang?" Beberapa gumpalan asap lain, mantan pelanggannya, melayang mendekat, tertarik oleh aroma familiar, tetapi mereka hanya bisa berputar-putar di sekitar gerobak seperti ngengat kebingungan di sekitar lampu teras.
+
+Di tengah kekacauan ini, di laboratoriumnya yang berantakan di lantai atas sebuah toko buku bekas, Profesor Albinus Quibble justru merasa gembira luar biasa. Ia adalah satu-satunya, atau setidaknya salah satu dari sedikit, orang di Kota Gerimis Permanen yang tidak berubah. Mengapa? Mungkin karena ia baru saja meminum ramuan eksperimentalnya yang terbuat dari ekstrak lumut langka, air soda kadaluwarsa, dan sejumput bubuk mesiu (untuk "tendangan ekstra," katanya). Atau mungkin alam semesta hanya punya selera humor yang aneh.
+
+"Luar biasa! Spektakuler!" seru Profesor Quibble, mengamati pemandangan di luar jendela melalui teleskop yang dimodifikasi dari teropong binokular opera dan kaleng biskuit kosong. "Fenomena kohesi partikulat atmosferik spontan dalam skala masif! Hipotesisku benar! Atau setidaknya, cukup dekat untuk dianggap benar dalam konteks ini!" Ia buru-buru mencatat pengamatannya di buku catatan yang halamannya sudah penuh dengan diagram aneh dan persamaan yang tampaknya menentang hukum fisika dasar. Baginya, ini bukan bencana; ini adalah data. Data yang sangat menarik.
+
+## Birokrasi Mengeluarkan Formulir Penguapan Diri
+
+Tentu saja, pemerintah setempat tidak tinggal diam. Atau lebih tepatnya, mereka bergerak dengan kecepatan glasial birokrasi yang biasa. Setelah beberapa jam rapat darurat yang sebagian besar dihabiskan untuk memperdebatkan jenis biskuit yang paling cocok untuk menemani teh sore, Departemen Urusan Kewargaan Tak Terduga (DUKTT), sebuah badan yang baru dibentuk pagi itu, mengeluarkan pengumuman resmi.
+
+Pengumuman itu, dibacakan dengan nada monoton oleh seorang juru bicara yang untungnya masih solid (dia rupanya sedang cuti sakit di bunker bawah tanah pribadinya saat kejadian), menyatakan bahwa semua warga yang mengalami "kondisi transisi materialitas non-standar" diminta untuk mendaftarkan diri di kantor DUKTT terdekat. Formulir pendaftaran, Formulir P-U4P/2024-Revisi 3B ("Pernyataan Status Uap"), tersedia untuk diunduh dari situs web pemerintah – sebuah instruksi yang agak problematis mengingat sebagian besar warga kini tidak memiliki jari untuk mengetik atau layar untuk melihat.
+
+Beberapa gumpalan asap yang paling patuh hukum mencoba melayang ke kantor DUKTT, hanya untuk menemukan antrean panjang gumpalan asap lain yang berputar-putar tak tentu arah di depan pintu kaca otomatis yang terus membuka dan menutup tanpa henti, gagal mendeteksi keberadaan mereka. Di dalam, beberapa pegawai negeri sipil yang juga telah berubah menjadi asap abu-abu kusam berusaha mati-matian untuk membagikan formulir kertas, yang tentu saja hanya jatuh menembus "tubuh" mereka. Situasi ini dengan cepat berubah menjadi metafora yang terlalu nyata tentang efisiensi birokrasi.
+
+Barnabas Pringgodigdo, meskipun dalam bentuk asap, merasa dorongan kuat untuk mengatur kekacauan ini. Ia mencoba membentuk dirinya menjadi barisan yang rapi, tetapi partikel-partikelnya terus-menerus berhamburan ditiup angin sepoi-sepoi dari pendingin udara gedung. "Tidak teratur! Ini sangat tidak teratur!" keluhnya dalam getaran putus asa. Ia bahkan mempertimbangkan untuk mencoba mengarsipkan dirinya sendiri di bawah kategori 'Kekacauan Administratif Akut'.
+
+## Ancaman Kipas Angin dan Teori Keju Basi
+
+Profesor Quibble, mengabaikan upaya birokrasi yang sia-sia, sedang sibuk mengembangkan teorinya sendiri. Setelah menolak hipotesis awal yang melibatkan invasi alien tak kasat mata, kutukan penyihir lokal yang kesal karena kopinya terlalu pahit, dan efek samping dari siaran radio dangdut terbaru, ia sampai pada kesimpulan yang paling logis (menurut standarnya): ini semua disebabkan oleh resonansi frekuensi tinggi dari jenis keju tertentu yang difermentasi secara tidak benar dan didistribusikan secara luas melalui jaringan supermarket diskon.
+
+"Tentu saja! Keju Provolone Piccante Palsu!" serunya, menunjuk pada grafik rumit di papan tulisnya yang menghubungkan lonjakan penjualan keju murah dengan laporan pertama tentang orang-orang yang merasa "agak ringan". "Gelombang sonik sub-harmonik yang dilepaskan selama proses pematangan yang dipercepat telah mengganggu ikatan molekuler fundamental kita!"
+
+Solusinya, menurut Profesor Quibble, jelas: menyiarkan frekuensi penyeimbang yang dihasilkan oleh kombinasi unik dari garpu tala raksasa, seekor hamster yang berlari di roda yang terhubung ke generator mini, dan rekaman suara ikan paus bungkuk yang diputar terbalik. Ia segera mulai merakit perangkat aneh ini di atap gedungnya.
+
+Sementara itu, di Alun-Alun Kota, sebuah detail kecil yang biasanya diabaikan semua orang mulai menjadi pusat perhatian. Di tengah alun-alun berdiri sebuah instalasi seni modern yang mengerikan berupa kipas angin logam raksasa, sumbangan dari seorang industrialis eksentrik bertahun-tahun lalu. Kipas itu tidak pernah berfungsi, bilah-bilahnya yang berkarat macet selamanya. Namun, entah bagaimana, mungkin akibat lonjakan energi aneh yang menyebabkan transformasi massal, atau mungkin hanya karena petugas kebersihan akhirnya ingat untuk menyambungkan kabelnya, kipas raksasa itu tiba-tiba berputar hidup.
+
+Dengan deru yang memekakkan telinga, bilah-bilah raksasa mulai berputar, menciptakan pusaran angin dahsyat yang mengancam menyedot semua gumpalan asap tak berdaya di alun-alun dan sekitarnya. Kepanikan yang tadinya hanya berupa getaran halus kini menjadi badai partikel yang histeris. Asap-asap berwarna-warni berputar tak terkendali, saling bertabrakan.
+
+Barnabas, yang kebetulan melayang di dekat alun-alun setelah menyerah pada antrean birokrasi, merasakan dirinya ditarik menuju bilah-bilah maut itu. Dalam sekejap, obsesinya pada keteraturan berubah menjadi naluri bertahan hidup yang primitif. Ia melihat koleksi korek api langka miliknya (yang secara ajaib masih terselip di "kantong" asapnya, jangan tanya bagaimana) dan sebuah ide gila muncul. Dengan upaya luar biasa, ia berhasil menggesekkan salah satu korek api—sebuah Swan Vesta antik dari tahun 1920-an—pada permukaan batu kasar di dekatnya.
+
+Nyala api kecil muncul, dan secara naluriah, Barnabas meniupkan sebagian kecil dari "dirinya" ke arah api itu. Udara panas yang dihasilkan menciptakan daya angkat kecil, cukup untuk melawannya sedikit dari tarikan kipas angin. Melihat ini, asap-asap lain mulai meniru. Pak Bejo, dengan aroma gorengannya yang kaya minyak, ternyata sangat mudah terbakar (secara terkendali), menciptakan daya dorong yang signifikan. Klarisa, meskipun enggan merusak "penampilannya", menyadari bahwa tersedot ke dalam kipas angin raksasa jauh lebih tidak stylish, dan mulai mengipasi percikan api kecil dengan hati-hati.
+
+## Resolusi yang Mengepul atau Awal yang Baru?
+
+Tepat ketika situasi tampak kritis, Profesor Quibble di atap gedungnya akhirnya berhasil mengaktifkan perangkat frekuensi penyeimbangnya. Dengan suara twang aneh yang diikuti oleh decitan hamster dan lengkingan ikan paus terbalik, gelombang energi aneh menyapu kota.
+
+Apakah itu mengembalikan semua orang ke bentuk semula? Tentu saja tidak. Itu akan terlalu mudah. Sebaliknya, gelombang energi itu tampaknya bereaksi tak terduga dengan medan angin yang diciptakan oleh kipas raksasa dan energi panas laten dari upaya kolektif para asap untuk tidak tersedot.
+
+Hasilnya adalah... aneh. Sangat aneh. Gumpalan-gumpalan asap itu tidak kembali menjadi manusia, tetapi mereka juga tidak tetap menjadi asap murni. Mereka mulai menggumpal, memadat, dan mengambil bentuk-bentuk baru yang semi-transparan dan bergetar. Barnabas mendapati dirinya berubah menjadi sesuatu yang menyerupai jeli arsip berwarna abu-abu. Klarisa menjadi patung es merah muda yang berkilauan. Pak Bejo? Dia kini adalah gumpalan minyak goreng hangat berbentuk bakwan raksasa yang bisa melayang.
+
+Kipas angin raksasa itu akhirnya korsleting karena terlalu banyak partikel semi-padat yang tersangkut di dalamnya, dan berhenti dengan derit menyakitkan. Kota Gerimis Permanen kini dihuni oleh populasi makhluk jeli, es, minyak, dan substansi aneh lainnya yang sadar.
+
+Profesor Quibble, menatap hasil eksperimennya dengan campuran kebingungan dan kepuasan ilmiah, bergumam, "Hmm, tak terduga. Tapi setidaknya mereka lebih stabil secara struktural. Perlu penyesuaian pada hipotesis keju..."
+
+Di jalanan, Barnabas yang kini berbentuk jeli mencoba, dengan susah payah, untuk merapikan ujung-ujungnya yang bergoyang. Klarisa memeriksa pantulannya di genangan air hujan, bertanya-tanya apakah bentuk patung es ini membuatnya terlihat gemuk. Pak Bejo, dalam bentuk bakwan melayang, menemukan bahwa orang-orang (atau apa pun mereka sekarang) tampaknya masih tertarik pada aromanya, meskipun mereka tidak bisa lagi memakannya. Mungkin dia bisa memulai bisnis aromaterapi?
+
+Kehidupan di Kota Gerimis Permanen tidak kembali normal. Tapi mungkin, dalam absurditas barunya, ia menemukan semacam keseimbangan aneh. Setidaknya, mereka tidak lagi terancam oleh angin sepoi-sepoi. Dan formulir P-U4P? Itu sekarang benar-benar usang. Mungkin DUKTT perlu membuat formulir J-3L1/2024.
+
+---
+
+**Illustration:** "A whimsical, absurd cityscape under a constant drizzle. The street is populated not by humans, but by various translucent, wobbling, colorful entities: a grey, filing-cabinet-shaped jelly creature nervously trying to straighten its edges; a glittering pink ice sculpture striking a pose; a giant, golden-brown, floating fritter emanating visible aroma lines. In the background, a massive, broken, rusty industrial fan sits idle in a town square. A slightly crazed scientist in a lab coat beams proudly from a rooftop nearby, holding a bizarre contraption made of tuning forks, a hamster wheel, and a megaphone. Detailed digital art style, emphasizing the strange textures and inherent humor of the scene."

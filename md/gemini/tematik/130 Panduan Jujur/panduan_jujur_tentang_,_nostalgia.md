@@ -1,0 +1,48 @@
+# Manual Merindu Masa Silam Tanpa Menangis Tersedu di Pojokan
+
+## Sebuah Pengantar yang Mungkin Sama Sekali Tidak Membantu
+
+Nostalgia. Kata yang terdengar seperti nama penyakit langka yang menyerang kelenjar air mata, atau mungkin merek parfum Prancis yang beraroma debu dan harapan pupus. Secara teknis, Kamus Besar Bahasa Indonesia (yang kadang-kadang bisa diandalkan, jika sedang mood) mendefinisikannya sebagai kerinduan (kadang-kadang berlebihan) pada sesuatu yang telah lampau. Definisi ini, seperti kebanyakan definisi kamus, sangat akurat namun sama sekali tidak menangkap esensi betapa menyebalkannya fenomena ini.
+
+Nostalgia adalah jebakan pikiran. Ia seperti karpet berbulu tebal di ruang tamu masa lalu Anda; terlihat nyaman dan mengundang untuk berbaring, tetapi begitu Anda melakukannya, Anda akan menemukan bahwa karpet itu terbuat dari serat gatal bernama "kenyataan yang disaring" dan dipenuhi tungau "kenangan memalukan yang sengaja dilupakan". Panduan ini, oleh karena itu, bukanlah cara untuk menikmati nostalgia, melainkan sebuah upaya (yang kemungkinan besar akan gagal) untuk memahaminya, membongkarnya, dan mungkin, hanya mungkin, menertawakannya sebelum ia membuat Anda mengirimi pesan "kangen :(" pada mantan pukul tiga pagi.
+
+## Bahaya Laten Mengenang Es Krim Viennetta dan Kawan-kawannya
+
+Salah satu pemicu nostalgia paling berbahaya adalah objek-objek atau pengalaman sepele dari masa lalu yang kini diagung-agungkan melebihi proporsinya. Ambil contoh es krim Viennetta. Generasi tertentu akan menatap fotonya dengan mata berkaca-kaca, seolah itu adalah artefak suci dari zaman keemasan yang hilang. Padahal, jika kita jujur (sesuatu yang sulit dilakukan saat nostalgia menyerang), Viennetta hanyalah es krim vanilla biasa dengan lapisan cokelat tipis yang mudah retak. Rasanya? Lumayan. Tapi apakah sepadan dengan ratapan kolektif di media sosial setiap kali gambarnya muncul? Mungkin tidak.
+
+Fenomena ini, oleh Profesor Isidorus Klembak, seorang akademisi yang mengklaim sebagai satu-satunya 'Nostalgilogis Terapan' bersertifikat di belahan bumi selatan (sertifikatnya dicetak di kertas karton bekas kotak sereal), disebut sebagai "Sindrom Pembesaran Kacamata Merah Jambu". Menurut teori Profesor Klembak yang rumit dan seringkali melibatkan diagram alir yang membingungkan, otak kita memiliki mekanisme pertahanan aneh yang secara otomatis menghapus semua bagian membosankan atau menyebalkan dari masa lalu, dan hanya menyisakan momen-momen "ajaib" seperti pertama kali berhasil meniup gelembung permen karet atau menonton serial Ksatria Baja Hitam tanpa diganggu iklan obat sakit kepala.
+
+Perusahaan-perusahaan, tentu saja, mencium bau uang dari fenomena ini. Mereka dengan senang hati membangkitkan kembali produk-produk lama, memberinya kemasan baru yang mengilap, dan menjualnya dengan harga yang membuat dompet kita ikut bernostalgia pada masa ketika isinya masih lebih tebal. Ini adalah siklus kejam: kita merindukan masa lalu, perusahaan menjual masa lalu itu kembali kepada kita, kita membelinya, menyadari bahwa rasanya tidak seindah ingatan kita, lalu kembali merindukan masa lalu yang lain. Licik sekali.
+
+## Algoritma Kerinduan dan Kutukan Playlist Spotify
+
+Di era digital ini, nostalgia tidak perlu repot-repot dicari; ia akan menemukan Anda. Algoritma media sosial dan layanan streaming musik tampaknya memiliki sensor keenam untuk mendeteksi tingkat kerentanan emosional kita. Pernahkah Anda merasa baik-baik saja, menjalani hari seperti biasa, lalu tiba-tiba Facebook menampilkan foto Anda lima tahun lalu dengan gaya rambut yang mengerikan, atau Spotify tanpa peringatan memutar lagu yang menjadi soundtrack patah hati pertama Anda? Itu bukan kebetulan. Itu adalah algoritma yang berbisik, "Ingat masa lalu? Menyakitkan, bukan? Nih, rasakan lagi."
+
+Juminten dan Paimo, dua sejoli (dalam artian sama-sama jomblo dan nelangsa) yang bersahabat sejak zaman Friendster, adalah korban klasik kutukan algoritma ini. Setiap Jumat malam, mereka bertemu di warung kopi langganan, berniat membahas prospek karir atau rencana liburan. Namun, entah bagaimana, setelah lagu ketiga dari playlist "Throwback 90an" diputar, percakapan mereka selalu berakhir pada topik yang sama: betapa indahnya masa sekolah dulu, betapa polosnya cinta monyet mereka (yang sebenarnya lebih mirip perang dingin antar geng), dan betapa lebih baiknya hidup jika mereka bisa kembali ke masa itu (padahal dulu mereka juga mengeluh ingin cepat dewasa).
+
+"Algoritma ini tahu kelemahanku, Mo," keluh Juminten sambil menatap nanar layar ponselnya yang menampilkan lirik lagu KLa Project. "Dia tahu aku sedang rapuh."  
+"Atau mungkin," sahut Paimo sambil menyeruput es tehnya dengan sedih, "kita memang pada dasarnya makhluk melankolis yang mudah dipancing dengan tiga kunci nada minor dan lirik tentang hujan di bulan Desember." Keduanya lalu terdiam, kembali terhanyut oleh melodi masa lalu, lupa bahwa mereka punya tenggat pekerjaan hari Senin.
+
+## Museum Artefak Kenangan yang Sebenarnya Sampah
+
+Mari kita jujur. Sebagian besar dari kita memiliki sebuah kotak (atau laci, atau sudut lemari) yang didedikasikan untuk menyimpan artefak masa lalu. Isinya? Kumpulan benda yang secara objektif tidak berguna: tiket bioskop film Genta Pertamina yang sudah luntur, surat cinta dari gebetan SMP yang ditulis di kertas binder dengan tinta pulpen pilot yang kini beleberan, kaset pita lagu-lagu Westlife yang pemutarnya sudah lama menjadi fosil teknologi, atau mungkin boneka beruang pemberian mantan yang matanya sudah copot sebelah.
+
+Kita menyebutnya "kenangan". Orang lain mungkin menyebutnya "sampah". Profesor Klembak memiliki istilah lain: "Inertia Emosional Akumulatif". Teorinya menyatakan bahwa semakin lama kita menyimpan suatu barang, semakin berat secara emosional barang itu terasa, meskipun fisiknya tetap ringan. Kita menjadi terlalu malas (atau terlalu takut) untuk membuangnya, karena rasanya seperti membuang sebagian dari diri kita sendiri. Padahal, diri kita yang dulu itu mungkin adalah versi yang memakai celana cutbray dan percaya bahwa gaya rambut belah tengah itu keren. Apakah versi diri itu benar-benar layak dipertahankan dalam bentuk fisik berupa tumpukan kertas menguning? Pertanyaan retoris, tentu saja.
+
+Puncak dari kegilaan ini adalah ketika orang mencoba mengkomersialkan artefak tak berwujud. Pernah ada rumor (yang kemungkinan besar dimulai oleh Profesor Klembak sendiri dalam upaya mencari dana penelitian) tentang seseorang yang berhasil menjual "Keheningan Canggung Setelah Lamaran Ditolak" dalam botol kedap udara di eBay. Tidak ada yang tahu apakah itu benar, tetapi fakta bahwa itu terdengar mungkin terjadi sudah cukup mengkhawatirkan.
+
+## Eksperimen Menginduksi Nostalgia Artifisial (dan Kegagalan Spektakulernya)
+
+Tentu saja, manusia, sebagai makhluk yang tidak pernah puas, tidak hanya ingin mengalami nostalgia; mereka ingin mengendalikannya. Masuklah lagi Profesor Isidorus Klembak dengan proyek ambisiusnya: menciptakan "Nostalgia Instan". Percobaan pertamanya adalah "Pil Rindu Masa Lalu", sebuah tablet berwarna biru pucat yang seharusnya memicu kenangan indah spesifik sesuai dosis. Hasilnya? Bencana. Seorang sukarelawan malah menjadi sangat merindukan sarapan bubur ayam yang dimakannya kemarin pagi, sementara yang lain tiba-tiba berbicara hanya menggunakan dialog dari sinetron Tersanjung.
+
+Tidak kapok, Profesor Klembak kemudian membangun "Mesin Kenangan Elektromagnetik", sebuah alat menyerupai kursi dokter gigi yang dimodifikasi dengan kabel-kabel menjuntai dan antena parabola kecil. Tujuannya adalah menstimulasi bagian otak yang bertanggung jawab atas memori jangka panjang. Uji coba pertama pada seekor hamster (karena alasan etis dan keterbatasan dana) menghasilkan hamster yang tiba-tiba mencoba membangun miniatur Menara Pisa dari serutan kayu. Uji coba kedua pada asisten labnya (yang putus asa mencari uang tambahan) membuatnya seketika lupa cara mengikat tali sepatu tetapi fasih berbicara dalam bahasa Sansekerta Kuno. Proyek itu dihentikan setelah mesin tersebut mengalami korsleting dan secara tidak sengaja mengubah semua lagu di playlist Profesor menjadi versi chipmunk.
+
+## Kembali ke Titik Nol, dengan Lebih Banyak Kebingungan
+
+Jadi, apa panduan jujur tentang nostalgia? Jawabannya, ironisnya, mungkin tidak ada. Nostalgia adalah kabut; ia menyelimuti penilaian kita, mengubah bentuk kenangan, dan membuat kita merindukan hal-hal yang mungkin tidak pernah sebagus yang kita ingat. Mencoba memahaminya secara logis ibarat mencoba menjelaskan warna biru kepada seseorang yang lahir tanpa mata. Anda bisa mencoba, tetapi kemungkinan besar akan berakhir dengan deskripsi puitis yang tidak berarti apa-apa.
+
+Mungkin satu-satunya hal yang "jujur" tentang nostalgia adalah kemampuannya untuk mengingatkan kita bahwa waktu berjalan maju, entah kita suka atau tidak. Dan mungkin, hanya mungkin, di masa depan, kita akan melihat kembali ke masa sekarang—masa di mana kita bingung tentang nostalgia, terjebak algoritma, dan menyimpan sampah sentimental—dan kita akan merindukannya. Betapa absurdnya.
+
+---
+
+**Illustration:** "A frantic, wild-haired professor resembling a mix between Albert Einstein and a mad scientist (Professor Klembak) standing next to a large, sparking, overly complicated machine labeled 'Mesin Kenangan Elektromagnetik' which looks like a dentist chair fused with a satellite dish and wires everywhere. Around him are scattered 'sentimental junk' items: a faded teddy bear with one eye, a stack of floppy disks, a melting Viennetta ice cream, and a confused hamster running on a wheel that seems to be generating sparks for the machine. The overall style is quirky, cartoonish, and absurdly detailed."

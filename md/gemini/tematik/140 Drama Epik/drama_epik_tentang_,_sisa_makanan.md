@@ -1,0 +1,43 @@
+# Balada Basi Sebuah Bangsa
+
+## Departemen Yang Seharusnya Tidak Ada Tapi Tetap Ngotot Eksis
+
+Di jantung ibu kota, terjepit di antara gedung pencakar langit yang menusuk angkasa dengan ambisi baja dan kaca, serta warung pecel lele yang menusuk hidung dengan aroma sambal terasi yang menantang, berdirilah sebuah bangunan yang tampak... lelah. Bangunan itu adalah rumah bagi Departemen Pengelolaan Sisa Santapan Nasional, atau DPS2N, sebuah entitas birokrasi yang keberadaannya sering dipertanyakan oleh semua orang kecuali oleh orang-orang yang bekerja di dalamnya. Tugas utama mereka, secara teori, adalah mengelola, mengkatalogkan, dan sesekali merenungi nasib sisa makanan bangsa. Praktiknya, lebih sering diisi dengan mengisi formulir rangkap tujuh untuk sepotong tempe bacem yang kesepian.
+
+Bambang Purnomo adalah salah satu roda penggerak kecil di mesin birokrasi DPS2N yang berderit ini. Posisinya adalah Staf Analis Tingkat Pratama Sub-bagian Dokumentasi Makanan Setengah Habis. Pekerjaannya sehari-hari melibatkan kontemplasi mendalam terhadap foto-foto nasi uduk yang tidak dihabiskan dan menulis laporan setebal bantal mengenai potensi implikasi geopolitik dari seonggok sayur lodeh yang mulai menguning. Bambang sering bertanya-tanya apakah ada alam semesta paralel di mana ia menjadi pembalap F1 atau setidaknya penjual martabak yang sukses.
+
+Atasannya, Ibu Ratna Wulandari, adalah Kepala Sub-bagian Penanganan Nasi Kemarin Sore. Seorang wanita dengan tatapan setajam silet dan keyakinan sekeras batu kali bahwa stabilitas nasional bergantung pada klasifikasi yang tepat antara nasi pera dan nasi pulen sisa. Baginya, formulir adalah puisi, dan prosedur operasi standar adalah kitab suci. Di sebelahnya, sering terlihat Joko "Jek" Santoso, rekan Bambang yang meyakini bahwa pola percikan kuah soto di mangkuk bekas sarapan pagi para pejabat tinggi adalah kode rahasia yang dikirim oleh peradaban bawah tanah yang hidup di gorong-gorong Jakarta.
+
+## Badai Dalam Gelas (Berisi Es Teh Sisa)
+
+Suatu Selasa pagi yang lembap dan penuh firasat (seperti kebanyakan Selasa pagi di Jakarta), suasana di DPS2N terasa lebih tegang dari biasanya. Desas-desus menyebar lebih cepat dari jamur pada roti tawar yang dilupakan di pojok lemari es. Isu yang beredar adalah tentang ancaman yang akan datang, sebuah malapetaka yang hanya dikenal dengan kode sandi mengerikan: "Insiden Kerupuk Melempem Agung".
+
+Tidak ada yang tahu pasti apa itu Insiden Kerupuk Melempem Agung, tapi semua orang setuju itu pasti buruk. Ibu Ratna segera mengeluarkan memo setebal kamus, memerintahkan pengetatan prosedur pada semua sisa makanan kategori Kering-dan-Renyah. Formulir baru diperkenalkan: Formulir KR-14c/Rev.2, yang mengharuskan staf mengukur tingkat kerenyahan setiap kerupuk sisa menggunakan alat khusus yang dipesan dari Swedia (dan kini tersesat di suatu tempat antara Bea Cukai dan kantor pos).
+
+Jek, tentu saja, punya teorinya sendiri. "Ini bukan sekadar kelembapan udara, Bambang," bisiknya pada Bambang di dekat mesin fotokopi yang sedang mencetak instruksi 50 halaman tentang cara memisahkan rengginang dari opak. "Ini konspirasi! Mereka mencoba melemahkan pertahanan kerenyahan nasional! Mungkin melibatkan Departemen Pengolahan Kulit Pisang di lantai tiga. Mereka selalu iri dengan anggaran kerupuk kita!" Departemen Pengolahan Kulit Pisang, yang tugasnya sama membingungkannya dengan DPS2N, memang sering dianggap sebagai rival abadi, meski persaingan mereka lebih sering berkutat pada siapa yang mendapat jatah kopi pagi lebih dulu.
+
+Di tengah kekacauan ini, Bambang diberi tugas monumental: mengarsipkan dokumen-dokumen sisa makanan dari era Orde Lama yang ditemukan di gudang bawah tanah yang lembap dan berbau seperti acar basi yang menyerah pada kehidupan. Di antara tumpukan kertas menguning, ia terus menemukan referensi aneh ke sebuah dokumen spesifik: Formulir K-7b/Alpha, yang tampaknya berkaitan dengan seporsi lontong sayur legendaris dari tahun 1968, dan sebuah proyek misterius bernama "Proyek Tapai Singkong Abadi". Bambang merasa formulir ini penting, mungkin kunci untuk memahami Insiden Kerupuk Melempem Agung, atau setidaknya alasan mengapa gudang bawah tanah berbau sangat aneh.
+
+## Klimaks Kerenyahan yang Hilang
+
+Hari H tiba. Udara di kantor terasa berat, bukan hanya karena kelembapan Jakarta, tetapi juga karena antisipasi. Staf berjalan berjinjit, berbicara dengan berbisik, seolah satu suara keras bisa memicu kerupuk di seluruh gedung untuk secara kolektif kehilangan kerenyahannya. Ibu Ratna berpatroli di lorong-lorong, memegang penggaris kerenyahan dengan sikap seorang jenderal memeriksa barisannya.
+
+Dan kemudian... terjadilah. Bukan ledakan. Bukan invasi alien pemakan kerupuk. Bukan sabotase dari Departemen Pengolahan Kulit Pisang. Yang terjadi adalah suara kssshhhhh... pfft... yang menyedihkan dari unit AC sentral utama gedung, diikuti oleh keheningan yang pekat dan hawa panas yang mulai merayap.
+
+Insiden Kerupuk Melempem Agung ternyata adalah kerusakan AC. Itu saja. Karena AC mati, kelembapan di gedung meningkat drastis, dan semua kerupuk yang disimpan sebagai sampel—dari kerupuk udang hingga kerupuk kulit—mulai terasa sedikit... kenyal. Kepanikan massal, memo berhalaman-halaman, formulir rangkap tujuh, teori konspirasi Jek, semuanya dipicu oleh termostat yang rusak.
+
+Namun, di tengah kelegaan dan antiklimaks yang membingungkan, Bambang mendapat pencerahan. Saat semua orang sibuk mencari kipas angin atau mengipasi diri dengan map dokumen, Bambang teringat sesuatu. Manual AC! Pasti ada di suatu tempat. Ia teringat Formulir K-7b/Alpha dan Proyek Tapai Singkong Abadi. Sambil mengabaikan Jek yang kini sedang mengembangkan teori baru tentang bagaimana kerusakan AC adalah fase pertama dari invasi reptilian melalui ventilasi, Bambang berlari ke gudang bawah tanah.
+
+Ia mencari tumpukan arsip Proyek Tapai Singkong Abadi. Proyek itu, ternyata, adalah upaya ambisius di tahun 70-an untuk menciptakan tapai singkong yang bisa bertahan selama puluhan tahun sebagai ransum darurat nasional. Proyek itu gagal total (tapainya menjadi keras seperti batu dan rasanya seperti kaus kaki bekas), tetapi arsipnya masih ada. Dan di dalam salah satu stoples sampel tapai paling keras, yang disegel dengan lak dan pita birokrasi, terselip sebuah gulungan kertas.
+
+Bambang memecahkan stoples itu (yang membutuhkan usaha cukup besar dan sebuah linggis kecil yang entah kenapa ada di gudang). Gulungan kertas itu bukan Formulir K-7b/Alpha. Itu adalah secarik kertas dengan tulisan tangan: "Manual AC Gedung Pusat ada di dalam tapai ini. Salam, Mantan Teknisi Gedung yang Kesal, 1978." Dan ya, di dalam bongkahan tapai yang seperti fosil itu, terbungkus plastik tebal, adalah manual AC yang telah lama hilang. Formulir K-7b/Alpha yang selama ini ia cari ternyata hanya salah ketik di beberapa dokumen referensi; seharusnya K-7**6** /Alpha, nomor inventaris untuk tapai spesifik itu.
+
+## Hidup Adalah Sisa Makanan Kemarin
+
+Dengan manual di tangan, teknisi gedung (generasi baru yang tidak terlalu kesal) berhasil memperbaiki AC dalam beberapa jam. Udara sejuk kembali mengalir. Kerenyahan kerupuk perlahan pulih (meski beberapa sudah melewati batas). Ibu Ratna, dalam pidato kemenangannya, memuji ketahanan prosedur DPS2N dalam menghadapi krisis, tanpa sedikit pun menyebut peran Bambang atau tapai singkong abadi. Jek sekarang yakin tapai itu mengandung mikrochip alien. Departemen Pengolahan Kulit Pisang mengirim karangan bunga belasungkawa untuk AC yang sempat "berpulang".
+
+Bambang Purnomo kembali ke mejanya, ke tumpukan foto sisa gulai kepala ikan. Ia mendapat penghargaan berupa sebungkus biskuit kelapa yang tanggal kedaluwarsanya hanya lewat seminggu—sebuah kehormatan besar di DPS2N. Ia memandang keluar jendela, ke arah gedung-gedung pencakar langit dan warung pecel lele. Hidup, pikirnya, mungkin memang seperti sisa makanan. Kadang membingungkan, kadang hampir basi, tapi selalu ada cerita di baliknya. Dan kadang, cerita itu melibatkan tapai singkong berusia puluhan tahun dan manual AC yang hilang. Setidaknya, itu lebih menarik daripada menganalisis tingkat keenceran kuah bakso.
+
+---
+
+**Illustration:** "A bewildered Indonesian office clerk in a slightly shabby uniform, holding a dusty, ancient-looking jar labeled 'Proyek Tapai Singkong Abadi 1978' from which he has just pulled a rolled-up AC manual, amidst towering stacks of yellowed bureaucratic files in a dimly lit, slightly damp basement archive. In the background, a shadowy figure resembling his conspiracy theorist colleague peeks from behind a filing cabinet, holding a magnifying glass up to a soggy cracker."

@@ -1,0 +1,45 @@
+# Kiamat Kecil Berwarna Biru Keasinan
+
+## Hari Biasa Sebelum Semuanya Menjadi Terlalu Jujur
+
+Budi Santoso selalu tahu ada yang tidak beres dengan dunia. Bukan sekadar hal-hal besar seperti politik atau mengapa kaus kaki selalu hilang sebelah di mesin cuci, tapi hal-hal kecil yang merayap di sudut kesadaran. Seperti senyum Pak Harguno dari Akunting yang terlalu lebar untuk ukuran orang yang pekerjaannya menatap angka sepanjang hari. Atau fakta bahwa tanaman plastik di lobi kantor terlihat lebih hidup daripada beberapa karyawan di divisi Pemasaran. Budi bekerja di PT Gemilang Jaya Abadi Sentosa Sejahtera Selalu – nama yang panjangnya berbanding terbalik dengan tingkat kegemilangan aktual perusahaan – sebagai... yah, posisinya agak kabur, sesuatu antara "Koordinator Sinergi Multifungsi" dan "Orang yang Diminta Membetulkan Printer".
+
+Hari itu dimulai seperti biasa. Udara AC yang terasa seperti embusan napas naga kutub yang sedang pilek, suara ketukan keyboard yang ritmis seperti hujan gerimis di atap seng, dan aroma kopi basi yang samar-samar bersaing dengan pengharum ruangan beraroma "Pinus Pegunungan Tropis" (sebuah konsep geografis yang membingungkan Budi). Namun, ada satu anomali: pengumuman makan siang gratis. Bukan sembarang makan siang, tapi "Perayaan Keberhasilan Menurunkan Penggunaan Kertas Sebanyak 0.7% Bulan Lalu" yang disponsori oleh divisi HRD, departemen yang biasanya hanya muncul untuk mengingatkan tentang formulir cuti atau seminar motivasi wajib bertema "Menemukan Bahagia dalam Spreadsheet".
+
+Menu utamanya adalah nasi kotak standar, tapi ada bintang tamu istimewa: Telur Asin "Bebek Ceria" dari vendor baru yang misterius. Telurnya berwarna biru pucat yang aneh, seperti langit mendung yang menyerah pada hidup, dengan bintik-bintik hitam yang mengingatkan Budi pada peta konstelasi alien yang pernah dilihatnya di sebuah blog konspirasi. Budi, yang tingkat kewaspadaannya selalu di level "siaga satu terhadap invasi kadal antarplanet", hanya mencicipi secuil kecil kuning telurnya. Rasanya... asin. Sangat asin. Seperti lautan yang memutuskan untuk memadatkan seluruh kepahitannya menjadi sebutir telur. Rekan-rekannya yang lain, tampaknya tidak terlalu peduli dengan asal-usul unggas atau potensi ancaman eksistensial dalam makanan gratis, melahap telur itu dengan gembira. Sebuah kesalahan fatal, menurut Budi.
+
+## Ketika Filter Sosial Menguap Seperti Embun Pagi di Gurun
+
+Keanehan dimulai sekitar pukul dua siang. Dimulai dari hal kecil. Rina dari Pemasaran, yang biasanya berkomunikasi dengan serangkaian senyum manis dan anggukan ambigu, tiba-tiba berkata pada bosnya, Pak Wijaya, "Pak, presentasi Bapak tadi membosankan sekali. Saya hampir tertidur tiga kali dan mempertimbangkan ulang pilihan karir saya." Keheningan yang mengikuti pernyataan itu begitu pekat, Anda bisa mengirisnya dengan penggaris plastik dan menyajikannya sebagai hidangan penutup yang canggung.
+
+Kemudian, Pak Harguno dari Akunting, pria dengan senyum terlalu lebar itu, menghampiri meja Budi. "Budi," katanya, senyumnya lenyap digantikan ekspresi datar yang mengkhawatirkan, "Saya tidak pernah suka caramu menatap saya. Seolah-olah kamu tahu rahasia kelam saya." Budi, yang memang curiga Pak Harguno diam-diam adalah pemimpin kultus penyembah kalkulator, hanya bisa tergagap.
+
+Situasi memburuk dengan cepat. Di pantry, perdebatan sengit pecah tentang siapa yang terakhir kali mengisi ulang galon air, lengkap dengan pengakuan dosa kecil seperti "Saya sengaja menyembunyikan staplermu minggu lalu!" dan "Bau parfummu membuatku mual!". Rapat tim sore berubah menjadi sesi terapi kelompok brutal tanpa terapis. Ibu Retno, Manajer HRD yang lembut dan keibuan, tiba-tiba mengumumkan, "Saya rasa sebagian besar dari kalian tidak kompeten, tapi saya terlalu malas mencari pengganti."
+
+Budi, yang hanya terkena dosis mikro telur asin terkutuk itu, merasakan dorongan aneh untuk mengatakan hal-hal yang biasanya ia simpan dalam brankas mentalnya. Ia berhasil menahannya, tapi ia melihatnya dengan jelas: telur asin itu adalah serum kebenaran paksa. Sebuah senjata biologis kuliner yang dirancang untuk menghancurkan tatanan sosial kantor yang rapuh, yang dibangun di atas fondasi basa-basi dan kebohongan putih kecil. Ini pasti konspirasi! Mungkin vendor telur asin itu adalah agen dari perusahaan pesaing? Atau pemerintah sedang menguji coba senjata pengendali pikiran baru? Atau... bebeknya? Mungkinkah bebek-bebek itu sendiri yang merencanakan ini? Budi tidak mengesampingkan kemungkinan unggas cerdas dengan agenda tersembunyi.
+
+## Investigasi di Tengah Badai Kejujuran
+
+Dengan tekad seorang detektif film noir yang kehabisan kopi, Budi memulai investigasinya. Langkah pertama: mencari kotak bekas telur asin "Bebek Ceria". Ia menemukannya di tempat sampah belakang, di antara bungkus nasi dan botol plastik. Ada alamat kecil tercetak di sana: "Peternakan Bebek Ceria Pak Jajang, Kampung Bebek Riang Gembira, RT 03 RW 05, Entah Dimana." Nama tempat yang mencurigakan cerianya.
+
+Budi menyelinap keluar kantor, mengabaikan kekacauan yang semakin menjadi – seseorang menangis di toilet, seseorang lain berteriak tentang anggaran yang tidak masuk akal, dan sepertinya ada yang mulai melempar kertas ke udara. Menggunakan aplikasi peta di ponselnya yang baterainya tinggal 15%, ia menuju Kampung Bebek Riang Gembira. Perjalanan itu sendiri adalah sebuah petualangan absurd, melibatkan angkot yang salah jurusan, ojek yang pengemudinya bersikeras menceritakan teori konspirasi versinya sendiri (tentang cicak yang mengendalikan cuaca), dan berjalan kaki melewati sawah yang lumpurnya terasa seperti mencoba menarik sepatunya ke dimensi lain.
+
+## Sang Empu Bebek dan Kebenaran yang Lebih Asin dari Telurnya
+
+Akhirnya, Budi menemukan Peternakan Bebek Ceria Pak Jajang. Tempat itu... tidak seperti yang dibayangkan. Tidak ada laboratorium rahasia atau antena satelit tersembunyi. Hanya kandang-kandang bambu berisi bebek-bebek yang tampak normal, meskipun beberapa di antaranya memakai topi pesta kecil. Dan di sana, duduk di kursi goyang reyot sambil memegang secangkir teh, adalah Pak Jajang. Seorang pria tua dengan kumis melintang gagah dan mata yang berbinar jenaka.
+
+"Ah, pasti dari kantor yang pesan telur asin kemarin ya?" sapa Pak Jajang ramah, seolah kedatangan pria berkemeja kusut penuh lumpur di peternakannya adalah hal biasa.
+
+Budi, dengan sisa-sisa efek telur asin yang membuatnya sedikit lebih berani dari biasanya, langsung menodong, "Pak! Telur asin Bapak! Apa yang Bapak masukkan ke dalamnya? Racun? Serum pengendali pikiran? Teknologi alien?"
+
+Pak Jajang tertawa, suara tawanya serak seperti bebek yang sedang batuk. "Teknologi alien? Wah, kalau punya itu, saya sudah ternak bebek di Mars, Mas!" Ia lalu menjelaskan dengan santai. Ternyata, ia sedang bereksperimen dengan pakan bebek baru, menggunakan campuran herbal langka bernama Veritas Jujuriana yang tumbuh liar di belakang rumahnya. Tujuannya? Membuat bebek-bebeknya lebih "bahagia dan ekspresif". Efek samping yang tidak terduga: telur mereka mengandung senyawa kimia mikro yang memicu kejujuran brutal pada manusia.
+
+"Saya baru sadar kemarin sore waktu coba sendiri telurnya," kata Pak Jajang sambil meringis. "Saya tidak sengaja bilang ke istri kalau masakannya agak keasinan. Tidur di sofa semalam, Mas." Ia menjelaskan bahwa telur yang terkontaminasi itu seharusnya tidak dijual, tapi cucunya yang membantu mengemas tidak sengaja mencampurnya dengan pesanan PT Gemilang Jaya Abadi Sentosa Sejahtera Selalu. "Efeknya hilang kok dalam 24 jam," tambahnya menenangkan. "Anggap saja latihan keterbukaan di kantor, hehe."
+
+Budi terdiam. Jadi, bukan konspirasi global. Bukan sabotase industri. Bukan invasi unggas cerdas. Hanya seorang peternak eksentrik dan eksperimen pakan bebek yang salah arah. Kebenaran itu terasa... antiklimaks. Dan jauh lebih absurd daripada teori konspirasinya sendiri.
+
+Kembali ke kantor keesokan harinya, suasana terasa aneh. Hening. Canggung. Semua orang menghindari kontak mata, sibuk dengan pekerjaan masing-masing seolah kemarin tidak terjadi apa-apa. Tidak ada lagi kejujuran brutal, hanya lapisan basa-basi tebal yang kembali menyelimuti interaksi mereka. Telur asin dilarang keras di pantry. Budi, meskipun lega krisis telah berakhir, tidak bisa menghilangkan kecurigaan terakhirnya. Pak Jajang dan bebek-bebeknya yang memakai topi pesta... mungkin mereka tidak sesederhana kelihatannya. Mungkin ini baru permulaan. Dunia memang tempat yang aneh dan penuh telur asin berbahaya.
+
+---
+
+**Illustration:** "A chaotic office scene in the style of absurdist cartoons: employees are yelling brutally honest criticisms at each other amidst flying papers, one person is crying under a desk, another is staring blankly at a blue salted egg on their monitor. In the center, a paranoid-looking man in a crumpled shirt (Budi) is examining a discarded egg carton with a magnifying glass, while outside the window, ducks wearing tiny party hats can be seen plotting mischievously near a dilapidated farm sign reading 'Peternakan Bebek Ceria Pak Jajang'."

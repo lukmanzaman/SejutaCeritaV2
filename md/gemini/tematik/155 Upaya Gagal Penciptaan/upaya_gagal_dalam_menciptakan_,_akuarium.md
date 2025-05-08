@@ -1,0 +1,49 @@
+# Proyek Hidrologi Profesor Pringgodigdo yang Sedikit Lembap
+
+## Sebuah Obsesi yang Muncul dari Filateli
+
+Profesor Alistair Pringgodigdo, seorang pria yang menghabiskan enam dekade hidupnya untuk mengklasifikasikan, mengagumi, dan sesekali menjilat bagian belakang perangko langka dari negara-negara yang namanya sulit diucapkan bahkan oleh penduduk asli negara tersebut, suatu pagi terbangun dengan sebuah pencerahan. Pencerahan ini tidak datang dalam bentuk kilatan cahaya ilahi atau bisikan dari dimensi lain (sesuatu yang Profesor Pringgodigdo diam-diam harapkan terjadi setidaknya sekali seumur hidupnya, mungkin saat ia sedang menyortir seri Perang Dunia Pertama milik Liechtenstein). Tidak, pencerahan ini muncul dalam bentuk genangan air misterius di lantai ruang kerjanya, tepat di bawah koleksi perangko bergambar ikan air tawar Mongolia edisi terbatas miliknya.
+
+Setelah investigasi singkat yang melibatkan senter, kaca pembesar (yang biasanya digunakan untuk memeriksa watermark tersembunyi), dan serangkaian umpatan pelan dalam bahasa Esperanto yang ia pelajari di tahun 70-an, sumber genangan itu teridentifikasi: pipa ledeng tua yang memutuskan untuk pensiun dini secara dramatis. Namun, bagi Profesor Pringgodigdo, genangan itu bukan sekadar masalah tukang ledeng. Itu adalah pertanda. Pertanda bahwa takdirnya tidak lagi terikat pada lembaran kertas berperekat, melainkan pada dunia akuatik yang dinamis dan, yang terpenting, basah. Ia memutuskan, saat itu juga, untuk membangun akuarium. Bukan sembarang akuarium, tetapi sebuah mahakarya hidrologi domestik yang akan membuat iri para kurator kebun binatang dan, mungkin, beberapa dewa sungai minor.
+
+## Pengadaan Material: Sebuah Epope Rintangan Birokratis dan Kesalahpahaman
+
+Membangun akuarium impian, seperti yang segera disadari Profesor Pringgodigdo, bukanlah perkara mudah seperti menempelkan perangko Ratu Victoria ke album. Pertama, ia membutuhkan kaca. Kaca yang sangat tebal, kuat, dan mampu menahan tekanan air serta tatapan kagum (atau ngeri) dari para tamu. Ia menghabiskan tiga hari menelepon berbagai toko kaca di seantero Bandung, terlibat dalam percakapan yang membingungkan tentang indeks bias, ketahanan termal, dan apakah kaca tersebut "bebek-proof" (sebuah kriteria yang muncul entah dari mana dalam benaknya). Akhirnya, ia memesan lembaran kaca setebal ibu jari gorila dari sebuah toko bernama "Kaca Jaya Abadi Sentosa Selamanya", yang terdengar cukup meyakinkan. Yang datang dua minggu kemudian, setelah serangkaian penundaan yang melibatkan truk mogok, alamat yang salah, dan kesalahpahaman tentang apakah "Bandung pinggiran" berarti dekat Lembang atau dekat perbatasan Cianjur, adalah gulungan besar kaca film mobil berwarna hitam pekat.
+
+Profesor Pringgodigdo, setelah menatap gulungan itu selama sepuluh menit dengan ekspresi campuran antara bingung dan curiga, memutuskan bahwa ini pasti bagian dari desain modern yang belum ia pahami. "Mungkin untuk efek malam hari," gumamnya, sambil mencoba mengukur gulungan itu dengan penggaris perangko.
+
+Selanjutnya adalah filter, pompa, pemanas, dan segala pernak-pernik teknologi akuarium yang tampak lebih rumit daripada panel kontrol pesawat ulang-alik bekas Uni Soviet. Manual instruksi, yang dicetak dalam lima belas bahasa (tidak satupun adalah Bahasa Indonesia yang baik dan benar, atau Esperanto), lebih banyak menampilkan diagram panah yang saling bertentangan daripada penjelasan logis. Profesor Pringgodigdo, dengan keyakinan seorang pria yang pernah berhasil mengidentifikasi cacat cetak mikroskopis pada perangko Mauritius "Post Office", memutuskan untuk mengabaikan manual tersebut dan merakit semuanya berdasarkan intuisi. Hasilnya adalah sebuah konstruksi aneh dari selang, kabel, dan tabung plastik yang mengeluarkan suara mendengung lembut seperti sekawanan lebah yang sedang bermeditasi.
+
+## Konstruksi dan Insiden Perdana
+
+Proses merekatkan kaca (film mobil) ke rangka kayu yang ia buat sendiri dari rak buku tua juga penuh tantangan. Lem silikon akuarium yang ia beli ternyata memiliki instruksi "keringkan selama 24 jam sebelum kontak dengan air". Profesor Pringgodigdo, yang tidak sabar melihat mahakaryanya terwujud, menafsirkan ini sebagai "2-4 jam". Ia juga, dalam upaya menghemat, menggunakan sisa lem super dari proyek miniatur kapal perang Bismarck-nya untuk beberapa sudut yang tampak "kurang meyakinkan".
+
+Pengisian air pertama adalah momen yang ditunggu-tunggu. Menggunakan selang taman yang sudah berlumut, ia mengalirkan air ke dalam tangki kaca film hitamnya. Awalnya semua tampak baik-baik saja, kecuali fakta bahwa ia tidak bisa melihat apa pun di dalam tangki. Kemudian, suara gemericik lembut berubah menjadi suara tetesan panik, diikuti oleh semburan kecil dari sudut kiri bawah – tepat di bagian yang direkatkan dengan lem super kapal Bismarck. Genangan kedua dalam seminggu terbentuk di ruang kerjanya, kali ini mengancam koleksi perangko bertema kereta api uap Swiss miliknya.
+
+Setelah perbaikan darurat menggunakan lebih banyak lem super dan lakban motif batik (satu-satunya yang ia temukan di laci), akuarium itu akhirnya terisi tanpa bocor signifikan. Hanya tetesan-tetesan kecil yang ia anggap sebagai "fitur air mancur mikro".
+
+## Fauna yang Memberontak dan Flora yang Aneh
+
+Tibalah saatnya memasukkan penghuni. Pilihan pertama jatuh pada seekor ikan mas koki bernama Charles (Profesor Pringgodigdo cenderung memberi nama bangsawan Inggris pada hewan peliharaannya). Charles, setelah dilepaskan ke dalam kegelapan akuarium kaca film, tampak bingung selama beberapa detik sebelum melakukan manuver akrobatik yang mengesankan: melompat keluar dari tangki dan mendarat dengan presisi menyedihkan tepat di atas lembaran perangko Blue Penny Mauritius yang tak ternilai harganya. Charles selamat, tetapi harga dirinya (dan nilai perangko itu) hancur.
+
+Penghuni kedua, sekelompok ikan neon tetra yang dibeli dengan diskon "beli 5 gratis kebingungan", menolak untuk berenang. Mereka hanya melayang di satu sudut, berkerumun seolah sedang mengadakan rapat darurat tentang kondisi hidup mereka yang tidak ideal. Profesor Pringgodigdo mencoba memotivasi mereka dengan memainkan musik mars dari pengeras suara kecil, tetapi ikan-ikan itu tetap apatis.
+
+Tanaman air yang ia beli dari penjual online bernama "Aquatic Jungle Paradise dot com" juga berperilaku aneh. Alih-alih tumbuh subur, daun-daunnya mulai berubah warna menjadi ungu pucat dengan bintik-bintik oranye, sebuah kombinasi warna yang biasanya hanya ditemukan pada dasi buruk atau jamur halusinogen.
+
+## Invasi Bebek dan Pencerahan Aroma Lavender
+
+Keanehan mencapai puncaknya seminggu kemudian. Dimulai dengan satu bebek, lalu dua, lalu selusin bebek liar mulai berkumpul di halaman belakang Profesor Pringgodigdo, semuanya tampak tertarik pada jendela ruang kerja tempat akuarium itu berada. Mereka berkuak dengan antusiasme yang mengganggu, sesekali mencoba mematuk jendela. Tetangga mulai mengeluh. Profesor Pringgodigdo, yakin ini adalah sabotase dari komunitas filateli saingannya, mencoba mengusir bebek-bebek itu dengan berbagai cara: memasang orang-orangan sawah dari jas hujannya, menyetel rekaman suara elang, bahkan mencoba bernegosiasi dengan pemimpin bebek menggunakan bahasa isyarat yang ia ciptakan sendiri. Semuanya gagal. Bebek-bebek itu tampaknya terhipnotis oleh sesuatu di dalam rumah.
+
+Kebenaran terungkap secara tidak sengaja ketika Parto, asisten rumah tangga paruh waktu yang pendiam dan memiliki kecenderungan untuk salah meletakkan barang (seperti menaruh gula di tempat garam, atau kunci mobil di dalam kulkas), sedang membersihkan ruang kerja. Parto, sambil mengelap sekitar akuarium, bergumam, "Wangi lavendernya kuat sekali ya, Pak. Bapak pakai pengharum ruangan baru?"
+
+Profesor Pringgodigdo membeku. Lavender? Ia memeriksa botol "Garam Laut Sintetis Super Premium" yang ia gunakan untuk mencoba membuat air sedikit lebih "eksotis" bagi ikan-ikan neonnya. Di bawah label utama yang mengkilap, dengan huruf sangat kecil yang hanya bisa dibaca dengan kaca pembesar perangko, tertulis: "Juga tersedia dalam aroma Lavender Fields Forever. Varian ini tidak cocok untuk kehidupan akuatik. Sangat cocok untuk merendam kaki atau mengusir ngengat."
+
+Ternyata, dalam ketergesaannya, ia telah membeli garam rendaman kaki beraroma lavender, bukan garam akuarium. Air di dalam tangki hitam pekat itu pada dasarnya adalah larutan pencuci kaki raksasa. Dan bebek-bebek itu? Mereka bukan tertarik pada ikan atau kaca film. Mereka, karena alasan evolusi yang hanya diketahui oleh bebek itu sendiri, sangat menyukai aroma lavender.
+
+Akuarium itu akhirnya dibongkar. Ikan neon tetra disumbangkan ke sekolah setempat (di mana mereka segera mulai berenang dengan gembira di tangki yang normal). Kaca film mobil dikembalikan ke toko (setelah perdebatan sengit tentang kebijakan pengembalian barang yang sudah terkena air rendaman kaki).
+
+Profesor Alistair Pringgodigdo, meskipun gagal total dalam dunia akuatik, menemukan panggilan baru. Ia kini dikenal di lingkungan sekitar sebagai "Bapak Bebek Lavender", yang setiap sore duduk di terasnya, dikelilingi oleh kawanan bebek yang puas, sambil menikmati aroma lavender yang menguar dari kolam kecil yang ia buat dari sisa-sisa rangka akuariumnya. Ia bahkan mulai mempertimbangkan untuk mengeluarkan lini produk baru: "Perangko Bebek Beraroma". Dunia, seperti yang sering ia katakan pada bebek-bebeknya, memang penuh kejutan yang lembap.
+
+---
+
+**Illustration:** "A slightly frazzled old man (Professor Pringgodigdo) in a study filled with stamps, looking bewildered at a makeshift aquarium made of black car window film that is leaking slightly. Outside the window, a large flock of ducks is quacking enthusiastically, seemingly drawn to the house. One goldfish lies sadly on a rare stamp nearby. The overall mood is chaotic, absurd, and slightly damp."

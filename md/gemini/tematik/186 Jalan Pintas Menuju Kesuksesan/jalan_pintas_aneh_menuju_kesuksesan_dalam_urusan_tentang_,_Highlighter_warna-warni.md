@@ -1,0 +1,75 @@
+# Penanda Takdir Bergaris Neon
+
+## Awal Mula Kegelisahan Berwarna
+
+Barnaby Grumblesnatch bukanlah tipe orang yang secara alami memancarkan aura kesuksesan. Auranya lebih mirip campuran antara debu loteng yang terlupakan dan keputusasaan samar yang biasanya hanya ditemukan pada kaus kaki yang kehilangan pasangannya di mesin cuci. Kegagalan seolah menempel padanya seperti permen karet pada sepatu baru di hari pertama kerja. Usaha terakhirnya, menjual "selai emosional" (selai yang konon berubah rasa sesuai suasana hati pemakannya), berakhir dengan bencana ketika selai rasa "optimisme hati-hati" miliknya secara konsisten terasa seperti kaus kaki basah dan kekecewaan birokratis.
+
+Narator ini—saya, maksudnya—sebenarnya tidak terlalu yakin apakah Barnaby benar-benar ada atau sekadar produk sampingan dari terlalu banyak mengonsumsi keju basi sebelum tidur. Tapi demi kelangsungan cerita yang (mudah-mudahan) menghibur ini, mari kita anggap saja dia nyata, lengkap dengan kumisnya yang selalu tampak sedikit miring ke kiri dan obsesinya yang baru ditemukan: jalan pintas menuju kemakmuran.
+
+Suatu Selasa pagi yang muram, saat sedang menatap nanar pada tumpukan tagihan yang tingginya hampir menyaingi harga dirinya, mata Barnaby menangkap secarik pamflet berwarna norak yang terselip di bawah pintu. Pamflet itu menjeritkan janji-janji muluk dengan huruf kapital yang agresif: "SUKSES DALAM SEMALAM! METODE PENYOROTAN SPEKTRAL! Ubah Takdir Anda dengan Kekuatan Kuantum Kromatik! Hubungi Dr. Phileas Foggarty SEKARANG!" Di bawahnya, ada gambar skematis otak manusia yang disinari berbagai warna highlighter, tampak seperti diagram instalasi listrik yang salah kaprah.
+
+"Kuantum Kromatik?" gumam Barnaby, rasa ingin tahunya yang biasanya sekecil kacang polong, kini membengkak seukuran semangka. "Kedengarannya... ilmiah." Tentu saja, bagi Barnaby, kata "ilmiah" seringkali bisa dipertukarkan dengan "membingungkan tapi mungkin berhasil". Dengan semangat baru yang dipicu oleh keputusasaan dan font mencolok, dia memutuskan untuk menghubungi sang Doktor.
+
+## Konsultasi di Balik Deru Mesin Cuci
+
+Kantor Dr. Phileas Foggarty ternyata tidak semegah namanya. Alih-alih gedung pencakar langit berkilauan, alamatnya membawa Barnaby ke sebuah lorong sempit di belakang gerai cuci otomatis 24 jam "Busa & Lupa". Pintu kantornya terjepit di antara mesin pengering industri yang bergetar hebat dan tumpukan keranjang cucian yang ditinggalkan. Di dalamnya, Dr. Foggarty sendiri adalah pemandangan yang patut disaksikan. Pria itu mengenakan setelan tiga potong berwarna ungu terong yang mencolok, dasi kupu-kupu hijau limau, dan kacamata berlensa tebal yang membuat matanya tampak seperti dua telur rebus yang terkejut.
+
+"Ah, Tuan Grumblesnatch! Sudah saya duga kedatangan Anda," sapanya dengan suara yang terdengar seperti campuran antara penyiar radio tua dan desisan ketel uap. "Getaran keputusasaan finansial Anda terpancar kuat pagi ini. Frekuensi yang sempurna untuk memulai transformasi!"
+
+Barnaby, sedikit terintimidasi oleh setelan ungu dan kedekatan mesin pengering yang berisik, hanya bisa mengangguk kaku.
+
+Dr. Foggarty kemudian meluncurkan penjelasannya tentang Metode Penyorotan Spektral. Teorinya, sejauh yang bisa Barnaby pahami di tengah deru mesin cuci, melibatkan konsep bahwa setiap aspek kehidupan—uang, cinta, kesehatan, bahkan tempat parkir yang strategis—bergetar pada frekuensi warna tertentu. Dengan menggunakan set highlighter khusus "Quantum Chromatic", seseorang dapat 'menyoroti' atau 'menandai' representasi fisik atau bahkan konseptual dari keinginan mereka, sehingga menyelaraskan frekuensi pribadi mereka dengan frekuensi kesuksesan.
+
+"Misalnya," jelas Foggarty, mengambil sebuah highlighter hijau neon dari kotak beludru mewah, "hijau zamrud ini beresonansi dengan frekuensi kemakmuran. Tandai tagihan Anda, laporan bank Anda, bahkan dompet kosong Anda! Biarkan energi kromatik mengalir!" Dia kemudian menunjukkan warna lain: merah muda untuk romansa ("Tandai foto target afeksi Anda! Tapi jangan terlalu tebal, bisa jadi obsesif."), biru langit untuk ketenangan pikiran ("Ideal untuk menandai jadwal rapat yang menegangkan."), dan kuning cerah untuk peluang ("Sorot iklan lowongan kerja atau nomor lotre!").
+
+Ada juga aturan-aturan rumit yang terdengar sangat birokratis: warna tertentu hanya boleh digunakan pada hari Selasa dan Kamis bergantian, kecuali saat bulan purnama di mana ungu diperbolehkan untuk "penyelarasan spiritual mendalam". Dan yang paling penting, jangan pernah menyilangkan aliran warna yang berbeda pada dokumen yang sama, karena itu bisa menyebabkan "korsleting takdir".
+
+Akhirnya, Foggarty menyerahkan satu set berisi dua belas highlighter "Quantum Chromatic" dalam kotak berlapis satin, ditambah satu bonus: highlighter berwarna beige pucat. "Ini adalah Penstabil Frekuensi Dasar," jelas Foggarty sambil lalu. "Gunakan sesekali untuk 'membersihkan' palet energi Anda. Kebanyakan orang menganggapnya tidak terlalu berguna, jujur saja."
+
+Barnaby, matanya berbinar membayangkan tumpukan uang hasil sorotan hijaunya, mengabaikan si beige pucat. Dia membayar harga yang keterlaluan untuk set tersebut (yang secara mencurigakan menghabiskan sisa tabungannya) dan bergegas pulang, siap untuk menandai jalannya menuju kejayaan. Narator ini, tentu saja, hanya bisa menggelengkan kepala, sambil bertanya-tanya apakah kebodohan juga memiliki frekuensi warnanya sendiri. Mungkin coklat kusam?
+
+## Eksperimen Neon dan Konsekuensi Tak Terduga
+
+Dengan semangat seorang ilmuwan gila yang baru saja menemukan cara mengubah timah menjadi keju, Barnaby mulai bereksperimen. Tagihan listrik ditandainya dengan hijau neon begitu tebal hingga kertasnya nyaris tembus. Foto bosnya yang bermuka masam di papan pengumuman kantor (dia menyelinap masuk saat jam makan siang) mendapat coretan ungu tua di bagian dahinya. Dia bahkan mencoba menandai gagang telepon rumahnya dengan kuning cerah, berharap panggilan dari Pangeran Nigeria kaya raya yang kehilangan warisannya segera datang.
+
+Awalnya, tampak ada hasil. Sehari setelah menandai tagihannya, dia menemukan koin Rp500 di trotoar. Seminggu setelah menandai foto bosnya, sang bos terkena flu parah dan mengambil cuti sakit selama tiga hari, menyelamatkan Barnaby dari presentasi yang belum dia siapkan. Panggilan telepon yang ditunggu memang tidak datang, tapi dia mendapat telepon salah sambung dari seseorang yang menanyakan resep acar kubis. "Pasti ada hubungannya!" seru Barnaby pada kucing tetangga yang kebetulan lewat, yang hanya menatapnya dengan pandangan menghakimi yang biasa dilakukan kucing.
+
+Narator (saya lagi, siapa lagi?) harus mengakui, ada kemungkinan kecil semua ini hanya kebetulan. Tapi Barnaby, dalam kebutaannya yang penuh harapan, melihatnya sebagai bukti tak terbantahkan dari kejeniusan Dr. Foggarty. Dia menjadi semakin berani. Dia menandai iklan sereal sarapan dengan oranye (untuk energi pagi), ramalan cuaca di koran dengan biru langit (untuk hari yang cerah), bahkan mencoba 'menyoroti' udara di sekitar dompetnya dengan hijau lagi, menciptakan semacam aura neon tipis yang hanya bisa dilihat jika mata disipitkan dengan sudut tertentu.
+
+Namun, alam semesta, tampaknya, tidak suka frekuensinya diobok-obok oleh highlighter murah (meskipun harganya mahal). Efek samping mulai muncul, bukan pada Barnaby secara langsung, tetapi pada lingkungan sekitarnya.
+
+Agnes Periwinkle, pustakawan paruh baya yang terkenal pendiam di perpustakaan lokal, mejanya tidak sengaja terkena sapuan hijau neon dari highlighter Barnaby yang terjatuh saat dia mencoba menandai buku "Cara Cepat Kaya Tanpa Bekerja". Keesokan harinya, Agnes mulai berbicara hanya tentang brokoli. Bukan hanya menyebutkannya, tapi seluruh kosa katanya tergantikan. "Selamat pagi" menjadi "Brokoli kukus?", "Bisa bantu saya?" menjadi "Brokoli tumis bawang putih?", dan denda keterlambatan buku dihitung dalam satuan kuntum brokoli. Pengunjung perpustakaan menjadi sangat bingung, terutama ketika mencoba meminjam buku tentang sejarah Romawi dan hanya ditawari "Brokoli gratin keju?".
+
+Lalu ada Pak Herman, tetangga sebelah Barnaby, seorang pensiunan akuntan yang rutinitas hariannya sekaku jadwal kereta api Swiss. Jalur setapak menuju rumah Pak Herman secara tidak sengaja tersapu garis oranye tipis ketika Barnaby mencoba menandai pot bunga aster miliknya (untuk 'keceriaan lingkungan'). Sejak itu, Pak Herman mulai berjalan mundur setiap kali melewati garis itu. Maju sampai garis, putar badan, mundur melewatinya, putar badan lagi, lalu lanjut maju. Perjalanan dari gerbang ke pintu depannya kini memakan waktu dua puluh menit dan melibatkan manuver yang membingungkan.
+
+Bahkan kucing tetangga yang tadi menghakimi Barnaby tidak luput. Saat mencoba menandai tempat sampah (dengan warna coklat tanah, untuk 'pembuangan masalah'), Barnaby tanpa sengaja mengenai si kucing dengan sedikit tinta pink menyala (warna cinta?). Kucing itu tidak lantas jatuh cinta pada Barnaby (syukurlah), tapi mulai mengejar ekornya sendiri dengan intensitas yang mengkhawatirkan, berputar-putar tanpa henti seolah mencoba memecahkan teka-teki eksistensial yang hanya bisa dipahami oleh makhluk berkaki empat.
+
+Barnaby sendiri mulai melihat dunia dengan cara baru—secara harfiah. Aura berwarna samar mulai muncul di sekitar objek: keran air bersinar biru redup, roti tawar memancarkan cahaya kuning pucat, dan kaus kakinya yang hilang (yang ternyata ada di bawah sofa) berdenyut dengan warna ungu misterius. Kesuksesan finansial masih jauh dari genggaman, tapi dunianya jelas menjadi jauh lebih... berwarna. Dan jauh lebih kacau. Fokusnya mulai bergeser. Lupakan kekayaan, bagaimana cara mengembalikan Nyonya Periwinkle dari obsesi brokolinya?
+
+## Kepanikan Beige dan Kalibrasi Ulang Universal
+
+Menyadari bahwa metodenya telah mengubah lingkungan sekitarnya menjadi semacam instalasi seni surealis yang gagal, Barnaby dilanda kepanikan. Dia harus menghentikan ini. Dia harus menemukan Dr. Foggarty.
+
+Berbekal sisa-sisa keberanian (dan sedikit aura hijau yang masih menempel di dompetnya), Barnaby kembali ke lorong di belakang gerai cuci otomatis. Tapi kantor Dr. Foggarty telah lenyap. Bukan kosong, tapi benar-benar lenyap. Dinding tempat pintu itu dulu berada kini hanyalah dinding bata polos yang kotor, seolah kantor itu tidak pernah ada. Satu-satunya jejak yang tersisa adalah secarik kertas kecil yang tertempel di dinding dengan selotip kusam, bertuliskan: "Pergi untuk kalibrasi ulang universal. Jangan menunggu. P.F."
+
+"Kalibrasi ulang universal?!" pekik Barnaby pada mesin pengering yang masih bergetar. Mesin itu, tentu saja, tidak menjawab.
+
+Narator ini punya beberapa teori tentang Dr. Foggarty. Mungkin dia adalah penipu ulung yang kabur dengan uang Barnaby. Mungkin dia agen rahasia dari pesaing perusahaan highlighter yang menyabotase produk ChromaCorp. Atau, dan ini teori favorit saya, dia adalah alien dari dimensi ke-7 yang bosan dan memutuskan untuk bermain-main dengan konsep warna dan takdir manusia sebelum akhirnya kembali ke pesawat induknya yang mungkin berbentuk seperti teko raksasa. Siapa yang tahu? Kebenaran seringkali lebih aneh dari fiksi, terutama dalam cerita ini.
+
+Barnaby kembali ke apartemennya, dikelilingi oleh aura berwarna dan rasa bersalah yang pekat. Dia menatap putus asa pada set highlighter Quantum Chromatic-nya. Semuanya tampak mengejeknya sekarang. Lalu, matanya tertuju pada satu-satunya highlighter yang belum pernah dia gunakan secara serius: si beige pucat, sang Penstabil Frekuensi Dasar.
+
+"Tidak berguna, katanya," gumam Barnaby, mengingat kata-kata Foggarty. Tapi dalam keputusasaan, ide gila seringkali tampak paling masuk akal. Bagaimana jika 'tidak berguna' sebenarnya berarti 'menetralkan'? Bagaimana jika warna netral ini adalah penawarnya?
+
+Dengan tekad baru yang lahir dari kepanikan murni, Barnaby memulai misi penetralisiran. Dia kembali ke perpustakaan dan, menunggu sampai Agnes Periwinkle sibuk menyusun brokoli berdasarkan ukuran kuntum, dia dengan hati-hati menandai ulang meja Agnes dengan highlighter beige. Dia menyelinap ke halaman Pak Herman di tengah malam dan mengecat ulang garis oranye di jalan setapak dengan beige. Dia bahkan mencoba 'menandai' udara di sekitar kucing tetangga dengan beige, yang tentu saja terlihat sangat bodoh.
+
+Hasilnya tidak instan. Nyonya Periwinkle tidak langsung kembali normal. Keesokan harinya, dia masih terobsesi dengan sayuran hijau itu, tapi sekarang dia mendiskusikan manfaat nutrisinya dalam bahasa Latin Klasik ("Brassica oleracea est optima ad salutem!"). Pak Herman berhenti berjalan mundur, tapi kini berjalan zig-zag dengan pola yang rumit seolah menghindari ranjau darat tak terlihat. Kucing tetangga berhenti mengejar ekornya, tapi mulai mencoba membayar belanjaan di warung dengan daun kering.
+
+Kekacauan tidak hilang, tapi berubah bentuk, menjadi sedikit lebih terkelola, sedikit kurang mengganggu. Perlahan, selama beberapa minggu berikutnya, efeknya semakin memudar. Agnes akhirnya kembali berbicara normal, meskipun sesekali menyelipkan kata "brokoli" di tengah kalimat tanpa alasan jelas. Pak Herman kembali berjalan lurus, walau dengan langkah yang agak ragu-ragu. Kucing itu kembali menjadi kucing normal yang menghakimi. Aura berwarna di sekitar objek mulai menipis dan menghilang dari pandangan Barnaby.
+
+Barnaby Grumblesnatch tidak menjadi kaya raya. Dia tidak menemukan jalan pintas menuju kesuksesan finansial. Tapi dia belajar sesuatu. Mungkin pelajaran yang salah, tentu saja. Dia mengembangkan fobia terhadap warna-warna cerah dan sekarang hanya menulis dan menggambar menggunakan pensil grafit 2B. Namun, dia menemukan ceruk pasarnya sendiri. Dia membuka layanan konsultasi kecil-kecilan dari apartemennya: "Grumblesnatch & Co: Spesialis Penetralisir Kekacauan Kuantum Kromatik". Anehnya, bisnisnya cukup laris, terutama di kalangan orang-orang yang pernah membeli produk dari penjual jalanan yang menjanjikan perubahan hidup melalui kristal berwarna atau kaus kaki beraura.
+
+Apakah semua ini benar-benar terjadi? Apakah highlighter benar-benar bisa membengkokkan realitas? Atau apakah Barnaby (dan mungkin narator ini) hanya mengalami halusinasi kolektif yang dipicu oleh selai emosional yang gagal dan keputusasaan eksistensial ringan? Highlighter beige itu masih ada di laci meja Barnaby. Kadang-kadang, di malam yang sunyi, dia bersumpah benda itu bersinar sangat redup. Tapi itu mungkin hanya pantulan lampu jalan. Mungkin.
+
+---
+
+**Illustration:** "An illustration in the quirky, slightly absurd style of Terry Gilliam's animations: Barnaby Grumblesnatch, a disheveled man with a crooked mustache, frantically 'highlighting' the air around his disgruntled cat with a beige highlighter pen. In the background, a librarian (Agnes Periwinkle) is intensely arranging broccoli florets on her desk like chess pieces, and an elderly man (Pak Herman) is walking in a precise zig-zag pattern on a garden path. Faint, colorful auras shimmer around random objects like a telephone and a teacup. The overall mood is chaotic yet comical."

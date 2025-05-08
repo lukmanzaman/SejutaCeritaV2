@@ -1,0 +1,47 @@
+# Lembaga Pendidikan Kegelapan Purba
+
+### Sebuah Brosur yang Menyesatkan dan Niat yang Tulus
+
+Budi Pekerti memegang brosur itu erat-erat, seolah nyawanya bergantung pada laminasi murahan yang mulai mengelupas di sudutnya. Brosur itu mengilap, menampilkan gambar reruntuhan candi megah berlatar matahari terbenam yang dramatis. Tulisannya menjanjikan: "Institut Pelestarian Artefak Kuno Lembah Merapi (IPAKLM) – Menggali Masa Lalu, Membentuk Masa Depan!" Bagi Budi, seorang pemuda dengan antusiasme pada sejarah yang hanya bisa disaingi oleh ketidaktahuannya yang luas tentang dunia nyata, ini adalah panggilan jiwa. Akhirnya, sebuah institusi serius yang menghargai artefak lebih dari sekadar ganjal pintu atau pemberat kertas. Dia tidak tahu betapa salahnya (dan sedikit benarnya) asumsi terakhir itu.
+
+Perjalanan menuju IPAKLM sendiri adalah sebuah petualangan arkeologis. Tidak ada petunjuk jalan yang jelas, hanya serangkaian instruksi samar yang melibatkan "belok kiri setelah pohon beringin yang tampak mencurigakan" dan "ikuti jalan setapak yang sepertinya tidak menuju ke mana-mana". Akhirnya, setelah nyaris menyerah dan mempertimbangkan karir alternatif sebagai kolektor lumut, Budi tiba di sebuah gerbang batu kuno yang tampak lebih mengancam daripada menyambut. Di depannya terhampar kompleks reruntuhan candi yang luas, sebagian tertutup kabut pagi dan aura… yah, aura sesuatu yang tidak biasa.
+
+Seorang pria berperawakan sedang, dengan kumis melintang yang mengingatkan Budi pada sapu ijuk mini, dan selalu membawa sekop berkebun kecil berwarna perak, menyambutnya. "Selamat datang di IPAKLM, Tuan Muda Pekerti," katanya dengan suara serak, seolah tenggorokannya dilapisi debu reruntuhan. "Saya Profesor Armageddon Sutrisno, Kepala Institut dan Dosen Senior bidang… eh… Pemahaman Kontekstual Artefak." Sekop kecil itu berayun sedikit saat dia memberi isyarat. Budi, terlalu terpesona oleh suasana kuno dan nama depan profesor yang bombastis (pasti nama panggung arkeologis, pikirnya), hanya mengangguk penuh semangat.
+
+### Kurikulum yang Agak Ganjil
+
+Hari-hari pertama Budi di IPAKLM dipenuhi kekaguman dan sedikit kebingungan. Kelas-kelasnya tidak seperti yang dia bayangkan. Mata kuliah "Teknik Dasar Penggalian", misalnya, lebih fokus pada cara memasuki situs terkunci di malam hari tanpa memicu alarm. "Sejarah Peradaban yang Hilang" lebih banyak membahas bagaimana peradaban tersebut dihilangkan oleh kekuatan internal atau eksternal yang licik, dengan penekanan pada "pelajaran yang bisa diambil untuk aplikasi modern".
+
+Salah satu mata kuliah favorit Budi adalah "Interpretasi Simbolisme Kuno". Dosennya, seorang wanita bernama Melinda Kehancuran yang selalu tersenyum simpul misterius, sangat ahli dalam menjelaskan bagaimana simbol-simbol kuno bisa digunakan untuk 'meyakinkan' orang lain agar melakukan hal-hal yang tidak ingin mereka lakukan. "Ini semua tentang memahami psikologi di balik simbol, Budi," jelas Melinda suatu hari, sambil menunjukkan relief ular berkepala tujuh di dinding candi. "Lihat bagaimana ular ini memancarkan otoritas? Bayangkan jika Anda bisa memproyeksikan aura serupa saat… katakanlah, menegosiasikan kenaikan uang saku." Budi mengangguk paham, mencatat dengan rajin: "Simbol ular = alat negosiasi efektif".
+
+Ada juga Joko Ledakan, teman sekelas Budi yang tampak lebih tertarik pada "reaksi kimia tak terduga" daripada sejarah. Pelajaran "Konservasi Material Rapuh" di tangannya seringkali berakhir dengan kepulan asap kecil dan bau belerang samar. "Hanya bereksperimen dengan metode pembersihan baru, Prof!" seru Joko riang ketika Profesor Sutrisno menatap tajam pada lubang kecil yang baru muncul di lantai batu berusia seribu tahun. Anehnya, Profesor hanya mendengus dan berkata, "Pastikan kau mencatat hasilnya, Joko. Data empiris itu penting, bahkan jika subjek ujinya hancur berkeping-keping." Budi menganggap ini sebagai dedikasi total pada ilmu pengetahuan, apapun risikonya.
+
+### Batu Ratapan dan Sabotase Tak Sengaja
+
+Fokus utama institut tampaknya adalah sebuah artefak besar berbentuk bongkahan batu obsidian kasar yang disebut "Batu Ratapan Ibu Pertiwi". Batu itu dipajang di aula utama, dikelilingi tali beludru merah pudar dan plakat bertuliskan "Jangan Disentuh, Mungkin Mengutuk Keturunanmu". Profesor Sutrisno sering menggunakannya sebagai contoh dalam kuliah "Manajemen Risiko Benda Bersejarah". "Batu ini," katanya sambil menepuk batu itu dengan sekop kecilnya (yang anehnya tidak memicu kutukan apa pun), "memiliki potensi energi laten yang luar biasa. Salah penanganan bisa menyebabkan… ketidakstabilan regional skala kecil." Budi membayangkan gempa bumi atau tsunami mini, dan bergidik ngeri sekaligus kagum.
+
+Para siswa lain juga tampak terobsesi dengan batu itu. Melinda sering terlihat menatapnya dengan intens, seolah mencoba menghipnotisnya. Joko pernah hampir menjatuhkan botol berisi cairan berbuih di dekatnya sebelum ditarik oleh Pak Satpam (seorang pria tua yang sebagian besar waktunya dihabiskan untuk tidur di pos jaga dengan mulut sedikit terbuka).
+
+Suatu sore, Budi melihat Melinda sedang 'berbicara' dengan Pak Satpam di dekat Batu Ratapan. Pak Satpam tampak linglung, matanya berkaca-kaca, sementara Melinda tersenyum lebar sambil memegang dompet Pak Satpam. Budi, dengan niat baik ingin bertanya tentang jadwal makan malam, mendekat dan tanpa sengaja menyenggol stand pajangan kecil di sebelah Batu Ratapan. Stand itu roboh, menumpahkan koleksi replika koin kuno yang berharga (menurut brosur) dengan bunyi gemerincing keras. Efeknya instan. Pak Satpam tersentak bangun, mengerjap, melihat dompetnya di tangan Melinda, dan merebutnya kembali dengan gerutuan. Melinda menatap Budi dengan pandangan membunuh sebelum berdesis, "Lain kali, Pekerti!" Budi hanya tersenyum canggung, merasa senang telah 'membantu menyelamatkan' replika koin kuno dari potensi kerusakan. Dia tidak menyadari telah menggagalkan upaya pencurian dana pensiun berskala mikro.
+
+Kejadian serupa terus terjadi. Budi, dalam ketidaktahuannya, secara konsisten mengacaukan rencana-rencana jahat kecil teman-teman sekelasnya. Dia salah menaruh 'pupuk eksperimental' Joko (yang sebenarnya bahan peledak ringan) ke kebun herbal Profesor Sutrisno, menyebabkan ledakan kecil yang hanya menghancurkan tanaman mint sang profesor. Dia meminjam 'proyektor hipnosis' Melinda untuk presentasi sejarahnya, menggunakannya terbalik sehingga malah membuat dirinya sendiri tertidur di depan kelas. Setiap kegagalan ini, secara paradoks, membuatnya dipuji oleh para dosen. "Anak ini punya bakat alami mengacau," gumam Profesor Sutrisno suatu hari, menatap Budi dengan campuran kekaguman dan keputusasaan. "Instingnya liar, tidak terduga. Mungkin dia punya masa depan cerah di bidang ini."
+
+### Ujian Akhir yang Membuka Mata (Sedikit)
+
+Puncak kebingungan Budi terjadi saat ujian akhir mata kuliah "Aplikasi Lapangan Arkeologi Lanjutan". Tugasnya sederhana: "Rancang dan presentasikan rencana untuk 'mengakuisisi' artefak berharga dari situs tetangga (misalnya, Balai Desa Sumber Makmur) menggunakan teknik penggalian dan infiltrasi yang telah dipelajari, dengan meminimalkan 'kerusakan kolateral' dan memaksimalkan 'dampak psikologis' pada komunitas lokal."
+
+Budi mengerutkan kening. Ini ujian yang aneh. Mengapa mereka ingin 'mengakuisisi' artefak dari balai desa? Bukankah seharusnya mereka bekerja sama? Dia menghabiskan malam sebelumnya merancang proposal rumit tentang program pertukaran budaya, lokakarya bersama, dan pameran gabungan.
+
+Saat presentasi, Budi dengan bangga memaparkan idenya tentang kerja sama antar institusi. Ruangan menjadi sunyi senyap. Melinda menutup wajahnya dengan tangan. Joko menatapnya seolah dia baru saja mengumumkan bahwa gravitasi adalah pilihan gaya hidup. Profesor Sutrisno memijat pelipisnya dengan ujung sekop kecilnya.
+
+"Pekerti," kata Profesor Sutrisno pelan, suaranya penuh kelelahan yang melampaui usia. "Saya menghargai… eh… pemikiran out-of-the-box Anda. Tapi konsep 'akuisisi' di sini mungkin sedikit berbeda dari interpretasi Anda."
+
+"Maksud Profesor, kita tidak akan benar-benar 'menggali' balai desa?" tanya Budi polos.
+
+"Secara teknis, mungkin ada penggalian yang terlibat," jawab Profesor, "tapi fokus utamanya bukan pada pelestarian bersama." Dia menghela napas panjang. "Kelas dibubarkan. Pekerti, temui saya di kantor. Kita perlu bicara tentang prospek karir Anda."
+
+Budi meninggalkan ruang kelas dengan perasaan campur aduk. Dia merasa presentasinya tidak berjalan baik, tetapi setidaknya dia berpegang pada prinsip arkeologi yang benar. Saat melewati aula utama, dia melihat Pak Satpam menggunakan Batu Ratapan Ibu Pertiwi sebagai ganjal pintu pos jaganya yang reyot. Angin sepoi-sepoi meniup debu dari permukaannya yang kasar, tidak tampak mengutuk sama sekali. Mungkin, pikir Budi, potensi energi latennya hanya aktif jika digunakan untuk tujuan yang salah. Dia masih belum sepenuhnya mengerti, tapi setidaknya dia tahu batu itu berguna untuk sesuatu.
+
+---
+
+**Illustration:** "A comical scene inside ancient temple ruins converted into a classroom. A naive student named Budi Pekerti proudly presents a detailed plan for 'cultural exchange' on a blackboard, featuring stick figures holding hands. His classmates, Melinda Kehancuran (smirking devilishly) and Joko Ledakan (holding a fizzing beaker), look utterly appalled. Professor Armageddon Sutrisno, a man with a tiny shovel, facepalms dramatically. In the background, the 'Batu Ratapan Ibu Pertiwi' obsidian rock is casually used as a doorstop by a sleeping security guard."

@@ -1,0 +1,45 @@
+# Sumur Pemadam Semangat Nusantara
+
+## Awal Mula Kekacauan yang Sebenarnya Biasa Saja
+
+Desa Sukamundur, terletak di sebuah lekukan geografis yang tampaknya dilupakan oleh para pembuat peta dan penyedia sinyal seluler, adalah tempat di mana waktu bergerak sedikit lebih lambat, atau mungkin hanya sering tersangkut. Daya tarik utama desa, jika kata "daya tarik" bisa digunakan tanpa ironi berlebihan, adalah sebuah sumur tua di alun-alun desa. Sumur itu sudah ada sejak zaman kakeknya kakek buyut kepala desa sekarang, dan selama itu pula fungsinya tak lebih dari sekadar tempat menimba air atau sesekali jadi sasaran lempar koin oleh anak-anak yang berharap dapat nilai bagus di ujian Matematika (sebuah strategi yang secara statistik tidak lebih efektif daripada belajar).
+
+Kepala desa saat ini, Pak Bejo, adalah pria paruh baya yang dedikasinya pada filateli—khususnya perangko bergambar capung—jauh melampaui dedikasinya pada administrasi desa. Rapat mingguan seringkali tertunda karena beliau sedang khusyuk mengamati detail sayap capung Pantala flavescens pada perangko edisi terbatas dari Burkina Faso. Sementara itu, denyut nadi ekonomi mikro desa sebagian besar bergantung pada Bu Susi, penjual jamu gendong keliling yang ramuannya diklaim bisa menyembuhkan segalanya, mulai dari kembung hingga kerinduan akut pada mantan pacar yang sudah bahagia dengan orang lain. Dan tentu saja, ada Profesor Armageddon. Nama aslinya Asep, tapi setelah mengikuti kursus kilat tiga hari tentang "Misteri Alam Semesta dan Cara Menjelaskannya Tanpa Gelar Sarjana" di kota kecamatan, ia merasa nama "Armageddon" lebih mencerminkan kedalaman intelektualnya.
+
+Kehidupan di Sukamundur berjalan monoton, seperti dengkuran traktor tua di kejauhan, sampai suatu pagi yang tidak terlalu istimewa. Sumur tua itu, yang biasanya memuntahkan air jernih agak keruh, tiba-tiba memutuskan untuk tampil beda. Airnya berubah menjadi warna ungu lembayung yang berkilauan, seperti minuman energi rasa anggur yang dicampur glitter kosmetik.
+
+## Ketika Ungu Menjadi Warna Kepanikan
+
+Perubahan warna air sumur awalnya hanya menjadi bahan gosip ringan di warung kopi Mpok Minah. "Wah, sumurnya lagi puber," celetuk Mang Udin, petani singkong. Tapi gosip ringan punya kecenderungan untuk bermutasi menjadi kepanikan massal di tempat seperti Sukamundur. Apalagi setelah beberapa warga yang nekat mencoba air ungu itu melaporkan efek samping yang aneh. Pak Karta, misalnya, tiba-tiba fasih berbahasa Spanyol logat Meksiko selama lima belas menit sebelum kembali normal (padahal seumur hidupnya belum pernah keluar dari kecamatan). Ibu Tini mendadak bisa melihat aura warna-warni di sekitar ayam-ayam peliharaannya. Dan yang paling mengganggu, beberapa remaja desa mulai secara spontan melakukan tarian TikTok dengan gerakan yang belum pernah viral sebelumnya.
+
+Di sinilah Profesor Armageddon menemukan panggungnya. Dengan kacamata las yang dipinjam dari bengkel Mang Jajang dan sebuah alat rakitan dari saringan santan, kaleng biskuit bekas, dan antena radio rusak yang ia sebut "Detektor Fluktuasi Realitas Interdimensional", ia mengumumkan teorinya. "Ini jelas bukan fenomena biasa!" serunya di depan kerumunan warga yang cemas. "Sumur ini adalah portal! Sebuah gerbang menuju dimensi kelima, atau mungkin keenam! Air ungu itu adalah residu energi dari entitas kosmik yang mencoba berkomunikasi!"
+
+Teorinya, yang didukung oleh grafik rumit yang digambar di belakang kalender bekas bergambar artis dangdut, menyebar lebih cepat dari api di musim kemarau. Warga mulai membayangkan invasi alien berbentuk jengkol atau serangan monster dari dimensi lain yang alergi terhadap bau terasi.
+
+Sementara Profesor Armageddon sibuk dengan teori kosmiknya, Bu Susi melihat peluang bisnis. Dengan sigap, ia mulai mengemas air ungu itu ke dalam botol-botol kecil bekas sirup obat batuk, memberinya label "Jamu Ungu Ajaib Sukamundur: Solusi Segala Masalah Dimensional dan Non-Dimensional". Harganya? "Hanya seikhlasnya," katanya, "tapi keikhlasan minimal lima puluh ribu rupiah per botol." Ajaibnya, jamu itu laku keras.
+
+Pak Bejo, sang kepala desa, mencoba menenangkan warganya dengan cara yang ia anggap paling efektif: mengumumkan diadakannya "Pekan Olahraga dan Kesenian Antar-Dimensi Sukamundur", dengan lomba andalan seperti balap karung tiga kaki melawan bayangan sendiri dan lomba makan kerupuk tak kasatmata. Tentu saja, idenya disambut dengan tatapan kosong dan gumaman cemas. Koleksi perangko capungnya terasa jauh lebih bisa diprediksi daripada warganya sendiri.
+
+## Di Ambang Kehancuran (Skala Desa)
+
+Kepanikan mencapai puncaknya ketika sebuah stasiun TV lokal, yang biasanya meliput lomba layangan atau panen raya, datang meliput fenomena sumur ungu. Dengan judul berita "Sumur Maut Sukamundur: Gerbang Neraka atau Hanya Masalah Pipa?", mereka sukses membuat desa tetangga ikut-ikutan panik. Warga Sukamundur mulai serius mempertimbangkan untuk eksodus massal. Barang-barang "paling penting" mulai dikemas: televisi tabung 14 inci, sangkar burung perkutut kesayangan, koleksi kaset lawas, bahkan beberapa membawa ulekan dan cobek, karena "siapa tahu di pengungsian nanti tidak ada alat masak yang proper," kata seorang ibu.
+
+"Peradaban Sukamundur," demikian Profesor Armageddon menyebutnya dalam sebuah wawancara dadakan dengan reporter TV lokal, "berada di ambang kehancuran. Kita harus siap menghadapi yang tak terbayangkan!" Di belakangnya, Bu Susi terlihat sibuk mengisi botol-botol jamu ungu, sesekali melirik ke kamera dengan senyum promosi.
+
+Pak Bejo, merasa situasinya semakin tidak terkendali (dan mulai khawatir koleksi perangkonya ikut dibawa mengungsi oleh istrinya), akhirnya memutuskan untuk melakukan investigasi sendiri. Bukan investigasi ilmiah ala Profesor Armageddon, tapi lebih ke... inspeksi mendadak. Ia ingat bahwa beberapa hari sebelumnya, ia membeli pupuk NPK jenis baru dengan formula "Super Ultra Mega Pertumbuhan Eksplosif" untuk kebun singkongnya. Pupuk itu datang dalam karung berwarna mencolok dan ia menyimpannya—agak ceroboh, memang—di gubuk tua dekat sumur. Jangan-jangan...
+
+## Penjelasan yang Terlalu Biasa untuk Jadi Berita
+
+Dengan langkah gontai, Pak Bejo menuju gubuk penyimpanan. Dan benar saja. Salah satu karung pupuk NPK super itu sobek di bagian sudutnya. Bubuk berwarna keunguan—warna khas pupuk super itu—terlihat berceceran di tanah, mengarah ke bibir sumur. Rupanya, hujan semalam telah membilas sebagian pupuk itu masuk ke dalam sumur.
+
+Pada saat yang hampir bersamaan, Bu Susi, dalam sebuah momen kejujuran langka yang dipicu oleh cegukan setelah kebanyakan minum jamu kunyit asam buatannya sendiri, mengaku kepada beberapa tetangga bahwa ia sering membuang sisa-sisa ramuan jamu eksperimentalnya di dekat sumur. Salah satu eksperimen terakhirnya melibatkan ekstrak buah bit super konsentrat yang dicampur dengan bunga telang impor dari Thailand, menghasilkan warna ungu pekat yang tak terduga. "Biar praktis saja buangnya," gumamnya, sebelum kembali cegukan.
+
+Jadi, tidak ada portal dimensi kelima. Tidak ada entitas kosmik. Tidak ada gerbang neraka. Hanya pupuk NPK super kuat dan/atau sisa jamu buah bit campur bunga telang. Air ungu itu hanyalah kontaminasi kimiawi atau botanikal tingkat desa. Efek aneh pada warga? Mungkin hanya efek plasebo massal yang diperparah oleh kepanikan, atau mungkin reaksi alergi ringan terhadap bahan kimia pupuk atau kandungan jamu yang tidak biasa.
+
+Beberapa hari kemudian, setelah hujan deras membersihkan sisa pupuk dan residu jamu, air sumur perlahan kembali ke warna aslinya yang jernih agak keruh. Kepanikan mereda secepat ia datang. Warga membongkar kembali barang-barang mereka dari gerobak dan sepeda motor. Televisi tabung kembali ke tempatnya, burung perkutut kembali berkicau di sangkarnya, ulekan dan cobek kembali ke dapur.
+
+Profesor Armageddon mengumumkan bahwa "portal antardimensi telah menutup dengan sendirinya, kemungkinan karena energi desa kita terlalu stabil untuk mereka." Bu Susi diam-diam menaikkan harga jamu masuk anginnya, berdalih inflasi. Pak Bejo kembali tenggelam dalam katalog perangko capung terbarunya, merasa lega bahwa krisis "kehancuran peradaban" telah berakhir secepat kedipan mata capung Orthetrum sabina. Desa Sukamundur selamat, nyaris hancur bukan oleh alien atau monster, tapi oleh kombinasi pupuk, jamu, kepanikan, dan imajinasi yang terlalu liar. Sebuah akhir yang antiklimaks, tapi setidaknya, mereka tidak perlu belajar bahasa Spanyol logat Meksiko lagi.
+
+---
+
+**Illustration:** "A slightly panicked village chief in traditional Indonesian attire peering confusingly into an old village well brimming with sparkling purple water, while behind him, a crowd of equally bewildered villagers are hastily packing bizarre items like birdcages, giant pestles, and outdated televisions onto carts, all under the watchful eye of a self-proclaimed professor wearing welding goggles and holding a contraption made of kitchen utensils and TV antenna, pointing dramatically towards the purple well. The scene is chaotic yet comical, set in a rural Indonesian village square."

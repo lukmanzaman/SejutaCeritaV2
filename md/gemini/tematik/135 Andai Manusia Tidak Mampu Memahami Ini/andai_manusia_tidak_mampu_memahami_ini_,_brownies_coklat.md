@@ -1,0 +1,51 @@
+# Kegemparan Petak Cokelat Pekat
+
+## Awal Mula Keganjilan yang Agak Lembek
+
+Semuanya dimulai pada suatu Selasa pagi yang cerah dan sama sekali tidak signifikan, jenis Selasa yang biasanya hanya berfungsi sebagai pengganjal antara Senin yang menyebalkan dan Rabu yang penuh harapan semu akan akhir pekan. Tiba-tiba saja, tanpa pengumuman, tanpa ledakan dramatis, atau bahkan sekadar memo internal dari alam semesta, manusia kehilangan kemampuan fundamental untuk memahami brownies coklat.
+
+Ini bukan berarti mereka tidak bisa melihatnya. Brownies masih tampak seperti brownies – petak cokelat pekat, kadang dengan taburan kacang kenari yang optimis atau keping cokelat yang menantang hukum fisika pencairan. Mereka juga masih bisa merasakannya; teksturnya yang sedikit kenyal di tengah dan renyah di pinggir, rasa manis pahit cokelat yang khas, semua masih terdeteksi oleh indra pengecap. Masalahnya jauh lebih fundamental, lebih... konseptual. Esensi brownies-ness itu sendiri, gagasan tentang apa itu brownies, makna keberadaannya di alam semesta kuliner, mendadak lenyap dari pemahaman kolektif spesies manusia. Orang-orang menatap brownies dengan tatapan kosong yang biasanya hanya diperuntukkan bagi formulir pajak atau penjelasan tentang mekanika kuantum oleh paman yang baru saja membaca satu artikel di internet.
+
+"Ini... kotak," kata seorang pelanggan di sebuah kafe trendi di Jakarta Selatan, menusuk-nusuk brownies di piringnya dengan garpu seolah-olah itu adalah artefak alien yang mencurigakan. "Warnanya cokelat. Rasanya... manis? Tapi... apa ini?"
+
+Pelayan, yang juga sedang mengalami krisis pemahaman serupa, hanya bisa mengangkat bahu dengan ekspresi wajah seseorang yang baru saja diberitahu bahwa kucing peliharaannya sebenarnya adalah agen rahasia pemerintah yang menyamar. "Saya... tidak yakin, Pak. Mungkin semacam... kue persegi panjang yang gagal bercita-cita menjadi kue tart?"
+
+## Kepanikan Birokratis dan Kebingungan Kuliner
+
+Fenomena yang kemudian dikenal sebagai "Sindrom Kekosongan Kognitif Kudapan Kakao" (SK4) ini menyebar lebih cepat daripada gosip terbaru tentang selebriti yang salah pakai baju. Kepanikan, tentu saja, tidak terhindarkan, meskipun dalam skala yang agak membingungkan. Bukan kepanikan jenis lari berteriak-teriak di jalan, tetapi lebih ke jenis kepanikan canggung di mana orang-orang saling berbisik di sudut kantor, "Kamu masih ngerti nggak sih, soal... itu?" sambil menunjuk ke arah toples kue di ruang pantry dengan gerakan kepala yang penuh konspirasi.
+
+Pemerintah, dalam kebijaksanaannya yang tak terbatas dan sering kali membingungkan, segera bertindak. Dibentuklah Badan Pengawas Makanan dan Minuman Absurditas (BPOMMA), sebuah lembaga baru yang kantor sementaranya adalah ruang rapat bekas yang masih berbau samar-samar kopi basi dan keputusan-keputusan buruk. Kepala BPOMMA yang baru diangkat, Bapak Suwiryo Pranoto, seorang birokrat karir yang keahlian utamanya adalah menguasai seni terlihat sibuk tanpa benar-benar melakukan apa pun, segera menggelar konferensi pers.
+
+"Saudara-saudara," katanya dengan nada serius, menyesuaikan kacamatanya yang terus melorot, "Pemerintah sangat prihatin dengan situasi... ini. Kami sedang bekerja keras siang dan malam, atau setidaknya selama jam kerja standar dengan istirahat makan siang yang cukup panjang, untuk memahami... eh... ketidakpahaman ini. Kami telah menunjuk ilmuwan pangan terkemuka, Dr. Raditya Purbaningrat, untuk memimpin tim investigasi."
+
+Dr. Raditya Purbaningrat adalah seorang pria dengan rambut yang tampak seperti baru saja bertengkar dengan pengering rambut dan kalah telak. Ia dikenal di kalangan akademisi karena teorinya yang kontroversial bahwa rasa umami sebenarnya adalah konstruksi sosial yang diciptakan oleh industri kecap. "Ini fenomena yang luar biasa," gumam Dr. Raditya pada para wartawan, matanya berbinar aneh saat menatap diagram struktur molekul theobromine yang diproyeksikan di belakangnya. "Seolah-olah bagian otak yang bertanggung jawab untuk memproses konsep 'brownies' tiba-tiba memutuskan untuk mengambil cuti panjang tanpa pemberitahuan."
+
+Sementara itu, dunia kuliner terguncang. Bambang "Boom" Prakoso, seorang influencer makanan dengan jutaan pengikut dan kecenderungan untuk menggambarkan setiap makanan sebagai "literally ledakan rasa di mulut", mendapati dirinya dalam kesulitan besar. Dalam sebuah live-stream yang naas, ia mencoba me-review brownies terbaru dari sebuah toko kue artisan. Hasilnya adalah lima belas menit keheningan yang menyiksa, di mana Bambang hanya menatap brownies dengan mata melebar penuh kebingungan, sesekali bergumam, "Tapi... kenapa kotak? Kenapa tidak bulat? Atau... segitiga?" Live-stream itu berakhir mendadak ketika Bambang terlihat mulai mempertanyakan pilihan karirnya dan makna hidup secara umum.
+
+Di sudut lain kota, Mbok Juminten, seorang wanita tua legendaris yang telah menjual kue-kue tradisional dari gerobak reyotnya selama lima dekade, tampak sama sekali tidak terpengaruh. Brownies buatannya, yang menurut legenda urban dibuat dengan resep rahasia yang diturunkan dari leluhurnya yang konon pernah menjadi juru masak pribadi seorang raja Jawa yang sangat pemilih soal makanan penutup, tetap laris manis. Ketika ditanya oleh tim BPOMMA bagaimana ia masih bisa memahami brownies, Mbok Juminten hanya tersenyum ompong. "Lha sampeyan ini pripun, Mas? Ya dibuat saja, to. Dicampur, diaduk, dipanggang. Nanti kalau sudah matang ya dimakan. Nggak usah dipikir neko-neko." Jawaban ini, tentu saja, dianggap terlalu sederhana dan tidak ilmiah oleh Dr. Raditya.
+
+## Penemuan yang Secara Harafiah Mengubah Segalanya
+
+Investigasi Dr. Raditya menemui jalan buntu. Teori tentang konspirasi alien, kutukan Firaun yang salah alamat, atau efek samping dari terlalu banyak menonton acara realitas, semuanya terbukti salah. Hingga suatu malam, ketika sedang meneliti transkrip wawancara para penderita SK4 sambil menyeruput kopi instan yang rasanya seperti keputusasaan cair, Dr. Raditya menemukan sebuah pola yang sangat, sangat aneh.
+
+Setiap penderita SK4, tanpa kecuali, memiliki satu kesamaan linguistik: mereka semua adalah pengguna kronis kata "literally" yang salah kaprah. Mereka adalah tipe orang yang akan berkata, "Saya literally mati kelaparan," padahal mereka baru saja makan siang dua jam lalu, atau "Kepala saya literally mau meledak," ketika mereka hanya sedikit pusing karena kurang tidur.
+
+"Eureka!" teriak Dr. Raditya, begitu keras hingga petugas kebersihan yang sedang mengepel lantai di lorong terlonjak kaget dan hampir terpeleset. "Atau mungkin... literally Eureka? Tidak, tidak, itu salah penggunaannya..."
+
+Teorinya, yang kemudian diterbitkan dalam jurnal ilmiah yang sangat tidak jelas bernama "Analisis Kausalitas Kognitif Kuliner Absurd", adalah sebagai berikut: Ternyata, ada hubungan simpangan kuantum-semantik antara lobus temporal otak manusia dan konsep abstrak brownies-ness. Penyalahgunaan kata "literally" secara berulang-ulang menciptakan semacam gangguan frekuensi rendah dalam jaringan saraf linguistik, yang secara spesifik mengganggu kemampuan otak untuk memproses dan memahami konsep fundamental dari brownies coklat. Semakin sering seseorang berkata "literally" padahal maksudnya "figuratively", semakin kabur pemahamannya tentang kudapan cokelat kotak tersebut. Ini adalah efek samping linguistik paling aneh dalam sejarah peradaban manusia, mengalahkan insiden tahun 1887 ketika penyalahgunaan kata "nice" secara berlebihan menyebabkan epidemi cegukan massal di London.
+
+Narator cerita ini, yang merasa perlu menambahkan catatan ini, juga mengakui bahwa ia mungkin salah satu penderita awal SK4, yang menjelaskan mengapa deskripsi awal tentang fenomena ini mungkin terasa sedikit... tidak fokus. Ia literally tidak bisa menahannya.
+
+## Resolusi Manis yang Sedikit Pahit
+
+Solusi untuk masalah global ini ternyata sama absurdnya dengan penyebabnya. Pemerintah meluncurkan kampanye kesadaran masyarakat besar-besaran dengan slogan: "Gunakan 'Literally' Secara Literal, Selamatkan Pemahaman Brownies Anda!" Ada iklan layanan masyarakat yang menampilkan selebriti mencoba menjelaskan perbedaan antara "literally" dan "figuratively" dengan analogi yang semakin membingungkan. Ada lokakarya tata bahasa di balai desa. Bahkan Bambang "Boom" Prakoso, setelah pulih dari krisisnya, banting setir menjadi duta kampanye, membuat konten berjudul "Literally Cara Tepat Menggunakan Literally".
+
+Ajaibnya, kampanye itu berhasil. Perlahan tapi pasti, orang-orang mulai bisa memahami brownies lagi. Ada momen-momen mengharukan di seluruh negeri ketika orang-orang menangis bahagia sambil menggigit brownies, seolah baru saja bertemu kembali dengan teman lama yang hilang. "Aku ingat sekarang!" seru seorang pria di sebuah taman kota, air mata mengalir di pipinya saat ia memeluk sekotak brownies. "Ini... ini enak!"
+
+Kehidupan kembali normal, atau senormal mungkin dalam situasi seperti ini. Toko kue kembali ramai. Dr. Raditya mendapatkan penghargaan (yang ironisnya berbentuk seperti brownies emas). Bapak Suwiryo Pranoto kembali ke rutinitasnya terlihat sibuk. Mbok Juminten tetap berjualan seperti biasa, tidak pernah mengerti apa sebenarnya semua keributan itu.
+
+Namun, bayang-bayang SK4 masih terasa. Orang-orang menjadi sangat berhati-hati dalam berbahasa. Ada paranoia baru yang merayap; bagaimana jika penyalahgunaan kata "basically" menyebabkan ketidakmampuan memahami lasagna? Atau jika terlalu sering bilang "actually" membuat kita lupa cara mengikat tali sepatu? Dunia mungkin telah selamat dari Kegemparan Petak Cokelat Pekat, tetapi kewaspadaan linguistik kini menjadi norma baru. Dan itu, secara harfiah, adalah akhir dari cerita ini. Mungkin.
+
+---
+
+**Illustration:** "A chaotic government office scene (BPOMMA headquarters) where confused bureaucrats in batik shirts are staring blankly at complex diagrams featuring brownies and brainwaves. One official, Bapak Suwiryo Pranoto, is addressing a press conference with a bewildered expression, holding up a single, perfectly normal-looking brownie as if it's an unidentifiable object. In the background, Dr. Raditya Purbaningrat is excitedly pointing at a whiteboard filled with absurd equations linking the word 'literally' to chocolate molecules. The overall mood is one of organized, bureaucratic absurdity and mild panic."

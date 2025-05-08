@@ -1,0 +1,69 @@
+# Hari Ketika Fisika Memilih Pensiun Dini
+
+## Keganjilan Sebelum Sarapan
+
+Pagi itu dimulai seperti pagi-pagi lainnya di Kota Celupar Raya, yang berarti dimulai dengan tingkat kebisingan yang secara ilmiah terbukti dapat melunakkan tulang belakang dan secangkir kopi yang rasanya seperti ambisi yang diencerkan. Barnaby Bumble, seorang pria yang pekerjaannya di Departemen Pengarsipan Hal-Hal Tak Berguna mengharuskannya memiliki tingkat ketidakpedulian yang nyaris heroik, sedang mencoba mengoleskan selai ke roti panggangnya. Masalahnya, selai itu menolak untuk dioles. Ia melayang sekitar setengah sentimeter di atas roti, bergetar sedikit seolah sedang mempertimbangkan pilihan karirnya.
+
+"Oh, jangan mulai lagi," gumam Barnaby pada selai kacang tersebut. Ini bukan pertama kalinya benda mati di apartemennya menunjukkan tanda-tanda kehendak bebas yang meresahkan. Minggu lalu, keran airnya hanya mau mengeluarkan jus jeruk.
+
+Di seberang kota, Brenda Bluster, reporter berita TV Kabel Lokal Celupar (KLCC - saluran yang biasanya menampilkan maraton iklan pembersih lumut), sedang merasakan getaran karir yang menggembirakan. Ponselnya berdering tanpa henti. Laporan-laporan aneh membanjiri redaksi. Seorang nenek dilaporkan melompati tiga jalur lalu lintas untuk mengejar bus kota. Seorang akuntan mengklaim saldo rekeningnya tiba-tiba bertambah sembilan digit setelah mengucapkan kata "rosebud" tiga kali. Seekor merpati terlihat terbang mundur sambil menyanyikan lagu kebangsaan.
+
+"Ini dia, Gary!" seru Brenda pada kameramennya yang tampak lebih tertarik pada donatnya. "Ini berita besar! Sesuatu yang aneh sedang terjadi. Mungkin invasi alien? Atau pemerintah akhirnya mengakui keberadaan peri gigi?" Gary hanya mengangkat bahu, lalu mencoba menggigit donatnya, tetapi donat itu menembus tangannya dan jatuh ke lantai, lalu melayang kembali ke kotak seolah tidak terjadi apa-apa. Gary menatap tangannya, lalu donatnya, lalu tangannya lagi, dengan ekspresi kosong yang biasanya hanya dimiliki oleh manekin toko.
+
+Sementara itu, di Universitas Teknik Celupar (yang terkenal karena fakultas Teknik Membuat Teh Tariknya), Profesor Quentin Quibble sedang menjelaskan teorinya kepada auditorium yang sebagian besar kosong, kecuali beberapa mahasiswa yang tersesat mencari toilet. "Jelas sekali!" serunya sambil menunjuk grafik rumit yang tampak seperti coretan spageti. "Ini adalah manifestasi dari fluktuasi kuantum sub-eterik yang dipicu oleh resonansi harmonik dari... eh... konsumsi keju cheddar tua secara global! Ya, keju! Partikel-partikel 'cheesonium' yang belum ditemukan berinteraksi dengan matriks realitas!" Seorang mahasiswa di belakang mengangkat tangan. "Profesor, bukankah itu teori yang sama yang Anda gunakan untuk menjelaskan mengapa kaus kaki selalu hilang di mesin cuci?" Profesor Quibble melambaikan tangannya. "Detail kecil! Sains itu iteratif!"
+
+## Dunia dalam Mode Mudah
+
+Realitas bahwa semua orang tiba-tiba memiliki akses ke semacam 'cheat code' universal meresap ke dalam kesadaran kolektif Kota Celupar Raya seperti tumpahan kopi di atas dokumen penting. Tidak ada pengumuman resmi, tidak ada kilatan cahaya dari langit. Orang-orang hanya... tahu. Rasanya seperti mengingat sesuatu yang selalu mereka lupakan, seperti nama aktor dari film tahun 80-an atau di mana mereka meletakkan kunci mobil.
+
+Pasar tradisional menjadi medan pertempuran absurditas. Pak Bejo, penjual gorengan yang biasanya harus berjuang untuk menutupi biaya minyak goreng, menemukan dirinya secara naluriah menggumamkan IDDQD ketika petugas pasar datang menagih sewa lapak. Petugas itu, setelah mencoba menyita gerobak Pak Bejo selama sepuluh menit tanpa hasil (tangannya selalu menembus gerobak seolah tak nyata), akhirnya menyerah dan pergi sambil menggaruk-garuk kepala, meninggalkan Pak Bejo yang kebingungan namun tak terkalahkan.
+
+"Bagaimana ini bisa?" gumam Pak Bejo, menatap tangannya. Lalu, iseng, dia mencoba IDKFA. Tiba-tiba, spatula di tangannya berubah menjadi berkilauan, terasa lebih berat, dan entah bagaimana memancarkan aura 'anti lengket' yang begitu kuat hingga minyak bekas pun tampak menghindarinya. Gorengan berikutnya yang dia buat memiliki tekstur yang sempurna dan rasa yang... legendaris. Antrean di lapaknya mendadak mengular, bukan hanya karena gorengannya enak, tapi karena proses memasaknya kini melibatkan percikan api berwarna pelangi dan suara power-up samar setiap kali bakwan matang.
+
+Di dunia perkantoran, produktivitas anjlok atau meroket secara tak terduga. Di Departemen Pengarsipan Hal-Hal Tak Berguna, Barnaby Bumble menyaksikan rekan kerjanya, Agnes Periwinkle, mengetik laporan dengan kecepatan supersonik setelah tidak sengaja mengaktifkan showmethemoney dan mendapatkan bonus tahunan instan. Sayangnya, bonus itu berbentuk koin emas asli yang menghujani mejanya, menyebabkan kekacauan dan beberapa gigi tanggal. Kepala departemen mencoba menggunakan Ctrl+Z untuk membatalkan kekacauan, tetapi malah secara tidak sengaja menghapus seluruh arsip bulan lalu, yang ironisnya, tidak ada yang menyadarinya selama tiga minggu.
+
+Barnaby sendiri sepertinya kebal atau, lebih tepatnya, tidak kompeten dalam menggunakan cheat ini. Setiap kali dia mencoba memikirkan kode, kepalanya hanya terasa gatal dan dia bersin. Dia mencoba noclip untuk melewati antrean mesin kopi, tapi malah berakhir dengan hidungnya menempel di dinding selama lima menit. Mencoba godmode saat presentasi yang menegangkan hanya membuatnya cegukan tak terkendali. Sepertinya alam semesta telah memberinya cheat paling tidak berguna: alergi terhadap jalan pintas.
+
+Satu-satunya makhluk di apartemennya yang tampak tidak terpengaruh adalah kucingnya, Schrödinger. Kucing berbulu oranye dengan tatapan menghakimi itu hanya duduk di jendela, menjilati cakarnya, sesekali melirik ke arah Barnaby seolah berkata, "Sudah kubilang, kan? Realitas itu rapuh." Barnaby mulai curiga pada kucing itu. Ada sesuatu yang terlalu tenang, terlalu... normal pada Schrödinger di tengah kegilaan ini.
+
+## Inflasi Instan dan Tembok Tak Terduga
+
+Brenda Bluster mendapatkan berita besarnya. Dia berdiri di depan Bank Sentral Celupar, yang sekarang memiliki antrean orang yang lebih panjang daripada saat peluncuran ponsel terbaru, semuanya mencoba menyetor atau menarik uang yang muncul begitu saja di saku mereka setelah menggumamkan greedisgood. Di belakangnya, seorang ekonom menangis tersedu-sedu sambil memeluk grafik inflasi yang garisnya sudah menembus langit-langit studio.
+
+"Seperti yang bisa Anda lihat, Gary," kata Brenda ke kamera, berusaha terdengar profesional di tengah hujan koin receh yang dilemparkan oleh seseorang yang baru saja mengaktifkan cheat 'uang receh tak terbatas', "Fenomena 'Cheatpocalypse', begitu kami menyebutnya, telah membawa dampak signifikan pada ekonomi lokal. Para ahli menyarankan... yah, para ahli saat ini sedang berdebat apakah lebih baik menimbun emas atau berinvestasi pada selai kacang yang bisa melayang."
+
+Profesor Quibble, dalam wawancara eksklusif dengan Brenda (setelah laboratoriumnya secara tidak sengaja diubah menjadi jeli raksasa oleh mahasiswa yang salah memasukkan cheat 'eksperimen sukses'), menyalahkan semuanya pada lubang hitam mini yang terbentuk di pusat galaksi akibat terlalu banyak orang menonton ulang serial TV yang sama. Teorinya semakin tidak koheren, tetapi ratingnya meroket.
+
+Masalah mulai muncul di luar ranah ekonomi. Cheat noclip, yang awalnya tampak sebagai solusi ajaib untuk kemacetan lalu lintas, ternyata memiliki efek samping yang merepotkan. Orang-orang mulai salah perhitungan dan berakhir terjebak di dalam pilar jembatan, furnitur, atau bahkan di dalam tubuh orang lain (situasi yang canggung dan memerlukan banyak permintaan maaf). Tim SAR kini dilengkapi dengan ahli 'fase-ekstraksi' yang tugasnya menarik orang keluar dari benda padat menggunakan kombinasi linggis dan kata-kata penyemangat.
+
+Barnaby, dalam perjalanannya pulang kerja (dia memilih berjalan kaki setelah mobilnya memutuskan untuk terbang ke bulan), menyaksikan seorang pria mencoba menggunakan cheat 'lompat super' untuk menghindari genangan air, tetapi malah berakhir tergantung di kabel listrik tegangan tinggi, berayun pelan sambil menyanyikan lagu iklan deterjen. Di sisi lain jalan, sekelompok remaja mencoba 'memanggil' mobil sport impian mereka, tetapi hanya berhasil memunculkan sepeda roda tiga berwarna pink dengan klakson bebek.
+
+Kucingnya, Schrödinger, menyambutnya di pintu dengan dengkuran puas. Barnaby menatap kucing itu lekat-lekat. "Ini ada hubungannya denganmu, bukan?" bisiknya. Schrödinger hanya mengedipkan mata perlahan, seolah menyimpan rahasia alam semesta di balik bulu oranyenya. Detail ini, keberadaan kucing yang tampak normal di tengah absurditas, mulai terasa penting bagi Barnaby. Itu adalah satu-satunya konstanta di dunianya yang terbalik.
+
+## Anti-Cheat yang Tidak Disengaja
+
+Kekacauan mencapai puncaknya ketika pemerintah mengumumkan pembentukan 'Komite Regulasi Fenomena Meta-Realitas Spontan' (KRFMRS), sebuah badan birokrasi yang tujuannya sejelas lumpur. Rapat pertama mereka ditunda tanpa batas waktu karena semua anggota komite secara bersamaan menggunakan cheat skipmeeting dan berakhir bermain golf virtual di dimensi saku pribadi mereka.
+
+Di tengah keputusasaan massal, sesuatu yang aneh terjadi pada Barnaby. Suatu malam, frustrasi karena televisinya hanya menayangkan siaran uji coba dari tahun 1970-an (rupanya seseorang mencoba cheat 'kembali ke masa lalu' pada antena TV), Barnaby tanpa sadar menggaruk kepalanya—tempat gatal yang sama setiap kali dia mencoba cheat—sambil memegang remot TV. Tiba-tiba, siaran kembali normal. Dia mencoba lagi, kali ini berkonsentrasi pada lampu bohlam yang berkedip-kedip aneh di dapur. Dia menggaruk kepalanya, dan lampu itu kembali bersinar normal.
+
+Dia menatap tangannya, lalu ke Schrödinger yang sedang tidur pulas di atas tumpukan surat tagihan yang belum dibayar (yang anehnya tidak pernah bertambah meskipun Barnaby yakin dia terlambat membayar). Mungkinkah alerginya... adalah semacam anti-cheat? Mungkinkah ketidakmampuannya adalah kekuatannya? Itu adalah ide yang sangat tidak heroik dan sangat cocok untuk Barnaby.
+
+Dia mulai bereksperimen. Dia berjalan di sekitar apartemennya sambil terus menerus menggaruk kepalanya (yang membuatnya terlihat seperti sedang diserang kutu tak kasat mata). Perlahan, efek-efek aneh di apartemennya mulai mereda. Selai kacang kembali patuh pada hukum fisika oles-mengoles. Keran air mengeluarkan air (meskipun sedikit berasa jeruk nipis). Kucingnya membuka satu mata, tampak sedikit terganggu.
+
+Berita tentang 'Zona Normal' di apartemen Barnaby menyebar secara aneh, mungkin melalui gosip antar merpati atau sistem pesan instan bawah tanah yang hanya diketahui oleh para pensiunan. Orang-orang mulai berkumpul di luar gedung apartemennya, bukan untuk meminta cheat, tetapi untuk merasakan sensasi normalitas yang terlupakan. Mereka hanya berdiri diam, menghirup udara yang tidak berbau ozon atau koin emas, menatap dinding yang kokoh dan tidak transparan.
+
+Brenda Bluster datang meliput, mewawancarai Barnaby yang tampak sangat tidak nyaman menjadi pusat perhatian. "Jadi, Tuan Bumble," katanya, mikrofon hampir masuk ke hidung Barnaby, "Anda adalah harapan terakhir umat manusia? Penyelamat dari Cheatpocalypse?"
+
+Barnaby hanya bisa menggaruk kepalanya. "Saya rasa tidak," katanya sambil bersin. "Saya hanya... gatal."
+
+Profesor Quibble segera merevisi teorinya, mengklaim bahwa garukan kepala Barnaby menciptakan 'frekuensi anti-cheesonium' yang menstabilkan matriks realitas lokal, dan ini semua ada hubungannya dengan pola bulu kucing oranye. Bukunya, "Menggaruk Menuju Kewarasan: Perspektif Kuantum pada Dermatologi Kosmik," menjadi bestseller instan.
+
+Cheat tidak pernah benar-benar hilang. Orang-orang hanya menjadi bosan, atau mungkin efek sampingnya terlalu merepotkan. Cheat uang menyebabkan inflasi yang begitu parah sehingga selembar roti tawar berharga setara dengan PDB negara kecil. Cheat noclip membuat asuransi properti menjadi mimpi buruk. Cheat godmode ternyata sangat membosankan.
+
+Kota Celupar Raya perlahan kembali ke semacam normalitas baru yang absurd. Pak Bejo tetap menggunakan spatula IDKFA-nya, kini menjadi legenda kuliner lokal. Brenda Bluster memenangkan penghargaan untuk "Liputan Paling Membingungkan tentang Fenomena yang Tidak Dapat Dijelaskan". Profesor Quibble mendapatkan dana penelitian besar untuk mempelajari hubungan antara keju, kucing, dan garukan kepala.
+
+Dan Barnaby Bumble? Dia kembali ke pekerjaannya di Departemen Pengarsipan Hal-Hal Tak Berguna, meskipun sekarang dia memiliki tugas tambahan: sesekali berdiri di balkon apartemennya dan menggaruk kepalanya untuk menjaga 'Zona Normal' tetap stabil. Kucingnya, Schrödinger, tetap bersamanya, mendengkur puas, mungkin merencanakan keganjilan berikutnya untuk alam semesta. Sumber cheat yang sebenarnya tidak pernah terungkap; kebanyakan orang terlalu sibuk mencoba mengingat di mana mereka memarkir mobil terbang mereka atau cara mengubah spatula kembali menjadi normal. Mungkin memang lebih baik begitu.
+
+---
+
+**Illustration:** "A chaotic city street scene in absurd humor style. In the foreground, a street food vendor (Pak Bejo, Indonesian man) is frying snacks with a ridiculously oversized, glowing spatula that shoots rainbow sparks (IDKFA cheat). Customers are queuing, some floating slightly off the ground. In the background, a person is halfway phased into a brick wall (noclip glitch), another person is dangling from power lines after a super jump went wrong, and coins are raining down from the sky onto a crying economist holding a chart showing hyperinflation. A cat resembling Schrödinger's cat sits calmly on a nearby trash can, watching the chaos with a judgmental look. Style similar to absurdist cartoons, vibrant colors, slightly exaggerated features."

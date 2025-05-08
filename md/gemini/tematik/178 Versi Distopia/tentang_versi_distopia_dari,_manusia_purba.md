@@ -1,0 +1,103 @@
+# Formulir Tujuh Gamma dan Kegelisahan Lumut Berpendar
+
+Dunia ini, sejujurnya, sedikit mengecewakan. Bukan dalam artian meteor raksasa siap menghantam atau lautan akan merebus kita semua hidup-hidup – setidaknya belum, menurut Memo Internal OKG 451.b tentang Prospek Apokaliptik Jangka Menengah (revisi ke-17). Tidak, kekecewaannya lebih bersifat... administratif. Seperti ketika Anda mengharapkan gulai mammoth yang lezat untuk makan malam, tetapi yang Anda dapatkan adalah Formulir Permintaan Gulai Mammoth Z-99-Omega yang harus diisi rangkap tiga menggunakan arang standar dan disetujui oleh setidaknya dua kepala suku dengan tingkat kebosanan yang terukur.
+
+Nama saya, menurut catatan kependudukan gua terbaru (yang keakuratannya sering diperdebatkan di sekitar api unggun ilegal), adalah Narator. Tugas saya? Mencatat hal-hal. Hal-hal penting, tentu saja. Seperti jumlah kerikil yang dialokasikan per kapita per siklus bulan atau prosedur standar untuk mengeluh tentang prosedur standar. Dan kisah ini adalah tentang Grugnak. Atau mungkin Glugnar? Ah, catatan saya agak buram di bagian ini, mungkin terkena tumpahan sup akar kemarin. Anggap saja Grugnak. Dia adalah subjek yang cukup menarik, dalam artian sebongkah granit bisa dianggap menarik jika Anda menatapnya cukup lama dan tidak punya hal lain yang lebih baik untuk dilakukan.
+
+Grugnak tinggal di Kompleks Gua Sektor 7, sebuah hunian yang dirancang dengan "Optimalisasi Aliran Udara dan Minimalisasi Kebahagiaan Spontan" oleh para arsitek gua dari Departemen Perencanaan Habitat OKG. Optimalisasi Kehidupan Gua, atau OKG, adalah sistem yang mengatur segalanya. Dari jadwal kapan Anda boleh menguap (antara pukul 06:07 dan 06:09 pagi, Formulir Izin Menguap Di Luar Jadwal tersedia dengan biaya administrasi sebutir telur dodo) hingga jenis mimpi yang dianggap produktif (mimpi tentang mengisi formulir mendapat poin bonus). Tujuannya, konon, adalah efisiensi total menuju... yah, tidak ada yang benar-benar yakin menuju apa, tapi kedengarannya sangat penting dan melibatkan banyak diagram alir yang digambar di dinding gua utama.
+
+## Kegemaran Aneh dan Lumut yang Meresahkan
+
+Grugnak sendiri adalah seorang pemahat kapak batu. Bukan pekerjaan yang glamor, tapi cukup stabil. Kapak selalu dibutuhkan, entah untuk membelah kayu bakar (sesuai jadwal, tentu saja) atau sekadar untuk digenggam erat-erat saat sesi "Meditasi Kepatuhan Wajib" mingguan. Namun, Grugnak punya satu kebiasaan yang dianggap sedikit... non-optimal oleh standar OKG. Dia suka mengumpulkan batu-batu berbentuk aneh. Bukan batu mulia atau batu yang berguna untuk alat. Hanya batu-batu kerikil biasa yang kebetulan bentuknya menyerupai, katakanlah, seekor tapir yang sedang bersin atau wajah pamannya yang selalu cemberut.
+
+"Pemborosan waktu dan ruang penyimpanan gua," begitu komentar Ooglar, Pengawas Kepatuhan Sektor 7, saat melakukan inspeksi mendadak beberapa bulan lalu. Ooglar adalah tipe individu yang namanya terdengar seperti suara batu jatuh ke lumpur, dan kepribadiannya tidak jauh berbeda. Dia sangat bangga dengan topi kerang resminya (model terbaru, dengan fitur anti-angin opsional) dan kemampuannya mengutip pasal-pasal peraturan OKG yang paling obscur sekalipun. "Batu-batu ini tidak memiliki nilai produktif, Grugnak. Formulir 12-Delta tentang Optimalisasi Hobi Pribadi jelas menyatakan preferensi pada kegiatan yang meningkatkan keterampilan bertahan hidup atau pemahaman birokrasi."
+
+Grugnak hanya menggumam sesuatu tentang batu berbentuk tapir itu membantunya memahami absurditas birokrasi, tapi Ooglar sudah beralih memeriksa efisiensi sudut tumpukan tulang Grugnak. Koleksi batu aneh Grugnak pun tersimpan di sudut gua yang gelap dan lembap, terlupakan oleh semua orang kecuali Grugnak sendiri, yang sesekali akan memandangnya sambil bertanya-tanya apakah tapir memang bisa bersin sekeras itu. Salah satu batu koleksinya, sebuah kerikil pipih berwarna abu-abu kusam dengan lekukan ganjil di tengahnya, sering ia putar-putar di tangannya saat sedang bosan menunggu antrean air bersih komunal. Tampaknya tidak penting. Sama sekali tidak penting. Begitu pikir semua orang. Termasuk saya, sang Narator, yang saat itu lebih sibuk mencatat fluktuasi harga lumut kering di pasar gelap.
+
+Masalah sebenarnya dimulai bukan dengan batu, tapi dengan lumut. Jenis yang berbeda. Saat sedang mencari akar layak konsumsi di Gua Terlarang Sektor 8 (tentu saja dia tidak punya izin, siapa juga yang mau mengisi Formulir Eksplorasi Zona Terbatas 3-Kappa-Kelelawar?), Grugnak menemukan sesuatu yang luar biasa. Di dinding gua yang gelap gulita, tumbuh sepetak lumut yang berpendar lembut dengan cahaya biru kehijauan. Bukan hanya itu, ketika Grugnak, didorong oleh rasa ingin tahu dan perut keroncongan, mencicipinya sedikit, rasanya... enak. Sungguh enak. Tidak seperti pasta akar standar OKG yang rasanya seperti penyesalan yang digiling halus. Rasanya seperti... harapan? Atau mungkin seperti buah beri liar yang difermentasi sedikit terlalu lama. Sulit dijelaskan.
+
+Grugnak, dalam momen kejeniusan impulsif yang jarang terjadi, memetik seikat lumut berpendar itu dan membawanya pulang, disembunyikan di balik tumpukan tulang yang sudutnya sudah dioptimalkan oleh Ooglar. Dia tidak tahu bahwa tindakan sederhana ini akan memicu serangkaian peristiwa yang melibatkan formulir yang hilang, alarm gua yang terlalu sensitif, perburuan mammoth imajiner, dan mempertanyakan fondasi peradaban OKG itu sendiri. Atau setidaknya, mempertanyakan kewarasan Ooglar.
+
+## Ooglar Mengendus Ketidakoptimalan
+
+Berita tentang lumut berpendar menyebar lebih cepat daripada gosip tentang siapa yang diam-diam menggunakan lebih dari jatah air mingguannya. Bukan melalui pengumuman resmi, tentu saja tidak. OKG tidak akan pernah mengakui keberadaan sesuatu yang begitu... tidak terstandarisasi. Berita itu menyebar melalui bisik-bisik di antrean ransum, melalui tatapan penuh arti di sesi Meditasi Kepatuhan, melalui gambar-gambar samar yang dicoretkan di dinding toilet komunal (yang segera dihapus oleh Petugas Sanitasi dan Pelaporan Vandalisme).
+
+Ooglar, dengan insting birokratnya yang setajam ujung tombak yang baru diasah (sesuai Prosedur Pengasahan Tombak 4.C), merasakan ada sesuatu yang tidak beres. Produktivitas Sektor 7 sedikit menurun. Jumlah Formulir Keluhan Tentang Rasa Pasta Akar meningkat 0,3%. Ada desas-desus tentang "cahaya aneh" dan "rasa yang tidak terdaftar". Sebagai Pengawas Kepatuhan yang berdedikasi (dan sangat ingin dipromosikan ke Sektor 6 yang lebih bergengsi, di mana mereka kabarnya punya mesin pembuat kopi dari batok kelapa), Ooglar tidak bisa membiarkan ini.
+
+"Saudara Grugnak," kata Ooglar suatu pagi, muncul tiba-tiba di pintu gua Grugnak seperti jamur yang tidak diinginkan. Topi kerang resminya sedikit miring, menandakan tingkat kekhawatiran birokratis yang sedang hingga tinggi. "Telah sampai ke telinga saya – melalui saluran resmi anonim, tentu saja, sesuai Prosedur Pelaporan Rahasia Pasal 22 – adanya dugaan aktivitas konsumsi flora non-standar di wilayah yurisdiksi saya."
+
+Grugnak, yang sedang mencoba menikmati sarapan lumut berpendar yang disamarkan di bawah lapisan tipis pasta akar, hampir tersedak. "Flora... non-standar, Pengawas Ooglar?" tanyanya, mencoba terdengar sebodoh mungkin, yang sebenarnya tidak terlalu sulit baginya.
+
+"Tepat," Ooglar menyipitkan matanya, yang membuatnya terlihat seperti sedang mencoba membaca tulisan sangat kecil di kejauhan. "Lumut, Grugnak. Lumut yang dilaporkan memiliki... properti iluminasi dan... rasa yang menyenangkan. Ini jelas merupakan pelanggaran terhadap Regulasi Diet Optimal 7-Sigma dan berpotensi mengganggu Keseimbangan Emosional Sektor."
+
+"Lumut berpendar? Tidak pernah dengar," Grugnak menggeleng cepat, sedikit terlalu cepat. "Mungkin hanya kunang-kunang yang tersesat?"
+
+Ooglar mendengus. "Kunang-kunang tidak meninggalkan residu biru kehijauan di sudut mulut, Grugnak. Inspeksi!"
+
+Maka dimulailah penggeledahan gua Grugnak yang paling tidak efisien dalam sejarah OKG. Ooglar memeriksa setiap sudut, setiap celah, setiap tumpukan tulang, sambil terus menggumamkan pasal-pasal peraturan. Dia bahkan mencoba mengisi Formulir Penggeledahan Spontan 15-Psi di tempat, menggunakan pahatan batu sebagai meja, yang tentu saja gagal total. Grugnak hanya bisa berdiri pasrah, berharap Ooglar tidak menemukan simpanan lumutnya di balik tulang paha mammoth yang longgar itu.
+
+Di tengah kekacauan itu, saat Ooglar sedang sibuk mengukur tingkat kelembapan dinding menggunakan alat aneh yang terbuat dari lumut kering dan tali kulit (ironis, bukan?), perhatiannya teralih pada koleksi batu aneh Grugnak di sudut.
+
+"Ini lagi!" gerutu Ooglar. "Sudah kubilang ini pemborosan, Grugnak! Batu-batu tak berguna ini..." Dia menendang tumpukan itu dengan kesal. Beberapa batu berhamburan. Termasuk kerikil pipih berwarna abu-abu kusam dengan lekukan ganjil di tengahnya. Batu itu menggelinding pelan dan berhenti tepat di dekat kaki Ooglar. Dia tidak memperhatikannya, terlalu sibuk mencatat "Aktivitas Pengumpulan Batu Non-Produktif" di tablet batunya. Batu itu tergeletak di sana, tampak biasa saja. Seolah menunggu sesuatu. Atau mungkin hanya sekadar batu. Siapa yang tahu? Saya sendiri lupa mencatat warnanya waktu itu.
+
+Penggeledahan berakhir tanpa hasil. Ooglar pergi dengan gusar, berjanji akan kembali dengan Formulir Investigasi Lanjutan 19-Omega dan tim ahli analisis lumut. Grugnak menghela napas lega, tetapi dia tahu ini baru permulaan. OKG, seperti jamur yang tumbuh di tempat lembap, sangat gigih jika sudah menyangkut ketidakpatuhan sekecil apa pun. Dia harus menyembunyikan lumutnya lebih baik. Atau mungkin... membagikannya? Pikiran itu terasa berbahaya sekaligus menarik.
+
+## Kekacauan Terorganisir dan Mammoth Merah
+
+Kabar tentang lumut berpendar Grugnak, meskipun secara resmi tidak ada, terus meresahkan struktur OKG Sektor 7. Orang-orang mulai tampak sedikit lebih... ceria? Mereka mulai saling tersenyum di antrean – sebuah pelanggaran jelas terhadap Peraturan Ekspresi Wajah Netral 3.A. Beberapa bahkan terlihat bersenandung lagu-lagu yang tidak ada dalam Daftar Lagu Kerja Produktif yang Disetujui. Ooglar semakin panik. Ini bukan sekadar ketidakpatuhan; ini potensi pemberontakan eksistensial berskala kecil! Atau setidaknya, pemberontakan melawan rasa pasta akar yang monoton.
+
+"Kita harus mengalihkan perhatian mereka!" seru Ooglar dalam rapat darurat Dewan Pengawas Sektor 7 (yang diadakan di gua paling tidak nyaman untuk memastikan rapat berjalan cepat). "Sesuatu yang besar! Sesuatu yang... heroik!"
+
+Grognar, Kepala Departemen Perburuan (yang departemennya belum pernah benar-benar berburu apa pun yang lebih besar dari tikus got dalam tiga generasi karena semua hewan besar sudah punah atau bermigrasi karena perubahan iklim administratif), menggaruk kepalanya yang botak. "Seperti apa, Pengawas Ooglar? Menangkap... seekor tupai yang sangat besar?"
+
+"Bukan!" Ooglar membanting tinjunya ke meja batu, membuat beberapa cangkir keramik berisi air keruh bergetar. "Mammoth! Kita akan mengumumkan perburuan mammoth!"
+
+Keheningan melanda ruangan. Bahkan jangkrik gua yang biasanya berisik pun terdiam, mungkin karena bingung.
+
+"Tapi... Pengawas," kata Zarna, Kepala Departemen Statistik dan Prediksi (yang prediksinya seringkali seakurat ramalan cuaca yang dibuat dengan melempar tulang), "Menurut data terakhir kami, populasi mammoth di wilayah ini adalah... nol. Dengan margin eror plus minus nol."
+
+"Detail!" bentak Ooglar, topi kerangnya bergetar karena semangat. "Kita tidak perlu benar-benar menangkapnya! Kita hanya perlu mengumumkan perburuannya! Buat formulir pendaftaran tim pemburu! Siapkan ransum ekspedisi khusus – mungkin pasta akar rasa... keberanian? Sebarkan berita tentang penampakan mammoth legendaris! Mammoth Merah Raksasa!"
+
+Dan begitulah, Operasi Pengalihan Mammoth Merah dimulai. Poster-poster digambar dengan arang di kulit binatang (menampilkan mammoth yang tampak mencurigakan seperti babi hutan dengan gading tambahan dan warna merah menyala), pengumuman disiarkan melalui sistem pengeras suara bambu (yang suaranya lebih mirip orang tersedak daripada pengumuman), dan formulir pendaftaran mulai diedarkan. Anehnya, banyak yang mendaftar. Mungkin karena pasta akar rasa keberanian, atau mungkin karena prospek melakukan sesuatu – apa saja – selain mengisi formulir tentang efisiensi tidur.
+
+Perhatian publik memang teralih. Orang-orang sibuk membahas strategi berburu mammoth imajiner, memperdebatkan ukuran jejak kaki palsu yang ditinggalkan oleh tim Ooglar di lumpur, dan mengantre untuk mendapatkan Ransum Keberanian (yang ternyata rasanya sama saja seperti pasta akar biasa, hanya warnanya sedikit lebih cokelat). Grugnak, untuk sementara, terlupakan. Lumut berpendar seolah lenyap dari kesadaran kolektif, tergantikan oleh khayalan seekor pachyderm berwarna norak.
+
+Grugnak sendiri merasa sedikit lega, tapi juga gelisah. Dia tahu pengalihan ini tidak akan bertahan lama. Ooglar, meskipun kadang tampak bodoh, sangat gigih. Dia juga mulai merasa bersalah. Apakah salah menikmati sesuatu yang enak? Apakah salah menginginkan sedikit cahaya dalam kegelapan gua yang monoton? Dia memandang simpanan lumutnya yang semakin menipis. Lalu pandangannya jatuh pada koleksi batu anehnya. Batu pipih abu-abu dengan lekukan ganjil itu seolah menatapnya balik. Sebuah ide gila mulai terbentuk di benaknya. Ide yang melibatkan lumut, batu aneh, dan sistem ventilasi pusat OKG. Ide yang sangat, sangat tidak optimal.
+
+## Batu, Lumut, dan Keruntuhan Administratif Parsial
+
+Sementara Sektor 7 sibuk dengan demam Mammoth Merah, Grugnak menyusun rencananya. Rencana ini, harus diakui, tidak terlalu canggih. Bahkan mungkin bodoh. Tapi dalam dunia yang dijalankan oleh logika birokrasi yang terpelintir, kebodohan kadang bisa menjadi senjata yang ampuh. Setidaknya, begitu pikir Grugnak sambil mengunyah lumut berpendar terakhirnya untuk menambah keberanian (dan karena memang enak).
+
+Rencananya sederhana: menyebarkan spora lumut berpendar ke seluruh Kompleks Gua Sektor 7 melalui sistem ventilasi pusat. Sistem ini, sebuah jaringan pipa bambu raksasa yang dirancang oleh insinyur OKG yang jelas lebih tertarik pada estetika simetri daripada fungsi sebenarnya, mengalirkan udara (dan kadang-kadang bau aneh dari Sektor 6) ke setiap sudut gua. Pusat kendalinya berada di Ruang Kontrol Utama, sebuah tempat yang dijaga ketat dan memerlukan setidaknya lima formulir berbeda untuk masuk.
+
+Masalahnya, bagaimana cara masuk ke sana? Dan bagaimana cara menyebarkan spora? Di sinilah batu aneh itu berperan. Grugnak ingat pernah melihat skema sistem ventilasi yang dipajang (dan segera diabaikan) di Balai Pengumuman Komunal. Ada satu titik akses darurat, sebuah lubang kecil di dekat lantai di koridor servis belakang Ruang Kontrol, yang ditutup oleh penutup batu yang longgar. Dan batu penutup itu... bentuknya aneh. Sangat mirip dengan batu pipih abu-abu miliknya.
+
+Malam itu, berbekal sekantong kecil spora lumut yang dikumpulkannya dengan hati-hati dan batu pipih abu-abu kesayangannya, Grugnak menyelinap keluar guanya. Jalanan sepi, sebagian besar penduduk sedang mengikuti "Loka Karya Teknik Mengintai Mammoth Merah" yang wajib. Dia berhasil mencapai koridor servis tanpa terdeteksi. Dan benar saja, di sana, di dinding dekat lantai, ada lubang ventilasi kecil yang ditutup batu.
+
+Dengan tangan gemetar, Grugnak mengeluarkan batu pipih abu-abunya. Dia membandingkannya dengan batu penutup. Bentuknya... hampir identik. Lekukan ganjil di tengah batunya pas dengan tonjolan kecil di bingkai lubang. Dengan sedikit usaha, dia berhasil menggunakan batunya sebagai semacam kunci darurat untuk membuka penutup. Sebuah kebetulan yang sangat, sangat tidak mungkin. Atau mungkin... bukan kebetulan sama sekali? Mungkin perancang sistem ventilasi itu juga punya hobi mengumpulkan batu aneh? Ah, misteri birokrasi memang tak terduga. Saya sendiri tidak punya catatan tentang perancang sistem ventilasi tersebut, sepertinya datanya hilang saat pembersihan arsip tahun lalu.
+
+Grugnak menaburkan spora lumut ke dalam lubang ventilasi. Udara yang mengalir segera membawanya terbang ke dalam jaringan pipa bambu. Dia cepat-cepat menutup kembali lubangnya, menggunakan batu aslinya, dan menyelinap pergi, jantungnya berdebar kencang seperti genderang perang suku tetangga (yang dilarang oleh OKG karena dianggap "terlalu meriah").
+
+Keesokan paginya, Sektor 7 terbangun dengan pemandangan yang menakjubkan. Dinding-dinding gua, langit-langit, bahkan beberapa formulir yang tergeletak, semuanya berpendar lembut dengan cahaya biru kehijauan. Udara terasa sedikit... lebih segar? Atau mungkin hanya imajinasi kolektif yang dipicu oleh pemandangan indah yang tak terduga.
+
+Ooglar keluar dari guanya, siap untuk memulai hari dengan memeriksa kepatuhan jadwal menguap, dan tertegun. Topi kerangnya jatuh ke tanah. Wajahnya pucat pasi. Ini... ini bencana! Ini adalah ketidakoptimalan dalam skala yang belum pernah terjadi sebelumnya!
+
+Orang-orang keluar dari gua mereka, bukan dengan ketakutan, tapi dengan kekaguman. Beberapa mulai menyentuh lumut yang berpendar, tertawa kecil. Yang lain hanya berdiri diam, menatap cahaya lembut itu seolah baru pertama kali melihat warna selain abu-abu dan cokelat kusam. Demam Mammoth Merah seketika terlupakan.
+
+Sistem OKG mulai goyah. Bukan karena pemberontakan, tapi karena kebingungan total. Alarm mulai berbunyi tanpa alasan – sensor cahaya bingung oleh pendaran lumut. Jadwal otomatis menjadi kacau – jam matahari tidak bisa dibaca dengan benar di bawah cahaya baru. Formulir-formulir mulai terasa... kurang penting.
+
+Ooglar berlari ke Ruang Kontrol Utama, mencoba mengambil alih situasi. Tapi di sana, kekacauan lebih parah. Panel kontrol batu berkedip-kedip aneh. Pipa bambu mengeluarkan suara mendesis ganjil. Dan di tengah ruangan, di atas Konsol Perencanaan Pusat, tumbuh sepetak lumut berpendar yang sangat subur, tepat di tombol "Reset Sistem Darurat". Tidak ada yang berani menyentuhnya.
+
+Grugnak, dari depan guanya, menyaksikan kekacauan administratif itu dengan perasaan campur aduk. Dia tidak bermaksud menyebabkan keruntuhan sistem (setidaknya tidak sepenuhnya). Dia hanya ingin sedikit warna dan rasa dalam hidupnya. Dan mungkin, hanya mungkin, dia berhasil.
+
+Beberapa hari kemudian, situasi agak stabil. Lumut berpendar masih ada, tapi OKG, dengan kegigihan birokratisnya yang luar biasa, mulai beradaptasi. Formulir baru diciptakan: Formulir Pelaporan Tingkat Pendaran Lumut Harian, Formulir Izin Menikmati Pemandangan Lumut (maksimal 5 menit per hari), dan tentu saja, Prosedur Standar Pengikisan Lumut dari Dokumen Resmi.
+
+Ooglar, secara mengejutkan, tidak dihukum. Sebaliknya, dia dipromosikan. Dia ditugaskan ke Departemen Baru Manajemen Krisis Flora Non-Standar, sebuah posisi yang memberinya topi kerang yang lebih besar dan kantor gua yang sedikit lebih jauh dari pusat kekacauan. Dia tampak... puas. Mungkin dia akhirnya menemukan jenis ketidakoptimalan yang bisa dia kelola.
+
+Grugnak kembali ke kehidupannya sebagai pemahat kapak, meskipun sekarang dengan sedikit senyum di wajahnya setiap kali melihat pendaran biru kehijauan di dinding guanya. Koleksi batu anehnya masih ada di sudut, termasuk batu pipih abu-abu itu. Kadang-kadang, dia bertanya-tanya apakah batu itu benar-benar hanya batu biasa. Apakah ada kekuatan lain yang bekerja di dunia ini selain logika bengkok OKG?
+
+Saya, sang Narator, tidak punya jawabannya. Catatan saya tentang periode itu agak... berpendar. Mungkin terkena spora juga. Yang jelas, Sektor 7 tidak pernah sama lagi. Sedikit lebih terang, sedikit lebih aneh, dan pasta akarnya masih terasa seperti penyesalan. Tapi setidaknya, sekarang ada pemandangan yang bagus untuk dinikmati sambil mengunyahnya. Dan itu, dalam skema besar hal-hal yang diatur OKG, mungkin adalah bentuk kemajuan yang paling optimal. Atau mungkin juga tidak. Sulit untuk dikatakan, jujur saja. Formulir evaluasinya masih dalam proses persetujuan.
+
+---
+
+**Illustration:** "A dimly lit prehistoric cave interior, glowing softly with patches of bioluminescent blue-green moss covering the walls and ceiling. In the center, a bewildered-looking caveman bureaucrat (Ooglar) wearing an oversized, official-looking seashell helmet stands frozen in shock, dropping a stone tablet covered in symbols. Around him, other cave dwellers peek out from their cave entrances, looking amazed and slightly amused rather than scared. In a dark corner, another caveman (Grugnak) subtly hides a small, oddly shaped flat grey stone behind his back, a faint knowing smile on his face. The overall style is whimsical and absurdly bureaucratic prehistoric."

@@ -1,0 +1,45 @@
+# Fenomena Drainase Permanen
+
+## Awal Mula Keanehan yang Menggenang
+
+Semuanya dimulai pada suatu Selasa pagi yang biasa-biasa saja, jenis Selasa di mana satu-satunya hal menarik yang diharapkan terjadi adalah mesin fotokopi kantor berhenti mengunyah kertas dengan suara mirip hamster yang tersedak kacang polong. Namun, alam semesta, dalam kebijaksanaannya yang tak terbatas dan sering kali membingungkan, punya rencana lain. Reginald Puddlewick, seorang pria yang pekerjaannya melibatkan pengarsipan data curah hujan bulanan (sebuah tugas yang membuat menonton cat mengering tampak seperti olahraga ekstrem), pertama kali menyadari ada yang tidak beres ketika Brenda dari Akunting—wanita yang antusiasme terbesarnya biasanya dicadangkan untuk diskon supermarket dan kucing rajutnya—tiba-tiba menyela rapat anggaran dengan pengumuman mendesak.
+
+"Reginald, kau harus lihat ini!" seru Brenda, menyodorkan ponselnya dengan semangat yang biasanya hanya terlihat pada ilmuwan yang baru saja menemukan obat untuk kebotakan. "Hashtag #GotLuarBiasa baru saja menembus satu miliar impresi! Dan lihat sudut pengambilan fotonya! Sangat avant-garde!"
+
+Reginald menatap layar. Itu adalah foto close-up dari jeruji penutup saluran air yang agak berkarat, dengan sehelai daun layu tersangkut di salah satu celahnya. Di bawahnya, ribuan komentar membanjir: "Estetika yang berani!", "Menggugah jiwa!", "Ini mengubah caraku memandang infrastruktur perkotaan!". Reginald mengerjap. Mungkin kopinya pagi itu mengandung sesuatu yang lebih psikoaktif daripada kafein.
+
+Namun, itu baru permulaan. Dalam beberapa jam, dunia tampaknya telah kehilangan akal sehat kolektifnya dan memutuskan bahwa saluran got, parit, selokan, dan segala bentuk drainase adalah puncak pencapaian peradaban manusia. Berita malam tidak lagi melaporkan krisis politik atau penemuan ilmiah; segmen utamanya adalah "Lima Tutup Got Paling Instagrammable Minggu Ini". Program bincang-bincang pagi mengundang "pakar aliran air limbah" yang membahas "narasi emosional di balik sedimen urban".
+
+## Menavigasi Arus Kegilaan
+
+Kehidupan Reginald, yang sebelumnya setenang kolam ikan mas yang sedang bermeditasi, kini menjadi pusaran absurditas bertema drainase. Media sosialnya, yang biasanya berisi foto-foto awan kumulonimbus (gairah rahasianya) dan keluhan samar tentang cuaca, kini dibanjiri oleh teman-temannya yang memposting tur virtual selokan lokal mereka, lengkap dengan filter berkilauan dan musik latar yang dramatis. Pacarnya, Penelope—seorang wanita yang sebelumnya menganggap puncak petualangan adalah mencoba rasa es krim baru—kini merencanakan liburan romantis mereka berikutnya ke Great Sewer of Paris, bersikeras bahwa itu "lebih otentik daripada Menara Eiffel".
+
+Di kantor, situasinya tidak lebih baik. Memo internal baru mengumumkan pembentukan "Komite Sinergi Drainase Korporat" yang bertujuan untuk "memanfaatkan momentum tren got demi peningkatan citra perusahaan". Rapat mingguan kini mencakup agenda wajib "Brainstorming Konten Viral Berbasis Selokan". Reginald mencoba mengusulkan analisis pola hujan historis sebagai konten, tapi idenya ditolak mentah-mentah karena "kurang memiliki oomph drainase".
+
+Dunia melahirkan pahlawan-pahlawan baru yang aneh. Ada "Drainfluencer" bernama Cynthia de la Gutter (nama aslinya mungkin Siti dari Cikampek, tapi siapa yang peduli?), seorang mantan bintang sinetron gagal yang kini memiliki jutaan pengikut berkat vlognya yang mendokumentasikan "petualangan glamor"-nya menyusuri sistem pembuangan air di berbagai kota metropolitan. Ada pula Profesor Alistair Grime, seorang pria dengan janggut lebat dan kacamata tebal yang muncul di setiap saluran TV, mengoceh tentang "metafisika aliran air" dan "psikoanalisis lubang got", meskipun tidak ada yang bisa memastikan apakah dia benar-benar seorang profesor atau hanya seorang pria yang sangat pandai berbicara sambil menunjuk-nunjuk grafik pipa yang rumit.
+
+Pemerintah, seperti biasa, bereaksi dengan membentuk birokrasi baru yang membingungkan: Badan Koordinasi Tata Kelola Estetika Saluran Terpadu (BAKORTAKESTU), yang tugas utamanya tampaknya adalah mengadakan seminar mahal tentang "Standarisasi Keindahan Korosi pada Tutup Besi Cor" dan menerbitkan pamflet setebal buku telepon tentang cara memotret genangan air agar terlihat "artistik namun informatif".
+
+## Misteri di Balik Aliran
+
+Reginald merasa seperti satu-satunya orang waras di planet yang terobsesi dengan pipa ledeng. Dia mencoba bernalar dengan orang-orang, menunjukkan bahwa saluran got, meskipun penting untuk sanitasi, pada dasarnya adalah tempat kotor yang bau. Tanggapannya selalu sama: tatapan kasihan, seolah-olah dia baru saja mengaku tidak percaya pada gravitasi atau keberadaan hari Rabu.
+
+"Oh, Reginald," kata Brenda dari Akunting suatu hari, sambil menyeruput "Got-tini" (minuman baru yang trendi, berwarna coklat keruh dan beraroma tanah basah), "Kau terlalu terpaku pada hal-hal permukaan. Kau harus melihat jiwa dari saluran itu. Kedalamannya. Ketahanannya. Metaforanya untuk perjalanan hidup!"
+
+Dipicu oleh keputusasaan dan dosis kafein yang tidak sehat, Reginald memutuskan untuk melakukan penyelidikan sendiri. Teori konspirasi bermunculan di sudut-sudut internet yang lebih gelap: got adalah portal antar-dimensi; ini adalah eksperimen pengendalian pikiran oleh produsen sabun cuci; alien berkomunikasi melalui pola lumut di dinding selokan. Reginald, dalam upaya mencari 'bukti', suatu malam menyelinap ke sistem drainase bawah tanah di bawah kantornya, berbekal senter, kamera ponsel, dan keyakinan yang goyah. Petualangannya berakhir dengan dia terpeleset lumpur misterius, kehilangan sepatunya, dan dikejar oleh sesuatu yang dia yakini sebagai tikus seukuran anjing kecil (atau mungkin hanya seekor kucing yang sangat tidak senang). Dia muncul kembali ke permukaan dengan bau yang tak terlukiskan dan tanpa jawaban apa pun.
+
+Kebenaran, ketika akhirnya terungkap, jauh lebih banal dan, oleh karena itu, jauh lebih absurd. Seorang jurnalis investigasi yang gigih (dan mungkin sedikit bosan) dari "The Daily Triviality" berhasil melacak sumber anomali ini. Bukan alien, bukan konspirasi, bukan pula kebangkitan kesadaran kolektif tentang pentingnya infrastruktur. Itu adalah bug.
+
+Sebuah bug algoritma yang sangat spesifik dan keras kepala di "GloboFeed", platform media sosial paling dominan di planet ini. Seorang programmer magang bernama Kevin, saat mencoba mengoptimalkan algoritma rekomendasi untuk konten "lokal dan relevan" pada pukul 3 pagi setelah menenggak enam kaleng minuman energi rasa durian-mint, secara tidak sengaja membuat sistem memprioritaskan kata kunci apa pun yang berhubungan dengan "aliran", "lubang", "bawah tanah", dan "infrastruktur sipil". Karena memperbaiki bug ini akan memerlukan reboot total sistem yang berisiko menghapus triliunan foto kucing dan resep masakan gagal, manajemen GloboFeed memutuskan untuk mengambil jalan yang lebih mudah: mereka mendeklarasikannya sebagai "fitur tak terduga yang mendorong keterlibatan organik seputar apresiasi lingkungan binaan". Mereka bahkan meluncurkan filter AR baru bernama "Glow Got".
+
+## Epilog yang Terus Mengalir
+
+Dunia, setelah mengetahui kebenaran, hanya mengangkat bahu kolektif. Tren sudah terlanjur mengakar. Universitas sekarang menawarkan gelar Master di bidang "Studi Drainase Kritis". Museum membuka pameran permanen "Seni Selokan Sepanjang Masa". Industri fashion meluncurkan lini pakaian "Chic de Caniveau". Saluran got telah menjadi bagian tak terpisahkan dari lanskap budaya, selamanya trending.
+
+Reginald Puddlewick akhirnya menyerah. Dia mencoba membuat vlognya sendiri, "Petualangan Reginald di Dunia Perpipaan", yang menampilkan ulasan mendalam tentang keran bocor di dapurnya. Vlog itu hanya mendapat tiga penonton (ibunya, Penelope, dan kemungkinan besar agen FBI yang memantaunya karena aktivitas internetnya yang aneh). Merasa kalah, ia menjual semua miliknya dan pindah ke sebuah kabin terpencil di pegunungan, jauh dari jangkauan sinyal GloboFeed, berharap menemukan kedamaian dan kewarasan.
+
+Ironisnya, ketika dia tiba, dia menemukan penduduk desa setempat berkumpul dengan penuh semangat di sekitar parit irigasi kecil, memperdebatkan dengan sengit nuansa pola aliran air di sekitar batu tertentu. Rupanya, tren itu telah menyebar bahkan tanpa teknologi, mungkin melalui osmosis budaya atau hanya karena alam semesta memang memiliki selera humor yang sangat, sangat aneh. Reginald hanya bisa menghela nafas, duduk di tepi parit, dan mulai bertanya-tanya apakah ada sudut pandang yang menarik dari lumut yang tumbuh di sana. Mungkin bisa jadi konten.
+
+---
+
+**Illustration:** "A man in slightly disheveled office attire (Reginald Puddlewick) looking utterly bewildered, standing waist-deep in a surprisingly clean-looking sewer tunnel, holding a flickering flashlight. Around him, instead of rats, are floating, glowing social media icons (likes, hearts, hashtags like #GotLyfe). In the background, a glamorous influencer in an evening gown is posing for a selfie next to a large pipe, oblivious to Reginald's plight."

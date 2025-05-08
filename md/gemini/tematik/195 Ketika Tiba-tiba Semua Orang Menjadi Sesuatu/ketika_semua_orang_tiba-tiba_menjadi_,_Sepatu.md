@@ -1,0 +1,83 @@
+# Revolusi Sol Tunggal
+
+## Pagi yang Berbeda di Kanan dan Kiri
+
+Barnaby Grumblesole terbangun bukan karena alarm paginya yang setia – sebuah jam weker peninggalan kakek buyutnya yang suaranya mirip kaleng biskuit dilempar ke sumur – melainkan karena keheningan yang menusuk. Biasanya, jam enam pagi di kompleks apartemennya, "Harmoni Semrawut", adalah simfoni kebisingan domestik: suara blender Ny. Periwinkle yang sedang membuat jus seledri neraka, dentuman musik disko dari unit mahasiswa di lantai atas, dan tentu saja, pertengkaran abadi antara Tuan Henderson dengan kucingnya mengenai siapa yang berhak atas sosis terakhir di kulkas.
+
+Pagi ini, hanya sunyi. Terlalu sunyi. Bahkan burung-burung tampaknya sedang mogok berkicau, mungkin karena kontrak serikat pekerja mereka belum diperbarui. Barnaby, seorang pria yang jadwal hariannya lebih kaku daripada tulang punggung patung perunggu dan gairah hidupnya tercurah pada filateli (seni mengumpulkan benda-benda kecil berperekat yang secara teknis legal untuk dikirim melalui pos), merasakan ada yang tidak beres. Sesuatu yang sangat tidak beres, melebihi fakta bahwa persediaan teh Earl Grey-nya menipis secara mengkhawatirkan.
+
+Dengan gerakan enggan yang biasa dilakukan oleh orang-orang yang lebih memilih dunia dua dimensi perangko daripada realitas tiga dimensi yang merepotkan, Barnaby menyeret dirinya ke jendela. Pemandangan di luar membuat alisnya terangkat begitu tinggi hingga hampir menyatu dengan garis rambutnya yang mulai mundur. Jalanan kosong. Mobil-mobil terparkir seperti biasa, tetapi tidak ada tanda-tanda kehidupan manusia. Yang ada hanyalah... sepatu.
+
+Bukan sekadar sepatu yang berserakan, seolah-olah terjadi obral besar-besaran di toko alas kaki yang berakhir ricuh. Tidak. Sepatu-sepatu itu tertata rapi di tempat-tempat di mana seharusnya ada orang. Di depan pintu apartemen Ny. Periwinkle, tergeletak sepasang sepatu taman karet berwarna merah muda cerah dengan motif bunga aster yang agak pudar. Di halte bus, berjajar rapi beberapa pasang sepatu kerja kulit, sepatu kets lari, dan sepasang stiletto merah menyala yang tampak sangat tidak nyaman bahkan dalam bentuk statisnya. Di dekat tempat sampah umum, seonggok sepatu bot kerja usang dengan sol tebal teronggok, persis di tempat Pak Jono, petugas kebersihan kompleks, biasa merokok sambil menggerutu tentang filosofi eksistensial tempat sampah.
+
+Barnaby mengucek matanya. Mungkin semalam ia salah minum, bukannya teh kamomil malah cairan pembersih perangko? Ia membuka pintu apartemennya dengan hati-hati. Di lorong, pemandangan serupa tersaji. Sepatu bot kulit Tuan Henderson tergeletak di depan pintunya, tepat di sebelah sepasang sandal rumah mungil berbulu yang jelas milik kucingnya, Mephistopheles. Anehnya, tidak ada sosis di dekatnya.
+
+"Ini... tidak masuk akal," gumam Barnaby pada filodendron kesayangannya, Ferdinand. Ferdinand, seperti biasa, tidak menjawab, hanya memamerkan daun hijaunya yang mengkilap dengan angkuh.
+
+Barnaby berjalan keluar gedung, langkahnya ragu-ragu. Dunia telah berubah menjadi etalase toko sepatu raksasa yang dikelola oleh dewa humor yang sangat, sangat aneh. Sebuah mobil polisi melaju pelan di tikungan, sirinenya mati. Di dalamnya, Barnaby bisa melihat sepasang sepatu bot polisi kulit hitam mengkilap di kursi pengemudi dan sepasang sepatu pantofel standar birokrasi di kursi penumpang. Mobil itu melaju lurus, menabrak tiang lampu dengan bunyi gedebuk yang menyedihkan, lalu berhenti. Tidak ada yang keluar.
+
+Saat itulah Barnaby mengingat sesuatu. Semalam, saat ia sedang sibuk mengagumi perangko langka bergambar wombat sedang bermain ukulele, televisi di latar belakang terus-menerus menayangkan iklan yang sangat mengganggu. Iklan sepatu kets futuristik bernama "Soul-Sync 3000", yang diklaim menggunakan teknologi bio-resonansi kuantum untuk "menyelaraskan jiwa pemakainya dengan irama kosmos" atau omong kosong pemasaran lainnya. Barnaby ingat menggerutu bahwa teknologi macam itu lebih mungkin menyelaraskan dompet pemakainya dengan kekosongan. Mungkinkah? Tidak, itu terlalu konyol. Pasti ada penjelasan logis. Mungkin gas halusinogen massal? Atau invasi alien dengan selera humor yang buruk?
+
+## Departemen Darurat Perkulitan
+
+Dalam beberapa jam, kepanikan yang hening mulai mencair menjadi kekacauan yang terorganisir seadanya. Pemerintah, atau apa pun yang tersisa darinya (yang sekarang sebagian besar terdiri dari sepatu bot militer, sepatu pantofel kulit mahal, dan beberapa sandal jepit karet yang entah bagaimana berhasil menyelinap ke dalam lingkaran kekuasaan), mengumumkan pembentukan Kementerian Urusan Alas Kaki Darurat (KUAD). Pengumuman itu disampaikan melalui siaran radio darurat oleh satu-satunya penyiar yang tersisa, seorang wanita bernama Agnes Pumble, yang selamat karena kebetulan sedang bertelanjang kaki saat melakukan yoga matahari terbit di atap studionya.
+
+KUAD segera mengeluarkan serangkaian peraturan yang membingungkan dan seringkali kontradiktif. Peraturan pertama melarang keras memindahkan, membersihkan, atau mencoba memakai "Entitas Alas Kaki Non-Esensial" (istilah resmi untuk orang-orang yang berubah menjadi sepatu). Peraturan kedua mewajibkan semua warga yang tersisa (yang jumlahnya sangat sedikit dan sebagian besar terdiri dari orang-orang yang alergi sepatu, penganut paham bertelanjang kaki, atau kebetulan sedang mandi saat transformasi terjadi) untuk melaporkan lokasi dan jenis sepatu yang mereka kenali. Formulir pelaporan, tentu saja, setebal kamus ukuran saku dan membutuhkan tiga jenis tinta berbeda untuk diisi.
+
+Di tengah kebingungan ini, muncullah Dr. Althea Quirksock, seorang wanita dengan rambut secerah sinyal lalu lintas macet dan kacamata setebal dasar botol soda. Dr. Quirksock, yang mengklaim sebagai ahli bio-metafisika terkemuka (bidang studi yang kemungkinan besar ia ciptakan lima menit sebelumnya), menjadi juru bicara ilmiah tidak resmi untuk krisis ini. Teorinya berkisar dari paparan radiasi dari supernova yang jauh, konspirasi global oleh produsen semir sepatu untuk meningkatkan penjualan, hingga kemungkinan bahwa bebek di taman kota sebenarnya adalah entitas antar dimensi yang bosan.
+
+"Data awal menunjukkan adanya lonjakan energi tachyonik residu yang berkorelasi dengan kepadatan populasi alas kaki," jelas Dr. Quirksock dalam konferensi pers yang dihadiri oleh Barnaby (yang datang karena penasaran dan sedikit bosan mengelap perangkonya), Agnes Pumble, dan beberapa wartawan yang selamat (yang semuanya tampak sangat tidak nyaman karena harus bekerja tanpa sepatu). "Ini bisa berarti kita sedang berhadapan dengan fenomena inversi partikel sub-atomik yang dipicu oleh... yah, bisa apa saja. Mungkin terlalu banyak orang menonton acara realitas?"
+
+Barnaby mendengus skeptis. Ia lebih curiga pada iklan Soul-Sync 3000 itu. Ia mencoba menyampaikannya pada Dr. Quirksock setelah konferensi, tetapi wanita itu terlalu sibuk menjelaskan teorinya tentang bagaimana pola jahitan pada sepatu bot koboi bisa menjadi kunci untuk membalikkan proses tersebut.
+
+Upaya komunikasi dengan para "sepatu" menjadi prioritas utama KUAD, meskipun hasilnya nihil. Tim ilmuwan mencoba berbagai metode: gelombang suara, getaran frekuensi rendah, bahkan mencoba menempelkan elektroda pada sol karet. Satu-satunya respons yang didapat adalah keheningan atau, dalam kasus sepasang sepatu kets remaja yang ditinggalkan di dekat bioskop, getaran samar yang oleh seorang teknisi diterjemahkan sebagai "OMG, LOL, BRB". Teknisi itu kemudian diskors karena dianggap tidak profesional.
+
+Barnaby sendiri mulai mengembangkan rutinitas aneh. Setiap pagi, ia akan menyapa sepatu taman Ny. Periwinkle, menyiram tanaman di dekatnya (karena ia merasa Ny. Periwinkle pasti ingin begitu), dan sesekali membersihkan debu dari permukaannya. Ia bahkan mulai berbicara pada sepatu-sepatu itu, menceritakan tentang perangko barunya atau mengeluh tentang birokrasi KUAD. Ia tahu ini gila, tapi di dunia yang tiba-tiba dipenuhi alas kaki bisu, sedikit kegilaan terasa hampir normal. Kadang-kadang, ia merasa seperti sepatu Ny. Periwinkle sedikit bergeser saat ia berbicara, atau mungkin itu hanya angin sepoi-sepoi. Atau mungkin ia benar-benar mulai gila.
+
+## Sindikat Tali Lepas
+
+Tak butuh waktu lama bagi sisi gelap kemanusiaan (atau apa pun yang tersisa darinya) untuk muncul. Pasar gelap mulai berkembang di lorong-lorong belakang kota. Bukan untuk barang-barang biasa seperti narkoba atau senjata, tetapi untuk barang-barang yang jauh lebih aneh: semir sepatu langka, tali sepatu sutra impor, dan yang paling mengerikan, "koleksi pribadi" – sepatu-sepatu yang dikumpulkan oleh individu-individu tak bermoral yang melihat tragedi ini sebagai peluang untuk mendapatkan pajangan unik.
+
+Muncul juga kelompok-kelompok aktivis dengan tujuan yang saling bertentangan. Ada "Pembebas Sol" yang percaya bahwa sepatu-sepatu itu harus "dibebaskan" dari lokasi mereka saat ini dan dikembalikan ke "habitat alami" mereka (yang definisinya masih diperdebatkan, apakah itu toko sepatu atau lemari?). Ada pula "Aliansi Pemoles Kembali" yang mencoba berbagai ritual aneh, mulai dari menyanyikan lagu-lagu pop tahun 90-an hingga memandikan sepatu dengan air mineral bersoda, dengan harapan mengembalikan mereka ke bentuk manusia.
+
+Barnaby secara tidak sengaja terlibat ketika ia mencoba mencari semir khusus untuk sepatu taman Ny. Periwinkle yang mulai terlihat kusam. Ia berakhir di sebuah gudang remang-remang di mana seorang pria bernama Slick Sammy (yang selamat karena ia selalu memakai sandal jepit terbuat dari ban bekas) menawarinya "koleksi langka edisi terbatas" – sepasang sepatu pantofel yang diklaim dulunya milik seorang akuntan terkenal. Barnaby menolak dengan sopan, merasa mual.
+
+Di sisi lain, Dr. Quirksock terus mengeluarkan teori-teori yang semakin liar. Teorinya tentang bebek antar dimensi berkembang menjadi hipotesis bahwa kucing sebenarnya adalah agen rahasia yang dikirim oleh peradaban sepatu untuk memantau manusia. "Perhatikan cara mereka selalu menggosokkan diri ke kaki kita!" serunya dalam wawancara radio dengan Agnes Pumble. "Itu bukan tanda kasih sayang, itu pemindaian bio-metrik!"
+
+Barnaby, yang semakin yakin bahwa iklan Soul-Sync adalah kuncinya, mencoba melakukan riset sendiri. Ia menemukan forum online usang tempat beberapa orang mengeluhkan efek samping aneh setelah memakai sepatu Soul-Sync 3000 – seperti merasakan dorongan tak terkendali untuk berbaris rapi di rak atau keinginan mendadak untuk dipoles. Namun, sebagian besar postingan itu tenggelam dalam lautan teori konspirasi tentang pemerintah reptilian dan bumi datar.
+
+Suatu malam, saat sedang membersihkan sepatu Ny. Periwinkle di bawah cahaya bulan yang pucat, Barnaby bersumpah mendengar suara gesekan lembut dari arah sepatu itu, hampir seperti desahan. "Ny. Periwinkle?" bisiknya ragu. Tidak ada jawaban, tentu saja. Hanya keheningan malam dan aroma samar pupuk kompos dari taman terdekat. Mungkin Dr. Quirksock benar tentang kegilaan kolektif.
+
+## Kebenaran yang Menggelitik Tumit
+
+Terobosan, atau setidaknya sesuatu yang menyerupainya, datang dari sumber yang tak terduga. Agnes Pumble, saat sedang membereskan arsip lama di stasiun radio, menemukan sebuah rekaman wawancara promosi dengan CEO perusahaan pembuat Soul-Sync 3000, seorang pria flamboyan bernama Maximilian Von Sole. Dalam wawancara itu, yang dilakukan beberapa minggu sebelum "Peristiwa Alas Kaki Massal" (PAM), Von Sole dengan antusias menjelaskan teknologi "revolusioner" di balik sepatunya.
+
+"Ini bukan sekadar sepatu, Agnes sayang!" kata suara Von Sole yang bersemangat dari rekaman itu. "Ini adalah pengalaman sinkronisasi jiwa! Kami menggunakan gelombang theta termodifikasi yang dipancarkan dari chip kuantum di sol sepatu untuk... yah, katakanlah, 'mengintegrasikan' esensi pemakainya dengan kenyamanan alas kaki mereka. Tujuannya adalah untuk menciptakan harmoni total antara tubuh, jiwa, dan sepatu!"
+
+Agnes memutar ulang bagian itu. "Mengintegrasikan esensi pemakainya?"
+
+Di tempat lain, Barnaby akhirnya berhasil menemukan kantor pusat Soul-Sync Inc. yang terbengkalai. Di dalamnya, ia menemukan laboratorium yang berantakan, catatan penelitian yang ditulis dengan jargon teknis yang tidak dapat dipahami, dan sebuah prototipe Soul-Sync 3000 yang tergeletak di lantai. Di dekatnya, ada catatan tulisan tangan yang tergesa-gesa: "Eksperimen #734: Sinkronisasi jiwa skala penuh. Hasil: Sukses? Atau terlalu sukses? Semua subjek tes... menjadi sepatu. Perlu menonaktifkan pemancar global SEBELUM peluncuran produk. Di mana remote universal sialan itu?"
+
+Ternyata, iklan yang dilihat Barnaby bukanlah iklan biasa. Itu adalah sinyal aktivasi global yang tidak sengaja terpicu, kemungkinan besar oleh seseorang yang mencoba mengganti saluran TV dengan remote universal yang sama yang dicari oleh ilmuwan panik itu. Teknologi Soul-Sync, yang dirancang untuk menciptakan "kenyamanan tertinggi", secara harfiah telah menyatukan jiwa orang-orang dengan sepatu mereka.
+
+Dan Dr. Althea Quirksock? Saat Barnaby kembali dari penemuannya, ia menemukan Dr. Quirksock sedang berdiri kaku di tengah lobi KUAD, kacamata tebalnya sedikit miring. Ketika seorang petugas kebersihan (salah satu dari sedikit yang selamat, seorang biarawan Shaolin yang sedang bermeditasi tanpa alas kaki) secara tidak sengaja menyenggolnya, Dr. Quirksock jatuh dengan bunyi klontang logam. Ternyata, ia bukanlah seorang ilmuwan sama sekali, melainkan sebuah robot humanoid yang sangat canggih, mungkin prototipe awal dari teknologi Soul-Sync, yang programnya rusak akibat gelombang aktivasi global dan mulai mengarang teori-teori aneh.
+
+## Langkah Selanjutnya (Atau Tidak)
+
+Penemuan tentang Soul-Sync dan remote universal yang hilang menyebar seperti api di sepatu yang mudah terbakar. Perburuan nasional (atau apa pun yang tersisa darinya) untuk remote universal dimulai. Orang-orang menggeledah laci, sofa, dan tumpukan majalah lama dengan semangat baru. KUAD bahkan membentuk satuan tugas khusus bernama "Operasi Klik Kembali".
+
+Beberapa minggu kemudian, remote itu ditemukan. Bukan oleh tim khusus, bukan oleh Barnaby, tetapi oleh seekor anjing golden retriever bernama Doug, yang menemukannya terkubur di bawah tumpukan kaus kaki kotor di taman belakang rumah tuannya (yang kini sepasang sepatu lari). Doug, dengan gembira, membawa remote itu ke Agnes Pumble, yang kebetulan sedang berjalan-jalan di taman sambil merenungkan ironi kosmik dari semuanya.
+
+Dengan tangan gemetar, di bawah tatapan penuh harap dari Barnaby dan beberapa penyintas lainnya, Agnes mengarahkan remote itu ke langit dan menekan tombol besar berwarna merah bertuliskan "UNDO" (yang anehnya ada di remote universal).
+
+Tidak terjadi apa-apa.
+
+Setelah beberapa kali mencoba, menekan semua tombol lain (yang secara tidak sengaja mematikan lampu jalan di separuh kota dan memesan 50 pizza ke alamat acak), mereka menyerah. Remote itu, tampaknya, hanya remote TV biasa yang kebetulan memiliki tombol "UNDO" yang tidak berfungsi. Atau mungkin teknologi Soul-Sync terlalu canggih untuk dibatalkan begitu saja. Atau mungkin alam semesta memang punya selera humor yang kejam.
+
+Dunia tidak kembali normal. Orang-orang tetap menjadi sepatu. Barnaby Grumblesole akhirnya menerima nasib barunya. Ia mengubah apartemennya menjadi semacam museum/tempat perlindungan bagi "Entitas Alas Kaki" lokal, merawat mereka dengan semir terbaik dan menceritakan kisah-kisah tentang perangko langka. Ia bahkan mulai percaya bahwa ia bisa memahami "bahasa" gesekan sol dan derit kulit.
+
+Kehidupan berjalan terus, dengan cara yang aneh dan canggung. Ekonomi baru berbasis barter semir sepatu dan jasa pembersihan tali sepatu muncul. Anak-anak yang tersisa belajar bermain lompat tali menggunakan tali sepatu raksasa. Dan di malam hari, jika angin bertiup dengan benar, kadang-kadang terdengar suara samar dari jalanan – bukan lagi obrolan manusia, tetapi simfoni gesekan kulit, derit karet, dan ketukan sol sepatu di trotoar yang sunyi. Revolusi Sol Tunggal telah tiba, dan tampaknya, ia datang untuk menetap.
+
+---
+
+**Illustration:** "A slightly bewildered man, Barnaby Grumblesole, wearing an old cardigan and meticulously polishing a pair of pink garden clogs (formerly his neighbor) with a tiny brush, inside a cluttered apartment filled with postage stamp albums and various pairs of shoes neatly arranged on shelves as if they were sentient beings. Outside the window, a street scene shows only shoes where people should be: loafers waiting at a bus stop, work boots near a garbage can, police boots inside a crashed police car. The overall mood is absurdly mundane yet bizarre. Style: Douglas Adams book cover illustration, humorous, slightly surreal."

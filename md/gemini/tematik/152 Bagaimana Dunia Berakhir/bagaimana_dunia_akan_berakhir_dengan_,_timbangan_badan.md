@@ -1,0 +1,55 @@
+# Kiamat Skala Rumah Tangga
+
+## Ketika Berat Badan Menjadi Masalah Kosmik
+
+Barnabas "Barney" Pratama adalah tipe pria yang hidupnya diatur oleh prinsip keteraturan absolut, sebuah prinsip yang ia terapkan dengan ketekunan seorang pustakawan yang mengurutkan buku berdasarkan warna sampul dan aroma debu. Bekerja di bagian pengarsipan Kantor Kelurahan Mekar Asri, dunianya adalah dunia map coklat, stempel tanggal, dan kepuasan samar saat menemukan formulir KK yang hilang sejak tahun 1998. Jadi, ketika ia memutuskan untuk membeli sesuatu se-impulsif timbangan badan digital canggih, itu adalah peristiwa yang setara dengan letusan gunung berapi super di dalam rutinitasnya yang tenang.
+
+Timbangan itu, "Pinnacle Precision 9000", bukanlah timbangan biasa. Brosurnya yang mengkilap (dan sedikit lengket karena tumpahan es teh manis Barney) mengklaim bahwa alat ini tidak hanya mengukur massa tubuh dalam kilogram, pon, atau bahkan batu (untuk pasar Inggris yang eksentrik), tetapi juga "Massa Jiwa" dalam satuan "Psike-Gram". Barney, yang konsep jiwanya terbatas pada rasa bersalah samar saat makan gorengan ketiga, sama sekali tidak tertarik pada fitur ini. Yang menarik perhatiannya adalah diskon 70% dan bonus voucher pijat refleksi "Spesial Tumit Pecah-Pecah". Sebuah penawaran yang, menurut logika ekonomis Barney, terlalu bagus untuk ditolak, bahkan jika itu berarti rumahnya kini memiliki perangkat yang berpotensi menghakimi kondisi spiritualnya setiap pagi.
+
+## Pembacaan yang Meresahkan dan Pertanda Aneh
+
+Masalah dimulai beberapa hari kemudian. Pinnacle Precision 9000 mulai menunjukkan perilaku yang lebih aneh dari tetangga sebelah Barney yang hobi mengumpulkan tutup botol bekas dan berbicara pada kaktusnya. Suatu pagi, timbangan itu menyatakan berat Barney adalah 4,7 kilogram, setara dengan seekor kucing yang agak gemuk atau bayi yang sangat besar. Keesokan harinya, angkanya melonjak menjadi 1.2 ton, berat yang biasanya diasosiasikan dengan badak dewasa yang sedang kesal. Yang lebih membingungkan, layar LCD-nya terkadang menampilkan simbol-simbol aneh—seperti spiral ungu berdenyut atau apa yang tampak seperti bebek karet memakai topi bowler—dan angka-angka negatif yang membuat Barney bertanya-tanya apakah ia secara tidak sengaja kehilangan massa saat tidur.
+
+"Produk gagal," gumam Barney sambil menepuk-nepuk timbangan itu, berharap tindakan tersebut bisa menyadarkannya, seperti yang biasa ia lakukan pada mesin fotokopi kelurahan yang sering ngambek. Ia memutuskan untuk mengabaikannya. Toh, ia membeli timbangan itu untuk diskonnya, bukan untuk akurasinya. Mungkin fitur "Massa Jiwa" itu mengalami kebocoran dan mengontaminasi pengukuran berat badannya.
+
+Namun, keanehan tidak terbatas pada kamar mandi Barney. Di seluruh Kelurahan Mekar Asri, lalu merembet ke kota, negara, dan akhirnya—seperti gosip buruk atau tren TikTok terbaru—ke seluruh planet, hal-hal ganjil mulai terjadi. Gravitasi, konstanta fisika yang biasanya bisa diandalkan seperti pajak atau kekecewaan pada hari Senin, mulai bertingkah. Orang-orang melaporkan sensasi melayang ringan saat turun dari tempat tidur. Seekor sapi di Klaten, Jawa Tengah, dilaporkan melayang setinggi atap kandang setelah secara tidak sengaja menginjak Pinnacle Precision 9000 milik petaninya (yang juga tergoda diskon dan bonus pijat refleksi). Bangunan-bangunan condong pada sudut yang membingungkan, menentang hukum fisika dan kesabaran para insinyur sipil.
+
+Berita global dipenuhi spekulasi liar. Ada yang menyalahkan badai matahari, ada yang menunjuk jari pada konspirasi pemerintah yang melibatkan magnet raksasa di bawah tanah, dan sebuah tabloid terkemuka bahkan mengklaim ini adalah ulah alien vegetarian dari sistem bintang Proxima Centauri yang marah karena manusia terlalu banyak makan daging. Kebenaran, seperti biasa, jauh lebih absurd dan melibatkan peralatan rumah tangga diskonan.
+
+## Sang Ilmuwan Eksentrik dan Folder Spam Birokrasi
+
+Di tengah kekacauan yang semakin meningkat, muncullah Dr. Aurora Laksmi. Dr. Laksmi adalah tipe ilmuwan yang fotonya di jurnal ilmiah lebih mirip foto mugshot setelah malam yang panjang di laboratorium, lengkap dengan rambut acak-acakan dan noda kopi di jas labnya. Ia baru-baru ini "dipersilakan untuk mengejar peluang karir di tempat lain" oleh Institut Sains Nasional setelah mempresentasikan teorinya tentang "Hubungan Kausal Antara Kaus Kaki yang Hilang di Mesin Cuci dan Fluktuasi Medan Higgs Boson".
+
+Namun, Dr. Laksmi memiliki otak yang bekerja secepat prosesor kuantum yang diberi kafein dosis tinggi. Ia memperhatikan korelasi aneh antara laporan anomali gravitasi dan lonjakan penjualan Pinnacle Precision 9000. Dengan semangat seorang detektif yang diberi kasus paling menarik dalam hidupnya (atau setidaknya, lebih menarik daripada meneliti jamur di roti tawar basi), ia mulai mengumpulkan data. Teorinya: timbangan itu bukan sekadar timbangan. Itu adalah sesuatu yang lain. Sesuatu yang... signifikan.
+
+Ia mencoba menghubungi pihak berwenang, mengirimkan email mendesak berisi grafik, persamaan diferensial, dan meme kucing untuk menekankan kegentingan situasi. Sayangnya, email tersebut, karena mengandung kata kunci seperti "anomali kuantum", "perangkat alien", dan "diskon pijat refleksi", secara otomatis dialihkan oleh sistem filter super canggih pemerintah ke folder bernama "URGENT_SPAM_TEORI_ANEH_DAN_UNDANGAN_KHITANAN_PUTRA_BAPAK_DIRJEN.zip". Pesannya hilang dalam labirin birokrasi digital.
+
+## Kalibrasi Ulang Realitas Fisika (Terima Kasih Telah Berbelanja!)
+
+Sementara Dr. Laksmi frustrasi dengan sistem email pemerintah, Barney sedang menghadapi dilema domestik. Tetangganya, Ibu Wati, memintanya menimbang Mochi, kucing persia obesitas kesayangannya yang kini lebih mirip bantal sofa berbulu daripada seekor predator lincah. Ibu Wati khawatir Mochi tidak bisa lagi melewati pintu kucing custom-made miliknya.
+
+Dengan enggan, Barney mengangkat Mochi (yang mendengkur sekeras mesin pemotong rumput) dan meletakkannya di atas Pinnacle Precision 9000. Dalam prosesnya, sikunya secara tidak sengaja menekan kombinasi tombol—pojok kiri atas, tengah bawah, lalu tombol satuan tiga kali berturut-turut. Timbangan itu berkedip liar, layarnya menyala seterang lampu stadion, dan menampilkan pesan dalam font yang anehnya ramah:
+
+**"KALIBRASI ULANG REALITAS FISIK TELAH DIMULAI. PROSES INI AKAN MENGOPTIMALKAN KONSTANTA GRAVITASI LOKAL UNTUK LINGKUNGAN PERTUMBUHAN JAMUR LENDIR ZORBLAXIAN YANG IDEAL. MOHON MENUNGGU. TERIMA KASIH TELAH MENGGUNAKAN PRODUK PINNACLE! PS: JANGAN LUPA KLAIM VOUCHER PIJAT REFLEKSI ANDA."**
+
+Barney membeku. Jadi, timbangan itu bukan produk gagal. Itu adalah alat terraforming alien yang menyamar, dijual dengan harga miring oleh peradaban pedagang antar-galaksi yang dikenal dalam lingkaran kosmik sebagai "Spesialis Obral Cuci Gudang Galaksi Sigma-7". Mereka ingin mengubah konstanta fisika Bumi agar lebih kondusif untuk budidaya jamur lendir bercahaya, makanan lezat yang sangat populer di pesta pernikahan Zorblaxian. Fitur "Massa Jiwa" hanyalah taktik pemasaran murahan yang dirancang oleh departemen marketing alien magang.
+
+## Upaya Penyelamatan dengan Modem Dial-Up dan Donat Durian
+
+Kabar buruknya, proses kalibrasi ulang ini, jika dibiarkan, akan membuat gravitasi Bumi menyerupai gravitasi bulan dalam waktu 24 jam, menyebabkan kekacauan massal, kehancuran infrastruktur, dan membuat permainan basket menjadi sangat aneh. Kabar baiknya, Dr. Aurora Laksmi akhirnya berhasil menembus firewall birokrasi. Bukan dengan argumen ilmiah yang brilian, tetapi dengan menyogok petugas IT bernama Agus dengan sekotak donat langka rasa durian montong, kelemahan Agus yang paling dirahasiakan.
+
+Dengan akses ke jaringan komunikasi darurat (yang ironisnya masih menggunakan teknologi modem dial-up era 90-an), Dr. Laksmi menghubungi Barney, satu-satunya orang yang ia tahu memiliki salah satu perangkat alien ini dan tampaknya cukup ceroboh untuk memicunya. Bersama-sama, melalui sambungan telepon yang berisik dan lambat, mereka mencoba meretas sistem pusat Pinnacle Precision 9000. Proses peretasan ini melibatkan penggunaan algoritma kompleks yang didapat Dr. Laksmi dari mimpi setelah makan terlalu banyak pecel lele malam sebelumnya, dan menjawab serangkaian pertanyaan keamanan yang semakin absurd yang tampaknya dirancang oleh filsuf eksistensialis yang sedang mabuk. ("Jika sebuah pohon tumbang di hutan dan tidak ada yang mendengarnya, apakah timbangan Pinnacle Precision 9000 akan mencatat penurunan massa jiwa hutan tersebut?")
+
+## Akhir Dunia yang Lebih Ringan (Secara Harfiah)
+
+Dengan detik-detik terakhir sebelum kalibrasi selesai, diiringi suara modem dial-up yang melengking seperti kucing terjepit pintu, mereka berhasil! Mereka menghentikan prosesnya. Namun, tidak sepenuhnya. Seperti menghentikan microwave di tengah jalan, prosesnya berhenti, tetapi tidak kembali ke pengaturan awal. Konstanta gravitasi Bumi terkunci pada nilai baru: sekitar 7% lebih rendah dari sebelumnya.
+
+Dunia tidak berakhir dengan ledakan api atau invasi jamur lendir. Sebaliknya, dunia berakhir... dengan cara yang sangat, sangat aneh. Semua orang dan segala sesuatu menjadi sedikit lebih ringan. Lompatan terasa lebih melambung. Melempar bola kertas ke tempat sampah kantor kini membutuhkan perhitungan ulang yang cermat. Industri diet global mengalami keruntuhan finansial seketika karena semua orang tiba-tiba merasa beberapa kilogram lebih ringan tanpa usaha apa pun. Itu adalah akhir dunia yang paling antiklimaks, paling membingungkan, dan paling tidak memuaskan dalam sejarah kosmik.
+
+Barney kembali ke pekerjaannya di kelurahan, kini disibukkan dengan tugas baru: mendesain formulir "Permohonan Penyesuaian Data Gravitasi Akibat Interferensi Peralatan Rumah Tangga Alien" berwarna kuning pucat. Dr. Aurora Laksmi menulis buku berjudul "Timbangan, Kaus Kaki Hilang, dan Rahasia Alam Semesta (Plus Resep Pecel Lele Favorit Saya)", yang secara mengejutkan menjadi bestseller internasional dan diadaptasi menjadi pertunjukan tari kontemporer di Swedia. Peradaban Pedagang Sigma-7 mengirimkan permintaan maaf formal melalui kartu pos holografik, beserta kupon diskon 15% untuk pembelian satu kontainer jamur lendir Zorblaxian berikutnya (syarat dan ketentuan berlaku, tidak termasuk biaya pengiriman antar-galaksi).
+
+Dunia terus berputar, hanya saja sedikit lebih ringan, sedikit lebih aneh, dan penduduknya kini memiliki apresiasi baru terhadap barang diskonan dan bahaya tersembunyi dari fitur "Massa Jiwa". Akhir dunia, ternyata, bisa datang bukan dengan ledakan, tapi dengan penyesuaian kalibrasi yang ceroboh dan voucher pijat refleksi.
+
+---
+
+**Illustration:** "A slightly overweight man in a sarong (Barney) and a woman with wild hair in a lab coat (Dr. Aurora) frantically typing on an ancient laptop connected to a smoking dial-up modem, while a sleek, futuristic bathroom scale on the floor glows ominously, displaying bizarre alien symbols and the message 'CALIBRATION ERROR: REALITY NOW 7% LIGHTER'. Outside the window, a cow floats gently past."

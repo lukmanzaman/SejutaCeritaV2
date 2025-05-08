@@ -1,0 +1,85 @@
+# Era Gemerlap yang Sedikit Bau Tanah
+
+Semua bermula dari sebuah memo internal yang salah kirim, atau mungkin sengaja disalahkirimkan oleh seseorang di Departemen Klasifikasi Ulang Barang Tidak Terpakai yang merasa bosan. Memo itu, yang seharusnya membahas tentang surplus ganjil bohlam lampu pijar bentuk terong di gudang arsip nasional, entah bagaimana bermetamorfosis menjadi sebuah Dekrit Wajib Nasional Penggunaan Lampu Petromax. Tidak ada yang tahu persis bagaimana kesalahan fatal – atau mungkin brilian, tergantung sudut pandang dan tingkat toleransi Anda terhadap bau minyak tanah – ini terjadi. Tapi terjadi, terjadilah sudah.
+
+Dalam sekejap, Republik Antah-Berantah yang sebelumnya damai dalam pendar cahaya LED hemat energi dan sesekali lampu neon yang berdengung sedih, terlempar ke era yang… lebih berbau. Dekrit No. 734/KUPHRR/XI/TAHUN-YANG-AGAK-ANEH, yang ditandatangani dengan paraf yang mirip coretan anak ayam belajar menulis oleh Menteri Urusan Penerangan dan Hal-Hal Remeh (KUPHRR), menyatakan bahwa demi "Memperkuat Ketahanan Energi Nasional Melalui Kearifan Lokal yang Terlupakan dan Mengurangi Ketergantungan Pada Teknologi Asing yang Berkedip-kedip Secara Mencurigakan," seluruh warga negara diwajibkan mengganti semua sumber penerangan elektrik dengan lampu petromax berbahan bakar minyak tanah. Titik. Tidak ada koma, apalagi tanda tanya.
+
+## Kepanikan dan Nostalgia Palsu
+
+Reaksi publik bisa ditebak: campuran antara kepanikan massal, kebingungan kolektif, dan gelombang nostalgia palsu yang aneh. Orang-orang yang bahkan tidak tahu ujung mana dari sebuah petromax yang harus dinyalakan, tiba-tiba teringat masa kecil di desa nenek (yang sebenarnya selalu pakai listrik PLN sejak tahun 1980-an) yang diterangi cahaya kuning hangat nan romantis. Pasar-pasar loak diserbu. Penjual barang antik mendadak menjadi selebriti lokal. Harga minyak tanah, komoditas yang sebelumnya hanya relevan bagi nelayan tradisional dan pelaku ritual pesugihan skala kecil, meroket mengalahkan harga saham perusahaan teknologi rintisan yang menjual aplikasi pengingat minum air putih.
+
+Di tengah hiruk-pikuk ini, di sebuah kubikel sempit berdebu di lantai tiga gedung KUPHRR yang arsitekturnya tampak terinspirasi oleh tumpukan kardus bekas, duduklah seorang pria bernama Probo Pranoto. Pak Probo adalah definisi berjalan dari kata 'biasa-biasa saja', kecuali satu hal: dia adalah seorang penggemar berat lampu petromax. Bukan sekadar penggemar, tapi seorang connoisseur. Di rumahnya yang mungil, tersimpan rapi koleksi petromax dari berbagai era dan negara, lengkap dengan katalog tulisan tangan yang merinci jenis sumbu, tekanan optimal, hingga sejarah unik setiap lampu (salah satunya konon pernah digunakan untuk menerangi operasi usus buntu darurat seekor marmut sirkus).
+
+Dan oh, koleksi sumbunya! Pak Probo memiliki laci khusus, terkunci tiga lapis, berisi ratusan jenis sumbu petromax. Dari sumbu kapas Mesir tenunan tangan, sumbu asbestos (yang diam-diam masih disimpannya meski sudah dilarang), hingga sumbu eksperimental berbahan serat bambu hutan Amazon yang diklaim bisa menyala selama seratus hari seratus malam (klaim yang belum pernah berhasil dibuktikannya karena selalu kehabisan minyak tanah di hari ketiga). Bagi Pak Probo, Dekrit 734 bukanlah bencana, melainkan validasi. Akhirnya, dunia mengakui keagungan teknologi yang selama ini dipujanya dalam kesunyian. Dia bahkan mulai curiga, jangan-jangan memo yang 'salah kirim' itu adalah takdir. Atau mungkin ulah isengnya sendiri saat mabuk kopi luwak oplosan minggu lalu? Ah, detail kecil. Yang penting, era petromax telah tiba.
+
+Narator cerita ini, yang kebetulan memiliki akses ke catatan harian Pak Probo (jangan tanya bagaimana caranya), merasa perlu menambahkan bahwa antusiasme Pak Probo mungkin sedikit berlebihan. Studi kelayakan yang dijadikan dasar Dekrit 734 sebenarnya adalah coretan di balik bon pembelian soto ayam saat rapat KUPHRR di kantin, yang berbunyi: "Petromax? Kayaknya keren. Lebih terang dari lilin? Mungkin. Hemat? Tergantung harga minyak tanah. Coba aja dulu." Sungguh sebuah landasan kebijakan publik yang kokoh.
+
+## Kehidupan di Bawah Cahaya Kuning Redup yang Berbau
+
+Bulan pertama penerapan Dekrit 734 adalah masa penyesuaian yang… menantang. Jalanan kota yang dulu benderang kini bermandikan cahaya kuning redup yang membuat semua orang terlihat sedikit sakit kuning. Bau khas minyak tanah yang tajam dan sedikit manis menyelimuti udara, mengalahkan aroma parfum mahal, asap knalpot, bahkan bau got mampet yang legendaris di Distrik Perdagangan Kumuh. Langit-langit rumah mulai dihiasi jelaga hitam, memberikan sentuhan gotik yang tidak diinginkan pada interior minimalis modern.
+
+Di sebuah kompleks perumahan kelas menengah yang pagarnya dicat warna pastel ceria (yang kini tampak kusam di bawah cahaya petromax), Bu Juminten sedang berjuang. Menyalakan petromax ternyata bukan sekadar menyulut api. Ada ritual memompa yang melelahkan lengan, mengatur tekanan udara dengan presisi seorang ahli bedah saraf, dan berdoa agar kaca lampunya tidak pecah karena panas berlebih (lagi).
+
+"Ini gila, Pak," keluh Bu Juminten pada suaminya, Pak Bejo, yang sedang asyik mencoba menggunakan pantulan cahaya petromax di sendok untuk bercukur. "Kemarin si Tutik hampir membakar gorden dapur. Tadi pagi, asapnya bikin alarm kebakaran palsu bunyi tiga kali. Belum lagi bau minyak tanah ini nempel di baju, di rambut, jangan-jangan sampai meresap ke tulang!"
+
+Pak Bejo, yang kini memiliki codet kecil di dagu akibat eksperimen bercukurnya, hanya menggumam. "Sabar, Bu. Ini demi ketahanan energi nasional. Anggap saja latihan fisik."
+
+"Latihan fisik?!" sergah Bu Juminten, tangannya berkacak pinggang, bayangannya menari-nari liar di dinding. "Yang ada kita semua kena penyakit paru-paru gara-gara asapnya! Dan siapa juga yang mau tahan energi kalau rumahnya bau bengkel?"
+
+Bu Juminten tidak sendirian dalam frustrasinya. Namun, di sudut lain kota, di sebuah laboratorium darurat yang dibangun di bekas gudang pabrik acar timun, ada seseorang yang melihat Dekrit 734 sebagai peluang ilmiah. Profesor Zulkifli Zakarchenko, seorang ilmuwan eksentrik yang reputasinya dibangun di atas penemuan-penemuan brilian namun sama sekali tidak berguna (seperti sisir anti-gravitasi yang hanya berfungsi pada rambut boneka dan mesin penerjemah bahasa kucing yang hasil terjemahannya selalu "beri aku makan, bodoh"), kini mengalihkan perhatiannya pada petromax.
+
+"Potensinya luar biasa!" seru Profesor Zakarchenko pada asistennya yang dibayar per jam, seekor robot penyedot debu yang dimodifikasi untuk bisa membawa nampan berisi gelas kimia. "Bayangkan, sumber panas portabel yang efisien! Kita bisa modifikasi ini menjadi pemanas kursi toilet instan! Atau mesin pembuat popcorn darurat! Atau bahkan… mesin penumbuh kumis!" Robot penyedot debu itu hanya berputar-putar pelan, menabrak kaki meja.
+
+Narator merasa perlu menambahkan sedikit konteks sejarah (yang mungkin 87% akurat): Petromax, konon, ditemukan secara tidak sengaja oleh seorang filsuf Jerman abad ke-19 yang sedang mencoba membuktikan bahwa cahaya bulan sebenarnya berasal dari fermentasi keju Emmental. Eksperimennya gagal total dalam membuktikan hipotesis keju, namun secara kebetulan menghasilkan lampu bertekanan tinggi yang menyala terang setelah ia tanpa sengaja menumpahkan minyak lampu ke dalam panci sup kubis panasnya. Sejarah memang seringkali lebih aneh dari fiksi, atau setidaknya, lebih berbau kubis.
+
+## Perlawanan Bawah Tanah dan Insiden Patung Walikota
+
+Frustrasi Bu Juminten akhirnya mencapai titik didih. Suatu malam, setelah petromax di ruang tamunya meledak kecil dan menyebarkan jelaga ke seluruh lukisan pemandangan sawah kesayangannya, ia memutuskan cukup sudah. Dengan tekad baja seorang ibu rumah tangga yang kehabisan kesabaran (kekuatan yang sering diremehkan), Bu Juminten memulai gerakan perlawanan bawah tanah.
+
+Gerakan ini, yang diberi nama sandi "Operasi Padamkan Bau", dimulai dengan aksi-aksi kecil: menukar minyak tanah tetangga dengan air sabun, menyembunyikan pompa petromax di tempat-tempat aneh (seperti dalam pot kaktus atau di dalam gulungan tisu toilet), dan menyebarkan gosip bahwa cahaya petromax bisa menyebabkan keriput dini.
+
+Markas rahasia mereka? Gudang belakang kedai Pempek "Palembang Asli (Cabang ke-17)" milik Mang Udin, yang setuju menyediakan tempat dengan imbalan pasokan cuka pempek gratis seumur hidup. Di tengah aroma ikan tenggiri dan cuka yang menyengat (yang secara ajaib berhasil sedikit menetralkan bau minyak tanah), Bu Juminten dan para pengikutnya (terdiri dari ibu-ibu kompleks, beberapa bapak-bapak yang lelah memompa, dan seorang remaja goth yang merasa cahaya petromax terlalu 'ceria') merencanakan aksi selanjutnya.
+
+"Kita harus lebih berani!" seru Bu Juminten, berdiri di atas tumpukan karung sagu. "Kita akan sabotase pasokan sumbu nasional!" Rencananya disambut gemuruh persetujuan dan aroma cuka yang semakin kuat.
+
+Sementara itu, Profesor Zakarchenko terus bereksperimen. Proyek pemanas kursi toiletnya berakhir dengan ledakan kecil yang membuat toilet di laboratoriumnya retak. Mesin pembuat popcornnya menghasilkan popcorn yang rasanya seperti minyak tanah gosong. Namun, proyek terbarunya, "Petromax Terbang Otonom untuk Pengiriman Surat Kilat", menunjukkan sedikit harapan. Setidaknya, petromax itu berhasil terbang.
+
+Masalahnya, sistem navigasinya masih belum sempurna. Suatu sore yang cerah (secara teknis, karena matahari masih bersinar di balik lapisan tipis jelaga atmosfer), petromax terbang Profesor Zakarchenko kehilangan kendali saat uji coba. Benda itu melesat tak tentu arah, berputar-putar di atas alun-alun kota, sebelum akhirnya menabrak dengan keras kepala patung perunggu Walikota Purnakarya Agung Wijaya VII yang sedang tersenyum bangga. Akibatnya, sang walikota perunggu kini memiliki penyok besar di hidungnya dan sedikit noda jelaga permanen di pipi. Insiden ini menjadi berita utama, mengalahkan berita tentang kelangkaan minyak tanah yang mulai meresahkan.
+
+Di KUPHRR, Pak Probo ditugaskan untuk menyelidiki gelombang sabotase kecil dan insiden patung walikota. Namun, fokusnya terpecah. Di satu sisi, ia harus menegakkan Dekrit 734. Di sisi lain, ia baru saja menemukan sumbu petromax antik dari era Dinasti Ming (didapat dari lelang online yang meragukan) yang konon ditenun dari jenggot naga sutra. Ia lebih sibuk mencoba memverifikasi keaslian sumbu itu daripada mengejar ibu-ibu penyabotase. Narator, yang entah kenapa bisa mengintip buku catatan Pak Probo, melihat sketsa detail sumbu naga itu jauh lebih banyak daripada catatan investigasi. Narator juga mencatat bahwa Bu Juminten sebenarnya hanya ingin bisa menonton sinetron favoritnya lagi tanpa harus mencium bau minyak tanah, sebuah motivasi yang, menurut narator, agak kurang heroik untuk seorang pemimpin pemberontakan. Sungguh penilaian yang bias.
+
+## Krisis Minyak Tanah, Kartel Sumbu, dan Keajaiban Buah Naga
+
+Masalah yang lebih besar akhirnya datang. Produksi minyak tanah global, yang tidak pernah dirancang untuk memenuhi kebutuhan penerangan seluruh Republik Antah-Berantah, mulai tersendat. Kapal-kapal tanker terjebak di pelabuhan karena antrian birokrasi baru terkait "Standarisasi Aroma Minyak Tanah Nasional". Yang memperburuk keadaan, sebuah kartel internasional misterius yang menamakan diri "Aliansi Global Produsen Sumbu Berkualitas Tinggi" (AGPSBT) tiba-tiba muncul dan menaikkan harga sumbu petromax hingga sepuluh kali lipat, dengan alasan "biaya riset dan pengembangan untuk sumbu anti-jelaga generasi terbaru".
+
+Republik Antah-Berantah terancam gelap gulita dan kehabisan uang. Kepanikan massal yang sesungguhnya melanda. Harga petromax bekas kini setara dengan harga mobil kecil. Orang-orang mulai bereksperimen dengan bahan bakar alternatif: minyak goreng bekas (terlalu berasap), alkohol gosok (terlalu mudah meledak), bahkan perasan air tebu (terlalu lengket dan menarik semut).
+
+Di KUPHRR, suasana tegang. Menteri Urusan Penerangan dan Hal-Hal Remeh mulai mempertimbangkan untuk mengundurkan diri dan pindah ke negara yang masih menggunakan listrik. Pak Probo dipanggil menghadap.
+
+"Pranoto!" bentak atasannya, Bapak Sigit Stagnasianto, seorang pria tambun yang keringatnya berbau campuran antara panik dan air cologne murah. "Apa solusimu?! Kau kan ahli petromax di sini! Jangan bilang solusinya adalah koleksi sumbu antikmu itu!"
+
+Pak Probo tergagap. Sebenarnya, ia tidak punya solusi. Ia pulang ke rumah dengan perasaan putus asa. Malam itu, sambil mencoba menenangkan diri, ia duduk di meja kerjanya, menatap koleksi sumbunya yang berharga. Di sebelahnya, ada segelas minuman aneh berwarna ungu kemerahan: sari buah naga yang difermentasi, resep eksperimental dari tetangganya yang hobi berkebun organik. Karena stres, Pak Probo meminumnya beberapa teguk. Rasanya aneh, sedikit asam, sedikit manis, dan meninggalkan sensasi geli di lidah.
+
+Tiba-tiba, tangannya tersenggol. Gelas itu miring, dan sebagian sari buah naga fermentasi tumpah mengenai salah satu sumbu antiknya – sumbu dari Dinasti Ming yang konon terbuat dari jenggot naga sutra. Pak Probo mengumpat pelan, meraih lap. Tapi sebelum ia sempat membersihkannya, sesuatu yang aneh terjadi. Sumbu itu mulai berpendar lembut dengan cahaya keunguan. Penasaran, Pak Probo mengambil petromax kecilnya, memasang sumbu yang basah oleh sari buah naga itu, dan menyalakannya.
+
+Hasilnya di luar dugaan. Petromax itu menyala dengan cahaya yang jauh lebih terang dari biasanya, berwarna putih kebiruan yang menenangkan, bukan kuning redup. Dan yang paling penting: tidak perlu minyak tanah. Sumbu itu menyala sendiri, ditenagai oleh... sari buah naga fermentasi?
+
+## Solusi Absurd dan Akhir Era Petromax
+
+Penemuan tak sengaja Pak Probo menggemparkan KUPHRR, lalu seluruh negeri. Setelah serangkaian tes yang dilakukan dengan panik (dan beberapa kali hampir meledakkan laboratorium darurat KUPHRR), terkonfirmasi: kombinasi spesifik antara serat sumbu antik Dinasti Ming (yang ternyata memang asli, atau setidaknya sangat tua dan aneh) dan sari buah naga yang difermentasi dengan metode khusus (yang resepnya hanya diketahui tetangga Pak Probo yang sedikit pelupa) menghasilkan sumber cahaya yang efisien, terang, dan bersih.
+
+Pak Probo mendadak menjadi pahlawan nasional. Industri buah naga booming dalam semalam. Para petani buah naga yang tadinya merana kini menjadi miliarder baru. Pabrik-pabrik dialihfungsikan untuk memproduksi "Sumbu Naga Ungu" secara massal (menggunakan serat sintetis yang meniru struktur sumbu antik) dan tangki-tangki fermentasi sari buah naga.
+
+Republik Antah-Berantah kembali benderang, kali ini dengan cahaya putih kebiruan yang sedikit psikedelik. Bau minyak tanah menghilang, digantikan oleh aroma samar buah naga yang difermentasi, yang ternyata cukup menyenangkan. Semua orang tampak bahagia.
+
+Terlalu bahagia, mungkin. Efek samping dari sari buah naga fermentasi yang kini dikonsumsi secara tidak langsung oleh semua orang (karena uapnya saat petromax menyala) adalah perasaan relaksasi mendalam, tawa cekikikan tanpa alasan, dan kecenderungan untuk melihat pola-pola menarik di awan jelaga yang mulai mengelupas dari langit-langit.
+
+Produktivitas nasional anjlok drastis. Rapat-rapat penting berubah menjadi sesi berbagi cerita lucu. Pekerja konstruksi lebih suka berbaring menatap langit sambil mengagumi warna petromax mereka. Bahkan birokrat di KUPHRR menjadi terlalu santai untuk mengeluarkan peraturan baru.
+
+Akhirnya, setelah beberapa bulan hidup dalam kebahagiaan yang tidak produktif, pemerintah (dalam sebuah rapat yang secara mengejutkan singkat dan efisien karena semua orang ingin segera kembali bersantai) memutuskan untuk mencabut Dekrit 734. Lampu LED, bohlam hemat energi, dan bahkan lampu neon yang berdengung sedih, kembali diizinkan.
+
+Era petromax berakhir secepat ia dimulai. Namun, warisannya tetap terasa. Cahaya listrik kembali normal, tapi kini di setiap sudut jalan, di kafe-kafe trendi, bahkan di kantor-kantor pemerintahan, orang-orang terlihat menyesap minuman ungu kemerahan dari botol-botol kecil. Minuman sari buah naga fermentasi, yang kini dikenal sebagai "Naga Rileks", menjadi minuman nasional. Rasanya enak, membuat santai, dan memiliki sedikit aroma khas yang mengingatkan pada… sesuatu yang terlupakan. Sesuatu seperti bengkel, atau mungkin kenangan samar tentang perjuangan memompa di bawah cahaya kuning redup. Kemajuan memang selalu datang dengan harga, atau setidaknya, dengan aftertaste yang aneh.
+
+---
+
+**Illustration:** "An absurdly chaotic scene inside a dimly lit warehouse smelling faintly of fish cakes and vinegar. A determined middle-aged woman (Bu Juminten) stands atop a stack of sacks, rallying a motley crew of frustrated housewives, tired-looking men, and a goth teenager. In the background, a modified vacuum cleaner robot wearing a tiny fez tries to serve chemical beakers. Hanging precariously from the ceiling are several malfunctioning Petromax lanterns, one sputtering erratically. The overall style is whimsical, slightly grimy, and captures the feeling of a bizarre, low-stakes rebellion."

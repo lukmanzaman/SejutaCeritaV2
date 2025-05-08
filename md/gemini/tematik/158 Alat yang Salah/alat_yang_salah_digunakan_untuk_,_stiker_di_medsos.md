@@ -1,0 +1,53 @@
+# Operasi Pemisah Dendam Digital
+
+## Bencana di Grup WhatsApp Rukun Tetangga
+
+Semua bermula dari ketidaknyamanan kosmik yang merayap di grup WhatsApp "Paguyuban Warga Kompleks Melati Asri Bersatu Jaya Selamanya (dan Sekitarnya)". Pagi itu, biasanya grup ini dipenuhi perdebatan sengit mengenai jadwal ronda yang selalu dilanggar Pak Tejo, keluhan Bu Wati tentang kucing liar yang mencuri ikan asinnya (lagi), atau tautan berita hoaks tentang manfaat minum air rendaman batu akik. Namun, hari ini berbeda. Hari ini, atmosfernya terasa... tajam.
+
+Dimulai dari stiker seekor kucing oranye dengan ekspresi penghakiman mendalam yang dikirim oleh Pak RT sebagai tanggapan atas usulan iuran kebersihan. Lalu dibalas Bu Wati dengan stiker hamster menangis bombay. Pak Tejo, entah kenapa, membalas dengan stiker capybara memakai kacamata hitam yang tampak sinis. Dalam hitungan menit, grup itu berubah menjadi medan perang pasif-agresif menggunakan gambar hewan digital yang emosinya terasa anehnya nyata dan menular. Orang-orang yang tadinya hanya ingin tahu kapan giliran ronda mereka, mendadak merasa kesal tanpa alasan jelas pada tetangga sebelah yang memposting stiker tupai tersenyum miring. Udara digital terasa berat oleh dendam samar dan iritasi kolektif. Ini bukan sekadar perang stiker biasa; ini adalah wabah emosi piksel.
+
+## Penemuan yang Disayangkan dan Peminjaman Gegabah
+
+Jauh dari kekacauan digital itu, di sebuah garasi yang lebih mirip laboratorium alkemis yang gagal daripada tempat menyimpan mobil, Profesor Agastya Rumpil sedang meratapi nasib penemuannya. Profesor Rumpil, seorang pria dengan rambut yang menentang gravitasi dan kacamata setebal dasar botol soda, adalah pencipta Alat Pengurai Sentimen Sub-Atomik (APSSA) Mark VII. Alat ini, yang tampak seperti gabungan mesin pembuat kopi espresso model lama dan perangkat penyiksaan abad pertengahan, sejatinya dirancang untuk tujuan mulia: memvisualisasikan emosi pasien terapi sebagai pola cahaya kinetik berwarna-warni, membantu mereka memahami perasaan rumit. Teorinya bagus, praktiknya... kurang begitu. Versi awal cenderung memproyeksikan rasa lapar sang profesor alih-alih kecemasan pasien. Mark VII adalah puncak karyanya, nyaris sempurna, kecuali satu hal kecil: fitur "Pengunci Frekuensi Emosional"-nya rusak. Sedikit. Seperti rem sepeda yang kadang berfungsi, kadang tidak, terutama saat turunan curam.
+
+Masalahnya, APSSA Mark VII sedang tidak berada di garasi Profesor Rumpil. Alat itu telah 'dipinjam' tanpa izin oleh tetangganya, Bramantyo "Bram" Klepto. Bram bukanlah pencuri profesional; dia lebih ke arah 'peminjam barang kompulsif tanpa batas waktu pengembalian'. Niat awalnya sebenarnya relatif tidak berbahaya (menurut standarnya): menggunakan medan energi APSSA untuk memperkuat sinyal Wi-Fi routernya yang seringkali lebih lambat dari pertumbuhan lumut di dinding kamar mandi.
+
+Di ruang tamunya yang berantakan, dikelilingi bungkus keripik kentang dan tumpukan majalah memancing bekas, Bram menyalakan APSSA. Alih-alih sinyal Wi-Fi yang kencang, alat itu malah berdengung aneh dan memproyeksikan pola cahaya hijau zamrud yang berdenyut ke dinding tepat di atas kepala Puspita, kucing kesayangannya yang sedang merasa sangat, sangat terganggu karena jam makannya terlambat lima menit. Pola cahaya itu, jika diterjemahkan dari Bahasa Emosi Kucing Sub-Atomik, berarti: "Berikan aku makanan, wahai makhluk inferior, atau hadapi kemurkaanku yang berbulu."
+
+Bram, alih-alih panik, malah terpesona. "Wah, keren! Kayak filter Instagram tapi tiga dimensi!" Dengan kecepatan seorang influencer yang menemukan tren baru, dia memotret proyeksi emosi Puspita, mengeditnya sedikit di aplikasi ponsel (menambahkan teks "Lagi Bete Maksimal"), dan menjadikannya stiker WhatsApp. Stiker "Kucing Ngambek Universal" itu pertama kali dikirim ke grup keluarganya, lalu teman kantor, lalu grup alumni SMP, dan entah bagaimana, berakhir di grup Paguyuban Warga Kompleks Melati Asri Bersatu Jaya Selamanya (dan Sekitarnya).
+
+Dan di sinilah fitur Pengunci Frekuensi Emosional yang rusak itu memainkan perannya. Stiker itu tidak hanya membawa gambar kucing ngambek; ia membawa jejak emosi asli Puspita. Sedikit kesal, sedikit menuntut, sedikit perasaan superioritas kucing. Setiap kali stiker itu dilihat, sebagian kecil emosi itu 'bocor' ke penerima. Ketika orang mulai membuat stiker lain dari proyeksi APSSA (emosi anjing bingung melihat pantulannya, emosi hamster yang baru saja menemukan biji bunga matahari tersembunyi, emosi ikan mas koki yang lupa segalanya setiap tiga detik), koktail emosi digital mulai meracuni jagat maya lokal.
+
+## Investigasi Birokratis yang Membingungkan
+
+Kekacauan emosional ini akhirnya sampai ke telinga Departemen Regulasi Fenomena Absurditas Digital (DRFAD), sebuah lembaga pemerintah yang keberadaannya saja sudah merupakan bukti humor kosmik birokrasi. Agen Clarissa Kutilang ditugaskan untuk menyelidiki. Agen Kutilang adalah perwujudan efisiensi tanpa jiwa; rambutnya disanggul begitu ketat hingga tampak menyakitkan, blazernya selalu licin sempurna, dan dia berbicara dengan nada datar yang bisa membuat robot paling canggih pun merasa rendah diri karena kurang monoton.
+
+Agen Kutilang tiba di kompleks Melati Asri dengan membawa koper berisi formulir-formulir yang tampak mengancam: Formulir Pelaporan Emosi Liar Akibat Piktogram Digital (Form DRFAD-EMO-PIK-001), Lampiran Analisis Semiotik Meme Viral (Lampiran B-7), dan tentu saja, Surat Perintah Investigasi Tingkat Kewajaran Rendah (SPIT-KER).
+
+Investigasinya dimulai dengan mewawancarai warga. Bu Wati, yang kini merasa curiga berlebihan pada semua orang yang memiliki hewan peliharaan, bersikeras bahwa stiker hamster menangis adalah konspirasi terselubung untuk menjatuhkan harga pasar ikan asinnya. Pak Tejo, yang entah kenapa jadi sangat defensif soal jadwal rondanya, menuduh stiker capybara sinis itu sebagai bentuk serangan pribadi terhadap pilihan kacamatanya.
+
+Penelusuran digital membawa Agen Kutilang pada Bram, yang dengan polosnya (atau bodohnya) mengaku sebagai pembuat stiker Kucing Ngambek Universal yang asli. Ketika ditanya tentang sumber gambar, Bram, dengan keringat dingin mulai membasahi dahinya, bergumam tentang "proyektor seni eksperimental" milik temannya.
+
+Di garasi Profesor Rumpil, Agen Kutilang akhirnya berhadapan dengan APSSA Mark VII yang baru saja dikembalikan Bram secara diam-diam (dengan sedikit penyok di bagian samping). Profesor Rumpil, yang lebih tertarik menjelaskan fisika kuantum di balik kesedihan eksistensial daripada kekacauan stiker, mencoba menerangkan cara kerja alatnya.
+
+"Jadi, Agen Kutilang," kata Profesor Rumpil, sambil menunjuk diagram rumit yang lebih mirip coretan anak TK yang terlalu banyak minum kopi, "APSSA ini memecah gelombang otak emosional menjadi partikel sentimen dasar – sentinon. Nah, Mark VII bisa memproyeksikannya. Masalahnya, ada sedikit kebocoran... seperti keran yang menetes, tapi isinya bukan air, melainkan iritasi murni atau kebahagiaan sesaat."
+
+Agen Kutilang menatap APSSA, lalu ke Profesor Rumpil, lalu kembali ke catatannya. "Jadi, Anda mengatakan alat ini... membocorkan perasaan?"
+
+"Secara teknis, ya. Residu kuantum emosional yang terikat pada foton yang diproyeksikan. Ketika difoto dan didigitalkan, sebagian kecil ikatan itu tetap ada. Seperti... gema perasaan."
+
+Agen Kutilang menulis sesuatu di formulirnya. Kemungkinan besar: "Sumber masalah: Kebocoran perasaan kuantum. Rekomendasi: Perlu regulasi baru tentang standar kebocoran emosi pada perangkat proyeksi domestik. Kode: PERASAAN-BOCOR-01."
+
+## Resolusi yang Semakin Lengket
+
+Penyelidikan Agen Kutilang, alih-alih menenangkan situasi, malah membuatnya semakin absurd. DRFAD mengeluarkan pedoman sementara tentang "Penggunaan Stiker Digital yang Bertanggung Jawab Secara Emosional", lengkap dengan daftar stiker yang 'disetujui' dan 'berpotensi mengganggu stabilitas afektif komunal'. Tentu saja, pedoman ini hanya memicu perdebatan baru: apakah stiker anjing tersenyum itu benar-benar tulus, atau menyimpan sarkasme tersembunyi? Apakah emotikon jempol ke atas kini dianggap pasif-agresif?
+
+Bram, merasa bersalah sekaligus sedikit bangga karena telah memulai tren (meskipun tren kekacauan emosional), mencoba memperbaiki keadaan. Dia 'meminjam' APSSA lagi, kali ini dengan niat membuat stiker 'penawar'. Dia memproyeksikan emosi seekor anak anjing yang baru saja diberi makan dan dielus-elus – puncak kebahagiaan naif. Hasilnya? Stiker "Anak Anjing Bahagia Tanpa Beban" yang membuat orang-orang yang melihatnya mendadak merasa sangat optimis secara tidak wajar, sampai-sampai mereka mulai membagikan uang kepada orang asing dan setuju untuk menjadi sukarelawan membersihkan selokan kompleks pada hari Minggu pagi.
+
+Kekacauan lama berganti dengan kekacauan baru yang lebih ceria tapi sama mengganggunya. Profesor Rumpil hanya bisa menggelengkan kepala, kembali ke garasinya untuk mencoba memperbaiki Pengunci Frekuensi Emosional, sambil sesekali bergumam tentang betapa lebih sederhananya berurusan dengan lubang hitam daripada emosi manusia yang diperkuat oleh teknologi rusak dan stiker kucing.
+
+Agen Kutilang, sementara itu, sedang menyusun laporan akhir setebal kamus. Kesimpulannya? Masalahnya bukan pada alat atau stikernya, tapi pada interpretasi manusia yang tidak terduga dan kecenderungan birokrasi untuk membuat solusi yang lebih rumit dari masalahnya. Namun, kesimpulan resmi yang akan diajukan adalah perlunya pembentukan sub-komite baru untuk standardisasi tingkat kebahagiaan pada piktogram digital. Dunia, tampaknya, akan terus berputar dalam absurditasnya sendiri, satu stiker aneh pada satu waktu. Dan di suatu tempat, Puspita si kucing oranye menjilat cakarnya, benar-benar tidak menyadari peran sentralnya dalam krisis emosi digital skala kecil ini, hanya menunggu jam makan berikutnya. Fitur Pengunci Frekuensi Emosional pada APSSA Mark VII? Masih rusak, tentu saja. Mungkin itu memang sengaja dirancang begitu oleh alam semesta yang punya selera humor aneh.
+
+---
+
+**Illustration:** "A humorously chaotic scene: A stern-faced, overly formal female agent in a sharp blazer (Agent Clarissa Kutilang) is attempting to interrogate a shimmering, translucent, green projection of an annoyed orange cat floating in mid-air, emitted from a bizarre steampunk-like machine (APSSA Mark VII) resembling a coffee maker mixed with medieval torture device. Next to the machine, a man (Bram Klepto) in a messy t-shirt looks incredibly panicked, sweating profusely. In the background, a disheveled scientist (Professor Rumpil) with gravity-defying hair gestures wildly at a complex, nonsensical diagram on a whiteboard. The overall style is absurd, colorful, and slightly retro-futuristic."

@@ -1,0 +1,47 @@
+# Fenomena Defisit Hormat Karang Tanjung Riuh
+
+## Kepanikan Statistik di Pesisir
+
+Semua bermula dari sebuah angka. Bukan angka togel yang membuat geger kampung sebelah, bukan pula skor pertandingan sepak bola antar-RT yang berakhir ricuh karena wasitnya merangkap sebagai penjual es keliling. Ini adalah angka yang jauh lebih fundamental, lebih… birokratis. Angka Indeks Apresiasi Batu Karang (IABK) untuk wilayah administratif Tanjung Riuh dilaporkan anjlok sebesar 17.4%, sebuah penurunan yang menurut catatan resmi Departemen Apresiasi Flora Fauna dan Benda Diam Pesisir (DAFFBDP) belum pernah terjadi sejak zaman penjajahan Belanda mencoba mengukur tingkat kesukaan pribumi terhadap rempah-rempah menggunakan skala Likert yang dimodifikasi.
+
+Pak Bambang Wijonarko, Kepala Sub-Bagian Pemantauan Apresiasi Benda Diam Pesisir Sektor 7B, adalah orang pertama yang menerima laporan mengerikan ini. Laporan itu tiba di mejanya pada Senin pagi, terselip di antara memo tentang pengadaan stapler baru dan undangan rapat koordinasi penanggulangan hama tikus di gudang arsip. Awalnya, Pak Bambang mengira itu typo. Mungkin maksudnya 1.74%? Atau mungkin itu data apresiasi terhadap batu akik, tren yang memang sedang menurun drastis?
+
+Namun, setelah verifikasi silang dengan tiga formulir berbeda (Formulir 7-Koral/Rev.2, Lampiran Apresiasi Tahunan Koral_Final_Fix_Banget.xls, dan sebuah catatan tangan di kertas buram bertuliskan "Karang? Kurang nih!"), angka 17.4% itu sahih adanya. Kepanikan segera menyelimuti kantor DAFFBDP lantai 3. Telepon berdering tanpa henti, mesin faks mengeluarkan kertas lebih cepat dari mesin fotokopi yang sedang rusak, dan seorang staf magang pingsan setelah mencoba memahami arti "deviasi standar apresiasi intertidal".
+
+"Ini bencana!" seru Pak Bambang dalam rapat darurat yang diadakan lima menit kemudian. "Penurunan apresiasi sebesar ini bisa berdampak… yah, berdampak!" Ia berhenti sejenak, mencoba mengingat-ingat apa sebenarnya dampak dari kurangnya apresiasi terhadap batu karang. Buku panduan DAFFBDP setebal 800 halaman hanya menyebutkan "konsekuensi yang tidak diinginkan" pada Bab 42, Sub-bab C, Paragraf 7.
+
+## Munculnya Para Ahli Dadakan dan Seminar Tak Lazim
+
+Berita tentang anjloknya IABK menyebar lebih cepat dari gosip terbaru tentang artis ibu kota. Tanjung Riuh, sebuah kota pesisir yang biasanya lebih dikenal karena festival layang-layang tahunannya yang selalu dibatalkan karena angin terlalu kencang atau terlalu pelan, mendadak menjadi sorotan nasional. Media massa meliputnya dengan antusiasme yang biasanya hanya diperuntukkan bagi skandal pejabat atau penemuan spesies baru yang ternyata hanya kucing kampung dengan corak aneh.
+
+Di tengah kebingungan ini, muncullah Mas Bejo, seorang nelayan paruh waktu yang juga berprofesi sebagai tukang ojek tidak tetap. Secara tidak sengaja, saat mencari kepiting di antara bebatuan pantai saat surut, ia menemukan sebongkah batu karang mati yang permukaannya, jika dilihat dari sudut tertentu sambil sedikit memicingkan mata setelah minum kopi terlalu kental, agak mirip dengan wajah Bapak Bupati. Penemuan ini dianggap sebagai "sinyal" atau "teriakan hati" dari komunitas batu karang yang merasa terabaikan. Mas Bejo mendadak menjadi selebriti lokal, diwawancarai televisi, dan diundang sebagai pembicara utama dalam seminar darurat yang diadakan oleh DAFFBDP berjudul: "Menumbuhkan Kembali Cinta Kasih Terhadap Entitas Koral: Sebuah Pendekatan Holistik dan Berkelanjutan".
+
+Sementara itu, Dr. Arundhati Lestari, satu-satunya ahli biologi kelautan dengan gelar PhD asli (bukan hasil download dari internet) di Tanjung Riuh, mencoba menawarkan penjelasan yang lebih rasional. "Ini kemungkinan besar akibat kombinasi polusi industri dari pabrik tekstil di hulu sungai, kenaikan suhu permukaan laut, dan praktik penangkapan ikan yang destruktif," jelasnya dalam sebuah forum diskusi yang dihadiri tiga orang (dua di antaranya adalah staf Pak Bambang yang ditugaskan mencatat, dan satu lagi warga yang mengira itu adalah acara pembagian sembako gratis).
+
+Penjelasan Dr. Arundhati, meskipun didukung data grafik dan citra satelit, dianggap terlalu… ilmiah. Kurang memiliki drama. Pak Bambang lebih tertarik pada pendekatan Mas Bejo. "Mungkin kita perlu lebih memahami 'perasaan' batu karang," ujar Pak Bambang dalam sebuah konferensi pers. "Apakah mereka butuh dipeluk? Dinyanyikan lagu nina bobo? Kita sedang membentuk Satgas Khusus Apresiasi Koral untuk meneliti hal ini."
+
+Satgas tersebut segera bergerak cepat. Mereka meluncurkan kampanye "Senyum untuk Karang", memasang papan-papan pengumuman di sepanjang pantai dengan tulisan "Anda Memasuki Zona Wajib Apresiasi Batu Karang", dan bahkan mengadakan lomba menulis puisi dengan tema "Jika Aku Menjadi Batu Karang". Pemenangnya adalah seorang siswa SD yang menulis puisi empat baris berbunyi: "Batu karang keras / Di dalam laut / Aku suka es krim / Cokelat." Puisi ini dianggap sangat mendalam dan menyentuh inti persoalan.
+
+## Penemuan Dokumen yang Mengubah Segalanya (Atau Tidak Sama Sekali)
+
+Bulan-bulan berlalu. Tanjung Riuh kini menjadi destinasi wisata baru: "Wisata Apresiasi Koral". Turis datang bukan untuk berenang atau berjemur, tapi untuk berdiri di tepi pantai, menatap batu karang dengan tatapan penuh penghargaan (sesuai instruksi brosur wisata), dan sesekali mengangguk penuh pengertian. Mas Bejo membuka kedai kopi bernama "Kopi Karang Berbisik", yang menyajikan kopi dengan latte art berbentuk polip karang abstrak.
+
+Pak Bambang, merasa tekanannya sedikit mereda, memutuskan untuk melakukan sesuatu yang sudah lama tertunda: merapikan arsip di gudang. Bukan karena kesadaran akan pentingnya kerapian, tapi karena atasannya menyuruhnya "melakukan sesuatu yang terlihat produktif selagi menunggu IABK naik lagi". Di antara tumpukan dokumen berdebu tentang sensus populasi kerang tahun 1978 dan proposal pembangunan toilet umum terapung yang ditolak, ia menemukan sebuah map tipis berwarna kuning pudar.
+
+Di dalamnya terdapat memo tulisan tangan dari pendiri DAFFBDP, seorang pria eksentrik bernama Profesor Soetardjo Mangoenkoesoemo, tertanggal 1 April 1965. Memo itu berbunyi:
+
+"Kepada penerusku yang (semoga) tidak terlalu serius, Indeks Apresiasi Batu Karang (IABK) ini kuciptakan sebagai lelucon pribadi. Sebuah sindiran halus untuk kolega-kolegaku di departemen lain yang tergila-gila mengukur hal-hal absurd seperti 'Tingkat Kebahagiaan Petani Garam' atau 'Indeks Optimisme Pedagang Kaki Lima'. Tidak ada metodologi nyata di balik IABK. Angkanya bisa diisi sesuka hati. Gunakan ini sebagai pengingat bahwa tidak semua hal di dunia ini perlu diukur, diapresiasi secara formal, atau dimasukkan ke dalam formulir rangkap tiga. Tertanda, Prof. Tardjo (yang mungkin sedang menertawakanmu dari alam baka)."
+
+Pak Bambang membaca memo itu tiga kali. Lalu ia memeriksa kembali laporan IABK yang menghebohkan itu. Di sudut kanan bawah, tercetak kecil: "Data dientri oleh: Staf Magang Widodo (Shift Malam)". Pak Bambang tiba-tiba teringat Widodo, anak magang yang terkenal suka mengantuk dan sering salah menekan tombol keyboard. Angka 17.4% itu... jangan-jangan hanya typo dari 7.4% atau bahkan angka acak lainnya?
+
+## Resolusi yang Sangat Birokratis
+
+Dunia Pak Bambang serasa runtuh, lalu dengan cepat membangun dirinya kembali dalam bentuk formulir laporan akhir. Mengungkap kebenaran tentang memo Prof. Tardjo dan kemungkinan typo Widodo akan menjadi bencana PR yang lebih besar daripada anjloknya IABK itu sendiri. Akan ada rapat dengar pendapat, investigasi internal, dan yang paling buruk, ia mungkin harus mengisi formulir permintaan maaf publik.
+
+Maka, Pak Bambang melakukan hal yang paling rasional bagi seorang birokrat senior: ia menulis laporan akhir yang sangat tebal, penuh jargon, dan sama sekali tidak jelas. Laporan itu menyimpulkan bahwa "berkat intervensi multi-aspek dan sinergi lintas sektoral dalam meningkatkan kesadaran apresiatif masyarakat", kondisi "psikologis kolektif ekosistem koral" di Tanjung Riuh telah menunjukkan "tren pemulihan yang signifikan". Ia kemudian diam-diam meminta Widodo (yang kini sudah menjadi staf honorer) untuk "mengkalibrasi ulang" data IABK terbaru agar menunjukkan angka yang "lebih menggembirakan".
+
+Tanjung Riuh pun dinyatakan bebas dari Krisis Apresiasi Koral. Pak Bambang mendapat piagam penghargaan. Mas Bejo memperluas kedai kopinya. Dr. Arundhati akhirnya menerima tawaran kerja di lembaga riset di Antartika, tempat ia bisa mempelajari penguin yang, menurutnya, jauh lebih mudah dipahami daripada birokrasi dan batu karang. Kehidupan kembali normal, meskipun kini warga Tanjung Riuh sesekali melirik batu karang di pantai dengan sedikit rasa hormat ekstra, atau mungkin hanya kebingungan yang samar. Karena, seperti yang sering dikatakan Prof. Tardjo dalam memo-memo lainnya yang ditemukan Pak Bambang, "Hal terpenting bukanlah memahami dunia, tapi bagaimana mengisi formulirnya dengan benar."
+
+---
+
+**Illustration:** "A scene in a chaotic, cluttered Indonesian government office (DAFFBDP). Pak Bambang, a middle-aged bureaucrat in a slightly-too-tight batik shirt, looks bewilderedly at an old, yellowed memo under a dim fluorescent light. Around him, stacks of paper teeter precariously, a fax machine spews endless paper, and a sleepy intern (Widodo) is slumped over a keyboard with a graph showing a dramatic dip labeled 'Indeks Apresiasi Batu Karang (IABK)' on his monitor. Outside the window, a comical sign on the beach reads 'Zona Wajib Apresiasi Batu Karang!' in bold letters."

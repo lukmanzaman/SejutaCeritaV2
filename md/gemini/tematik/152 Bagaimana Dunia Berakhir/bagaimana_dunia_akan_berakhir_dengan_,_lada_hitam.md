@@ -1,0 +1,46 @@
+# Rempah Pemusnah Segalanya
+
+## Insiden Kecap Asin yang Terlupakan
+
+Budi Santoso adalah tipe pria yang keberadaannya hanya terdeteksi oleh sistem absensi elektronik dan tumpukan kertas di mejanya yang secara misterius bertambah tinggi setiap malam. Ia bekerja di Departemen Klasifikasi Rempah Minor, sebuah divisi di dalam Kementerian Urusan Bumbu dan Penyedap Rasa yang настолько tidak penting sehingga rapat tahunannya sering dibatalkan karena ruang rapatnya dipakai untuk menyimpan sapu cadangan. Tugas utama Budi adalah membaca laporan-laporan membosankan tentang fluktuasi harga pala di pasar grosir atau keluhan petani cengkeh tentang hama wereng yang, menurut mereka, memiliki aksen Sunda yang mencurigakan.
+
+Suatu Selasa pagi yang gerimis dan sama sekali tidak menjanjikan apa pun selain kemacetan, Budi menemukan sebuah map tipis berwarna kuning pucat terselip di antara laporan setebal bantal tentang "Potensi Ekspor Andaliman ke Pasar Antartika". Map itu berasal dari Kota Rempah Jaya, sebuah kota yang terlalu bersemangat menamai dirinya sendiri, dan berisi laporan singkat tentang varietas lada hitam baru. Budi membacanya sekilas, mendengus melihat klaim bombastis tentang "lada hitam yang membawa keharmonisan universal", lalu mengarsipkannya di bawah kategori "Eksentrisitas Agronomis Lokal (Abaikan)". Ia kemudian kembali fokus pada masalah yang lebih mendesak: memutuskan apakah makan siangnya hari ini akan melibatkan nasi rames atau soto ayam, sebuah dilema yang menyita sebagian besar kapasitas kognitifnya hingga pukul sebelas. Keputusan ini, seperti banyak keputusan penting lainnya dalam hidup Budi, akhirnya didelegasikan kepada koin seratus rupiah yang kebetulan ada di sakunya. Koin itu memilih soto ayam. Dunia selamat untuk sementara waktu.
+
+## Profesor, Lada, dan Efek Samping yang Aneh
+
+Di Kota Rempah Jaya, jauh dari hiruk-pikuk birokrasi dan dilema makan siang Budi, Profesor Agastya Wiradharma sedang mengagumi mahakarya terbarunya. Profesor Agastya adalah tipe ilmuwan yang fotonya di buku tahunan universitas kemungkinan besar menampilkan dirinya sedang memegang tabung reaksi berisi cairan berwarna mencolok sambil menyeringai seperti baru saja menemukan cara mengubah timah menjadi keju cheddar. Setelah bertahun-tahun melakukan persilangan genetik yang melibatkan lada hitam biasa, serbuk sari anggrek bulan langka, dan, menurut rumor yang tidak berdasar, sedikit ketombe milik filsuf Yunani kuno yang diawetkan, ia berhasil menciptakan Piper Nigrum Harmonia.
+
+Lada hitam ini tidak hanya memiliki aroma yang lebih kaya dan rasa pedas yang elegan (istilah Profesor Agastya, bukan kami), tetapi juga memiliki efek samping yang tak terduga. Siapapun yang mengonsumsinya, bahkan dalam jumlah mikroskopis, akan merasakan dorongan tak tertahankan untuk menjadi sangat, sangat setuju dengan orang lain. Bukan sekadar setuju basa-basi, tapi setuju yang mendalam, tulus, dan membuat argumen atau perdebatan terasa sama anehnya dengan memakai kaus kaki di tangan.
+
+Awalnya, ini dianggap sebagai terobosan. Bayangkan dunia tanpa perselisihan! Rapat dewan kota yang biasanya berlangsung enam jam penuh teriakan dan lempar mikrofon, kini selesai dalam lima menit dengan semua anggota dewan saling memuji ide satu sama lain, meskipun ide tersebut adalah "mengecat semua gedung dengan warna jingga menyala". Pasangan suami istri yang biasanya bertengkar hebat soal remote TV, kini dengan senang hati menonton acara dokumenter tentang pola migrasi bekicot air tawar selama berjam-jam, masing-masing bersikeras bahwa pilihan pasangannya jauh lebih menarik. Kota Rempah Jaya dinobatkan sebagai "Kota Paling Harmonis se-Asia Tenggara", sebuah gelar yang diterima oleh walikota dengan pidato yang isinya hanya ucapan terima kasih dan permintaan maaf karena mungkin pidatonya terlalu panjang.
+
+## Keharmonisan yang Menjengkelkan
+
+Namun, keharmonisan absolut memiliki sisi negatif yang tidak terduga, seperti halnya makan durian sambil naik roller coaster. Ketika Piper Nigrum Harmonia mulai menyebar keluar Kota Rempah Jaya, dibawa oleh turis yang terpesona oleh "suasana damai" kota itu (dan secara tidak sadar membawa pulang beberapa butir lada di sol sepatu mereka), efeknya mulai terasa dalam skala yang lebih besar.
+
+Di Jakarta, rapat kabinet yang membahas krisis energi terbaru berakhir dengan semua menteri setuju bahwa masalahnya sangat kompleks dan mungkin sebaiknya dibiarkan saja sampai ada yang punya ide cemerlang, sambil saling menawarkan kopi dan biskuit. Di London, Parlemen Inggris terjebak dalam loop tak terbatas di mana setiap anggota parlemen mengusulkan agar orang lain yang berbicara lebih dulu. Di New York, Wall Street lumpuh bukan karena krisis finansial, tapi karena para pialang saham terlalu sibuk saling memuji dasi satu sama lain untuk melakukan transaksi.
+
+Ratna Juwita, seorang jurnalis investigasi dengan semangat membara dan kecenderungan melihat konspirasi di balik resep kue lapis legit, mencium ada sesuatu yang tidak beres. Ia terbang ke Kota Rempah Jaya, mewawancarai orang-orang yang tampak mencurigakan bahagia, dan menyimpulkan bahwa ini pasti ulah pemerintah bayangan yang menggunakan gas pengendali pikiran untuk menenangkan populasi menjelang pemilu. Teorinya brilian, mendetail, dan sama sekali salah. Ia menghabiskan dua minggu mencoba membuktikan keberadaan menara pemancar gas rahasia yang tersembunyi di balik patung lada raksasa di alun-alun kota, tanpa menyadari bahwa senjata pemusnah massal yang sebenarnya dijual bebas di toko kelontong dalam kemasan botol kecil.
+
+## Ketika Setuju Berarti Kiamat
+
+Kembali di kantornya yang suram, Budi Santoso akhirnya menemukan kembali map kuning pucat itu saat sedang mencari klip kertas. Kali ini, entah karena pengaruh gerhana bulan parsial atau karena soto ayamnya tadi pagi mengandung sedikit Harmonia, ia membacanya dengan lebih teliti. Kata-kata "keharmonisan universal" tiba-tiba terdengar jauh lebih menyeramkan. Ia menyalakan televisi. Berita utama bukan tentang perang atau bencana, melainkan tentang kelumpuhan global.
+
+Pesawat-pesawat tertahan di landasan karena pilot dan kopilot tidak bisa memutuskan siapa yang harus lepas landas lebih dulu ("Silakan, Kapten." "Tidak, Anda saja, Kopilot, saya bersikeras."). Petani di seluruh dunia membiarkan panen membusuk karena terlalu sopan untuk memulai bekerja sebelum tetangganya. Reaktor nuklir di Prancis mengalami kebocoran kecil, tetapi teknisi yang bertugas tidak berani mematikannya karena takut menyinggung perasaan supervisornya yang sedang cuti. Dunia tidak berakhir dengan ledakan dahsyat atau invasi alien, melainkan dengan serangkaian "permisi", "silakan", dan "tidak apa-apa, sungguh" yang tak berkesudahan. Ini adalah kiamat paling sopan dalam sejarah alam semesta. Keharmonisan absolut telah menciptakan entropi sosial tertinggi: ketiadaan tindakan total.
+
+## Solusi yang Terlambat dan Mungkin Tidak Perlu
+
+Dengan kepanikan yang dingin merayapi tulang punggungnya (sebuah sensasi baru bagi Budi, yang biasanya hanya merasakan kantuk atau lapar), ia mencoba menghubungi Profesor Agastya Wiradharma. Setelah berjam-jam mencoba melewati operator telepon yang terus meminta maaf karena tidak bisa menyambungkan panggilan ("Mohon maaf atas ketidaknyamanannya, Pak, tapi mungkin Bapak bisa mencoba lagi nanti? Atau tidak usah juga tidak apa-apa, terserah Bapak saja."), Budi akhirnya berhasil mendapatkan alamat laboratorium sang profesor.
+
+Ia sampai di sana dan menemukan pemandangan yang tragis sekaligus absurd. Profesor Agastya dan asistennya, seorang pemuda bernama Joko, berdiri terpaku di depan pintu laboratorium, masing-masing memegang gagang pintu.  
+"Silakan masuk duluan, Profesor," kata Joko dengan senyum tulus.  
+"Ah, tidak, tidak, Joko. Anda yang sudah menunggu lama. Silakan Anda," balas Profesor Agastya, tak kalah tulus.  
+"Tapi Profesor adalah penemu Harmonia, kehormatan bagi saya jika Profesor yang masuk lebih dulu."  
+"Justru karena saya penemunya, saya harus memberi contoh kerendahan hati. Anda dulu, Joko."  
+Percakapan ini, menurut catatan di pintu yang tergores kuku jari, sudah berlangsung selama tiga hari.
+
+Budi menatap mereka, lalu menatap langit yang mulai berwarna jingga aneh (mungkin hanya polusi biasa, atau mungkin efek samping lain dari Harmonia yang belum teridentifikasi). Ia ingin berteriak, menyuruh mereka berhenti bersikap sopan dan melakukan sesuatu. Tapi kemudian, sebutir debu lada Harmonia yang terbawa angin masuk ke hidungnya. Tiba-tiba, ia merasa tidak enak jika harus mengganggu momen harmonis mereka. Mungkin lebih baik menunggu saja. Atau menawarkan mereka teh? Ya, teh terdengar bagus. Siapa tahu, mungkin kiamat bisa ditunda sebentar demi secangkir teh hangat. Atau mungkin tidak. Terserah saja, sih.
+
+---
+
+**Illustration:** "A chaotic yet eerily calm scene: people in various settings (office, street, farm) are frozen mid-gesture in exaggeratedly polite poses, offering seats, bowing slightly, smiling blandly, while around them the world subtly crumbles – planes idle on runways, crops wilt, a tiny crack appears in a nuclear plant dome. In the foreground, two scientists are stuck politely holding a door open for each other outside a lab labeled 'Harmonia Project', oblivious to the polite apocalypse unfolding."

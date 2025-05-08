@@ -1,0 +1,51 @@
+# Buku Catatan Pengubah Takdir Edisi Kantor
+
+## Teori Besar Algernon
+
+Algernon Piffle bukanlah orang yang akan Anda tuduh memiliki pemikiran orisinal, terutama jika Anda mengenalnya lebih dari lima menit. Namun, pada suatu Selasa pagi yang lembap dan tanpa harapan di kantor Grumble & Shirk Consolidated Flange Manufacturing (sebuah perusahaan yang produk utamanya, yaitu flensa, sama membingungkannya dengan nama perusahaannya), Algernon mengalami apa yang ia yakini sebagai pencerahan epokal. Pencerahan ini datang bukan dari meditasi mendalam atau sambaran petir inspirasi, melainkan dari tumpahan teh yang nyaris mengenai buku catatan barunya, sebuah "The Steadfast Scribbler - Guaranteed Inert" edisi A5.
+
+Saat mengeringkan sampulnya yang bermotif kotak-kotak membosankan, Algernon tiba-tiba menyadari sebuah Kebenaran Universal yang entah bagaimana terlewatkan oleh para filsuf dan ilmuwan terhebat sepanjang masa: bahwa tindakan terlihat menulis sesuatu yang spesifik dalam sebuah buku catatan, sambil mempertahankan kontak mata yang intens dengan target, dapat secara halus—bahkan mungkin tidak begitu halus—memanipulasi realitas di sekitar target tersebut. Bukan telepati, oh tidak, itu terlalu vulgar. Ini adalah Grafomansi Subliminal, begitu Algernon menamakannya dalam hati (dan kemudian dengan hati-hati menuliskannya di halaman pertama buku catatannya, dengan diagram panah yang rumit menuju gambar stik figur yang tampak bingung). Teorinya sederhana: alam semesta, atau setidaknya bagian kecil darinya yang mengurusi urusan kantor yang membosankan, terlalu sibuk untuk memperhatikan detail, tetapi sangat rentan terhadap kesan adanya niat yang terdokumentasi.
+
+## Eksperimen Awal: Kasus Keju Bergulir
+
+Target pertama Algernon adalah Perpetua Pringle dari Departemen Personalia, seorang wanita yang tampaknya menganggap formulir permintaan cuti sebagai serangan pribadi terhadap integritas birokrasi. Algernon membutuhkan persetujuan untuk liburan tiga minggu ke sebuah resor tepi pantai imajiner yang ia lihat di pamflet (pamflet yang kemungkinan besar adalah iklan deterjen).
+
+Dengan formulir di tangan dan "The Steadfast Scribbler" terbuka di halaman dua, Algernon mendekati meja Perpetua. Ia memasang ekspresi konsentrasi seorang ahli bedah saraf yang sedang memikirkan taruhan pacuan kuda. Sambil menatap lurus ke arah kerutan di dahi Perpetua, Algernon mulai menulis dengan khidmat: "PERSETUJUAN LIBURAN PENUH. SENYUM BAHAGIA. TIDAK ADA PERTANYAAN." Ia mengulanginya, menambahkan beberapa tanda seru dan gambar matahari tersenyum yang tampak agak mengerikan.
+
+Perpetua mendongak, tatapannya kosong sejenak. Lalu, alih-alih mengambil formulir itu, dia tiba-tiba berdiri, matanya berkilat dengan semangat baru. "Cooper's Hill!" serunya. "Saya harus berlatih! Keju itu tidak akan menggelinding sendiri!" Dan dengan itu, dia berlari keluar kantor, meninggalkan Algernon yang memegang formulir dan buku catatannya, serta perasaan campur aduk antara bingung dan... berhasil? Mungkin persetujuan liburan dan obsesi mendadak pada olahraga pedesaan yang berbahaya saling terkait dalam skema kosmik yang lebih besar. Algernon membuat catatan: "Target menunjukkan peningkatan antusiasme. Perlu penyesuaian vektor niat."
+
+## Eskalasi Absurditas: Nyanyian Laut dan Kaus Kaki Hangus
+
+Berikutnya adalah Brenda Bilgewater dari Akunting, yang memiliki kebiasaan menyenandungkan lagu-lagu pelaut dengan nada sumbang yang bisa membuat ikan paus terdampar karena depresi. Algernon memutuskan ini adalah ujian sempurna untuk Grafomansi Subliminal. Sasarannya: keheningan total, atau setidaknya peralihan ke genre musik yang tidak terlalu melibatkan kata "Ahoy!"
+
+Duduk di seberang Brenda saat makan siang di kantin yang menyajikan makanan dengan warna-warna yang tidak ditemukan di alam, Algernon membuka buku catatannya. Kali ini ia mencoba pendekatan yang lebih abstrak. Ia menggambar gelombang suara datar, simbol "diam", dan potret kasar seekor burung kenari yang tampak sangat bosan. Kontak mata dipertahankan dengan intensitas laser.
+
+Hasilnya tidak terduga. Brenda berhenti bersenandung. Algernon hampir bersorak. Namun, keheningan itu hanya berlangsung sesaat. Brenda kemudian bangkit, mendorong nampan makan siangnya ke samping, dan mulai melakukan tarian interpretatif yang sangat energik. Gerakannya tampak menggambarkan Pertempuran Trafalgar, lengkap dengan ledakan meriam imajiner dan adegan kematian Laksamana Nelson yang mengharukan, semuanya dilakukan tanpa suara selain derit sepatunya di lantai linoleum. Rekan kerja lainnya hanya menatap, terlalu letih oleh kehidupan kantor untuk mempertanyakan apa pun. Algernon mencatat: "Efek samping kinetik tak terduga. Mungkin terlalu banyak tekanan pensil pada notasi keheningan?"
+
+Merasa kekuatannya tumbuh—meskipun ke arah yang aneh—Algernon mencoba target non-manusia: mesin penjual otomatis di lorong, yang terkenal pelit dan menyimpan sebatang cokelat merek "Aristocrat's Delight" (konon dibuat dengan kakao asli dan air mata para pekerja magang) di slot paling atas, tak terjangkau oleh kode biasa. Algernon berdiri di depannya, buku catatan siap. Ia menulis: "COKELAT ARISTOCRAT. JATUH SEKARANG. GRATIS." Ia bahkan menambahkan diagram sederhana tentang mekanisme internal mesin yang ia bayangkan.
+
+Mesin itu berdengung, berderak, lalu mengeluarkan bunyi KLUNK yang menjanjikan. Algernon mencondongkan tubuh dengan penuh harap. Di nampan pengeluaran tergeletak... bukan cokelat, melainkan sebuah kaus kaki wol berwarna arang, sedikit hangus di bagian tumit. Baunya samar-samar seperti belerang dan kekecewaan. Dari mana kaus kaki itu berasal adalah misteri yang mungkin tidak ingin dipecahkan siapa pun di Grumble & Shirk. Algernon mengambilnya dengan hati-hati. "Kemajuan?" gumamnya, menulis di buku catatannya: "Mesin menunjukkan kesadaran spasial-tekstil. Perlu kalibrasi ulang dimensi objek."
+
+## Puncak Ambisi: Operasi Kenaikan Gaji
+
+Kini Algernon merasa siap untuk tantangan terbesar: Mr. Reginald Sternface, bosnya. Seorang pria yang senyumnya terakhir terlihat pada tahun 1987 (dan itupun karena angin kencang), dan yang komunikasinya sebagian besar terdiri dari dengusan dan tatapan tajam yang bisa membekukan nitrogen cair. Targetnya: kenaikan gaji yang signifikan.
+
+Ini membutuhkan persiapan matang. Algernon mendedikasikan satu halaman penuh dalam "The Steadfast Scribbler". Ia menggambar grafik batang yang menanjak tajam berlabel "Gaji Algernon", diagram Venn yang menghubungkan "Kerja Keras Algernon" dengan "Apresiasi Finansial", dan potret Mr. Sternface yang tersenyum (sebuah prestasi imajinasi yang luar biasa) sambil menyerahkan sekarung uang. Kata kunci "PROMOSI" dan "BONUS BESAR" ditulis dengan tinta tiga warna berbeda dan dilingkari berulang kali.
+
+Saat pertemuan evaluasi kinerja tahunan (sebuah ritual yang biasanya melibatkan Sternface menatap laporan selama sepuluh menit dalam keheningan yang memekakkan telinga sebelum mendengus dan menunjuk ke arah pintu), Algernon meletakkan buku catatannya secara strategis di pangkuannya, terbuka di halaman mahakaryanya. Ia menatap langsung ke mata bosnya yang sedingin batu granit, memfokuskan seluruh energi Grafomansi Subliminal-nya.
+
+Sternface tidak bergeming. Ia hanya mendengus sedikit lebih keras dari biasanya, yang bisa berarti apa saja dari "Saya sedang mempertimbangkan restrukturisasi departemen" hingga "Saya lupa di mana saya memarkir mobil saya". Pertemuan berakhir seperti biasa, dengan perasaan hampa dan bau samar pemutih. Algernon merasa sedikit kecewa, tetapi tetap berharap. Kekuatan besar bekerja dengan cara misterius.
+
+## Takdir Berbau Amis
+
+Sore harinya, sebuah memo internal beredar. Memo itu ditulis dengan jargon birokrasi yang begitu padat sehingga hampir bisa digunakan sebagai bahan bangunan. Intinya, karena "anomali pemrosesan data algoritmik yang dipicu oleh interaksi tak terduga antara residu kafein pada arsip digital dan pembaruan perangkat lunak terjadwal", terjadi kesalahan klasifikasi personel besar-besaran. Semua karyawan Grumble & Shirk yang nama belakangnya dimulai dengan huruf 'P' (Piffle, Pringle... syukurlah bukan Bilgewater) secara otomatis dipindahkan ke divisi baru perusahaan yang sangat rahasia dan berlokasi strategis: Fasilitas Eksperimental Budidaya Belut di Svalbard, Norwegia. Efektif segera.
+
+Rekan kerja menatap Algernon dengan campuran antara ngeri dan kasihan. Algernon, sebaliknya, merasa sebuah getaran kemenangan yang aneh. Memang bukan kenaikan gaji, tetapi ini jelas merupakan pergeseran seismik dalam status quonya. Svalbard! Belut! Itu pasti hasil dari Grafomansi Subliminal-nya, sebuah manifestasi yang jauh lebih megah dan eksotis daripada sekadar beberapa digit tambahan di slip gajinya. Alam semesta telah berbicara, meskipun dengan aksen Skandinavia yang dingin dan sedikit amis.
+
+Saat ia mulai mengemasi barang-barangnya (terutama pakaian dalam termal dan salinan "The Steadfast Scribbler"), Algernon merasa berada di ambang penemuan besar. Di halaman terakhir buku catatannya, di bawah gambar seekor belut yang tampak skeptis, ia menulis entri baru: "Proyek Svalbard: Frekuensi Harmonisasi Belut. Hipotesis: Pola gelombang tersinkronisasi yang digambar mungkin mendorong pemahaman antarspesies dan/atau meningkatkan efisiensi flensa."
+
+Di sudut kantor yang terlupakan, buku catatan "The Steadfast Scribbler - Guaranteed Inert" tergeletak sejenak tanpa pengawasan. Sampulnya yang membosankan tampak menyerap cahaya redup lampu neon dengan ketidakpedulian yang sempurna, benar-benar tidak menyadari kekuatan kosmik yang dituduhkan padanya, satu-satunya kekuatannya yang nyata adalah kapasitasnya yang lumayan untuk menahan tumpahan teh tanpa melengkung terlalu parah.
+
+---
+
+**Illustration:** "A bewildered man, Algernon Piffle, wearing slightly-too-small office attire, stands triumphantly in a bleak, grey office cubicle packed with thermal underwear and boxes labeled 'SVALBARD EEL PROJECT'. He clutches a mundane notebook ('The Steadfast Scribbler') as if it's a holy relic. Outside his cubicle window, instead of a cityscape, there's a surreal glimpse of icy fjords and a single, judgemental-looking eel wearing a tiny monocle. The overall style is cartoonish and absurd, capturing the bleakness of the office contrasted with the bizarre absurdity of Algernon's situation."

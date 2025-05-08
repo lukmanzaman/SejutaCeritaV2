@@ -1,0 +1,47 @@
+# Aksesori Penyelamat Kota Raya
+
+## Sebuah Selasa yang Terlalu Biasa Untuk Jadi Luar Biasa
+
+Budi Santoso menjalani hidup yang, jika dideskripsikan dalam satu kata, mungkin adalah "beige". Bukan warna yang buruk, tentu saja, tapi juga bukan warna yang akan membuat orang menoleh dua kali, kecuali mungkin seorang desainer interior yang sedang putus asa mencari inspirasi untuk lobi kantor pajak. Budi adalah seorang akuntan. Pekerjaan yang mulia, jika kemuliaan diukur dari kemampuan seseorang untuk menemukan selisih Rp 50,- dalam laporan setebal direktori telepon kota Megapolitan Jaya Sentosa, kota yang lebih terkenal karena kemacetannya yang legendaris daripada tingkat kebahagiaan warganya.
+
+Hari Selasa itu berjalan seperti Selasa lainnya: spreadsheet yang menganga, kopi instan yang rasanya seperti harapan yang diseduh, dan desahan kolektif rekan kerja setiap kali jarum jam bergerak sepersekian milimeter mendekati angka lima. Namun, di tengah monotonitas beige tersebut, sebuah anomali terjadi. Bukan meteor jatuh atau invasi alien berbentuk taplak meja (meskipun keduanya tidak akan terlalu mengejutkan di Megapolitan Jaya Sentosa), melainkan sebuah paket misterius di meja Budi. Tidak ada nama pengirim, hanya tulisan tangan miring yang tampak seperti ditulis oleh seekor ayam yang baru belajar kaligrafi: "Untuk Pria yang Membutuhkan Sedikit Simpul dalam Hidupnya."
+
+Isinya? Sebuah dasi kupu-kupu. Bukan sembarang dasi kupu-kupu murahan yang biasa dibeli Budi di obralan akhir tahun. Yang ini terbuat dari sutra yang berkilauan aneh, dengan pola geometris rumit yang tampak berubah-ubah jika dilihat dari sudut berbeda. Warnanya? Sulit dijelaskan. Kadang terlihat seperti biru malam, kadang seperti ungu terong yang sedang merenung, kadang seperti hijau lumut yang baru saja memenangkan lotre. Budi, yang preferensi fesyennya terbatas pada kemeja lengan pendek kotak-kotak dan celana bahan warna khaki, menatap benda itu dengan kebingungan seorang filsuf yang baru saja diberi teka-teki silang dalam bahasa Klingon.
+
+## Kelahiran Seorang Pahlawan yang Tidak Sengaja Modis
+
+Malam itu, Budi diundang ke acara makan malam tahunan asosiasi akuntan—sebuah acara yang tingkat keseruannya setara dengan mengamati cat mengering di ruangan tanpa jendela. Merasa sedikit memberontak (atau mungkin hanya karena tidak menemukan dasi panjangnya yang biasa), Budi memutuskan untuk memakai dasi kupu-kupu misterius itu. Memasangnya adalah sebuah perjuangan epik tersendiri, melibatkan tutorial YouTube, cermin yang berkabut, dan beberapa umpatan pelan yang biasanya ia simpan untuk formulir pajak yang membingungkan.
+
+Perjalanan menuju lokasi acara terganggu oleh pemandangan yang, bahkan untuk Megapolitan Jaya Sentosa, cukup ganjil: sekelompok perampok mengenakan helm berbentuk buah-buahan (Geng Nanas Berduri, demikian mereka dikenal di kalangan kepolisian yang frustrasi) sedang mencoba merampok sebuah toko perhiasan menggunakan pistol air super besar yang diisi… jus nanas pekat.
+
+Dalam kepanikan khas akuntan yang melihat ketidakberesan (kali ini bukan angka, tapi moral), Budi tersandung trotoar yang retak. Saat terjatuh, tangannya secara refleks menggapai dasi kupu-kupunya. Tiba-tiba, dasi itu bergetar hebat. Pola geometrisnya berpendar dengan cahaya lembut berwarna… yah, masih sulit dijelaskan. Dari ujung simpul dasi, meluncur benang-benang sutra transparan sehalus jaring laba-laba tapi sekuat kabel baja, mengikat Geng Nanas Berduri dalam sebuah instalasi seni modern yang membingungkan sebelum mereka sempat menyemprotkan jus nanas ke brankas. Para perampok hanya bisa melongo, terjerat dalam simpul yang elegan, mencium aroma nanas samar dari senjata mereka yang tidak berguna.
+
+Budi, sama terkejutnya dengan para perampok, buru-buru bangkit dan lari tunggang langgang, meninggalkan kekacauan dan beberapa saksi mata yang bersumpah melihat seorang pria berdasi kupu-kupu aneh mengalahkan penjahat dengan… aksesori lehernya. Keesokan harinya, koran lokal memuat berita utama: "Pahlawan Misterius 'Kapten Simpul' Gagalkan Aksi Geng Nanas!" Budi hampir tersedak kopi instannya.
+
+## Petualangan Tekstil dan Ilmuwan Eksentrik
+
+Sejak malam itu, kehidupan Budi yang beige mulai diwarnai nuansa-nuansa yang lebih… mencolok. Ia mulai menggunakan dasi itu secara rahasia. Siang hari ia adalah Budi Santoso, sang penakluk angka. Malam hari (atau kadang-kadang saat istirahat makan siang jika situasinya mendesak), ia adalah Kapten Simpul, pahlawan yang metode operasinya seringkali lebih membingungkan daripada kejahatan yang ia hentikan. Kekuatannya bervariasi. Kadang dasi itu menembakkan benang pengikat, kadang memancarkan gelombang ketenangan absolut yang membuat penjahat tiba-tiba ingin bermeditasi dan membahas perasaan mereka, kadang (dan ini yang paling aneh) membuat semua lampu lalu lintas di radius satu kilometer berubah hijau secara bersamaan, menyebabkan kekacauan lalu lintas yang epik tapi secara ajaib menggagalkan mobil perampok yang kabur.
+
+Namun, ketenaran Kapten Simpul menarik perhatian yang tidak diinginkan. Profesor Alif Dengkul, seorang ilmuwan brilian yang dipecat dari universitas bergengsi karena mencoba menciptakan sweter dari kabut asap, menjadi terobsesi dengan dasi Kapten Simpul. Profesor Dengkul, yang laboratorium rahasianya terletak di bawah sebuah toko cuci kiloan, percaya bahwa dasi itu adalah kunci untuk revolusi tekstil berikutnya (atau setidaknya, cara untuk membuat kaus kaki yang tidak pernah bau).
+
+Profesor Dengkul melancarkan serangkaian rencana licik untuk merebut dasi itu. Ia mengirim robot penyedot debu yang dimodifikasi untuk mengendus sutra langka, menyamar sebagai konsultan fesyen eksentrik yang menawarkan "upgrade gaya" gratis kepada Kapten Simpul, bahkan mencoba membiakkan ngengat raksasa pemakan dasi di ruang bawah tanahnya (eksperimen ini berakhir dengan ngengat-ngengat itu malah memakan semua celana panjangnya). Setiap upaya digagalkan oleh Kapten Simpul dengan cara yang semakin absurd, seringkali melibatkan nasihat bijak dari Ibu Tuti, pemilik warteg langganan Budi, yang tanpa sadar memberikan petunjuk taktis ("Kalau benangnya kusut, coba direndam air cuka, Nak Budi").
+
+## Rahasia di Balik Simpul
+
+Pertarungan puncak terjadi di atas gedung pencakar langit tertinggi di Megapolitan Jaya Sentosa, tempat Profesor Dengkul memasang "Meriam Pembatal Gaya" raksasa yang dirancang untuk melucuti dasi Kapten Simpul dari jarak jauh. Saat berhadapan dengan Profesor Dengkul yang tertawa maniakal, Budi (sebagai Kapten Simpul, tentu saja) menyadari sesuatu. Kekuatan dasi itu tampak berfluktuasi berdasarkan tingkat kecemasannya. Semakin ia panik memikirkan laporan keuangan yang belum selesai, semakin kuat efek dasi itu.
+
+Ternyata, seperti yang kemudian dijelaskan oleh sebuah catatan kecil yang tersembunyi di balik label perawatan dasi (yang baru Budi perhatikan setelah hampir mencucinya dengan pemutih), dasi itu ditenun oleh peradaban kuno yang sangat maju dalam bidang tekstil psiko-reaktif. Sutra Bombyx Mori Stresstivus yang langka itu bereaksi terhadap gelombang otak spesifik yang dipancarkan oleh individu yang mengalami tingkat stres akuntan kronis. Bukan sihir, bukan teknologi super canggih dalam arti konvensional, melainkan semacam bio-feedback tekstil yang sangat, sangat aneh. Dasi itu tidak memberinya kekuatan; dasi itu mengamplifikasi kecemasannya menjadi manifestasi fisik yang aneh. Semakin Budi stres, semakin 'super' dia jadinya. Sebuah konsep yang mengerikan sekaligus agak menyedihkan jika dipikir-pikir.
+
+Mengetahui hal ini, Budi menghadapi Profesor Dengkul. Bukan dengan benang sutra atau gelombang ketenangan, tapi dengan mulai membacakan dengan lantang peraturan perpajakan terbaru tentang amortisasi aset tidak berwujud. Tingkat kebosanan dan kebingungan yang dipancarkan Budi, yang diamplifikasi oleh dasi kupu-kupunya, begitu kuat hingga Meriam Pembatal Gaya milik Profesor Dengkul mengalami korsleting. Sang profesor sendiri jatuh pingsan, bukan karena serangan fisik, tapi karena paparan akut terhadap jargon birokrasi yang mematikan.
+
+## Epilog di Warteg
+
+Budi Santoso kembali ke kehidupan beige-nya, tetapi sekarang dengan sedikit percikan warna (yang masih sulit dijelaskan). Ia masih seorang akuntan, masih stres memikirkan angka, tetapi sekarang ia tahu stresnya bisa disalurkan untuk sesuatu yang… tidak biasa. Dasi kupu-kupu itu tersimpan aman, hanya dikeluarkan saat situasi benar-benar membutuhkan solusi yang melibatkan kecemasan tingkat tinggi dan aksesori leher yang membingungkan.
+
+"Makan apa hari ini, Nak Budi?" tanya Ibu Tuti saat Budi mampir ke wartegnya.
+
+"Biasa Bu, nasi, tempe orek, sama sayur asem," jawab Budi, sambil diam-diam merasakan getaran kecil dari saku jasnya, tempat dasi itu beristirahat. Mungkin hanya ponselnya. Atau mungkin dasi itu merasakan potensi ketidakseimbangan neraca di dapur Ibu Tuti. Siapa tahu? Di Megapolitan Jaya Sentosa, hal-hal aneh adalah menu harian.
+
+---
+
+**Illustration:** "A slightly chubby, middle-aged accountant wearing a ridiculously complex, color-shifting bow tie that glows faintly, standing awkwardly amidst a chaotic street scene in a vibrant Indonesian city. Around him, comical villains dressed as giant tropical fruits are tangled in shimmering, translucent threads emanating from the bow tie. The accountant looks bewildered, holding a briefcase in one hand and nervously adjusting the bow tie with the other. The background features bizarre skyscrapers and chaotic traffic typical of Megapolitan Jaya Sentosa."

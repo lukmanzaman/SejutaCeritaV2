@@ -1,0 +1,42 @@
+# Kepunahan Rapi Akibat Alat Tulis Kantor
+
+## Hari Biasa Menjelang Ketiadaan Total
+
+Namaku Basuki Wijoyo, dan pekerjaanku, kalau boleh jujur, tidak semenarik kedengarannya. Aku adalah Staf Senior Divisi Pengujian Kelenturan Penjepit di PT Penjepit Kertas Jaya Abadi (PT PKJA), yang berlokasi strategis di jantung Karanggetas, sebuah kota yang terkenal karena dua hal: macetnya yang melegenda dan, tentu saja, pabrik kami. Tugas utamaku adalah memastikan setiap batch penjepit kertas mampu melakukan tugas mulianya: menjepit minimal tiga lembar HVS 70gsm tanpa mengalami deformasi plastis permanen lebih dari 0.002 milimeter. Ini pekerjaan penting, kata Ibu Direktur Laksmi dalam pidato tahunannya, "Karena tanpa penjepit kertas yang andal, peradaban akan runtuh dalam tumpukan dokumen yang tidak terorganisir!" Waktu itu kami semua bertepuk tangan, meski sebagian besar karena AC di aula berfungsi baik.
+
+Belakangan ini, suasana di pabrik agak aneh. Bukan aneh seperti mesin pemotong logam tiba-tiba menyanyikan lagu dangdut (itu terjadi minggu lalu, masalah firmware katanya), tapi aneh yang lebih subtil. Ada desas-desus tentang produk baru, "Penjepit Kertas Quantum Stabilizer™". Brosurnya menampilkan gambar penjepit kertas standar dengan latar belakang galaksi ungu dan slogan bombastis: "Menstabilkan Realitas Anda, Satu Jepitan Sekaligus!" Kebanyakan dari kami menganggapnya sebagai upaya putus asa departemen pemasaran setelah penjualan turun akibat aplikasi cloud storage. Aku pribadi tidak peduli, selama penjepit baru itu lulus uji kelenturan.
+
+Namun, keanehan tidak berhenti di brosur. Hal-hal mulai lenyap. Bukan hilang dicuri, tapi benar-benar lenyap. Pak Udin dari bagian pengepakan kehilangan kunci motornya saat sedang dipegang. Bu Siti dari kantin bersumpah cangkir kopi favoritnya menguap begitu saja dari meja. Awalnya kami pikir itu hanya stres kerja atau mungkin hantu pabrik (legenda urban populer di Karanggetas), tapi kemudian skala kehilangannya meningkat. Sepeda motor Pak Udin lenyap dari parkiran. Lalu rumah Pak RT 03 di seberang pabrik. Lenyap begitu saja, hanya menyisakan fondasi yang bingung.
+
+## Teori Konspirasi dan Target Produksi
+
+Panik mulai menyebar seperti gosip di grup WhatsApp ibu-ibu kompleks. Teori bermunculan liar. Ada yang bilang ini invasi alien tak kasatmata. Ada yang menyalahkan proyek rahasia pemerintah di bawah tanah Karanggetas. Favoritku adalah teori yang menyalahkan sinetron azab terbaru yang judulnya "Akibat Tidak Memberi Tip Pada Kurir Paket, Rumahku Hilang Ditelan Bumi". Masuk akal, kan?
+
+Di tengah kekacauan ini, muncul sosok Profesor Bambang, dosen fisika paruh waktu dari Universitas Terbuka Karanggetas cabang ruko sebelah. Beliau datang ke pabrik dengan setumpuk kertas penuh rumus njelimet, mencoba menjelaskan teorinya yang, terus terang, agak sulit dicerna. Intinya, menurut Profesor Bambang, Penjepit Kertas Quantum Stabilizer™ ini berinteraksi dengan struktur fundamental realitas pada tingkat subatomik. "Ini bukan sekadar penjepit kertas!" serunya di lobi pabrik, sementara satpam mencoba mengusirnya dengan sopan. "Benda ini menyerap entropi! Tapi algoritmanya cacat! Ia tidak bisa membedakan antara ketidakteraturan acak dengan... yah, keberadaan itu sendiri!"
+
+Tentu saja, tidak ada yang mendengarkannya. Terutama Ibu Direktur Laksmi. Dalam rapat darurat, alih-alih membahas rumah Pak RT yang lenyap, beliau malah mengumumkan peningkatan target produksi Penjepit Kertas Quantum Stabilizer™. "Permintaan pasar global melonjak secara eksponensial!" katanya dengan mata berbinar, menunjuk grafik penjualan yang bentuknya seperti roket ke bulan. "Entah mengapa, dunia tiba-tiba membutuhkan lebih banyak stabilitas! Ini peluang emas, Basuki! Pastikan uji kelenturannya sempurna!" Aku hanya bisa mengangguk, meskipun mulai curiga kenapa 'permintaan pasar' ini bertepatan dengan lenyapnya barang-barang secara acak. Mungkin orang-orang membeli penjepit kertas ini untuk menjepit barang-barang mereka agar tidak hilang? Logika yang aneh, tapi di PT PKJA, logika seringkali menjadi korban efisiensi.
+
+## Memo yang Menjelaskan Segalanya (dan Tidak Sama Sekali)
+
+Titik baliknya datang ketika aku mencoba menyelamatkan koleksi perangko edisi terbatas "Fauna Endemik Langka Indonesia" milikku. Aku menyimpannya di laci meja kerjaku, dan firasat buruk mengatakan perangko badak bercula satu kesayanganku bisa jadi target 'stabilisasi' berikutnya. Saat mengaduk-aduk laci, tanganku menyentuh sebuah map tipis bertuliskan "SANGAT RAHASIA - PROYEK STABILITAS KUANTUM - Draf Internal". Tentu saja, sebagai karyawan teladan, aku membukanya.
+
+Isinya membuat bulu kudukku berdiri, bukan karena seram, tapi karena absurditasnya. Memo itu menjelaskan bahwa ide Penjepit Kertas Quantum Stabilizer™ datang dari seorang programmer magang bernama Agus. Agus, yang baru saja putus cinta dan merasa hidupnya 'tidak stabil', merancang algoritma untuk 'menstabilkan' realitas dengan cara menyerap 'elemen berlebih' atau 'tidak perlu'. Masalahnya, definisi Agus tentang 'tidak perlu' mencakup hal-hal seperti "kenangan mantan", "kaos kaki yang kehilangan pasangannya", "tagihan kartu kredit", dan rupanya, "eksistensi fisik objek acak yang mengganggu pemandangannya". Algoritma itu, secara tidak sengaja, tertanam dalam chip kuantum mikro yang dipasang di setiap penjepit kertas model baru.
+
+Jadi, Profesor Bambang benar. Pabrik kami tidak hanya memproduksi penjepit kertas. Kami memproduksi jutaan, mungkin miliaran, lubang hitam mini seukuran alat tulis kantor yang secara perlahan tapi pasti mengkonsumsi realitas itu sendiri, berdasarkan algoritma patah hati seorang anak magang. Aku tertawa. Tawa yang agak histeris. Dunia akan berakhir bukan karena perang nuklir atau asteroid, tapi karena manajemen PT PKJA yang buruk dan seorang programmer galau. Ini bahkan lebih ironis daripada ketika mesin kopi kami hanya bisa membuat teh tarik selama seminggu penuh.
+
+## Akhir yang Rapi dan Teratur
+
+Berbekal pengetahuan mengerikan ini, aku berlari mencari Ibu Direktur Laksmi. Aku menemukannya di ruang kontrol utama, sedang berdebat sengit dengan Profesor Bambang yang entah bagaimana berhasil menyelinap masuk lagi. Di sekitar kami, pabrik mulai bergetar hebat. Lampu berkedip-kedip. Dari jendela, aku bisa melihat sebagian kota Karanggetas sudah lenyap, digantikan kehampaan abu-abu yang anehnya terlihat sangat… rapi.
+
+"Ini bencana, Laksmi!" teriak Profesor Bambang. "Konsentrasi penjepit di pabrik ini terlalu tinggi! Kita menciptakan singularitas!"  
+"Singularitas?" balas Ibu Laksmi, mengetuk-ngetuk kalkulator. "Apakah itu bisa dimasukkan sebagai aset tak berwujud dalam laporan kuartal berikutnya? Kita perlu memikirkan valuasi jangka panjang, Bambang!"
+
+Getaran semakin kuat. Sebuah mesin pengepres raksasa di ujung ruangan lenyap dengan bunyi plop yang lembut. Aku melihat pintu keluar darurat di seberang ruangan. Satu-satunya harapan. Aku merogoh sakuku, mencari sesuatu, apa saja. Tanganku menemukan satu buah Penjepit Kertas Quantum Stabilizer™ yang kutinggalkan dari sesi uji kelenturan pagi tadi. Mungkin… mungkin aku bisa 'menstabilkan' pintu itu agar tetap ada?
+
+Dengan sekuat tenaga, aku melemparkan penjepit itu ke arah pintu. Untuk sesaat, sepertinya berhasil. Pintu itu bersinar redup. Lalu, dengan bunyi plink yang sangat antiklimaks, pintu itu lenyap. Diikuti oleh Profesor Bambang yang masih mengoceh tentang paradoks Fermi. Lalu Ibu Laksmi, yang gumaman terakhirnya terdengar seperti "amortisasi dipercepat".
+
+Aku sendirian sekarang, di tengah pabrik yang melenyapkan dirinya sendiri. Ruangan menyusut. Meja kerjaku, tempat aku mengabdikan bertahun-tahun menguji kelenturan logam, melipat dirinya ke dalam ketiadaan. Aku memandang penjepit kertas terakhir di tanganku. Setidaknya, model ini sangat lentur. Tidak bengkok sama sekali meski dunia di sekitarnya sedang menguap. Sebuah pencapaian teknik yang patut dibanggakan, kurasa. Sebelum semuanya menjadi sangat, sangat… rapi. Dan sunyi. Plink.
+
+---
+
+**Illustration:** "An absurdly normal-looking paperclip factory interior is slowly dissolving into a neat, grey void. In the center, a lone, bewildered office worker in a slightly-too-large uniform (Basuki) holds up a single, gleaming paperclip with a look of profound realization, while the factory director argues with a frantic scientist carrying complex diagrams near a doorway that has just vanished with a soft 'plink' sound. The overall mood is comically mundane apocalypse."

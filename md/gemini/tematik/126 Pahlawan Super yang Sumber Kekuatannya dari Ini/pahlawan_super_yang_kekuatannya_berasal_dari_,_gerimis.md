@@ -1,0 +1,47 @@
+# Fenomena Lembab di Kota Para Pecinta Alas Kaki
+
+## Awal Mula Kelembaban yang Bertanggung Jawab
+
+Di kota Ciputat Barat Daya, sebuah entitas urban yang lebih terkenal karena aroma khas pasar jengkolnya daripada prestasi arsitekturalnya, hiduplah seorang pria bernama Slamet Riyanto. Slamet adalah definisi berjalan dari kata 'biasa'. Pekerjaannya adalah mengarsipkan dokumen di kantor kelurahan setempat, sebuah tugas yang melibatkan pertempuran epik melawan debu, staples yang macet, dan perasaan samar bahwa hidupnya mungkin bisa sedikit lebih... signifikan. Namun, Slamet menyimpan rahasia. Rahasia yang, terus terang, agak lembab.
+
+Ketika langit Ciputat Barat Daya memutuskan untuk mengeluarkan ekspresi kesedihan meteorologis dalam bentuk gerimis – bukan hujan lebat yang dramatis, bukan pula mendung abu-abu yang menggantung tanpa tujuan, tapi gerimis yang halus dan persisten – Slamet berubah. Dia menjadi Ksatria Gerimis, pahlawan super lokal yang kekuatannya, ironisnya, hanya berfungsi optimal dalam kondisi cuaca yang membuat orang lain ingin meringkuk di dalam rumah sambil menyeruput teh hangat. Kekuatannya mencakup kelincahan yang membuatnya bisa menghindari genangan air dengan keanggunan penari balet yang terburu-buru, kemampuan meluncur di atas aspal basah seolah-olah disponsori oleh perusahaan semir sepatu, dan "Sentuhan Lembab" yang legendaris – sebuah kontak fisik ringan yang mampu menimbulkan tingkat kerisihan akut pada target, memicu keinginan tak tertahankan untuk segera mandi dan berganti pakaian kering.
+
+## Misteri Sandal Jepit yang Menguap
+
+Masalahnya, menjadi pahlawan super paruh waktu dengan prasyarat cuaca yang spesifik memiliki tantangannya sendiri. Terutama ketika kota sedang dilanda gelombang kejahatan yang paling membingungkan dalam sejarahnya: pencurian massal sandal jepit. Ya, Anda tidak salah baca. Sandal-sandal jepit berbagai merek dan warna lenyap dari depan masjid, teras rumah, dan emperan warteg dengan kecepatan yang mengkhawatirkan. Polisi setempat, dipimpin oleh Inspektur Wibowo – seorang pria yang tampaknya lebih berdedikasi mengisi kolom menurun teka-teki silang daripada kolom laporan kasus – benar-benar bingung. Satu-satunya petunjuk adalah jejak kaki basah yang ditinggalkan pelaku, sebuah anomali mengingat sebagian besar pencurian terjadi saat matahari bersinar terik seolah sedang mengejek para korban yang kini bertelanjang kaki.
+
+Slamet, alias Ksatria Gerimis, merasa terpanggil. Ini jelas kasus untuknya! Tapi, sialnya, Ciputat Barat Daya sedang mengalami periode cuaca cerah yang abnormal. Slamet mencoba segala cara untuk memancing gerimis. Dia menyiram atap seng tetangganya di tengah malam (yang hanya menghasilkan teriakan marah dan ancaman pemanggilan hansip), melakukan ritual tarian hujan yang ia lihat di film dokumenter alam liar (yang hanya menarik perhatian sekumpulan kucing liar yang tampak menilai koreografinya), bahkan mencoba bernegosiasi dengan AC kantor yang rusak, berharap hembusan udaranya bisa secara ajaib memicu kondensasi berskala mikro. Semuanya sia-sia.
+
+Sementara Slamet berjuang melawan kekeringan, Inspektur Wibowo dan timnya menemukan target empuk: Pak Bejo, penjual es keliling yang gerobaknya selalu meninggalkan jejak air mencurigakan. "Jelas dia pelakunya!" seru Inspektur Wibowo di antara sesi mengisi TTS-nya. "Lihat saja, selalu basah di sekitarnya! Pasti kamuflase!" Pak Bejo, seorang pria paruh baya yang hanya ingin menjual es cincau dengan damai, kini menjadi tersangka utama, menghabiskan waktunya bolak-balik ke kantor polisi untuk diinterogasi tentang alibinya saat pencurian sandal terakhir (yang biasanya melibatkan penjelasan detail tentang rasio santan dan gula merah).
+
+Di tengah keputusasaan meteorologisnya, Slamet menemukan sesuatu di salah satu TKP, terselip di antara bekas tapak sandal yang hilang. Sehelai benang berwarna ungu terang, berkilauan aneh di bawah sinar matahari. Terlihat tidak pada tempatnya, seperti flamingo di kutub utara. Tanpa pikir panjang, Slamet memasukkannya ke saku kemeja batiknya. Mungkin berguna, mungkin tidak. Begitulah cara kerja petunjuk, seringkali tidak sopan dan tanpa manual instruksi.
+
+Penyelidikan Slamet membawanya ke Nenek Rohaya, penjual gorengan di dekat masjid agung yang konon melihat sesuatu. "Oh iya, Nak," kata Nenek Rohaya sambil cekatan membalik bakwan di wajan. "Ada orang lari cepat sekali bawa karung. Warnanya... hmm, biru? Atau hijau ya? Kayak warna pisang kepok yang belum mateng betul. Tapi tadi pisangnya bagus-bagus lho, manis. Mau coba?" Slamet meninggalkan warung gorengan dengan perut kenyang tapi kepala semakin pusing. Kesaksian Nenek Rohaya sama membantunya seperti peta harta karun yang digambar di atas tisu bekas.
+
+## Pertarungan di Bawah Rintik yang Ditunggu
+
+Hari Jumat tiba, dan bersamaan dengan itu, pencurian sandal terbesar dalam sejarah Ciputat Barat Daya terjadi di Masjid Agung. Ratusan pasang sandal lenyap saat para jamaah sedang khusyuk menunaikan sholat. Di luar, awan gelap mulai berkumpul, menggantung dengan penuh janji, tapi belum juga menumpahkan isinya. Slamet, yang baru saja selesai sholat dan menemukan sandalnya sendiri (model Swallow biru klasik) ikut raib, merasa campuran antara marah dan panik.
+
+Dan kemudian, terjadilah. Satu tetes. Dua tetes. Lalu rintik-rintik halus mulai turun, membasahi pelataran masjid yang panik. Gerimis! Senyum tipis tersungging di bibir Slamet. Energi aneh mulai mengalir di pembuluh darahnya. Dalam sekejap, pegawai arsip yang membosankan itu lenyap, digantikan oleh Ksatria Gerimis yang siap beraksi.
+
+Dengan kecepatan yang mengejutkan, ia meluncur melintasi halaman masjid yang basah. Di ujung sana, sesosok figur berjas hujan ungu mengkilap sedang berjuang memasukkan karung goni terakhir yang menggembung penuh sandal ke dalam sebuah mobil van butut. Warnanya ungu! Sama seperti benang itu!
+
+Pertarungan pun tak terhindarkan. Ksatria Gerimis meluncur, menghindar, dan sesekali mendaratkan "Sentuhan Lembab"-nya. Pelaku berjas hujan ungu itu, meskipun lincah, tampak semakin terganggu. Dia menggaruk-garuk lehernya, menggeliat tidak nyaman di dalam jas hujannya yang kini terasa lengket dan menjijikkan. "Ugh, rasanya kayak pakai baju belum kering!" gerutunya. Dalam pergulatan yang licin itu, Slamet berhasil menarik ujung lengan jas hujan pelaku, dan benar saja, seutas benang ungu terlepas, identik dengan yang ia temukan sebelumnya.
+
+## Kebenaran yang Anehnya Masuk Akal
+
+Dengan manuver terakhir yang melibatkan seluncuran anggun dan sedikit bantuan dari genangan air yang strategis, Ksatria Gerimis berhasil menjatuhkan lawannya. Jas hujan terbuka, memperlihatkan wajah Dr. Arief Kusumo, seorang mantan ilmuwan BMKG yang wajahnya pernah muncul sekilas di koran lokal beberapa bulan lalu.
+
+"Kenapa, Dokter? Kenapa sandal?" tanya Slamet, masih sedikit terengah.
+
+Dr. Kusumo, sambil mencoba merapikan rambutnya yang lepek, menjawab dengan nada getir. "Mereka menertawakan teoriku! Teori 'Gerimis Mikro Terkendali'! Mereka bilang aku gila! Jadi aku buktikan! Aku ciptakan alat ini," katanya sambil menunjuk sebuah benda aneh mirip pengering rambut yang dimodifikasi di dalam van. "Alat ini bisa menciptakan gerimis lokal kapan pun aku mau! Jejak basah itu? Itu ulahku! Dan sandal-sandal ini..." matanya berkilat aneh, "...adalah bentuk protesku! Protes terhadap masyarakat yang tidak menghargai keindahan subtil dari gerimis! Mereka hanya peduli hujan deras atau panas terik! Tidak ada apresiasi untuk seni rintik-rintik!"
+
+Tepat pada saat itu, mobil patroli Inspektur Wibowo tiba dengan sirene meraung-raung (agak terlambat, seperti biasa). Sang Inspektur keluar, merapikan kumisnya, dan dengan penuh percaya diri berkata, "Nah! Sudah kuduga! Pak Bejo, Anda tertangkap basah!" sebelum menyadari bahwa sosok yang tergeletak di tanah bukanlah penjual es keliling, melainkan seorang pria berjas hujan ungu yang tampak sangat lembab dan kesal. Pak Bejo sendiri terlihat beberapa blok dari sana, sedang berjuang mendorong gerobaknya yang mogok.
+
+Kasus sandal jepit Ciputat Barat Daya pun terpecahkan. Dr. Kusumo diamankan (bersama alat gerimis mininya), dan sandal-sandal dikembalikan kepada pemiliknya (meskipun proses identifikasinya cukup kacau). Slamet Riyanto, sekali lagi, kembali menjadi pegawai arsip biasa. Tidak ada yang tahu perannya malam itu, kecuali mungkin seekor kucing belang yang mengamatinya dari bawah bangku taman dengan tatapan penuh pengertian (atau mungkin hanya lapar).
+
+Duduk di mejanya keesokan harinya, di tengah tumpukan map berwarna krem, Slamet menghela napas. AC kantor masih mati. Dia melirik ke luar jendela. Cerah. Sambil memilah-milah surat masuk, ia menemukan secarik kertas kecil terselip di antara tagihan listrik kelurahan. Tulisan tangan Dr. Kusumo. Bunyinya: "PS: Sandal ukuran 42 warna biru itu pas sekali. Terima kasih." Slamet hanya bisa tersenyum tipis. Mungkin menjadi pahlawan gerimis tidak seburuk itu. Setidaknya, ia tahu seleranya dalam memilih alas kaki cukup dihargai oleh seorang penjahat meteorologis.
+
+---
+
+**Illustration:** "A slightly goofy-looking man in a batik shirt, soaking wet from a very localized drizzle falling only on him, gracefully sliding on a wet pavement like an ice skater, narrowly avoiding a pile of stolen flip-flops. In the background, a confused-looking police officer is intensely studying a crossword puzzle while an angry mob points fingers at an innocent shaved ice vendor."

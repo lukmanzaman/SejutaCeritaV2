@@ -1,0 +1,47 @@
+# Para Penyelamat Berlendir Bumi
+
+## Kota yang Selalu Perlu Payung dan Sedikit Keajaiban Lembek
+
+Namaku Bambang Sumirat, tapi panggil saja Bam. Aku bekerja untuk "Suara Senja", koran lokal yang cetakannya kadang lebih buram dari masa depan pelanggan lotre. Tugasku biasanya meliput berita yang bahkan kucing pun enggan membacanya – pembukaan toko kelontong baru, keluhan warga soal got mampet, atau kontes merpati pos tingkat RT. Namun, beberapa bulan terakhir, Kota Gerimis Abadi, tempatku bernapas (dan seringkali menghirup spora jamur), berubah menjadi sedikit... aneh. Lebih aneh dari biasanya, maksudku.
+
+Semuanya dimulai ketika Pak Bejo, seorang pensiunan pegawai arsip yang hobi utamanya adalah memandangi tembok, tiba-tiba bisa meregangkan lehernya sepanjang selang pemadam kebakaran hanya untuk menyelamatkan seekor anak kucing dari pohon mangga tetangga. Normalnya, orang akan memanggil pemadam kebakaran. Tapi Pak Bejo, setelah tak sengaja menelan sesuatu yang menggeliat saat berkebun di hari yang sangat gerimis, memutuskan untuk mengambil jalan pintas yang elastis. Jadilah ia "Kapten Lumbricus", pahlawan pertama kita yang kekuatannya, sejujurnya, lebih mirip karet gelang yang sudah terlalu sering ditarik.
+
+Tentu saja, satu orang aneh dengan kekuatan super karet belum cukup untuk kota yang bahkan cuacanya pun monoton ini. Tak lama kemudian, muncul Ibu Siti, penjual jamu gendong langgananku (jamu kunyit asamnya lumayan, meski kadang ada rasa tanahnya). Suatu hari, saat sedang meracik jamu di kebun belakang rumahnya yang mungil, ia merasakan getaran aneh dari dalam bumi. Sejak saat itu, Ibu Siti, yang kini dikenal sebagai "Ratu Tanah", bisa membuat kangkung tumbuh setinggi tiang listrik dalam hitungan menit dan konon bisa 'berbicara' dengan tanah. Walaupun menurutku, 'berbicara' itu lebih mirip gumaman tidak jelas saat ia menempelkan telinganya ke trotoar.
+
+Dan yang terakhir, ada Ujang, pemuda pendiam yang sehari-harinya bekerja sebagai penggali kubur (pekerjaan yang cukup stabil di Kota Gerimis Abadi, mengingat tingkat kebosanan warganya). Ujang, alias "Si Penggali Cepat", kini bisa melesat menembus tanah seperti torpedo, muncul di tempat lain dengan sedikit tanah menempel di rambutnya. Sangat berguna, katanya, terutama saat ia terlambat menggali... yah, kau tahu. Semua pahlawan baru ini punya satu kesamaan: mereka bersentuhan dengan tanah, khususnya cacing tanah, sesaat sebelum kekuatan aneh mereka muncul.
+
+## Investigasi Bau Amis (dan Tanah Basah)
+
+Pemimpin redaksiku, Pak Harun, yang antusiasmenya hanya tersulut oleh kenaikan oplah atau diskon kopi sachet, menugaskanku meliput fenomena "Pahlawan Cacing" ini. "Ini emas, Bam! Emas!" serunya sambil menunjuk tumpukan koran kemarin yang belum laku. "Tulis yang heboh! Pembaca suka pahlawan!" Aku hanya mengangguk, membayangkan betapa tidak heroiknya Kapten Lumbricus saat mencoba menghentikan penjambret tapi malah tangannya tersangkut di antena bajaj.
+
+Penyelidikan awalku membawaku ke Dr. Hermanto Wibisono, seorang pria berperawakan kecil dengan kacamata setebal dasar botol soda dan antusiasme berlebihan terhadap segala sesuatu yang berlendir. Di laboratoriumnya yang pengap dan berbau seperti kompos gagal, ia menjelaskan teorinya. "Ini adalah Lumbricus extraordinarius, Bam!" katanya sambil menunjuk tabung reaksi berisi seekor cacing gemuk yang tampak bosan. "Spesies unik! Enzim pencernaannya, ketika berinteraksi dengan medan bio-elektrik manusia dalam kondisi kelembapan tinggi Kota Gerimis Abadi, memicu mutasi laten! Luar biasa, bukan?"
+
+Penjelasannya terdengar sangat ilmiah, mungkin karena ia menggunakan banyak kata berakhiran "-us" dan "-si". Ia bahkan menunjukkan grafik rumit tentang "resonansi kinetik vermikular" yang lebih mirip coretan anak TK. Tapi ada yang aneh. Semua pahlawan ini, sebelum jadi pahlawan, punya hobi atau pekerjaan yang membuat mereka akrab dengan tanah: Pak Bejo berkebun, Ibu Siti meracik jamu dari tanaman herbal, Ujang menggali. Dan Dr. Hermanto tampak terlalu bersemangat, terlalu siap dengan jawabannya. Seperti orang yang sudah menyiapkan contekan sebelum ujian.
+
+Sementara itu, para pahlawan kita mulai beraksi, dengan hasil yang... beragam. Kapten Lumbricus berhasil menghentikan perampokan bank, tapi hanya karena perampoknya terpeleset lendir misterius yang ditinggalkannya saat meregang melewati lobi. Ratu Tanah mencoba membantu korban banjir dengan menumbuhkan 'jembatan' tanaman rambat, yang kemudian roboh karena terlalu berat menahan beban warga yang panik. Si Penggali Cepat pernah salah muncul di tengah rapat dewan kota saat mencoba mengejar pencuri sepeda. Kota Gerimis Abadi memang punya pahlawan, tapi sepertinya instruksi manualnya hilang.
+
+Aku juga memperhatikan efek samping aneh. Kulit mereka jadi lebih lembap, bahkan di hari yang kebetulan tidak terlalu gerimis. Dan yang paling ganjil, mereka semua mengaku kadang punya keinginan aneh untuk... mencicipi tanah. "Hanya sedikit, Bam," kata Pak Bejo malu-malu, "Rasanya mengingatkanku pada masa kecil." Aku mulai curiga, penjelasan Dr. Hermanto terasa terlalu rapi.
+
+## Cacing di Balik Batu (atau Pupuk Gagal)
+
+Insting jurnalisku (yang biasanya hanya aktif saat ada gosip kantor) mulai bekerja. Aku menyelinap kembali ke laboratorium Dr. Hermanto pada malam hari (pintu belakangnya tidak dikunci, tipikal ilmuwan pelupa). Di antara tumpukan jurnal ilmiah tentang reproduksi amuba dan buku "101 Resep Berbahan Dasar Lumut", aku menemukan sebuah buku catatan lusuh.
+
+Isinya bukan tentang Lumbricus extraordinarius. Isinya tentang proyek ambisius Dr. Hermanto menciptakan pupuk super bio-organik menggunakan cacing tanah yang direkayasa secara genetika. Proyek itu gagal total. Cacing hasil rekayasanya memang membuat tanaman tumbuh gila-gilaan, tapi juga menghasilkan enzim aneh yang, yah, kau tahu, memberikan efek samping tak terduga pada manusia yang tak sengaja menelannya. Lumbricus extraordinarius bukan penemuan, tapi kecelakaan laboratorium yang lepas kendali.
+
+Dr. Hermanto panik. Cacing-cacing rekayasanya mulai menyebar lewat sistem drainase kota yang terkenal buruk. Fenomena "pahlawan" ini adalah berkah terselubung baginya. Dengan mempromosikan mereka, ia menciptakan pengalih perhatian sempurna dari potensi bencana ekologis yang disebabkannya. Ia bukan ilmuwan penemu, tapi ilmuwan yang sedang menutupi kesalahannya. Keinginan makan tanah itu? Itu bukan nostalgia masa kecil, tapi tahap awal dari simbiosis aneh yang bahkan Dr. Hermanto sendiri tidak yakin apa ujungnya. Semua penjelasannya tentang "resonansi kinetik vermikular" hanyalah omong kosong yang dibuat-buat.
+
+## Ketika Tanah Membalas (Secara Harfiah)
+
+Kebenaran ini meledak bersamaan dengan pipa air utama di bawah alun-alun kota. Rupanya, aktivitas penggalian Si Penggali Cepat yang tak terkendali, ditambah dengan pertumbuhan akar super cepat dari tanaman-tanaman liar yang 'diberkati' Ratu Tanah (berkat cacing-cacing Dr. Hermanto yang menyebar), telah merusak infrastruktur bawah tanah. Air menyembur, tanah ambles, dan alun-alun kota berubah menjadi kolam lumpur raksasa dalam sekejap.
+
+Di tengah kekacauan, para pahlawan kita mencoba menolong. Kapten Lumbricus berusaha menarik orang-orang dari lumpur, tapi tubuhnya yang terlalu elastis membuatnya lebih mirip ketapel manusia yang lepas kendali. Ratu Tanah mencoba menumbuhkan tanaman penyerap air, tapi malah menciptakan hutan mini yang menjebak lebih banyak orang. Si Penggali Cepat? Ia terjebak di bawah tanah karena terowongannya sendiri runtuh. Situasi ini lebih kacau dari rapat RT yang membahas iuran keamanan.
+
+Aku melihat Dr. Hermanto di pinggir kerumunan, wajahnya pucat pasi. Saat aku mencoba mendekatinya, ia menghilang di balik keramaian, mungkin mencari lubang cacing untuk bersembunyi. Para pahlawan, dengan cara mereka yang kikuk dan nyaris gagal, akhirnya berhasil menstabilkan situasi – lebih karena keberuntungan daripada keahlian.
+
+Aku menulis ceritaku, mengungkap kebenaran tentang Dr. Hermanto dan cacing rekayasanya. Hasilnya? Dianggap sebagai "hoax sensasional" oleh "Suara Senja" (yang lebih tertarik pada foto Kapten Lumbricus tersangkut di tiang lampu) dan diabaikan oleh publik yang lebih suka cerita pahlawan sederhana.
+
+Kota Gerimis Abadi kembali normal, atau senormal kota yang selalu mendung dan kini punya pahlawan berkekuatan cacing. Pak Bejo, Ibu Siti, dan Ujang tetap menjadi pahlawan lokal, meski kini mereka melakukannya dengan sedikit keraguan dan rasa tanah yang samar di mulut mereka. Dr. Hermanto tak pernah terlihat lagi. Apakah cacing-cacing itu akan menimbulkan masalah lebih besar? Apakah simbiosis aneh itu akan mengubah para pahlawan kita? Aku tidak tahu. Yang kutahu, aku butuh kopi. Dan mungkin payung baru. Kota ini sepertinya akan tetap gerimis, dan sedikit lebih berlendir dari sebelumnya.
+
+---
+
+**Illustration:** "A slightly chubby, middle-aged Indonesian man in a makeshift superhero costume resembling earthworm segments (Kapten Lumbricus) is stretching his arm impossibly long to grab a cat from a ridiculously tall, thin tree, but his arm gets tangled comically around a street lamp, while a woman in traditional Javanese attire (Ratu Tanah) accidentally grows a giant pumpkin that blocks the road, and another young man (Si Penggali Cepat) emerges from a neat hole in the sidewalk right into a pile of discarded durian husks. The city background looks perpetually damp and overcast. The style is quirky, cartoonish, and slightly absurd."

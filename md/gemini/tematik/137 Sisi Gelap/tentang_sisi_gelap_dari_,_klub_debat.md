@@ -1,0 +1,45 @@
+# Adu Argumen Sampai Lupa Daratan
+
+## Bergabung dengan Lingkaran Setan Retorika
+
+Budi Santoso, seorang mahasiswa baru yang naifnya bisa membuat malaikat pelindung tertidur karena bosan, mengira bergabung dengan Sanggar Wicara Kritis Universitas Megah Jaya (SWK UMJ) adalah tiket emas menuju pencerahan intelektual. Brosurnya menjanjikan "pengasahan logika" dan "kemahiran berdiplomasi". Kenyataannya lebih mirip pengasahan kewarasan hingga setipis kertas tisu dan kemahiran berdiplomasi setingkat perang dingin antar tetangga karena masalah jemuran.
+
+SWK UMJ bukan sekadar klub debat biasa. Reputasinya mendahului anggotanya, bergema di lorong-lorong kampus seperti gema perut keroncongan di perpustakaan saat ujian akhir. Mereka adalah para gladiator kata-kata, para ksatria silogisme, dan menurut beberapa sumber tak resmi yang biasanya mangkal di warung kopi belakang fakultas, sedikit sinting. Budi, yang pencapaian terbesarnya dalam berargumen sejauh ini adalah meyakinkan ibunya bahwa membeli konsol game terbaru adalah "investasi untuk koordinasi mata-tangan", merasa tertantang sekaligus terintimidasi.
+
+Ruang klub mereka, yang terletak di sudut paling terlupakan gedung kemahasiswaan (di antara gudang alat marching band yang rusak dan toilet yang konon berhantu oleh arwah mahasiswa skripsinya ditolak tiga kali), adalah sebuah anomali. Di satu sisi, penuh piala berkilauan yang memantulkan cahaya neon redup dengan angkuh. Di sisi lain, aromanya merupakan perpaduan kompleks antara kertas tua, kopi instan basi, dan keputusasaan laten. Dindingnya dipenuhi diagram alur argumen yang rumit, kutipan filsuf yang disalahartikan, dan daftar "Logical Fallacy Musuh Bebuyutan Minggu Ini".
+
+## Maestro Dialektika dan Metode Anehnya
+
+Sang maestro di balik tirani retorika ini adalah Pak Wiryo Adikusumo. Seorang pria paruh baya dengan setelan yang selalu licin (seolah disetrika menggunakan tekanan hidrolik) dan kacamata yang bertengger di hidung mancungnya seperti elang yang mengawasi mangsa. Konon, beliau adalah mantan negosiator ulung yang karirnya tamat setelah ia bersikeras selama tiga jam dalam forum internasional bahwa bentuk optimal donat adalah segi delapan, bukan bulat, demi efisiensi gigitan. Pak Wiryo memiliki kebiasaan aneh: mengelap kacamatanya dengan ujung dasi sutranya setiap kali seorang anggota klub melakukan kesalahan logika sekecil post hoc ergo propter hoc yang nyaris tak kentara. Dasinya kini lebih berkilau daripada piala manapun di ruangan itu.
+
+Pelatihan di SWK UMJ melampaui sekadar mempelajari struktur argumen atau teknik sanggahan. Ada sesi "Meditasi Mosi", di mana anggota duduk bersila, mata terpejam, mencoba 'merasakan' kelemahan argumen lawan melalui getaran metafisik. Ada latihan "Tatapan Intimidasi Dialektis", yang pada dasarnya adalah lomba adu pelototan dengan intensitas yang bisa membuat patung menangis. Dan yang paling aneh, ritual mingguan "Pembacaan Terbalik Deklarasi Absurditas", di mana mereka bergumam membaca manifesto klub (yang isinya sebagian besar tentang superioritas argumen deduktif dibandingkan induktif, ditulis dalam font Comic Sans) secara terbalik, konon untuk 'memurnikan niat argumentatif'.
+
+Bintang klub saat itu adalah Larasati Wijaya, dijuluki "Si Penggiling Logika". Seorang mahasiswi semester akhir yang tatapannya bisa membekukan lahar dan senyumnya setajam silet. Larasati mampu membantai argumen terkuat sekalipun hanya dengan mengangkat alis pada waktu yang tepat dan mengajukan pertanyaan retoris yang begitu menusuk hingga lawan bicaranya mempertanyakan seluruh pilihan hidupnya, termasuk keputusan memakai kaus kaki beda warna pagi itu. Rumor mengatakan ia berlatih teknik debatnya dengan berdebat melawan mesin penjual otomatis yang menolak mengeluarkan minumannya. Mesin itu sekarang dilaporkan mengalami krisis identitas dan hanya mengeluarkan bon kosong.
+
+## Di Balik Kilau Piala dan Jerat Absurditas
+
+Seiring berjalannya waktu, Budi mulai menyadari bahwa ada sesuatu yang lebih dari sekadar ambisi akademis di SWK UMJ. Tekanan untuk menang bukan hanya tinggi, tapi sudah mencapai lapisan stratosfer dan melambai ke arah bulan. Kalah debat dianggap bukan sekadar kegagalan, melainkan aib eksistensial yang setara dengan ketahuan menyanyi lagu pop di kamar mandi dengan nada sumbang.
+
+Pak Wiryo sering berbicara dengan nada berbisik tentang "Warisan Mulia", sebuah teknik legendaris yang hanya diajarkan kepada anggota paling senior dan paling stabil secara emosional (kategori yang tampaknya semakin menyusut). Teknik ini, menurut legenda klub yang samar-samar, memungkinkan seorang pendebat untuk memenangkan argumen sebelum argumen itu dimulai, melalui kombinasi postur tubuh yang superior, frekuensi kedipan mata yang tepat, dan penggunaan jeda yang begitu kuat hingga bisa meretakkan fondasi keyakinan lawan.
+
+Budi awalnya mengira "sisi gelap" klub debat adalah politik internal yang licik atau mungkin penggunaan data palsu sesekali. Namun, suatu malam, ketika ia tak sengaja tertinggal di ruang klub untuk mencari kunci motornya yang entah kenapa selalu memilih tempat paling tidak logis untuk bersembunyi, ia menemukan sebuah buku catatan tua milik Pak Wiryo. Isinya bukan strategi debat biasa. Melainkan catatan-catatan rinci, nyaris obsesif, tentang efek samping "Warisan Mulia".
+
+Bukan, efek sampingnya bukanlah kekuatan super atau kekayaan mendadak. Melainkan hal-hal seperti: kecenderungan spontan untuk berdebat dengan bayangan sendiri tentang teori konspirasi pendaratan di bulan, ketidakmampuan memesan makanan di restoran tanpa menyajikan tiga argumen pendukung mengapa nasi goreng lebih superior daripada mie ayam, dan dalam kasus ekstrem yang diberi tanda bintang merah tiga kali, keyakinan mutlak bahwa semua angsa di taman kota sebenarnya adalah mata-mata pemerintah yang menyamar. "Sisi gelap" itu bukanlah kejahatan, melainkan lubang hitam kewarasan yang menganga, didorong oleh teror absolut untuk salah secara logis. Semua ritual aneh itu ternyata adalah upaya putus asa Pak Wiryo untuk mengendalikan efek samping teknik pamungkas tersebut, semacam katup pengaman psikologis yang jelas-jelas bocor.
+
+## Final Nasional dan Keruntuhan Logika
+
+Kejuaraan Debat Nasional adalah puncak dari segalanya. SWK UMJ melaju ke final melawan rival abadi mereka, Klub Diskusi Rasional Universitas Sebelah (KDR US), yang anggotanya terkenal sopan, selalu tepat waktu, dan membosankan luar biasa. Ketegangan di kubu SWK UMJ begitu kental hingga bisa diiris dengan argumen ad hominem.
+
+Di babak final, dengan mosi "Bahwa Roti Tawar Lebih Efektif Sebagai Alat Diplomasi Dibandingkan Rudal Balistik", Larasati tampak berbeda. Matanya berkilat dengan cahaya yang tidak sehat, posturnya tegak kaku, dan ia mulai menerapkan jeda-jeda strategis yang begitu panjang hingga penonton mulai memeriksa arloji dan bertanya-tanya apakah acara sudah selesai. Pak Wiryo di bangku pelatih tampak pucat pasi, tangannya mengelap kacamata dengan kecepatan supersonik.
+
+Larasati tidak mengucapkan sepatah kata pun selama lima menit pertama gilirannya. Ia hanya berdiri, menatap tim lawan, dan sesekali mengedipkan mata dengan pola yang membingungkan. Tim KDR US, yang terbiasa dengan adu data dan kutipan filsuf, tampak gelisah. Ketua tim mereka mulai berkeringat. Anggota kedua secara refleks memeriksa apakah resletingnya tertutup.
+
+Kemudian, Larasati mengangkat satu jari telunjuk. Hanya itu. Satu jari menunjuk ke arah langit-langit auditorium. Keheningan melanda. Para juri saling pandang. Tim lawan membeku. Lalu, entah bagaimana, ketua juri berdiri, mengetuk palu, dan mengumumkan dengan suara bergetar, "Setelah mempertimbangkan... gestur tersebut... kami menyatakan SWK UMJ sebagai pemenang."
+
+Tidak ada yang mengerti apa yang terjadi. Tim KDR US hanya bisa melongo. Pak Wiryo langsung ambruk ke kursinya, menggumamkan sesuatu tentang validitas argumen non-verbal dan perlunya revisi kurikulum. Larasati tersenyum tipis, senyum seseorang yang baru saja meyakinkan alam semesta bahwa dua tambah dua sama dengan ikan teri, lalu berjalan turun panggung dan mulai berdebat sengit dengan tiang bendera di luar auditorium tentang kebijakan moneter.
+
+Budi Santoso memutuskan saat itu juga bahwa karir debatnya telah berakhir. Ia menyerahkan kartu anggotanya kepada Pak Wiryo (yang menerimanya sambil mengelap kacamata dengan kartu itu) dan berjalan keluar, merasa bahwa mungkin ada hal-hal yang lebih penting dalam hidup daripada membuktikan bahwa roti tawar bisa menghentikan perang. Seperti, misalnya, menemukan kunci motornya yang mungkin sedang bersembunyi di bawah pot kaktus di lobi. Dunia ini sudah cukup absurd tanpa perlu ditambah argumen tak bersuara yang bisa memenangkan piala.
+
+---
+
+**Illustration:** "A disheveled university student (Budi) looking utterly bewildered, standing amidst a chaotic debate club room filled with overflowing trophies, nonsensical diagrams on the walls, puddles of spilled instant coffee, and another student (Larasati) intensely arguing with an inanimate flagpole outside the window, while a stressed professor (Pak Wiryo) frantically polishes his glasses with his tie."

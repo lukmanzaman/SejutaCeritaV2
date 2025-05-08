@@ -1,0 +1,39 @@
+# Prosedur Non-Standar Penanganan Keluhan Ektoplasma
+
+## Sebuah Memorandum Internal yang Seharusnya Tidak Pernah Bocor
+
+Kepada: Siapapun yang cukup sial untuk membaca ini.  
+Dari: Ignatius Purbawisesa, Staf Divisi Penanganan Keluhan Entitas Minor Tak Berwujud (DPKEMTB), Departemen Urusan Makhluk Mitologi dan Fenomena Sekitarnya (DUMMYFENS), Cabang Kabupaten Sukamundur.  
+Perihal: Terobosan Revolusioner (dan mungkin sedikit di luar prosedur baku) dalam Menghadapi Entitas Folkloristik Kelas Teri.
+
+Baiklah, mari kita jujur saja. Bekerja di DUMMYFENS cabang Sukamundur ini rasanya seperti mencoba mengatur lalu lintas awan menggunakan peluit pramuka. Kita berurusan dengan fenomena yang definisinya saja sudah tercantum dalam lampiran revisi ke-17 dari buku panduan setebal bantal guling, yang isinya lebih banyak catatan kaki daripada teks utama. Dan apa alat kita? Formulir. Berton-ton formulir. Formulir untuk melaporkan penampakan, formulir untuk meminta pengusiran, formulir untuk mengeluhkan formulir yang hilang. Saya curiga formulir-formulir inilah makhluk mitologi yang sebenarnya.
+
+Bertahun-tahun saya mengabdikan diri (kata yang terlalu mulia, mungkin lebih tepatnya 'terjebak') di departemen ini. Saya telah melihat keluhan tentang pocong yang salah jalan dan berakhir di rapat ibu-ibu PKK, kuntilanak yang hobi mencuri jemuran dalam (khususnya yang berbahan satin), hingga tuyul yang tampaknya memiliki dendam kesumat pribadi terhadap tutup pentil ban motor saya. Metode standar? Isi Formulir Keluhan Entitas Paranormal (FKEP-007 rev. IX), lampirkan bukti (jika ada, dan semoga tidak terlalu berlendir), tunggu disposisi dari atasan (yang kemungkinan besar sedang tertidur pulas dengan mulut sedikit terbuka di mejanya), dan berharap masalahnya hilang sendiri. Efektif? Sama efektifnya dengan mencoba memadamkan api menggunakan bensin.
+
+Maka, setelah perenungan mendalam yang didorong oleh kehilangan misterius sendok teh favorit saya untuk ketiga kalinya minggu ini (saya curiga ini ulah lelembut penggemar kafein), saya mengembangkan serangkaian prosedur non-standar. Sebut saja ini… 'Pendekatan Purbawisesa'. Ya, saya tahu kedengarannya megah, tapi setidaknya tidak serumit 'Protokol Intervensi Non-Kinetik Terhadap Manifestasi Ektoplasmik Sub-Dimensional Tingkat Rendah'.
+
+## Metode Ilegal Tapi Manjur ala Purbawisesa
+
+Pertama, lupakan FKEP-007. Formulir itu terlalu jujur. Yang kita butuhkan adalah formulir yang memicu respons birokrasi lebih cepat. Saya menemukan bahwa Formulir Klaim Kerusakan Aset Kantor Akibat Bencana Alam Minor (FKKABM-04C) jauh lebih efektif. Ketika tuyul itu menyembunyikan stapler saya lagi, saya tidak melaporkan 'gangguan entitas kerdil kleptomaniak'. Saya melaporkan 'kerusakan fungsi kerja akibat fluktuasi seismik mikro tak terdeteksi yang secara spesifik menargetkan alat tulis kantor'. Ajaibnya, stapler baru muncul di meja saya keesokan harinya, mungkin karena bagian logistik lebih takut pada gempa bumi daripada tuyul.
+
+Kedua, masalah entitas auditori – suara-suara aneh di malam hari, ketukan misterius, cekikikan di lorong arsip (yang biasanya hanya Pak Broto dari bagian arsip yang tertawa sendiri membaca arsip kasus lama). Peraturan resmi menyarankan penggunaan 'mantra penenang standar' yang harus dibacakan dengan intonasi datar dan volume rendah. Hasilnya? Nol besar. Pendekatan Purbawisesa? Manfaatkan aset kantor yang tidak terduga: sound system aula serbaguna yang biasanya hanya dipakai untuk senam pagi setiap Jumat Kliwon. Saya menemukan bahwa memutar lagu dangdut koplo lawas dengan volume mendekati ambang batas pecahnya gendang telinga ternyata cukup efektif mengusir hampir semua jenis gangguan sonik non-fisik. Mungkin mereka tidak tahan dengan liriknya, atau mungkin getaran bassnya mengganggu frekuensi ektoplasmik mereka. Siapa peduli? Yang penting lorong jadi sunyi, kecuali mungkin keluhan dari Pak Lurah Gaib di ruang sebelah yang tidurnya terganggu.
+
+Ketiga, penampakan visual minor. Bayangan melintas, sosok samar di sudut mata, atau yang paling menyebalkan, jejak kaki basah misterius di lantai yang baru dipel. Prosedur standar melibatkan pemasangan 'kamera pengawas spektral' (yang selalu rusak) dan analisis rekaman buram oleh tim ahli (yang biasanya menyimpulkan itu hanya 'artefak lensa' atau 'serangga terbang'). Metode saya? Jauh lebih pragmatis. Saya mengajukan permintaan 'peningkatan kualitas pencahayaan koridor untuk alasan keselamatan dan kesehatan kerja (K3)' melalui Formulir Permohonan Perbaikan Fasilitas (FPPF-11B). Hasilnya? Lampu koridor diganti dengan jenis LED super terang yang sinarnya bisa membuat vampir paling bandel sekalipun berpikir dua kali untuk nongkrong. Penampakan visual berkurang drastis. Mungkin mereka silau, mungkin mereka malu tampil di bawah sorotan seterang itu. Sekali lagi, efektivitas mengalahkan teori.
+
+## Sebuah Penyingkapan yang Tidak Terlalu Mengejutkan
+
+Tentu saja, metode saya ini, katakanlah, sedikit menyimpang dari peraturan DUMMYFENS Bab IV Pasal 12 ayat 3b tentang 'Penggunaan Sumber Daya Secara Bertanggung Jawab dan Sesuai Peruntukan Entitas'. Ada beberapa memo peringatan terselip di bawah pintu kantor saya (mungkin dikirim oleh jin pengantar surat?). Tapi hasilnya nyata. Keluhan dari masyarakat tentang gangguan kelas teri menurun. Produktivitas (dalam hal mengisi formulir lain) sedikit meningkat.
+
+Namun, ada satu hal yang baru saya sadari belakangan ini, setelah secara tidak sengaja menemukan tumpukan laporan investigasi internal yang 'hilang' di bawah tumpukan majalah bekas di ruang istirahat. Laporan itu, yang ditulis oleh seorang auditor internal yang terlalu bersemangat (dan mungkin kini sudah dipindahkan ke cabang Antartika), menyimpulkan sesuatu yang… antiklimaks.
+
+Ternyata, 'fluktuasi seismik mikro' yang menghilangkan stapler adalah ulah tikus got yang bersarang di bawah meja saya. Suara cekikikan di lorong arsip memang benar-benar Pak Broto yang membaca ulang laporan kasus lawak tahun 70-an. Dan jejak kaki basah? Itu berasal dari dispenser air yang bocor halus di ujung koridor. Lagu dangdut koplo itu rupanya sukses mengusir tikus-tikus yang selama ini membuat suara berisik di plafon. Lampu LED super terang itu membuat Pak Broto enggan tertawa keras-keras karena merasa terlalu diawasi, dan membuat petugas kebersihan lebih mudah melihat dan membersihkan bocoran dispenser.
+
+Jadi, apakah metode 'ilegal' saya benar-benar menangani makhluk mitologi? Mungkin tidak secara langsung. Tapi metode itu, secara tidak sengaja, memperbaiki masalah-masalah duniawi yang selama ini kita salah artikan sebagai gangguan paranormal. Pendekatan Purbawisesa ternyata lebih efektif menangani masalah nyata daripada masalah gaib. Ironis, bukan?
+
+Saya kira, pada akhirnya, musuh terbesar kita bukanlah kuntilanak, tuyul, atau entitas tak berwujud lainnya. Musuh terbesar kita adalah birokrasi yang lamban, fasilitas kantor yang bobrok, dan kecenderungan kita sendiri untuk mencari penjelasan supernatural untuk hal-hal yang sebenarnya sangat membosankan dan biasa saja.
+
+Sekarang, permisi, saya harus mengisi Formulir Permintaan Pengadaan Sendok Teh Baru (FPPSB-01Z). Kali ini, saya akan menambahkan catatan tentang potensi gangguan 'poltergeist peminum kopi'. Siapa tahu berhasil.
+
+---
+
+**Illustration:** "A cluttered, dimly lit government office cubicle in Sukamundur, Indonesia. Ignatius Purbawisesa, a stressed-looking bureaucrat in a slightly askew batik shirt, is triumphantly holding a brand new stapler above his head like a trophy. On his desk are stacks of forms, a half-eaten plate of pecel lele, and a small, almost invisible toyol figure hiding behind the monitor, looking annoyed. In the background, a flickering fluorescent lamp casts long shadows, and through the grimy window, a faint, ghostly image of a kuntilanak seems to be eyeing laundry hanging on a line outside, looking confused by the bright new LED streetlamp."

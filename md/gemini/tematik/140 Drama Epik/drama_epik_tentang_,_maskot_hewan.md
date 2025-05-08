@@ -1,0 +1,41 @@
+# Konspirasi Kostum Di Kota Tepian Sungai
+
+## Prolog Mengenai Pentingnya Sebuah Bulu Palsu
+
+Di kota Rengginang Jaya, sebuah entitas urban yang eksistensinya lebih sering terkonfirmasi melalui keluhan macet daripada prestasi gemilang, ada satu hal yang dianggap lebih sakral daripada jadwal kereta api tepat waktu: maskot. Ya, makhluk-makhluk berkostum besar, berkeringat deras di dalamnya, yang melambangkan segala hal mulai dari tim sepak bola lokal yang prestasinya medioker hingga merek obat nyamuk yang lebih terkenal karena iklannya yang mengganggu. Bagi orang luar, mereka hanyalah manusia yang dibayar untuk melambai-lambai dengan kikuk. Namun bagi kami, warga Rengginang Jaya yang tercerahkan (atau setidaknya begitu menurut kolom opini saya di "Suara Rengginang"), mereka adalah pilar peradaban, gladiator modern yang bertarung bukan dengan pedang, melainkan dengan senyum permanen dan kepala kebesaran.
+
+Dan Pekan Raya Maskot Tahunan adalah Colosseum kami. Momen puncak di mana para titan berbulu palsu ini berkumpul, bukan untuk bertarung sampai mati (meskipun beberapa insiden senggolan tak sengaja hampir mengarah ke sana), tetapi untuk merayakan... yah, keberadaan mereka. Sebagai jurnalis investigasi khusus dunia permaskotan (jabatan yang saya ciptakan sendiri, karena siapa lagi yang cukup visioner?), saya, Pak Bejo, mencium aroma drama bahkan sebelum stan penjual kembang gula dibuka. Ini bukan sekadar parade; ini adalah medan pertempuran terselubung bagi supremasi maskot.
+
+## Awal Mula Perpecahan: Insiden Ekor dan Ambisi Kadal Kecil
+
+Ketegangan sudah terasa sejak tahun lalu, dalam peristiwa yang kini dikenal sebagai "Insiden Ekor Terinjak yang Mengguncang Fondasi Permaskotan". Beki si Bekantan, maskot kebanggaan Persereng (yang musim lalu nyaris degradasi, tapi itu detail teknis), secara tidak sengaja (atau begitu katanya) menginjak ekor panjang nan lentur milik Cici si Cicak, ikon lincah dari obat nyamuk "Anti-Nyam". Cici, yang ambisinya melampaui ukuran tubuhnya yang mungil (dalam skala maskot, tentu saja), meyakini ini adalah sabotase terencana untuk menghambat manuver lincahnya di depan juri "Maskot Paling Fotogenik". Beki, dengan ekspresi murung permanen yang terpasang di wajah bekantannya, hanya menggumamkan sesuatu tentang "ekor bodoh yang menjulur ke mana-mana".
+
+Sejak saat itu, perang dingin terjadi. Tatapan sinis (sejauh mungkin dilakukan dari balik mata jala kostum), bisik-bisik di ruang ganti maskot, dan sabotase kecil-kecilan seperti menyembunyikan kipas angin portabel atau menukar botol air minum dengan air rendaman kaus kaki (ini belum terkonfirmasi, tapi rumornya kuat). Dan di tengah semua ini, berdirilah Dodo si Domba Garut, maskot Dinas Pariwisata yang bijaksana, atau setidaknya terlihat begitu karena gerakannya yang lambat dan tatapannya yang kosong. Ia adalah semacam sesepuh, sang penengah yang usahanya lebih sering menghasilkan keheningan canggung daripada perdamaian.
+
+## Misteri Kostum Hilang dan Komite Tak Berguna
+
+Drama sesungguhnya dimulai tiga hari sebelum parade puncak. Kostum kebesaran Dodo si Domba – sebuah mahakarya wol sintetis dengan tanduk melingkar yang mengilhami rasa hormat (atau kantuk) – lenyap dari ruang penyimpanan khusus maskot VVIP (Very Very Important Pet). Kepanikan melanda Departemen Kehumasan dan Permaskotan. Bu Retno, sang kepala departemen yang efisiensinya berbanding terbalik dengan jumlah formulir yang harus diisinya, segera bertindak dengan cara birokratis paling klasik: membentuk komite. Lahirlah KIKKM – Komite Investigasi Kehilangan Kostum Maskot – sebuah badan ad hoc yang rapat pertamanya dihabiskan untuk memperdebatkan jenis font yang paling sesuai untuk kop surat resmi mereka.
+
+Kecurigaan, seperti lalat pada nangka busuk, segera mengerubungi Cici dan Beki. Cici, dengan kelincahannya, dianggap mampu menyelinap masuk dan keluar tanpa terdeteksi. Beki, dengan dendam kesumatnya pada Dodo yang selalu memenangkan polling "Maskot Terfavorit" (meskipun tidak melakukan apa-apa selain berdiri diam), jelas punya motif. Saya, tentu saja, sudah menerbitkan artikel spekulatif berjudul "Serigala Berbulu Cicak? Konspirasi Mengguncang Pekan Raya Maskot!", yang laris manis tapi membuat Bu Retno mengancam akan mencabut kartu pers saya (lagi).
+
+Petunjuk-petunjuk mulai bermunculan, membingungkan sekaligus menggoda. Secuil glitter ungu ditemukan di dekat gantungan kostum Dodo yang kosong – warna yang sama sekali tidak ada dalam palet warna maskot manapun. Lalu, tercium aroma samar durian, buah yang musimnya sudah lewat dan secara universal dilarang di area ber-AC seperti ruang penyimpanan maskot. Apakah ini kode rahasia? Pesan tersembunyi dari sindikat pencuri kostum internasional? Teori-teori liar berterbangan lebih cepat dari Cici yang mengejar nyamuk imajiner. KIKKM mengadakan rapat darurat kedua untuk membahas signifikansi filosofis glitter ungu dalam konteks keamanan maskot.
+
+## Kebenaran yang Mengecewakan dan Anti-Klimaks yang Agung
+
+Investigasi saya (yang melibatkan menyogok petugas kebersihan dengan sebungkus rokok kretek dan janji tidak akan mengutip namanya) akhirnya membuahkan hasil yang... yah, agak mengecewakan bagi seorang pencari drama epik seperti saya.
+
+Ternyata, kostum Dodo tidak dicuri. Ia hanya "dipinjam" tanpa izin oleh Pak Mamat, petugas kebersihan baru yang polosnya melampaui batas kewajaran. Melihat kostum itu "agak kotor", Pak Mamat, dengan niat baik yang salah kaprah, membawanya ke laundry langganannya di ujung gang, yang kebetulan bersebelahan dengan kios dangdut keliling yang baru saja selesai manggung semalam suntuk. Glitter ungu itu? Sisa dekorasi panggung yang menempel di gerobak laundry. Bau durian? Bekal makan siang Pak Mamat yang dibungkus daun pisang dan diletakkan di dekat tumpukan kostum Dodo yang menunggu giliran cuci kering.
+
+Tidak ada konspirasi. Tidak ada sabotase. Hanya kombinasi sempurna antara ketidaktahuan prosedur, kebersihan yang kurang terjaga, dan kecintaan pada durian di waktu yang salah. Kebenaran ini begitu membosankan, begitu tidak epik, sehingga saya hampir menolak untuk memercayainya. Ini seperti mengharapkan pertempuran antar dewa, tapi yang didapat hanyalah argumen tentang siapa yang giliran mencuci piring.
+
+## Resolusi yang Dipaksakan dan Epilog yang Biasa Saja
+
+Kostum Dodo kembali tepat waktu, sedikit beraroma pelembut pakaian beraroma lavender yang samar-samar tertutup bau durian, tapi setidaknya utuh. Parade puncak berlangsung meriah, meskipun ada sedikit ketegangan saat Beki dan Cici harus berbagi panggung apung berbentuk buah Rengginang raksasa. Mereka tidak saling bicara, tapi setidaknya tidak saling dorong ke sungai. Dodo si Domba, dalam kostumnya yang baru kembali, berdiri diam seperti biasa, mungkin merenungkan makna keberadaan atau mungkin hanya kepanasan.
+
+Bu Retno, dalam konferensi pers pasca-acara, dengan bangga mengumumkan keberhasilan KIKKM dalam "mengamankan kembali aset berharga kota melalui prosedur investigasi yang cermat dan rahasia", tanpa menyebutkan peran Pak Mamat atau laundry ujung gang. Saya, demi menjaga keharmonisan (dan kartu pers saya), menulis artikel penutup berjudul "Persatuan dalam Keragaman Bulu: Pekan Raya Maskot Ditutup dengan Semangat Rekonsiliasi", yang penuh dengan metafora dangkal dan mengabaikan fakta bahwa Beki masih menyimpan dendam soal ekor itu.
+
+Kehidupan di Rengginang Jaya kembali normal. Para maskot kembali ke rutinitas mereka: melambai di pertandingan, membagikan brosur, dan sesekali terlibat dalam persaingan konyol di ruang ganti. Drama epik yang saya harapkan ternyata hanyalah gelembung sabun administrasi yang pecah tanpa suara. Tapi hei, setidaknya saya punya bahan tulisan untuk minggu depan. Mungkin tentang bahaya laten glitter ungu bagi keamanan nasional? Ide bagus.
+
+---
+
+**Illustration:** "A chaotic backstage scene at a mascot festival in a slightly rundown Indonesian town hall. A grumpy-looking Bekantan (proboscis monkey) mascot is awkwardly trying to avoid stepping on the tail of a hyperactive Cicak (lizard) mascot. In the background, a clueless janitor is trying to stuff a large, fluffy Domba Garut (sheep) costume into a small laundry bag next to a discarded durian husk. A stressed-out official lady in batik is yelling into a phone, surrounded by useless committee members arguing over a flowchart covered in glitter."

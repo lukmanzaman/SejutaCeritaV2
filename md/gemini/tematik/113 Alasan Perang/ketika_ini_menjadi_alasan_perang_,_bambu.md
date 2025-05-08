@@ -1,0 +1,48 @@
+# Protokol Serat Berduri
+
+## Perihal Batas dan Serat yang Menggoda
+
+Di sudut dunia yang begitu tidak signifikan sehingga bahkan para kartografer paling teliti pun sering menggambarnya sebagai "area yang agak membosankan di sebelah sana," terbentanglah dua entitas politik yang saling menatap dengan curiga melintasi perbatasan yang ditandai oleh, yah, sebagian besar adalah imajinasi dan beberapa patok kayu yang lapuk. Di sebelah kiri peta (jika Anda memegangnya dengan benar, yang sering kali tidak terjadi) adalah Republik Demokrasi Semu Suka Makmur (RDSM), dan di sebelah kanan adalah Konfederasi Monarki Otonom Sentosa Jaya (KMOSJ). Hubungan mereka biasanya berkisar antara ketidakpedulian sopan hingga pertengkaran sengit mengenai hak siar eksklusif kompetisi meniup gelembung sabun antarprovinsi.
+
+Namun, perdamaian yang rapuh ini—jika Anda bisa menyebut gencatan senjata pasif-agresif sebagai perdamaian—terancam oleh sesuatu yang jauh lebih mendasar, lebih primordial, dan terus terang, lebih berserat: sepetak rumpun bambu. Bukan sembarang bambu, perlu dicatat. Ini adalah Bambusa Lignum Acuminatum Prime, atau seperti yang dikenal oleh para ahli tusuk sate lokal (sebuah profesi yang dihormati di kedua negara), Bambu Primadona. Seratnya memiliki keseimbangan sempurna antara kekakuan dan fleksibilitas, mampu menahan beban tiga potong daging sapi ukuran sedang dan sebongkah nanas tanpa melengkung atau patah, sambil melepaskan aroma samar pinus saat dipanaskan—kunci sukses Sate Khas Perbatasan yang legendaris.
+
+Rumpun bambu sialan ini, selama beberapa generasi, tumbuh dengan bahagia tepat di tengah Garis Demarkasi Hipotetis Yang Diragukan (GDHYD), zona abu-abu selebar tiga meter yang diperebutkan dengan semangat yang biasanya hanya diperuntukkan bagi tempat parkir terakhir di pusat perbelanjaan saat diskon akhir tahun. Selama bertahun-tahun, kedua belah pihak secara diam-diam memanen bambu dari sisi mereka masing-masing, sebuah praktik yang diatur oleh kode etik tak tertulis yang serumit aturan permainan kriket yang dijelaskan oleh orang yang sedang mabuk.
+
+## Eskalasi Tak Terhindarkan dan Diplomasi yang Dipertanyakan
+
+Masalah dimulai ketika Menteri Pertanian RDSM, Bapak Barnabas Tjitrosumarjo—seorang pria yang antusiasmenya terhadap hortikultura hanya dilampaui oleh kecintaannya pada dasi kupu-kupu bermotif sayuran—mengklaim dalam sebuah pidato yang berapi-api bahwa analisis spektral terbaru (yang dilakukan menggunakan aplikasi ponsel murah) membuktikan bahwa 92.7% nutrisi terbaik Bambu Primadona berasal dari tanah RDSM. Ini, katanya, memberikan RDSM hak kedaulatan penuh atas seluruh rumpun.
+
+KMOSJ, tentu saja, tidak tinggal diam. Penasihat Agung Bidang Kehutanan dan Tetek Bengek Lainnya, Pangeran Adipati Wiranatakusumah IV (yang lebih suka dipanggil "Wira," terutama setelah gelas anggur ketiganya), membalas dengan merilis studi tandingan setebal 500 halaman (sebagian besar terdiri dari gambar lanskap yang menenangkan dan resep kue tradisional) yang menyatakan bahwa pola angin dominan membawa serbuk sari bambu secara eksklusif dari wilayah KMOSJ, sehingga menjadikan mereka pemilik spiritual dan biologis yang sah.
+
+Situasi memanas lebih cepat daripada wajan penggorengan yang ditinggal di atas kompor menyala. Media di kedua negara mengipasi api dengan tajuk berita seperti "SERBU! REBUT KEMBALI SERAT KITA!" (RDSM) dan "BAMBU KAMI ATAU MATI! (Mungkin Tidak Secara Literal, Tapi Anda Paham Maksudnya)" (KMOSJ). Para "pakar bambu" bermunculan di acara bincang-bincang pagi, masing-masing dengan teori yang lebih aneh dari sebelumnya tentang asal-usul kosmik rumpun bambu tersebut. Seorang profesor emeritus bahkan berspekulasi bahwa bambu itu mungkin adalah antena yang ditinggalkan oleh peradaban alien kuno untuk berkomunikasi melalui getaran tusuk sate. Dia tidak diundang lagi.
+
+Upaya diplomatik diluncurkan dengan tingkat kompetensi yang membuat orang bertanya-tanya apakah para diplomat dipilih melalui undian acak di festival desa. Utusan khusus dari Aliansi Negara-Negara Pecinta Serat (ANPS), seorang wanita bernama Helga Bjornsdottir yang terkenal karena kemampuannya tertidur dengan mata terbuka selama negosiasi yang membosankan, mencoba menengahi. Pertemuan pertamanya gagal total ketika perwakilan RDSM dan KMOSJ menghabiskan tiga jam berdebat tentang bentuk ideal ujung tusuk sate (runcing versus sedikit tumpul). Helga dilaporkan terlihat sedang merajut syal selama perdebatan sengit tersebut.
+
+## Mobilisasi dan Strategi Bambu Runcing
+
+Ketika diplomasi gagal (seperti yang sering terjadi ketika melibatkan serat kayu dan ego nasional), kedua belah pihak mulai mempersiapkan kemungkinan terburuk. RDSM membentuk "Divisi Infanteri Bambu Taktis," yang anggotanya dilatih dalam seni bela diri menggunakan batang bambu segar dan, yang lebih mengkhawatirkan, melempar potongan bambu runcing dengan akurasi yang meresahkan. Slogan mereka: "Satu Tusukan, Satu Musuh (Atau Setidaknya Membuat Mereka Mengaduh)."
+
+KMOSJ, tidak mau kalah dalam hal absurditas militer, meluncurkan "Program Perisai Bambu Deflektif." Idenya adalah untuk membuat perisai besar dari anyaman bambu yang, menurut para insinyur kerajaan (yang sebelumnya merancang air mancur berbentuk angsa yang bisa bersin), dapat membelokkan proyektil bambu runcing musuh kembali ke arah mereka. Uji coba pertama berakhir bencana ketika perisai itu malah berfungsi sebagai trampolin raksasa, melontarkan prajurit uji coba malang itu ke ladang jagung tetangga.
+
+Dunia menyaksikan dengan campuran antara geli dan ngeri. Bursa taruhan internasional dibuka untuk memprediksi hasil "Perang Bambu Pertama"—apakah akan berakhir dengan kemenangan RDSM, kemenangan KMOSJ, atau kedua belah pihak secara tidak sengaja membakar seluruh rumpun bambu saat mencoba memasak sate kemenangan terlalu dini.
+
+## Wahyu yang Tidak Diduga dan Kedatangan Serangga
+
+Tepat ketika genderang perang mulai ditabuh (secara harfiah, KMOSJ telah menugaskan pembuatan genderang perang raksasa dari bambu tua, yang menghasilkan suara lebih mirip keluhan kerbau yang sakit perut), sebuah wahyu muncul dari sumber yang paling tidak terduga: Pak Bejo dan Bu Siti.
+
+Pak Bejo, seorang petani dari RDSM, dan Bu Siti, seorang petani dari KMOSJ, yang ladangnya berbatasan langsung dengan rumpun bambu keramat itu, secara kebetulan bertemu di dekat GDHYD saat sama-sama sedang mencari ayam mereka yang hilang (ayam-ayam di wilayah itu terkenal suka berpetualang lintas batas). Setelah bertukar keluh kesah tentang harga pupuk dan perilaku ayam yang tidak bisa diandalkan, percakapan beralih ke bambu.
+
+"Kau tahu," kata Pak Bejo sambil menggaruk kepalanya yang tidak gatal, "Bambu itu rasanya agak beda akhir-akhir ini. Satay buatanku jadi kurang mantap."  
+"Benar!" seru Bu Siti. "Suamiku bilang seratnya jadi lebih rapuh. Kemarin tiga tusuk patah pas lagi dibakar!"
+
+Didorong oleh rasa penasaran (dan sedikit kebosanan), mereka memutuskan untuk memeriksa lebih dekat. Dengan menggunakan kaca pembesar pinjaman dari cucu Bu Siti (yang bercita-cita menjadi detektif serangga), mereka menemukan sesuatu yang mengejutkan. Di pangkal batang bambu, tersembunyi di bawah dedaunan, ada plakat logam kecil yang berkarat. Dengan susah payah, mereka membersihkannya. Tulisannya: "Properti Eksperimental Departemen Pertanian Internasional. Varietas: Bambusa Imitatio Fictitia. TIDAK UNTUK DIKONSUMSI ATAU DIGUNAKAN SEBAGAI ALAT PERANG. Mengandung pemanis buatan dan sedikit zat pewarna hijau."
+
+Ternyata, rumpun bambu yang diperebutkan itu bahkan bukan Bambusa Lignum Acuminatum Prime asli. Itu adalah varietas hibrida percobaan yang ditanam 30 tahun lalu oleh tim peneliti internasional yang lupa mencabutnya setelah proyek mereka kehabisan dana. Bambu "Primadona" yang asli telah punah secara lokal dua dekade sebelumnya karena penyakit jamur misterius. Seluruh sengketa, patriotisme tusuk sate, strategi militer bambu runcing—semuanya didasarkan pada bambu palsu.
+
+Sebelum berita mengejutkan ini sempat sampai ke ibu kota masing-masing (karena Pak Bejo dan Bu Siti memutuskan untuk minum teh dulu dan membahas harga tomat), terjadi peristiwa lain. Kawanan besar belalang jenis baru, Locusta Devorator Maximus, yang tertarik oleh aroma manis buatan dari bambu palsu, turun dari langit seperti awan hijau yang lapar. Dalam hitungan jam, mereka melahap habis seluruh rumpun bambu, tidak menyisakan apa pun kecuali tunggul-tunggul menyedihkan dan plakat logam yang sekarang tampak sangat ironis.
+
+Perang Bambu Pertama berakhir bahkan sebelum dimulai, bukan karena diplomasi atau akal sehat, tetapi karena intervensi serangga rakus dan kebenaran pahit tentang bambu palsu. RDSM dan KMOSJ, setelah beberapa saat saling menyalahkan secara canggung, diam-diam membubarkan pasukan bambu mereka dan kembali ke pertengkaran lama mereka tentang hak siar kompetisi meniup gelembung sabun. Bagaimanapun, beberapa tradisi memang layak dipertahankan. Dan tusuk sate? Yah, mereka terpaksa beralih menggunakan logam. Kurang otentik, memang, tapi setidaknya tidak memicu konflik internasional.
+
+---
+
+**Illustration:** "A comical scene depicting two opposing armies facing each other across a flimsy border marker. One army, dressed in slightly ill-fitting green uniforms, wields sharpened bamboo sticks with exaggerated menacing expressions. The opposing army, in blue uniforms, awkwardly holds large, crudely woven bamboo shields. In the middle ground, the disputed bamboo patch is being devoured by a massive, comical swarm of bright green locusts with googly eyes. In the foreground, two farmers, a man and a woman, are calmly sharing tea, oblivious to the military absurdity behind them."

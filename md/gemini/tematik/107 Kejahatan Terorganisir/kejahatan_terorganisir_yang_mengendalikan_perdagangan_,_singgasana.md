@@ -1,0 +1,51 @@
+# Kursi Salah Duduk Nasib Tak Terduga
+
+## Sebuah Introduksi yang Tidak Perlu Mengenai Ketidaknyamanan Birokratis
+
+Clarence Buttersworth bukanlah tipe orang yang Anda harapkan bekerja untuk organisasi yang, jika Anda bertanya pada orang yang salah di bar yang remang-remang pada malam Selasa ketiga setiap bulan ganjil, mungkin akan digambarkan sebagai sindikat kejahatan terorganisir. Clarence lebih mirip tipe pria yang kegembiraan terbesarnya adalah menemukan diskon ganda pada biskuit jahe favoritnya atau berhasil menyusun laporan pengeluaran tanpa ada satu pun angka di kolom yang salah. Namun, nasib, atau mungkin hanya kekeliruan administrasi SDM yang monumental, telah menempatkannya sebagai Akuntan Junior di Konsorsium Kursi Kenyamanan Internasional (KKKI). Nama yang terdengar begitu megah dan membosankan sehingga tidak ada yang pernah curiga bahwa bisnis utama mereka melibatkan perolehan dan distribusi, secara kurang-lebih-legal, berbagai macam singgasana.
+
+Bukan singgasana plastik murahan yang Anda lihat di pesta ulang tahun anak-anak, tentu saja. Kita bicara tentang singgasana asli – atau setidaknya yang terlihat cukup asli – yang dipesan oleh jenis klien tertentu: diktator negara mikro yang baru naik daun, pemimpin sekte karismatik dengan selera interior yang dipertanyakan, atau CEO perusahaan teknologi yang merasa kursi kantor ergonomis seharga lima belas juta rupiah belum cukup memancarkan aura kekuasaan absolut. Clarence sendiri tidak terlalu peduli pada aspek "singgasana" dari bisnis ini. Baginya, itu hanyalah "Aset Tetap Bergerak Kategori Alfa" dalam spreadsheet-nya. Pekerjaannya adalah memastikan angka-angkanya cocok, sebuah tugas yang semakin sulit mengingat kecenderungan KKKI untuk beroperasi dalam kerangka kerja yang tampaknya dirancang oleh seseorang yang mabuk teh kamomil dan terinspirasi oleh diagram alir mesin cuci rusak.
+
+## Masalah Logistik dan Munculnya Ikan Asin Merah
+
+Masalah dimulai pada hari Selasa yang cerah dan tidak menyenangkan, ketika Clarence ditugaskan untuk mengaudit pengiriman mendesak "Aset Nomor 7". Aset ini, menurut deskripsi samar dalam memo internal yang dicetak miring dengan font Comic Sans (sebuah keputusan estetika yang membuat Clarence merinding), adalah "Singgasana Kekaisaran Byzantium Akhir yang Diragukan Keasliannya tapi Sangat Diminati". Tugas Clarence sederhana: memastikan biaya pengiriman sesuai anggaran dan formulir Z-14b (Permintaan Transfer Antar Departemen Barang Berat dan/atau Berkilau) telah diisi dengan benar.
+
+Tentu saja, tidak ada yang sederhana di KKKI. Pertama, Boris "Jari Licin" Klutznikov, kepala divisi relokasi furnitur (yang terdiri dari dirinya sendiri dan gerobak dorong berdecit), berhasil mematahkan salah satu ukiran singa di sandaran lengan saat mencoba memasukkannya ke lift barang yang jelas-jelas terlalu kecil. "Itu singa yang tampak lemah sejak awal," gerutunya, mencoba menempelkannya kembali dengan selotip dan harapan.
+
+Kemudian, Penelope Quill, maestro pemalsuan dokumen internal KKKI (gelar resminya adalah "Spesialis Verifikasi Naratif Aset"), dipanggil untuk mempercepat sertifikat keaslian palsu. Sayangnya, Penelope sedang dalam fase obsesi terbarunya: tinta ungu lavender. "Warna ini benar-benar menangkap esensi misteri Byzantium, bukan begitu, Clarence?" tanyanya, menyodorkan dokumen yang sekarang lebih mirip undangan pesta teh daripada sertifikat antik. Clarence hanya bisa bergumam setuju sambil mencatat dalam hati untuk memesan lebih banyak penghapus tinta. Ini adalah tinta ungu yang sama yang selalu Penelope gunakan, sebuah detail kecil yang biasanya tidak berarti apa-apa, kecuali kadang-kadang, seperti yang akan kita lihat, detail kecil bisa menjadi sangat berarti, terutama jika melibatkan selai.
+
+Sebagai puncak kekacauan, Zip Fastener, kurir internal KKKI yang kecepatan bergeraknya berbanding terbalik dengan namanya, menghilang selama tiga jam. Ketika akhirnya muncul, dia berbau seperti serbuk gergaji dan donat basi, menjelaskan bahwa dia terjebak dalam demonstrasi tak terduga oleh "Aliansi Pecinta Hamster Hias". Ini semakin memperumit situasi, terutama karena seorang pria berkacamata tebal dan jas hujan kusut bernama Humphrey Clueless mulai mengintai di lobi, menggumamkan sesuatu tentang "jaringan perdagangan hewan pengerat ilegal skala besar". Humphrey, seorang detektif swasta yang lebih sering menemukan kucing hilang daripada konspirasi, rupanya salah menafsirkan desas-desus tentang "aset berbulu" (mengacu pada kain beludru singgasana) dan "pengiriman cepat" (Zip Fastener). Clarence, dalam kepanikannya untuk menyingkirkan Humphrey, secara tidak sengaja memberinya brosur KKKI yang menyoroti "solusi tempat duduk superior kami untuk semua makhluk", yang hanya memperkuat kecurigaan detektif itu.
+
+## Audiensi dengan Entitas di Balik Gorden Beludru
+
+Kekacauan ini tak pelak menarik perhatian dari atas. Sebuah memo singkat yang ditulis tangan di atas serbet kertas (lagi-lagi, dengan tinta ungu lavender) mendarat di meja Clarence: "Temui Saya. Segera. Mengenai Aset 7. - YMDBTB". YMDBTB, atau "Yang Mulia di Balik Tirai Beludru", adalah sosok misterius yang konon mengepalai seluruh operasi KKKI. Clarence menelan ludah. Dia membayangkan seorang gembong kejahatan kejam dengan bekas luka di wajah dan seekor kucing putih di pangkuannya.
+
+Perjalanan menuju kantor YMDBTB adalah sebuah pengalaman tersendiri. Clarence harus melewati serangkaian koridor yang tampaknya tidak mematuhi hukum geometri dasar, sebuah ruang tunggu yang dihiasi potret-potret kursi antik yang tampak menghakimi, dan seorang penjaga pintu tua bernama Herbert yang hanya akan membukakan pintu jika Clarence bisa menjawab teka-teki silang hari itu ("Menurun: Empat huruf, tempat duduk raja, dimulai dengan 'T'... ah, terlalu mudah!").
+
+Akhirnya, Clarence berdiri di depan sebuah pintu mahoni besar dengan tirai beludru tebal di sampingnya. Pintu terbuka, dan dia mendapati dirinya bukan di hadapan gembong kejam, melainkan seorang wanita tua mungil dengan rambut putih disanggul rapi, mengenakan celemek bermotif bunga. Ini adalah Agnes Periwinkle. Dia sedang sibuk mengaduk adonan di mangkuk besar. "Ah, Clarence, masuklah, Nak," katanya riang. "Kau datang tepat waktu. Menurutmu lebih baik pakai kismis atau potongan cokelat untuk bolu blueberry kali ini?"
+
+Clarence ternganga. Ini YMDBTB? Wanita yang lebih peduli pada kue daripada kekaisaran kriminal? Agnes, sambil terus mengaduk, menjelaskan situasinya dengan santai. "Oh, Aset Nomor 7 itu? Itu hanya kursi pijat tua milik mendiang suami saya, Percival. Saya menjualnya di forum kolektor daring. Sepertinya anak-anak di 'klub penggemar furnitur Percival' ini," – begitulah dia menyebut KKKI – "sedikit terlalu bersemangat dan mengira itu barang antik yang penting."
+
+## Pengungkapan yang Lebih Manis dari Kue Bolu
+
+Ternyata, KKKI bukanlah sindikat kejahatan, melainkan klub penggemar yang didirikan oleh mantan kolega Percival Periwinkle, seorang desainer furnitur eksentrik yang karyanya dikagumi segelintir orang. Setelah kematian Percival, klub ini, dalam upaya melestarikan warisannya, secara bertahap berubah menjadi organisasi quasi-komersial yang kacau balau, membeli dan menjual furnitur (terkadang sedikit meragukan legalitasnya) atas nama pelestarian. Agnes, sebagai pewaris, secara teknis adalah pemimpinnya, tetapi dia lebih banyak mendelegasikan (atau lebih tepatnya, mengabaikan) operasional sehari-hari kepada anggota yang terlalu antusias seperti Boris dan Penelope.
+
+"Kursi pijat itu memang agak mirip singgasana, sih," Agnes mengakui, "Percival suka hal-hal yang dramatis." Seluruh "operasi penyelundupan" hanyalah upaya kikuk untuk mengirimkan kursi pijat tua ke pembeli online. Kesalahpahaman, birokrasi internal yang membengkak, dan ketidakmampuan kolektif untuk berkomunikasi dengan jelas telah menciptakan ilusi organisasi kriminal.
+
+Dan tinta ungu Penelope? "Oh, itu warna selai blueberry favorit saya!" seru Agnes. "Saya selalu bilang pada Penelope, seleranya bagus." Fakta bahwa warna tinta di sertifikat palsu cocok dengan warna selai di resep bolu Agnes secara ajaib meyakinkannya bahwa Clarence adalah orang yang "memiliki perhatian pada detail yang tepat", meskipun Clarence sama sekali tidak tahu apa-apa.
+
+Sementara itu, di lobi, Humphrey Clueless berhasil "meringkus" Zip Fastener, yang tas kurirnya ternyata penuh dengan biji bunga matahari – bukan untuk hamster selundupan, melainkan untuk burung-burung di taman kota tempat dia suka beristirahat. Humphrey menyatakan kasus ditutup, merasa puas telah membongkar "sindikat makanan hewan pengerat ilegal".
+
+## Sebuah Kesimpulan yang Sama Absurdnya dengan Permulaan
+
+Alih-alih dipecat karena kekacauan, Clarence Buttersworth justru dipromosikan. Agnes, terkesan dengan "ketenangannya di bawah tekanan" (baca: kebingungan totalnya), mengangkatnya menjadi Kepala Departemen Klarifikasi dan Penyesuaian Ekspektasi Furnitur. Tugas pertamanya adalah menjelaskan kepada anggota KKKI bahwa mereka bukanlah organisasi rahasia, melainkan klub hobi yang sedikit keluar jalur.
+
+KKKI, di bawah arahan baru Clarence yang canggung, memutuskan untuk mengubah citra. Mereka kini fokus menyelenggarakan tur jalan kaki bertema "Jejak Furnitur Eksentrik Percival Periwinkle" di seluruh kota. Anehnya, tur ini menjadi sangat populer di kalangan turis yang mencari pengalaman "aneh tapi otentik".
+
+Kursi pijat/singgasana Aset Nomor 7 akhirnya berhasil dikirimkan (setelah Boris belajar cara menggunakan bubble wrap dengan benar) kepada pembeli online – seorang kolektor kursi pijat vintage dari Idaho yang sangat gembira. Dia bahkan tidak menyadari ukiran singa yang patah.
+
+Clarence pulang malam itu, membuat secangkir teh kamomil, dan menatap tumpukan formulir baru di mejanya – formulir permintaan izin tur jalan kaki. Dia menghela napas. Mungkin pekerjaan ini tidak seburuk itu. Setidaknya, tidak membosankan. Dan biskuit jahe di kantin KKKI ternyata cukup enak.
+
+---
+
+**Illustration:** "A tiny, cheerful old lady wearing a floral apron (Agnes Periwinkle) excitedly showing a complicated flowchart about antique chair logistics drawn on a napkin with purple ink to a bewildered accountant (Clarence Buttersworth) who is holding a rubber chicken instead of a pen, inside a ridiculously opulent office filled with mismatched thrones and half-eaten blueberry muffins."

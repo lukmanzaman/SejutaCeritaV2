@@ -1,0 +1,49 @@
+# Jaket Penyelamat Hari Senin
+
+## Tentang Senin Pagi dan Pasar Loak yang Meragukan
+
+Bambang Prakoso bukan tipe orang yang Anda harapkan menyelamatkan dunia, atau bahkan menyelamatkan rapat anggaran kuartalan dari presentasi PowerPoint yang membosankan. Dia adalah seorang akuntan junior di firma "Untung Terus Jaya Makmur Sentosa (dan Afiliasinya)", sebuah nama yang lebih panjang dari kesabaran Bambang menunggu lift di pagi hari. Senin pagi adalah musuh bebuyutannya, kombinasi mematikan antara laporan yang belum selesai dan kesadaran pahit bahwa akhir pekan telah resmi menguap seperti embun di knalpot metromini.
+
+Hari Senin yang menentukan ini dimulai seperti biasa: buruk. Alarmnya berkhianat, kopi paginya terasa seperti air bekas cucian kaos kaki, dan saat berlari mengejar bus, dia nyaris menjadi dekorasi kap mesin sebuah angkot yang remnya berbunyi seperti sekawanan kucing berkelahi. Dalam kepanikan menghindar itulah takdir—atau mungkin hanya ketidakseimbangan gravitasi lokal—mempermainkannya. Dia tersandung, bukan ke depan, tapi ke samping, tepat ke dalam tumpukan barang di lapak pasar loak dadakan yang muncul entah dari mana di trotoar.
+
+Di antara tumpukan kaset dangdut lawas, telepon genggam berantena yang sudah punah, dan koleksi tutup botol limun yang mengesankan, ada sebuah jaket. Jaket kulit imitasi berwarna cokelat kusam yang tampak lelah dengan kehidupan. Harganya? "Sepuluh ribu saja, Mas, biar cepat laku, mau tutup lapak," kata penjualnya, seorang pria dengan kumis yang lebih menyerupai sikat botol daripada hiasan wajah. Bambang, dalam kondisi pasca-nyaris-tertabrak dan terhanyut oleh aura 'murah meriah', membelinya. Mungkin karena dia pikir jaket itu bisa menyembunyikan noda kopi di kemejanya, atau mungkin karena otaknya masih sibuk memproses kemungkinan reinkarnasi sebagai stiker bemper.
+
+## Ketika Fisika Memutuskan untuk Cuti
+
+Keajaiban—atau lebih tepatnya, anomali fisika yang membingungkan—terjadi sore itu. Saat pulang kerja, terjebak dalam kerumunan orang yang berebut naik KRL terakhir, Bambang merasa terhimpit. Dalam kepanikan khasnya, dia mencoba melompat sedikit untuk mencari udara segar. Alih-alih lompatan kecil yang menyedihkan, dia melesat vertikal seperti roket amatir, kepalanya membentur langit-langit gerbong dengan bunyi 'DUK!' yang memuaskan (bagi penonton, bukan bagi Bambang). Dia mendarat kembali dengan canggung di atas tumpukan tas belanja seorang ibu-ibu, menyebabkan hujan terong dan cabai rawit.
+
+Setelah serangkaian permintaan maaf yang gagap dan tatapan aneh dari penumpang lain, Bambang menyadari sesuatu. Jaket itu. Jaket cokelat kusam seharga sepuluh ribu. Saat dia mengenakannya dan merasa panik, sesuatu yang aneh terjadi pada hukum Newton di sekitarnya. Dia mencoba lagi di lorong apartemennya yang sempit, sedikit melompat sambil membayangkan bosnya meminta revisi laporan ke-17. WHOOSH! Dia menempel di langit-langit seperti cicak kelebihan kafein, jaketnya berderit protes. Turunnya lebih sulit dan melibatkan banyak gerakan merayap yang tidak elegan. Jadi, jaket murahan ini memberinya kekuatan super? Lompatan absurd, daya rekat dinding (tapi hanya jika ritsleting tertutup penuh), dan mungkin, hanya mungkin, kemampuan untuk membuat kopi instan terasa sedikit lebih enak (ini belum teruji). Bambang, sang akuntan, kini memiliki alter ego potensial. Mungkin "Manusia Lompat"? Atau "Pendekar Cicak Cokelat"? Dia memutuskan "Kapten Jaket" terdengar sedikit lebih... bermartabat. Atau setidaknya, tidak terlalu konyol.
+
+## Kekacauan Lalu Lintas dan Konsultasi Ilmiah yang Sia-sia
+
+Sementara Bambang sibuk berakrobat canggung di apartemennya, Kota Megalopolis Sentosa sedang dilanda epidemi kekacauan lalu lintas yang melampaui tingkat kemacetan normal yang sudah mengerikan. Lampu merah di persimpangan utama tiba-tiba serempak hijau selama lima menit, menyebabkan simfoni klakson dan pertukaran sumpah serapah antar pengemudi. Palang pintu kereta api turun di jam sibuk tanpa ada tanda-tanda kereta, menciptakan antrean kendaraan yang membentang hingga ke perbatasan provinsi sebelah. Media massa, dengan kreativitas yang hanya muncul saat melaporkan bencana atau gosip selebriti, menjuluki pelaku misterius ini sebagai "Si Pengacau Lalu Lintas". Teori konspirasi bermunculan: hacker internasional, sabotase politik, alien iseng yang bosan dengan lingkaran tanaman.
+
+Bambang, merasa terpanggil oleh rasa tanggung jawab yang baru tumbuh (atau mungkin hanya ingin alasan untuk tidak lembur), memutuskan Kapten Jaket harus bertindak. Aksi pertamanya adalah mencoba menghentikan kemacetan parah di jalan protokol. Dia melompat tinggi dari atas jembatan penyeberangan, berniat mendarat dengan gagah di tengah jalan. Sayangnya, dia salah perhitungan angin dan malah mendarat di atas gerobak siomay, menyebabkan bencana kuliner lokal. Penjual siomay itu tidak terkesan.
+
+Menyadari dia butuh bantuan ahli, Bambang mencari Profesor Linglung, alias Dr. Purnomo Wicaksono, seorang ilmuwan eksentrik yang tinggal di kompleks perumahan dosen yang tampak normal dari luar, tetapi di dalamnya menyerupai laboratorium gila yang berantakan. Profesor Linglung terkenal karena teorinya tentang "psiko-kinetik kuantum dalam sambal terasi" dan pernah mencoba membuat mesin waktu dari blender bekas.
+
+"Ah, jaket bereaksi terhadap stres bio-elektrik pemakainya!" seru Profesor Linglung setelah memeriksa jaket Bambang dengan sebuah alat yang tampak seperti gabungan antara solder dan pengocok telur. "Ini jelas fenomena resonansi serat polivinil klorida dengan medan tachyon sub-eterik yang terpolarisasi secara negatif! Atau mungkin hanya statis. Sulit dibedakan tanpa pemanggang roti saya." Profesor itu kemudian sibuk membongkar pemanggang roti gosong di mejanya, menggumamkan sesuatu tentang "kalibrasi fluks kapasitor roti tawar". Penjelasannya sama sekali tidak membantu, tetapi Profesor Linglung memberinya sekantong keripik singkong sebagai bekal. Itu cukup membantu.
+
+## Pertarungan di Pos Jaga Tua
+
+Petunjuk sebenarnya datang bukan dari Profesor Linglung, tapi dari struk pembelian jaket yang terselip di saku dalam. Ada tulisan tangan kecil di baliknya: "Pak Bejo - Pos Jagakarsa Lama". Setelah sedikit riset online yang melibatkan kata kunci "Pak Bejo", "Dishub", dan "pensiun ngamuk", Bambang menemukan sebuah artikel blog obskur tentang seorang petugas Dinas Perhubungan legendaris yang baru saja pensiun dengan pesangon yang menyedihkan.
+
+Pos jaga Dishub tua itu terletak di sudut kota yang terlupakan, terjepit di antara gudang ban bekas dan warung kopi yang pelanggannya tampak curiga pada siapa saja yang tidak membawa kunci inggris. Di dalamnya, Bambang menemukan Pak Bejo, seorang pria paruh baya dengan seragam Dishub pudar dan ekspresi wajah masam permanen. Dia sedang asyik menekan tombol-tombol pada sebuah konsol rakitan sendiri yang terhubung ke antena parabola mini.
+
+"Jadi, kaulah Kapten Jaket yang membuat siomay saya berantakan?" tanya Pak Bejo datar, tanpa mengalihkan pandangan dari konsolnya. Rupanya, penjual siomay itu adalah keponakannya. Dunia memang sempit, terutama jika melibatkan siomay.
+
+Pertarungan pun terjadi, jika bisa disebut begitu. Lebih mirip dua orang canggung yang mencoba saling mengganggu. Pak Bejo menggunakan pengendali jarak jauhnya untuk membuat lampu neon di pos jaga berkedip-kedip cepat, membuat Bambang pusing. Bambang mencoba melompat, tapi malah menabrak lemari arsip tua yang berisi formulir tilang dari tahun 1980-an.
+
+Saat Pak Bejo mengarahkan sebuah alat yang tampak seperti pengering rambut raksasa ke arah Bambang, jaket itu tiba-tiba bereaksi. Mungkin karena ritsletingnya tersangkut pada posisi tiga perempat, atau mungkin karena Bambang tanpa sengaja menekan kombinasi kancing saku yang aneh saat mencoba menghindar. Jaket itu mengeluarkan suara klakson truk kontainer yang memekakkan telinga. HONK! HONK! Suara itu begitu keras dan tak terduga hingga Pak Bejo terlonjak kaget, menjatuhkan pengendali jarak jauh supernya, yang kemudian pecah berkeping-keping di lantai.
+
+## Epilog yang Sedikit Mengecewakan
+
+Pak Bejo ditangkap polisi yang datang karena laporan keributan (dan suara klakson truk misterius). Motifnya? Persis seperti dugaan blog obskur itu: frustrasi karena pesangon kecil dan merasa tidak dihargai setelah 40 tahun meniup peluit di tengah knalpot. Dia hanya ingin menunjukkan bahwa tanpa dirinya, lalu lintas kota akan kacau balau. Dia berhasil membuktikannya, meskipun caranya sedikit berlebihan.
+
+Bambang, alias Kapten Jaket, menjadi pahlawan lokal sesaat. Kisahnya muncul di koran sore di halaman tiga, di bawah berita tentang kucing yang bisa bermain angklung. Orang-orang tidak yakin apakah dia pahlawan sungguhan atau hanya orang aneh yang kebetulan berada di tempat yang tepat dengan jaket yang berisik.
+
+Profesor Linglung mengklaim suara klakson itu adalah bukti teorinya tentang "osilasi sonik frekuensi rendah", meskipun terdengar sangat mirip dengan klakson truk Fuso. Bambang kembali ke kehidupan akuntansinya. Hari Senin masih menyebalkan, tapi setidaknya sekarang dia punya jaket cokelat kusam yang bisa melontarkannya ke langit-langit jika rapat terlalu membosankan. Dia masih tidak tahu pasti bagaimana jaket itu bekerja, tapi sesekali, saat dia bersin terlalu keras, jaket itu mengeluarkan bunyi 'bip' pelan. Mungkin ada fitur lain yang menunggu untuk ditemukan. Atau mungkin jaket itu hanya butuh dicuci.
+
+---
+
+**Illustration:** "A comical scene inside a dilapidated traffic police post. An awkward accountant in a worn brown jacket (Kapten Jaket) is accidentally stuck to the ceiling like a gecko, looking panicked. Below him, a grumpy, retired traffic officer (Pak Bejo) is startled by a ridiculously loud truck horn sound emanating from the jacket, dropping a homemade remote control made of old electronics and duct tape. Papers fly everywhere. The overall mood is chaotic and absurdly mundane."

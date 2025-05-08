@@ -1,0 +1,45 @@
+# Operasi Rekrutmen Pahlawan Nyaris Bikin Kiamat Kecil
+
+## Hari yang Cerah untuk Sedikit Kepanikan Massal
+
+Di jantung kota Jakarta, yang lebih terkenal karena kemacetannya yang melampaui batas kesabaran manusia daripada karena tingkat kejahatan supernya (meskipun beberapa manuver di jalan tol bisa dianggap sebagai aksi villainous), berlangsunglah sebuah acara yang luar biasa penting dan sama sekali tidak dipikirkan matang-matang: Audisi Terbuka Perekrutan Superhero Lokal Angkatan Pertama. Acara ini diselenggarakan oleh sebuah badan pemerintah yang baru dibentuk kemarin sore, bernama Dinas Keperluan Mendesak dan Hal-Hal Aneh Lainnya (DKMHHAL), di bawah pengawasan langsung Bapak Drs. H. Raden Mas Slamet Mulyono Adipradja (atau Pak Slamet saja, jika Anda tidak punya waktu seminggu untuk menyebut namanya), Kepala Sub-Direktorat Penanganan Fenomena Tak Lazim Skala Kecil Hingga Menengah.
+
+Lokasi audisi adalah Lapangan Banteng, yang untuk sementara waktu dialihfungsikan dari tempat orang joging pagi dan pacaran sore menjadi zona uji coba kekuatan super yang meragukan. Antrean calon pahlawan mengular, meliuk-liuk seperti mi instan raksasa yang lupa ditiriskan, terdiri dari individu-individu dengan kostum yang lebih mirip hasil perampokan toko perlengkapan pesta daripada simbol keadilan. Ada seorang pria berhelm panci dengan jubah handuk, seorang wanita dengan kacamata renang dan sayap kardus, dan seseorang yang hanya membawa papan bertuliskan "Bisa Menghilang (Kalau Tidak Ada yang Melihat)".
+
+Pak Slamet, seorang pria paruh baya yang ekspresi wajahnya terperangkap permanen antara 'bingung' dan 'baru saja menelan lalat', berdiri di podium darurat yang terbuat dari tumpukan kardus bekas air mineral. Di tangannya tergenggam mikrofon yang sesekali mengeluarkan bunyi ngiiiing menusuk, seolah ikut menyuarakan keraguan universal terhadap acara tersebut. "Baiklah, para calon pelindung kota!" serunya, suaranya bergetar. "Sesuai Prosedur Tetap Nomor 347/B/DKMHHAL/IX/Tahun Ini Ayat 2b, kita akan memulai proses seleksi. Harap siapkan Formulir Pendaftaran rangkap tujuh, materai sepuluh ribu tiga lembar, fotokopi KTP, KK, Akta Kelahiran, Ijazah Terakhir, Surat Keterangan Catatan Kepolisian, Surat Keterangan Sehat Jasmani dan Rohani dari Puskesmas Kecamatan, serta pas foto 3x4 latar biru dengan senyum tidak lebih dari 30 derajat." Hening sejenak, hanya terdengar suara beberapa calon pahlawan yang panik merogoh tas kresek mereka.
+
+## Galeri Kekuatan yang... Unik
+
+Audisi dimulai dengan kandidat pertama, "Manusia Listrik Statis". Kekuatannya adalah menghasilkan listrik statis yang cukup kuat untuk membuat rambut orang di sekitarnya berdiri dan kadang-kadang, jika beruntung, menyalakan satu lampu LED kecil selama sepersekian detik. Ia didiskualifikasi karena lupa membawa fotokopi KK.
+
+Berikutnya adalah "Kapten Tepat Waktu". Kemampuannya adalah selalu datang tepat waktu, tidak peduli kondisi lalu lintas. Sangat berguna di Jakarta, sebenarnya, tapi juri (yang terdiri dari Pak Slamet, seorang ibu-ibu PKK yang kebetulan lewat, dan seekor kucing liar yang tertidur di bawah meja juri) merasa itu kurang 'heroik'. "Bagaimana Anda menghentikan perampokan bank dengan ketepatan waktu?" tanya Pak Slamet. Kapten Tepat Waktu hanya bisa mengangkat bahu, tepat pada pukul 10:15:00 WIB.
+
+Lalu muncullah "Gadis Pengganda Sendok". Ia bisa menggandakan sendok makan. Hanya sendok makan. Bukan garpu, bukan pisau, apalagi kunci Inggris. Pak Slamet tampak berpikir keras. "Mungkin berguna... jika kita diserang oleh alien yang alergi terhadap peralatan makan berbahan stainless steel?" gumamnya, sebelum akhirnya menggeleng dan menyuruh Gadis Pengganda Sendok mengisi formulir tambahan tentang potensi penyalahgunaan kekuatan untuk membuka warung makan tanpa modal.
+
+Situasi mulai sedikit... mengkhawatirkan ketika "Pria Pemanggil Hujan Lokal" menunjukkan kebolehannya. Dia berhasil memanggil awan hujan kecil tepat di atas kepalanya sendiri. Masalahnya, dia tidak bisa menghentikannya. Dalam lima menit, ia basah kuyup dan Lapangan Banteng mulai tergenang air setinggi mata kaki di radius dua meter di sekelilingnya. Kucing liar di bawah meja juri terbangun dan mendesis tidak setuju.
+
+## Formulir Omega dan Sedikit Kesalahpahaman Kosmik Skala Kelurahan
+
+Di tengah kekacauan yang mulai menyerupai pasar kaget pasca-diskon besar-besaran, ada satu detail kecil yang terlewat oleh semua orang, kecuali mungkin oleh takdir yang gemar iseng. Setiap kandidat diwajibkan mengisi "Formulir Persetujuan Risiko Tingkat Omega". Formulir ini dirancang oleh departemen lain (Departemen Pencegahan Invasi Antar-Dimensi dan Serangan Makhluk Tak Terdeskripsikan, yang kantornya ada di ruang fotokopi DKMHHAL) dan dimaksudkan untuk situasi yang benar-benar darurat, seperti jika bumi tiba-tiba memutuskan untuk berotasi ke arah sebaliknya.
+
+Instruksi pengisian formulir tersebut sangat ambigu, ditulis dalam bahasa birokrasi tingkat tinggi yang bahkan penerjemah Google pun akan menyerah. Akibatnya, hampir semua kandidat salah mengisi kolom "Tingkat Ancaman Potensial Diri". Sistem komputer pusat DKMHHAL, yang dirakit dari suku cadang bekas kalkulator dan microwave, salah menafsirkan data ini. Kombinasi dari energi listrik statis tingkat rendah, keteraturan waktu yang mencurigakan, penggandaan sendok yang anomalis, dan anomali cuaca mikro lokal, dianggap oleh sistem sebagai... koordinasi serangan multi-vektor berskala rendah yang sangat licik.
+
+Alarm internal berbunyi di ruang kontrol bawah tanah (yang sebenarnya adalah gudang arsip yang lembap). Lampu merah berkedip-kedip redup. Sebuah sistem pertahanan otomatis yang disebut "Proyek Sapu Jagat Bersih Skala Lingkungan" mulai aktif. Sistem ini dirancang untuk menetralkan ancaman eksistensial skala kecil hingga menengah dengan cara... yah, melenyapkan area sumber ancaman dari peta, beserta isinya, dengan Sinar Pembersih Partikel Sub-Atomik yang untungnya belum pernah diuji coba.
+
+Di Lapangan Banteng, tidak ada yang menyadari bahwa sebuah antena parabola raksasa yang tersembunyi di balik Monas mulai berputar perlahan, mengarahkan moncongnya ke arah mereka. Energi mulai terkumpul, menghasilkan bunyi dengung rendah seperti kulkas tua yang sedang berjuang melawan nasib.
+
+## Penyelamatan oleh Sinetron
+
+Pak Slamet sedang sibuk menjelaskan kepada "Bocah Balon Tiup" (yang bisa meniup balon berbentuk binatang apa saja, asalkan binatang itu adalah anjing pudel) tentang pentingnya diversifikasi portofolio kekuatan, ketika tiba-tiba semua listrik di area itu padam. Mikrofon Pak Slamet mati. Kipas angin darurat berhenti berputar. Bahkan Pria Pemanggil Hujan Lokal berhenti kehujanan karena pompa air otomatis di awan kecilnya (jangan tanya) kehabisan daya.
+
+Kepanikan nyaris terjadi, tapi terhenti oleh teriakan dari arah warung tenda di pinggir lapangan. "Waduh! Lagi seru nonton Azab Tukang Cilok Curang, kok mati lampu!"
+
+Itu adalah Ibu Wati, pemilik warung legendaris "Warung Pojok Berkah Ilahi". Rupanya, kabel ekstensi ilegal yang ia gunakan untuk menyalakan TV 14 incinya terhubung ke sumber daya yang sama dengan Proyek Sapu Jagat Bersih Skala Lingkungan. Ketika sistem pertahanan itu mulai menarik daya besar-besaran untuk mengisi Sinar Pembersihnya, sekring di gardu induk lokal tidak kuat dan jeglek, memutus aliran listrik ke separuh Jakarta Pusat, termasuk sistem pertahanan kiamat skala kelurahan tersebut.
+
+Antena parabola di Monas berhenti berputar. Dengung rendah menghilang, digantikan oleh suara gerutuan kolektif warga Jakarta yang listriknya padam. Ibu Wati, tanpa sadar telah menyelamatkan peradaban (setidaknya peradaban di sekitar Lapangan Banteng) demi tidak ketinggalan episode terbaru sinetron favoritnya.
+
+Pak Slamet, setelah kebingungan sesaat, mengumumkan bahwa audisi ditunda karena "gangguan teknis tak terduga". Para calon pahlawan bubar dengan kecewa, meninggalkan Lapangan Banteng yang becek dan beberapa sendok makan misterius. Tidak ada yang tahu betapa tipisnya batas antara audisi superhero yang absurd dan penghapusan total dari eksistensi lokal. Peradaban, sekali lagi, selamat karena kombinasi antara birokrasi yang tidak kompeten dan kecintaan abadi pada drama televisi.
+
+---
+
+**Illustration:** "A chaotic scene at Jakarta's Lapangan Banteng during a superhero audition. In the center, a flustered, middle-aged Indonesian man in a slightly oversized safari suit (Pak Slamet) speaks into a dead microphone on a makeshift podium of cardboard boxes. Around him, absurdly costumed 'superheroes' look confused: one man is soaking wet under a tiny personal rain cloud, another juggles dozens of spoons, a woman has cardboard wings. In the background, the Monas monument has a giant, slightly rusty satellite dish pointed menacingly towards the field, but it's sparking weakly. In the foreground, an annoyed middle-aged woman in an apron (Ibu Wati) unplugs a ridiculously large, sparking power cable from an overloaded socket near her food stall, looking angrily at a small, dark TV screen showing static."

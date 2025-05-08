@@ -1,0 +1,94 @@
+# Pusaka Licin Kebanggaan Bersama
+
+Desa Sumber Makmur Jaya Abadi Sentosa, sebuah nama yang seolah dirancang oleh panitia lomba pidato tingkat kabupaten yang terlalu bersemangat dan kehabisan kopi, terletak di sebuah lekukan lembah yang peta geografis modern sering kali pura-pura tidak melihatnya. Bukan karena terpencil secara dramatis—ada jalan aspal, walau lebih mirip mosaik tambalan daripada permukaan layak—tetapi lebih karena desa ini memancarkan aura ketidakpedulian administratif yang begitu kental, seolah ia telah berhasil mencapai nirwana birokrasi dan memutuskan untuk tidak lagi merepotkan dunia luar dengan keberadaannya.
+
+Kehidupan di desa ini berjalan dengan ritme yang aneh, campuran antara ketenangan pastoral dan kekacauan komedi situasi yang ditulis oleh seseorang yang baru saja menemukan efek samping tak terduga dari obat batuk herbal. Sungai kecil yang membelah desa, misalnya, secara rutin berubah warna menjadi ungu lavender setiap Selasa Kliwon. Tidak ada yang tahu pasti mengapa. Penjelasan resmi dari Balai Desa, yang tertuang dalam Surat Edaran Nomor 042/SE/SMJAS/III/Tahun Entah Kapan, menyebutnya sebagai "Fenomena Alamiah Berkala Sebagai Manifestasi Keharmonisan Ekosistem Lokal dan Potensi Wisata Alternatif (Menunggu Kajian Lebih Lanjut)". Penduduk desa, di sisi lain, hanya mengangkat bahu dan memastikan cucian mereka tidak direndam pada hari itu, kecuali jika mereka memang menginginkan sentuhan ungu pada pakaian dalam mereka.
+
+Namun, permata mahkota keanehan Sumber Makmur Jaya Abadi Sentosa, fokus dari begitu banyak rapat desa yang membosankan dan sumber bisik-bisik yang lebih membingungkan daripada instruksi perakitan furnitur impor, adalah sebuah objek yang dikenal dengan nama resmi—lagi-lagi, tertuang dalam dokumen berkop desa dengan stempel basah yang sedikit miring—sebagai "Batu Kali Sungai Versi Rakyat Subsidi Pemerintah Desa (BK SVRSPD)". Penduduk desa, yang cenderung lebih praktis dalam penamaan, cukup menyebutnya "Si Licin".
+
+## Penampakan Si Licin dan Teori Awal
+
+Si Licin bersemayam dengan khidmat di atas sebuah pedestal semen kasar di tengah alun-alun desa, tepat di depan Balai Desa yang megahnya sedikit mencurigakan untuk ukuran desa yang pendapatan asli desanya sebagian besar berasal dari penjualan kerupuk opak dan denda keterlambatan pengembalian buku perpustakaan desa (yang koleksinya hanya terdiri dari tiga buku panduan beternak lele dumbo terbitan 1987 dan salinan majalah wanita bekas).
+
+Mendeskripsikan Si Licin adalah tantangan tersendiri. Ia memang menyerupai batu sungai raksasa—bulat lonjong, permukaannya halus, dengan warna abu-abu kehijauan berbintik-bintik coklat. Namun, di situlah kemiripannya berakhir. Pertama, ukurannya. Ia sebesar anak kerbau yang kelebihan gizi. Kedua, teksturnya. Jika disentuh, permukaannya terasa sedikit... kenyal. Seperti karet ban truk yang sudah terlalu lama dijemur, tapi lebih halus. Ketiga, suhunya. Si Licin sering kali terasa hangat, bahkan di pagi hari yang dingin berkabut, memancarkan kehangatan samar yang membuat kucing-kucing desa suka tidur siang di dekatnya. Keempat, dan yang paling aneh, Si Licin terkadang mengeluarkan suara. Bukan suara gemuruh mistis atau bisikan leluhur, melainkan dengkuran rendah yang stabil, mirip suara kulkas tua yang sedang bekerja keras atau dengkuran Pak Lurah setelah makan siang prasmanan. Dan sesekali, sangat sesekali, tercium aroma samar seperti roti panggang yang sedikit gosong di sekitarnya.
+
+Asal-usul Si Licin diselimuti misteri dan setidaknya lima versi cerita yang berbeda, tergantung siapa yang Anda tanya dan seberapa banyak kopi yang sudah mereka minum. Versi resmi Pak Lurah Slamet Raharjo Mulyo Negoro, yang selalu disampaikannya dalam pidato pembukaan acara desa dengan intonasi monoton yang bisa menidurkan burung hantu, adalah bahwa Si Licin merupakan "Anugerah Alam Semesta yang Ditemukan oleh Leluhur Pendiri Desa Saat Bertapa Mencari Inspirasi Pembangunan Berkelanjutan". Versi ini biasanya diikuti dengan ajakan untuk membayar pajak bumi dan bangunan tepat waktu.
+
+Mbok Ginem, wanita tertua di desa yang giginya tinggal dua tapi semangat gosipnya masih membara, punya teori lain. "Oh, Si Licin itu jantungnya desa, Nak," katanya suatu sore kepada Tarjo bin Sukimin, pemuda desa yang ditugaskan secara resmi (lengkap dengan SK Pengangkatan Petugas Kebersihan dan Perawatan Benda Pusaka Desa Nomor 007/PKBPPD/SMJAS/IX/Tahun Ini) untuk membersihkan Si Licin setiap pagi dengan lap khusus berwarna kuning cerah. "Dia nyimpen semua rahasia dan harapan kita. Makanya kadang anget, itu tandanya lagi mikir keras. Dengkurnya itu lagu tidur buat alam semesta." Ketika Tarjo bertanya mengapa kadang bau roti gosong, Mbok Ginem hanya tersenyum misterius. "Itu pertanda... rejeki nomplok mau datang. Atau mungkin ada yang lupa matiin kompor."
+
+Tarjo sendiri, seorang pemuda dengan antusiasme yang berbanding terbalik dengan kapasitas pemahaman konseptualnya, percaya bahwa Si Licin adalah telur makhluk purba yang belum menetas. Dia sering berbicara pada Si Licin, menceritakan gosip terbaru atau mengeluhkan harga pakan ayam yang naik. Dia yakin suatu hari nanti Si Licin akan menetas dan mengeluarkan sesuatu yang spektakuler, mungkin naga atau setidaknya dinosaurus ukuran kecil yang bisa diajak main bola voli.
+
+Di dekat Si Licin, selalu bersandar sebuah sekop tua. Gagangnya terbuat dari kayu yang sudah lapuk, tapi bagian logamnya, meskipun berkarat di beberapa tempat, dicat dengan warna-warna pelangi pudar yang mencolok. Sekop itu tampak begitu tidak pada tempatnya, sebuah anomali visual di tengah kesahajaan alun-alun. Tidak ada yang tahu milik siapa sekop itu atau mengapa selalu diletakkan di sana. Dianggap sebagai bagian dari dekorasi alun-alun yang eksentrik, seperti halnya pot bunga retak yang ditumbuhi rumput liar di sudut lain.
+
+## Kedatangan Tamu Tak Diundang dan Persiapan Lomba Akbar
+
+Kehidupan desa yang relatif (secara absurd) tenang sedikit terusik dengan kedatangan Profesor Kribo Adi Nugroho. Profesor Kribo, seorang ahli petrologi sedimen fluvial dengan spesialisasi minor dalam dampak mikroplastik pada ekosistem lumut air tawar (sebuah bidang yang, harus diakui, pasarnya agak terbatas), tidak bermaksud datang ke Sumber Makmur Jaya Abadi Sentosa. Dia sedang dalam perjalanan menuju sebuah konferensi ilmiah tentang "Potensi Ekonomi Kerikil Sungai dalam Industri Akuarium Modern" di kota kabupaten sebelah. Namun, karena mengandalkan aplikasi peta di ponselnya yang menggunakan algoritma berbasis "rute terindah menurut data satelit tahun 1998" dan ditambah fakta bahwa dia salah mengunduh peta jalur pendakian tambang belerang ilegal abad ke-19 yang disangka sebagai peta wisata kuliner terbaru, Profesor Kribo berakhir di depan Balai Desa Sumber Makmur Jaya Abadi Sentosa, mobil sedan kotanya mogok persis di samping Si Licin.
+
+Kedatangannya bertepatan dengan momen paling penting dalam kalender sosial desa: persiapan "Lomba Lempar Si Licin Demi Kerukunan Antar Dusun dan Peningkatan Pendapatan Asli Desa (LLSLDKADPAD)". Acara tahunan ini adalah gagasan brilian (menurutnya sendiri) Pak Lurah Slamet, yang melihat potensi Si Licin sebagai alat pemersatu bangsa (tingkat desa) dan, yang lebih penting, sumber konten untuk laporan akhir tahun ke kecamatan.
+
+Profesor Kribo, yang awalnya hanya ingin mencari bengkel atau setidaknya sinyal telepon yang layak, langsung tertarik pada Si Licin. "Luar biasa!" gumamnya, mengeluarkan kaca pembesar dari tas kulitnya yang usang. "Formasi batuan sedimen yang sangat tidak lazim! Permukaan halus ini menunjukkan proses abrasi fluvial yang ekstensif, tapi komposisi... kenyal? Dan hangat? Ini menentang hukum termodinamika dasar dan prinsip kekerasan Mohs!"
+
+Pak Lurah, melihat potensi publisitas (dan mungkin dana penelitian yang bisa 'dialokasikan ulang' untuk pengecatan ulang gapura desa), segera menyambut Profesor Kribo dengan tangan terbuka dan setumpuk formulir pendaftaran tamu kehormatan. "Ah, Bapak Profesor! Sungguh suatu kehormatan desa kami yang sederhana ini dikunjungi oleh cendekiawan sekaliber Bapak. Pasti Bapak tertarik dengan Pusaka Kebanggaan kami, Batu Kali Sungai Versi Rakyat Subsidi Pemerintah Desa!"
+
+Sementara Profesor Kribo mulai mengukur, mengetuk-ngetuk (yang hanya menghasilkan bunyi 'pok pok' yang tumpul), dan mengumpulkan sampel lumut dari permukaan Si Licin dengan pinset steril, persiapan lomba berjalan dengan tingkat efisiensi birokrasi pedesaan yang khas. Rapat panitia diadakan setiap malam, menghasilkan notulen rapat setebal novel tapi keputusan konkret yang bisa ditulis di belakang perangko. Aturan lomba direvisi berkali-kali, setiap revisi menambahkan lapisan kerumitan baru yang tampaknya dirancang khusus untuk memastikan tidak ada yang benar-benar mengerti bagaimana cara menang.
+
+Versi final aturan lomba, yang dibacakan oleh Pak Lurah dengan kacamata melorot di hidung, antara lain menyebutkan:
+
+  1. Peserta mewakili dusun masing-masing (Dusun Kembang Sepatu, Dusun Melati Sungsang, dan Dusun Mawar Berduri).
+
+  2. Setiap peserta harus melempar replika Si Licin (terbuat dari adonan tepung kanji dan pewarna makanan, ukuran ditentukan oleh 'standar SNI Desa') ke arah target berupa ember cat bekas yang dihias pita merah putih.
+
+  3. Lemparan harus dilakukan dengan mata tertutup kain batik motif parang rusak.
+
+  4. Selama melempar, peserta wajib menyanyikan lagu "Mars Sumber Makmur Jaya Abadi Sentosa" (nada dan lirik sering berubah tergantung mood dirigen dadakan).
+
+  5. Penilaian didasarkan pada: akurasi lemparan (bobot 20%), keindahan gaya melempar (bobot 30%), kekompakan nyanyian (bobot 15%), dan "tingkat keikhlasan serta keselarasan aura pelempar dengan semangat persatuan desa" (bobot 35%, dinilai oleh dewan juri kehormatan yang terdiri dari Mbok Ginem, kepala dusun yang sedang tidak tidur, dan seekor ayam jago milik Pak RT yang terkenal bisa memprediksi cuaca dengan tingkat akurasi 50%).
+
+
+
+
+Tarjo bin Sukimin, sebagai perwakilan Dusun Kembang Sepatu dan sekaligus penjaga Si Licin, merasa tertekan. Dia berlatih melempar replika tepung kanji setiap sore, seringkali mengenai pohon nangka atau jendela kamar Pak Carik. Dia juga mencoba 'berkomunikasi' lebih intens dengan Si Licin asli, berharap mendapat 'bocoran' strategi lemparan atau setidaknya dukungan moral. "Ayolah, Licin," bisiknya sambil mengelap permukaan hangat batu itu dengan lap kuningnya. "Kasih aku wangsit. Gaya apa yang paling disukai dewan juri? Gaya kodok melompat? Atau gaya bangau mencuri ikan?" Si Licin hanya menjawab dengan dengkuran rendahnya yang biasa.
+
+Profesor Kribo, di sisi lain, semakin frustrasi. Data yang dikumpulkannya tidak masuk akal. Suhu internal Si Licin berfluktuasi tanpa pola yang jelas. Analisis sampel lumut menunjukkan spora jamur roti (Rhizopus stolonifer) dalam konsentrasi tinggi, yang aneh untuk batu. Spektrometer portabelnya terus menerus memberikan pembacaan 'Error: Objek Tidak Diketahui atau Mungkin Pemanggang Roti'. "Tidak mungkin!" gerutu Profesor Kribo. "Alat ini pasti rusak karena guncangan di jalan jelek itu. Ini jelas fenomena geologi unik, mungkin terkait aktivitas vulkanik mikro bawah permukaan atau... atau medan energi bio-mistis!" Teorinya semakin liar, semakin jauh dari kenyataan sederhana yang tersembunyi di depan matanya. Kehangatan dan bau samar roti panggang itu dianggapnya sebagai anomali data atau efek psikosomatis akibat stres penelitian di lingkungan asing.
+
+## Hari H: Lomba Absurd dan Pengungkapan Tak Terduga
+
+Hari lomba tiba, diiringi cuaca cerah yang mencurigakan dan antusiasme warga yang meluap-luap, didorong oleh janji doorprize berupa satu set panci aluminium dan voucher makan gratis di warung Mbok Ginem (syarat dan ketentuan berlaku, termasuk kewajiban mendengarkan cerita masa mudanya selama minimal 30 menit). Alun-alun desa penuh sesak. Pak Lurah memberikan pidato pembukaan selama 45 menit, yang sebagian besar berisi kutipan dari buku motivasi yang salah dikutip dan keluhan terselubung tentang anggaran desa.
+
+Lomba dimulai. Kekacauan segera terjadi. Peserta pertama dari Dusun Melati Sungsang, Pak Sastro, seorang pensiunan guru SD yang rabun dekat, melempar replika Si Licin dengan mata tertutup sambil menyanyikan lagu "Cicak-Cicak di Dinding" karena lupa lirik Mars Desa. Replika itu meleset jauh dari ember target dan mengenai topi Profesor Kribo, meninggalkan noda tepung kanji berwarna hijau neon.
+
+Peserta kedua, Ibu Wati dari Dusun Mawar Berduri, terkenal dengan semangat kompetitifnya yang membara. Dia melempar dengan gaya putaran diskus yang dramatis, sambil meneriakkan Mars Desa dengan nada fals yang menyayat hati. Replika itu terbang tinggi, nyaris mengenai kabel listrik, sebelum jatuh tepat di dalam ember... lalu memantul keluar karena embernya terlalu licin oleh sisa cat.
+
+Kini giliran Tarjo bin Sukimin dari Dusun Kembang Sepatu. Wajahnya tegang. Seluruh warga dusunnya menatap penuh harap. Mbok Ginem memberinya petuah terakhir, "Lempar pakai hati, Jo. Rasakan kehangatannya, biarkan dia nuntun tanganmu." Tarjo mengangguk, meskipun tidak yakin bagaimana merasakan kehangatan replika tepung kanji yang dingin dan lengket.
+
+Dengan mata tertutup kain batik, Tarjo mulai menyanyikan Mars Desa. Suaranya gemetar. Dia mengangkat replika Si Licin, mencoba mengingat latihan dan nasihat Mbok Ginem. Dia membayangkan Si Licin asli, dengkurannya, kehangatannya, bahkan bau roti gosongnya. Dia mengayunkan tangan...
+
+BRUK!
+
+Alih-alih melempar replika, kaki Tarjo tersandung kabel sound system yang dipasang asal-asalan. Dia kehilangan keseimbangan dan terjatuh ke depan. Tangannya yang masih memegang replika tepung kanji terulur, bukan ke arah ember target, tapi ke arah sekop pelangi yang bersandar di dekat Si Licin asli. Ujung sekop yang berkarat itu, secara tidak sengaja, menghantam bagian bawah Si Licin dengan keras.
+
+Terjadi keheningan sesaat, diikuti oleh suara retakan yang jelas. Bukan retakan batu, lebih seperti suara plastik tebal yang pecah. Lalu, dengan bunyi 'KLANG!' yang antiklimaks, sebagian permukaan bawah Si Licin terlepas, memperlihatkan... rongga di dalamnya.
+
+Semua mata tertuju pada Si Licin yang kini 'terluka'. Profesor Kribo, lupa dengan noda tepung di topinya, maju mendekat dengan napas tertahan. Di dalam rongga itu bukanlah inti magma cair atau kristal mistis, melainkan kumparan kawat pemanas yang sudah menghitam, beberapa komponen elektronik kuno, remah-remah gosong, dan sebuah label logam kecil bertuliskan: "PEMANGGANG ROTI OTOMATIS 'ROTI JAYA' - Koperasi Serba Usaha Sumber Makmur - PROTOTIPE 003 - GAGAL UJI KELAYAKAN".
+
+Si Licin, Pusaka Kebanggaan Desa, Batu Kali Sungai Versi Rakyat Subsidi Pemerintah Desa, ternyata adalah prototipe pemanggang roti otomatis raksasa buatan koperasi desa puluhan tahun lalu yang gagal total. Entah bagaimana, benda itu kemudian dilapisi adonan semen atau semacamnya, mungkin untuk menyembunyikan kegagalan teknologi yang memalukan, dan seiring waktu ditumbuhi lumut hingga menyerupai batu sungai. Kehangatannya berasal dari sisa-sisa fungsi elemen pemanasnya yang korsleting. Dengkurannya adalah suara timer mekanisnya yang macet. Bau roti gosong... yah, itu memang bau roti gosong sisa uji coba terakhir yang tidak pernah dibersihkan.
+
+Sekop pelangi itu? Ternyata gagangnya pas sekali untuk mencongkel panel akses yang tersembunyi di bawah lapisan 'batu' palsu itu. Mungkin ditinggalkan oleh teknisi koperasi yang frustrasi saat terakhir kali mencoba (dan gagal) memperbaikinya. Sebuah alat sederhana yang terabaikan, kunci untuk membuka misteri yang dibungkus dalam lapisan absurditas dan birokrasi desa.
+
+## Era Baru Roti Panggang
+
+Warga desa terdiam, memproses informasi baru ini. Lalu, Mbok Ginem tertawa terbahak-bahak. "Sudah kubilang kan!" serunya di sela tawa. "Dia nyimpen kehangatan! Buat kita semua! Nanti ngasih rejeki nomplok!" Ternyata metaforanya selama ini secara tidak sengaja benar, hanya saja bukan dalam konteks mistis, melainkan kuliner.
+
+Profesor Kribo menatap pemanggang roti raksasa yang menyamar jadi batu itu, lalu menatap data-datanya, lalu ke arah pembacaan 'Error: Objek Tidak Diketahui atau Mungkin Pemanggang Roti' di alatnya. Wajahnya memerah. Dia merobek catatan penelitiannya dengan gerakan dramatis. "Saya perlu... memikirkan ulang... seluruh karir saya," gumamnya.
+
+Pak Lurah Slamet, setelah terdiam beberapa detik dengan mulut menganga, dengan cepat beradaptasi. Dia menepuk-nepuk pundak Tarjo. "Bagus, Tarjo! Kamu telah membuka potensi tersembunyi dari... eh... Pusaka Teknologi Tepat Guna Warisan Leluhur Edisi Revisi ini!" Dia segera mengumumkan pembentukan panitia baru: Panitia Revitalisasi dan Optimalisasi Fungsi Pemanggang Roti Otomatis Raksasa Skala Desa (PROFORORD). Agenda pertamanya: "Festival Roti Panggang Kreatif Sumber Makmur Jaya Abadi Sentosa", dengan lomba kategori "Roti Panggang Paling Estetik" dan "Roti Panggang dengan Topping Paling Inovatif (Non-Sandal Jepit)".
+
+Tarjo, sang pahlawan tak sengaja, mendapat tugas baru: menjaga agar tidak ada warga yang mencoba menggunakan Pusaka Teknologi Tepat Guna itu untuk memanggang singkong, ikan asin, atau, seperti yang pernah dicoba anak-anak iseng, sandal jepit bekas. Dia juga harus memastikan lap kuningnya tidak digunakan untuk membersihkan sisa selai kacang.
+
+Profesor Kribo memutuskan untuk tinggal lebih lama di desa, bukan untuk meneliti batu, tapi untuk menulis disertasi baru tentang "Dinamika Sosiokultural Kegagalan Inovasi Teknologi Pedesaan: Studi Kasus Pemanggang Roti Menyamar sebagai Benda Pusaka di Desa Sumber Makmur Jaya Abadi Sentosa". Dia merasa ini jauh lebih menarik daripada mikroplastik di lumut.
+
+Dan Si Licin, atau lebih tepatnya Pemanggang Roti Otomatis 'Roti Jaya' Prototipe 003, tetap berada di tengah alun-alun, kini dengan panel akses yang sedikit terbuka dan aroma roti panggang yang lebih sering tercium. Ia menjadi simbol baru desa: sebuah pengingat bahwa kadang-kadang, hal paling absurd dalam hidup ternyata hanyalah produk gagal yang dibungkus dengan sangat, sangat baik. Dan bahwa sekop pelangi berkarat bisa jadi lebih penting dari yang Anda kira.
+
+---
+
+**Illustration:** "An absurdly large, slightly misshapen, moss-covered object resembling a river stone, cracked open to reveal rusty heating coils and electronic parts inside, clearly a giant, failed prototype toaster. Standing beside it is a flustered, kribo-haired professor in a slightly messy suit staring in disbelief at the exposed toaster mechanism. Next to him, a clueless-looking village youth (Tarjo) accidentally holds a rusty shovel with a faded rainbow-colored handle that apparently broke the 'stone'. In the background, villagers in colorful traditional-ish clothes look on with mixed expressions of shock and amusement under a banner reading 'LOMBA LEMPAR SI LICIN'. The scene has a quirky, humorous, rural Indonesian village setting."

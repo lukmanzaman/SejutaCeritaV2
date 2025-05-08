@@ -1,0 +1,50 @@
+# Tujuh Yang Tak Pernah Genap
+
+## Pegawai Arsip dan Angka Keramat yang Meragukan
+
+Bambang Sutrisno menjalani hidup yang bisa digambarkan sebagai beige pucat yang sedikit ternoda kopi kemarin sore. Hari-harinya dihabiskan di Kantor Urusan Hal-Hal yang Sebaiknya Tidak Diurus (KUHHSNTDU), sebuah lembaga pemerintah yang tujuannya begitu kabur hingga bahkan para pegawainya sendiri sering bertanya-tanya apa sebenarnya yang mereka kerjakan selain memastikan tumpukan kertas terus bertambah tinggi. Bambang adalah spesialis arsip kategori "Dokumen yang Mungkin Penting Suatu Saat Nanti Tapi Kemungkinan Besar Tidak". Monoton adalah kata yang terlalu meriah untuk menggambarkan rutinitasnya.
+
+Suatu Selasa yang gerah dan membosankan seperti Selasa lainnya, Bambang menemukan secercah harapan, atau setidaknya sesuatu yang menyerupai harapan jika dilihat dari sudut yang sangat miring. Di tumpukan majalah bekas yang hendak diubah menjadi bubur kertas (proyek efisiensi terbaru KUHHSNTDU), ia menemukan artikel berjudul "Rahasia Sukses dengan Numerologi Praktis (dan Sedikit Imajinasi)". Artikel itu menjanjikan kunci menuju kekayaan, kebahagiaan, dan mungkin tempat parkir yang lebih dekat dengan pintu masuk kantor, hanya dengan menemukan Angka Keberuntungan Pribadi™ Anda. Bambang, yang tingkat optimismenya biasanya hanya cukup untuk berharap lift kantor berfungsi hari itu, tiba-tiba merasa tercerahkan. Ia harus menemukan Angka Keberuntungan Pribadi™ miliknya.
+
+Pencarian dimulai dengan semangat yang biasanya ia simpan untuk jam makan siang. Dan alam semesta, dalam kemurahan hatinya yang seringkali ironis, tampaknya merespons. Dalam rentang waktu 24 jam, Bambang melihat angka 777 muncul dengan frekuensi yang mencurigakan: plat nomor sebuah bajaj yang mogok tepat di depannya, nomor antrian di toilet umum Stasiun Gondangdia yang terkenal karena fasilitasnya yang... bersejarah, dan, yang paling meyakinkan, jumlah remah roti yang secara simetris membentuk tiga angka tujuh di atas meja kerjanya setelah ia tanpa sengaja menjatuhkan roti isi mesisnya. "Ini dia!" seru Bambang dalam hati, mengabaikan fakta bahwa remah-remah itu lebih mirip ulat bulu yang sedang rapat daripada angka. Angka 777 adalah Angka Keberuntungan Pribadi™ miliknya. Nasibnya akan berubah.
+
+## Mimpi Buruk Birokratis dan Angsa Penagih Pajak
+
+Perubahan memang datang, tapi tidak seperti yang diharapkan Bambang atau yang dijanjikan artikel majalah usang itu. Malam pertama setelah mendeklarasikan 777 sebagai sekutu kosmiknya, Bambang bermimpi. Bukan mimpi indah tentang tumpukan uang atau promosi jabatan menjadi "Kepala Seksi Arsip Sangat Penting". Mimpi itu adalah mimpi buruk birokratis.
+
+Ia menemukan dirinya di sebuah ruangan tanpa jendela yang diterangi lampu neon yang berkedip-kedip menyedihkan. Di hadapannya duduk seorang petugas berwajah lempeng seperti triplek, mengenakan seragam abu-abu yang warnanya sama dengan keputusasaan. "Selamat datang di Sub-Departemen Verifikasi Mimpi Tahap Awal," kata petugas itu datar. "Untuk melanjutkan pengalaman bermimpi Anda, silakan isi Formulir 777-B rangkap tujuh puluh tujuh. Pastikan semua salinan identik, termasuk noda teh di halaman tiga puluh empat." Bambang menghabiskan sisa malamnya mengisi formulir yang menanyakan hal-hal absurd seperti "Apakah Anda pernah bermimpi menjadi sendok?" dan "Sebutkan tujuh alasan mengapa gravitasi seharusnya opsional pada hari Rabu." Setiap kali ia hampir selesai, petugas itu akan menawarkan teh basi yang aromanya seperti kaus kaki basah, menyebabkan Bambang menumpahkannya dan harus mengulang dari awal.
+
+Mimpi-mimpi berikutnya semakin aneh dan spesifik secara administratif. Ia dikejar oleh seekor angsa berukuran tidak wajar yang membawa map bertuliskan "Tagihan Pajak Bumi dan Bangunan Atas Massa Awan Kumulonimbus di Koordinat Langit Rumah Bapak". Angsa itu berbicara dengan aksen birokrat yang lelah, menuntut pembayaran segera atau awan di atas rumah Bambang akan disita. Di mimpi lain, ia terjebak dalam rapat Komite Penentuan Nuansa Warna Cat Tembok Pos Ronda RW 07 yang berlangsung selama tujuh hari tujuh malam tanpa henti, membahas perbedaan filosofis antara "putih tulang" dan "putih gading pucat".
+
+Kesialan tidak hanya terjadi di alam mimpi. Di dunia nyata, Bambang secara misterius mengirimkan arsip perceraian seorang jenderal ke bagian pengadaan pupuk urea. Ia tersandung kucing oranye milik Bu Parmi, tetangganya yang maha tahu, tepat tujuh kali dalam satu hari, setiap kali dengan gaya jatuh yang berbeda dan semakin memalukan. Puncaknya, ia menemukan tujuh lembar uang dua puluh ribuan palsu di dompetnya, yang gambarnya bukan pahlawan nasional tapi wajah penyanyi dangdut lokal yang sedang tersenyum lebar.
+
+## Diagnosa Primbon dan Petunjuk Tersembunyi
+
+Putus asa, Bambang mencari nasihat dari Bu Parmi. Wanita itu menyambutnya di teras rumahnya yang dipenuhi pot tanaman lidah mertua, sambil memegang sebuah buku tebal bersampul gambar mencolok: seorang astronot mengendarai becak melintasi galaksi Bima Sakti, dengan judul "Primbon Jawa Milenial Edisi Revisi Total & Antarplanet".
+
+"Ah, angka 777, Bambang," kata Bu Parmi setelah mendengar keluh kesah Bambang, sambil menyesuaikan kacamatanya yang melorot. "Menurut kitab halaman 77 paragraf 7, angka ini energinya 'mentah'. Ibarat singkong, belum direbus. Kamu harus 'mematangkannya' dengan ritual khusus." Ritual itu, menurut Bu Parmi, melibatkan mandi kembang tujuh rupa di bawah sinar bulan purnama sambil melantunkan mantra yang kedengarannya seperti resep gado-gado yang salah dibaca. Hasilnya? Bambang mengalami ruam parah karena alergi bunga kenanga dan tetap dihantui mimpi buruk – kali ini tentang mengisi formulir klaim asuransi kesehatan untuk angsa penagih pajak.
+
+Di tengah keputusasaan dan rasa gatal, sebuah ingatan kecil muncul di benak Bambang. Detail yang tampak sepele. Setiap kali ia melihat angka 777 di dunia nyata, selalu ada di dekatnya logo sebuah perusahaan jasa pengiriman bernama "Cepat Sampai Kadang-Kadang" (CSKK). Logo mereka cukup ikonik: seekor kura-kura yang tampak pasrah menunggangi roket mainan yang jelas-jelas tidak akan pernah lepas landas.
+
+## Misteri Loker 777 dan Kaus Kaki Keberuntungan Lintas Benua
+
+Dengan sisa-sisa harapan terakhir, Bambang melacak alamat kantor pusat CSKK yang tertera di internet (sebuah situs web yang desainnya seperti dibuat pada zaman batu digital). Alamat itu membawanya ke sebuah warung kopi sederhana di pinggiran kota, terjepit di antara bengkel tambal ban dan toko kelontong yang menjual obat nyamuk kadaluwarsa. Tidak ada plang nama CSKK, hanya tulisan tangan kapur di papan hitam: "Kopi Nikmat, Paket Terkirim (Mungkin)".
+
+Di dalam, seorang pria tua berkemeja batik pudar duduk di belakang meja kasir yang juga berfungsi sebagai konter penerimaan paket. Ia tampak lebih tertarik menjelaskan teorinya bahwa bumi sebenarnya berbentuk donat daripada melayani pelanggan.
+
+"CSKK?" tanya Bambang ragu.  
+Pria tua itu mengangguk pelan, tidak mengalihkan pandangan dari diagram donat bumi yang ia gambar di serbet. "Oh iya. 777 ya? Itu nomor loker retur barang super rahasia kategori 'Salah Kirim Tingkat Kosmik'. Kuncinya ada di bawah pot kaktus nomor tujuh dari kiri."
+
+Dengan perasaan campur aduk antara tidak percaya dan penasaran akut, Bambang menemukan kunci itu dan membuka loker logam reyot bernomor 777 di sudut warung. Isinya bukanlah emas batangan, dokumen rahasia negara, atau bahkan voucher makan gratis. Isinya adalah sebuah kotak sepatu lusuh. Dan di dalam kotak sepatu itu ada... sepasang kaus kaki. Tepatnya, hanya satu kaus kaki. Sebelah kiri. Berwarna abu-abu, dengan lubang menganga di bagian jempol. Terlipat rapi di sampingnya adalah secarik kertas vergeeld dengan tulisan tangan miring:
+
+"Kepada yang menemukan, ini adalah kaus kaki kiri keberuntunganku. Namaku Herbert P. Grumbles III, dari Wichita, Kansas, USA. Kaus kaki ini hilang saat transit di bandara Jakarta tujuh tahun lalu dalam perjalanan bisnisku yang naas untuk menjual mesin pembuat es serut ke suku pedalaman. Jika ditemukan, mohon kembalikan ke alamat tertera. PS: Kaus kaki kanannya aman bersamaku, tapi kekuatannya tidak lengkap tanpanya."
+
+Saat itulah Bambang menyadari segalanya. Angka 777 bukanlah Angka Keberuntungan Pribadi™ miliknya. Itu adalah nomor referensi paket retur yang entah bagaimana tersasar secara spektakuler dalam sistem logistik antarbenua (dan mungkin antar-probabilitas) CSKK. Mimpi buruk birokratis itu? Itu adalah upaya putus asa dari alam bawah sadar Bagian Penanganan Keluhan Pelanggan CSKK dimensi lain yang mencoba memberitahunya bahwa ia secara tidak sengaja telah mencegat paket orang lain. Bambang, dalam keasyikannya mencari tanda-tanda keberuntungan, telah salah menafsirkan seluruh kekacauan itu.
+
+Merasa lega, sedikit malu, dan sangat, sangat konyol, Bambang melakukan satu-satunya hal yang masuk akal. Ia mengemas kembali kaus kaki bolong itu dengan hati-hati, membawanya ke pria tua di konter CSKK, dan membayar ongkos kirim internasional yang jumlahnya cukup untuk membeli beberapa pasang kaus kaki baru. Pria tua itu menerima paket itu tanpa banyak komentar, hanya menggumamkan sesuatu tentang kemungkinan paket itu akan sampai di Wichita atau malah berakhir di konstelasi Andromeda.
+
+Mimpi buruk Bambang berhenti malam itu. Hidupnya kembali ke rutinitas beige pucat yang familier di KUHHSNTDU. Namun, ada satu perubahan kecil. Ia tidak lagi mencari Angka Keberuntungan Pribadi™. Jika ditanya, ia akan mengatakan angka keberuntungannya sekarang adalah "berapa saja, asal jumlah digitnya tidak tiga dan angkanya bukan tujuh". Itu sudah cukup baginya.
+
+---
+
+**Illustration:** "A humorous cartoon scene inside a small, cluttered Indonesian coffee shop acting as a makeshift post office for 'Cepat Sampai Kadang-Kadang'. A bewildered man (Bambang) is handing over a small, shabby shoebox containing a single sock with a hole to a very bored, elderly clerk sitting behind a counter. On the wall behind the clerk is a faded, comical logo of a turtle wearing a helmet riding a tiny toy rocket. Coffee cups and random packages litter the scene."

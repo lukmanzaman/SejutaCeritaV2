@@ -1,0 +1,45 @@
+# Manual Bertahan Hidup di Surga Farmasi Aneh
+
+## Selamat Datang, atau Semacamnya
+
+Kota Nirmala Sejati bukanlah tempat yang bisa Anda temukan dengan sengaja mengetik namanya di aplikasi peta ponsel Anda. Jika Anda melakukannya, kemungkinan besar ponsel Anda akan menampilkan pesan error yang sopan namun tegas, menyarankan Anda untuk mungkin mencoba mencari "toko kelontong terdekat" atau "cara memperbaiki hubungan yang rusak"—topik yang dianggapnya jauh lebih masuk akal. Nirmala Sejati, yang terletak di sebuah lembah terpencil yang tampaknya sengaja disembunyikan oleh geografi itu sendiri, hanya bisa diakses oleh mereka yang benar-benar ingin ke sana, atau, seperti dalam kasus Baskara Wijaya, oleh mereka yang dikirim ke sana oleh editor majalah gaya hidup obskur dengan tenggat waktu yang semakin dekat dan anggaran perjalanan yang mencurigakan.
+
+Baskara tiba bukan dengan kemewahan yang diharapkan dari sebuah "versi elit kota obat", melainkan dengan bus antar-provinsi reyot yang berhenti di sebuah pos penjagaan bambu reyot di kaki gunung. Dari sana, satu-satunya transportasi adalah Kereta Gantung "Angin Sepoi"—sebuah nama yang optimis untuk sepasang kabin logam berkarat yang ditarik oleh sistem katrol yang mengeluarkan suara mirip kucing terjepit, bergerak dengan kecepatan yang membuat siput terlihat seperti pembalap Formula 1. Selama perjalanan satu jam yang terasa seperti keabadian geologis, alunan musik gamelan versi lift yang diputar ulang tanpa henti berhasil menanamkan rasa tenang yang aneh dan keinginan kuat untuk tidak pernah mendengar gamelan lagi.
+
+Di puncak, gerbang kota—yang terbuat dari anyaman rotan raksasa yang entah bagaimana terlihat mahal—dijaga oleh seorang pria berseragam safari berwarna krem ​​yang terlalu ketat. Namanya Pak Gede, dan dia memegang alat yang tampak seperti persilangan antara pengering rambut tahun 70-an dan alat pendeteksi logam. "Selamat datang di Nirmala Sejati," katanya datar, tanpa senyum. "Mohon ulurkan pergelangan tangan Anda untuk pemeriksaan Tingkat Keseimbangan Emosional Awal."
+
+Baskara, yang keseimbangan emosionalnya sedang terganggu oleh perjalanan bus dan kereta gantung, ragu-ragu mengulurkan tangannya. Alat itu berdengung dan mengeluarkan secarik kertas kecil seperti struk belanja. Pak Gede membacanya. "Hmm, 'Agak Terganggu tapi Berpotensi Membaik'. Cukup standar untuk pendatang baru. Silakan masuk. Jangan menginjak rumput sintetis berwarna ungu di sebelah kiri, itu sedang dalam proses 'Meditasi Mendalam'."
+
+## Obat Mujarab atau Hanya Mahal?
+
+Nirmala Sejati pada dasarnya adalah sebuah resor kesehatan raksasa yang menyamar sebagai kota. Bangunan-bangunan melengkung dengan warna pastel lembut berjejer di jalanan yang terbuat dari batu kerikil putih yang berderak memuaskan saat diinjak. Tidak ada mobil, hanya kereta golf listrik senyap yang dikemudikan oleh staf berseragam sama dengan Pak Gede. Udaranya berbau seperti campuran bunga melati, minyak kayu putih, dan sesuatu yang samar-samar seperti uang lama.
+
+Penduduknya, kaum super kaya yang mencari pencerahan atau setidaknya cara agar tidak bosan, berjalan-jalan dengan jubah sutra atau pakaian yoga desainer, senyum tenang terpampang di wajah mereka. Senyum ini, Baskara segera sadari, bukanlah hasil dari kedamaian batin sejati, melainkan efek samping dari produk andalan kota: "Serenity Bliss Drops™".
+
+Dia bertemu Ibu Miranda Adiwangsa, seorang sosialita paruh baya yang kulitnya begitu kencang hingga tampak seperti bisa memantulkan peluru kecil. "Oh, halo, Anda pasti pendatang baru!" sapanya, suaranya merdu dan sedikit kosong. "Sudah coba Serenity Bliss Drops™? Luar biasa! Saya dulu sering khawatir tentang pasar saham dan apakah tas desainer terbaru saya cocok dengan warna aura saya. Sekarang? Bliss! Murni kebahagiaan!" Matanya sedikit tidak fokus. "Ada yang tahu di mana saya memarkir kereta golf saya? Atau apakah saya datang berjalan kaki? Atau apakah saya sebenarnya masih di tempat tidur?"
+
+Produk "kesehatan" di Nirmala Sejati berkisar dari yang sekadar aneh hingga yang benar-benar membingungkan. Ada "Pil Fokus Kristal Kuarsa" (yang menurut brosur "menyelaraskan chakra kognitif Anda dengan frekuensi bumi", tapi menurut rumor hanya membuat Anda ingin mengoleksi batu), "Inhaler Energi Fajar Himalaya" (yang pada dasarnya adalah udara kalengan yang sangat mahal), dan yang paling populer, "Eliksir Keabadian Sementara" (yang menjanjikan perasaan awet muda selama 12 jam, dengan efek samping kecil berupa ketidakmampuan sementara untuk mengingat nama-nama hari).
+
+Pusat dari semua ini adalah Profesor Doktor Raden Mas Agung Wicaksono IV, S.Psi, M.Herb, PhD (Hon.), seorang pria dengan rambut perak klimis, kacamata berbingkai tebal, dan jubah laboratorium yang lebih mirip gaun malam. Dia adalah "otak" di balik ramuan-ramuan ajaib ini. Baskara berhasil mendapatkan wawancara singkat di laboratoriumnya, yang lebih mirip dapur hotel bintang lima daripada fasilitas ilmiah.
+
+"Rahasia kami?" Profesor Agung terkekeh, sambil mengaduk cairan berwarna biru kehijauan dalam gelas kimia dengan sendok perak. "Sinergi! Kami menggabungkan kearifan leluhur—resep jamu berusia ribuan tahun yang saya temukan di lontar yang terkubur di bawah candi—dengan teknologi nano-vibrasi kuantum terkini. Hasilnya? Kesejahteraan holistik yang terukur!" Dia menunjuk ke sebuah mesin rumit yang berkedip-kedip di sudut. "Itu Mesin Harmonisasi Aura. Dia memastikan setiap batch Eliksir kami memiliki 'getaran positif' yang optimal." Mesin itu mengeluarkan bunyi 'ping' lembut, mirip microwave selesai memanaskan makanan.
+
+## Misteri Pil Optimisme yang Hilang
+
+Kehidupan Baskara di Nirmala Sejati berubah dari sekadar tugas jurnalistik menjadi misi bertahan hidup ketika terjadi "Krisis Besar Kapsul Optimisme". Kapsul ini, yang menjanjikan pandangan hidup cerah tanpa henti, tiba-tiba habis stoknya karena masalah "rantai pasokan vibrasi positif dari Nepal" (penjelasan resmi Profesor Agung).
+
+Tanpa dosis harian optimisme artifisial mereka, warga kota mulai menunjukkan gejala penarikan yang aneh. Senyum mereka goyah. Mereka mulai memperhatikan hal-hal kecil yang mengganggu, seperti fakta bahwa air mancur di alun-alun kota sebenarnya menyemprotkan air soda rasa jeruk nipis, atau bahwa musik gamelan lift itu benar-benar mengerikan setelah didengar 500 kali.
+
+Ibu Miranda, tanpa kapsulnya, mendekati Baskara dengan ekspresi panik yang tidak biasa. "Dompet saya! Saya tidak bisa menemukannya! Dan... dan saya pikir saya baru saja melihat kerutan di dahi saya! Apakah ini akhir dunia?"
+
+Situasi memuncak ketika Pak Gede di gerbang, yang biasanya tenang seperti batu, mulai mempertanyakan eksistensinya sendiri dan validitas alat pengukur keseimbangan emosionalnya. "Bagaimana jika 'Agak Terganggu' sebenarnya adalah kondisi alami manusia?" gumamnya pada alat pengering rambutnya. "Bagaimana jika kebahagiaan konstan itu tidak normal? Bagaimana jika... bagaimana jika rumput ungu itu sebenarnya tidak sedang bermeditasi?"
+
+Di tengah kekacauan yang tenang ini, Baskara menemukan sebuah gudang kecil di belakang laboratorium Profesor Agung. Tidak ada teknologi nano atau lontar kuno. Hanya ada tumpukan karung berisi daun cincau, beberapa tong fermentasi besar yang berbau asam, dan sebuah mesin pengemas kapsul sederhana. Rahasia besar Nirmala Sejati bukanlah sihir atau sains canggih. Itu hanyalah plasebo dalam skala industri, didukung oleh sugesti massal, isolasi, dan harga yang keterlaluan. Profesor Agung ternyata lebih ahli dalam pemasaran daripada farmakologi. "Vibrasi positif" mungkin hanya istilah lain untuk "markup harga 10.000%".
+
+Ketika Baskara mencoba mengkonfrontasi Profesor Agung, pria itu hanya tersenyum penuh teka-teki. "Anak muda," katanya, sambil menawarkan secangkir cairan biru kehijauan (yang sekarang dicurigai Baskara hanyalah sirup rasa melon). "Bukankah kebahagiaan, meskipun ilusi, lebih baik daripada kenyataan yang suram? Mereka ingin percaya. Saya hanya memfasilitasi keinginan itu. Dengan sedikit biaya administrasi, tentu saja."
+
+Baskara memutuskan sudah waktunya untuk pergi. Dia menyelinap keluar saat fajar, melewati Pak Gede yang kini sedang mencoba mengukur tingkat keseimbangan emosional sebongkah batu. Dia menuruni gunung dengan Kereta Gantung "Angin Sepoi", diiringi suara derit katrol dan alunan gamelan lift yang kini terdengar seperti lagu perpisahan yang ironis. Artikelnya nanti mungkin tidak akan memenangkan penghargaan, tapi setidaknya dia punya cerita bagus tentang bagaimana orang kaya bisa dibujuk untuk membayar mahal demi udara kalengan dan jus cincau fermentasi. Dan dia bersumpah tidak akan pernah lagi memandang daun cincau dengan cara yang sama.
+
+---
+
+**Illustration:** "A chaotic scene in a luxurious, pastel-colored town square. Wealthy residents in silk robes are looking confused and slightly panicked, their usual serene smiles replaced with worried frowns. In the center, a man in an overly tight safari uniform (Pak Gede) is earnestly pointing a hairdryer-like device at a decorative purple synthetic grass patch, looking deeply concerned. In the background, a ridiculously slow cable car is inching its way down a mountain."

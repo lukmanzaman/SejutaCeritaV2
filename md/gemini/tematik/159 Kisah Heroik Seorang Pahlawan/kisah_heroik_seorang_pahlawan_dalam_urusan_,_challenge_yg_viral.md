@@ -1,0 +1,71 @@
+# Cahaya Piffle di Ujung Terowongan Birokrasi
+
+## Prolog Tentang Keteraturan dan Kekacauan Bohlam
+
+Reginald Piffle bukanlah tipe orang yang Anda bayangkan sebagai pahlawan. Sejujurnya, dia lebih mirip katalog berjalan untuk merek cardigan yang sudah tidak populer sejak dasawarsa lalu. Hari-harinya dihabiskan di Perpustakaan Umum Kota Prapatan Bingung, sebuah bangunan megah yang lebih banyak menyimpan debu daripada pengunjung, di mana tugas utamanya adalah memastikan buku-buku fiksi remaja tidak kawin silang dengan manual perbaikan traktor tahun 1973. Reginald adalah penganut fanatik keteraturan. Kopi paginya harus bersuhu tepat 78.4 derajat Celcius (dia punya termometer khusus), langkahnya dari rumah ke perpustakaan harus berjumlah 1.742 langkah (dia menghitung ulang setiap tiga bulan), dan koleksi penjepit kertasnya... ah, koleksi penjepit kertasnya adalah sebuah simfoni presisi logam yang bahkan membuat insinyur Swiss merasa rendah diri. Setiap jenis, ukuran, dan warna punya tempatnya sendiri, dilabeli dengan font Times New Roman ukuran 8.5. Koleksi ini, menurut bisik-bisik di antara rak-rak buku yang sepi, adalah satu-satunya cinta sejati Reginald.
+
+Keteraturan inilah yang membuat kondisi penerangan jalan di Kota Prapatan Bingung menjadi siksaan batin bagi Reginald. Setiap malam, dalam perjalanannya pulang (1.742 langkah, tentu saja), matanya diserang oleh pemandangan yang mengerikan: lampu jalan yang memancarkan spektrum cahaya yang semrawut. Ada kuning pucat di sebelah putih kebiruan, jingga redup bersebelahan dengan sesuatu yang tampak mencurigakan seperti hijau lumut. Beberapa berkedip genit, yang lain mati total, meninggalkan petak-petak kegelapan yang mengganggu simetri visual kota. Ini bukan sekadar masalah estetika bagi Reginald; ini adalah serangan personal terhadap fondasi alam semesta yang tertata rapi.
+
+"Kekacauan," gumamnya setiap malam pada seekor kucing liar bermata satu yang sering nongkrong di dekat tempat sampah perpustakaan. "Anarki fotonik yang tak termaafkan." Kucing itu hanya menguap, jelas lebih tertarik pada potensi sisa ikan dari makan siang petugas kebersihan.
+
+Lalu, datanglah 'KliseKlik', aplikasi media sosial terbaru yang popularitasnya meroket secepat harga bawang menjelang lebaran. Aplikasi ini adalah sarang dari apa yang disebut 'tantangan viral', aktivitas-aktivitas yang tingkat kecerdasannya seringkali berbanding terbalik dengan jumlah orang yang melakukannya. Dan tantangan terbaru yang sedang membakar jagat maya KliseKlik adalah #DiskoJalananChallenge. Idenya sederhana, bodoh, dan sangat tidak praktis: ganti bohlam lampu jalan biasa dengan bohlam disko warna-warni secara diam-diam.
+
+Bagi sebagian besar umat manusia, ini adalah puncak keisengan digital. Bagi Reginald Piffle, ini adalah panggilan takdir. Sebuah kesempatan emas, bukan untuk mencari ketenaran fana di dunia maya, tetapi untuk memberlakukan standarisasi. Ya, standarisasi disko. Semua lampu akan sama, berpendar dengan irama yang (semoga) sinkron. Sebuah keteraturan baru yang berkilauan. Narator ini, yang kebetulan mengenal baik sifat mulia Tuan Piffle, dapat meyakinkan Anda bahwa motifnya murni: demi keindahan simetri urban!
+
+## Operasi Kilau Senyap dan Merpati Pos Pembangkang
+
+Merencanakan penggantian bohlam lampu jalan satu kota bukanlah perkara mudah, terutama jika Anda seorang pustakawan paruh baya yang puncak aktivitas fisiknya adalah meraih buku dari rak teratas. Tapi Reginald, dengan otaknya yang terstruktur seperti katalog perpustakaan, mendekati masalah ini dengan metodologi yang ketat.
+
+Pertama, pengadaan. Dia menemukan toko online bernama 'Kilau Abadi Grosir' yang, secara mencurigakan, menjual bohlam disko ukuran lampu jalan dalam jumlah besar dengan harga yang tidak masuk akal murahnya. "Mungkin surplus dari klub malam yang bangkrut karena pandemi tarian Macarena," pikir Reginald sambil mengklik 'Beli Sekarang' untuk 500 unit. Paket-paket itu tiba beberapa hari kemudian, disamarkan dalam kotak-kotak bertuliskan "Ensiklopedia Jamur Liar Rumania, Edisi Revisi". Tetangganya yang selalu ingin tahu, Bu Prudence Pingle, hanya mengangkat alis saat melihat Reginald susah payah menyeret kotak-kotak itu masuk. "Rajin sekali baca jamur, Pak Reginald," komentarnya dari balik pagar tanaman bugenvilnya. Reginald hanya tersenyum kaku.
+
+Kedua, logistik. Menggunakan peta kota tua berdebu dari arsip perpustakaan (yang dia laminating sendiri, tentu saja), Reginald menandai setiap lampu jalan dengan sistem kode warna yang rumit, menunjukkan jenis soket, perkiraan ketinggian, dan tingkat kesulitan akses (berdasarkan kemungkinan adanya anjing galak atau jadwal ronda satpam lingkungan). Untuk komunikasi rahasia antar 'sel' operasinya (yang sebenarnya hanya dirinya sendiri), Reginald memutuskan untuk tidak menggunakan teknologi modern yang rentan disadap. Dia melatih seekor merpati pos bernama Percival, burung dengan reputasi buruk di kalangan merpati lain karena sering salah mengantarkan surat cinta ke tempat sampah. Reginald berharap disiplin ala pustakawan bisa memperbaiki kinerja Percival. Hasilnya beragam. Kadang instruksi terperinci tentang "Target Lampu Jalan Sektor Gamma-7 Malam Ini" malah berakhir di sarang burung gereja di menara jam kota.
+
+Ketiga, eksekusi. Setiap malam, setelah perpustakaan tutup, Reginald menyelinap keluar membawa tas ransel berisi bohlam disko, tangga lipat aluminium ringan, dan obeng serbaguna yang gagangnya dia modifikasi agar bisa menyimpan beberapa penjepit kertas darurat dari koleksi berharganya (hanya yang jenis standar, tentu saja, bukan yang edisi terbatas berlapis krom). Dia bekerja dalam kegelapan, bergerak dari satu tiang lampu ke tiang lampu berikutnya seperti ninja paruh baya yang sedikit encok.
+
+Tentu saja, ada hambatan. Suatu malam, dia hampir tertangkap basah oleh patroli keamanan, tetapi berhasil bersembunyi di balik tumpukan ban bekas sambil berpura-pura menjadi patung abstrak modern. Di malam lain, Percival salah menginterpretasikan instruksi dan malah mencoba mengantarkan bohlam disko ke kepala Pak Lurah yang sedang tidur di teras rumahnya. Untungnya, bohlam itu hanya memantul dari peci Pak Lurah tanpa membangunkannya.
+
+Sementara itu, di dunia KliseKlik, perhatian publik sama sekali tidak tertuju pada perubahan halus namun signifikan pada lanskap pencahayaan Prapatan Bingung. Semua mata tertuju pada Chad Thunderstick, seorang 'influencer' dengan lebih banyak otot daripada sel otak, yang sedang mencoba "Tantangan Menyeimbangkan Kulkas di Atas Kepala Sambil Joget TikTok". Kegagalan spektakulernya (kulkas itu jatuh menimpa mobil dinas Kepala Dinas Kebersihan) menjadi viral, mengalihkan semua perhatian dari proyek rahasia Reginald. Ini, tentu saja, sangat menguntungkan bagi Reginald, sang pahlawan tanpa tanda jasa yang bekerja dalam senyap demi keteraturan visual. Setidaknya, begitulah narator yang bijaksana ini melihatnya.
+
+## Departemen Formulir dan Aliansi Cahaya Kuning
+
+Rintangan terbesar Reginald bukanlah kegelapan, ketinggian, atau merpati yang tidak kompeten. Rintangan terbesarnya berbentuk birokrasi, yang diwujudkan dalam sosok Brenda Klutterbuck, Kepala Departemen Penerangan Jalan Umum dan Hal-Hal Lain yang Mungkin Terlupakan (DPJU-HMLMT). Brenda adalah wanita yang percaya bahwa solusi untuk setiap masalah di dunia adalah formulir baru, idealnya rangkap tujuh dengan warna kertas berbeda untuk setiap salinan.
+
+Suatu pagi, Reginald menemukan surat resmi terselip di bawah pintu perpustakaan (diantarkan oleh petugas pos biasa, bukan Percival, syukurlah). Surat itu, ditulis dengan jargon birokrasi yang begitu padat hingga bisa digunakan sebagai pemberat kertas, pada intinya menanyakan apakah perpustakaan mengetahui adanya "aktivitas penggantian bohlam non-standar di properti kota" dan meminta pengisian "Formulir Permohonan Modifikasi Iluminasi Urban F-734/Bis(Rev.9)".
+
+Reginald merinding. Formulir. Musuh bebuyutan keteraturan sejati. Formulir adalah simbol kekacauan terorganisir, labirin kertas yang dirancang untuk menjebak jiwa-jiwa yang mendambakan efisiensi. Dia meremas surat itu dan membuangnya ke tempat sampah daur ulang (kertas, tentu saja). Dia tidak akan membiarkan birokrasi menghalangi misinya yang mulia.
+
+Malam itu adalah malam terakhir operasinya. Hanya satu target tersisa: lampu jalan besar tepat di depan Balai Kota Prapatan Bingung. Ini adalah mahkota dari proyeknya, titik pusat dari simfoni disko yang akan segera menyelimuti kota. Dengan hati berdebar, Reginald memanjat tangganya, obeng dan bohlam disko terakhir di tangan.
+
+Namun, saat dia hendak membuka penutup lampu, dia mendengar suara. Bukan sirene polisi. Bukan Brenda Klutterbuck yang datang membawa formulir F-734/Bis(Rev.9) ukuran poster. Tapi suara koor yang menyanyikan lagu protes dengan nada sumbang.
+
+Di bawah lampu jalan, berkumpul sekelompok orang berpakaian aneh. Beberapa memakai toga berwarna kuning kusam, yang lain membawa spanduk bertuliskan "Kembalikan Cahaya Klasik Kami!" dan "Disko Merusak Moral Bangsa!". Mereka adalah anggota "Aliansi Pelestari Cahaya Kuning Klasik" (APCKK), sebuah kelompok lobi obskur yang (ternyata) sangat bersemangat mempertahankan estetika pencahayaan kota tahun 1980-an.
+
+"Turun kau, perusak nostalgia!" teriak seorang wanita tua yang memegang plakat bergambar bohlam pijar raksasa dengan lingkaran merah dicoret.  
+"Cahaya disko itu impor budaya asing yang dekaden!" seru seorang pria berkumis tebal yang puisinya tentang keindahan cahaya kuning natrium tidak berirama sama sekali.
+
+Reginald terperangah. Dia telah mengantisipasi polisi, satpam, bahkan mungkin Bu Prudence dengan tuduhan aktivitas jamur nokturnal. Tapi dia tidak pernah membayangkan akan berhadapan dengan fundamentalis cahaya kuning.
+
+Konfrontasi pun tak terhindarkan. Reginald, bertengger di tangga, mencoba menjelaskan konsep keteraturan visual universal. APCKK, di bawah, membalas dengan argumen tentang warisan budaya pencahayaan redup dan bahaya epilepsi yang dipicu oleh kilatan warna-warni. Situasi menjadi semakin absurd ketika seekor anjing pudel milik salah satu anggota APCKK mulai menggonggong histeris pada bayangan berputar yang diciptakan oleh bohlam disko yang sudah terpasang di seberang jalan.
+
+## Penjepit Kertas Penyelamat dan Kepuasan yang Sunyi
+
+Di tengah kekacauan argumentasi estetika pencahayaan dan gonggongan pudel, Reginald menyadari dia butuh pengalihan perhatian. Otaknya yang terstruktur cepat bekerja. Dia merogoh sakunya, bukan mencari obeng, tapi penjepit kertas. Bukan sembarang penjepit kertas, tapi sebuah spesimen langka dari koleksinya: penjepit kertas "Elang Menukik" berlapis titanium, yang dia selalu bawa untuk keadaan darurat ekstrem (seperti serangan fundamentalis cahaya kuning).
+
+Dia melihat Percival, merpati posnya yang setia namun sering bingung, hinggap di atap Balai Kota, tampak bosan. Dengan gerakan cepat dan terampil, Reginald menempelkan secarik kertas kecil (bertuliskan "PINDAHKAN PERHATIAN KE SANA SEKARANG!") pada penjepit kertas Elang Menukik itu. Dengan bidikan yang luar biasa akurat untuk seorang pustakawan, dia melontarkan penjepit kertas itu ke arah Percival.
+
+Percival, yang mungkin mengira itu serangga berkilauan atau instruksi baru yang mendesak, menyambarnya di udara dan terbang rendah di atas kerumunan APCKK, membuat kertas itu berkibar-kibar. Secara naluriah, semua mata (termasuk mata pudel) mengikuti lintasan terbang Percival yang tidak menentu.
+
+"Lihat! Sebuah pertanda!" teriak salah satu anggota APCKK.  
+"Mungkin pesan dari leluhur pencahayaan!" sahut yang lain.
+
+Dalam sepersekian detik gangguan kolektif itu, Reginald bekerja secepat kilat. Klik! Putar! Pasang! Bohlam disko terakhir terpasang dengan aman. Dia segera melipat tangganya dan menyelinap pergi ke dalam bayang-bayang malam, tepat saat kerumunan APCKK mulai berdebat tentang interpretasi teologis dari penjepit kertas terbang.
+
+Keesokan paginya, Kota Prapatan Bingung terbangun dalam pemandangan yang... berbeda. Setiap sudut jalan, setiap gang, setiap persimpangan, bermandikan cahaya lembut yang berputar dari spektrum warna pelangi. Beberapa warga bingung, beberapa menganggapnya instalasi seni modern dari pemerintah kota, beberapa menyalahkan alien. Tidak ada yang menghubungkannya dengan pustakawan pendiam dari perpustakaan kota.
+
+Berita utama hari itu didominasi oleh Chad Thunderstick, yang berhasil membebaskan kakinya dari kaleng biskuit tetapi kemudian secara tidak sengaja mengunci dirinya di dalam mesin cuci saat mencoba tantangan baru #PutarBersihChallenge. #DiskoJalananChallenge dinyatakan sebagai kegagalan total oleh KliseKlik karena "kurang memiliki elemen bahaya atau kebodohan yang signifikan".
+
+Reginald Piffle duduk di mejanya di perpustakaan, menyesap kopi paginya (78.4 derajat Celcius, tentu saja), sambil memandang keluar jendela ke arah jalanan yang kini berkilauan secara seragam. Dia tidak mendapatkan ketenaran, tidak ada likes, tidak ada pengakuan. Tapi saat dia merapikan koleksi penjepit kertasnya, menempatkan kembali si Elang Menukik ke tempatnya yang terhormat, seulas senyum tipis terukir di bibirnya. Kota itu sekarang memiliki keteraturan visual. Mungkin sedikit norak, mungkin sedikit membingungkan bagi pengendara, tapi yang penting: teratur. Dan bagi Reginald Piffle, kepahlawanan sejati memang seringkali tidak terlihat, tidak dihargai, dan kadang-kadang, melibatkan banyak sekali bohlam disko murah dan seekor merpati yang tidak bisa diandalkan. Setidaknya, itulah kebenaran yang diyakini oleh narator yang rendah hati ini.
+
+---
+
+**Illustration:** "A slightly flustered, middle-aged librarian in a cardigan (Reginald Piffle), perched precariously on a folding ladder at night, hastily screwing in a large disco ball light bulb into a city lamppost in front of an old-fashioned town hall. Below him, a small, absurdly dressed crowd (the Alliance for the Preservation of Classic Yellow Light) shakes fists and protest signs depicting glowing yellow incandescent bulbs with red 'X' marks over them. One sign reads 'Disco is Decadent!'. A confused-looking pigeon (Percival) flies overhead, carrying a shiny, unusual paperclip in its beak, distracting the crowd. The street is already bathed in the swirling, multi-colored light of previously installed disco bulbs."

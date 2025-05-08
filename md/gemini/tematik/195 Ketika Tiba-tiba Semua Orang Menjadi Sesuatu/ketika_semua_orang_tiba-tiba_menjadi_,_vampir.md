@@ -1,0 +1,95 @@
+# Kepanikan Pucat di Kelurahan Suka Maju Mundur
+
+Semua bermula pada Selasa Kliwon yang ganjil, bukan karena bulan purnama atau gerhana matahari parsial yang gagal total karena mendung tebal, tetapi karena laporan pertama tentang gigi taring yang tumbuh tak terkendali di meja layanan pelanggan Kantor Kelurahan Suka Maju Mundur. Petugas yang bersangkutan, seorang pria bernama Purnomo Basuki, yang biasanya dikenal karena kemampuannya tidur dengan mata terbuka selama rapat koordinasi, tiba-tiba mengeluhkan sensasi gatal hebat di gusinya, diikuti tumbuhnya dua gigi runcing yang memanjang melewati bibir bawahnya dalam hitungan menit.
+
+Insiden ini awalnya dianggap sebagai kasus alergi pasta gigi merek baru yang agresif pemasarannya, atau mungkin efek samping misterius dari makan keripik singkong super pedas level antariksa yang sedang tren di kalangan pegawai negeri sipil golongan rendah. Namun, ketika Bu Parmi dari bagian kearsipan mulai mendesis pelan setiap kali melihat leher Pak Lurah yang gempal, dan Pak Tejo dari seksi kebersihan mendadak mengembangkan fobia akut terhadap cahaya lampu neon kantor yang redup, kecurigaan mulai merayap lebih cepat dari pertumbuhan gigi taring Purnomo.
+
+Menjelang jam makan siang, situasi telah berkembang dari "agak aneh" menjadi "kacau balau tingkat kelurahan". Hampir separuh staf Kelurahan Suka Maju Mundur menunjukkan gejala serupa: kulit memucat seperti baru keluar dari mesin cuci dengan pemutih berlebih, mata memerah seolah kurang tidur selama tiga dekade, dan tentu saja, gigi taring yang kini menjadi aksesori wajib, muncul dengan berbagai tingkat kepanjangan dan ketajaman. Yang paling mengkhawatirkan adalah hasrat aneh yang mulai muncul: keinginan kuat untuk menyeruput sesuatu yang berwarna merah dan, idealnya, masih hangat. Jus tomat kemasan yang tersedia di kantin ludes dalam sekejap, diikuti oleh saus sambal botolan, dan bahkan beberapa pegawai nekat mencoba minum tinta stempel merah sebelum dihentikan oleh rekan kerja yang masih (relatif) waras.
+
+Di tengah kepanikan yang mulai merebak seperti jamur di musim hujan, ada satu orang yang berusaha mempertahankan ketenangan—atau setidaknya, berusaha menerapkan prosedur standar operasional untuk situasi yang jelas-jelas tidak standar. Namanya Mulyono Afdol, Kepala Urusan Kependudukan dan Catatan Sipil yang Tak Terduga. Pak Mulyono adalah perwujudan birokrasi berjalan; hidupnya diatur oleh formulir, stempel, dan keyakinan teguh bahwa setiap masalah di alam semesta bisa diselesaikan dengan rapat koordinasi dan notulensi yang rapi.
+
+"Tenang, tenang!" seru Pak Mulyono, mencoba menenangkan kerumunan pegawai yang kini lebih mirip audisi figuran film horor anggaran rendah. "Jangan panik. Kita harus hadapi ini secara sistematis. Purnomo, coba isi Formulir Keluhan Kesehatan Pegawai rangkap tiga. Bu Parmi, tolong catat siapa saja yang sudah menunjukkan gejala, urutkan berdasarkan NIP. Pak Tejo, bisakah Anda… oh, lupakan. Seseorang tolong tutup tirai jendela itu!"
+
+Di tangannya, Pak Mulyono menggenggam erat sebuah map berwarna kuning kusam berisi berkas-berkas sensus terbaru, seolah itu adalah jimat penangkal bala. Di atas map itu, tertempel sebuah stiker promosi usang dari agen perjalanan lokal: "Liburan Hemat ke Pulau Bawang Putih! Diskon 5% untuk Rombongan PNS!" Stiker itu sudah ada di sana entah sejak kapan, mungkin warisan dari kepala urusan sebelumnya yang bermimpi pensiun di pantai tropis yang ironisnya dinamai seperti musuh bebuyutan makhluk malam. Pak Mulyono tak pernah benar-benar memperhatikannya; baginya, itu hanyalah noda visual lain dalam lanskap kantor yang penuh noda visual.
+
+## Gejala Baru dan Solusi Lama
+
+Berita tentang "Wabah Taring Gatal", demikian media lokal yang sensasional menamakannya, menyebar lebih cepat dari diskon akhir tahun di pusat perbelanjaan. Dalam beberapa jam, laporan serupa bermunculan dari seluruh penjuru kota. Tukang ojek pangkalan tiba-tiba menolak penumpang berleher jenjang, guru TK mendadak fasih berbahasa Rumania aksen Transylvania saat membacakan dongeng, dan antrean di bank berubah menjadi ajang pamer gigi taring terbaru. Kota itu, dalam sekejap mata, telah bertransformasi menjadi metropolis vampir yang canggung dan bingung.
+
+Masalah praktis segera muncul. Pertama, masalah logistik darah. Dengan semua orang kini mendambakan minuman berwarna merah itu, pasokan darah Palang Merah setempat langsung kolaps. Pasar gelap jus bit dan sirup cocopandan meledak, tetapi rasanya, menurut para vampir baru ini, "kurang nendang" dan "terlalu manis, kayak janji politisi". Beberapa pengusaha oportunis mencoba meluncurkan produk "Darah Sintetis Rasa Soto Lamongan" dan "Esensi Plasma Sapi Premium", tetapi hasilnya lebih sering menyebabkan gangguan pencernaan massal daripada kepuasan dahaga.
+
+Kedua, masalah sinar matahari. Ternyata, mitos tentang vampir terbakar menjadi abu di bawah sinar matahari agak berlebihan. Efeknya lebih mirip alergi parah: kulit memerah, gatal-gatal, dan bersin-bersin tak terkendali. Kota itu dengan cepat mengadopsi gaya hidup nokturnal. Jam kerja kantor diundur menjadi pukul 7 malam hingga 3 pagi, sekolah dimulai saat senja, dan acara paling populer di televisi adalah siaran ulang pertandingan sepak bola tahun 1980-an yang diputar tanpa henti. Payung hitam dan kacamata hitam super gelap menjadi aksesori fesyen paling dicari, mengalahkan popularitas tas kulit imitasi merek terkenal.
+
+Bu Retno Wigati, istri seorang pejabat kota yang kini juga seorang vampir dengan selera fesyen tinggi, mengeluh dalam sebuah arisan vampir sosialita di sebuah kafe remang-remang bernama "Kopi Kelam". "Aduh, darling, ini bencana! Warna pucat ini sama sekali nggak cocok dengan koleksi gaun musim semiku. Dan lihat kuku-kukuku! Kusam! Sepertinya kekurangan vitamin D atau apalah itu."
+
+"Yang lebih parah," timpal Nyonya Laksmi, seorang vampir hipokondriak, sambil menyeka bibirnya dengan serbet sutra setelah menyeruput segelas kecil "Infus Merah Organik" (yang sebenarnya hanya jus delima mahal), "bagaimana kita tahu darah siapa yang aman diminum? Bagaimana kalau mereka punya kolesterol tinggi? Atau, amit-amit, flu burung? Aku nggak mau ambil risiko!"
+
+Di tengah kebingungan ini, muncullah Profesor Linglung Sambudi, seorang ilmuwan lokal yang reputasinya lebih banyak dibangun di atas eksperimen gagal yang spektakuler daripada penemuan berguna. Profesor Linglung, dengan jubah laboratoriumnya yang bernoda aneka cairan tak teridentifikasi dan kacamata setebal dasar botol soda, mengumumkan bahwa ia sedang mengerjakan "vaksin anti-vampirisme" di laboratorium daruratnya di belakang garasi rumahnya.
+
+"Menurut hipotesis saya," jelas Profesor Linglung dalam konferensi pers yang diadakan di bawah sinar bulan sabit, dihadiri wartawan-wartawan vampir yang pucat dan mengantuk, "transformasi ini disebabkan oleh ketidakseimbangan kuantum pada partikel nosferatuon dalam atmosfer lokal, yang kemungkinan dipicu oleh… eh… sinyal Wi-Fi yang terlalu kuat atau mungkin efek samping dari makan durian montong impor."
+
+Ia mempresentasikan temuannya: sebuah cairan hijau berpendar dalam tabung reaksi yang ia klaim sebagai prototipe vaksin. "Saya menyebutnya Serum Anti-Taring Ultra (SATU)! Tinggal disuntikkan tiga kali sehari setelah makan… eh, maksud saya, setelah minum."
+
+Seluruh kota menaruh harapan pada Profesor Linglung. Antrean panjang terbentuk di depan garasinya, orang-orang berebut mendapatkan dosis pertama SATU, berharap bisa kembali ke kehidupan normal yang membosankan, di mana satu-satunya keinginan tak tertahankan adalah untuk minum kopi di pagi hari, bukan darah tetangga. Perhatian publik terfokus pada kemajuan Profesor Linglung, sementara masalah-masalah mendasar lainnya—seperti dari mana Profesor Linglung mendapatkan bahan-bahan aneh untuk serumnya, atau mengapa kucing peliharaannya kini bisa berbicara dalam tiga bahasa (dan terus mengeluh tentang kualitas makanan kucing kalengan)—diabaikan begitu saja.
+
+## Birokrasi Abadi dan Catatan Sipil Pucat
+
+Kembali ke Kelurahan Suka Maju Mundur, Pak Mulyono Afdol sedang menghadapi krisis birokrasi terbesarnya. Transformasi massal menjadi vampir telah menciptakan kekacauan administratif yang belum pernah terjadi sebelumnya.
+
+"Bagaimana ini status KTP-nya?" keluh Pak Mulyono pada rapat koordinasi darurat yang diadakan pukul 2 pagi di aula kelurahan yang diterangi lilin (lampu neon terlalu menyilaukan bagi mayoritas peserta rapat). "Apakah kita perlu kolom baru untuk 'Status Vampirisme'? 'Ya/Tidak/Kadang-kadang'? Bagaimana dengan akta kelahiran bayi yang lahir setelah wabah? Apakah mereka otomatis vampir? Perlu surat keterangan dokter spesialis vampirologi?"
+
+Purnomo Basuki, yang kini taringnya sudah sedikit lebih terkontrol dan tidak lagi menusuk dagunya sendiri setiap kali menguap, mengangkat tangan dengan ragu. "Pak, bagaimana dengan formulir permohonan Surat Keterangan Tidak Mampu? Apakah ketidakmampuan beraktivitas di siang hari bisa jadi alasan?"
+
+Bu Parmi, yang kini matanya bersinar merah redup di kegelapan, menambahkan, "Dan sensus penduduk, Pak! Kita perlu mendata ulang preferensi golongan darah. Ini penting untuk kebijakan distribusi 'bantuan langsung tunai darah' di masa depan!"
+
+Pak Mulyono memijat pelipisnya yang terasa semakin dingin. "Satu per satu, tolong! Kita harus tetap pada prosedur. Pertama, kita bentuk tim gugus tugas percepatan penanganan dampak sosial vampirisme. Kedua, kita ajukan anggaran darurat ke pemerintah kota untuk pengadaan tirai anti-UV dan suplemen vitamin D dosis tinggi. Ketiga…"
+
+Pak Mulyono berhenti sejenak, matanya tanpa sengaja tertuju pada map kuning kusam yang masih tergeletak di mejanya. Stiker Pulau Bawang Putih itu seolah mengejeknya dengan warna oranye cerahnya yang kontras dengan suasana suram di ruangan itu. Ia mengibaskannya dalam benaknya. Fokus, Mulyono, fokus pada formulir dan rapat!
+
+Sementara itu, di luar kelurahan, kehidupan vampir baru terus berjalan dengan canggung. Muncul pasar malam khusus vampir yang menjual pernak-pernik aneh: peti mati portabel dengan charger USB, pasta gigi rasa logam, dan losion tabir surya SPF 1000+. Ada juga kursus-kursus baru yang populer: "Etiket Menggigit yang Sopan", "Terbang Rendah Tanpa Menabrak Tiang Listrik", dan "Yoga Relaksasi untuk Mengendalikan Nafsu Darah".
+
+Jajang Pelor, preman pasar yang kini menjadi vampir bertato, menemukan ironi dalam hidup barunya. Dulu ia ditakuti karena reputasinya, kini ia ditakuti karena taringnya, tapi ia sendiri malah mengembangkan ketakutan baru: takut pada kegelapan total. "Gelap banget, Cuy," keluhnya pada sesama vampir di warung kopi "Darah Manis", sambil menyeruput jus tomat hangat. "Dulu gua raja malam, sekarang malam gua jadi parno sendiri. Gimana kalau ada yang lebih serem dari gua di gelap-gelapan?"
+
+Kasimir Sutisna, mantan petugas sensus, menemukan panggilan hidup barunya. Ia berkeliling dari rumah ke rumah (di malam hari, tentu saja), bukan untuk mendata jumlah anggota keluarga, tapi untuk membuat survei preferensi golongan darah dan metode konsumsi favorit (langsung dari sumber, pakai sedotan bambu, atau dicampur dengan soda?). Datanya, ia yakini, akan sangat berharga bagi industri "minuman kesehatan" yang baru berkembang ini.
+
+Namun, di balik semua adaptasi yang aneh dan lucu ini, persediaan "minuman" alternatif mulai menipis. Jus tomat langka, harga jus bit meroket, dan bahkan sirup cocopandan kualitas rendah pun mulai dijatah. Ketegangan mulai terasa di antara populasi vampir yang semakin haus dan frustrasi. Solusi dari Profesor Linglung, Serum Anti-Taring Ultra (SATU), tampaknya tidak bekerja secepat yang diharapkan. Orang-orang masih bertaring, masih pucat, dan kini ditambah efek samping baru: cegukan tak henti-hentinya dan keinginan aneh untuk menari cha-cha setiap kali mendengar suara ambulans.
+
+Kecurigaan terhadap Profesor Linglung mulai tumbuh. Beberapa warga melaporkan melihat truk tangki misterius datang ke garasi sang profesor di tengah malam, membawa cairan merah kental yang berbau seperti… saus tomat industri dalam jumlah besar.
+
+## Kebenaran di Pulau Bawang Putih dan Map Kuning Kusam
+
+Kepanikan mencapai puncaknya ketika pasokan darah sintetis rasa soto Lamongan terakhir di supermarket "Pucat Mart" habis diperebutkan dalam kerusuhan kecil yang melibatkan tiga ibu rumah tangga vampir dan seorang pensiunan tentara vampir yang bersikeras bahwa rasa soto itu mengingatkannya pada masa mudanya. Situasi genting. Kota Suka Maju Mundur berada di ambang krisis kehausan massal.
+
+Di tengah kekacauan itu, Pak Mulyono Afdol, yang semakin pucat dan lelah karena rapat maraton dan kurangnya asupan… yah, itu, duduk termenung di mejanya di kelurahan yang sepi. Matanya kembali tertuju pada map kuning kusam dan stiker Pulau Bawang Putih yang menjengkelkan itu. Entah kenapa, kali ini stiker itu terasa berbeda. Ia mengupasnya perlahan.
+
+Di balik stiker itu, tertulis sebuah catatan kecil dengan tulisan tangan yang rapi namun tergesa-gesa:
+
+"Untuk Penggantiku: Jika terjadi 'Insiden Taring' lagi, JANGAN PANIK. Ini bukan vampirisme. Ini reaksi alergi massal terhadap spora jamur langka dari pohon Pule Busuk (Alstonia Pneumatica) yang hanya mekar setiap 44 tahun sekali di sekitar kota ini. Efeknya: taring tumbuh, kulit pucat, fobia cahaya ringan, dan keinginan minum cairan merah (efek plasebo psikologis karena panik nonton film horor). Obatnya? Ekstrak umbi Bawang Lanang (Allium Ampeloprasum var. Porrum) dosis tinggi. Sumber terbaik ada di Pulau Bawang Putih. Kebetulan saya punya perkebunan kecil di sana. Semoga berhasil! Salam, Mantan Kepala Urusan (yang sekarang menikmati pensiun bebas jamur)."
+
+Pak Mulyono ternganga. Jadi… semua ini… hanya alergi? Jamur? Bawang Lanang? Pulau Bawang Putih itu bukan sekadar nama?
+
+Ia teringat sesuatu. Beberapa minggu sebelum "wabah" dimulai, ada proyek pemangkasan pohon besar-besaran di seluruh kota untuk "peremajaan" dan "estetika". Salah satu pohon yang dipangkas habis adalah pohon Pule tua raksasa di alun-alun kota, yang memang terkenal sering mengeluarkan bau aneh saat musim tertentu. Spora jamurnya pasti menyebar ke mana-mana saat dipangkas!
+
+Dan Profesor Linglung? Pak Mulyono tiba-tiba teringat pernah melihat sang profesor mondar-mandir di sekitar pohon Pule itu beberapa hari sebelum pemangkasan, membawa jaring penangkap serangga dan botol sampel, bergumam tentang "potensi bio-reaktan eksotis". Kemungkinan besar, sang profesor tahu penyebab sebenarnya tapi melihat peluang untuk menjadi pahlawan (dan mungkin menjual banyak "vaksin" berbasis saus tomat). Itu menjelaskan truk tangki misterius itu! Itu semua pengalihan perhatian!
+
+Sementara itu, narator cerita ini, yang sebenarnya adalah Kasimir Sutisna si petugas sensus vampir, baru saja selesai mewawancarai kucing Profesor Linglung (yang ternyata bernama Schrödinger dan memiliki opini kuat tentang teori string dan kualitas ikan asin). Schrödinger-lah yang membocorkan informasi tentang jamur dan kebohongan tuannya kepada Kasimir, setelah dibujuk dengan sekaleng tuna kualitas ekspor. Kasimir, sebagai narator yang (kadang) tidak bisa diandalkan karena terlalu fokus pada data preferensi darah, baru sekarang menyadari pentingnya informasi ini saat melihat Pak Mulyono menemukan catatan di balik stiker. "Ah, ya," gumam Kasimir sambil mencatat di buku surveinya, "Item no. 34: Kucing saksi kunci. Preferensi: Tuna. Tingkat keandalan: Cukup tinggi, meski sedikit bias pro-kucing."
+
+Pak Mulyono tidak membuang waktu. Mengabaikan semua prosedur dan formulir, ia menyambar telepon (model lama dengan kabel melingkar, peninggalan era pra-alergi) dan menghubungi nomor agen perjalanan di stiker itu. "Halo? Agen Perjalanan 'Senja Cerah'? Saya perlu memesan tiket kapal darurat ke Pulau Bawang Putih! Bukan, bukan untuk liburan! Ini darurat kesehatan masyarakat! Ya, untuk seluruh kota! Bawa bawangnya sebanyak mungkin! Ya, Bawang Lanang! Tidak, bukan bawang merah biasa, apalagi bawang bombay! LANANG!"
+
+## Normalitas Baru yang Berbau Bawang
+
+Operasi penyelamatan "Bawang Lanang untuk Semua" diluncurkan dengan kecepatan yang mengejutkan untuk standar birokrasi Kota Suka Maju Mundur. Kapal-kapal feri disewa, relawan dikerahkan, dan dalam beberapa hari, berton-ton Bawang Lanang segar tiba di pelabuhan.
+
+Ekstrak bawang dibagikan secara massal. Rasanya, menurut laporan warga, mengerikan. Lebih buruk dari obat batuk hitam paling pekat, tapi efeknya instan. Gigi taring menyusut kembali ke ukuran normal (atau bahkan lebih kecil dari sebelumnya), kulit kembali merona (meski sedikit kekuningan karena efek bawang), dan fobia cahaya menghilang, digantikan oleh fobia baru: bau bawang putih yang menyengat dan menusuk hidung.
+
+Kota Suka Maju Mundur perlahan kembali normal, atau setidaknya, versi normal yang baru dan berbau bawang. Jam kerja kembali ke siang hari, jus tomat tidak lagi menjadi komoditas panas, dan Profesor Linglung Sambudi menghilang secara misterius (beberapa saksi mata mengaku melihatnya terakhir kali sedang dikejar oleh sekelompok ibu-ibu yang marah karena efek samping cegukan dari serum SATU-nya).
+
+Pak Mulyono Afdol dipuji sebagai pahlawan, meskipun ia sendiri merasa agak canggung. Ia hanya mengikuti petunjuk dari secarik kertas di balik stiker promosi usang. Ia bahkan menerima penghargaan "Pegawai Teladan Anti-Alergi Jamur Langka" dari Walikota (yang juga baru pulih dan masih sedikit berbau bawang). Map kuning kusam itu kini disimpannya di lemari kaca sebagai pengingat akan krisis teraneh dalam sejarah kelurahan.
+
+Kehidupan kembali seperti semula, dengan beberapa penyesuaian. Penjualan penyegar mulut meroket. Restoran Italia tiba-tiba menjadi sangat populer. Dan pohon Pule Busuk di alun-alun kota kini diberi pagar tinggi dengan tanda peringatan: "Awas! Potensi Menyebabkan Keinginan Minum Saus Tomat dan Tumbuh Taring. Jaga Jarak Aman 44 Tahun."
+
+Dan Kasimir Sutisna? Ia kembali ke pekerjaan lamanya sebagai petugas sensus, meskipun kini ia selalu membawa beberapa siung Bawang Lanang di sakunya, untuk berjaga-jaga. Dan sesekali, ia masih mengunjungi Schrödinger si kucing, bukan untuk data sensus, tapi sekadar bertukar pikiran tentang fisika kuantum dan merek tuna terbaik. Karena dalam dunia yang absurd ini, Anda tidak pernah tahu kapan Anda membutuhkan sekutu yang cerdas, meskipun ia seekor kucing yang sedikit sinis dan berbau ikan. Normalitas, tampaknya, adalah konsep yang sangat relatif, terutama jika Anda baru saja pulih dari alergi jamur yang membuat seluruh kota mengira mereka adalah vampir.
+
+---
+
+**Illustration:** "A chaotic scene inside a dimly lit Indonesian local government office (Kelurahan) at night. Pale-faced civil servants with awkwardly long fangs are panicking. One official, Pak Mulyono, wearing a traditional batik shirt but looking stressed, holds a yellow folder with a peeling 'Pulau Bawang Putih' (Garlic Island) travel sticker, looking bewildered at a hidden note underneath. Another official tries to drink red stamp ink. A third official cowers under a desk, afraid of the fluorescent lights. Papers fly everywhere. The overall mood is bureaucratic horror-comedy."

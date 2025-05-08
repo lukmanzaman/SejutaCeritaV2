@@ -1,0 +1,37 @@
+# Perkara Oksidasi dan Frekuensi Goyang Pinggul
+
+## Sebuah Masalah Merah Kecoklatan yang Menjengkelkan
+
+Karat. Musuh bebuyutan segala sesuatu yang terbuat dari logam dan memiliki harga diri. Ia muncul diam-diam, seperti tamu tak diundang di pesta ulang tahun yang sudah sepi, lalu menggerogoti dengan semangat seorang akuntan pajak yang menemukan ketidakberesan dalam laporan tahunan sebuah perusahaan multinasional. Bagi Pak Suryo Wibisono, seorang pria paruh baya yang hobinya berkisar antara mengoleksi perangko langka bergambar capung kawin dan memodifikasi perangkat elektronik era Perang Dingin, karat adalah penghinaan pribadi. Terutama karat yang kini menghiasi rantai sepeda Federal kesayangannya, sepeda yang konon pernah dipakai oleh seorang kurir pizza legendaris di era 90-an (meskipun legenda ini kemungkinan besar diciptakan sendiri oleh Pak Suryo).
+
+Membersihkan karat, tentu saja, ada caranya. Cara-cara yang melibatkan cairan kimia berbau tajam, sikat kawat yang menguji kesabaran, atau membawa benda berkarat itu ke bengkel profesional yang akan menanganinya dengan efisiensi dingin dan tagihan yang membuat dompet terasa lebih ringan secara signifikan. Tapi Pak Suryo bukanlah orang yang menyukai solusi konvensional. Baginya, solusi standar itu membosankan, seperti menonton siaran langsung rapat paripurna DPR. Ia mendambakan solusi yang… unik. Mungkin sedikit di luar nalar. Dan, jika memungkinkan, melibatkan kaset dangdut lawas.
+
+## Penemuan yang (Secara Teknis) Melanggar Hukum
+
+Semua berawal dari sebuah sore yang gerah di pinggiran Jakarta, ketika Pak Suryo sedang berusaha menyolder ulang kapasitor pada Walkman Sony palsu buatan tahun 1988 miliknya. Di sebelahnya, tergeletak sebuah toples berisi cairan keruh beraroma menusuk – hasil fermentasi durian montong yang gagal total minggu lalu, namun terlalu sayang untuk dibuang karena, menurut Pak Suryo, "memiliki potensi energi alternatif yang belum tergali." Di sisi lain, tumpukan kaset bajakan era Orde Baru berserakan, salah satunya adalah "Rhoma Irama Duet Maut Vol. 3 - Bajakan Super Quality," yang sampulnya menampilkan gambar Bang Haji Rhoma dan pasangan duetnya dengan resolusi yang membuat mereka tampak seperti karakter game 8-bit.
+
+Entah karena sengatan listrik statis dari solder murahannya, atau uap fermentasi durian yang mulai mempengaruhi fungsi kognitifnya, Pak Suryo mendapat ide gila. Bagaimana jika… frekuensi audio tertentu, yang diperkuat oleh sumber daya organik (baca: durian busuk), bisa menghasilkan resonansi yang meluruhkan ikatan molekul Ferum(III) Oksida? Hipotesis ini sama sekali tidak berdasar pada prinsip fisika atau kimia manapun yang dikenal umat manusia, tapi kedengarannya sangat keren di kepala Pak Suryo.
+
+Maka, dimulailah eksperimen paling absurd dalam sejarah gang senggol tempat tinggalnya. Walkman dimodifikasi agar bisa ditenagai oleh cairan durian (melibatkan banyak kabel serabut, selotip hitam, dan doa). Kaset "Rhoma Irama Duet Maut Vol. 3" dimasukkan. Headphone Walkman yang sebelah kabelnya putus itu didekatkan ke rantai sepeda yang berkarat. Tombol 'Play' ditekan.
+
+Alih-alih ledakan kecil atau sekadar keheningan yang memalukan, yang terjadi adalah sesuatu yang jauh lebih aneh. Terdengar lengkingan nada tinggi dari kaset bajakan berkualitas rendah itu, bercampur dengan suara statis Walkman dan desisan samar dari toples durian. Dan, perlahan tapi pasti, serpihan karat di rantai sepeda itu mulai bergetar, lalu rontok seperti daun kering di musim kemarau. Bukan ledakan spektakuler, bukan cahaya magis, hanya kerontokan karat yang stabil dan membingungkan.
+
+Pak Suryo ternganga. Ia berhasil! Metode pembersihan karatnya bekerja! Tentu saja, ada beberapa detail kecil. Pertama, metode ini secara teknis ilegal karena menggunakan kaset bajakan (pelanggaran hak cipta tingkat nostalgia). Kedua, sumber dayanya, fermentasi durian, kemungkinan besar melanggar beberapa peraturan kebersihan lingkungan dan tata kelola limbah B3 (Bahan Berbahaya dan Berbau). Ketiga, suara lengkingan dangdut berkualitas rendah yang diputar berulang-ulang mulai membuat Ibu Wati, tetangga sebelah rumah yang terkenal galak, menggedor-gedor tembok sambil meneriakkan ancaman yang melibatkan sapu lidi dan aparat RT.
+
+## Aplikasi Praktis dan Dilema Moral yang Samar
+
+Keberhasilan awal ini memicu obsesi baru Pak Suryo. Ia mulai 'membersihkan' semua benda berkarat di rumahnya: kunci Inggris tua, pagar besi balkon yang mulai keropos, bahkan sendok teh yang entah bagaimana bisa berkarat. Setiap sesi pembersihan diiringi alunan merdu (atau memekakkan telinga, tergantung perspektif) dari kaset-kaset bajakan koleksinya. Ia menemukan bahwa kaset Elvy Sukaesih efektif untuk karat tipis, sementara Mansyur S paling ampuh untuk karat membandel. Rhoma Irama, tampaknya, adalah solusi universal.
+
+"Ini bukan sekadar membersihkan karat, Nak," jelas Pak Suryo pada keponakannya yang datang berkunjung dan menatap horor pada instalasi Walkman-durian-kasetnya. "Ini adalah sinergi antara kearifan lokal (durian fermentasi), warisan budaya (dangdut koplo era lawas), dan pembangkangan terhadap sistem kapitalis global (kaset bajakan). Frekuensi spesifik dari pita magnetik ini, yang direkam dengan metode duplikasi murahan di tahun 80-an, menciptakan gelombang sonik sub-harmonik yang mengganggu matriks kristal Fe2O3. Sederhana, kan?"
+
+Keponakannya hanya bisa mengangguk pelan, tidak yakin apakah harus mengagumi kejeniusan pamannya atau segera menelepon nomor darurat kesehatan jiwa.
+
+Namun, metode ini bukannya tanpa masalah. Selain protes keras dari Ibu Wati dan tatapan curiga dari petugas kebersihan kompleks, pasokan kaset bajakan berkualitas rendah mulai menipis. Pak Suryo harus menjelajahi pasar loak dan forum daring penggemar musik lawas untuk mendapatkan 'amunisi' baru. Belum lagi masalah suplai durian fermentasi yang konsisten kualitasnya (dan baunya).
+
+Suatu hari, saat sedang membersihkan engsel pintu gudang yang macet total menggunakan alunan merdu Camelia Malik, Pak Suryo didatangi Pak RT. Bukan untuk menegur soal kebisingan atau bau durian, tapi untuk meminta tolong. Tiang bendera di depan kantor kelurahan, peninggalan zaman Belanda yang gagah namun kini dipenuhi karat parah, harus segera dibersihkan sebelum upacara 17 Agustus. Segala cara legal sudah dicoba dan gagal.
+
+Pak Suryo dihadapkan pada dilema. Menggunakan metode ilegalnya untuk kepentingan publik? Apakah ini justifikasi moral yang cukup untuk terus melanggar undang-undang hak cipta dan potensi pencemaran lingkungan? Setelah berpikir sejenak, sambil menghirup aroma khas durian fermentasi yang kini terasa seperti parfum kemenangan, Pak Suryo tersenyum. Tentu saja. Demi Merah Putih bebas karat! Ia hanya perlu memastikan volume Walkman-nya tidak terlalu keras dan membuang limbah duriannya di tempat yang aman (mungkin di pot tanaman Ibu Wati saat malam hari). Beberapa pelanggaran kecil bisa dimaafkan demi tujuan yang lebih mulia, bukan? Terutama jika diiringi lagu "Goyang Dombret".
+
+---
+
+**Illustration:** "A middle-aged Indonesian man wearing glasses and an old t-shirt, gleefully aiming a heavily modified, duct-taped Walkman powered by wires leading into a smelly, murky jar of fermented durian, at a very rusty bicycle chain. Tiny flakes of rust are visibly vibrating off the chain. In the background, an angry neighbour woman peeks over the fence shaking her fist. The scene is chaotic, colourful, and absurdly focused."

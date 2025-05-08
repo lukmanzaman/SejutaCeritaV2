@@ -1,0 +1,73 @@
+# Kisah Pusing Tujuh Keliling di Lapangan Becek
+
+Upacara pembukaan Karnaval Gemilang Desa Suka Mundur dimulai bukan dengan ledakan kembang api atau pidato membahana, melainkan dengan suara melengking aneh dari Roda Gila Sinkronisasi Kuantum yang baru saja diimpor Pak Broto dari—menurut brosurnya—"Dimensi Hiburan Terjangkau". Roda itu, alih-alih berputar anggun, malah bergetar hebat seperti sedang kesurupan disko tahun 70-an, sementara lampu LED-nya berkedip acak menampilkan pola yang mirip kode Morse minta tolong. Di bawahnya, Pak Broto, sang inisiator agung sekaligus korban ambisinya sendiri, sedang panik membolak-balik manual setebal bantal guling yang instruksinya merupakan campuran membingungkan antara diagram mirip perabotan Swedia dan aksara Jawa kuno yang tampak mencurigakan. Keringat membasahi kemeja batiknya yang bermotif parang rusak berseling mega mendung cemberut.
+
+## Babak Pertama: Ambisi Setinggi Pohon Kelapa, Eksekusi Serendah Rumput Teki
+
+Semua ini bermula tiga bulan lalu, ketika Pak Broto, setelah menonton ulang sebuah film lawas tentang taman hiburan di negeri antah berantah yang menampilkan tikus berpakaian necis (kalau tidak salah judulnya "Dunia Disnei"), tiba-tiba mendapat ilham. "Lilis," katanya pada istrinya, Bu Lilis, yang sedang sibuk menghitung untung rugi warung kopinya, "Desa Suka Mundur butuh gebrakan! Sebuah karnaval! Bukan sembarang karnaval, tapi yang menggabungkan kearifan lokal dengan teknologi futuristik absurd!"
+
+Bu Lilis, tanpa mengangkat kepala dari buku catatannya yang berisi daftar utang pelanggan dan resep rahasia sambal gledeknya, hanya menggumam, "Futuristik absurd itu bukannya kabel listrik kita yang sering nyala-mati sendiri, To?"
+
+Tapi Pak Broto tak tergoyahkan. Visinya sudah bulat seperti tekadnya untuk memesan komponen Roda Gila Sinkronisasi Kuantum dari situs daring bernama 'WahanaAjaibMurahMeriah.xyz'. Situs itu menjanjikan wahana yang bisa "menyelaraskan putaran dengan aura penumpang", sebuah klaim yang seharusnya sudah menjadi bendera merah sebesar spanduk partai politik. Ia juga mengimpor serbuk gergaji khusus dari Norwegia ("Untuk autentisitas aroma sirkus Eropa Utara," jelasnya pada Mang Ujang yang kebingungan), memesan balon udara dari pemasok di Antartika ("Tekanan udaranya beda, pasti lebih mengapung secara filosofis"), dan merancang atraksi andalan: Rumah Cermin Refleksi Diri yang Jujur Secara Brutal.
+
+Mang Ujang, teknisi serabutan andalan desa yang reputasinya dibangun di atas fondasi lakban dan doa, ditugaskan merakit semuanya. "Tenang, Pak Broto," ujar Mang Ujang sambil mengacungkan kunci Inggris andalannya yang selalu tampak berminyak secara misterius, seolah baru dipakai menggoreng tempe. "Pengalaman saya merakit mesin pompa air dari onderdil bekas kulkas pasti berguna." Ini adalah kalimat yang seharusnya menakutkan, tapi bagi Pak Broto, itu terdengar seperti jaminan kualitas.
+
+Di sudut lain desa, sekawanan ayam kampung yang entah bagaimana mengembangkan minat pada filsafat dan dinamika sosial, mengamati persiapan ini dengan seksama. Mereka sering berkumpul di bawah pohon nangka, tampak berdiskusi dengan gaya clucking yang serius, sesekali memiringkan kepala seolah sedang merenungkan implikasi ontologis dari serbuk gergaji Norwegia di tanah tropis. Keberadaan mereka, yang awalnya hanya dianggap sebagai unggas biasa, perlahan menjadi semacam komentator bisu atas seluruh proyek ambisius ini.
+
+## Babak Kedua: Atraksi yang Lebih Membingungkan Daripada Mengasyikkan
+
+Hari H tiba. Lapangan desa yang biasanya digunakan untuk menjemur gabah atau bermain sepak bola anak-anak kini dipenuhi instalasi aneh. Roda Gila Sinkronisasi Kuantum, seperti yang telah disebutkan, sedang mengalami krisis identitas mekanis. Di sebelahnya, berdiri Rumah Cermin Refleksi Diri yang Jujur Secara Brutal. Desainnya sederhana, hanya bilik kayu lapis yang dicat warna ungu terong. Namun, cermin di dalamnya bukan cermin biasa. Menurut legenda urban desa yang berkembang secepat jamur di musim hujan (meski rumah cermin ini baru berdiri dua hari), cermin itu dibuat oleh seorang pertapa eksentrik yang bosan dengan kepalsuan dunia.
+
+Pengunjung pertama, Pak Bejo, seorang petani tembakau yang terkenal optimis, masuk dengan senyum lebar. Beberapa detik kemudian, ia keluar dengan wajah pucat pasi. "Hidung saya... kok jadi sedikit lebih miring ke kiri?" gumamnya sambil meraba hidungnya. "Dan telinga kanan saya... agak lebih caplang dari yang saya ingat?" Ia kemudian berjalan limbung menuju warung Bu Lilis, memesan kopi pahit dan merenung dalam diam. Pengunjung berikutnya mengalami nasib serupa: ada yang merasa dahinya jadi lebih lebar sejengkal, ada yang yakin kerutan di sudut matanya bertambah lima garis, ada pula yang bersumpah melihat pantulan dirinya mengenakan kaus kaki belang sebelah, padahal ia yakin memakai kaus kaki sewarna pagi itu. Rumah Cermin itu sukses membuat orang mempertanyakan persepsi diri mereka, bukan dengan cara yang mencerahkan, tapi lebih ke arah membingungkan dan sedikit menyebalkan.
+
+Tak jauh dari sana, kios 'Es Lilin Rasa Nostalgia yang Belum Terjadi' laris manis di awal. Rasanya, menurut beberapa pembeli pertama, memang aneh. "Seperti... ingat masa depan yang tidak pernah saya alami?" kata seorang remaja tanggung dengan ekspresi bingung. Namun, stok rasa unik itu cepat habis. Penjualnya, Mas Tukul yang biasanya berdagang cilok, dengan panik menggantinya dengan 'Es Lilin Rasa Kecewa Ringan'. Anehnya, rasa ini juga laku, mungkin karena lebih relevan dengan kondisi karnaval secara keseluruhan.
+
+Lalu ada Lomba Lempar Gelang ke Leher Botol Berhadiah Termos Pusaka. Hadiah utamanya adalah termos tua milik kakek buyut Pak Lurah, yang konon tidak hanya menjaga air tetap panas selama tiga hari tiga malam, tapi juga bisa memberikan firasat tentang kemacetan lalu lintas atau kenaikan harga cabai. Masalahnya, saat lomba hendak dimulai, termos itu hilang. Kecurigaan langsung tertuju pada sekawanan ayam filsuf yang terlihat mondar-mandir di dekat meja hadiah dengan gaya mencurigakan, seolah sedang merencanakan kudeta termos.
+
+Sementara itu, Mang Ujang sedang berjibaku dengan 'Mesin Suara Misterius' hasil rakitannya yang seharusnya memeriahkan suasana. Mesin itu, terbuat dari kaleng biskuit bekas, dinamo mainan, dan corong minyak tanah, kini hanya mengeluarkan satu jenis suara: suara kambing kejepit pintu. Setiap beberapa menit, suara "Mbeeeeekkkk!" yang menyayat hati menggema di lapangan, menambah lapisan absurditas pada kekacauan yang sudah ada. Mang Ujang, bersimbah peluh dan oli (entah dari mana), mencoba menyetelnya dengan kunci Inggris berminyaknya. "Sedikit lagi, Pak!" teriaknya pada Pak Broto. "Mungkin kurang lakban!"
+
+## Babak Ketiga: Sabotase Sambal dan Intervensi Unggas
+
+Bu Lilis, dari warungnya yang strategis, mengamati semua itu dengan senyum tipis penuh sarkasme. Ia tahu ambisi suaminya seringkali melebihi kapasitas realitas. Diam-diam, ia melakukan beberapa "penyesuaian". Ketika Pak Broto memesan kembang api 'Super Nova Galaksi Andromeda' dari katalog yang sama meragukannya dengan Roda Gila, Bu Lilis menukarnya dengan kembang api air mancur biasa yang dibeli dari pasar malam sebelah desa. "Lebih aman, To," alasannya, "Lagipula Andromeda itu jauh sekali, ongkos kirimnya mahal."
+
+Ia juga punya peran dalam insiden kecil tapi signifikan lainnya. Melihat Mang Ujang mulai putus asa dengan Mesin Suara Kambing Kejepitnya, Bu Lilis menawarkan makan siang. Di antara nasi dan lauk pauk, ia menyertakan sambal gledek andalannya dalam porsi ekstra. Mang Ujang, yang lapar dan stres, melahapnya tanpa curiga. Lima menit kemudian, dengan mata melotot dan mulut menganga karena kepedasan tingkat dewa, ia tak sengaja menyenggol salah satu kabel penting di mesin suaranya saat mencari air. Mesin itu terbatuk, mengeluarkan suara mirip bebek tersedak, lalu hening. Untuk pertama kalinya dalam satu jam terakhir, suara kambing kejepit berhenti. Keheningan yang canggung menyelimuti lapangan, hanya dipecahkan oleh suara clucking puas dari arah pohon nangka.
+
+Di sisi lain, sekawanan ayam filsuf tampaknya memutuskan untuk mengambil peran lebih aktif. Mereka, dengan koordinasi yang mengejutkan, mulai mematuki kabel-kabel lampu hias yang menjuntai rendah. Satu per satu, lampu warna-warni itu padam, menyisakan lapangan dalam pencahayaan remang-remang yang lebih cocok untuk perenungan mendalam daripada pesta pora. Seekor ayam jago yang paling besar bahkan terlihat mencoba membuka baut penutup kotak sekring dengan paruhnya, seolah sedang melakukan audit keselamatan instalasi listrik.
+
+Pak Broto, melihat satu per satu atraksinya gagal atau berfungsi dengan cara yang tidak diharapkan, mulai tampak layu. Visinya tentang karnaval gemilang mulai memudar, digantikan oleh kenyataan lapangan becek yang diterangi lampu seadanya dan diiringi keheningan canggung pasca-kambing kejepit. Balon udara dari Antartika ternyata hanya balon biasa yang diisi angin lokal, dan isinya bukan keluhan anonim, melainkan hanya udara biasa yang sedikit berbau debu. Serbuk gergaji Norwegia pun terbukti tidak lebih wangi dari serbuk gergaji lokal, malah sedikit lebih basah karena terciprat air dari selokan mampet.
+
+## Babak Keempat: Parade Harapan Terakhir yang Tersandung Kabel
+
+"Parade! Kita masih punya parade!" seru Pak Broto, mencoba mengumpulkan sisa-sisa semangatnya. "Parade Kegemilangan Lokal akan menyelamatkan hari ini!"
+
+Parade ini adalah harapan terakhirnya. Ia telah mengerahkan seluruh sumber daya (yang tersisa) untuk membuatnya spektakuler. Beberapa becak tua didandani seadanya dengan daun pisang yang mulai layu dan kertas krep warna-warni. Mang Ujang, setelah pulih dari serangan sambal gledek (meski bibirnya masih sedikit bengkak dan ia jadi sering minta minum), ditugaskan untuk memperbaiki sistem suara darurat untuk parade.
+
+"Pakai ini!" kata Pak Broto sambil menyerahkan koleksi kaus kaki belang kesayangannya. Ia pernah membaca di sebuah blog DIY (Do It Yourself) yang meragukan bahwa kaus kaki bekas bisa menjadi isolator listrik yang baik. "Dan ini," ia menunjuk kunci Inggris berminyak Mang Ujang, "Pasti bisa memperbaiki apa saja!"
+
+Mang Ujang menatap kaus kaki dan kunci Inggris itu dengan ragu, tapi tekanan dari Pak Broto membuatnya mencoba. Ia membungkus beberapa sambungan kabel dengan kaus kaki Pak Broto, lalu mengencangkan beberapa baut acak dengan kunci Inggrisnya. Hasilnya adalah sebuah konstruksi yang lebih mirip karya seni instalasi avant-garde daripada sistem suara fungsional.
+
+Parade pun dimulai. Becak-becak hias didorong oleh para pemuda desa dengan ekspresi pasrah. Mang Ujang menyalakan sistem suara 'baru'-nya. Alih-alih musik penyemangat, yang keluar adalah satu bunyi 'NGUUUUUUUKKKK' yang keras dan memekakkan telinga, diikuti keheningan total. Sistem suara itu mati suri.
+
+Seolah belum cukup, tepat saat parade mencapai tengah lapangan, terjadi fenomena alamiah yang kadang-kadang terjadi di Desa Suka Mundur: Sungai Cikeruh di tepi desa, untuk beberapa menit, alirannya berbalik arah, sedikit meluap ke daratan. Luapan kecil ini cukup untuk menggenangi area mesin pembuat gulali. Mesin itu mengeluarkan suara mendesis, lalu mulai menyemburkan gumpalan-gumpalan merah muda basah yang lebih mirip spons cuci piring bekas daripada gulali. Aroma manis yang menyedihkan menguar di udara.
+
+Parade terhenti di tengah genangan kecil. Para pendorong becak saling pandang. Penonton yang tersisa (kebanyakan kerabat peserta parade dan ayam-ayam filsuf) hanya bisa menghela napas. Kegagalan kini terasa begitu komplit, begitu menyeluruh, hingga hampir mencapai tingkat kesempurnaan tersendiri.
+
+## Babak Kelima: Epilog di Tengah Sisa-sisa Mimpi
+
+Karnaval Gemilang Desa Suka Mundur resmi berakhir bahkan sebelum benar-benar dimulai. Lapangan kembali sepi, hanya menyisakan genangan air, serbuk gergaji basah, beberapa helai daun pisang layu, dan aroma samar gulali gagal.
+
+Pak Broto terduduk lesu di salah satu bangku kayu. Ia tidak marah, tidak sedih, hanya kosong. Kegagalan ini begitu spektakuler dalam keabsurdannya, hingga sulit untuk diproses. Bu Lilis mendekat, membawa dua cangkir kopi panas. Ia duduk di samping suaminya, tidak berkata apa-apa, hanya menepuk pelan bahunya.
+
+Mang Ujang menemukan kunci Inggrisnya tergeletak di dekat mesin suara yang mati. Anehnya, kunci itu tampak bersih, tidak berminyak seperti biasanya. Ia mengangkat bahu, memasukkannya kembali ke saku celananya yang penuh noda oli misterius.
+
+Keesokan paginya, termos pusaka Pak Lurah ditemukan kembali di depan pintu rumahnya. Termos itu sedikit hangat, dan saat dibuka, berisi teh tawar suam-suam kuku. Tidak ada yang tahu bagaimana termos itu kembali, meskipun beberapa warga bersumpah melihat bayangan ayam jago besar menyelinap di kegelapan malam sebelumnya.
+
+Kegagalan karnaval Pak Broto menjadi legenda lokal. Bukan sebagai tragedi, tapi sebagai cerita lucu yang terus diceritakan di warung kopi Bu Lilis. Orang-orang mengenangnya bukan karena kemegahannya, tapi karena serangkaian keanehan yang terjadi: Roda Gila kesurupan, Rumah Cermin penambah kerutan, es lilin rasa kecewa, kambing kejepit, sabotase sambal, intervensi ayam filsuf, parade tersandung, dan gulali basah.
+
+Dan Pak Broto? Setelah merenung selama sehari penuh sambil menyeruput kopi buatan istrinya, ia bangkit dengan semangat baru. "Lilis," katanya dengan mata berbinar, "Aku punya ide! Karnaval Suka Mundur 2.0: Edisi Revisi Kekecewaan! Kali ini, kita pakai teknologi uap! Dan mungkin... bebek terlatih?"
+
+Bu Lilis hanya menghela napas, menuangkan kopi lagi, dan mulai menghitung potensi biaya lakban dan doa untuk proyek berikutnya. Di bawah pohon nangka, sekawanan ayam kembali berkumpul, clucking pelan, seolah sudah mengantisipasi babak baru komedi absurd di desa mereka. Kegagalan mungkin tak terhindarkan, tapi di Desa Suka Mundur, setidaknya kegagalan itu tidak pernah membosankan.
+
+---
+
+**Illustration:** "A slightly muddy Indonesian village field at dusk. In the center, a bizarrely constructed Ferris wheel ('Roda Gila Sinkronisasi Kuantum') is tilted at an odd angle, flickering erratically with cheap LED lights showing nonsensical patterns. Below it, a man in a batik shirt (Pak Broto) looks defeated, holding a thick, nonsensical manual. Nearby, another man (Mang Ujang) wrestles with a machine made of tin cans and funnels ('Mesin Suara Misterius') while holding a suspiciously greasy wrench. A small stall advertises 'Es Lilin Rasa Kecewa Ringan'. In the foreground, a flock of philosophical-looking chickens peck curiously at stray electrical wires and a slightly soggy, pink blob from a malfunctioning cotton candy machine lies in a puddle."

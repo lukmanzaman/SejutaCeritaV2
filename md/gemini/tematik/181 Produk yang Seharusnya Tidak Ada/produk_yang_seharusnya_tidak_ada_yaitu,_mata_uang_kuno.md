@@ -1,0 +1,67 @@
+# Koin Kemarin Sore yang Dicetak Besok Pagi
+
+Di metropolis terapung Kota Apung Apung, sebuah tren baru yang membingungkan sekaligus menguntungkan sedang merebak laksana jamur di musim penghujan yang terlalu antusias. Tren tersebut adalah penggunaan mata uang kuno—bukan sebagai koleksi barang antik yang berdebu, melainkan sebagai alat tukar sehari-hari yang sah dan, anehnya, baru diproduksi secara massal. Fenomena ini berpusat pada sosok Basir Kumat, mantan spesialis kerupuk udang renyah yang kini menjadi maestro pencetak koin purbakala paling diminati seantero Kepulauan Sungsang. Usahanya, "Koin Kuno Kontemporer Kilat" (disingkat KKKK, sebuah akronim yang sering menimbulkan salah paham di kalangan turis asing), secara harfiah mencetak uang dari masa lalu, untuk digunakan di masa kini, dengan teknologi masa depan yang dipreteli dari pemanggang roti bekas.
+
+## Bab I: Lahirnya Sebuah Anomali Ekonomis
+
+Semua berawal dari sebuah kesalahpahaman monumental. Basir Kumat, dalam usahanya mencari alternatif bahan baku kerupuk yang lebih murah pasca kenaikan harga udang akibat invasi ubur-ubur berpola batik, secara tidak sengaja menemukan resep logam campuran di buku masak warisan nenek buyutnya. Nenek buyut Basir, seorang wanita eksentrik yang percaya bahwa resep masakan terbaik melibatkan peleburan sendok garpu, secara tak sengaja mencatat formula pembuatan replika koin Dinasti Ngawang Awang—sebuah kerajaan fiktif yang ia ciptakan saat bosan menunggu cucian kering.
+
+Basir, yang kemampuan membacanya sedikit terganggu oleh paparan uap penyedap rasa selama bertahun-tahun, salah mengartikan resep tersebut. Ia mengira itu adalah formula kerupuk logam super renyah. Setelah beberapa kali percobaan yang menghasilkan ledakan kecil dan aroma besi hangus di dapurnya, ia menyerah pada ide kerupuk logam. Namun, produk sampingannya—lempengan logam bulat dengan cap jempolnya yang samar-samar mirip profil seorang raja berjenggot kepang—menarik perhatian tetangganya, Bu Retno Pembungkus.
+
+Bu Retno, seorang wanita paruh baya yang hidup dengan prinsip "asal bulat dan berkilau, pasti bisa buat bayar cilok," langsung menawar koin-koin gagal Basir dengan sebungkus nasi uduk. Basir, yang kelaparan pasca ledakan di dapur, setuju. Keesokan harinya, Bu Retno kembali, meminta lebih banyak "koin antik" tersebut karena tukang cilok langganannya, Mas Paijo Jenggot Naga, ternyata penggemar berat sejarah alternatif dan menganggap koin Basir sebagai artefak langka dari peradaban pra-manusia yang menyembah panggang roti.
+
+Dari mulut ke mulut, dari warung cilok ke kios fotokopi, permintaan akan "koin kuno" buatan Basir meroket. Basir, mencium peluang bisnis yang lebih menjanjikan daripada kerupuk (dan jauh lebih tidak mudah meledak), segera mengubah haluan. Ia menamai produknya "Drachma Delima Dinasti Ngawang Awang Asli Tapi Palsu" dan mendirikan KKKK. Dalam sekejap, ia menjadi produsen mata uang kuno paling produktif di zaman modern.
+
+Proses produksinya sendiri adalah sebuah mahakarya absurditas. Basir menggunakan campuran timah solder bekas, tutup botol limun, dan serbuk glitter kosmetik kadaluwarsa yang ia beli kiloan dari pasar loak. Untuk memberikan kesan "kuno" yang otentik, setiap koin direndam semalaman dalam air rendaman teh basi dicampur sedikit tanah kompos. Sentuhan terakhir adalah membubuhkan patina unik menggunakan lumut bernyanyi endemik Kepulauan Sungsang, Muscus Cantabilis Sungsangensis. Lumut ini, jika disentuh dengan garpu tala pada frekuensi tertentu, akan mengeluarkan melodi sumbang mirip suara kucing terjepit pintu, yang entah bagaimana dianggap sebagai tanda keaslian oleh para kolektor dan pengguna dadakan.
+
+## Bab II: Gema Protes dari Menara Gading (yang Sedikit Miring)
+
+Tentu saja, tidak semua orang senang dengan fenomena Koin Kuno Kontemporer Kilat. Di sudut kota yang lebih terpelajar (atau setidaknya, yang memiliki lebih banyak buku), Profesor Abner Sastrodingrat, sejarawan numismatik terkemuka dari Universitas Unggul Ugal-ugalan (UUU), merasa terusik tidurnya. Profesor Abner adalah seorang puritan. Baginya, sejarah adalah sesuatu yang sakral, berdebu, dan sebaiknya tidak disentuh oleh tangan-tangan berminyak bekas menggoreng kerupuk.
+
+"Ini penghinaan!" seru Profesor Abner dalam sebuah seminar darurat bertajuk "Invasi Koin Palsu: Ancaman Terhadap Kewarasan Kolektif dan Diskon Museum Tahunan". "Mencetak mata uang kuno? Itu sama saja seperti membangun replika Candi Borobudur menggunakan Lego dan mengklaimnya sebagai situs warisan dunia alternatif! Dinasti Ngawang Awang itu bahkan tidak pernah ada! Itu hanya karangan Nenek Genit Peracik Logam!"
+
+Sayangnya, argumen logis Profesor Abner tenggelam dalam dengungan antusiasme pasar. Orang-orang tidak peduli apakah Dinasti Ngawang Awang itu nyata atau tidak. Mereka menyukai koin-koin Basir. Bentuknya unik, beratnya pas di kantong (meskipun kadang meninggalkan noda glitter), dan yang terpenting, semua orang menerimanya. Tukang ojek, pedagang asongan, bahkan mesin penjual otomatis minuman bersoda (setelah dimodifikasi dengan palu dan sedikit doa) kini menerima Drachma Delima sebagai pembayaran.
+
+Profesor Abner mencoba jalur hukum, namun gagal total. Pengacara Basir Kumat, seorang pria bernama Jaka Sembung Bawa Golok (nama asli, bukan julukan), berargumen bahwa KKKK tidak memalsukan mata uang yang ada. Mereka menciptakan mata uang dari dinasti yang tidak ada. Secara teknis, itu adalah karya seni orisinal yang kebetulan berfungsi sebagai alat tukar karena konsensus pasar yang aneh. Hakim, yang baru saja membeli sebungkus kacang rebus menggunakan tiga keping Drachma Delima, mengangguk setuju dan menutup kasus tersebut.
+
+Frustrasi, Profesor Abner memutuskan untuk mengambil tindakan sendiri. Ia mulai mengumpulkan bukti untuk membongkar "penipuan" Basir Kumat di acara puncak tahunan: Konferensi Numismatika Aneh Sedunia (KONAS) ke-42, yang secara kebetulan akan diadakan di Kota Apung Apung tahun itu. Ia bertekad menunjukkan pada dunia betapa absurdnya produk KKKK dan mengembalikan martabat sejarah (dan diskon museumnya).
+
+Sementara itu, Basir Kumat, sama sekali tidak menyadari badai akademis yang mengancam, sedang sibuk berinovasi. Ia baru saja meluncurkan produk baru: "Koin Emas Firaun Tutankhamun Rasa Pisang Keju". Proses pembuatannya melibatkan penyepuhan koin timahnya dengan cat kuku warna emas dan menambahkan sedikit esens pisang keju pada rendaman teh basi. Anehnya, produk ini laku keras di kalangan remaja yang bosan dengan mata uang digital.
+
+## Bab III: Konferensi Numismatika Aneh dan Orkestra Lumut
+
+Tibalah hari Konferensi Numismatika Aneh Sedunia (KONAS) ke-42. Aula utama Balai Pertemuan Samudra Menguap dipenuhi oleh para kolektor koin eksentrik, sejarawan dengan pandangan miring, dan beberapa orang yang sepertinya salah alamat mencari seminar motivasi ternak lele. Udara dipenuhi aroma kapur barus, debu buku tua, dan sedikit bau samar teh basi dari delegasi KKKK.
+
+Basir Kumat, dengan kemeja batik motif cetakan koin dan peci yang dihiasi glitter, berdiri di panggung utama. Ia tampak gugup, namun juga bangga. Di sampingnya, sebuah proyektor menampilkan slide presentasi berjudul: "Drachma Delima: Masa Lalu Adalah Masa Depan (yang Bisa Dicetak Ulang)."
+
+Di barisan penonton, Profesor Abner Sastrodingrat duduk dengan tegang, menggenggam map tebal berisi "bukti-bukti tak terbantahkan". Ia menunggu momen yang tepat untuk menyela dan membongkar segalanya. Ia sudah menyiapkan argumen tentang komposisi logam, analisis patina palsu, dan bahkan kesaksian dari cicit Nenek Genit Peracik Logam (yang kini menjadi instruktur senam aerobik).
+
+Basir memulai presentasinya dengan cerita penemuan resep nenek buyutnya, yang ia poles sedemikian rupa hingga terdengar seperti wahyu ilahi di dapur yang berasap. Ia kemudian memamerkan berbagai produk KKKK, termasuk edisi terbatas "Denarius Romawi Beraroma Durian Montong".
+
+Saat Basir mengangkat sebuah Drachma Delima raksasa (terbuat dari styrofoam yang dicat) sebagai puncak presentasinya, sesuatu yang aneh terjadi. Akustik Aula Samudra Menguap, yang dirancang oleh arsitek tuli nada yang terobsesi dengan gema, berinteraksi secara tak terduga dengan ribuan koin asli KKKK yang dibawa oleh para delegasi dan peserta. Frekuensi suara tepuk tangan meriah (dan beberapa batuk kering) secara kolektif mencapai nada resonansi yang tepat untuk mengaktifkan Muscus Cantabilis Sungsangensis pada koin-koin tersebut.
+
+Dimulai dari satu sudut ruangan, lalu menyebar dengan cepat, suara dengungan sumbang mirip paduan suara kucing terjepit pintu mulai terdengar. Awalnya samar, lama-kelamaan suara itu semakin keras dan kompleks, membentuk semacam simfoni disonan yang anehnya... merdu? Lumut pada ribuan koin di saku, tas, dan dompet para hadirin mulai bernyanyi serempak.
+
+Aula menjadi hening seketika, lalu dipenuhi bisik-bisik takjub. Orang-orang mengeluarkan koin mereka, menempelkannya ke telinga. Beberapa bahkan mulai mengarahkan koin mereka seperti dirigen orkestra mini. Efeknya hipnotis. Para numismatis yang biasanya kaku tampak terbuai, mata mereka berkaca-kaca.
+
+Profesor Abner terperangah. Map berisi bukti-buktinya terlepas dari genggamannya, kertas-kertas berhamburan di lantai, tak dihiraukan. Ia menatap panggung, lalu ke sekelilingnya. Argumen logisnya tentang pemalsuan sejarah terasa begitu... tidak relevan di hadapan fenomena audio-numismatik ini. Rencananya untuk membongkar Basir menguap begitu saja, tergantikan oleh rasa ingin tahu yang menggelitik: bagaimana bisa lumut teh basi bernyanyi opera?
+
+Basir Kumat, yang sama bingungnya dengan orang lain, memutuskan untuk improvisasi. Ia mengangkat tangannya seolah-olah ia adalah konduktor agung dari Orkestra Koin Kuno ini. "Saudara-saudara!" serunya dengan suara bergetar, "Inilah bukti... bukti bahwa sejarah... bisa bernyanyi! Dan KKKK membawakan simfoni masa lalu ke telinga Anda!"
+
+Tepuk tangan membahana, kali ini diiringi oleh paduan suara lumut yang semakin bersemangat. Konferensi Numismatika Aneh Sedunia mencapai tingkat keanehan baru yang belum pernah terbayangkan sebelumnya.
+
+## Bab IV: Era Baru Mata Uang Merdu
+
+Pasca KONAS ke-42, dunia numismatika (dan ekonomi mikro Kota Apung Apung) tidak pernah sama lagi. Fenomena "Koin Bernyanyi" menjadi berita utama di seluruh Kepulauan Sungsang. Permintaan akan produk KKKK melonjak gila-gilaan. Orang tidak hanya ingin membayar dengan koin kuno palsu, mereka ingin membayar dengan koin kuno palsu yang bisa menyanyikan lagu tema sinetron favorit mereka.
+
+Basir Kumat, kini dijuluki "Maestro Mata Uang Merdu," menjadi selebriti. Ia membuka pabrik baru yang lebih besar, mempekerjakan ratusan orang (termasuk beberapa musisi pengangguran sebagai "penala lumut"), dan meluncurkan lini produk baru: "Koin Bernada Sesuai Pesanan". Anda bisa memesan Sestertius Romawi yang menyanyikan lagu selamat ulang tahun, atau Tael Cina kuno yang melantunkan jingle iklan obat nyamuk.
+
+Bagaimana dengan Profesor Abner Sastrodingrat? Ia pulang dari konferensi dengan perasaan campur aduk. Kegagalannya membongkar Basir terasa pahit, namun fenomena lumut bernyanyi itu terlalu menarik untuk diabaikan. Ia akhirnya menulis sebuah makalah panjang berjudul: "Muscus Cantabilis Sungsangensis dan Implikasinya terhadap Ekonomi Akustik: Sebuah Studi Kasus tentang Bagaimana Kebohongan Sejarah Bisa Menghasilkan Simfoni (dan Keuntungan)*". Makalah tersebut, yang ia tujukan untuk jurnal ilmiah obskur, secara tidak sengaja diterbitkan oleh penerbit fiksi spekulatif dan menjadi bestseller nasional. Profesor Abner mendadak terkenal sebagai penulis fiksi ilmiah, sebuah gelar yang ia terima dengan kerutan dahi permanen.
+
+Bu Retno Pembungkus tetap setia pada kebiasaannya. Ia kini selalu memastikan Drachma Delima yang ia gunakan untuk membeli cilok Mas Paijo Jenggot Naga menyanyikan lagu keroncong kesukaannya. Mas Paijo, di sisi lain, mulai menawarkan "paket cilok plus konser koin mini" dengan harga premium.
+
+Basir Kumat, di puncak kesuksesannya, duduk di kantor barunya yang mewah (dindingnya dilapisi koin edisi khusus yang menyanyikan lagu mars perusahaan KKKK non-stop). Ia menatap keluar jendela, ke arah Kota Apung Apung yang kini gemerlap oleh kilau koin buatannya dan berdengung oleh simfoni sumbang dari ribuan dompet. Ia tersenyum tipis. Siapa sangka, kesalahpahaman resep kerupuk bisa membawanya sejauh ini? Mungkin nenek buyutnya memang jenius, atau mungkin dunia ini memang tempat yang sangat, sangat aneh. Yang jelas, selama orang masih mau membeli koin dari dinasti yang tidak pernah ada hanya karena lumutnya bisa bernyanyi, bisnisnya akan baik-baik saja. Mata uang kuno yang seharusnya tidak pernah ada, kini tidak hanya ada, tapi juga menggelar konser di saku celana semua orang.
+
+---
+
+**Illustration:** "A bustling, slightly chaotic street market scene in the floating city of Kota Apung Apung. In the foreground, Bu Retno Pembungkus, a cheerful middle-aged woman, is handing over several round, slightly glittery coins covered in faint green singing moss to Mas Paijo Jenggot Naga, a street vendor with a ridiculously long braided beard, who is serving cilok from his cart. The coins in Bu Retno's hand are faintly glowing and emitting musical notes. In the background, Basir Kumat, wearing a batik shirt with coin patterns, beams proudly next to a large banner for 'KKKK - Koin Kuno Kontemporer Kilat: Kini Dengan Fitur Karaoke!'. The overall style is colorful, whimsical, and absurd."

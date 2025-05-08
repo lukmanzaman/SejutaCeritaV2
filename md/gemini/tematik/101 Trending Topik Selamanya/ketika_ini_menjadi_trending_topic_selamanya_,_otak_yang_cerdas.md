@@ -1,0 +1,44 @@
+# Pikiran Cemerlang Yang Tak Kunjung Padam
+
+## Awal Mula Keabadian yang Agak Membingungkan
+
+Semua bermula pada suatu Selasa pagi yang biasa-biasa saja, kecuali fakta bahwa sejak saat itu, topik "#OtakCerdasSelamanya" mulai merajai setiap sudut algoritma yang dikenal manusia, dan mungkin beberapa yang belum. Ia bertengger di puncak daftar trending global dengan kekukuhan seekor badak yang memutuskan untuk tidur siang di tengah jalan tol saat jam sibuk. Tidak ada yang tahu persis bagaimana ia mulai, atau mengapa ia menolak untuk bergeser, bahkan ketika berita tentang invasi alien berbentuk sendok teh (yang ternyata hanya kesalahan paralaks satelit cuaca) sempat mencuri perhatian selama dua belas menit.
+
+Budi Susanto, seorang pria yang pekerjaannya di Perusahaan Konsultansi Dinamika Prima—sebuah entitas yang ironisnya lebih sering menghasilkan kebingungan daripada solusi—adalah mengarsipkan dokumen yang bahkan mesin fotokopi pun enggan menyentuhnya, merasa sangat tertinggal. Setiap kali ia membuka ponselnya, linimasanya dibanjiri meme filosofis tentang neuron, tantangan #CerdasChallenge yang melibatkan menyeimbangkan buku di kepala sambil mengucapkan tabel perkalian dalam bahasa Isyarat Gorila Dataran Rendah, dan kutipan-kutipan dari sosok misterius yang disebut "Sang Pencerah Pikiran". Budi merasa seperti satu-satunya orang di planet ini yang tidak mengerti apa sebenarnya substansi di balik tagar abadi itu. Rasanya seperti semua orang diundang ke pesta paling keren sepanjang masa, dan Budi tidak hanya tidak diundang, tapi juga tidak tahu alamat pestanya, tema kostumnya, atau apakah ia harus membawa camilan sendiri.
+
+## Upaya Penyelidikan yang Sia-sia dan Semakin Absurd
+
+Dalam keputusasaannya untuk tidak tampak seperti satu-satunya amuba di lautan pemikir brilian, Budi memulai investigasi pribadinya. Upaya pertamanya adalah menghadiri seminar daring yang dipandu oleh Cecilia 'Cece' Lumenta, seorang influencer yang entah bagaimana dalam semalam bertransformasi dari pakar unboxing paket belanja online menjadi duta besar tidak resmi gerakan #OtakCerdasSelamanya.
+
+Seminar berjudul "Membuka Potensi Kognitif Anda dengan Kekuatan Pikiran Positif dan Filter Instagram yang Tepat" itu ternyata lebih banyak membahas merk smoothie terbaru yang (katanya) bisa meningkatkan koneksi sinaptik, dan bagaimana memilih sudut pencahayaan terbaik untuk swafoto 'sedang berpikir keras'. Ketika Budi memberanikan diri bertanya di kolom komentar, "Maaf Mbak Cece, tapi sebenarnya 'Otak Cerdas' ini apa?" pertanyaannya tenggelam di antara lautan emoji otak berkilauan dan komentar seperti "Vibesnya cerdas banget kak!" dan "Setuju! Pencerahan total!". Cece hanya menjawab diplomatis, "Intinya adalah menjadi versi terbaik dari diri kita, guys! Jangan lupa pakai kode diskon CERDAS20 untuk produk skincare terbaru aku ya!" Budi merasa tidak tercerahkan sama sekali, hanya sedikit lebih miskin karena impulsif membeli serum anti-kerut beraroma biji chia.
+
+Tak menyerah, Budi mencoba mencari pencerahan di tingkat akar rumput. Ia menghadiri rapat RT mingguan yang dipimpin oleh Pak RT Subagyo, seorang pensiunan pegawai departemen arsip yang kini mendedikasikan hidupnya pada tata kelola lingkungan dan, baru-baru ini, pada penerapan prinsip #OtakCerdasSelamanya dalam manajemen sampah kompleks perumahan. Rapat itu berubah menjadi debat sengit tentang apakah jadwal pembuangan sampah yang baru lebih 'cerdas secara logistik' atau hanya 'menyusahkan warga yang bangun siang'. Pak RT, dengan kacamata melorot di hidung, mencoba menengahi dengan jargon baru favoritnya. "Bapak-bapak, Ibu-ibu," katanya dengan nada serius, "Mari kita gunakan framework Otak Cerdas. Kita harus berpikir out-of-the-bin!" Usulannya untuk membuat 'peta pikiran' aliran sampah kompleks menggunakan spidol warna-warni di papan tulis white board disambut dengan keheningan canggung dan bunyi jangkrik yang entah datang dari mana. Budi pulang dengan kepala lebih pusing dan keyakinan bahwa kecerdasan kolektif kompleksnya mungkin sedang berlibur tanpa batas waktu.
+
+## Penemuan di Laboratorium yang Berbau Roti Gosong
+
+Titik terang (atau mungkin lebih tepatnya, aroma roti gosong yang samar) muncul ketika Budi, melalui serangkaian kebetulan yang melibatkan salah sambung telepon dan kurir paket yang tersesat, berhasil melacak sumber rumor tentang 'penemuan revolusioner' ke sebuah laboratorium kecil di sudut kampus universitas lokal yang lebih terkenal karena populasi kucingnya daripada prestasi ilmiahnya. Di sana, di antara tumpukan kabel, tabung reaksi yang meragukan, dan sebuah mesin yang tampak seperti persilangan antara pemanggang roti dan modem dial-up era 90-an, ia bertemu Profesor Agastya Wiryawan.
+
+Profesor Agastya adalah tipe ilmuwan yang membuat Anda bertanya-tanya apakah kejeniusan dan kegilaan hanyalah dua sisi dari koin yang sama, atau mungkin koin yang sama yang sudah sedikit penyok karena terlalu sering dilempar. Dengan rambut acak-acakan yang menentang gravitasi dan kacamata setebal dasar botol soda, ia menyambut Budi dengan antusiasme yang membingungkan.
+
+"Ah, Anda pasti datang karena Proyek Cerebellum Toaster!" seru Profesor Agastya, menepuk-nepuk mesin aneh di sampingnya.  
+"Proyek... apa, Prof?" tanya Budi hati-hati.  
+"Cerebellum Toaster! Atau nama kode internalnya, Brainy Computation Project! Sebuah algoritma kuantum-prediktif untuk mencapai tingkat kegosongan roti bakar yang optimal berdasarkan kelembaban udara, fase bulan, dan sentimen pasar saham terkini!" jelas Profesor, matanya berbinar. "Sayangnya, ada sedikit... eh... glitch."
+
+Profesor Agastya kemudian menjelaskan dengan penuh semangat (diselingi batuk akibat asap dari mesin pemanggangnya) bahwa algoritma tersebut mengalami serangkaian error katastrofik. Log error-nya, yang secara otomatis terunggah ke server cadangan publik universitas (karena Profesor lupa mengatur kata sandi), penuh dengan frasa seperti "CRITICAL BRAINY COMPUTATION FAILURE", "INTELLIGENCE MODULE OVERLOAD", dan "TOAST MATRIX ERROR: INSUFFICIENTLY CRISPY".
+
+Sebuah bot agregator berita yang diprogram dengan buruk, yang tugasnya mencari kata kunci seperti "brainy", "intelligence", dan "computation", menemukan log ini. Dalam ketidakmampuannya memahami konteks (atau perbedaan antara roti bakar dan kesadaran), bot tersebut menyimpulkan bahwa telah terjadi terobosan ilmiah besar terkait kecerdasan buatan atau mungkin otak manusia. Ia menerbitkan artikel sensasional dengan judul "ERA BARU OTAK CERDAS DIMULAI DI LAB LOKAL!", yang kemudian dikutip oleh bot lain, lalu influencer, lalu media arus utama, hingga akhirnya menjadi bola salju digital yang tak terhentikan. Nama "Otak Cerdas" – terjemahan serampangan dari "Brainy Computation" – melekat seperti permen karet di sepatu baru.
+
+## Keabadian yang Tak Terhindarkan dan Agak Konyol
+
+Budi terdiam, mencoba memproses informasi tersebut. Jadi, trending topic abadi yang telah membingungkan dunia selama berbulan-bulan, yang telah melahirkan seminar motivasi, perdebatan RT, dan lini skincare, pada dasarnya adalah tentang... roti bakar gosong?
+
+"Tapi... kenapa tidak ada yang meluruskan?" tanya Budi lirih.  
+Profesor Agastya mengangkat bahu sambil mengutak-atik kabel pemanggangnya. "Saya coba kirim email ke beberapa redaksi, tapi mereka bilang ceritanya 'kurang menarik' dibandingkan 'revolusi kognitif global'. Lagipula," tambahnya, matanya kembali berbinar, "Laboratorium saya jadi terkenal! Saya dapat dana penelitian tambahan! Saya hampir bisa menyempurnakan algoritma anti-gosong ini!"
+
+Budi keluar dari laboratorium dengan perasaan campur aduk antara geli, putus asa, dan sedikit lapar roti bakar. Di ponselnya, notifikasi terbaru menunjukkan Cece Lumenta baru saja meluncurkan lini parfum "Eau de Cerdas: Aroma Pikiran yang Menginspirasi". Pak RT Subagyo mengirim pesan di grup WhatsApp warga, mengumumkan "Program Daur Ulang Cerdas Berbasis Neuron Buatan (sementara pakai karung goni dulu)". Tagar #OtakCerdasSelamanya masih kokoh di puncak trending.
+
+Tidak ada yang berubah. Kebenaran ternyata sama sekali tidak relevan di hadapan tren yang sudah terlanjur nyaman dan permanen. Algoritma terus memompa, manusia terus mengklik, dan dunia terus berputar dalam kebingungan kolektif yang anehnya menghibur. Budi menghela napas, memasukkan ponselnya ke saku, dan memutuskan untuk pulang. Mungkin ia akan mencoba membuat roti bakar. Sedikit gosong tidak apa-apa, pikirnya. Itu jauh lebih jujur.
+
+---
+
+**Illustration:** "A chaotic city street scene in Indonesia, people are glued to their phones displaying the hashtag #OtakCerdasSelamanya. In the foreground, a man (Budi) looks utterly confused. In the background, an influencer (Cece) poses dramatically next to a giant perfume bottle labeled 'Eau de Cerdas', while an eccentric professor (Agastya) excitedly presents a smoking, overly complicated toaster to a bewildered crowd next to a neighborhood meeting banner that reads 'Rapat RT Cerdas'."

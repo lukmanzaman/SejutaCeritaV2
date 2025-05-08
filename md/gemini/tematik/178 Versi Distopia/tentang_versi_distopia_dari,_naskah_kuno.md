@@ -1,0 +1,117 @@
+# Ketika Sendok Garpu Mengatur Takdir
+
+## Penemuan yang Kurang Menguntungkan di Lorong Lembap
+
+Glompis Pindekayu bukanlah tipe orang yang Anda harapkan menemukan sesuatu yang penting, apalagi sesuatu yang berpotensi merusak tatanan sosial yang sudah rapuh di Regimenium Ketujuhbelas. Sehari-hari, Glompis adalah Arsiparis Tingkat Tiga (Sub-seksi Dokumen Usang Berbau Aneh), sebuah jabatan yang terdengar jauh lebih megah daripada kenyataannya. Pekerjaannya sebagian besar melibatkan penyortiran gulungan perkamen yang rapuh, menghindari sarang laba-laba berukuran mencurigakan, dan sesekali menenangkan petugas kebersihan yang mengeluh tentang tumpukan debu yang "menatapnya dengan jahat".
+
+Namun, Glompis memiliki satu kesenangan rahasia, sebuah hobi kecil yang membuatnya bertahan di tengah kebosanan birokratis Arsip Utama: mengamati dan mengatalogkan jenis jamur unik berwarna ungu kehijauan yang tumbuh subur di sudut-sudut paling lembap dan terlupakan di lorong arsip Z-Minus-Empat. Jamur ini, yang ia beri nama Mycelium bureaucraticus var. Pindekayu, memiliki pola bintik-bintik emas yang aneh, hampir seperti konstelasi bintang yang salah urus. Ia sering menghabiskan waktu istirahat makan siangnya, bukan untuk makan, tapi untuk duduk bersila di depan koloni jamur favoritnya, mencatat laju pertumbuhannya dalam buku catatan kecil bersampul kulit imitasi murahan. Tidak ada yang tahu tentang obsesi ini, dan Glompis lebih suka begitu.
+
+Pada suatu Selasa yang sangat biasa, yang berarti tingkat kebosanan berada di level "mempertimbangkan untuk mengajar kecoa menari balet", Glompis sedang menyusuri lorong Z-Minus-Empat untuk memeriksa koloni jamurnya. Ketika ia berjongkok, sikunya tanpa sengaja menyenggol sebuah peti kayu reyot berlabel "Perlengkapan Pesta Kantor Tahun 14 (Dibatalkan - Kehabisan Pita)". Peti itu terjungkal dengan bunyi gedebuk yang menyedihkan, menumpahkan isinya: beberapa topi pesta kerucut yang kempes, segulung pita kusam, dan sebuah silinder logam berukir aneh.
+
+Yang menarik perhatian Glompis bukanlah topi atau pita, melainkan silinder logam itu. Ketika ia mengambilnya, sebuah mekanisme tersembunyi berputar, dan salah satu ujungnya terbuka, mengeluarkan secarik perkamen kecil yang tergulung rapat. Dengan rasa ingin tahu yang jarang muncul, Glompis membuka gulungan itu. Tulisan tangan kuno yang rapi memenuhi perkamen, ditulis dalam tinta cokelat pudar. Itu tampak seperti bagian dari sesuatu yang jauh lebih besar, sebuah fragmen yang hilang.
+
+Sebagian besar isinya adalah daftar inventaris yang membosankan tentang jumlah sumpit bambu dan serbet kertas di suatu acara yang terlupakan. Namun, di bagian paling bawah, terisolasi dan ditulis dengan penekanan yang aneh, terdapat satu pasal pendek:
+
+Pasal 7, Ayat 12b (Revisi Tak Terduga): Pada malam bulan purnama ketiga setelah solstis musim panas yang terverifikasi secara birokratis, setiap warga negara yang memiliki alat makan berjenis garpu (tidak termasuk garpu taman, garpu tala, atau garpu kiasan) diwajibkan menyelaraskan gigi garpu terluar sebelah kiri tepat 17,3 derajat searah jarum jam dari garis lintang utara lokal yang ditentukan oleh Departemen Penyelarasan Geografis dan Sudut Peralatan Makan. Kegagalan mematuhi akan dikenakan sanksi berupa formulir teguran tiga rangkap dan potensi penurunan peringkat prioritas antrean kantin.
+
+Glompis membaca pasal itu dua kali, lalu tiga kali. Keningnya berkerut. Ini adalah tingkat kekonyolan birokrasi yang bahkan menurut standar Regimenium Ketujuhbelas pun terasa berlebihan. Siapa yang peduli dengan sudut garpu? Dan mengapa 17,3 derajat? Angka itu terasa begitu spesifik dan tidak masuk akal. Di samping pasal itu, ada simbol kecil yang terukir, hampir pudar. Simbol itu tampak samar-samar familier, tetapi Glompis tidak bisa mengingat di mana ia pernah melihatnya.
+
+Merasa bahwa penemuan ini mungkin lebih merepotkan daripada menarik, Glompis dengan cepat menggulung kembali perkamen itu, memasukkannya kembali ke dalam silinder logam, dan meletakkannya kembali ke dalam peti bersama topi-topi pesta yang menyedihkan. Ia menepuk-nepuk debu dari celananya, melirik jamur kesayangannya sejenak (yang tampak tumbuh sedikit lebih ungu hari ini), lalu bergegas kembali ke mejanya, mencoba melupakan seluruh kejadian itu.
+
+Sayangnya, takdir, atau setidaknya birokrasi Regimenium Ketujuhbelas, punya rencana lain. Petugas kebersihan yang sama, yang bernama Pak Bronto Susilo dan memiliki teori konspirasi tentang debu yang hidup, menemukan peti yang terbuka itu keesokan paginya. Sebagai warga negara yang patuh (dan sedikit paranoid), ia melaporkan penemuan "artefak mencurigakan yang mungkin berisi kode rahasia pemberontak atau resep kue yang sangat buruk" ke atasannya. Laporan itu, melalui serangkaian memo antar-departemen yang semakin dibesar-besarkan di setiap langkahnya, akhirnya mendarat di meja orang yang paling tidak diinginkan siapa pun untuk terlibat dalam urusan sensitif: Inspektur Jenderal Flimflam Klutuk.
+
+## Inspektur Jenderal dan Krisis Alat Makan
+
+Inspektur Jenderal Flimflam Klutuk adalah perwujudan sempurna dari ambisi birokrasi yang tidak didukung oleh kompetensi. Ia naik pangkat bukan karena kecerdasan atau kerja keras, tetapi karena kemahirannya dalam menggunakan jargon yang membingungkan, menguasai seni rapat tanpa akhir, dan kemampuannya yang luar biasa untuk menyalahkan orang lain atas kesalahannya sendiri. Ia memiliki rambut yang disisir rapi ke samping dengan pomade beraroma pinus yang terlalu kuat, kumis tipis yang tampak seperti ditarik dengan pensil, dan tatapan mata yang selalu tampak sedang mencari kamera tersembunyi atau kesempatan untuk promosi.
+
+Ketika laporan tentang "Pasal Garpu Kuno yang Berpotensi Mengguncang Stabilitas Nasional" (judul yang diberikan oleh Departemen Eskalasi Judul Laporan) sampai padanya, mata Flimflam berbinar. Ini adalah kesempatannya. Sebuah krisis kecil yang bisa ia besar-besarkan menjadi ancaman eksistensial (meskipun ia tidak akan pernah menggunakan kata itu karena dianggap terlalu filosofis dan kurang konkret untuk formulir laporan), dan kemudian menyelesaikannya dengan gemilang (atau setidaknya tampak menyelesaikannya).
+
+"Luar biasa!" seru Flimflam kepada ajudannya yang tampak lelah, seorang pria muda bernama Kliwon Saputra yang tugas utamanya adalah mengangguk pada waktu yang tepat dan memastikan pasokan teh Flimflam tidak pernah habis. "Sebuah pasal terlupakan dari Naskah Agung Pemeliharaan Status Quo! Ini bukan sekadar aturan, Kliwon, ini adalah... mandat! Sebuah pilar fundamental dari tatanan sosial kita yang entah bagaimana terabaikan!"
+
+Kliwon mengangguk. "Sangat fundamental, Pak Inspektur Jenderal. Sepenting... sudut garpu?"
+
+"Tepat sekali!" Flimflam membanting tinjunya ke meja, membuat setumpuk formulir bergetar. "Jangan remehkan kekuatan sudut, Kliwon! Geometri adalah tulang punggung peradaban! Bayangkan kekacauan jika semua orang membiarkan garpu mereka menunjuk ke sembarang arah! Anarki! Kekacauan alat makan! Ini bisa merusak moral bangsa!"
+
+Flimflam segera membentuk Satuan Tugas Khusus Penyelarasan Garpu (STK-PG), menunjuk dirinya sendiri sebagai Ketua Agung (gelar yang ia ciptakan sendiri). Rapat pertama STK-PG berlangsung selama enam jam dan hanya menghasilkan keputusan untuk menjadwalkan rapat berikutnya dan memesan biskuit dalam jumlah besar.
+
+Berita tentang Pasal Garpu menyebar seperti gosip murahan di kantin pemerintah. Dalam beberapa hari, Regimenium Ketujuhbelas dilanda demam penyelarasan garpu. Departemen Penyelarasan Geografis dan Sudut Peralatan Makan (yang sebelumnya hanya mengurusi kemiringan papan nama jalan dan sudut optimal untuk menumpuk map) tiba-tiba menjadi departemen paling penting. Mereka mengeluarkan buletin harian tentang fluktuasi garis lintang utara lokal (yang, anehnya, tampak berubah setiap beberapa jam) dan membuka hotline 24 jam untuk pertanyaan tentang sudut garpu (yang selalu sibuk).
+
+Seminar-seminar wajib diadakan tentang "Teknik Penyelarasan Garpu yang Benar dan Sesuai Prosedur". Warga diajari cara menggunakan busur derajat khusus (yang dijual dengan harga sangat mahal oleh perusahaan yang kebetulan dimiliki oleh ipar Flimflam) untuk mengukur sudut 17,3 derajat yang sulit dipahami itu. Ada perdebatan sengit di forum-forum online tentang apakah pengukuran harus dilakukan sebelum atau sesudah makan, dan apakah garpu plastik sekali pakai juga termasuk dalam aturan.
+
+Glompis Pindekayu menyaksikan semua ini dengan campuran rasa ngeri dan bersalah. Kekacauan ini adalah akibat dari ketidaksengajaannya. Ia mencoba meyakinkan dirinya sendiri bahwa itu bukan salahnya, bahwa ia hanya menemukan sesuatu yang sudah ada. Tapi setiap kali ia melihat poster propaganda baru yang menampilkan garpu tersenyum dengan sudut sempurna ("Garpu Selaras, Bangsa Sejahtera!"), perutnya terasa mulas.
+
+Di tengah kebingungannya, ia terus kembali ke lorong Z-Minus-Empat, ke tempat jamur Mycelium bureaucraticus-nya. Sesuatu tentang simbol kecil di samping pasal itu terus mengganggunya. Ia mulai membandingkannya dengan pola bintik-bintik emas pada jamur. Ada kemiripan yang samar, terlalu samar untuk menjadi bukti, tetapi cukup untuk menanamkan benih kecurigaan di benaknya. Mungkinkah ada hubungan antara jamur aneh ini dan pasal garpu yang lebih aneh lagi? Pikiran itu menggelikan, tentu saja. Tapi di Regimenium Ketujuhbelas, yang menggelikan seringkali menjadi kenyataan.
+
+## Seruni dan Seni Perlawanan Absurd
+
+Tidak semua orang menerima kegilaan garpu ini dengan kepatuhan buta. Di sudut-sudut kota yang lebih remang, di kedai kopi berasap yang memainkan musik jazz eksperimental yang menyakitkan telinga, berkumpul kelompok-kelompok kecil pembangkang. Salah satu yang paling vokal, atau setidaknya paling membingungkan, adalah Seruni Kelopakgenjer.
+
+Seruni adalah seorang seniman pertunjukan interpretatif. Definisi "seni"-nya sangat cair dan seringkali melibatkan penggunaan properti yang tidak terduga (seperti selusin pemanggang roti bekas atau kostum yang terbuat seluruhnya dari formulir pajak yang ditolak) dan aksi-aksi yang membuat penonton bertanya-tanya apakah mereka sedang menyaksikan protes politik atau seseorang yang mengalami gangguan saraf ringan. Seruni melihat birokrasi Regimenium Ketujuhbelas bukan sebagai penindas, tetapi sebagai kanvas absurditas terbesar di dunia.
+
+Ketika berita tentang Pasal Garpu meledak, Seruni melihatnya sebagai mahakarya yang tak disengaja, sebuah puncak dari ketidaklogisan pemerintah. Ia segera merancang pertunjukan baru berjudul "Ode untuk Gigi Logam yang Tersesat: Sebuah Simfoni Garpu dalam 17,3 Gerakan".
+
+Pertunjukan pertamanya diadakan di alun-alun kota, tepat di depan kantor pusat STK-PG. Seruni, mengenakan gaun yang terbuat dari sendok bengkok dan topi berbentuk busur derajat raksasa, mulai menari secara sporadis sambil membacakan puisi tentang kesepian garpu salad yang ditinggalkan. Kemudian, ia mengeluarkan seratus garpu plastik dan mulai mencoba menyeimbangkannya di hidungnya, satu per satu, sambil menyanyikan lagu rakyat tentang pentingnya kalibrasi yang tepat. Aksi puncaknya melibatkan ia mencoba memakan semangkuk spageti hanya dengan menggunakan gagang garpu, sementara asistennya memainkan terompet dengan nada sumbang.
+
+Kerumunan yang berkumpul sebagian besar bingung. Beberapa pejabat STK-PG keluar untuk melihat apa yang terjadi, tampak sama bingungnya. Flimflam Klutuk, yang diberitahu tentang "demonstrasi ilegal yang melibatkan alat makan", mengirim memo mendesak untuk "menilai tingkat ancaman dan mengisi formulir yang sesuai".
+
+Seruni, bagaimanapun, menganggap pertunjukan itu sukses besar. "Mereka tidak mengerti," katanya kepada pengikut setianya (tiga mahasiswa seni yang bolos kuliah dan seekor kucing liar yang tampaknya menikmati suara terompet sumbang) sambil menyeruput kopi dinginnya. "Justru itulah intinya! Kebingungan adalah bentuk perlawanan tertinggi terhadap sistem yang mencoba membuat segalanya tampak logis padahal tidak sama sekali. Kita melawan absurditas dengan absurditas yang lebih besar!"
+
+Sementara Seruni melanjutkan kampanye seni membingungkannya, Glompis Pindekayu semakin tenggelam dalam penelitian jamurnya. Ia menghabiskan jam makan siangnya (dan seringkali jam kerjanya juga) di lorong Z-Minus-Empat, membuat sketsa detail pola bintik emas. Ia mulai memperhatikan sesuatu yang aneh. Setiap kali ia berlama-lama di dekat koloni jamur terbesar, pikirannya terasa... jernih, tetapi dengan cara yang aneh. Ide-ide ganjil muncul di kepalanya. Tiba-tiba ia merasa sangat penting untuk menyusun pensil di mejanya berdasarkan panjang gelombang warna yang dipancarkannya, atau ia merasa yakin bahwa staples terbaik dimasukkan dengan sudut tepat 42 derajat.
+
+Suatu sore, ketika ia sedang menatap lekat-lekat pola jamur, ingatan itu muncul. Simbol kecil di perkamen Pasal Garpu. Itu bukan hanya mirip dengan pola bintik emas di jamur. Itu identik dengan konstelasi bintik tertentu pada salah satu jamur tertua di koloni itu.
+
+Jantung Glompis berdebar kencang. Ini tidak mungkin kebetulan. Tapi apa artinya? Apakah jamur ini entah bagaimana mempengaruhi tulisan di naskah kuno? Atau apakah penulis naskah itu... terobsesi dengan jamur seperti dirinya? Ia teringat bau apek yang khas di lorong itu, spora mikroskopis yang pasti ia hirup setiap hari. Mungkinkah spora itu... melakukan sesuatu pada otaknya? Membuatnya lebih rentan terhadap... logika aneh? Logika seperti menyelaraskan garpu pada 17,3 derajat?
+
+Pikiran itu begitu liar, begitu tidak masuk akal, sehingga terasa sangat mungkin benar di dunia Regimenium Ketujuhbelas. Glompis merasa seperti baru saja menemukan kunci untuk memahami kegilaan yang melanda negerinya. Pertanyaannya sekarang adalah, apa yang harus ia lakukan dengan kunci ini? Dan apakah ada orang lain yang tahu tentang rahasia jamur ini?
+
+## Jamur, Spora, dan Dalang Tak Terlihat
+
+Glompis mulai menggali lebih dalam, bukan hanya secara kiasan tetapi juga secara harfiah. Berbekal sekop kecil yang ia pinjam (tanpa izin) dari departemen Pertamanan Miniatur Meja, ia mulai memeriksa area di sekitar koloni jamur utama. Di balik lapisan debu dan beberapa fosil klip kertas yang membatu, ia menemukan sebuah panel logam tersembunyi di dinding. Dengan sedikit usaha, panel itu terbuka, memperlihatkan jaringan pipa dan kabel yang rumit, serta sebuah kotak kontrol kecil dengan beberapa tombol berlabel samar ("Peningkatan Nuansa Ungu", "Distribusi Aroma Lumut", "Frekuensi Bintik Emas").
+
+Ini bukan pertumbuhan jamur alami. Ini dibudidayakan. Seseorang, atau sesuatu, dengan sengaja menumbuhkan Mycelium bureaucraticus di jantung Arsip Utama. Dan bukan hanya menumbuhkannya, tetapi juga tampaknya mengontrol karakteristiknya.
+
+Glompis mundur selangkah, pikirannya berputar. Siapa yang akan melakukan ini? Dan mengapa? Lalu ia teringat bau apek yang sama yang kadang-kadang tercium dari ventilasi udara di seluruh gedung Arsip Utama, bahkan di kantor Flimflam Klutuk. Spora jamur ini... disebarkan ke seluruh sistem?
+
+Sebuah teori mulai terbentuk di benak Glompis, sebuah teori yang begitu absurd namun menjelaskan segalanya. Seseorang dengan sengaja menyebarkan spora jamur ini ke seluruh Arsip Utama, tempat semua peraturan dan memo penting Regimenium Ketujuhbelas berasal. Spora ini tidak beracun, tetapi memiliki efek psikoaktif yang halus: meningkatkan kerentanan terhadap logika birokrasi yang berbelit-belit, obsesi terhadap detail yang tidak penting, dan penerimaan terhadap aturan yang paling tidak masuk akal sekalipun. Semakin lama seseorang bekerja di Arsip Utama, semakin mereka terpapar, semakin mereka menjadi... birokrat yang sempurna dalam arti yang paling buruk.
+
+Pasal Garpu itu kemungkinan besar ditulis oleh seorang arsiparis yang sudah sangat terpengaruh spora, mungkin setelah menatap langit-langit terlalu lama dan terobsesi dengan sudut. Dan simbol jamur di sampingnya adalah tanda tangan sang seniman spora, atau mungkin hanya coretan tak sadar.
+
+Tapi siapa dalangnya? Siapa yang mendapat manfaat dari mengubah birokrasi menjadi parodi dirinya sendiri? Glompis tidak tahu, tetapi ia merasa ada kekuatan tak terlihat yang sedang bermain, sebuah "tangan tak terlihat" yang dengan hati-hati memelihara taman jamur absurditasnya. Ia mulai curiga pada setiap detail kecil: petugas kebersihan Pak Bronto yang selalu tampak tahu lebih banyak daripada yang ia katakan, desas-desus tentang "Ordo Sendok Bengkok" yang dianggap sebagai lelucon oleh kebanyakan orang, bahkan kebetulan penemuan perkamen itu sendiri. Apakah ia dimaksudkan untuk menemukannya?
+
+Sementara Glompis bergulat dengan wahyu ini, persiapan untuk "Malam Penyelarasan Besar" mencapai puncaknya. Flimflam Klutuk merencanakan sebuah upacara megah di alun-alun kota, lengkap dengan pidato, paduan suara yang menyanyikan "Himne untuk Sudut yang Benar", dan demonstrasi penyelarasan garpu oleh dirinya sendiri (ia telah berlatih selama berhari-hari dengan busur derajat pribadinya yang berlapis emas). Seruni Kelopakgenjer juga merencanakan pertunjukan terbesarnya, yang melibatkan patung garpu raksasa yang terbuat dari formulir keluhan dan rencana untuk melepaskan seribu balon berisi spageti matang ke udara.
+
+Malam bulan purnama ketiga setelah solstis musim panas tiba, membawa serta udara yang tegang dan sedikit berbau pinus (karena pomade Flimflam). Warga berkumpul di alun-alun, membawa garpu mereka dengan gugup. Glompis berdiri di pinggir kerumunan, memegang segenggam jamur Mycelium bureaucraticus yang baru dipetik di sakunya. Ia punya ide gila. Jika spora bisa menyebabkan masalah ini, mungkin spora juga bisa menyelesaikannya? Atau setidaknya, membuatnya lebih menarik.
+
+## Malam Penyelarasan Besar dan Epilog yang Agak Lengket
+
+Alun-alun kota penuh sesak. Cahaya bulan purnama menyinari kerumunan yang gelisah, masing-masing memegang garpu seolah-olah itu adalah jimat suci. Di panggung yang dibangun dengan tergesa-gesa, Flimflam Klutuk, berkeringat deras di bawah sorotan lampu meskipun malam itu sejuk, sedang memulai pidatonya.
+
+"...dan oleh karena itu," Flimflam menggelegar ke mikrofon, suaranya sedikit melengking karena gugup, "dengan kekuatan yang diberikan kepada saya oleh Sub-komite Penafsiran Pasal Acak dan formulir nomor 7-Stroke-Omega, saya nyatakan Malam Penyelarasan Garpu Nasional Pertama... dimulai!"
+
+Paduan suara mulai menyanyikan Himne untuk Sudut yang Benar, sebuah lagu yang nadanya terdengar seperti gabungan mars pemakaman dan jingle iklan deterjen. Warga mulai mengeluarkan busur derajat mereka, mencoba dengan susah payah menemukan sudut 17,3 derajat yang mistis itu di bawah cahaya bulan yang redup. Keluhan dan gerutuan terdengar di seluruh alun-alun.
+
+Tepat pada saat itu, dari sisi alun-alun yang berlawanan, muncul Seruni Kelopakgenjer dan rombongannya. Patung garpu raksasa dari formulir keluhan didorong ke tengah, dan Seruni, kini mengenakan kostum yang tampak seperti tiramisu raksasa, mulai melakukan tarian interpretatif tentang penderitaan alat makan yang disalahpahami. Asistennya melepaskan balon-balon spageti, yang mulai meletus di atas kerumunan, menghujani mereka dengan saus tomat dan pasta yang agak dingin.
+
+Kekacauan pun terjadi. Orang-orang berteriak, sebagian karena terkejut, sebagian karena saus tomat masuk ke mata mereka. Flimflam mencoba memulihkan ketertiban, tetapi pidatonya tenggelam oleh suara terompet sumbang dan keluhan tentang noda spageti di baju bagus.
+
+Di tengah kekacauan itulah Glompis Pindekayu melihat kesempatannya. Ia menyelinap ke belakang panggung, menuju unit pendingin udara besar yang meniupkan udara ke arah kerumunan. Dengan hati-hati, ia mengeluarkan jamur dari sakunya. Ia tidak tahu pasti apa efeknya jika spora terkonsentrasi seperti ini, tetapi ia bertaruh pada absurditas. Ia meremas jamur itu hingga hancur menjadi bubuk ungu kehijauan dan melemparkannya ke dalam kipas angin unit pendingin.
+
+Awalnya tidak terjadi apa-apa. Kemudian, secara bertahap, suasana di alun-alun mulai berubah. Kemarahan dan kebingungan mereda, digantikan oleh rasa... geli yang aneh. Orang-orang mulai terkikik tanpa alasan. Seorang wanita paruh baya mulai mencoba menyelaraskan garpunya dengan sudut 90 derajat sambil bersenandung. Seorang pria berjas mulai menggunakan garpunya sebagai sisir.
+
+Flimflam Klutuk, yang juga terkena hembusan udara beraroma jamur, tiba-tiba berhenti berteriak. Ia menatap garpu di tangannya, lalu ke bulan, lalu kembali ke garpu. Senyum lebar perlahan merekah di wajahnya. "Tujuh belas koma tiga derajat!" serunya dengan gembira. "Tentu saja! Itu adalah konstanta universal untuk... kebahagiaan garpu! Semuanya masuk akal sekarang!" Ia mulai tertawa terbahak-bahak, tawa yang menggema dan menular.
+
+Seruni, yang awalnya kesal karena pertunjukannya terganggu, mendapati dirinya ikut tertawa. Kekacauan spageti dan penyelarasan garpu yang gagal tiba-tiba tampak sebagai puncak seni absurd yang sempurna.
+
+Malam itu berakhir bukan dengan ketertiban birokrasi, tetapi dengan perayaan spontan yang aneh. Orang-orang menari dengan garpu mereka, menyanyikan lagu-lagu tanpa makna, dan umumnya menikmati absurditas situasi. Tak seorang pun benar-benar menyelaraskan garpu mereka dengan benar.
+
+Keesokan paginya, Regimenium Ketujuhbelas terbangun dengan sakit kepala kolektif dan banyak noda spageti. Sebuah memo baru dikeluarkan dari Arsip Utama (ditulis oleh seorang pejabat yang jelas masih di bawah pengaruh sisa spora), menyatakan bahwa Pasal Garpu telah "dipenuhi secara spiritual" dan sekarang digantikan oleh peraturan baru tentang "Kewajiban Mengucapkan Selamat Pagi kepada Tanaman Hias Kantor". Krisis garpu secara resmi berakhir, meskipun tidak ada yang benar-benar tahu bagaimana atau mengapa.
+
+Flimflam Klutuk dipuji karena "mengelola krisis dengan fleksibilitas dan semangat positif", dan segera dipromosikan menjadi Kepala Departemen Inisiatif Tidak Jelas. Seruni Kelopakgenjer mendapatkan ketenaran singkat sebagai "Seniman Spageti" dan mulai merencanakan pertunjukan berikutnya yang melibatkan selai kacang dan formulir asuransi.
+
+Glompis Pindekayu kembali ke pekerjaannya di lorong Z-Minus-Empat. Ia tidak pernah memberi tahu siapa pun tentang jamur atau penemuannya. Kotak kontrol di balik panel tetap tersembunyi. Ia sesekali melirik koloni Mycelium bureaucraticus-nya, yang tampak sedikit lebih hijau hari itu, seolah-olah puas dengan karyanya. Ia tidak tahu siapa Ordo Sendok Bengkok itu, atau mengapa mereka melakukan apa yang mereka lakukan, tetapi ia punya firasat bahwa mereka masih di luar sana, di suatu tempat, diam-diam membudidayakan absurditas berikutnya.
+
+Dan terkadang, ketika ia merasa sangat bosan, Glompis akan menghirup dalam-dalam aroma apek lorong itu, mengambil garpu dari kotak makan siangnya, dan dengan hati-hati menyelaraskannya... mungkin sekitar 23,7 derajat hari ini. Hanya untuk iseng.
+
+---
+
+**Illustration:** "A chaotic town square at night under a full moon. In the center, a pompous official in an ill-fitting suit (Flimflam Klutuk) is laughing maniacally on a stage, holding a fork and a protractor. Spaghetti rains down from bursting balloons above. People in the crowd are either confused, covered in sauce, or dancing bizarrely with their forks. An eccentric artist (Seruni Kelopakgenjer) dressed like a giant tiramisu performs an interpretive dance nearby. In the shadows, a lowly archivist (Glompis Pindekayu) discreetly throws glowing purple-green mushroom dust into a large air conditioning fan. The overall mood is absurd, colorful, and messy."
