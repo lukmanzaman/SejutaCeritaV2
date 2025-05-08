@@ -1,0 +1,35 @@
+# Libur Panjang Kini Dilarang
+
+## Pendahuluan yang Tidak Terduga
+
+Semua ini dimulai pada pukul 08:47 pagi, waktu yang secara universal dianggap terlalu pagi untuk menerima kabar buruk, di ruang rapat yang penuh sesak di Kementerian Efisiensi Nasional. Di sinilah Menteri Efisiensi, Bapak Haryanto Wiradinata—seorang pria dengan ekspresi wajah yang tampaknya selalu bingung apakah dia baru saja memenangkan lotere atau kehilangan kunci mobilnya—mengumumkan keputusan yang akan mengubah hidup seluruh rakyat negara ini: libur panjang resmi dinyatakan ilegal.
+
+Keputusan ini, tentu saja, bukan tanpa alasan. Dalam dokumen setebal 378 halaman yang disusun oleh tim "Komite Efisiensi Total" (yang, ironisnya, membutuhkan waktu dua tahun penuh untuk menyelesaikan laporan tersebut), ditemukan bahwa libur panjang adalah penyebab utama "Sindrom Produktivitas Menurun Pasca-Libur." Dalam laporan itu, terdapat grafik penuh warna yang menunjukkan bagaimana karyawan kembali bekerja dengan tingkat kemalasan yang mengkhawatirkan setelah libur panjang. Bahkan, ada catatan tambahan yang mengklaim bahwa satu dari lima karyawan menghabiskan tiga hari pertama setelah libur hanya untuk mencoba mengingat kata sandi laptop mereka.
+
+## Bagaimana Larangan Ini Dilaksanakan?
+
+Dengan segera, pemerintah meluncurkan kampanye nasional bernama "Libur Pendek, Hidup Semangat!" yang disertai dengan slogan luar biasa tidak inspiratif: "Lebih Baik Bekerja Dari Pada Rebahan." Poster-poster berisi gambar keluarga bahagia yang sedang bekerja di kantor (secara aneh, semuanya mengenakan pakaian formal bahkan di rumah) dipasang di seluruh penjuru negeri. Untuk memastikan aturan dipatuhi, sebuah aplikasi baru bernama "Pantau Libur" diluncurkan, di mana pengguna diharuskan check-in ke tempat kerja mereka selama minimal enam jam setiap hari, bahkan di akhir pekan.
+
+Namun, seperti halnya kebijakan besar lainnya, tidak semua orang menerimanya dengan lapang dada. Beberapa orang mulai mencari cara untuk menyiasati peraturan ini. Contohnya, seorang pria bernama Pak Drajat di Surabaya yang membuka usaha "Libur Palsu Berbayar." Dengan membayar biaya tertentu, Anda bisa mendapatkan bukti palsu bahwa Anda sebenarnya sedang bekerja—lengkap dengan foto Anda yang tampak sedang serius mengetik di depan laptop, diambil di studio kecil milik Pak Drajat yang penuh dengan dekorasi kantor palsu. Bisnis ini berkembang pesat sampai akhirnya Pak Drajat sendiri tertangkap basah oleh aplikasi "Pantau Libur" karena terlalu sering check-in dari lokasi yang sama: sebuah pantai di Bali.
+
+## Efek Samping yang Tidak Terduga
+
+Sebagaimana bisa Anda bayangkan, larangan ini memunculkan sejumlah konsekuensi yang, meskipun tidak sepenuhnya tidak terduga, tetap saja membuat banyak orang menggaruk kepala. Salah satu efek sampingnya adalah fenomena yang disebut "Libur Dadakan." Karena libur panjang dilarang, orang-orang mulai memanfaatkan setiap saat yang mereka miliki untuk bersantai secara ekstrem dalam waktu singkat. Pada satu titik, seorang wanita di Jakarta menjadi viral karena berhasil mengemas seluruh pengalaman liburan lima hari ke dalam waktu istirahat makan siangnya. Dia makan siang di restoran Italia, berlari ke spa untuk pijat cepat, kemudian kembali ke kantor dengan kulit yang terlihat seperti baru saja berjemur di pantai.
+
+Di sisi lain, perusahaan-perusahaan travel mengalami krisis eksistensial. Tanpa libur panjang, siapa yang butuh paket wisata tujuh hari ke Eropa? Sebagai gantinya, mereka menciptakan layanan baru yang disebut "Paket Wisata Kilat," yang pada dasarnya adalah perjalanan virtual imersif. Anda tinggal duduk di kursi pijat, memakai headset VR, dan dalam waktu 45 menit Anda bisa "mengunjungi" tiga negara sekaligus. Sayangnya, teknologi ini masih dalam tahap awal, sehingga ada laporan bahwa peserta sering kali merasa seperti sedang berada di tiga negara secara bersamaan—misalnya, menikmati sushi di Paris sambil mendengar suara gajah di Kenya.
+
+## Reaksi Publik yang Tidak Selalu Logis
+
+Protes mulai bermunculan di segala penjuru negeri. Salah satu kelompok paling vokal adalah "Komunitas Pecinta Rebahan," yang mengadakan demonstrasi besar-besaran di depan gedung parlemen. Demonstrasi ini, tentu saja, dilakukan sambil berbaring di permadani besar yang mereka bawa sendiri. Mereka juga membawa spanduk dengan tulisan-tulisan seperti, "Kami Berhak Rebahan dengan Damai!" dan "Beri Kami Libur atau Kami Akan Tetap Tidur!"
+
+Namun, yang paling mengejutkan adalah reaksi dari anak-anak sekolah. Tanpa libur panjang, jadwal sekolah mereka menjadi semakin padat. Sebagai bentuk perlawanan, sekelompok siswa SMA menciptakan aplikasi bernama "Tugas Fiktif," yang secara otomatis membuat tugas-tugas palsu lengkap dengan grafik dan diagram yang tampak meyakinkan. Guru-guru, pada awalnya, terkesima dengan peningkatan tiba-tiba dalam kualitas tugas, sampai akhirnya mereka menyadari bahwa semua grafik yang diunggah siswa memiliki watermark kecil bertuliskan "Generated by Tugas Fiktif."
+
+## Akhir yang Tidak Terduga
+
+Pada akhirnya, kebijakan ini runtuh dengan sendirinya ketika Menteri Efisiensi—ya, Pak Haryanto yang sama—tertangkap kamera sedang menikmati libur panjang rahasia di sebuah resor mewah di Lombok. Foto-fotonya sedang bermain jet ski sambil mengenakan kemeja bertuliskan "Kerja Itu Ibadah" menjadi viral dalam hitungan menit. Dalam konferensi pers yang diadakan segera setelahnya, Pak Haryanto mencoba membela diri dengan mengatakan bahwa itu bukan libur panjang, melainkan "inspeksi kerja di lapangan." Namun, alasan ini tidak diterima oleh publik yang sudah muak.
+
+Akhirnya, larangan terhadap libur panjang dicabut, dan seluruh negeri merayakannya dengan mengambil libur panjang massal selama seminggu penuh. Ironisnya, setelah larangan dicabut, tingkat produktivitas justru meningkat secara drastis. Para ahli menyimpulkan bahwa itu semua berkat satu hal yang sederhana: kebahagiaan. Atau mungkin hanya karena semua orang terlalu lelah untuk protes lagi.
+
+---
+
+**Ilustration:** "a chaotic protest scene with people lying on blankets holding signs like 'Right to Nap!' while officials in suits look confused, and a man on a jet ski with a slogan-shirt in the background"
