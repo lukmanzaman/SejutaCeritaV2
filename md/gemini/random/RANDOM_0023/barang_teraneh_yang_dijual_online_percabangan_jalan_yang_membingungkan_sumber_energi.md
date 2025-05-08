@@ -1,0 +1,241 @@
+# Arloji yang Selalu Menunjukkan Pukul Dua Sore di Kota yang Lupa Hari
+
+Di Kota Antah-Berantah, waktu seringkali hanya sekadar saran, jalanan memiliki pendapatnya sendiri tentang ke mana harus pergi, dan internet adalah portal ke gudang-gudang hal aneh yang tidak pernah Anda sadari Anda perlukan, sampai Anda membelinya.
+
+## Katalog Anomali Digital
+
+Di dalam labirin digital yang tak bernama, di sebuah situs web yang entah bagaimana berhasil bertahan di antara situs-situs diskon popok dan forum diskusi kucing, tersembunyi ‘Toko Kelontong Kosmik Ibu Warung Digital’. Toko ini tidak menjual kebutuhan sehari-hari dalam arti konvensional. Stoknya terdiri dari item-item yang, jika dijelaskan secara logis, akan membuat otak rata-rata berkedip-kedip seperti lampu neon yang sekarat di malam hari. Ini adalah tempat di mana 'Sebuah Kotak Berisi Bisikan Tetangga yang Belum Terdengar' dijual di samping 'Kaus Kaki Kiri yang Yakin Dia Adalah Kanan Sejati'.
+
+Protagonis kita, seorang pria bernama Pak Jono, tidak memiliki pekerjaan yang jelas selain menjadi seorang kolektor kekesalan kecil sehari-hari dan, baru-baru ini, seorang penjelajah 'Toko Kelontong Kosmik Ibu Warung Digital'. Pak Jono tinggal di sebuah rumah yang fondasinya sedikit miring, membuat bola-bola pingpong menggelinding ke arah sudut yang sama, terlepas dari di mana Anda menjatuhkannya. Dia menemukan Toko Kelontong Kosmik ini setelah mencoba mencari penggorengan anti-lengket yang *benar-benar* anti-lengket, bukan yang hanya *mengaku* anti-lengket sampai minyak panas bersentuhan dengannya. Pencariannya membawanya ke algoritma yang agak patah hati, yang entah bagaimana menafsirkan 'penggorengan anti-lengket' sebagai 'benda-benda yang menolak untuk menempel pada kenyataan'.
+
+Salah satu pembelian pertama Pak Jono dari Toko Kelontong Kosmik adalah 'Gelas yang Mengingat Setiap Minuman yang Pernah Ada di Dalamnya'. Deskripsi produknya hanya berbunyi: "Lelah dengan minumanmu yang dilupakan saat gelas dicuci? Gelas ini memiliki ingatan yang luar biasa. Peringatan: Bisa jadi melankolis." Pak Jono, yang hanya ingin gelas yang kokoh, mengklik 'Beli Sekarang' karena penasaran (dan karena harganya hanya setara dengan tiga bungkus kerupuk udang yang meragukan kualitasnya).
+
+Ketika gelas itu tiba, dibungkus dengan hati-hati dalam koran bekas yang tampaknya sudah ada sejak revolusi industri (cetakannya agak buram dan berbau seperti optimisme yang sudah lama membusuk), Pak Jono segera mengujinya. Dia menuangkan air putih. Gelas itu tetap diam. Dia menuangkan teh hangat. Gelas itu bergetar sedikit, seolah mengenang kehangatan dari teh-teh lain yang pernah mengisi pori-porinya. Dia menuangkan kopi. Gelas itu mengeluarkan desahan kecil, aroma kopi yang lebih kuat dari biasanya memenuhi udara. "Hmm," gumam Pak Jono, "ingatan ini lumayan pekat."
+
+Dia mencoba menuangkan jus jeruk. Saat jus itu menyentuh dasar, gelas itu mengeluarkan bunyi 'klining!' yang lembut, seolah-olah seseorang sedang mengangkat gelas untuk bersulang di kejauhan. Pak Jono mendekatkan telinganya. Dia mendengar bisikan-bisikan samar: "...pertemuan itu... kau tahu, yang di bawah pohon jambu... dia mengenakan topi aneh... dan es jeruk itu... oh, manis sekali... kenapa kita tidak pernah kembali ke sana?" Gelas itu tampaknya mengenang momen-momen yang dialami oleh jus jeruk *sebelum* jus itu dituangkan ke dalam gelas, atau mungkin kenangan dari orang-orang yang meminum jus jeruk tersebut. Ini cukup merepotkan saat sarapan. Setiap kali dia menuangkan susu, gelas itu akan meratapi sapi yang memberikannya, atau petani yang memerahnya, atau tukang pos yang mengantarkan susu ke kulkas. Sarapan menjadi sesi terapi untuk gelas yang depresi.
+
+Item aneh lainnya yang menarik perhatian Pak Jono adalah 'Kompas yang Hanya Menunjuk ke Arah Keraguan'. Deskripsi: "Lelah dengan kepastian? Kompas ini akan membimbing Anda melalui kabut kebingungan. Ideal untuk pengambilan keputusan yang sulit atau hanya berjalan-jalan di hari Minggu sore." Pak Jono merasa ini pas untuknya. Dia sering ragu-ragu antara teh dan kopi, atau antara mencuci piring sekarang atau nanti. Kompas itu, ketika tiba, tampak seperti kompas biasa, terbuat dari kuningan tua yang sedikit kusam. Jarumnya, alih-alih menunjuk Utara, Selatan, Timur, atau Barat, bergetar liar, menunjuk ke segala arah sekaligus, sebelum akhirnya menetap, tidak ke satu titik kardinal, tetapi ke arah yang terasa seperti 'mungkin', atau 'agak ke kiri dari apa yang seharusnya', atau 'sepertinya akan hujan tapi siapa yang tahu'.
+
+Ketika Pak Jono mencoba menggunakannya untuk memutuskan apakah akan berbelanja bahan makanan atau tidak, jarumnya berputar dua kali, menunjuk ke arah pintu depan sebentar, lalu bergeser ke arah kulkas, dan akhirnya menetap menunjuk ke langit-langit. Pak Jono menatap langit-langit. Ada sarang laba-laba di sana. Dia tidak yakin apa arti itu, tapi dia memutuskan untuk menunda belanja. Kompas itu sangat efektif dalam menunda hal-hal.
+
+Tapi item yang paling mengubah hidup Pak Jono, dan memperkenalkan dia pada dua tema aneh lainnya, adalah 'Peta Jalan yang Memiliki Kehendak Sendiri'. Deskripsi: "Bosan dengan peta yang hanya menunjukkan satu jalur? Peta ini menawarkan pilihan tak terbatas, beberapa di antaranya mungkin tidak ada. Lipat dengan hati-hati. Garansi tidak berlaku jika peta melipat dirinya sendiri ke dimensi lain." Tentu saja, Pak Jono tidak membaca deskripsi dengan saksama; dia hanya melihat judul 'Peta Jalan' dan berpikir ini akan membantu dia menemukan toko kelontong yang lebih baik, atau mungkin jalan pintas yang belum ditemukan.
+
+## Percabangan yang Melupakan Tujuan
+
+Peta Jalan yang Memiliki Kehendak Sendiri tidak terbuat dari kertas; rasanya seperti kain tebal yang berkarat, dengan garis-garis dan simbol yang bergerak perlahan di permukaannya. Ketika Pak Jono membukanya, garis-garis itu beriak seperti air, dan nama-nama jalan muncul dan menghilang. Dia mencoba mencari jalan dari rumahnya ke pasar. Peta itu menunjukkan serangkaian jalan yang belum pernah dia lihat, beberapa melayang di udara, beberapa tampak meliuk-liuk seperti pita. Dia memilih satu jalan yang terlihat *agak* normal, berlabel 'Jalan Menuju Kemungkinan Kedua'.
+
+Berbekal peta yang aneh itu dan kompas yang menunjuk ke arah keraguan (yang sekarang menunjuk ke arah umum 'keluar', tapi dengan ekspresi enggan), Pak Jono mengendarai motor skuter tua miliknya. Jalan yang seharusnya lurus tiba-tiba bercabang menjadi tiga. Satu cabang tampak seperti biasa, satu lagi berkelok tajam ke atas menuju langit yang cerah, dan yang ketiga menghilang ke dalam kabut berwarna ungu muda yang berbau seperti lavender dan penyesalan. Peta di tangannya berkedip. Garis yang dia pilih sekarang bercabang menjadi tiga juga di peta.
+
+"Hmm," kata Pak Jono pada skuter tuanya, yang diberi nama 'Si Keberatan' karena seringkali keberatan untuk dihidupkan di pagi hari. Si Keberatan mendesah melalui knalpotnya yang bocor. Pak Jono merujuk kompasnya. Jarum kompas berputar-putar panik, seolah-olah seluruh konsep keraguan sedang dipertanyakan secara fundamental. Akhirnya, kompas itu menunjuk lurus ke arah kabut ungu. "Baiklah," putus Pak Jono, "keraguan menyarankan kita ke sana."
+
+Memasuki kabut ungu terasa seperti menyelam ke dalam sup hangat dari ingatan yang kabur. Visibilitas turun drastis. Bau lavender bercampur dengan aroma samar bunga melati dan karet terbakar. Peta di tangannya sekarang hanya menunjukkan garis ungu yang bergelombang. Setelah beberapa saat berkendara perlahan, kabut itu menipis, dan Pak Jono menemukan dirinya di sebuah persimpangan yang luar biasa.
+
+Ini bukan persimpangan biasa dengan marka jalan dan lampu lalu lintas. Ini adalah 'Simpang Siur Semesta Raya'. Setidaknya ada selusin jalan yang bercabang dari titik ini, masing-masing memiliki warna, tekstur, dan bahkan properti fisik yang berbeda. Satu jalan tampak seperti terbuat dari kubus gula yang saling menempel. Jalan lain bergelombang seperti permukaan air yang gelisah. Ada jalan yang tampak seperti terbuat dari buku-buku yang ditumpuk, dengan judul-judul aneh terlihat di punggungnya ('Sejarah Singkat Tentang Ketiadaan', 'Memasak dengan Partikel Sub-Atom'). Ada juga jalan yang benar-benar vertikal, menjulang ke langit tanpa batas.
+
+Di tengah Simpang Siur ini, berdiri sebuah tiang rambu-rambu yang tinggi, dengan begitu banyak lengan menunjuk ke arah yang berbeda sehingga tampak seperti pohon palem yang terbuat dari kebingungan. Setiap lengan memiliki nama tempat yang tidak mungkin: 'Kota yang Lupa Cara Tertawa', 'Stasiun Kereta Api Menuju Hari Senin yang Berbeda', 'Taman Bermain untuk Ide-ide Usang'. Peta di tangan Pak Jono bergetar hebat, garis-garisnya berubah-ubah seperti fatamorgana. Kompasnya berhenti berputar dan hanya menunjuk ke bawah, ke arah debu di kakinya, seolah-olah keraguan terbesar adalah mengapa dia ada di sana.
+
+Pak Jono mematikan mesin Si Keberatan. Keheningan yang aneh meliputi Simpang Siur ini, hanya dipecah oleh suara samar dengungan atau gumaman dari arah jalan-jalan yang aneh. Dia merasa sedikit lapar. Di tengah tiang rambu-rambu, ada plang kecil bertuliskan 'Kedai Kopi Tanpa Espresso'. Terkejut menemukan tanda yang *agak* normal, Pak Jono memutuskan untuk menyelidiki.
+
+Kedai itu ternyata adalah sebuah kios kecil yang terbuat dari kayu, dihiasi dengan lampu-lampu gantung yang terbuat dari botol bekas. Di belakang meja, berdiri seorang wanita tua dengan rambut keriting abu-abu dan mata yang tampak seperti telah melihat setiap persimpangan yang mungkin dan tidak mungkin di alam semesta. Dia mengenakan apron yang bertuliskan 'Saya Membuat Kopi yang Akan Membuat Anda Berpikir Dua Kali'.
+
+"Selamat datang di Simpang Siur, Nak," sapa wanita tua itu dengan suara serak. "Tersesat?"
+Pak Jono menggaruk kepalanya. "Uh, sepertinya begitu, Bu. Peta saya... ya, ini dia." Dia menunjukkan Peta Jalan yang Memiliki Kehendak Sendiri, yang sekarang terlihat seperti tumpukan kain acak.
+Wanita tua itu mengintip. "Ah, yang itu. Peta-peta semacam itu punya selera humor yang buruk. Khususnya tentang arah pulang." Dia tertawa, terdengar seperti kerikil yang bergesekan. "Kopi?"
+"Kopi apa yang Anda punya?" tanya Pak Jono, sedikit hati-hati.
+"Kami punya Kopi Lupa Waktu, Kopi Kenangan yang Belum Terjadi, Kopi Mungkin Saja, dan Kopi yang Yakin Dia Adalah Sup Tomat," jawab wanita tua itu santai.
+"Ehm... Kopi Lupa Waktu saja, Bu," pilih Pak Jono. "Kedengarannya paling... aman."
+
+Wanita tua itu mengangguk dan mulai meracik kopi. Pak Jono duduk di bangku kayu di depan kios, mengamati jalan-jalan yang aneh. Sesekali, sebuah kendaraan aneh melintas. Ada gerobak dorong yang melayang beberapa inci di atas jalan kubus gula, dikendarai oleh seseorang yang mengenakan topi berbentuk jam pasir. Ada sepeda roda satu yang melaju sangat lambat di jalan buku, pengendaranya membaca buku dengan saksama saat melaju.
+
+"Jalan-jalan ini, Bu... ke mana saja arahnya?" tanya Pak Jono.
+Wanita tua itu menyerahkan secangkir Kopi Lupa Waktu. Kopi itu tidak mengepul, tetapi mengeluarkan cahaya lembut berwarna pastel. "Ah, ke mana saja yang memungkinkan, Nak. Atau yang tidak memungkinkan. Beberapa jalan hanya berputar-putar sampai kau lupa mengapa kau datang. Beberapa lagi membawa ke tempat di mana Selasa selalu terasa seperti Minggu sore. Yang lain... yah, ada jalan ke tempat di mana semua kunci yang hilang akhirnya berkumpul untuk pesta teh."
+"Bagaimana orang-orang sampai di sini?"
+"Kebanyakan tersesat," jawab wanita itu, menyeruput kopinya sendiri yang tampak seperti kabut pagi. "Atau mereka mencari sesuatu yang spesifik dari Toko Kelontong Kosmik itu. Barang-barang itu, kau tahu, punya semacam... daya tarik gravitasi terhadap kebingungan."
+Pak Jono tersedak Kopi Lupa Waktu-nya, yang rasanya seperti campuran kopi dan kilasan memori samar tentang hari libur yang tidak pernah terjadi. "Anda tahu tentang Toko Kelontong Kosmik?"
+"Tentu," katanya. "Aku bahkan menjual beberapa 'Rasa Sakit Hati dalam Botol' kepada mereka dulu. Bisnis yang lumayan, meskipun pelanggan sering mengembalikannya karena 'terlalu hambar'." Dia mendesah. "Persaingan di pasar anomali cukup ketat sekarang."
+
+Pak Jono mulai menyadari bahwa pengalamannya tersesat di Simpang Siur Semesta Raya ini entah bagaimana terhubung dengan Peta Jalan yang Memiliki Kehendak Sendiri yang dia beli online. Item aneh itu tidak hanya menunjukkan jalan, tetapi *membawanya* ke jalan-jalan aneh.
+
+"Lalu... bagaimana cara kembali?" tanya Pak Jono.
+Wanita tua itu tersenyum misterius. "Kembali ke mana, Nak? Kembali ke titik di mana kau seharusnya berada? Atau kembali ke titik di mana kau *pikir* kau seharusnya berada? Kadang-kadang keduanya adalah tempat yang sama, kadang-kadang tidak." Dia menunjuk ke salah satu jalan yang tampak normal. "Jalan itu terlihat seperti jalan biasa, kan? Tapi itu jalan yang menuju ke tempat di mana semua percakapan yang belum selesai terulang kembali tanpa henti. Cukup melelahkan." Dia menunjuk ke jalan kubus gula. "Yang itu menuju ke pesta ulang tahun keenammu, tapi semua orang adalah orang asing dan kuenya rasa kebingungan."
+Pak Jono menelan ludah. "Tidak ada jalan pulang yang biasa?"
+"Tidak ada yang 'biasa' di sini, Nak. Tapi mungkin ada jalan yang *mengarah* ke arah pulang, jika kau mengikutinya dengan cukup lama dan cukup sabar."
+"Arah yang mana?"
+"Ah, itu tergantung," kata wanita itu, matanya berbinar. "Tergantung pada apa yang kau cari. Atau apa yang kau tidak sadari sedang kau cari. Dan, tentu saja, tergantung pada... energinya."
+
+## Energi Dengkul Kosong dan Sumber-sumber yang Tidak Masuk Akal
+
+"Energi apa?" tanya Pak Jono.
+Wanita tua itu menunjuk ke langit, yang di Simpang Siur Semesta Raya tidak berwarna biru, melainkan memiliki gradien aneh dari oranye pucat ke ungu kusam. "Energi Dengkul Kosong," katanya. "Itulah yang menggerakkan sebagian besar hal di sini. Menggerakkan peta anehmu, membuat jalan-jalan berubah, bahkan memberi rasa pada Kopi Mungkin Saja."
+
+Pak Jono mengerutkan dahi. "Energi Dengkul Kosong? Seperti... saat lutut terasa lemas?"
+"Persis!" seru wanita tua itu, tampak senang. "Bukan hanya lutut fisik, tentu saja. Ini adalah energi yang dihasilkan dari semua keraguan, penundaan, ketidakpastian, dan keengganan yang dirasakan oleh makhluk cerdas di seluruh... yah, di seluruh tempat-tempat di mana hal-hal aneh cenderung berkumpul. Setiap kali seseorang menunda melakukan sesuatu sampai 'nanti', setiap kali seseorang tidak bisa memutuskan, setiap kali seseorang merasa lututnya lemas karena kemungkinan yang tak terhitung jumlahnya, energi itu dihasilkan. Ini adalah energi potensial dari ketidaktindakan."
+
+Dia menjelaskan bahwa Energi Dengkul Kosong dikumpulkan dari berbagai sumber yang tidak terduga. Debu di bawah tempat tidur yang belum dibersihkan selama berbulan-bulan adalah konsentrator Energi Dengkul Kosong. Percakapan telepon yang dihindari adalah generator yang kuat. Pikiran 'mungkin besok' adalah tambang yang melimpah. Kopi-kopi yang dingin karena lupa diminum adalah baterainya.
+
+"Toko Kelontong Kosmik itu," lanjutnya, "menjual barang-barang yang beresonansi dengan Energi Dengkul Kosong. Peta itu, misalnya, memanfaatkan ketidakpastian pengguna untuk memanifestasikan percabangan jalan yang baru. Gelasmu yang mengingat minuman? Ia menyerap energi dari nostalgia dan penyesalan yang terkait dengan minuman-minuman yang sudah lewat. Kompas yang menunjuk ke keraguan? Itu adalah antena murni untuk Energi Dengkul Kosong."
+
+Pak Jono memikirkan semua waktu dia menunda mencuci piring, semua keputusan kecil yang dia tunda, semua rasa malas di hari Minggu pagi. Apakah semua itu, tanpa dia sadari, memberi makan semacam mesin absurd di sudut alam semesta? "Jadi... kebingungan di sini... dan barang-barang aneh itu... semua karena kita malas?"
+"Bukan hanya malas," koreksi wanita tua itu dengan bijak. "Ini lebih pada... potensi yang tidak terwujud. Jalan yang tidak diambil. Keputusan yang tidak dibuat. Semua itu meninggalkan jejak energi, dan jejak itu berkumpul di tempat-tempat seperti ini." Dia melambaikan tangannya ke arah Simpang Siur. "Percabangan jalan ini adalah perwujudan fisik dari semua 'bagaimana jika?' di dunia."
+
+"Jadi... untuk pulang... apakah saya perlu melakukan sesuatu yang... pasti?" tanya Pak Jono.
+"Mungkin," kata wanita itu, mengambil lap kain untuk membersihkan konter yang sudah bersih. "Atau mungkin kau hanya perlu memilih jalan, *salah satu* jalan, dan mengikutinya tanpa ragu-ragu, meskipun kompasmu menjerit protes."
+
+Pak Jono menatap peta yang kusut, kompas yang menunjuk ke bawah, dan lusinan jalan yang membingungkan. Dia merasa sedikit mual, mungkin karena Kopi Lupa Waktu atau karena realisasi bahwa kemalasannya memiliki konsekuensi topografis.
+
+"Ada sumber energi lain?" tanya Pak Jono, mencoba mengalihkan pikiran dari potensi yang tidak terwujudnya.
+"Oh, banyak," kata wanita itu. "Ada Energi Kejutan Tak Terduga, yang menggerakkan trampolin di jalan yang terbuat dari jeli. Ada Energi Senyum yang Dipaksakan, yang menyala di lampu-lampu jalan yang berkedip sedih di Kota yang Lupa Cara Tertawa. Ada Energi Kaus Kaki yang Hilang, yang membuat beberapa benda melayang di udara." Dia berhenti sejenak. "Sumber energi paling kuat di Simpang Siur, selain Dengkul Kosong, mungkin adalah Energi Gumaman Setuju."
+
+"Gumaman Setuju?"
+"Ya. Energi yang dihasilkan ketika dua orang atau lebih mengangguk setuju, meskipun mereka tidak benar-benar mendengarkan apa yang dikatakan. Itu adalah kekuatan yang luar biasa. Itu bisa memindahkan gunung kecil atau mengubah warna langit sesaat."
+
+Penjelasan wanita tua itu, meskipun sama sekali tidak masuk akal, memiliki konsistensi internalnya sendiri. Pak Jono mulai melihat benang merah yang aneh antara kebiasaan manusia yang tampaknya sepele dan realitas yang kacau di sekitarnya. Barang-barang aneh yang dijual online adalah perwujudan dari energi ini, percabangan jalan yang membingungkan adalah medan energinya, dan Energi Dengkul Kosong adalah bahan bakarnya.
+
+Pak Jono menghabiskan kopinya, yang sekarang terasa seperti meminum konsentrasi rasa penyesalan yang dibekukan. Dia berterima kasih pada wanita tua itu, membayar dengan beberapa koin yang tampak tidak sesuai dengan era mana pun, dan kembali ke Si Keberatan.
+
+Dia membentangkan peta yang kusut lagi. Kali ini, dia mencoba memusatkan pikirannya pada *satu* tempat yang ingin dia tuju: rumah. Peta itu merespons perlahan, garis-garisnya berdenyut. Sebuah garis samar muncul, mengarah dari Simpang Siur ke arah yang tampak seperti... jalan biasa. Garis itu berlabel 'Jalan Pulang yang Mungkin Saja Jika Anda Benar-benar Berharap'. Itu adalah jalan yang mengarah ke kabut ungu yang sama.
+
+"Nah, itu dia," kata Pak Jono pada Si Keberatan. "Kurasa keraguan membimbing kita ke sini, dan harapan, yang mungkin saja, akan membimbing kita kembali."
+
+Kompasnya, yang sebelumnya menunjuk ke bawah, sekarang bergetar lagi, menunjuk ke arah kabut ungu, tetapi kali ini dengan getaran yang kurang panik, lebih seperti... keraguan yang pasrah.
+
+Pak Jono menghidupkan Si Keberatan (setelah beberapa upaya yang menunjukkan tingginya tingkat Energi Dengkul Kosong) dan berkendara perlahan kembali ke dalam kabut ungu.
+
+Kabut itu terasa berbeda kali ini. Baunya tidak lagi seperti penyesalan, melainkan seperti pakaian yang baru dicuci. Di peta, garis itu stabil, meskipun masih berkedip-kedip sesekali. Setelah beberapa menit berkendara, Pak Jono keluar dari kabut dan menemukan dirinya di persimpangan tiga jalan yang sama seperti sebelumnya. Jalan yang mengarah ke langit dan jalan yang menghilang ke kabut ungu masih ada, tetapi jalan yang *tampak* biasa sekarang terlihat... lebih biasa.
+
+Dia memilih jalan yang biasa itu. Peta itu menunjukkan garis lurus. Kompasnya bergetar, menunjuk ke depan, tetapi jarumnya terus-menerus melirik ke samping, seolah-olah berpikir 'apakah ini *benar* arahnya?'.
+
+Perjalanan pulang ternyata tidak lurus sama sekali. Jalan itu meliuk-liuk tanpa sebab, melewati tempat-tempat aneh yang tidak ada di peta manapun (bahkan peta yang memiliki kehendak sendiri). Dia melewati sebuah desa yang seluruh penduduknya tampak sedang menunggu, dengan ekspresi bosan di wajah mereka. Dia melewati sebuah lapangan yang dipenuhi payung-payung terbalik, meskipun tidak ada hujan. Dia bahkan melewati sebuah papan reklame besar yang bertuliskan 'Anda Hampir Sampai... Atau Mungkin Tidak. Siapa Tahu?'.
+
+Ini adalah 'Lingkar Luar Lupa Diri', wilayah di mana niat awal seringkali menguap dan perhatian mudah teralihkan oleh hal-hal yang tidak penting. Jalanan itu sendiri tampaknya dipengaruhi oleh Energi Dengkul Kosong dalam skala yang lebih besar, menyebabkan distorsi kecil dalam ruang dan waktu lokal. Setiap belokan terasa sedikit lebih jauh dari yang seharusnya, dan setiap lurus terasa sedikit meliuk.
+
+Pak Jono menyadari bahwa semakin dia mencoba untuk *memastikan* dia berada di jalur yang benar, semakin peta itu bergetar dan semakin liar kompasnya berputar. Ketika dia melepaskan keinginan untuk mengendalikan sepenuhnya dan hanya *mengikuti* jalan yang tampak paling masuk akal saat itu, peta itu menjadi sedikit lebih stabil. Ini adalah pelajaran yang halus tentang hubungan antara kepastian dan navigasi di medan yang membingungkan. Terlalu banyak kepastian di Simpang Siur bisa jadi kontraproduktif.
+
+Dia melaju selama apa yang terasa seperti berjam-jam, meskipun arlojinya (yang merupakan arloji biasa, bukan yang dibeli dari Toko Kelontong Kosmik) tampaknya tidak banyak bergerak. Dia berpikir untuk berhenti dan memeriksa arlojinya di pergelangan tangan, tetapi kompasnya tiba-tiba menunjuk ke arah arloji dengan ekspresi ketidaksetujuan yang kuat, seolah-olah menunjukkan waktu adalah tindakan kepastian yang tidak disukai oleh Energi Dengkul Kosong. Jadi dia terus melaju.
+
+Selama perjalanan ini, Pak Jono memikirkan barang-barang aneh lainnya yang dia lihat di Toko Kelontong Kosmik Ibu Warung Digital. Ada 'Cermin yang Menunjukkan Versi Dirimu yang Memilih Pilihan Lain', 'Obat Kumur yang Membuat Kata-katamu Terdengar Lebih Penting', dan 'Kunci Cadangan untuk Rumah yang Belum Pernah Anda Tinggali'. Dia bertanya-tanya bagaimana semua barang itu dibuat, bagaimana mereka sampai ke gudang digital itu. Mungkin mereka juga ditenagai oleh Energi Dengkul Kosong, atau sumber energi aneh lainnya yang mengapung di pinggiran realitas.
+
+Dia ingat melihat item bernama 'Bola Kristal yang Hanya Meramalkan Hal-hal yang Sudah Terjadi'. Deskripsinya berbunyi, "Lelah dengan masa depan yang tidak pasti? Bola ini akan menunjukkan dengan tepat apa yang sudah terjadi, menjamin akurasi 100%. Sangat berguna untuk merenungkan masa lalu dengan presisi yang membosankan." Pak Jono sempat tergoda untuk membelinya, berpikir itu akan membantu dia memahami mengapa dia berakhir di tempat-tempat aneh seperti ini. Tapi kemudian dia berpikir, apa gunanya mengetahui dengan pasti apa yang sudah terjadi? Itu hanya akan menambah jumlah data yang harus diproses oleh gelasnya yang melankolis.
+
+Dia juga memikirkan sumber-sumber Energi Dengkul Kosong lainnya yang disebutkan wanita tua itu. Gumaman Setuju. Itu adalah konsep yang menarik. Seberapa banyak energi yang dihasilkan di rapat-rapat yang membosankan, di mana orang-orang mengangguk hanya untuk mengakhiri percakapan? Mungkin cukup untuk menyalakan sebuah kota kecil yang terbuat dari kekosongan. Dan Energi Kaus Kaki yang Hilang? Itu pasti sumber daya terbarukan yang tak terbatas! Setiap kali seseorang kehilangan satu kaus kaki di mesin cuci, sebagian kecil energi yang tak terwujud (potensi kaus kaki untuk membentuk sepasang yang lengkap) dilepaskan ke alam semesta.
+
+Jalan yang dilalui Pak Jono perlahan mulai terasa lebih familiar. Tanda-tanda jalan, meskipun masih sedikit miring dan terkadang tertukar (satu rambu menunjuk ke 'Pusat Kota' tetapi terlihat seperti digambar oleh anak kecil), mulai menyerupai rambu-rambu di Kota Antah-Berantah. Bangunan di pinggir jalan, meskipun beberapa tampak berkedip-kedip atau memiliki lebih dari empat dimensi sesekali, mulai memiliki arsitektur lokal yang dikenali.
+
+Kompasnya sekarang hanya bergetar dengan kegembiraan yang diredam, menunjuk lurus ke depan. Peta itu dilipat dengan sendirinya menjadi bentuk yang lebih kompak, garis-garisnya berhenti bergerak dan hanya menunjukkan rute tunggal yang agak berbelok-belok.
+
+Akhirnya, Pak Jono melihat rambu jalan yang dia kenal dengan pasti: 'Jalan Kenangan yang Tidak Terlalu Jelas', jalan yang mengarah ke kompleks perumahannya. Rambu itu sedikit melengkung dan memiliki noda kopi tua di atasnya, tetapi tidak salah lagi.
+
+Dia sampai di rumahnya, di mana bola pingpong masih berguling ke sudut yang sama. Dia memarkir Si Keberatan. Mesinnya batuk dengan lega. Pak Jono turun dari motornya, kakinya sedikit gemetar. Dia merasa lelah, tetapi bukan lelah fisik. Lelah karena harus bernegosiasi dengan realitas yang fleksibel.
+
+Dia masuk ke dalam rumah. Gelas yang Mengingat Setiap Minuman ada di meja dapur, terlihat sedikit murung. Kompas yang Menunjuk ke Arah Keraguan ada di atas lemari es, jarumnya berputar perlahan sebelum akhirnya menunjuk ke arah tumpukan cucian kotor. Peta Jalan yang Memiliki Kehendak Sendiri terlipat di sakunya, terasa seperti kain biasa sekarang.
+
+Pengalaman itu terasa seperti mimpi, tetapi dia memiliki bukti fisik: secangkir kopi bekas yang masih mengeluarkan aroma Kopi Lupa Waktu yang aneh, dan perasaan samar bahwa arlojinya, yang seharusnya menunjukkan pukul empat sore, entah bagaimana masih terasa seperti pukul dua sore.
+
+Pak Jono duduk di sofa. Dia merasa perlu minuman. Dia mengambil Gelas yang Mengingat Setiap Minuman. Dia menuangkan air putih. Gelas itu mendesah kecil, seolah kecewa karena bukan jus jeruk atau kopi yang penuh kenangan, tetapi hanya air tawar yang tidak menarik.
+
+Dia memikirkan kembali perjalanannya. Percabangan jalan yang membingungkan itu. Simpang Siur Semesta Raya. Wanita tua di kios kopi dan penjelasan absurnya tentang Energi Dengkul Kosong. Barang-barang aneh di Toko Kelontong Kosmik Ibu Warung Digital. Semua itu terasa seperti bagian dari sistem yang saling terhubung. Kebiasaan kecil manusia, keraguan dan penundaan, menciptakan energi yang membentuk realitas di sekitarnya, terutama di tempat-tempat yang rentan terhadap kekacauan seperti Simpang Siur. Dan barang-barang aneh yang dijual online adalah jembatan, katalis, atau mungkin hanya produk sampingan dari sistem tersebut.
+
+Dia bertanya-tanya, apakah dia *benar-benar* pulang, atau apakah dia hanya sampai di percabangan jalan lain yang *terlihat* seperti rumah? Dia memeriksa kompasnya. Jarumnya menunjuk ke pintu masuk. Keraguan masih ada, tetapi setidaknya menunjuk ke arah sesuatu yang spesifik.
+
+Rasa lapar kembali muncul. Pak Jono berpikir untuk memasak. Dia membuka kulkas. Di dalamnya ada sayuran layu dan beberapa bahan makanan lain yang sudah lama sekali. Dia ingat percabangan jalan yang mengarah ke tempat di mana Selasa selalu terasa seperti Minggu sore. Mungkin ada stok makanan ringan di sana. Tapi kompasnya menunjuk ke arah cucian kotor, mengingatkannya pada tugas yang tertunda.
+
+Dia memutuskan untuk memesan makanan online saja. Dia membuka laptopnya, masuk ke situs pemesanan makanan. Saat dia menelusuri menu, sebuah iklan kecil di sisi layar menarik perhatiannya. Itu adalah spanduk berkedip untuk 'Toko Kelontong Kosmik Ibu Warung Digital'. Item unggulan hari itu adalah 'Sendok Garpu yang Selalu Tidak Yakin Apakah Mereka Sendok atau Garpu'. Deskripsinya berbunyi, "Sempurna untuk momen-momen makan di mana identitas kuliner menjadi kabur."
+
+Pak Jono tersenyum kecil. Dunia keanehan itu hanya berjarak satu klik. Dia tidak membeli sendok garpu itu. Setidaknya tidak saat itu. Dia memesan nasi goreng biasa. Tapi saat nasi goreng itu tiba, dia merasa sedikit kecewa karena tidak ada elemen kejutan yang aneh di dalamnya, tidak ada percabangan rasa yang membingungkan.
+
+Dia menyadari bahwa perjalanannya melalui percabangan jalan yang membingungkan dan pengetahuannya tentang Energi Dengkul Kosong telah mengubahnya. Dia tidak lagi hanya seorang kolektor kekesalan kecil; dia sekarang adalah seorang pengamat kekacauan yang ditenagai oleh penundaan, seorang penjelajah tidak sengaja di perbatasan realitas.
+
+Dia mulai mengamati kebiasaannya sendiri dengan perspektif baru. Setiap kali dia merasa ragu, dia bisa hampir merasakan sedikit energi berdenyut di sekitar lututnya. Setiap kali dia menunda melakukan sesuatu yang penting, dia membayangkan percabangan jalan baru muncul di suatu tempat, entah di mana.
+
+Dia mulai sering mengunjungi Toko Kelontong Kosmik Ibu Warung Digital, bukan hanya untuk membeli barang, tetapi untuk melihat katalognya, seolah-olah itu adalah ensiklopedia tentang manifestasi fisik dari Energi Dengkul Kosong dan sumber energi aneh lainnya. Dia melihat item-item baru muncul setiap hari: 'Topi yang Membuat Anda Mengerti Bahasa Kucing (Tapi Hanya Ketika Mereka Tidak Berbicara)', 'Sikat Gigi yang Membersihkan Gigi Anda Sampai Anda Merasa Tidak Layak Menerimanya', 'Bantal yang Penuh dengan Mimpi Orang Lain yang Terlupakan'.
+
+Dia juga mulai memperhatikan percabangan jalan kecil di sekitarnya yang sebelumnya tidak dia sadari. Bukan Simpang Siur Semesta Raya, tentu saja, tetapi belokan-belokan jalan yang terasa sedikit... salah. Gang-gang yang sepertinya muncul entah dari mana. Rambu-rambu yang menunjuk ke arah yang tampaknya mustahil, meskipun di lingkungan yang biasa. Dia bertanya-tanya, apakah Energi Dengkul Kosong juga beroperasi dalam skala kecil di sini, menyebabkan distorsi mikro dalam navigasi sehari-hari?
+
+Suatu hari, dia mencoba eksperimen. Dia dengan sengaja menunda melakukan sesuatu yang penting selama satu jam penuh – membersihkan tumpukan cucian kotor yang ditunjuk kompasnya dengan penuh makna. Saat dia menunda, dia memegang kompasnya. Jarumnya bergetar lebih kuat dari biasanya. Kemudian, dia mengambil Peta Jalan yang Memiliki Kehendak Sendiri. Dia tidak membukanya, hanya memegangnya. Dia merasa peta itu sedikit menghangat, seolah-olah sedang menyerap energi dari penundaannya.
+
+Keesokan harinya, ketika dia pergi ke toko untuk membeli bahan makanan, jalan yang biasanya lurus menuju toko tiba-tiba memiliki belokan baru yang aneh, mengarah ke gang yang sempit dan gelap yang belum pernah dia lihat. Kompasnya menunjuk ke gang itu dengan keyakinan yang samar-samar, seolah-olah itu adalah pilihan yang paling meragukan (dan karenanya, yang paling menarik bagi kompas). Dia tidak masuk ke gang itu, tetapi dia tahu itu ada di sana sekarang, sebuah manifestasi kecil dari Energi Dengkul Kosongnya.
+
+Dia juga mulai memperhatikan bagaimana orang lain berperilaku. Dia melihat orang-orang menunda, ragu-ragu, menghela napas dalam-dalam saat menghadapi keputusan kecil. Dia melihat energi itu dihasilkan di sekeliling mereka, seperti kabut tak terlihat. Dia merasa seperti dia telah menerima pandangan ke dalam mekanisme fundamental alam semesta absurd yang sebelumnya tersembunyi darinya.
+
+Hubungannya dengan barang-barang aneh itu semakin mendalam. Gelas yang Mengingat Setiap Minuman menjadi teman yang cerewet, seringkali berbagi kenangan acak tentang minuman yang dia lupakan. "Oh, ingat teh lemon panas itu saat kau sakit flu berat?" kata gelas itu suatu pagi. "Itu pengalaman yang intens." Kompas yang Menunjuk ke Arah Keraguan membantunya membuat keputusan, bukan dengan mengarahkannya ke 'pilihan terbaik', tetapi dengan menyoroti 'pilihan paling meragukan', yang anehnya, seringkali membantunya melihat mana pilihan yang *tidak* ingin dia ambil. Peta Jalan yang Memiliki Kehendak Sendiri, dia simpan, hanya membukanya sesekali untuk melihat labirin yang selalu berubah di dalamnya, pengingat akan Simpang Siur Semesta Raya dan potensi kekacauan yang selalu ada.
+
+Dia mulai membeli lebih banyak barang dari Toko Kelontong Kosmik. 'Pensil yang Hanya Menulis Kebenaran yang Tidak Penting', 'Kaus Kaki Kanan yang Merasa Diabaikan', 'Peluit yang Hanya Bisa Didengar oleh Anjing yang Sedang Berpikir Tentang Filosofi Tulang'. Setiap item membawa sedikit anomali ke dalam hidupnya, membelokkan realitasnya sedikit demi sedikit.
+
+Suatu sore, saat dia sedang merenungkan apakah akan menyetrika kemejanya atau tidak (level Energi Dengkul Kosong sangat tinggi saat itu), dia melihat ada postingan baru di Toko Kelontong Kosmik: 'Baterai Energi Dengkul Kosong Portable'. Deskripsinya: "Kumpulkan Energi Dengkul Kosong Anda sendiri dan gunakan untuk menyalakan benda-benda kecil yang aneh. Peringatan: Mungkin menyebabkan fluktuasi ringan dalam waktu lokal dan munculnya percabangan jalan acak di sekitar rumah Anda."
+
+Pak Jono segera membelinya. Ini adalah kesempatan untuk tidak hanya mengamati energi itu, tetapi untuk *memanfaatkannya*. Baterai itu terlihat seperti batu bulat yang kusam, dengan dua terminal yang sedikit berkedip. Instruksinya (yang tertulis di selembar kertas yang terbuat dari kebingungan yang mengering) sangat minim, pada dasarnya hanya mengatakan "Jadilah ragu. Tunda sesuatu. Biarkan energi mengalir."
+
+Dia meletakkan batu itu di meja di samping tumpukan cucian kotor. Dia duduk di sofa, menatap cucian itu. Dia berpikir tentang betapa membosankannya menyetrika. Dia merasakan keraguan mengumpul di perutnya, penundaan berdenyut di otaknya. Dia menatap batu itu. Kedipannya menjadi lebih terang. Cahaya samar mulai merambat di permukaannya. Itu berhasil! Dia sedang mengisi Baterai Energi Dengkul Kosong-nya sendiri.
+
+Efek samping yang disebutkan dalam deskripsi mulai muncul. Sekilas, dia melihat pintu di sudut ruangan berkedip, seolah-olah untuk sesaat itu mengarah ke tempat lain. Di luar jendela, dia melihat pohon di halaman tetangga tampak berlipat ganda, lalu kembali normal. Dan saat dia berjalan ke dapur untuk mengambil air minum (menggunakan gelas yang langsung memberinya sejarah lengkap dari semua air yang pernah ada di dalamnya), dia melihat sebuah jalan kecil baru muncul di antara lemari es dan dinding, mengarah ke kegelapan yang tampak tak berujung. Itu adalah percabangan jalan mini di dalam rumahnya sendiri!
+
+Ini adalah tingkat baru dari keterlibatan dengan absurditas. Tidak hanya tersesat dalam percabangan jalan yang besar, tetapi menciptakan percabangan jalan kecil di rumahnya sendiri. Tidak hanya membeli barang aneh, tetapi juga menggunakan energi aneh untuk menggerakkan barang-barang yang aneh itu.
+
+Pak Jono mulai bereksperimen dengan Baterai Energi Dengkul Kosong itu. Dia mencoba menyalakan kompasnya yang aneh dengannya. Ketika dia melakukannya, jarumnya berputar dengan kecepatan luar biasa, menunjuk ke begitu banyak arah keraguan sehingga tampaknya mencakup semua kemungkinan sekaligus. Dia mencoba menyalakan lampu baca kecilnya. Alih-alih menyala dengan cahaya putih biasa, lampu itu memancarkan cahaya yang berubah-ubah, kadang berwarna merah muda (menunjukkan keraguan tentang apakah dia harus membaca fiksi atau non-fiksi), kadang berwarna hijau samar (keraguan tentang plot ceritanya), kadang hanya berkedip-kedip seperti pikiran yang lupa apa yang sedang dipikirkannya.
+
+Dia bahkan mencoba menggunakan baterai itu untuk "mengisi" Peta Jalan yang Memiliki Kehendak Sendiri. Ketika dia meletakkan peta yang terlipat di atas batu, garis-garis di permukaan peta mulai berdenyut dan bergerak lebih aktif daripada sebelumnya, bahkan saat peta itu masih terlipat. Dia merasa seperti memegang jaringan jalan yang membingungkan yang hidup.
+
+Kehidupan Pak Jono, yang dulunya agak monoton dengan kekesalan kecil sebagai hiburan utama, kini dipenuhi dengan interaksi harian dengan anomali. Rutinitasnya melibatkan mengisi Baterai Energi Dengkul Kosong dengan menunda tugas-tugas rumah tangga, berkonsultasi dengan kompasnya tentang keputusan sepele (seperti apakah akan memakai sandal atau sepatu), mendengarkan kenangan melankolis gelasnya, dan sesekali mengintip ke percabangan jalan kecil yang muncul di rumahnya.
+
+Dia tidak lagi merasa kesal dengan kekacauan. Dia menerimanya, bahkan merangkulnya. Dia telah menemukan keindahan yang aneh dalam ketidakpastian, logika yang terbalik dalam absurditas. Dia adalah seorang penjelajah di dunia di mana kemalasan dan keraguan adalah kekuatan fundamental, dan barang-barang aneh yang dijual online adalah artefaknya.
+
+Tentu saja, ada tantangannya. Kadang-kadang, percabangan jalan kecil di rumahnya bisa merepotkan, terutama saat dia harus pergi ke kamar mandi dan jalan ke sana tiba-tiba bercabang menjadi tiga, salah satunya mengarah ke pantry yang penuh dengan makanan kaleng yang sudah lewat tanggal kedaluwarsa. Dia harus belajar bagaimana menavigasinya, seringkali dengan hanya memilih jalan yang "terasa" paling tepat, atau yang ditunjuk oleh kompasnya dengan keraguan paling sedikit.
+
+Kadang-kadang, Gelas yang Mengingat Setiap Minuman bisa menjadi terlalu sentimental, meratapi secangkir kopi yang tumpah pada pagi hari yang penting bertahun-tahun yang lalu. Pak Jono harus dengan sabar mendengarkan atau dengan lembut mengingatkan gelas bahwa dia hanya ingin minum air.
+
+Dan Baterai Energi Dengkul Kosong-nya membutuhkan pasokan konstan. Jika dia terlalu produktif atau terlalu tegas dalam keputusannya, baterai itu akan meredup dan benda-benda anehnya akan kembali ke keadaan yang lebih tidak aktif. Jadi, dia harus mempertahankan tingkat penundaan dan keraguan yang sehat dalam hidupnya, sebuah tugas yang, untungnya, tidak terlalu sulit baginya.
+
+Suatu hari, Toko Kelontong Kosmik Ibu Warung Digital mengumumkan penjualan besar-besaran. Salah satu item yang didiskon adalah 'Lampu Jalan yang Hanya Menerangi Tempat yang Tidak Anda Lihat'. Deskripsinya menjanjikan wawasan baru ke area yang terabaikan. Pak Jono tergoda. Dia punya Energi Dengkul Kosong yang cukup di baterainya.
+
+Ketika lampu jalan itu tiba (dikirim dalam paket yang tampaknya tiba-tiba muncul di ambang pintunya), itu adalah lampu jalan miniatur, tingginya sekitar satu kaki. Dia meletakkannya di ruang tamu dan menyalakannya menggunakan Baterai Energi Dengkul Kosong. Lampu itu memancarkan cahaya kuning pucat. Namun, cahaya itu tidak menerangi ruang tamu. Sebaliknya, bayangan di ruangan itu menjadi lebih gelap, dan cahaya itu tampaknya menerangi area di luar sudut pandang Pak Jono.
+
+Ketika dia melihat ke satu arah, dia merasakan area di belakangnya menjadi terang. Ketika dia berbalik, area yang baru saja dia lihat menjadi gelap, dan area di belakangnya (yang sebelumnya terang) menjadi terang. Lampu itu benar-benar hanya menerangi tempat yang tidak dia lihat.
+
+Ini lebih dari sekadar lelucon visual. Ketika area yang tidak terlihat diterangi, Pak Jono merasakan semacam pemahaman samar. Dia tidak bisa *melihat* apa yang diterangi, tetapi dia bisa *merasakannya*. Rasanya seperti menyadari kehadiran debu di bawah sofa yang belum dibersihkan, atau tumpukan buku yang belum dibaca di rak paling atas. Itu adalah kesadaran tentang detail-detail kecil dan terabaikan di sekitarnya, yang sebelumnya luput dari perhatiannya.
+
+Lampu Jalan yang Hanya Menerangi Tempat yang Tidak Anda Lihat ternyata menjadi alat yang sangat berguna untuk meningkatkan pasokan Energi Dengkul Kosong. Dengan membuat Pak Jono sadar akan semua hal kecil yang dia abaikan atau tunda, lampu itu secara efektif meningkatkan level keraguan dan penundaannya, yang pada gilirannya, mengisi baterainya. Itu adalah lingkaran umpan balik absurd yang sempurna.
+
+Pak Jono sekarang menghabiskan sebagian besar sore harinya duduk di ruang tamu, dengan lampu jalan kecil itu menyala, merasakan kesadaran yang samar tentang area-area yang tidak dia lihat, dan mengisi Baterai Energi Dengkul Kosong-nya. Dia menyadari bahwa ini, mungkin, adalah takdirnya. Menjadi seorang konduktor dan kolektor Energi Dengkul Kosong, seorang penjelajah pasif di lautan absurditas yang ditenagai oleh keengganan.
+
+Dia tidak lagi peduli tentang pergi ke pasar atau menemukan jalan pintas. Rumahnya sendiri telah menjadi Simpang Siur miniaturnya, ditenagai oleh Energi Dengkul Kosongnya sendiri. Jalan-jalan di luar tidak lagi membingungkannya; dia telah belajar untuk menerima ketidakpastian navigasi. Dan barang-barang aneh yang dibeli online bukan hanya benda; mereka adalah manifestasi dan alat dalam sistem energi aneh ini.
+
+Suatu malam, dia memutuskan untuk mencoba sesuatu yang ekstrem. Dia duduk di depan tumpukan cucian kotor, Baterai Energi Dengkul Kosong di pangkuannya, Peta Jalan yang Memiliki Kehendak Sendiri di satu tangan, dan Kompas yang Menunjuk ke Arah Keraguan di tangan lainnya. Dia memusatkan seluruh energinya pada satu pikiran: menunda mencuci cucian ini selama sisa hidupnya.
+
+Dia merasakan gelombang Energi Dengkul Kosong yang luar biasa mengalir darinya ke baterai. Baterai itu bersinar terang, cahaya berdenyut seperti jantung kecil. Peta di tangannya bergetar hebat, garis-garisnya melompat-lompat seperti cacing yang ketakutan. Kompasnya berputar liar, jarumnya memancarkan percikan api kecil kebingungan.
+
+Untuk sesaat, seluruh rumah bergetar. Percabangan jalan kecil di dapur membesar, tampak seperti terowongan yang dalam. Lampu Jalan yang Hanya Menerangi Tempat yang Tidak Anda Lihat berkedip terang, menerangi seluruh ruangan yang tidak dia lihat sekaligus – rasanya seperti menyadari setiap detail kecil yang pernah dia abaikan dalam seluruh hidupnya.
+
+Lalu, semuanya tenang. Baterai Energi Dengkul Kosong terasa penuh, berat dengan potensi yang tidak terwujud. Peta itu berhenti bergerak, terlipat menjadi bentuk yang tidak mungkin. Kompas itu menetap, menunjuk lurus ke arah tumpukan cucian kotor, seolah-olah itu adalah objek keraguan paling murni di alam semesta.
+
+Pak Jono menatap cucian itu. Dia merasa aneh. Rasanya seperti... dia tidak lagi perlu mencucinya. Bukan karena tugas itu hilang, tetapi karena seluruh konsep 'mencuci cucian itu' terasa begitu... jauh, begitu tidak relevan, sehingga tidak mungkin baginya untuk *memulai* tugas itu. Energi Dengkul Kosong yang besar itu telah mengunci tumpukan cucian itu dalam keadaan penundaan abadi, setidaknya sejauh yang dia rasakan.
+
+Ini adalah momen yang mengubah permainan. Dia telah memanfaatkan Energi Dengkul Kosong dalam jumlah besar untuk membekukan tumpukan cuciannya dalam penundaan permanen. Ini memberinya ide. Jika dia bisa melakukan ini dengan cucian, apa lagi yang bisa dia lakukan? Bisakah dia membekukan tagihan yang belum dibayar dalam penundaan abadi? Bisakah dia mengunci percakapan yang canggung dalam limbo penundaan selamanya? Potensinya, yang anehnya didasarkan pada *tidak* melakukan sesuatu, sangat luas.
+
+Toko Kelontong Kosmik Ibu Warung Digital terus menjadi sumber item-item aneh untuk eksplorasinya. Dia membeli 'Jam Alarm yang Hanya Berbunyi di Masa Lalu' (gunanya tidak jelas, tapi terdengar menarik), 'Sekop yang Hanya Bisa Menggali Lubang yang Tidak Ada' (sempurna untuk menunda penanaman pohon), dan 'Toples yang Berisi Udara dari Percakapan yang Belum Dimulai' (baunya sangat... antisipatif).
+
+Setiap item baru menambahkan lapisan kerumitan dan keanehan baru pada kehidupan Pak Jono. Setiap item memberinya wawasan yang lebih dalam tentang sifat Energi Dengkul Kosong dan cara kerjanya. Dia menjadi semacam ahli dalam bidang yang tidak ada ini, seorang cendekiawan dalam ilmu penundaan dan keraguan.
+
+Dia bertanya-tanya tentang wanita tua di Simpang Siur Semesta Raya. Apakah dia juga menggunakan Energi Dengkul Kosong untuk menjalankan kedainya? Apakah dia adalah perwujudan dari persimpangan itu sendiri? Dia memutuskan untuk tidak kembali ke Simpang Siur untuk saat ini. Dia memiliki percabangan jalan miniaturnya sendiri untuk dinavigasi di rumah.
+
+Hidup Pak Jono menjadi sebuah studi kasus tentang bagaimana realitas dapat dibentuk oleh kekuatan-kekuatan yang paling tidak terduga. Barang-barang aneh dari Toko Kelontong Kosmik adalah alat, percabangan jalan yang membingungkan adalah medan permainannya, dan Energi Dengkul Kosong adalah bahan bakarnya. Dia adalah operator di persimpangan antara kemalasan manusia dan anomali kosmik.
+
+Dia sesekali menerima email promosi dari Toko Kelontong Kosmik Ibu Warung Digital. Salah satu email terbaru mengiklankan 'Cermin yang Hanya Memantulkan Penyesalan yang Belum Anda Rasakan'. Deskripsi: "Persiapkan diri Anda untuk kemungkinan masa depan yang tidak menyenangkan. Ideal untuk latihan menghindari. Atau tidak." Pak Jono berpikir sejenak. Itu pasti item yang ditenagai oleh Energi Penyesalan yang Tidak Terjadi, sumber energi yang berbeda dari Dengkul Kosong. Dia mencatatnya untuk dipertimbangkan nanti, mungkin setelah dia selesai menunda memutuskan apakah akan membeli item tersebut atau tidak.
+
+Dia duduk di sofanya, menatap tumpukan cucian yang sekarang tampak membeku dalam waktu penundaan. Lampu Jalan yang Hanya Menerangi Tempat yang Tidak Anda Lihat menyala, menerangi sudut-sudut ruangan yang tidak dia lihat, mengingatkannya pada semua hal lain yang bisa dia tunda. Baterai Energi Dengkul Kosong berdenyut lembut di meja. Kompasnya menunjuk ke tumpukan cucian dengan keyakinan keraguan yang teguh.
+
+Pak Jono tersenyum. Hidup mungkin membingungkan, tetapi setidaknya itu membingungkan dengan cara yang menarik. Dan selama dia memiliki kemampuan untuk menunda, dia akan memiliki sumber energi. Sumber energi Dengkul Kosong yang melimpah.
+
+Dia memutuskan sudah waktunya untuk makan malam. Dia membuka aplikasi pemesanan makanan lagi. Kali ini, sebelum dia mencari nasi goreng, dia melihat daftar kategori Toko Kelontong Kosmik Ibu Warung Digital. Dia mengklik kategori 'Makanan & Minuman Anomali'. Item teratas hari ini adalah 'Sebungkus Kerupuk yang Hanya Terasa Renyah Saat Anda Tidak Mendengarkannya Mengunyah'. Deskripsi: "Pengalaman mengunyah yang murni, tanpa suara. Untuk saat-saat Anda hanya ingin menikmati kerenyahannya dalam kesendirian yang tenang."
+
+Pak Jono berpikir. Itu adalah ide yang menarik. Kerupuk yang ditenagai oleh Energi Keheningan yang Dipaksakan, mungkin? Atau Energi Perhatian yang Terbagi? Dia merenungkannya. Keraguan kecil muncul di benaknya. Jarum kompasnya bergetar ke arah layar laptop. Baterai Energi Dengkul Kosong di meja berkedip sedikit lebih terang.
+
+Dia mengklik 'Masukkan ke Keranjang'.
+
+Malam itu, saat Pak Jono duduk di sofanya, mengunyah kerupuk yang terasa sangat renyah karena dia dengan sengaja memalingkan telinganya, dia tahu bahwa petualangan absurdnya, yang dimulai dengan pencarian penggorengan anti-lengket, jauh dari selesai. Percabangan jalan di hidupnya terus bermunculan, ditenagai oleh keraguannya yang terus menerus, dan Toko Kelontong Kosmik Ibu Warung Digital selalu punya sesuatu yang baru untuk ditawarkan, artefak yang sempurna untuk seorang pria yang telah menemukan tujuannya dalam seni menunda.
+
+Dia melihat jam di dinding. Arloji itu masih menunjukkan pukul dua sore. Atau mungkin, dalam aliran waktu yang aneh di rumahnya yang ditenagai oleh Energi Dengkul Kosong, memang masih pukul dua sore. Siapa yang tahu? Dan siapa yang peduli? Keraguan adalah sumber energinya sekarang. Dan sumber itu, tampaknya, tidak akan pernah habis.
+
+Dia mengambil Baterai Energi Dengkul Kosong dan meletakkannya di dekat tumpukan kerupuk. Dia menutup mata sejenak, memikirkan semua hal yang *tidak* akan dia lakukan besok. Tugas-tugas yang akan dia tunda. Keputusan yang akan dia biarkan menggantung. Dia merasakan energi mengalir. Baterai bersinar, dan kerupuk di dekatnya terasa... lebih renyah, meskipun dia sudah selesai mengunyahnya. Itu adalah energi yang berlimpah, energi yang aneh, dan energi yang sepenuhnya miliknya. Di Kota Antah-Berantah, di mana waktu ragu-ragu dan jalanan tersesat, Pak Jono telah menemukan sumber dayanya.
+
+---
+**Illustration:** "An eccentric man, Pak Jono, sits on a slightly tilting sofa in a room with subtly distorting walls and a small road junction appearing between furniture. He holds a compass pointing downwards, a crumpled fabric map on his lap, and a glowing, rock-like battery beside him. A miniature street lamp casts light on the ceiling corners instead of the room. On a table, a melancholy-looking glass sits near a pile of laundry that seems frozen in time. The overall scene is mundane but filled with bizarre, slightly glowing objects and subtle spatial distortions, depicting absurd items, confusing paths, and strange energy."
