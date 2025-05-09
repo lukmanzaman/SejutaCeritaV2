@@ -1,0 +1,26 @@
+{
+  "name": "misc",
+  "path": "misc",
+  "files": [],
+  "folders": [
+    {
+      "name": "Penyesalan Kuliah S3 yang Lain",
+      "path": "misc/Penyesalan Kuliah S3 yang Lain",
+      "metadataPath": "misc/Penyesalan Kuliah S3 yang Lain/meta.json",
+      "totalFileCount": 1356,
+      "totalReadingTimeMinutes": 31298
+    },
+    {
+      "name": "Percobaan dengan Gemini",
+      "path": "misc/Percobaan dengan Gemini",
+      "metadataPath": "misc/Percobaan dengan Gemini/meta.json",
+      "totalFileCount": 61,
+      "totalReadingTimeMinutes": 299
+    }
+  ],
+  "fileCount": 0,
+  "readingTimeMinutes": 0,
+  "totalFileCount": 1417,
+  "totalReadingTimeMinutes": 31597,
+  "lastUpdated": "2025-05-09T03:20:20.789507+00:00"
+}

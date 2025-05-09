@@ -1,0 +1,439 @@
+{
+  "name": "Percobaan dengan Gemini",
+  "path": "misc/Percobaan dengan Gemini",
+  "files": [
+    {
+      "name": "bahasa_buatan_kolam_renang.md",
+      "title": "Manual Linguistik Akuatik Pribadi",
+      "path": "misc/Percobaan dengan Gemini/bahasa_buatan_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.742231+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_buatan_papan_tulis.md",
+      "title": "Linguistik Kekacauan Terencana",
+      "path": "misc/Percobaan dengan Gemini/bahasa_buatan_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.742231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_buatan_rumah_hantu.md",
+      "title": "Manual Terjemahan Arwah Gentayangan",
+      "path": "misc/Percobaan dengan Gemini/bahasa_buatan_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.744231+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "gulai_kambing_kolam_renang.md",
+      "title": "Insiden Aromatik Pinggir Kolam",
+      "path": "misc/Percobaan dengan Gemini/gulai_kambing_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.749525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gulai_kambing_rumah_hantu.md",
+      "title": "Aroma Rempah di Ujung Koridor Gelap",
+      "path": "misc/Percobaan dengan Gemini/gulai_kambing_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.752927+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hal_yg_sebenarnya_tidak_berhubungan_namun_entah_mengapa_kali_ini_melibatkan___alat_peraga.md",
+      "title": "Manual Penggunaan Penggaruk Punggung Universal yang Tampaknya Rumit",
+      "path": "misc/Percobaan dengan Gemini/hal_yg_sebenarnya_tidak_berhubungan_namun_entah_mengapa_kali_ini_melibatkan___alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.752927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal_yg_sebenarnya_tidak_berhubungan_namun_entah_mengapa_kali_ini_melibatkan___babi_hutan.md",
+      "title": "Rajutan Kosmik dan Borok Borok Hutan",
+      "path": "misc/Percobaan dengan Gemini/hal_yg_sebenarnya_tidak_berhubungan_namun_entah_mengapa_kali_ini_melibatkan___babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.753931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hal_yg_sebenarnya_tidak_berhubungan_namun_entah_mengapa_kali_ini_melibatkan___bahasa_buatan.md",
+      "title": "Kucing Oranye Dan Konspirasi Stapler Hilang",
+      "path": "misc/Percobaan dengan Gemini/hal_yg_sebenarnya_tidak_berhubungan_namun_entah_mengapa_kali_ini_melibatkan___bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.753931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal_yg_sebenarnya_tidak_berhubungan_namun_entah_mengapa_kali_ini_melibatkan___cat_air.md",
+      "title": "Misteri Kaki Dingin Sebelah Kiri",
+      "path": "misc/Percobaan dengan Gemini/hal_yg_sebenarnya_tidak_berhubungan_namun_entah_mengapa_kali_ini_melibatkan___cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.761084+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hal_yg_sebenarnya_tidak_berhubungan_namun_entah_mengapa_kali_ini_melibatkan___gulai_kambing.md",
+      "title": "Kronik Rempah Interkoneksi yang Agak Basah",
+      "path": "misc/Percobaan dengan Gemini/hal_yg_sebenarnya_tidak_berhubungan_namun_entah_mengapa_kali_ini_melibatkan___gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.762089+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hal_yg_sebenarnya_tidak_berhubungan_namun_entah_mengapa_kali_ini_melibatkan___kapur.md",
+      "title": "Insiden Garis Putih yang Membingungkan",
+      "path": "misc/Percobaan dengan Gemini/hal_yg_sebenarnya_tidak_berhubungan_namun_entah_mengapa_kali_ini_melibatkan___kapur.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.763103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal_yg_sebenarnya_tidak_berhubungan_namun_entah_mengapa_kali_ini_melibatkan___kari_ayam.md",
+      "title": "Peristiwa Lalulintas Beraroma Gulai",
+      "path": "misc/Percobaan dengan Gemini/hal_yg_sebenarnya_tidak_berhubungan_namun_entah_mengapa_kali_ini_melibatkan___kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.764224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal_yg_sebenarnya_tidak_berhubungan_namun_entah_mengapa_kali_ini_melibatkan___papan_tulis.md",
+      "title": "Catatan Kaki Tentang Kucing Oren dan Partikel Subatomik",
+      "path": "misc/Percobaan dengan Gemini/hal_yg_sebenarnya_tidak_berhubungan_namun_entah_mengapa_kali_ini_melibatkan___papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.765435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hal_yg_sebenarnya_tidak_berhubungan_namun_entah_mengapa_kali_ini_melibatkan___sop_ayam.md",
+      "title": "Insiden Kuah Kaldu dan Kode Etik Unggas",
+      "path": "misc/Percobaan dengan Gemini/hal_yg_sebenarnya_tidak_berhubungan_namun_entah_mengapa_kali_ini_melibatkan___sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.766440+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "masalah_dan_solusi_atas_limbah___alat_peraga.md",
+      "title": "Prahara Sampah Tiga Dimensi",
+      "path": "misc/Percobaan dengan Gemini/masalah_dan_solusi_atas_limbah___alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.766440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "masalah_dan_solusi_atas_limbah___babi_hutan.md",
+      "title": "Babi Hutan dan Tumpukan Sampah Beraroma Petunia",
+      "path": "misc/Percobaan dengan Gemini/masalah_dan_solusi_atas_limbah___babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.767580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "masalah_dan_solusi_atas_limbah___bahasa_buatan.md",
+      "title": "Manual Percakapan Sampah Ambarawa",
+      "path": "misc/Percobaan dengan Gemini/masalah_dan_solusi_atas_limbah___bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.767580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "masalah_dan_solusi_atas_limbah___cat_air.md",
+      "title": "Pigmen Pembawa Petaka Perkotaan",
+      "path": "misc/Percobaan dengan Gemini/masalah_dan_solusi_atas_limbah___cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.768831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "masalah_dan_solusi_atas_limbah___gulai_kambing.md",
+      "title": "Aroma Warisan yang Terlalu Berlimpah",
+      "path": "misc/Percobaan dengan Gemini/masalah_dan_solusi_atas_limbah___gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.769833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "masalah_dan_solusi_atas_limbah___kapur.md",
+      "title": "Keputihan Massal di Pucangsari",
+      "path": "misc/Percobaan dengan Gemini/masalah_dan_solusi_atas_limbah___kapur.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.770960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "masalah_dan_solusi_atas_limbah___kari_ayam.md",
+      "title": "Aroma Tulang Mengubah Segalanya",
+      "path": "misc/Percobaan dengan Gemini/masalah_dan_solusi_atas_limbah___kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.770960+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "masalah_dan_solusi_atas_limbah___papan_tulis.md",
+      "title": "Departemen Inovasi Nihilistik dan Solusi Sirkularnya",
+      "path": "misc/Percobaan dengan Gemini/masalah_dan_solusi_atas_limbah___papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.772008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "masalah_dan_solusi_atas_limbah___semir_sepatu.md",
+      "title": "Kegemilangan Tak Terduga dari Kaleng Bekas",
+      "path": "misc/Percobaan dengan Gemini/masalah_dan_solusi_atas_limbah___semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.773039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "masalah_dan_solusi_atas_limbah___sop_ayam.md",
+      "title": "Hikayat Kaldu Tulang di Kota Repot",
+      "path": "misc/Percobaan dengan Gemini/masalah_dan_solusi_atas_limbah___sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.773039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "masalah_dan_solusi_atas_limbah___zat_besi.md",
+      "title": "Magnet Kulkas Penyelamat Kota",
+      "path": "misc/Percobaan dengan Gemini/masalah_dan_solusi_atas_limbah___zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.774296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pengalaman_nonton_pertunjukan_aneh_yg_hanya_menampilkan___alat_peraga.md",
+      "title": "Malam Ketika Objek Memutuskan Berpikir",
+      "path": "misc/Percobaan dengan Gemini/pengalaman_nonton_pertunjukan_aneh_yg_hanya_menampilkan___alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.775668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pengalaman_nonton_pertunjukan_aneh_yg_hanya_menampilkan___babi_hutan.md",
+      "title": "Hutan Babi Seni Tinggi",
+      "path": "misc/Percobaan dengan Gemini/pengalaman_nonton_pertunjukan_aneh_yg_hanya_menampilkan___babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.775668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pengalaman_nonton_pertunjukan_aneh_yg_hanya_menampilkan___bahasa_buatan.md",
+      "title": "Malam Apresiasi Tanda Baca yang Terlupakan",
+      "path": "misc/Percobaan dengan Gemini/pengalaman_nonton_pertunjukan_aneh_yg_hanya_menampilkan___bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.776823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pengalaman_nonton_pertunjukan_aneh_yg_hanya_menampilkan___cat_air.md",
+      "title": "Warna Warni Tanpa Warna",
+      "path": "misc/Percobaan dengan Gemini/pengalaman_nonton_pertunjukan_aneh_yg_hanya_menampilkan___cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.776823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengalaman_nonton_pertunjukan_aneh_yg_hanya_menampilkan___gulai_kambing.md",
+      "title": "Konserto Kuliner Tengah Malam",
+      "path": "misc/Percobaan dengan Gemini/pengalaman_nonton_pertunjukan_aneh_yg_hanya_menampilkan___gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.778592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pengalaman_nonton_pertunjukan_aneh_yg_hanya_menampilkan___kapur.md",
+      "title": "Di Ambang Jeda Kapur",
+      "path": "misc/Percobaan dengan Gemini/pengalaman_nonton_pertunjukan_aneh_yg_hanya_menampilkan___kapur.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.778592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengalaman_nonton_pertunjukan_aneh_yg_hanya_menampilkan___kari_ayam.md",
+      "title": "Pertunjukan Paling Menggugah Selera Malam Ini",
+      "path": "misc/Percobaan dengan Gemini/pengalaman_nonton_pertunjukan_aneh_yg_hanya_menampilkan___kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.779732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengalaman_nonton_pertunjukan_aneh_yg_hanya_menampilkan___papan_tulis.md",
+      "title": "Papan Hitam Penghisap Jiwa",
+      "path": "misc/Percobaan dengan Gemini/pengalaman_nonton_pertunjukan_aneh_yg_hanya_menampilkan___papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.779732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pengalaman_nonton_pertunjukan_aneh_yg_hanya_menampilkan___semir_sepatu.md",
+      "title": "Logika Licin Kaleng Semir",
+      "path": "misc/Percobaan dengan Gemini/pengalaman_nonton_pertunjukan_aneh_yg_hanya_menampilkan___semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.781395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pengalaman_nonton_pertunjukan_aneh_yg_hanya_menampilkan___sop_ayam.md",
+      "title": "Tiket Termahal Menuju Kehangatan Semangkuk Jeda",
+      "path": "misc/Percobaan dengan Gemini/pengalaman_nonton_pertunjukan_aneh_yg_hanya_menampilkan___sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.782419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pengalaman_nonton_pertunjukan_aneh_yg_hanya_menampilkan___zat_besi.md",
+      "title": "Pertunjukan Logam dan Kekosongan Mutlak",
+      "path": "misc/Percobaan dengan Gemini/pengalaman_nonton_pertunjukan_aneh_yg_hanya_menampilkan___zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.782419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pengalamanku_pesan_ini_secara_online___alat_peraga.md",
+      "title": "Ekspedisi Amfibi Via Klik Tetikus",
+      "path": "misc/Percobaan dengan Gemini/pengalamanku_pesan_ini_secara_online___alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.783424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengalamanku_pesan_ini_secara_online___babi_hutan.md",
+      "title": "Paket Mengejutkan Beraroma Hutan",
+      "path": "misc/Percobaan dengan Gemini/pengalamanku_pesan_ini_secara_online___babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.783424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pengalamanku_pesan_ini_secara_online___bahasa_buatan.md",
+      "title": "Pergulatan Gløbørk dan Misteri Keranjang Belanja",
+      "path": "misc/Percobaan dengan Gemini/pengalamanku_pesan_ini_secara_online___bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.784726+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pengalamanku_pesan_ini_secara_online___cat_air.md",
+      "title": "Spektrum Kecemasan Digital",
+      "path": "misc/Percobaan dengan Gemini/pengalamanku_pesan_ini_secara_online___cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.785841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pengalamanku_pesan_ini_secara_online___gulai_kambing.md",
+      "title": "Operasi Pencernaan Gulai Digital",
+      "path": "misc/Percobaan dengan Gemini/pengalamanku_pesan_ini_secara_online___gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.785841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pengalamanku_pesan_ini_secara_online___kapur.md",
+      "title": "Manifesto Kapur Tak Terduga",
+      "path": "misc/Percobaan dengan Gemini/pengalamanku_pesan_ini_secara_online___kapur.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.787005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pengalamanku_pesan_ini_secara_online___kari_ayam.md",
+      "title": "Misteri Kuah Kuning Pesanan Daring",
+      "path": "misc/Percobaan dengan Gemini/pengalamanku_pesan_ini_secara_online___kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.788087+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pengalamanku_pesan_ini_secara_online___papan_tulis.md",
+      "title": "Logika Kapur Yang Membingungkan",
+      "path": "misc/Percobaan dengan Gemini/pengalamanku_pesan_ini_secara_online___papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.788087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengalamanku_pesan_ini_secara_online___semir_sepatu.md",
+      "title": "Kilap Abadi Sepatu Kusam",
+      "path": "misc/Percobaan dengan Gemini/pengalamanku_pesan_ini_secara_online___semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.789208+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pengalamanku_pesan_ini_secara_online___sop_ayam.md",
+      "title": "Sup Digital Melanda Dompet Analogku",
+      "path": "misc/Percobaan dengan Gemini/pengalamanku_pesan_ini_secara_online___sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.789208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pengalamanku_pesan_ini_secara_online___zat_besi.md",
+      "title": "Logam Berat dan Klik yang Terlalu Ringan",
+      "path": "misc/Percobaan dengan Gemini/pengalamanku_pesan_ini_secara_online___zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.790602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam_kolam_renang.md",
+      "title": "Misteri Kuah Emas Resor Samudra Kaldu",
+      "path": "misc/Percobaan dengan Gemini/sop_ayam_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.791792+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sop_ayam_rumah_hantu.md",
+      "title": "Sendok Berhantu Butuh Garam",
+      "path": "misc/Percobaan dengan Gemini/sop_ayam_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.791792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "telur_(hasil_unggas_piaraan)_bahasa_buatan.md",
+      "title": "Unggas Penyampai Pesan Purba",
+      "path": "misc/Percobaan dengan Gemini/telur_(hasil_unggas_piaraan)_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.793009+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "versi_daring_dari__alat_peraga.md",
+      "title": "Proyeksi Piksel Peta Purba",
+      "path": "misc/Percobaan dengan Gemini/versi_daring_dari__alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.794171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "versi_daring_dari__babi_hutan.md",
+      "title": "Kode Liar Dunia Maya",
+      "path": "misc/Percobaan dengan Gemini/versi_daring_dari__babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.794171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "versi_daring_dari__bahasa_buatan.md",
+      "title": "Gumam Digital dari Ruang Server",
+      "path": "misc/Percobaan dengan Gemini/versi_daring_dari__bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.794171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "versi_daring_dari__cat_air.md",
+      "title": "Algoritma Pigmen yang Meragukan",
+      "path": "misc/Percobaan dengan Gemini/versi_daring_dari__cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.795624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "versi_daring_dari__gulai_kambing.md",
+      "title": "Rendisi Bita Gulai Menggugah Selera",
+      "path": "misc/Percobaan dengan Gemini/versi_daring_dari__gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.795624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "versi_daring_dari__kapur.md",
+      "title": "Serbuk Digital Tak Terduga",
+      "path": "misc/Percobaan dengan Gemini/versi_daring_dari__kapur.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.796959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "versi_daring_dari__kari_ayam.md",
+      "title": "Resep Ayam Bumbu Kode Sumber Terbuka",
+      "path": "misc/Percobaan dengan Gemini/versi_daring_dari__kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.798011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "versi_daring_dari__papan_tulis.md",
+      "title": "Kanvas Kolaboratif Kekacauan Kosmik",
+      "path": "misc/Percobaan dengan Gemini/versi_daring_dari__papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.799076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "versi_daring_dari__semir_sepatu.md",
+      "title": "Aplikasi Penyemir Piksel Sepatu",
+      "path": "misc/Percobaan dengan Gemini/versi_daring_dari__semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.799076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "versi_daring_dari__sop_ayam.md",
+      "title": "Santapan Jiwa Dalam Jaringan",
+      "path": "misc/Percobaan dengan Gemini/versi_daring_dari__sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.800146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "versi_daring_dari__zat_besi.md",
+      "title": "Logam Maya Mengguncang Jiwa",
+      "path": "misc/Percobaan dengan Gemini/versi_daring_dari__zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:42:44.800146+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 61,
+  "readingTimeMinutes": 299,
+  "totalFileCount": 61,
+  "totalReadingTimeMinutes": 299,
+  "lastUpdated": "2025-05-09T03:20:20.787754+00:00"
+}
